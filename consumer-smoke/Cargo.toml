@@ -10,8 +10,8 @@ license = "MIT OR Apache-2.0"
 publish = false
 
 [dependencies]
-nodalia-ai-egui = { path = "../crates/app/ai-egui", package = "nodalia-ai-egui" }
-nodalia-ai-core = { path = "../crates/foundation/ai-core", package = "nodalia-ai-core" }
+nodalia-ai-egui = { path = "../crates/ai-egui", package = "nodalia-ai-egui" }
+nodalia-ai-core = { path = "../crates/ai-core", package = "nodalia-ai-core" }
 # A host draws the widgets in its own Ui. Tests/examples use bundled fonts; the library does not.
 egui = { version = "0.37", default-features = false, features = ["default_fonts"] }
 

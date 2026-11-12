@@ -1,0 +1,48 @@
+[package]
+name = "nodalia-ai-client"
+description = "App-facing entry point of the Craft AI layer: resolve a role, check consent, fetch the key, start a job. Native only."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+# Built-in engines. Off by default so an app that does not run models itself stays light. Turning
+# one on is the whole of adopting it: `ProviderFactory::standard()` then knows the engine.
+candle = ["dep:nodalia-ai-engine-candle"]
+rten = ["dep:nodalia-ai-engine-rten"]
+burn = ["dep:nodalia-ai-engine-burn"]
+
+[dependencies]
+nodalia-ai-core.workspace = true
+nodalia-ai-native = { path = "../ai-native", package = "nodalia-ai-native" }
+nodalia-ai-openai = { path = "../ai-openai", package = "nodalia-ai-openai" }
+nodalia-ai-artcraft = { path = "../ai-artcraft", package = "nodalia-ai-artcraft" }
+nodalia-ai-bfl = { path = "../ai-bfl", package = "nodalia-ai-bfl" }
+nodalia-ai-gemini = { path = "../ai-gemini", package = "nodalia-ai-gemini" }
+nodalia-ai-features = { path = "../ai-features", package = "nodalia-ai-features" }
+nodalia-ai-media = { path = "../ai-media", package = "nodalia-ai-media" }
+nodalia-ai-comfyui = { path = "../ai-comfyui", package = "nodalia-ai-comfyui" }
+nodalia-ai-comfy-env = { path = "../ai-comfy-env", package = "nodalia-ai-comfy-env" }
+nodalia-ai-seedance = { path = "../ai-seedance", package = "nodalia-ai-seedance" }
+nodalia-ai-vertex = { path = "../ai-vertex", package = "nodalia-ai-vertex" }
+nodalia-ai-sam3 = { path = "../ai-sam3", package = "nodalia-ai-sam3" }
+nodalia-ai-declarative = { path = "../ai-declarative", package = "nodalia-ai-declarative" }
+nodalia-ai-engine = { path = "../ai-engine", package = "nodalia-ai-engine" }
+nodalia-ai-engine-candle = { path = "../ai-engine-candle", package = "nodalia-ai-engine-candle", optional = true }
+# The picker-preset "Released …" date goes through chrono (no hand-rolled calendar code).
+chrono = { workspace = true }
+nodalia-ai-engine-rten = { path = "../ai-engine-rten", package = "nodalia-ai-engine-rten", optional = true }
+nodalia-ai-engine-burn = { path = "../ai-engine-burn", package = "nodalia-ai-engine-burn", optional = true }
+# Reads `file:` addresses to measure what the consent prompt shows.
+url = "2"
+
+[dev-dependencies]
+serde_json.workspace = true
+tempfile = "3"
+png = "0.18"
+
+[lints]
+workspace = true

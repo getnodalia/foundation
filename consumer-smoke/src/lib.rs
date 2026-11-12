@@ -1,8 +1,8 @@
 //! A separate consumer root for the public `nodalia-ai-egui` API.
 //!
 //! This crate is not a member of the repository workspace. Its own `[patch.crates-io]` recipe is
-//! the one an adopting app must repeat. It path-depends on this repository's `crates/app/ai-egui` and
-//! `crates/foundation/ai-core`, then names the widget-facing core types through `nodalia_ai_core`; a second
+//! the one an adopting app must repeat. It path-depends on this repository's `crates/ai-egui` and
+//! `crates/ai-core`, then names the widget-facing core types through `nodalia_ai_core`; a second
 //! `nodalia-ai-core` package (for example from `nodalia-libs`) would make that assertion fail to
 //! compile. Draw calls use only synthetic data and no host service.
 
