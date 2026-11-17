@@ -15,6 +15,7 @@ nodalia-java-class = { path = "crates/java-class" }
 nodalia-sourcemap = { path = "crates/sourcemap" }
 nodalia-pcap = { path = "crates/pcap" }
 nodalia-har = { path = "crates/har" }
+nodalia-xfdf = { path = "crates/xfdf" }
 nodalia-jsonc = { path = "crates/jsonc" }
 nodalia-palette = { path = "crates/palette" }
 nodalia-score = { path = "crates/score" }
