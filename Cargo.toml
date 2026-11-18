@@ -11,6 +11,7 @@ rust-version = "1.95"
 repository = "https://github.com/getnodalia/foundation"
 
 [workspace.dependencies]
+nodalia-evm = { path = "crates/evm" }
 nodalia-java-class = { path = "crates/java-class" }
 nodalia-sourcemap = { path = "crates/sourcemap" }
 nodalia-pcap = { path = "crates/pcap" }
