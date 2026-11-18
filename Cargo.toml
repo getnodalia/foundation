@@ -173,6 +173,7 @@ nodalia-settings = { path = "crates/settings" }
 nodalia-sound-format = { path = "crates/sound-format" }
 nodalia-time = { path = "crates/time" }
 nodalia-silhouette-studio = { path = "crates/silhouette-studio" }
+nodalia-suite-account = { path = "crates/suite-account" }
 nodalia-svg = { path = "crates/svg" }
 nodalia-stencil-format = { path = "crates/stencil-format" }
 nodalia-stencil-document = { path = "crates/stencil-document" }
