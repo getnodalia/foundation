@@ -1,15 +1,17 @@
 //! FCPXML: a hand-written document (from the public FCPXML element reference) with connected
 //! clips, a transition, a retimed clip, a gap and a compound clip; plus export → import round trips.
 
-use crate::support;
+use super::support;
 
-use nodalia_timeline::model::{
+use nodalia_timeline::interchange::{
     BinEntry, ClipId, ItemId, ItemKind, Keyframe, Label, Marker, MarkerId, MarkerKind, MediaRef, Param, ParamValue, Project, Sequence, TrackKind,
     TransitionAlign,
 };
-use nodalia_timeline::time::{FrameRate, TICKS_PER_SECOND, Tick};
 use nodalia_timeline::{ExportOptions, FcpxmlVersion, Format, Report, detect_text as detect};
+use nodalia_timeline::{FrameRate, TICKS_PER_SECOND, Tick};
+use nodalia_ui::testing::trial;
 use proptest::prelude::*;
+#[allow(clippy::wildcard_imports, reason = "tests use most of the module under test and its helpers")]
 use support::*;
 
 /// Frame `n` at 23.976 as an FCPXML time, offset by `base` frames.
@@ -100,7 +102,7 @@ fn doc() -> String {
     )
 }
 
-#[test]
+#[trial]
 fn self_referencing_compound_media_is_ignored_without_recursing() {
     let xml = r#"<fcpxml version="1.10">
       <resources>
@@ -118,7 +120,7 @@ fn self_referencing_compound_media_is_ignored_without_recursing() {
     assert!(report.mentions("recursive FCPXML media"), "{report:?}");
 }
 
-#[test]
+#[trial]
 fn golden_connected_clips() {
     let d = doc();
     assert_eq!(detect(d.as_bytes(), Some("fcpxml")), Some(Format::Fcpxml));
@@ -198,7 +200,7 @@ fn assert_connected_audio_markers_and_bins(p: &Project, s: &Sequence, r: FrameRa
     assert!(matches!(&m.media, MediaRef::File { path } if path == "/proj/boats.mov"));
 }
 
-#[test]
+#[trial]
 fn hostile_lane_numbers_do_not_create_sparse_tracks() {
     let d = doc().replace("lane=\"-1\"", "lane=\"-2147483648\"").replace("lane=\"1\"", "lane=\"2147483647\"");
     let (imp, rep) = import(d.as_bytes(), Format::Fcpxml, Some("/proj")).unwrap();
@@ -209,7 +211,7 @@ fn hostile_lane_numbers_do_not_create_sparse_tracks() {
 }
 
 /// Final Cut writes slideshow stills directly as video elements, including zero-duration assets.
-#[test]
+#[trial]
 fn standalone_video_stills_keep_timing_paths_and_transitions() {
     let xml = r#"<fcpxml version="1.11"><resources>
       <format id="f" frameDuration="1/30s" width="1920" height="1080"/>
@@ -248,7 +250,7 @@ fn standalone_video_stills_keep_timing_paths_and_transitions() {
 }
 
 /// A video element selects only picture from an AV asset, including on connected lanes.
-#[test]
+#[trial]
 fn standalone_video_uses_only_video_and_preserves_connected_placement() {
     let xml = doc().replace("<asset-clip ref=\"r2\"", "<video ref=\"r2\"");
     // The first r2 occurrence has children; the connected r2 occurrence does too.
@@ -271,7 +273,7 @@ fn standalone_video_uses_only_video_and_preserves_connected_placement() {
 }
 
 /// Unsupported generators, unresolved references and alternate sources keep an actionable warning.
-#[test]
+#[trial]
 fn standalone_video_invalid_sources_are_reported_without_panicking() {
     for attrs in ["", "ref=\"missing\"", "ref=\"effect\"", "ref=\"audio\"", "ref=\"picture\" srcID=\"2\""] {
         let xml = format!(
@@ -354,7 +356,7 @@ fn project() -> (Project, ItemId) {
     (p, s)
 }
 
-#[test]
+#[trial]
 fn roundtrip_all_versions() {
     for v in [FcpxmlVersion::V1_9, FcpxmlVersion::V1_10, FcpxmlVersion::V1_11] {
         let (p, s) = project();
@@ -424,7 +426,7 @@ fn gen_clip() -> impl Strategy<Value = G> {
 
 proptest! {
     #![proptest_config(ProptestConfig::with_cases(48))]
-    #[test]
+    #[trial]
     fn fcpxml_roundtrip(clips in prop::collection::vec(gen_clip(), 1..20), ri in 0usize..5) {
         let rate = [FrameRate::FPS_23_976, FrameRate::FPS_25, FrameRate::FPS_29_97, FrameRate::FPS_59_94, FrameRate::FPS_24][ri];
         let mut p = Project::new("P");
@@ -495,11 +497,151 @@ proptest! {
 }
 
 /// filmcraft#2195: a relative `src` is a URL like an absolute one: `boats%20b.mov` is the file `boats b.mov`.
-#[test]
+#[trial]
 fn relative_media_urls_are_percent_decoded() {
     let d = doc().replace(r#"src="boats.mov""#, r#"src="media/boats%20b.mov""#);
     let (imp, _) = import(d.as_bytes(), Format::Fcpxml, Some("/proj")).unwrap();
     let p = &imp.project;
     let boats = &p.sequence(only_seq(&imp)).unwrap().video_tracks[0].items[1];
     assert_eq!(media_key(p, boats.item), "/proj/media/boats b.mov");
+}
+
+// Parity regressions from Toma e6df318 (including #4799), adapted to the neutral model.
+#[trial]
+fn media_cut_off_by_the_depth_limit_is_complete_when_reached_higher_up() {
+    // m0 … m64 nest one inside the next. Project A reaches m63 at the depth limit, so m64 is left
+    // out of it; project B refers to m63 directly, where m64 fits, and must not get the cut-off copy.
+    let mut media = String::new();
+    for i in 0..64 {
+        media.push_str(&format!(
+            r#"<media id="m{i}" name="M{i}"><sequence format="r1"><spine><ref-clip ref="m{}" offset="0s" start="0s" duration="1s"/></spine></sequence></media>"#,
+            i + 1
+        ));
+    }
+    media.push_str(r#"<media id="m64" name="M64"><sequence format="r1"><spine/></sequence></media>"#);
+    let xml = format!(
+        r#"<fcpxml version="1.10"><resources><format id="r1" frameDuration="1/24s" width="1920" height="1080"/>{media}</resources>
+        <library><event>
+          <project name="A"><sequence format="r1"><spine><ref-clip ref="m0" offset="0s" start="0s" duration="1s"/></spine></sequence></project>
+          <project name="B"><sequence format="r1"><spine><ref-clip ref="m63" offset="0s" start="0s" duration="1s"/></spine></sequence></project>
+        </event></library></fcpxml>"#
+    );
+    let (imp, rep) = import(xml.as_bytes(), Format::Fcpxml, None).unwrap();
+    assert!(rep.mentions("nested too deeply"), "{rep:?}");
+    let m63 = imp.project.items.values().find(|i| i.name == "M63").and_then(|i| imp.project.sequence(i.id)).unwrap();
+    assert_eq!(m63.video_tracks[0].items.len(), 1, "M63 keeps its nested M64");
+}
+
+#[trial]
+fn media_cut_off_by_xml_layout_is_complete_when_revisited_at_the_same_media_depth() {
+    // Both references have media-chain depth zero, but the first is reached through connected
+    // clips. Its resource must not remain cached as complete after the XML-layout guard fires.
+    for depth in [125, 126] {
+        let nested = format!(
+            "{}<ref-clip lane=\"1\" ref=\"m0\" offset=\"0s\" duration=\"1s\"/>{}",
+            "<gap lane=\"1\" offset=\"0s\" duration=\"1s\">".repeat(depth),
+            "</gap>".repeat(depth)
+        );
+        let xml = format!(
+            r#"<fcpxml version="1.10"><resources>
+          <format id="r1" frameDuration="1/24s" width="1920" height="1080"/>
+          <media id="m0" name="M0"><sequence format="r1"><spine>
+            <ref-clip ref="m1" offset="0s" duration="1s"/>
+          </spine></sequence></media>
+          <media id="m1" name="M1"><sequence format="r1"><spine/></sequence></media>
+        </resources><library><event>
+          <project name="A"><sequence format="r1"><spine>{nested}</spine></sequence></project>
+          <project name="B"><sequence format="r1"><spine>
+            <ref-clip ref="m0" offset="0s" duration="1s"/>
+          </spine></sequence></project>
+        </event></library></fcpxml>"#
+        );
+        let (imp, rep) = import(xml.as_bytes(), Format::Fcpxml, None).unwrap();
+        assert!(rep.mentions("XML") && rep.mentions("nested"), "{rep:?}");
+        let m0 = imp.project.items.values().find(|i| i.name == "M0").and_then(|i| imp.project.sequence(i.id)).unwrap();
+        assert_eq!(m0.video_tracks[0].items.len(), 1, "M0 keeps its nested M1 after the shallower revisit");
+    }
+}
+
+#[trial]
+fn flat_resource_chain_is_bounded_even_when_xml_is_shallow() {
+    let mut media = String::new();
+    for i in 0..512 {
+        media.push_str(&format!(
+            r#"<media id="m{i}" name="M{i}"><sequence><spine><ref-clip ref="m{}" duration="1s"/></spine></sequence></media>"#,
+            i + 1
+        ));
+    }
+    let xml = format!(
+        r#"<fcpxml version="1.10"><resources>{media}</resources><project name="P"><sequence><spine><ref-clip ref="m0" duration="1s"/></spine></sequence></project></fcpxml>"#
+    );
+    let (imp, rep) = import(xml.as_bytes(), Format::Fcpxml, None).unwrap();
+    assert!(rep.mentions("nested too deeply"), "{rep:?}");
+    assert!(imp.project.items.len() <= 65, "the flat resource graph is not expanded beyond the semantic limit");
+}
+
+#[trial]
+fn shallower_retry_does_not_link_a_cached_ancestor_back_to_the_rebuilt_item() {
+    let mut media = String::new();
+    for i in 0..64 {
+        media.push_str(&format!(
+            r#"<media id="m{i}" name="M{i}"><sequence><spine><ref-clip ref="m{}" duration="1s"/></spine></sequence></media>"#,
+            (i + 1) % 64
+        ));
+    }
+    let xml = format!(
+        r#"<fcpxml version="1.10"><resources>{media}</resources>
+        <project name="A"><sequence><spine><ref-clip ref="m0" duration="1s"/></spine></sequence></project>
+        <project name="B"><sequence><spine><ref-clip ref="m62" duration="1s"/></spine></sequence></project></fcpxml>"#
+    );
+    let (imp, rep) = import(xml.as_bytes(), Format::Fcpxml, None).unwrap();
+    assert!(rep.mentions("cached media"), "{rep:?}");
+    // Check the final graph, not just the resource-name recursion stack during import.
+    fn visit(p: &Project, id: ItemId, active: &mut std::collections::HashSet<ItemId>, done: &mut std::collections::HashSet<ItemId>) {
+        if done.contains(&id) {
+            return;
+        }
+        assert!(active.insert(id), "cached media introduced a cycle at {id:?}");
+        if let Some(seq) = p.sequence(id) {
+            for item in seq.all_tracks().flat_map(|track| &track.items) {
+                visit(p, item.item, active, done);
+            }
+        }
+        active.remove(&id);
+        done.insert(id);
+    }
+    let mut active = std::collections::HashSet::new();
+    let mut done = std::collections::HashSet::new();
+    for id in imp.project.items.keys() {
+        visit(&imp.project, *id, &mut active, &mut done);
+    }
+}
+
+#[test]
+fn optional_report_limit_bounds_distinct_fcpxml_diagnostics() {
+    let unknown = (0..10).map(|i| format!("<video name=\"missing{i}\" duration=\"1s\"/> ")).collect::<String>();
+    let doc = format!(
+        "<fcpxml version=\"1.10\"><resources/><library><event><project name=\"P\"><sequence><spine>{unknown}</spine></sequence></project></event></library></fcpxml>"
+    );
+    let opts = iopts(None);
+    let mut limited = Report::default();
+    assert!(nodalia_timeline::fcpxml::import_with_report_limit(&doc, &opts, &mut limited, Some(2)).is_ok());
+    assert_eq!(limited.entries.len(), 3);
+    assert!(limited.mentions("further diagnostics omitted"));
+    let mut ordinary = Report::default();
+    assert!(nodalia_timeline::fcpxml::import(&doc, &opts, &mut ordinary).is_ok());
+    assert_eq!(ordinary.entries.len(), 10);
+}
+
+#[test]
+fn optional_report_limit_bounds_fcpxml_export_diagnostics_without_changing_output() {
+    let (p, s) = project();
+    let mut ordinary = Report::default();
+    let text = nodalia_timeline::fcpxml::export(&p, s, &xopts(), &mut ordinary).unwrap();
+    let mut limited = Report::default();
+    let bounded = nodalia_timeline::fcpxml::export_with_report_limit(&p, s, &xopts(), &mut limited, Some(0)).unwrap();
+    assert_eq!(bounded, text);
+    let total = |r: &Report| r.entries.iter().map(|e| e.count).sum::<u32>();
+    assert_eq!(total(&limited), total(&ordinary));
+    assert!(limited.entries.iter().all(|e| e.message == "further diagnostics omitted"), "{limited}");
 }

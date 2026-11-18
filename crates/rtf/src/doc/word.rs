@@ -1,8 +1,20 @@
-use super::state::{CellDef, Dest, FmtRevSt, HeaderFooter, HfPages, MAX_OLD_WORDS, RevSt, St};
+use super::state::{CellDef, Dest, FmtRevSt, HeaderFooter, HfPages, ListLevel, MAX_OLD_WORDS, RevSt, St};
 use super::styles::{StyleDef, is_char_format_word, is_format_word};
 use super::{Align, Fmt, Reader, VAlign, model};
 
 impl Reader {
+    /// The logical alignment for a side word (`Left` for `\ql`, `Right` for `\qr`). The model's
+    /// alignment is logical (start/end), and Word reads a side word that comes after `\rtlpar` as
+    /// start/end: the sides swap in a paragraph already marked right to left. Before `\rtlpar`
+    /// the side keeps its plain meaning, which is why the writer puts the alignment first.
+    fn side_align(&self, side: Align) -> Align {
+        match (self.st.rtldir, side) {
+            (Some(true), Align::Left) => Align::Right,
+            (Some(true), Align::Right) => Align::Left,
+            _ => side,
+        }
+    }
+
     pub(super) fn word(&mut self, w: &str, p: Option<i32>, starred: bool, first_in_group: bool) {
         // Every control word ends a multibyte run: the code page it is read in may change here
         // (`\f`, `\fcharset`, `\cpg`, `\ansicpg`, `\pard`), and `\par` must see the text before it.
@@ -166,11 +178,15 @@ impl Reader {
             "cf" => self.st.fmt.color = self.colors.get(pv.max(0) as usize).copied().flatten(),
             "highlight" | "chcbpat" | "cb" => self.st.fmt.background = self.colors.get(pv.max(0) as usize).copied().flatten(),
             "v" => self.st.hidden = on,
-            "ql" => self.st.align = Some(Align::Left),
+            "ql" => self.st.align = Some(self.side_align(Align::Left)),
             "qc" => self.st.align = Some(Align::Center),
-            "qr" => self.st.align = Some(Align::Right),
+            "qr" => self.st.align = Some(self.side_align(Align::Right)),
             "qj" => self.st.align = Some(Align::Justify),
             "qd" => self.st.align = Some(Align::Distribute),
+            // `\rtldir`/`\ltrdir` are not paragraph words (they set a table's or section's
+            // direction in RTF); some writers used them for paragraphs, so they are read too.
+            "rtlpar" | "rtldir" => self.st.rtldir = Some(true),
+            "ltrpar" | "ltrdir" => self.st.rtldir = Some(false),
             "s" => self.st.style = pv,
             "outlinelevel" => self.st.outline = Some(pv.clamp(0, 9) as u8),
             "pagebb" => self.st.pagebb = on,
@@ -290,6 +306,7 @@ impl Reader {
             "keywords" if self.in_info() => Some(Dest::Info(4)),
             "doccomm" if self.in_info() => Some(Dest::Info(5)),
             "listtable" => Some(Dest::ListTable),
+            "leveltext" if self.st.dest == Dest::ListTable => Some(Dest::LevelText),
             "revtbl" => Some(Dest::RevTbl),
             "oldcprops" => Some(Dest::OldProps(false)),
             "oldpprops" => Some(Dest::OldProps(true)),
@@ -417,6 +434,8 @@ impl Reader {
                     "i" => def.italic = Some(on),
                     "fs" => def.size = (value > 0).then(|| (value as f32 / 2.0).clamp(1.0, 1638.0)),
                     "f" => def.font = Some(value),
+                    "rtlpar" | "rtldir" => def.rtl = Some(true),
+                    "ltrpar" | "ltrdir" => def.rtl = Some(false),
                     _ => {}
                 }
                 true
@@ -440,7 +459,9 @@ impl Reader {
                 true
             }
             Dest::RevTbl if !matches!(word, "u" | "uc") => true,
-            Dest::RevTbl => false,
+            // A level text's characters: `\u` goes on to be read as one, other words are ignored.
+            Dest::LevelText if !matches!(word, "u" | "uc") => true,
+            Dest::RevTbl | Dest::LevelText => false,
             Dest::Pict => {
                 self.picture_word(word, value);
                 true
@@ -510,10 +531,17 @@ impl Reader {
                 self.list_cur.clear();
                 self.list_cur_id = 0;
             }
-            "listlevel" if self.list_cur.len() < 9 => self.list_cur.push(true),
+            "listlevel" if self.list_cur.len() < 9 => self.list_cur.push(ListLevel::default()),
             "levelnfc" | "levelnfcn" => {
                 if let Some(level) = self.list_cur.last_mut() {
-                    *level = !matches!(value, 23 | 255);
+                    level.ordered = !matches!(value, 23 | 255);
+                    level.format = ListLevel::format_of(value);
+                }
+            }
+            "levelstartat" => {
+                if let Some(level) = self.list_cur.last_mut() {
+                    // Word keeps a level's start number to 0..=32767.
+                    level.start = value.clamp(0, 32_767) as u32;
                 }
             }
             "listid" => {
