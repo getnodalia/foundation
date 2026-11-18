@@ -421,6 +421,6 @@ Original src/avx2/fdct.rs opening notice
 
 Nodalia
 
-This tree is nodalia-libs, made from storytold/craft-libs at b6020ec2fcc5645dcda1d3fa882aaef4797cf3c1 by renaming it
+This tree is nodalia-libs, made from storytold/craft-libs at 9a5067d1b17cfabec717441392de242716456975 by renaming it
 (scripts/nodalia_libs.py in https://github.com/getnodalia/foundation). Its code and assets keep the licences, copyright
 notices and credits above and in ATTRIBUTION.md, unchanged.
