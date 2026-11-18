@@ -26,9 +26,11 @@
 	3. Start enforcement	3. Schutz anwenden
 	<< Less	<< Weniger
 	<< Remove	<< Entfernen
+@msg	a diagram holds at most {MAX_ITEMS} items	ein Schema enthält höchstens {MAX_ITEMS} Elemente
 	a drawing canvas can't be ungrouped	die Gruppierung einer Zeichenfläche kann nicht aufgehoben werden
 	a drawing canvas can't go inside a text box	eine Zeichenfläche kann nicht in ein Textfeld eingefügt werden
 	A file dialog is already open.	Ein Dateidialog ist bereits geöffnet.
+	A free word processor, written in Rust.	Eine freie Textverarbeitung, geschrieben in Rust.
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Ein kostenloses, quelloffenes Textverarbeitungsprogramm, von Grund auf in Rust geschrieben.\nTeil der Crafting Apps des ArtCraft-Teams.
 	a group holding Word ink can't be ungrouped yet	eine Gruppe mit Word-Freihandtinte lässt sich noch nicht aufheben
 	A mail merge field	Ein Seriendruckfeld
@@ -42,6 +44,7 @@
 	About Letra	Über Letra
 	Above Chart	Über dem Diagramm
 	Above the item	Über dem Element
+	Above/below	Oben/Unten
 	Accent	Akzent
 	Accent Gradient	Akzentverlauf
 	Accent with Reflection	Akzent mit Spiegelung
@@ -53,6 +56,8 @@
 	Accessibility Pane	Bereich „Barrierefreiheit“
 	Account	Konto
 	Add >>	Hinzufügen >>
+	Add a language	Sprache hinzufügen
+	Add a language…	Sprache hinzufügen…
 	Add a Table	Tabelle hinzufügen
 	Add at least one field.	Fügen Sie mindestens ein Feld hinzu.
 	Add Chart Element	Diagrammelement hinzufügen
@@ -92,11 +97,13 @@
 	Address\nBlock	Adressblock
 	Advanced Find	Erweiterte Suche
 	Advanced Find…	Erweiterte Suche…
+	Afrikaans	Afrikaans
 	After:	Nach:
 	Agents	Agenten
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Mit Letra verbundene Agenten können Ihnen über den Assistenten Nachrichten zeigen. Stummgeschaltet erfahren sie, dass Sie das nicht möchten.
 	Ah, Latin. The language of deadlines.	Ah, Latein. Die Amtssprache aller Abgabetermine.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, die Überarbeitungsphase. Meine liebste. Sehr entschlossen.
+	Albanian	Albanisch
 	Align Bottom Center	Unten mittig ausrichten
 	Align Bottom Left	Unten links ausrichten
 	Align Bottom Right	Unten rechts ausrichten
@@ -129,7 +136,9 @@
 	Alt:	Alt:
 	Alt\nText	Alternativ-\ntext
 	an agent	ein Agent
+	An installed Language pack is used after this folder.	Ein installiertes Sprachpaket wird nach diesem Ordner verwendet.
 	And	Und
+	Angola	Angola
 	Animate the caret (it glides and fades)	Einfügemarke animieren (sie gleitet und blendet aus)
 	Animation effects:	Animationseffekte:
 	Annoying	Nervig
@@ -150,6 +159,9 @@
 	Arabic	Arabisch
 	Arch Down	Bogen nach unten
 	Arch Up	Bogen nach oben
+	Argentina	Argentinien
+	Armenian	Armenisch
+	Arrange All	Alle anordnen
 	Arrange\nAll	Alle\nanordnen
 	Article I.	Artikel I.
 	Artistic Effects	Künstlerische Effekte
@@ -165,6 +177,8 @@
 	Atmosphere	Atmosphäre
 	Attach Template	Vorlage anfügen
 	Attach…	Anfügen…
+	Australia	Australien
+	Austria	Österreich
 	Author	Autor
 	Auto ({percent}%)	Automatisch ({percent}%)
 	AutoCorrect	AutoKorrektur
@@ -194,6 +208,7 @@
 	AutoSave saves every change to the file (needs a saved document)	Automatisches Speichern sichert jede Änderung in der Datei (erfordert ein gespeichertes Dokument)
 	AutoSave writes your changes to the file a moment after you stop typing.	Automatisches Speichern schreibt Ihre Änderungen kurz nach dem Ende der Eingabe in die Datei.
 	AutoText	Textbausteine
+	Back	Zurück
 	Balloons	Sprechblasen
 	Banded Columns	Gestreifte Spalten
 	Banded Rows	Gestreifte Zeilen
@@ -209,6 +224,9 @@
 	Before:	Vor:
 	Beginning of Word	Wortanfang
 	Behind Text	Hinter den Text
+	Belarus	Belarus
+	Belarusian	Belarussisch
+	Belgium	Belgien
 	Below text	Unterhalb des Textes
 	Below the item	Unter dem Element
 	Between	Dazwischen
@@ -223,6 +241,7 @@
 	Blue:	Blau:
 	Body Text	Textkörper
 	Bold choice. Ctrl+Z is right there if you need it.	Mutige Wahl. Ctrl+Z ist gleich da, falls Sie es brauchen.
+	Bolivia	Bolivien
 	Book	Buch
 	Book title	Buchtitel
 	Bookmark	Textmarke
@@ -232,6 +251,8 @@
 	Border\nPainter	Rahmenlinien-\nMaler
 	Borders and Shading	Rahmen und Schattierung
 	Borders and Shading…	Rahmen und Schattierung…
+	Bosnia and Herzegovina	Bosnien und Herzegowina
+	Bosnian	Bosnisch
 	Both Sides	Beide Seiten
 	Bottom Border	Untere Rahmenlinie
 	Bottom Left Cell	Zelle unten links
@@ -240,20 +261,26 @@
 	Bottom Right Cell	Zelle unten rechts
 	Box	Rahmen
 	Bracket	Klammer
+	Brazil	Brasilien
 	Breaks	Umbrüche
+	Bright Green	Hellgrün
 	Bring Forward	Nach vorne bringen
 	Browse in Letra…	In Letra durchsuchen…
 	Building Block Gallery Content Control	Bausteinkatalog-Inhaltssteuerelement
+	Built in	Integriert
 	Built-In	Integriert
 	Built-in style	Integrierte Formatvorlage
 	Built-in styles can't be deleted.	Integrierte Formatvorlagen können nicht gelöscht werden.
+	Bulgarian	Bulgarisch
 	Bullet Library	Aufzählungszeichen-Bibliothek
 	Bullets	Aufzählungszeichen
 	By author	Nach Autor
+	Cabo Verde	Kap Verde
 	Calendar	Kalender
 	Can't be deleted	Kann nicht gelöscht werden
 	Can't find a command? Press {key} and type what you want to do.	Befehl nicht gefunden? Drücken Sie {key} und tippen Sie ein, was Sie tun möchten.
 	can't split at the first row	die Tabelle kann nicht an der ersten Zeile geteilt werden
+	Canada	Kanada
 	Canvas Member	Element der Zeichenfläche
 	Capitalize Each Word	Jedes Wort großschreiben
 	Capitalize first letter of sentences	Jeden Satz mit einem Großbuchstaben beginnen
@@ -266,6 +293,8 @@
 	Careful, any further back and we'll undo the invention of paper.	Vorsicht, noch weiter zurück und wir machen die Erfindung des Papiers rückgängig.
 	Caret Character	Zirkumflex-Zeichen
 	Case changes	Groß-/Kleinschreibung
+	Catalan	Katalanisch
+	Catalan (Valencian)	Katalanisch (Valencianisch)
 	Categories	Kategorien
 	Categories:	Kategorien:
 	Category {n}	Kategorie {n}
@@ -314,6 +343,7 @@
 	Check Box Content Control	Kontrollkästchen-Inhaltssteuerelement
 	Check Compatibility	Kompatibilität prüfen
 	Check for Errors	Auf Fehler prüfen
+	Check for updates…	Nach Updates suchen…
 	Check Spelling as You Type	Rechtschreibung während der Eingabe prüfen
 	Check spelling as you type	Rechtschreibung während der Eingabe prüfen
 	Check\nAccessibility	Barrierefreiheit\nprüfen
@@ -321,6 +351,8 @@
 	Checked symbol	Symbol für aktiviert
 	Chevron Down	Winkel nach unten
 	Chevron Up	Winkel nach oben
+	Chile	Chile
+	China	China
 	Chinese (Simplified)	Chinesisch (vereinfacht)
 	Chinese (Traditional)	Chinesisch (traditionell)
 	Choose a command	Befehl auswählen
@@ -357,6 +389,7 @@
 	Collapse Selection	Auswahl reduzieren
 	Collate copies	Exemplare sortieren
 	Collect entries from:	Einträge sammeln aus:
+	Colombia	Kolumbien
 	Color model:	Farbmodell:
 	Color only	Nur Farbe
 	Color: {color}	Farbe: {color}
@@ -412,6 +445,7 @@
 	Correct accidental usage of cAPS LOCK key	Unbeabsichtigtes Verwenden der fESTSTELLTASTE korrigieren
 	Correct TWo INitial CApitals	ZWei GRoßbuchstaben am WOrtanfang korrigieren
 	Corrections	Korrekturen
+	Costa Rica	Costa Rica
 	Couldn't download {name}: {error}	{name} konnte nicht heruntergeladen werden: {error}
 	Couldn't make Letra the default: {error}	Letra konnte nicht als Standard festgelegt werden: {error}
 	Couldn't open {path}: {error}	{path} konnte nicht geöffnet werden: {error}
@@ -430,10 +464,7 @@
 	Crop	Zuschneiden
 	Cross-reference	Querverweis
 	Cross-reference:	Querverweis:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} beginnt eine neue Seite. Viel ordentlicher, als so lange die Eingabetaste zu drücken, bis es passiert.
-	{key} finds and replaces text, formatting and special characters.	{key} sucht und ersetzt Text, Formatierungen und Sonderzeichen.
-	{key} turns the selected text into a link.	{key} macht aus dem markierten Text einen Link.
-	{key} counts your words, characters and paragraphs.	{key} zählt Ihre Wörter, Zeichen und Absätze.
+	Cuba	Kuba
 	Current Position	Aktuelle Position
 	Current record	Aktueller Datensatz
 	Current style: {style}	Aktuelle Formatvorlage: {style}
@@ -454,12 +485,16 @@
 	Customize Ribbon	Menüband anpassen
 	Customize the Ribbon…	Menüband anpassen…
 	Cycle	Zyklus
+	Cyprus	Zypern
 	Czech	Tschechisch
 	Danish	Dänisch
+	Dark Blue	Dunkelblau
 	Dark Mode	Dunkelmodus
 	Dark page (white text on black)	Dunkle Seite (weißer Text auf Schwarz)
+	Dark Red	Dunkelrot
 	Dark Variations	Dunkle Varianten
 	Dark with Shadow	Dunkel mit Schatten
+	Dark Yellow	Dunkelgelb
 	Darkroom	Darkroom
 	Data Labels	Datenbeschriftungen
 	Date & Time	Datum und Uhrzeit
@@ -468,6 +503,8 @@
 	Day	Tag
 	Decimal	Dezimal
 	Decorative objects only add visual interest: screen readers skip them.	Dekorative Objekte dienen nur der Optik: Bildschirmleser überspringen sie.
+	Decorative Text	Dekorativer Text
+	Decorative Text Styles	Formatvorlagen für dekorativen Text
 	Decrease Font Size	Schriftgrad verkleinern
 	Decrease Indent	Einzug verkleinern
 	Deep	Tief
@@ -506,9 +543,13 @@
 	Detect language automatically	Sprache automatisch erkennen
 	Developer	Entwicklertools
 	development build	Entwicklungsbuild
+	Diagram	Schema
+	Diagram Design	Schemaentwurf
+	Diagram Styles	Schemaformatvorlagen
 	Dictate	Diktieren
 	Dictionaries	Wörterbücher
 	Dictionaries folder:	Wörterbuchordner:
+	Dictionary files	Wörterbuchdateien
 	Different First Page	Andere erste Seite
 	Different Odd & Even Pages	Andere gerade und ungerade Seiten
 	Direct formatting	Direkte Formatierung
@@ -527,6 +568,7 @@
 	Do not check spelling or grammar	Rechtschreibung und Grammatik nicht prüfen
 	Do Not Show in TOC	Nicht im Inhaltsverzeichnis anzeigen
 	Do you want to save changes to {name}?	Möchten Sie die Änderungen an {name} speichern?
+	Document background	Dokumenthintergrund
 	Document End	Dokumentende
 	Document Formatting	Dokumentformatierung
 	Document Grid	Dokumentraster
@@ -541,6 +583,7 @@
 	Documents you open will show up here.	Geöffnete Dokumente werden hier angezeigt.
 	Does not contain	Enthält nicht
 	DOI	DOI
+	Dominican Republic	Dominikanische Republik
 	Don't add space between paragraphs of the same style	Keinen Abstand zwischen Absätzen derselben Formatvorlage hinzufügen
 	Don't capitalize after:	Kein Großbuchstabe nach:
 	Don't hyphenate	Nicht trennen
@@ -557,6 +600,7 @@
 	Double strikethrough	Doppelt durchgestrichen
 	Double Underline	Doppelt unterstrichen
 	Doughnut	Ring
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Das Herunterladen ist ausgeschaltet. Ein Klick auf „Sprache hinzufügen…“ oder „Installieren“ schaltet es ein: Letra lädt dann Sprachpakete und Schriftarten von GitHub herunter.
 	Draft	Entwurfsansicht
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Ziehen Sie ein Rechteck, um eine Tabelle zu zeichnen, oder eine Linie über Zellen, um sie zu teilen. Esc beendet.
 	Draw Ink	Freihand zeichnen
@@ -572,7 +616,10 @@
 	Drop-Down List Content Control	Dropdownlisten-Inhaltssteuerelement
 	Dropped	Im Text
 	Drops all formatting and pastes plain text.	Verwirft jegliche Formatierung und fügt reinen Text ein.
+	Dutch, Nederlands or nl	Niederländisch, Nederlands oder nl
 	E-mail Messages	E-Mail-Nachrichten
+	East	Ost
+	Ecuador	Ecuador
 	Edit Comment	Kommentar bearbeiten
 	Edit Data	Daten bearbeiten
 	Edit Document	Dokument bearbeiten
@@ -596,8 +643,11 @@
 	Editing — edit the document directly	Bearbeitung — das Dokument direkt bearbeiten
 	Edition	Auflage
 	Editor	Editor
+	Egypt	Ägypten
+	El Salvador	El Salvador
 	Elbow Arrow Connector	Gewinkelte Verbindung mit Pfeil
 	Elbow Connector	Gewinkelte Verbindung
+	Emphasis	Betonung
 	Enclose Characters	Zeichen umschließen
 	Enclosure	Umschließung
 	Encrypt with Password	Mit Kennwort verschlüsseln
@@ -615,6 +665,7 @@
 	English (South Africa)	Englisch (Südafrika)
 	English (United Kingdom)	Englisch (Vereinigtes Königreich)
 	English (United States)	Englisch (USA)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Englisch, die Sprachen dieses Dokuments und jedes installierte Sprachpaket. Sprachpakete bringen Rechtschreibwörterbücher und Silbentrennung mit.
 	Engrave	Gravur
 	Enlarge symbol	Symbol vergrößern
 	Enter a number.	Bitte eine Zahl eingeben.
@@ -633,8 +684,10 @@
 	Equation Info	Formelinfo
 	Equation Number	Formelnummer
 	Equation Options	Formeloptionen
+	Equatorial Guinea	Äquatorialguinea
 	Erase Ink	Freihand radieren
 	Errors ({n})	Fehler ({n})
+	Esperanto	Esperanto
 	Estonian	Estnisch
 	Even Banded Columns	Gerade gestreifte Spalten
 	Even Banded Rows	Gerade gestreifte Zeilen
@@ -655,8 +708,6 @@
 	Exported {path}	Exportiert: {path}
 	Extend Selection	Auswahl erweitern
 	Extend Selection by Units	Auswahl einheitenweise erweitern
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} wiederholt Ihre letzte Aktion. Zehn Überschriften formatieren? Plötzlich nur noch ein Klick und neun Tastendrücke.
-	{key} checks the spelling and grammar of the whole document.	{key} prüft Rechtschreibung und Grammatik im ganzen Dokument.
 	Faster: {command} is {key} on the keyboard.	Schneller: {command} geht auch mit {key} auf der Tastatur.
 	Field code:	Feldfunktion:
 	Field Codes	Feldfunktionen
@@ -687,6 +738,7 @@
 	Finish & Merge	Fertig stellen und Seriendruck
 	Finish &\nMerge	Fertig stellen und\nSeriendruck
 	Finished	Fertig
+	Finland	Finnland
 	Finnish	Finnisch
 	First Column	Erste Spalte
 	First line	Erste Zeile
@@ -730,6 +782,7 @@
 	Forward	Vorspulen
 	Fraction	Bruch
 	Fractions (1/2) as fraction characters (½)	Brüche (1/2) als Bruchzeichen (½)
+	France	Frankreich
 	French (France)	Französisch (Frankreich)
 	From Bottom Left Corner	Aus Ecke unten links
 	From Bottom Right Corner	Aus Ecke unten rechts
@@ -745,9 +798,13 @@
 	Full\nScreen	Voll-\nbild
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Fun Fact: Eine leere Seite ist nur ein Entwurf, dem es noch keiner gesagt hat.
 	Function	Funktion
+	Galician	Galicisch
 	Gallery	Gallery
+	Georgian	Georgisch
 	German (Germany)	Deutsch (Deutschland)
+	Germany	Deutschland
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Holt die Liste der Sprachpakete, dann das Paket dieser Sprache, falls es eines gibt.
 	Glow	Leuchten
 	Glow Colors	Leuchtfarben
 	Go Back	Zurückspringen
@@ -765,6 +822,9 @@
 	Gradient	Farbverlauf
 	Gradient fill	Farbverlauf
 	Gradient stops	Farbverlaufsstopps
+	Grammar built in	Grammatik integriert
+	Gray-25%	Grau-25%
+	Gray-50%	Grau-50%
 	Greater than	Größer als
 	Greater than or equal	Größer oder gleich
 	Greek	Griechisch
@@ -773,6 +833,7 @@
 	Greeting\nLine	Anrede-\nzeile
 	Gridlines	Rasterlinien
 	Grow Font 1 Point	Schrift um 1 Punkt vergrößern
+	Guatemala	Guatemala
 	H:	H:
 	Hanging Indent	Hängender Einzug
 	Header	Kopfzeile
@@ -802,12 +863,15 @@
 	Highlight\nMerge Fields	Seriendruckfelder\nhervorheben
 	Highlighter	Textmarker
 	Home folder	Persönlicher Ordner
+	Honduras	Honduras
+	Hong Kong SAR	Sonderverwaltungsregion Hongkong
 	Horizontal Line	Horizontale Linie
 	How many pages the whole document has	Wie viele Seiten das gesamte Dokument hat
 	How many pages this section has	Wie viele Seiten dieser Abschnitt hat
 	How many words the document holds	Wie viele Wörter das Dokument enthält
 	HTML Format	HTML-Format
 	Hue:	Farbton:
+	Hungarian	Ungarisch
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Hunspell-Dateien (.aff und .dic) in diesem Ordner (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) haben Vorrang vor denen des Systems.
 	Hyphenate at:	Trennen bei:
 	Hyphenate words in CAPS	Wörter in GROSSBUCHSTABEN trennen
@@ -818,6 +882,7 @@
 	I'd write something myself, but I'm all nib and no ink.	Ich würde ja selbst etwas schreiben, aber ich bin zwar spitze, habe nur leider keine Tinte.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	Isländisch
 	Icon Color	Symbolfarbe
 	Icons	Symbole
 	If…Then…Else	Wenn…Dann…Sonst
@@ -849,6 +914,7 @@
 	Indents	Einzüge
 	Indents and Spacing	Einzüge und Abstände
 	Index and Tables	Index und Verzeichnisse
+	India	Indien
 	Indonesian	Indonesisch
 	Inflate	Aufblähen
 	Initial column width:	Anfangsspaltenbreite:
@@ -871,6 +937,7 @@
 	Insert Columns to the Left	Spalten links einfügen
 	Insert Columns to the Right	Spalten rechts einfügen
 	Insert Date Field	Datumsfeld einfügen
+	Insert Diagram	Schema einfügen
 	Insert Endnote	Endnote einfügen
 	Insert Footnote	Fußnote einfügen
 	Insert Hyperlink	Hyperlink einfügen
@@ -881,6 +948,7 @@
 	Insert New Equation	Neue Formel einfügen
 	Insert one text or another, depending on a field's value.	Fügt je nach Wert eines Felds den einen oder anderen Text ein.
 	Insert Page Field	Seitenfeld einfügen
+	Insert reference to:	Verweis einfügen auf:
 	Insert Right	Rechts einfügen
 	Insert Row or Column by Clicking	Zeile oder Spalte per Klick einfügen
 	Insert Rows Above	Zeilen oberhalb einfügen
@@ -907,8 +975,10 @@
 	Inside:	Innen:
 	Inspect Document	Dokument prüfen
 	Inspect Styles at Selection	Formatvorlagen an der Auswahl prüfen
+	Install spelling ({size})	Rechtschreibung installieren ({size})
 	Institution	Institution
 	Integral	Integral
+	Intense Emphasis	Intensive Betonung
 	Interface	Oberfläche
 	Interface language:	Benutzeroberflächensprache:
 	Interface size:	Oberflächengröße:
@@ -917,15 +987,23 @@
 	Internet addresses as links	Internetadressen als Links
 	Intersection	Schnittmenge
 	Ionosphere	Ionosphäre
+	Iraq	Irak
+	Ireland	Irland
+	Irish	Irisch
 	Is blank	Ist leer
 	Is not blank	Ist nicht leer
 	Issue	Ausgabe
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Sieht ganz so aus, als schrieben Sie einen Brief. Brauchen Sie einen Umschlag dafür oder eine Briefvorlage als Start?
+	Italy	Italien
+	Its dictionary couldn't be read: {reason}	Das Wörterbuch konnte nicht gelesen werden: {reason}
+	Jamaica	Jamaika
 	Join the ArtCraft community on Discord	Treten Sie der ArtCraft-Community auf Discord bei
 	Join us on Discord: discord.gg/artcraft	Besuchen Sie uns auf Discord: discord.gg/artcraft
+	Jordan	Jordanien
 	Journal	Fachzeitschrift
 	Justification	Ausrichtung
 	Justified	Blocksatz
+	Kazakhstan	Kasachstan
 	Keep Lines Together	Zeilen nicht trennen
 	Keep lines together	Zeilen nicht trennen
 	Keep me around	Bleib ruhig da
@@ -935,8 +1013,10 @@
 	Keep with next	Mit nächstem Absatz zusammenhalten
 	Keeps the fonts and formatting of the copied text.	Behält die Schriftarten und Formatierung des kopierten Textes bei.
 	Kerning for fonts:	Unterschneidung für Schriftarten:
+	Keyboard shortcuts	Tastenkürzel
 	Keyboard shortcuts:	Tastenkombinationen:
 	Keys for this command:	Tasten für diesen Befehl:
+	Kuwait	Kuwait
 	Label changes with:	Änderungen kennzeichnen mit:
 	Label:	Bezeichnung:
 	Labels	Etiketten
@@ -949,6 +1029,7 @@
 	Last Record	Letzter Datensatz
 	Last, First; Last, First	Nachname, Vorname; Nachname, Vorname
 	Latin text font:	Schriftart für lateinischen Text:
+	Latvian	Lettisch
 	Layout Summary	Layoutübersicht
 	Layouts	Layouts
 	Leader	Füllzeichen
@@ -958,6 +1039,7 @@
 	Leave the equation (Esc)	Die Formel verlassen (Esc)
 	leave the equation first	zuerst die Formel verlassen
 	Leave the label out of the caption	Bezeichnung nicht in die Beschriftung aufnehmen
+	Lebanon	Libanon
 	Left Border	Linke Rahmenlinie
 	Left border	Linke Rahmenlinie
 	Left indent	Linker Einzug
@@ -969,12 +1051,16 @@
 	Legend	Legende
 	Less than	Kleiner als
 	Less than or equal	Kleiner oder gleich
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra ist jetzt die Standard-App für Word-Dokumente.
 	Letter	Brief
 	Letter headings	Buchstabenüberschriften
 	Letter template	Briefvorlage
 	Letters	Briefe
 	Level {n}	Ebene {n}
 	Levels:	Ebenen:
+	Licences	Lizenzen
+	Liechtenstein	Liechtenstein
 	Light Variations	Helle Varianten
 	Light with Outline	Hell mit Kontur
 	Limit and\nLog	Grenzwert und\nLogarithmus
@@ -1020,6 +1106,7 @@
 	List entries	Listeneinträge
 	Lit from Bottom	Von unten beleuchtet
 	Lit from Top	Von oben beleuchtet
+	Lithuanian	Litauisch
 	Load System Installed Fonts…	Installierte Systemschriftarten laden…
 	Loaded {count} system fonts.	{count} Systemschriftarten geladen.
 	Local font access is not supported by your browser.	Lokaler Schriftartenzugriff wird von Ihrem Browser nicht unterstützt.
@@ -1030,14 +1117,19 @@
 	Lock Fields	Felder sperren
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: weil die echten Wörter noch im Café sitzen.
 	Lum:	Hell.:
+	Luxembourg	Luxemburg
+	Macao SAR	Sonderverwaltungsregion Macau
+	Macedonian	Mazedonisch
 	Macros	Makros
 	Made from the author and year when empty	Wird bei leerem Feld aus Autor und Jahr gebildet
 	Magazine or newspaper article	Zeitschriften- oder Zeitungsartikel
 	Mail Merge	Seriendruck
 	Mailings	Sendungen
 	Main entry:	Haupteintrag:
+	Main menu	Hauptmenü
 	Make Letra the default for Word documents…	Letra als Standard für Word-Dokumente festlegen…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Vergrößert oder verkleinert Menüband, Menüs und Dialoge. „Automatisch“ folgt der Anzeigeskalierung Ihres Systems; 100% ist ein Bildschirmpixel pro Punkt. Die Dokumentansicht ist davon getrennt.
+	Malaysia	Malaysia
 	Manage Sources	Quellen verwalten
 	Manage Styles	Formatvorlagen verwalten
 	Manage Styles…	Formatvorlagen verwalten…
@@ -1074,10 +1166,12 @@
 	Merge Record #	Seriendruck-Datensatz-Nr.
 	Merged PRs	Zusammengeführte PRs
 	Mesosphere	Mesosphäre
+	Mexico	Mexiko
 	Mirror indents	Gespiegelte Einzüge
 	Mirror margins	Gegenüberliegende Seiten
 	Mirrored	Gespiegelt
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Enthält Open-Source-Arbeit anderer Autoren; siehe NOTICE.
 	mm	mm
 	Moderate	Mittel
 	Modify Style	Formatvorlage ändern
@@ -1085,6 +1179,8 @@
 	Modify Table Style…	Tabellenformat ändern…
 	Modify…	Ändern…
 	Mon	Mo
+	Monaco	Monaco
+	Montenegro	Montenegro
 	Month	Monat
 	More >>	Mehr >>
 	More Colors…	Weitere Farben…
@@ -1096,6 +1192,7 @@
 	More tabs	Weitere Registerkarten
 	More templates →	Weitere Vorlagen →
 	More Underlines…	Weitere Unterstreichungen…
+	Morocco	Marokko
 	Move Down	Nach unten
 	Move in Equation	In der Formel bewegen
 	Move or Resize	Verschieben oder Größe ändern
@@ -1113,6 +1210,7 @@
 	Moved to	Verschoben nach
 	Moved to:	Verschoben nach:
 	Moves	Verschiebungen
+	Mozambique	Mosambik
 	Multilevel List	Mehrstufige Liste
 	Multilevel List Library	Bibliothek mehrstufiger Listen
 	Multiple Pages	Mehrere Seiten
@@ -1123,16 +1221,18 @@
 	Narrow  {size} all	Schmal  {size} rundum
 	Nature	Natur
 	Navigation Pane	Navigationsbereich
+	Netherlands	Niederlande
+	New blank documents are written in this language	Neue leere Dokumente werden in dieser Sprache geschrieben
 	New Comment	Neuer Kommentar
 	New comments and tracked changes are recorded under this name and these initials.	Neue Kommentare und nachverfolgte Änderungen werden unter diesem Namen und diesen Initialen erfasst.
 	New Documents Based on This Template	Neue Dokumente, die auf dieser Vorlage basieren
 	New documents based on this template	Neue Dokumente, die auf dieser Vorlage basieren
+	New documents will use Letra's built-in formatting.	Neue Dokumente verwenden die integrierte Formatierung von Letra.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Neue Dokumente verwenden die integrierte Formatierung von Letra. Ihre gespeicherten Standardeinstellungen lassen sich nicht wiederherstellen. Zurücksetzen?
 	New documents will use this font.	Neue Dokumente verwenden diese Schriftart.
 	New documents will use this page setup.	Neue Dokumente verwenden diese Seiteneinrichtung.
 	New documents will use this paragraph formatting.	Neue Dokumente verwenden diese Absatzformatierung.
 	New documents will use this style.	Neue Dokumente verwenden diese Formatvorlage.
-	New documents will use Letra's built-in formatting.	Neue Dokumente verwenden die integrierte Formatierung von Letra.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Neue Dokumente verwenden die integrierte Formatierung von Letra. Ihre gespeicherten Standardeinstellungen lassen sich nicht wiederherstellen. Zurücksetzen?
 	New Drawing Canvas	Neue Zeichenfläche
 	New Entry	Neuer Eintrag
 	New Label	Neue Bezeichnung
@@ -1144,6 +1244,7 @@
 	New Table Style	Neues Tabellenformat
 	New Table Style…	Neues Tabellenformat…
 	New word	Neues Wort
+	New Zealand	Neuseeland
 	New\nComment	Neuer\nKommentar
 	New\nWindow	Neues\nFenster
 	Next Comment	Nächster Kommentar
@@ -1155,6 +1256,7 @@
 	Next sentence	Nächster Satz
 	Nib floats over the window with tips and the occasional remark.	Nib schwebt mit Tipps und gelegentlichen Bemerkungen über dem Fenster.
 	Nib, your assistant. Drag to move; right-click for options.	Nib, Ihr Assistent. Zum Verschieben ziehen; Rechtsklick für Optionen.
+	Nicaragua	Nicaragua
 	No accessibility issues found.	Keine Probleme mit der Barrierefreiheit gefunden.
 	No Border	Keine Rahmenlinie
 	No changes (read only)	Keine Änderungen (schreibgeschützt)
@@ -1170,9 +1272,12 @@
 	No grid	Kein Raster
 	No header row	Keine Überschriftszeile
 	No icons match your search.	Keine Symbole entsprechen Ihrer Suche.
+	No language matches your search.	Keine Sprache entspricht Ihrer Suche.
+	No languages to show yet.	Noch keine Sprachen anzuzeigen.
 	No limit	Keine Begrenzung
 	No Markup	Keine Änderungen
 	No model credits were built into this copy.	In dieser Version wurden keine Modellnachweise eingebaut.
+	No other Letra windows are open.	Es sind keine weiteren Letra-Fenster geöffnet.
 	No Outline	Keine Kontur
 	No Paragraph Space	Kein Absatzabstand
 	No printers found. Configure a system printer or export a PDF.	Keine Drucker gefunden. Richten Sie einen Systemdrucker ein oder exportieren Sie ein PDF.
@@ -1180,13 +1285,16 @@
 	No Shadow	Kein Schatten
 	No Soft Edges	Keine weichen Kanten
 	No sources yet.	Noch keine Quellen.
+	No Spacing	Kein Abstand
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Für {language} ist kein Rechtschreibwörterbuch installiert, daher wird die Sprache nicht geprüft. Letra sucht das Hunspell-Wörterbuch {name} im Ordner WORDCRAFT_DICTIONARIES und an den üblichen Systemorten.
 	No templates match your search.	Keine Vorlagen entsprechen Ihrer Suche.
 	No Transform	Keine Transformation
+	No watermark	Kein Wasserzeichen
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Noch keine Wörter. „Zum Wörterbuch hinzufügen“ bei einem falsch geschriebenen Wort legt es hier ab.
 	No-Width Non Break	Breitenloses geschütztes Leerzeichen
 	No-Width Optional Break	Breitenloser optionaler Umbruch
 	Nonbreaking Hyphen	Geschützter Bindestrich
+	Normal	Standard
 	Normal  {size} all	Normal  {size} rundum
 	Normal speed	Normale Geschwindigkeit
 	Normal Style	Formatvorlage „Standard“
@@ -1194,8 +1302,10 @@
 	Normal Word Document	Normales Word-Dokument
 	North	Norden
 	Norwegian (Bokmål)	Norwegisch (Bokmål)
+	Norwegian (Nynorsk)	Norwegisch (Nynorsk)
 	Not	Nicht
 	Not available right now	Derzeit nicht verfügbar
+	Not available yet	Noch nicht verfügbar
 	not editing an equation	es wird keine Formel bearbeitet
 	Not equal to	Ungleich
 	Not linked: click a text box	Nicht verknüpft: Klicken Sie auf ein Textfeld
@@ -1209,6 +1319,7 @@
 	Nothing	Keine
 	Nothing collected yet. Items you copy or cut appear here.	Noch nichts gesammelt. Elemente, die Sie kopieren oder ausschneiden, erscheinen hier.
 	nothing is selected	nichts ist markiert
+	Nothing of this type in the document.	Keine Elemente dieses Typs im Dokument vorhanden.
 	Now used by {command}	Derzeit belegt durch {command}
 	Nudge	Feinverschieben
 	Num Occurrences	Anzahl Vorkommen
@@ -1242,8 +1353,8 @@
 	Offset: Top Left	Versatz: Links oben
 	Offset: Top Right	Versatz: Rechts oben
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Alte Menütasten: Alt, {keys}. Weitertippen oder mit Esc abbrechen.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Ein: Die Einfügemarke gleitet beim Tippen oder mit den Pfeiltasten an ihre neue Stelle, und ihr Blinken blendet weich. Aus: Sie springt und blinkt hart an und aus.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Ein: Letra öffnet sich auf Datei › Start mit einem leeren Dokument, den Vorlagen und Ihren zuletzt verwendeten Dokumenten. Aus: Es öffnet ein leeres Dokument.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Ein: Die Einfügemarke gleitet beim Tippen oder mit den Pfeiltasten an ihre neue Stelle, und ihr Blinken blendet weich. Aus: Sie springt und blinkt hart an und aus.
 	One	Eins
 	One label per recipient	Ein Etikett pro Empfänger
 	One line per item. Enter adds an item.	Ein Element pro Zeile. Die Eingabetaste fügt ein Element hinzu.
@@ -1319,6 +1430,7 @@
 	Page\nNumber	Seiten-\nzahl
 	Pages like 1-3, 5	Seiten wie 1-3, 5
 	Pages of bookmark:	Seiten der Textmarke:
+	Panama	Panama
 	Paper size:	Papierformat:
 	Paragraph Character	Absatzmarke
 	Paragraph Details	Absatzdetails
@@ -1331,6 +1443,8 @@
 	Paragraph Up	Absatz nach oben
 	Paragraphs	Absätze
 	Paragraph…	Absatz…
+	Paraguay	Paraguay
+	Part of Nodalia	Teil von Nodalia
 	Password	Kennwort
 	Password:	Kennwort:
 	Paste (⌘V)	Einfügen (⌘V)
@@ -1350,9 +1464,12 @@
 	Pens	Stifte
 	People	Personen
 	Periodical	Periodikum
+	Persian	Persisch
 	Personal	Persönlich
 	Personal Templates	Persönliche Vorlagen
 	Personalize	Personalisieren
+	Peru	Peru
+	Philippines	Philippinen
 	Phonetic Guide	Aussprachehilfe
 	pi	pi
 	Pick a custom group (New Group makes one)	Eigene Gruppe auswählen (mit „Neue Gruppe“ anlegen)
@@ -1362,6 +1479,7 @@
 	Picture Content Control	Bild-Inhaltssteuerelement
 	Picture Format	Bildformat
 	Picture Styles	Bildformate
+	Picture watermark	Bildwasserzeichen
 	Pictures	Bilder
 	Pie	Kreis
 	Place in This Document	Aktuelles Dokument
@@ -1372,8 +1490,10 @@
 	Play/Pause	Wiedergabe/Pause
 	Points and above	Punkt und größer
 	Polish	Polnisch
+	Portugal	Portugal
 	Portuguese (Brazil)	Portugiesisch (Brasilien)
 	Portuguese (Portugal)	Portugiesisch (Portugal)
+	Possible spelling mistake	Möglicher Rechtschreibfehler
 	Postal Code	Postleitzahl
 	Preferred width:	Bevorzugte Breite:
 	Preserve formatting during updates	Formatierung bei Aktualisierungen bewahren
@@ -1417,11 +1537,14 @@
 	Protect Document	Dokument schützen
 	pt	pt
 	Publisher	Verlag
+	Puerto Rico	Puerto Rico
 	Put the caret in a content control first.	Setzen Sie die Einfügemarke zuerst in ein Inhaltssteuerelement.
 	Put the default commands back on the Quick Access Toolbar?	Die Standardbefehle wieder in die Symbolleiste für den Schnellzugriff übernehmen?
+	Qatar	Katar
 	Quick Access Toolbar	Symbolleiste für den Schnellzugriff
 	Quick Parts	Schnellbausteine
 	Quick Tables	Schnelltabellen
+	Quit	Beenden
 	Radical	Wurzel
 	Raised/lowered	Angehoben/abgesenkt
 	Read Aloud	Vorlesen
@@ -1484,14 +1607,6 @@
 	Remove Table of Contents	Inhaltsverzeichnis entfernen
 	Remove the control once edited	Steuerelement nach der Bearbeitung entfernen
 	Remove Watermark	Wasserzeichen entfernen
-	No watermark	Kein Wasserzeichen
-	Picture watermark	Bildwasserzeichen
-	Text watermark	Textwasserzeichen
-	Select Picture…	Bild auswählen…
-	Washout	Ausgewaschen
-	Semitransparent	Halbtransparent
-	Transparency:	Transparenz:
-	Select a picture first.	Wählen Sie zuerst ein Bild aus.
 	Rename Document	Dokument umbenennen
 	Rename Style	Formatvorlage umbenennen
 	Reopen	Erneut öffnen
@@ -1504,6 +1619,7 @@
 	Replace text as you type	Text während der Eingabe ersetzen
 	Replace with:	Ersetzen durch:
 	Replay	Wiedergeben
+	Report a problem	Problem melden
 	Research	Recherche
 	Researcher	Recherche-Assistent
 	Researcher needs an online service; Letra keeps your documents offline.	Der Recherche-Assistent braucht einen Onlinedienst; Letra behält Ihre Dokumente offline.
@@ -1564,6 +1680,7 @@
 	Ruby text:	Ruby-Text:
 	Rules	Regeln
 	Run-in	Fortlaufend
+	Russia	Russland
 	Résumé	Lebenslauf
 	Sat:	Sätt.:
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	Eine Kopie in einem anderen Format speichern. Gedruckt wird über ein PDF, das sich aus jedem Betrachter drucken lässt.
@@ -1580,6 +1697,7 @@
 	Scale	Skalierung
 	Scale Drawing	Zeichnung skalieren
 	Scatter	Punkt (XY)
+	Screen paper color:	Papierfarbe am Bildschirm:
 	Script	Index
 	Scripts	Schriftvarianten
 	Scroll ribbon left	Menüband nach links scrollen
@@ -1590,6 +1708,7 @@
 	Search for templates	Vorlagen suchen
 	Search icons	Symbole suchen
 	Search Options	Suchoptionen
+	Search:	Suchen:
 	Section 1.01	Abschnitt 1.01
 	Section Break	Abschnittsumbruch
 	Section Breaks	Abschnittsumbrüche
@@ -1601,14 +1720,17 @@
 	See	Siehe
 	select a chart first	markieren Sie zuerst ein Diagramm
 	select a connector first	markieren Sie zuerst eine Verbindung
+	select a diagram first	zuerst ein Schema auswählen
 	select a drawing canvas first	markieren Sie zuerst eine Zeichenfläche
 	select a floating picture or shape first	markieren Sie zuerst ein frei positioniertes Bild oder eine Form
 	select a group first	markieren Sie zuerst eine Gruppe
 	select a picture first	markieren Sie zuerst ein Bild
+	Select a picture first.	Wählen Sie zuerst ein Bild aus.
 	select a picture or shape first	markieren Sie zuerst ein Bild oder eine Form
 	Select a picture, shape, chart or table to describe it.	Wählen Sie ein Bild, eine Form, ein Diagramm oder eine Tabelle aus, um es zu beschreiben.
 	Select a printer	Drucker auswählen
 	select a shape first	markieren Sie zuerst eine Form
+	select a shape or decorative text first	zuerst eine Form oder dekorativen Text auswählen
 	Select a shape, text box or drawing canvas to format its fill.	Wählen Sie eine Form, ein Textfeld oder einen Zeichenbereich aus, um die Füllung zu formatieren.
 	select a SmartArt graphic first	markieren Sie zuerst eine SmartArt-Grafik
 	select a text box first	markieren Sie zuerst ein Textfeld
@@ -1618,6 +1740,7 @@
 	Select Heading and Content	Überschrift und Inhalt auswählen
 	Select Line	Zeile auswählen
 	Select Paragraph	Absatz auswählen
+	Select Picture…	Bild auswählen…
 	Select Range	Bereich auswählen
 	Select Recipients	Empfänger auswählen
 	select recipients first	wählen Sie zuerst Empfänger aus
@@ -1637,6 +1760,7 @@
 	Selected Fields	Ausgewählte Felder
 	Selected text	Markierter Text
 	Selection Pane	Auswahlbereich
+	Semitransparent	Halbtransparent
 	Send Backward	Nach hinten setzen
 	Send the document straight to the system print dialog, or save a copy in another format below.	Senden Sie das Dokument direkt an das Druckdialogfeld des Systems, oder speichern Sie unten eine Kopie in einem anderen Format.
 	Sentence	Satz
@@ -1649,9 +1773,11 @@
 	Series name	Name der Datenreihe
 	Series {n}	Datenreihe {n}
 	Set As Default	Als Standard festlegen
+	Set as default	Als Standard festlegen
 	Set As Default (Font)	Als Standard festlegen (Schriftart)
 	Set As Default (Page Setup)	Als Standard festlegen (Seite einrichten)
 	Set As Default (Paragraph)	Als Standard festlegen (Absatz)
+	Set as Default Language	Als Standardsprache festlegen
 	Set Caret	Einfügemarke setzen
 	Set Character Formatting	Zeichenformatierung festlegen
 	Set Date	Datum festlegen
@@ -1666,7 +1792,6 @@
 	Shape Format	Formformat
 	Shape Outline	Formkontur
 	Shape Styles	Formformate
-	{key} starts a new line without starting a new paragraph.	{key} beginnt eine neue Zeile, ohne einen neuen Absatz zu beginnen.
 	Shift+Tab	Shift+Tab
 	Shipping labels	Versandetiketten
 	Shortcut key:	Tastenkombination:
@@ -1728,6 +1853,7 @@
 	Side to Side	Seite an Seite
 	Side\nto Side	Seite\nan Seite
 	Signature Line	Signaturzeile
+	Singapore	Singapur
 	Single	Einfach
 	Single Closing Quote	Einfaches schließendes Anführungszeichen
 	Single label	Einzelnes Etikett
@@ -1743,6 +1869,8 @@
 	Skip Record If…	Datensatz überspringen, wenn…
 	Slant Down	Schräg nach unten
 	Slant Up	Schräg nach oben
+	Slovak	Slowakisch
+	Slovenian	Slowenisch
 	Small Caps	KAPITÄLCHEN
 	Small caps	Kapitälchen
 	Smart quotes instead of straight quotes	Typografische statt gerader Anführungszeichen
@@ -1752,17 +1880,21 @@
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	Flüssiges Scrollen und Zoomen sowie Menüs und Schaltflächen, die weich eingeblendet werden. „Aus“ zeigt jede Änderung sofort.
 	Soft Edges	Weiche Kanten
 	Soft Glow	Weiches Leuchten
+	Soft gray	Sanftes Grau
+	Soft green	Sanftes Grün
 	Solid Accent	Akzentfarbe, gefüllt
 	Solid fill	Einfarbige Füllung
 	Sometimes	Manchmal
 	Sort by:	Sortieren nach:
 	Sort order:	Sortierreihenfolge:
 	Sort Recipients	Empfänger sortieren
+	Source code	Quellcode
 	Source code: github.com/storytold/wordcraft	Quellcode: github.com/storytold/wordcraft
 	Source Manager	Quellen-Manager
 	Source type:	Quellentyp:
 	Sources in this document:	Quellen in diesem Dokument:
 	South	Süden
+	South Africa	Südafrika
 	Space	Leerzeichen
 	Space after	Abstand nach
 	Space after: {pt} pt	Abstand nach: {pt} pt
@@ -1770,6 +1902,7 @@
 	Space before/after:	Abstand vor/nach:
 	Space before: {pt} pt	Abstand vor: {pt} pt
 	Spacing (pt):	Abstand (pt):
+	Spain	Spanien
 	Spanish (Mexico)	Spanisch (Mexiko)
 	Spanish (Spain)	Spanisch (Spanien)
 	Special	Sonderzeichen
@@ -1792,6 +1925,7 @@
 	Start Mail\nMerge	Seriendruck\nstarten
 	Start-up	Programmstart
 	State	Bundesland
+	Status bar count:	Zählung in der Statusleiste:
 	Still there? I can hear you thinking.	Noch da? Ich höre Sie denken.
 	Stop	Stopp
 	Stop Protection	Schutz aufheben
@@ -1801,6 +1935,7 @@
 	Straight Connector	Gerade Verbindung
 	Strikethrough	Durchgestrichen
 	Stroke {n} of {total}	Strich {n} von {total}
+	Strong	Kräftig
 	Structure Actions	Strukturaktionen
 	Structures	Strukturen
 	Studio cover	Studio-Titelblatt
@@ -1819,14 +1954,23 @@
 	Submit print job	Druckauftrag senden
 	Submitting print job…	Druckauftrag wird gesendet…
 	Subset:	Teilmenge:
+	Subtle Emphasis	Dezente Betonung
+	Subtle Reference	Dezenter Verweis
 	Suggested	Vorschläge
 	Sum	Summe
 	Suppress line numbers	Zeilennummern unterdrücken
+	Swahili	Swahili
 	Swap footnotes and endnotes	Fuß- und Endnoten vertauschen
 	Swedish	Schwedisch
 	Switch Modes	Modus wechseln
+	Switch Windows	Fenster wechseln
 	Switch\nModes	Modus\nwechseln
+	Switch\nWindows	Fenster\nwechseln
+	Switzerland	Schweiz
+	Synchronous Scrolling	Synchrones Scrollen
 	Synonyms	Synonyme
+	Syria	Syrien
+	System dictionary	Systemwörterbuch
 	Tab	Tab
 	Tab Character	Tabstoppzeichen
 	Tab character	Tabulatorzeichen
@@ -1853,9 +1997,12 @@
 	Tabs…	Tabstopps…
 	Tabular List	Tabellarische Liste
 	Tag	Tag
+	Taiwan	Taiwan
 	Take the last match on the page	Letzten Treffer auf der Seite nehmen
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Lassen Sie sich Zeit. Die Seite läuft nicht weg. Ich auch nicht. Niemals.
+	Tamil	Tamil
 	TC entry fields	TC-Eintragsfelder
+	Teal	Petrol
 	Technology	Technik
 	Templates and Add-ins	Vorlagen und Add-Ins
 	Templates you save in your templates folder show up here.	Vorlagen, die Sie in Ihrem Vorlagenordner speichern, werden hier angezeigt.
@@ -1875,9 +2022,11 @@
 	Text size	Textgröße
 	Text snaps to characters	Text am Zeichenraster ausrichten
 	Text to display:	Anzuzeigender Text:
+	Text watermark	Textwasserzeichen
 	Text Wrapping	Zeilenumbruch
 	Text\nBox	Text-\nfeld
 	Text\nDirection	Text-\nrichtung
+	Thai	Thai
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Dieses Format bewahrt nicht alles, daher bleibt das Dokument geöffnet. Speichern Sie es als Word-Dokument (.docx), um fortzufahren.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Dieses Kennwort stimmt nicht. Prüfen Sie es (Kennwörter unterscheiden Groß- und Kleinschreibung) und versuchen Sie es erneut.
 	The clipboard is empty.	Die Zwischenablage ist leer.
@@ -1920,6 +2069,8 @@
 	These settings will be used for new documents.	Diese Einstellungen werden für neue Dokumente verwendet.
 	Thick	Stark
 	this chart was made in another program: Letra shows it but can't edit it	dieses Diagramm wurde in einem anderen Programm erstellt: Letra zeigt es an, kann es aber nicht bearbeiten
+	this diagram can't be edited	dieses Schema kann nicht bearbeitet werden
+	this diagram was made in another program: Letra shows it but can't edit it	dieses Schema wurde in einem anderen Programm erstellt: Letra zeigt es an, kann es aber nicht bearbeiten
 	This document	Dieses Dokument
 	This document has no bookmarks.	Dieses Dokument hat keine Textmarken.
 	This document only?	Nur dieses Dokument?
@@ -1945,7 +2096,9 @@
 	Title:	Titel:
 	To open Word documents with Letra by default: select one in Finder, choose File › Get Info, pick Letra under Open with, then click Change All.	Um Word-Dokumente standardmäßig mit Letra zu öffnen: Wählen Sie eines im Finder aus, wählen Sie Ablage › Informationen, wählen Sie Letra unter „Öffnen mit“ und klicken Sie auf „Alle ändern“.
 	To:	Bis:
+	TOC {n}	Inhaltsverzeichnis {n}
 	Today	Heute
+	tOGGLE cASE	gROSS-/kLEINSCHREIBUNG UMKEHREN
 	Toggle Check Box	Kontrollkästchen umschalten
 	Toggle Field Codes	Feldfunktionen ein/aus
 	Toggle Unicode Character	Unicode-Zeichen umschalten
@@ -1965,6 +2118,7 @@
 	Tracking	Änderungsverfolgung
 	Trademark	Marke
 	Trademark Sign	Markenzeichen
+	Transparency:	Transparenz:
 	Transport	Verkehr
 	Triangle Down	Dreieck nach unten
 	Triangle Up	Dreieck nach oben
@@ -1972,6 +2126,7 @@
 	Trust Center	Sicherheitscenter
 	Tue	Di
 	Turkish	Türkisch
+	Turquoise	Türkis
 	Two	Zwei
 	Two-sided printing	Beidseitiges Drucken
 	Two-sided: long edge	Beidseitig: lange Kante
@@ -1989,6 +2144,8 @@
 	Type the password to stop the protection.	Geben Sie das Kennwort ein, um den Schutz aufzuheben.
 	Type the recipients, or load them from a file.	Geben Sie die Empfänger ein, oder laden Sie sie aus einer Datei.
 	Typing replaces selected text	Eingabe ersetzt markierten Text
+	U.A.E.	Vereinigte Arabische Emirate
+	Ukraine	Ukraine
 	Ukrainian	Ukrainisch
 	Unchecked symbol	Symbol für deaktiviert
 	Underline	Unterstrichen
@@ -2003,6 +2160,9 @@
 	Undo, undo, undo… we're time travelling now.	Rückgängig, rückgängig, rückgängig… jetzt reisen wir durch die Zeit.
 	Unformatted Text	Unformatierter Text
 	Union	Vereinigung
+	United Kingdom	Vereinigtes Königreich
+	United States	Vereinigte Staaten
+@msg	unknown decorative text style `{id}`	unbekannte Formatvorlage für dekorativen Text `{id}`
 	Unlink Fields	Feldverknüpfungen aufheben
 	Unlink\nCitations	Verknüpfung der\nZitate lösen
 	Unlock Fields	Felder entsperren
@@ -2017,6 +2177,7 @@
 	Update to Match	An Vorlage anpassen
 	Update to Match Selection	An Auswahl anpassen
 	URL	URL
+	Uruguay	Uruguay
 	Use an Existing List…	Vorhandene Liste verwenden…
 	Use system setting	Systemeinstellung verwenden
 	Use the browser's full screen (F11)	Verwenden Sie den Vollbildmodus des Browsers (F11)
@@ -2027,11 +2188,14 @@
 	User Name	Benutzername
 	User name:	Benutzername:
 	User templates:	Benutzervorlagen:
+	Venezuela	Venezuela
 	Version History	Versionsverlauf
 	Version {version} ({build})	Version {version} ({build})
 	Vertical alignment:	Vertikale Ausrichtung:
+	Vietnamese	Vietnamesisch
 	View Alt Text…	Alternativtext anzeigen…
 	View Gridlines	Rasterlinien anzeigen
+	View Side by Side	Nebeneinander anzeigen
 	View State	Ansichtszustand
 	View › Focus hides everything but your words. I'll wait outside.	Ansicht › Fokus blendet alles außer Ihren Worten aus. Ich warte draußen.
 	Views	Ansichten
@@ -2039,14 +2203,17 @@
 	Volume	Band
 	Waiting for the save to finish…	Warten, bis das Speichern abgeschlossen ist…
 	Waiting for Zotero…	Warten auf Zotero…
+	Warm cream	Warmes Creme
 	Warm Gradient with Outline	Warmer Verlauf mit Kontur
 	Warnings ({n})	Warnungen ({n})
+	Washout	Ausgewaschen
 	Weather	Wetter
 	Web Layout	Weblayout
 	Web page (*.html)	Webseite (*.html)
 	Web\nLayout	Web-\nlayout
 	Wed	Mi
 	Weight	Linienstärke
+	Welsh	Walisisch
 	West	Westen
 	When this document was first created	Wann dieses Dokument erstmals erstellt wurde
 	When this document was most recently printed	Wann dieses Dokument zuletzt gedruckt wurde
@@ -2062,6 +2229,7 @@
 	Widow/Orphan Control	Absatzkontrolle
 	Widow/Orphan control	Absatzkontrolle
 	Width and spacing	Breite und Abstand
+	Window controls:	Fenstersteuerung:
 	With:	Durch:
 	Word 2003 XML Document (*.xml)	Word-2003-XML-Dokument (*.xml)
 	Word Count	Wörter zählen
@@ -2073,8 +2241,6 @@
 	Word XML Document (*.xml)	Word-XML-Dokument (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt-Formatvorlagen
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra ist jetzt die Standard-App für Word-Dokumente.
 	Words only	Nur Wörter
 	Wrap Text	Text umbrechen
 	Wrap Text Sides	Umbruchseiten
@@ -2083,9 +2249,12 @@
 	Write a reply	Antwort schreiben
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	Schreibblockade? Mir hilft es, den Cursor anzustarren. Der blinzelt mich schon seit Jahren an.
 	Year	Jahr
+	You can also right-click the count in the status bar to change it.	Du kannst auch mit der rechten Maustaste auf die Zählung in der Statusleiste klicken, um sie zu ändern.
 	You haven't saved in a while, and AutoSave is off. Save now?	Sie haben schon länger nicht gespeichert, und automatisches Speichern ist deaktiviert. Jetzt speichern?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Sie haben eine Liste begonnen. Drücken Sie zweimal die Eingabetaste, um sie zu beenden, oder die Rücktaste am Anfang eines Eintrags, um ihn wieder in Text zu verwandeln.
 	Your document is now the most saved document in history.	Ihr Dokument ist jetzt das meistgespeicherte Dokument der Geschichte.
+	Your languages	Ihre Sprachen
+	Your own dictionary	Ihr eigenes Wörterbuch
 	Your system doesn't report an animation setting, so animation effects stay on.	Ihr System meldet keine Animationseinstellung, daher bleiben Animationseffekte aktiviert.
 	Your system has animation effects turned off.	Auf Ihrem System sind Animationseffekte deaktiviert.
 	Your system has animation effects turned on.	Auf Ihrem System sind Animationseffekte aktiviert.
@@ -2100,12 +2269,20 @@
 	{count} of {total} pages will print	{count} von {total} Seiten werden gedruckt
 	{count} of {total} recipients will be merged.	{count} von {total} Empfängern werden zusammengeführt.
 	{group} settings	{group}-Einstellungen
+	{key} checks the spelling and grammar of the whole document.	{key} prüft Rechtschreibung und Grammatik im ganzen Dokument.
+	{key} counts your words, characters and paragraphs.	{key} zählt Ihre Wörter, Zeichen und Absätze.
+	{key} finds and replaces text, formatting and special characters.	{key} sucht und ersetzt Text, Formatierungen und Sonderzeichen.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} wiederholt Ihre letzte Aktion. Zehn Überschriften formatieren? Plötzlich nur noch ein Klick und neun Tastendrücke.
+	{key} starts a new line without starting a new paragraph.	{key} beginnt eine neue Zeile, ohne einen neuen Absatz zu beginnen.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} beginnt eine neue Seite. Viel ordentlicher, als so lange die Eingabetaste zu drücken, bis es passiert.
+	{key} turns the selected text into a link.	{key} macht aus dem markierten Text einen Link.
 	{key}+Click to follow link	{key}+Klick, um dem Link zu folgen
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (Standard)
 	{language} (no dictionary)	{language} (kein Wörterbuch)
 	{language} is now the document's default language.	{language} ist jetzt die Standardsprache des Dokuments.
-	{language}: no dictionary found	{language}: kein Wörterbuch gefunden
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra prüft Rechtschreibung und Grammatik in dieser Sprache noch nicht.
+	{language}: no dictionary found	{language}: kein Wörterbuch gefunden
 	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} und {n} weitere
 	{name}   {height} × {width} in	{name}   {height} × {width} Zoll
@@ -2125,183 +2302,4 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	{words} Wörter! Ich würde ja Konfetti werfen, aber dann müsste ich hinterher aufräumen.
 	{words} words. That's {words} more than I've written today.	{words} Wörter. Das sind {words} mehr, als ich heute geschrieben habe.
 	“{text}” ({row}, {series}) isn't a number.	„{text}“ ({row}, {series}) ist keine Zahl.
-	tOGGLE cASE	gROSS-/kLEINSCHREIBUNG UMKEHREN
-	Normal	Standard
-	Emphasis	Betonung
-	Intense Emphasis	Intensive Betonung
-	No Spacing	Kein Abstand
-	Strong	Kräftig
-	Subtle Emphasis	Dezente Betonung
-	Subtle Reference	Dezenter Verweis
-	TOC {n}	Inhaltsverzeichnis {n}
-	Insert reference to:	Verweis einfügen auf:
-	Nothing of this type in the document.	Keine Elemente dieses Typs im Dokument vorhanden.
-	Above/below	Oben/Unten
-	East	Ost
-	Bright Green	Hellgrün
-	Turquoise	Türkis
-	Dark Blue	Dunkelblau
-	Teal	Petrol
-	Dark Red	Dunkelrot
-	Dark Yellow	Dunkelgelb
-	Gray-50%	Grau-50%
-	Gray-25%	Grau-25%
-	Add a language…	Sprache hinzufügen…
-	Add a language	Sprache hinzufügen
-	Your languages	Ihre Sprachen
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Englisch, die Sprachen dieses Dokuments und jedes installierte Sprachpaket. Sprachpakete bringen Rechtschreibwörterbücher und Silbentrennung mit.
-	Set as default	Als Standard festlegen
-	New blank documents are written in this language	Neue leere Dokumente werden in dieser Sprache geschrieben
-	{language} (default)	{language} (Standard)
-	Built in	Integriert
-	Your own dictionary	Ihr eigenes Wörterbuch
-	System dictionary	Systemwörterbuch
-	Not available yet	Noch nicht verfügbar
-	Grammar built in	Grammatik integriert
-	Install spelling ({size})	Rechtschreibung installieren ({size})
-	Its dictionary couldn't be read: {reason}	Das Wörterbuch konnte nicht gelesen werden: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Das Herunterladen ist ausgeschaltet. Ein Klick auf „Sprache hinzufügen…“ oder „Installieren“ schaltet es ein: Letra lädt dann Sprachpakete und Schriftarten von GitHub herunter.
-	Search:	Suchen:
-	Dutch, Nederlands or nl	Niederländisch, Nederlands oder nl
-	No languages to show yet.	Noch keine Sprachen anzuzeigen.
-	No language matches your search.	Keine Sprache entspricht Ihrer Suche.
-	An installed Language pack is used after this folder.	Ein installiertes Sprachpaket wird nach diesem Ordner verwendet.
-	Dictionary files	Wörterbuchdateien
-	Possible spelling mistake	Möglicher Rechtschreibfehler
-	Gets the list of Language packs, then this language's pack if there is one.	Holt die Liste der Sprachpakete, dann das Paket dieser Sprache, falls es eines gibt.
-	Afrikaans	Afrikaans
-	Belarusian	Belarussisch
-	Bulgarian	Bulgarisch
-	Bosnian	Bosnisch
-	Catalan	Katalanisch
-	Catalan (Valencian)	Katalanisch (Valencianisch)
-	Welsh	Walisisch
-	Esperanto	Esperanto
-	Persian	Persisch
-	Irish	Irisch
-	Galician	Galicisch
-	Hungarian	Ungarisch
-	Armenian	Armenisch
-	Icelandic	Isländisch
-	Georgian	Georgisch
-	Lithuanian	Litauisch
-	Latvian	Lettisch
-	Macedonian	Mazedonisch
-	Norwegian (Nynorsk)	Norwegisch (Nynorsk)
-	Slovak	Slowakisch
-	Slovenian	Slowenisch
-	Albanian	Albanisch
-	Swahili	Swahili
-	Tamil	Tamil
-	Thai	Thai
-	Vietnamese	Vietnamesisch
-	Set as Default Language	Als Standardsprache festlegen
-	U.A.E.	Vereinigte Arabische Emirate
-	Angola	Angola
-	Argentina	Argentinien
-	Austria	Österreich
-	Australia	Australien
-	Bosnia and Herzegovina	Bosnien und Herzegowina
-	Belgium	Belgien
-	Bolivia	Bolivien
-	Brazil	Brasilien
-	Belarus	Belarus
-	Canada	Kanada
-	Switzerland	Schweiz
-	Chile	Chile
-	China	China
-	Colombia	Kolumbien
-	Costa Rica	Costa Rica
-	Cuba	Kuba
-	Cabo Verde	Kap Verde
-	Cyprus	Zypern
-	Germany	Deutschland
-	Dominican Republic	Dominikanische Republik
-	Ecuador	Ecuador
-	Egypt	Ägypten
-	Spain	Spanien
-	Finland	Finnland
-	France	Frankreich
-	United Kingdom	Vereinigtes Königreich
-	Equatorial Guinea	Äquatorialguinea
-	Guatemala	Guatemala
-	Hong Kong SAR	Sonderverwaltungsregion Hongkong
-	Honduras	Honduras
-	Ireland	Irland
-	India	Indien
-	Iraq	Irak
-	Italy	Italien
-	Jamaica	Jamaika
-	Jordan	Jordanien
-	Kuwait	Kuwait
-	Kazakhstan	Kasachstan
-	Lebanon	Libanon
-	Liechtenstein	Liechtenstein
-	Luxembourg	Luxemburg
-	Morocco	Marokko
-	Monaco	Monaco
-	Montenegro	Montenegro
-	Macao SAR	Sonderverwaltungsregion Macau
-	Mexico	Mexiko
-	Malaysia	Malaysia
-	Mozambique	Mosambik
-	Nicaragua	Nicaragua
-	Netherlands	Niederlande
-	New Zealand	Neuseeland
-	Panama	Panama
-	Peru	Peru
-	Philippines	Philippinen
-	Puerto Rico	Puerto Rico
-	Portugal	Portugal
-	Paraguay	Paraguay
-	Qatar	Katar
-	Russia	Russland
-	Singapore	Singapur
-	El Salvador	El Salvador
-	Syria	Syrien
-	Taiwan	Taiwan
-	Ukraine	Ukraine
-	United States	Vereinigte Staaten
-	Uruguay	Uruguay
-	Venezuela	Venezuela
-	South Africa	Südafrika
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Schema
-	Insert Diagram	Schema einfügen
-	Diagram Design	Schemaentwurf
-	Diagram Styles	Schemaformatvorlagen
-	Decorative Text	Dekorativer Text
-	Decorative Text Styles	Formatvorlagen für dekorativen Text
-	select a diagram first	zuerst ein Schema auswählen
-	this diagram was made in another program: Letra shows it but can't edit it	dieses Schema wurde in einem anderen Programm erstellt: Letra zeigt es an, kann es aber nicht bearbeiten
-	this diagram can't be edited	dieses Schema kann nicht bearbeitet werden
-@msg	a diagram holds at most {MAX_ITEMS} items	ein Schema enthält höchstens {MAX_ITEMS} Elemente
-@msg	unknown decorative text style `{id}`	unbekannte Formatvorlage für dekorativen Text `{id}`
-	select a shape or decorative text first	zuerst eine Form oder dekorativen Text auswählen
-	Arrange All	Alle anordnen
-	No other Letra windows are open.	Es sind keine weiteren Letra-Fenster geöffnet.
-	Switch Windows	Fenster wechseln
-	Switch\nWindows	Fenster\nwechseln
-	Synchronous Scrolling	Synchrones Scrollen
-	View Side by Side	Nebeneinander anzeigen
-	A free word processor, written in Rust.	Eine freie Textverarbeitung, geschrieben in Rust.
-	Back	Zurück
-	Licences	Lizenzen
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Enthält Open-Source-Arbeit anderer Autoren; siehe NOTICE.
-	Part of Nodalia	Teil von Nodalia
-	Report a problem	Problem melden
-	Source code	Quellcode
-	Window controls:	Fenstersteuerung:
 	‹ About Letra	‹ Über Letra
-	Keyboard shortcuts	Tastenkürzel
-	Check for updates…	Nach Updates suchen…
-	Quit	Beenden
-	Main menu	Hauptmenü
-	Screen paper color:	Papierfarbe am Bildschirm:
-	Document background	Dokumenthintergrund
-	Soft green	Sanftes Grün
-	Warm cream	Warmes Creme
-	Soft gray	Sanftes Grau
-	Status bar count:	Zählung in der Statusleiste:
-	You can also right-click the count in the status bar to change it.	Du kannst auch mit der rechten Maustaste auf die Zählung in der Statusleiste klicken, um sie zu ändern.

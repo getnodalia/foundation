@@ -53,6 +53,8 @@
 	A bitmap image is drawn at {} ppi	Una imatge de mapa de bits es dibuixa a {} ppp
 	a bookmark cannot be moved inside itself	un marcador no es pot moure dins d'ell mateix
 	A button	Un botó
+template	A calm two-column page about you	Una pàgina tranquil·la en dues columnes sobre tu
+template	A clean letterhead and a page to write on	Un capçal net i una pàgina per escriure
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Una aplicació PDF de codi obert i clean-room escrita en Rust. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	Una imatge en color es dibuixa a {} ppp
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Un color d'aquesta pàgina no s'ha pogut calcular i es mostra amb un color alternatiu.
@@ -79,6 +81,7 @@
 	A gray image is drawn at {} ppi	Una imatge en gris es dibuixa a {} ppp
 	a header cell with no Scope, in a table that doesn't use Headers	una cel·la de capçalera sense Scope, en una taula que no fa servir Headers
 	A JPEG picture in CMYK can't be converted yet	Encara no es pot convertir una imatge JPEG en CMYK
+template	A landscape page to recognise an achievement	Una pàgina apaïsada per reconèixer un assoliment
 	A line has width 0, the thinnest the printer can draw	Una línia té amplada 0, la més fina que pot dibuixar la impressora
 	A line is {} pt wide	Una línia fa {} pt d'amplada
 	A link	Un enllaç
@@ -112,6 +115,7 @@
 	a table has 1 to {max} columns	una taula té d'1 a {max} columnes
 	a table has 1 to {max} rows	una taula té d'1 a {max} files
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Una taula que ocupa diverses pàgines es manté unida; les pàgines se succeeixen al llarg del full.
+template	A week of hours, day by day	Una setmana d’hores, dia a dia
 	A {} action isn't allowed	No es permet una acció {}
 	A {} annotation has additional actions	Una anotació {} té accions addicionals
 	A {} annotation has no appearance stream	Una anotació {} no té flux d'aparença
@@ -315,6 +319,7 @@
 	An indexed colour space's table is too short to convert	La taula d'un espai de color indexat és massa curta per convertir-la
 	An inline image uses {} colour	Una imatge en línia fa servir color {}
 	An object has additional actions (/AA)	Un objecte té accions addicionals (/AA)
+template	An offer with terms and a place to accept it	Una oferta amb condicions i un espai per acceptar-la
 	An open-source PDF workbench — local, private, and scriptable.	Un banc de treball de PDF de codi obert — local, privat i programable.
 	An optional content configuration has an AS entry	Una configuració de contingut opcional té una entrada AS
 	and {n} more	i {n} més
@@ -377,6 +382,7 @@ calendar date	April	Abril
 	Attachments	Adjunts
 	Attachments panel	Tauler d'adjunts
 	Attachments Panel and Page	Tauler d'adjunts i pàgina
+template	Attendees, decisions and who does what by when	Assistents, decisions i qui fa què i quan
 	Audit space usage	Audita l'ús d'espai
 	Audit space usage…	Auditoria de l'espai utilitzat…
 	August	agost
@@ -456,6 +462,7 @@ certificate	Basic constraints	Restriccions bàsiques
 	Browser's print dialog	Diàleg d'impressió del navegador
 	Browse…	Navega…
 	Bulleted list	Bulleted list
+template	Business	Negoci
 	Butt	Pla
 	Button	Botó
 	Button is checked by default	El botó està marcat per defecte
@@ -468,6 +475,7 @@ certificate	Basic constraints	Restriccions bàsiques
 	Calculation order	Calculation order
 	Calibrate from two points	Calibra a partir de dos punts
 	Callout	Crida
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Pàgines tranquil·les i a punt per omplir a l’instant. Cadascuna és un PDF normal amb camps de formulari reals.
 	Can't be read: {e}	No es pot llegir: {e}
 	Can't save as {level}; nothing was changed:	No es pot desar com a {level}; no s'ha canviat res:
 	Cancel	Cancel·la
@@ -491,6 +499,7 @@ certificate	Basic constraints	Restriccions bàsiques
 	Centre point	Punt central
 	Centre points	Punts centrals
 	Certificate	Certificat
+template	Certificate	Certificat
 	Certificate authority	Autoritat de certificació
 	Certificate encryption will be applied when you save	El xifratge amb certificat s'aplicarà en desar
 	Certificate Signing	Signatura de certificats
@@ -562,6 +571,7 @@ certificate	Basic constraints	Restriccions bàsiques
 	Checking pages…	S'estan comprovant les pàgines…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	S'està comprovant l'estructura… {n} objectes fins ara
+template	Checklist	Llista de tasques
 	Checkmark	Marca de verificació
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Comprova un fitxer per a la impressió CMYK: tipus de lletra, color, resolució de les imatges, línies fines, transparència, caixes de pàgina, xifratge, JavaScript, anotacions, Trapped i la versió de PDF
 	Checks not run	Comprovacions no executades
@@ -714,6 +724,7 @@ certificate	Basic constraints	Restriccions bàsiques
 	Connected lines	Línies connectades
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	Consola
+template	Contact details, choices and a signature	Dades de contacte, opcions i signatura
 	Content copying	Còpia del contingut
 	Content copying for accessibility	Còpia del contingut per a l'accessibilitat
 	Content not read to the end on pages: {pages}	Contingut no llegit fins al final a les pàgines: {pages}
@@ -854,6 +865,7 @@ certificate	Basic constraints	Restriccions bàsiques
 	Crop scanner borders to the paper edge	Retalla les vores de l'escàner fins a la vora del paper
 	Cross	Creu
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Paraules clau, apunts i resum, en tres zones
 	Currency symbol:	Símbol de moneda:
 	Current page	Pàgina actual
 	Current page ({n})	Pàgina actual ({n})
@@ -1182,6 +1194,7 @@ key	Esc	Esc
 	Expand tag	Expandeix l'etiqueta
 	Expand top-level bookmarks	Expandeix els marcadors de primer nivell
 	Expand {folder}	Desplega {folder}
+template	Expense report	Informe de despeses
 	Expires {date}	Caduca el {date}
 	Explain	Explica
 	Export	Exporta
@@ -1428,6 +1441,7 @@ calendar date	February	Febrer
 	Format text	Dona format al text
 	Format:	Format:
 	Forms	Formularis
+template	Forms	Formularis
 	Forms & Signatures	Formularis i signatures
 	Forms and signing	Formularis i signatura
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Les fórmules i altres elements que no són text necessiten text alternatiu. Afegeix-hi text alternatiu.
@@ -1501,8 +1515,8 @@ calendar weekday	Fr	dv.
 	Hide layer	Amaga la capa
 	Hide menu bar	Amaga la barra de menús
 	Hide Others	Amaga els altres
-	Hide password	Amaga la contrasenya
 	Hide Papel	Amaga el Papel
+	Hide password	Amaga la contrasenya
 	Hide template {name}	Amaga la plantilla {name}
 	Hide toolbars	Amaga les barres d'eines
 	Hide window controls	Amaga els controls de la finestra
@@ -1611,6 +1625,7 @@ certificate	Intended usage	Ús previst
 	Inverted page background	Fons de la pàgina invertida
 	Inverted text	Text invertit
 	Invisible Rectangle	Rectangle invisible
+template	Invoice	Factura
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Les taules irregulars confonen la navegació per cel·les. Dona a cada fila el mateix nombre de cel·les (comptant els abastos).
 	is available	està disponible
 	is not available yet	encara no està disponible
@@ -1628,6 +1643,8 @@ certificate	Issuer	Emissor
 	Italic	Cursiva
 	Item List	Llista d'elements
 	Item:	Element:
+template	Itemised expenses with a total to approve	Despeses detallades amb un total per aprovar
+template	Itemised, with totals and payment notes	Amb conceptes, totals i notes de pagament
 	Items marked Ready work today.	Les opcions marcades com a Llest ja funcionen.
 	its alternate text is inside another element's and will never be read	el seu text alternatiu és dins del d'un altre element i no es llegirà mai
 	its alternate text, actual text or expansion has no language (Lang)	el seu text alternatiu, text real o expansió no té idioma (Lang)
@@ -1641,8 +1658,8 @@ calendar date	January	Gener
 	JavaScript and actions	JavaScript i accions
 	JavaScript Console	Consola de JavaScript
 	JavaScript console…	Consola de JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript està desactivat (Preferències > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript està desactivat (Preferències > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript està desactivat (Preferències > JavaScript).
 	JavaScript is turned off by your administrator.	L'administrador ha desactivat JavaScript.
 	JavaScript, e.g. getField("total").value	JavaScript, p. ex. getField("total").value
 	JBIG2 (lossless)	JBIG2 (sense pèrdua)
@@ -1714,6 +1731,7 @@ certificate	Key usage	Ús de la clau
 	Left:	Esquerra:
 	Less	Less
 	less than a minute left	queda menys d'un minut
+template	Letter	Carta
 	LI must be a child of L	LI ha de ser fill de L
 	Light	Clar
 	Light blue	Blau clar
@@ -1836,6 +1854,7 @@ calendar date	May	Maig
 	Measurement snapping	Ajust de mesura
 	Measuring tool	Eina de mesura
 	Medium	Mitjana
+template	Meeting minutes	Acta de reunió
 	Menu	Menú
 	Merge all windows	Combina totes les finestres
 	Merge data files into spreadsheet…	Combina fitxers de dades en un full de càlcul…
@@ -2290,6 +2309,18 @@ animation effects	On	Activats
 	Panel layout could not be restored: {error}	No s'ha pogut restaurar la disposició dels taulers: {error}
 	Panel move was not applied: {error}	No s'ha aplicat el moviment del tauler: {error}
 	Panels	Taulers
+	Papel can't check this signature yet: {}.	Papel encara no pot comprovar aquesta signatura: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel no s'ha tancat amb normalitat. Aquests documents tenien canvis desats automàticament:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel dibuixa sense processador gràfic, de manera que pot anar lent. Pot ajudar actualitzar el controlador gràfic.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	El Papel conserva el que estaves fent. Quan el selector de fitxers funcioni, tria Torna-ho a provar.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	El Papel cerca les biblioteques que instal·len els fabricants dels dispositius. Trieu-ne una només si no es troba el dispositiu.
+	Papel on GitHub	Papel a GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	El Papel obre la pàgina del proveïdor, on inicieu la sessió amb el CPF, el PIN i un codi d'un sol ús.
+	Papel web page	Pàgina web de Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funciona sense connexió. Sense telemetria, sense compte i sense processament al núvol tret que afegeixis un proveïdor.
+	Papel {c} is up to date.	Papel {c} està actualitzat.
+	Papel {v} is available.	Papel {v} està disponible.
+	Papel's own	El de Papel
 	Paper:	Paper:
 	Paragraph spacing	Paragraph spacing
 	Part of	Part de
@@ -2323,23 +2354,12 @@ animation effects	On	Activats
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 incrusta el perfil ICC de la condició d'impressió: tria un fitxer de perfil
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel encara no pot comprovar aquesta signatura: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel no s'ha tancat amb normalitat. Aquests documents tenien canvis desats automàticament:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel dibuixa sense processador gràfic, de manera que pot anar lent. Pot ajudar actualitzar el controlador gràfic.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	El Papel conserva el que estaves fent. Quan el selector de fitxers funcioni, tria Torna-ho a provar.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	El Papel cerca les biblioteques que instal·len els fabricants dels dispositius. Trieu-ne una només si no es troba el dispositiu.
-	Papel on GitHub	Papel a GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	El Papel obre la pàgina del proveïdor, on inicieu la sessió amb el CPF, el PIN i un codi d'un sol ús.
-	Papel web page	Pàgina web de Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funciona sense connexió. Sense telemetria, sense compte i sense processament al núvol tret que afegeixis un proveïdor.
-	Papel {c} is up to date.	Papel {c} està actualitzat.
-	Papel {v} is available.	Papel {v} està disponible.
-	Papel's own	El de Papel
 	People may need more time to respond. Check that nothing has a time limit.	És possible que les persones necessitin més temps per respondre. Comprova que res tingui un límit de temps.
 	Percentage	Percentatge
 	Perimeter	Perímetre
 	Permissions password	Contrasenya de permisos
 	Permitted actions after certifying	Accions permeses després de certificar
+template	Personal	Personal
 	Phone Number	Número de telèfon
 	Phone Numbers	Números de telèfon
 	Photo	Foto
@@ -2453,6 +2473,7 @@ animation effects	On	Activats
 	Producer	Productor
 	product (x)	producte (x)
 	Profile: {profile}	Perfil: {profile}
+template	Proof of payment, with the way it was paid	Justificant de pagament, amb la forma de pagament
 	Properties…	Propietats…
 	Protect	Protegeix
 	Protect & Standardize	Protegeix i estandarditza
@@ -2474,6 +2495,7 @@ certificate	Public key	Clau pública
 	Query the printer first to see what it supports.	Consulta primer la impressora per veure què admet.
 	Quit Papel	Surt del Papel
 	Quit {app}	Surt de {app}
+template	Quote	Pressupost
 	Radio	Botó d'opció
 	Radio button	Botó d'opció
 	Radio Button Properties	Propietats del botó d'opció
@@ -2495,6 +2517,7 @@ certificate	Public key	Clau pública
 	Reason: 	Motiu: 
 	Reasons: {reasons}	Motius: {reasons}
 	Reassign	Reassigna
+template	Receipt	Rebut
 	Recent	Recents
 	Recent colours	Colors recents
 	Recent files to keep	Recent files to keep
@@ -2541,6 +2564,7 @@ certificate	Public key	Clau pública
 	Refresh	Actualitza
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	Formulari d’inscripció
 	Registration marks	Marques de registre
 	Regularity	Regularitat
 	Rejected	Rebutjat
@@ -2741,6 +2765,7 @@ review-suggestion	Replacement text	Text de substitució
 	Run JavaScript	Executa JavaScript
 	Running action… file {d} of {t}	Executant l'acció… fitxer {d} de {t}
 	Runs the Accessibility Checker's rules	Executa les regles del verificador d'accessibilitat
+template	Résumé	Currículum
 calendar weekday	Sa	ds.
 	Safety margin (pt)	Marge de seguretat (pt)
 	Same as interface	Igual que la interfície
@@ -2961,6 +2986,7 @@ certificate	Serial number	Número de sèrie
 	Set Trapped to True	Estableix Trapped a True
 	Settings	Configuració
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	Set dies i un espai per al que importa
 	SHA-1 digest	Resum SHA-1
 certificate	SHA-1 digest	Resum SHA-1
 	SHA-256 digest	Resum SHA-256
@@ -3121,6 +3147,7 @@ key	Space	Espai
 	Start	Inici
 action wizard	Start	Inicia
 	Start Checking	Inicia la comprovació
+template	Start from a template	Comença des d’una plantilla
 	Start page number	Número de pàgina inicial
 	Status	Estat
 	Steps	Passos
@@ -3142,6 +3169,7 @@ action wizard	Start	Inicia
 	Strong	Forta
 	Structure Info	Informació d'estructura
 	Structure type {} doesn't map to a standard type	El tipus d'estructura {} no s'assigna a cap tipus estàndard
+template	Study notes	Apunts d’estudi
 	Style	Estil
 calendar weekday	Su	dg.
 	Subject	Assumpte
@@ -3581,6 +3609,7 @@ calendar weekday	Th	dj.
 	This document is trying to open a local file:	Aquest document intenta obrir un fitxer local:
 	This document isn't in a folder yet: save it first	Aquest document encara no és en cap carpeta: deseu-lo primer
 	This document isn't password-protected	Aquest document no està protegit amb contrasenya
+	This document's script is asking	L'script d'aquest document pregunta
 	This drawing exceeds the snapping limit; only the first paths are used.	Aquest dibuix supera el límit d'ajust; només s'utilitzen els primers traçats.
 	This field is locked. Unlock it to change its properties.	Aquest camp està bloquejat. Desbloqueja'l per canviar-ne les propietats.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	El tipus de lletra d'aquest camp no pot dibuixar “{c}” ({code}), de manera que Papel hi mostra un ?. El valor es desa i altres visors de PDF tornen a dibuixar el camp a partir d'ell.
@@ -3619,6 +3648,7 @@ calendar weekday	Th	dj.
 	This printer only prints in black and white.	Aquesta impressora només imprimeix en blanc i negre.
 	This printer only prints one-sided.	Aquesta impressora només imprimeix a una cara.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	El controlador d'aquesta impressora no accepta la configuració de doble cara d'altres programes, de manera que s'aplica la seva pròpia configuració. Canvia-la a Propietats…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Aquesta sol·licitud prové del document, no de Papel. Introduïu una contrasenya només si confieu en aquest document.
 	this signature can't be removed on its own	aquesta signatura no es pot eliminar tota sola
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Aquesta signatura utilitza RIPEMD-160, un algorisme de resum antic de 160 bits que ja no es recomana per a signatures. Encara es valida, però no s'hi ha de confiar.
@@ -3629,9 +3659,11 @@ calendar weekday	Th	dj.
 	Threshold	Threshold
 	Thumbnail size	Thumbnail size
 	Thumbnails	Miniatures
+template	Tick things off, with room for notes	Marca tasques, amb espai per a notes
 	Tile scale:	Escala de mosaic:
 	Time	Hora
 	Timed responses	Respostes cronometrades
+template	Timesheet	Full d’hores
 	Timestamp	Marca de temps
 	Timestamp server	Servidor de segellat de temps
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Els segells de temps i la informació de revocació necessiten l'aplicació d'escriptori. Desactiveu-los a Preferències > Signatures per signar aquí.
@@ -3834,6 +3866,7 @@ certificate	Version	Versió
 	watermark	marca d'aigua
 calendar weekday	We	dc.
 	Weak	Feble
+template	Weekly planner	Planificador setmanal
 	Welcome to Papel	Et donem la benvinguda a Papel
 	What takes up the space in this file, by kind of content.	El que ocupa l'espai d'aquest fitxer, per tipus de contingut.
 	What word or phrase would you like to search for?	Quina paraula o frase vols cercar?
@@ -4045,36 +4078,3 @@ calendar weekday	We	dc.
 	− Page {p}	− Pàgina {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	L'script d'aquest document pregunta
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Aquesta sol·licitud prové del document, no de Papel. Introduïu una contrasenya només si confieu en aquest document.
-template	Start from a template	Comença des d’una plantilla
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Pàgines tranquil·les i a punt per omplir a l’instant. Cadascuna és un PDF normal amb camps de formulari reals.
-template	Business	Negoci
-template	Forms	Formularis
-template	Personal	Personal
-template	Invoice	Factura
-template	Itemised, with totals and payment notes	Amb conceptes, totals i notes de pagament
-template	Quote	Pressupost
-template	An offer with terms and a place to accept it	Una oferta amb condicions i un espai per acceptar-la
-template	Receipt	Rebut
-template	Proof of payment, with the way it was paid	Justificant de pagament, amb la forma de pagament
-template	Letter	Carta
-template	A clean letterhead and a page to write on	Un capçal net i una pàgina per escriure
-template	Meeting minutes	Acta de reunió
-template	Attendees, decisions and who does what by when	Assistents, decisions i qui fa què i quan
-template	Registration form	Formulari d’inscripció
-template	Contact details, choices and a signature	Dades de contacte, opcions i signatura
-template	Timesheet	Full d’hores
-template	A week of hours, day by day	Una setmana d’hores, dia a dia
-template	Expense report	Informe de despeses
-template	Itemised expenses with a total to approve	Despeses detallades amb un total per aprovar
-template	Résumé	Currículum
-template	A calm two-column page about you	Una pàgina tranquil·la en dues columnes sobre tu
-template	Weekly planner	Planificador setmanal
-template	Seven days and a space for what matters	Set dies i un espai per al que importa
-template	Checklist	Llista de tasques
-template	Tick things off, with room for notes	Marca tasques, amb espai per a notes
-template	Study notes	Apunts d’estudi
-template	Cues, notes and a summary, in three zones	Paraules clau, apunts i resum, en tres zones
-template	Certificate	Certificat
-template	A landscape page to recognise an achievement	Una pàgina apaïsada per reconèixer un assoliment

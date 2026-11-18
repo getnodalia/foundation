@@ -10,6 +10,7 @@
 # Clean room: every entry was written from the plain meaning of the English text in ordinary
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
+
 	  Fixed date (empty = update automatically):	  Date fixe (vide = mise à jour automatique) :
 	  Footer text:	  Texte de pied de page :
 	  Present  	  Présenter  
@@ -61,8 +62,8 @@
 	Apply Animation	Appliquer l'animation
 	Apply Design Idea	Appliquer l'idée de conception
 	Apply only to this picture	Appliquer uniquement à cette image
-	Apply to All	Appliquer à tous
 	Apply To All	Appliquer à tous
+	Apply to All	Appliquer à tous
 	Apply\nTo All	Appliquer\nà tous
 	Artistic Effects	Effets artistiques
 	Artistic\nEffects	Effets\nartistiques
@@ -115,9 +116,17 @@
 	Clear All Formatting	Effacer toute la mise en forme
 	Click a colour in the picture to make it transparent	Cliquez sur une couleur dans l'image pour la rendre transparente
 	Click a symbol to insert it at the insertion point.	Cliquez sur un symbole pour l'insérer au point d'insertion.
+	Click icon to add chart	Cliquez sur l'icône pour ajouter un graphique
+	Click icon to add media	Cliquez sur l'icône pour ajouter un média
+	Click icon to add picture	Cliquez sur l'icône pour ajouter une image
+	Click icon to add SmartArt graphic	Cliquez sur l'icône pour ajouter un graphique SmartArt
+	Click icon to add table	Cliquez sur l'icône pour ajouter un tableau
 	Click the slide to take the colour under the pointer	Cliquez sur la diapositive pour prélever la couleur sous le pointeur
+	Click to add first slide	Cliquez pour ajouter la première diapositive
 	Click to add notes	Cliquez pour ajouter des notes
+	Click to add subtitle	Cliquez pour ajouter un sous-titre
 	Click to add text	Cliquez pour ajouter du texte
+	Click to add title	Cliquez pour ajouter un titre
 	Click to change this one; Shift-click to change all	Cliquez pour modifier celle-ci ; Maj+clic pour toutes les modifier
 	Close Path	Fermer le tracé
 	Close\nMaster View	Fermer le\nmode Masque
@@ -158,9 +167,6 @@
 	Date & Time	Date et heure
 	Date &\nTime	Date et\nheure
 	Date and time	Date et heure
-	Lámina has no accounts: there is nothing to sign in to, and your presentations stay on your device.	Lámina n'utilise pas de compte : aucune connexion n'est nécessaire, et vos présentations restent sur votre appareil.
-	Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina imprime via un PDF : celui-ci est téléchargé, prêt à être imprimé depuis votre navigateur ou votre lecteur PDF.
-	Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina imprime via un PDF : il s'ouvre dans votre lecteur PDF, où vous choisissez l'imprimante.
 	Decrease List Level	Diminuer le niveau de la liste
 	Decrease {label}	Diminuer {label}
 	Default tab stops (in):	Tabulations par défaut (pouces) :
@@ -265,8 +271,8 @@
 	Heading:	Titre :
 	Heavy	Épais
 	Height ({abbr}):	Hauteur ({abbr}) :
-	Hide background graphics	Masquer les graphiques d'arrière-plan
 	Hide Background Graphics	Masquer les graphiques d'arrière-plan
+	Hide background graphics	Masquer les graphiques d'arrière-plan
 	Hide During Show	Masquer pendant la présentation
 	Hide Slide	Masquer la diapositive
 	Hide\nSlide	Masquer la\ndiapositive
@@ -325,6 +331,9 @@
 	Loop continuously until 'Esc'	Boucle continue jusqu'à Échap
 	Loop forever	Boucle infinie
 	Loop until Stopped	Boucle jusqu'à l'arrêt
+	Lámina has no accounts: there is nothing to sign in to, and your presentations stay on your device.	Lámina n'utilise pas de compte : aucune connexion n'est nécessaire, et vos présentations restent sur votre appareil.
+	Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina imprime via un PDF : celui-ci est téléchargé, prêt à être imprimé depuis votre navigateur ou votre lecteur PDF.
+	Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina imprime via un PDF : il s'ouvre dans votre lecteur PDF, où vous choisissez l'imprimante.
 	Margins (pt)	Marges (pt)
 	Mark as decorative	Marquer comme décoratif
 	Match case	Respecter la casse
@@ -559,8 +568,8 @@
 	Size and Position	Taille et position
 	Size and Position…	Taille et position…
 	Slide Master	Masque de diapositive
-	Slide number	Numéro de diapositive
 	Slide Number	Numéro de diapositive
+	Slide number	Numéro de diapositive
 	Slide Show	Diaporama
 	Slide Size	Taille de la diapositive
 	Slide Sorter	Tri des diapositives
@@ -655,8 +664,8 @@
 	Window title bar	Barre de titre de la fenêtre
 	With	Avec
 	With:	Avec :
-	Wrap text in shape	Renvoyer le texte à la ligne dans la forme
 	Wrap Text in Shape	Renvoyer le texte à la ligne dans la forme
+	Wrap text in shape	Renvoyer le texte à la ligne dans la forme
 	Your name (comments):	Votre nom (commentaires) :
 	Zoom level	Niveau de zoom
 	Zoom to	Zoomer sur

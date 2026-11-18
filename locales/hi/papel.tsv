@@ -52,6 +52,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	बुकमार्क अपने अंदर नहीं खिसकाया जा सकता
 	A button	एक बटन
+template	A calm two-column page about you	आपके बारे में दो स्तंभों वाला एक शांत पन्ना
+template	A clean letterhead and a page to write on	साफ़ लेटरहेड और लिखने के लिए एक पन्ना
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust में लिखा गया एक क्लीन-रूम, ओपन-सोर्स पीडीएफ़ ऐप्लिकेशन। MIT OR Apache-2.0।
 	A colour on this page couldn't be computed and is shown in a fallback colour.	इस पृष्ठ पर एक रंग की गणना नहीं की जा सकी, इसलिए उसे एक वैकल्पिक रंग में दिखाया गया है।
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	एक कॉलम बहुत संकरा है: क्षेत्र को चौड़ा करें, कॉलम को उसका बड़ा हिस्सा दें, या कम कॉलम या कॉलमों के बीच कम दूरी रखें
@@ -63,6 +65,7 @@
 	a field named {name} already exists	{name} नाम का फ़ील्ड पहले से मौजूद है
 	A font isn't embedded	एक फ़ॉन्ट एम्बेड नहीं किया गया है
 	A form field has additional actions	एक फ़ॉर्म फ़ील्ड में अतिरिक्त क्रियाएँ हैं
+template	A landscape page to recognise an achievement	उपलब्धि को सम्मान देने के लिए एक आड़ा पन्ना
 	A link	एक लिंक
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	टैबों के बाईं ओर एक लोगो या नाम, जहाँ शीर्षक पट्टी उसे दिखाती: Papel का अपना, या आपकी कंपनी का।
@@ -80,6 +83,7 @@
 	a table has 1 to {max} columns	तालिका में 1 से {max} कॉलम होते हैं
 	a table has 1 to {max} rows	तालिका में 1 से {max} पंक्तियाँ होती हैं
 	A table that runs across pages stays together; the pages follow one another down the sheet.	सभी पृष्ठों में फैली तालिका एक साथ रहती है; पृष्ठ शीट पर एक के बाद एक नीचे आते हैं।
+template	A week of hours, day by day	एक सप्ताह के घंटे, दिन-दर-दिन
 	A {} action isn't allowed	{} क्रिया की अनुमति नहीं है
 	A {} annotation has additional actions	{} एनोटेशन में अतिरिक्त क्रियाएँ हैं
 	A {} annotation has no appearance stream	{} एनोटेशन में कोई अपीयरेंस स्ट्रीम नहीं है
@@ -273,6 +277,7 @@
 	An embedded file has no AFRelationship	एक एम्बेडेड फ़ाइल में AFRelationship नहीं है
 	An image asks to be interpolated	एक छवि इंटरपोलेशन माँगती है
 	An image has alternates or OPI information	एक छवि के वैकल्पिक रूप या OPI जानकारी मौजूद हैं
+template	An offer with terms and a place to accept it	शर्तों और स्वीकार करने की जगह के साथ एक प्रस्ताव
 	An open-source PDF workbench — local, private, and scriptable.	एक ओपन-सोर्स पीडीएफ़ वर्कबेंच — स्थानीय, निजी और स्क्रिप्टेबल।
 	and {n} more	और {n} और
 	Angle	कोण
@@ -332,6 +337,7 @@ calendar date	April	अप्रैल
 	Attachments	अनुलग्नक
 	Attachments panel	संलग्नक पैनल
 	Attachments Panel and Page	अनुलग्नक पैनल और पृष्ठ
+template	Attendees, decisions and who does what by when	उपस्थित लोग, निर्णय और कौन क्या कब तक करेगा
 	Audit space usage	स्थान उपयोग का ऑडिट करें
 	Audit space usage…	स्थान उपयोग का ऑडिट करें…
 	August	अगस्त
@@ -409,6 +415,7 @@ certificate	Basic constraints	मूल बाधाएँ
 	Browser's print dialog	ब्राउज़र का प्रिंट संवाद
 	Browse…	ब्राउज़ करें…
 	Bulleted list	Bulleted list
+template	Business	व्यवसाय
 	Butt	बट
 	Button	बटन
 	Button is checked by default	बटन डिफ़ॉल्ट रूप से चुना हुआ है
@@ -421,6 +428,7 @@ certificate	Basic constraints	मूल बाधाएँ
 	Calculation order	Calculation order
 	Calibrate from two points	दो बिंदुओं से कैलिब्रेट करें
 	Callout	कॉलआउट
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	शांत, तैयार पन्ने जिन्हें आप तुरंत भर सकते हैं। हर एक असली फ़ॉर्म फ़ील्ड वाला सामान्य PDF है।
 	Can't be read: {e}	पढ़ा नहीं जा सकता: {e}
 	Can't save as {level}; nothing was changed:	{level} के रूप में सहेजा नहीं जा सकता; कुछ भी नहीं बदला गया:
 	Cancel	रद्द करें
@@ -444,6 +452,7 @@ certificate	Basic constraints	मूल बाधाएँ
 	Centre point	केंद्र बिंदु
 	Centre points	केंद्र बिंदु
 	Certificate	प्रमाणपत्र
+template	Certificate	प्रमाणपत्र
 	Certificate authority	प्रमाणपत्र प्राधिकरण
 	Certificate encryption will be applied when you save	सहेजते समय प्रमाणपत्र एन्क्रिप्शन लागू होगा
 	Certificate Signing	प्रमाणपत्र हस्ताक्षर
@@ -515,6 +524,7 @@ certificate	Basic constraints	मूल बाधाएँ
 	Checking pages…	पृष्ठों की जाँच हो रही है…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	संरचना जाँची जा रही है… अब तक {n} ऑब्जेक्ट
+template	Checklist	चेकलिस्ट
 	Checkmark	चेकमार्क
 	Choose a digital ID file	डिजिटल आईडी फ़ाइल चुनें
 	Choose a digital ID.	कोई डिजिटल आईडी चुनें।
@@ -658,6 +668,7 @@ certificate	Basic constraints	मूल बाधाएँ
 	Connected lines	जुड़ी रेखाएँ
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	कंसोल
+template	Contact details, choices and a signature	संपर्क विवरण, विकल्प और हस्ताक्षर
 	Content copying	सामग्री कॉपी करना
 	Content copying for accessibility	पहुँच के लिए सामग्री कॉपी करना
 	Content Streams	कंटेंट स्ट्रीम
@@ -791,6 +802,7 @@ certificate	Basic constraints	मूल बाधाएँ
 	Crop scanner borders to the paper edge	स्कैनर के किनारों को काग़ज़ के किनारे तक काटें
 	Cross	क्रॉस
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	कीवर्ड, नोट्स और सारांश, तीन हिस्सों में
 	Currency symbol:	मुद्रा प्रतीक:
 	Current page	वर्तमान पृष्ठ
 	Current page ({n})	मौजूदा पृष्ठ ({n})
@@ -947,6 +959,7 @@ key	Delete	Delete
 	Document timestamp	दस्तावेज़ टाइमस्टैम्प
 	Document Title	दस्तावेज़ का शीर्षक
 	Document title is showing in title bar	दस्तावेज़ शीर्षक शीर्षक पट्टी में दिख रहा है
+	Document: {name}	दस्तावेज़: {name}
 	Documents	दस्तावेज़
 	Documents and view	दस्तावेज़ और दृश्य
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 से अधिक पृष्ठों वाले दस्तावेज़ों को नेविगेशन के लिए बुकमार्क चाहिए। मुख्य अनुभागों के लिए बुकमार्क जोड़ें।
@@ -1112,6 +1125,7 @@ key	Esc	Esc
 	Expand tag	टैग विस्तृत करें
 	Expand top-level bookmarks	शीर्ष-स्तर के बुकमार्क विस्तृत करें
 	Expand {folder}	{folder} विस्तृत करें
+template	Expense report	व्यय रिपोर्ट
 	Expires {date}	{date} को समाप्त
 	Explain	स्पष्ट करें
 	Export	निर्यात करें
@@ -1315,6 +1329,7 @@ calendar date	February	फ़रवरी
 	Format text	पाठ स्वरूपित करें
 	Format:	प्रारूप:
 	Forms	फ़ॉर्म
+template	Forms	फ़ॉर्म
 	Forms & Signatures	फ़ॉर्म और हस्ताक्षर
 	Forms and signing	फ़ॉर्म और हस्ताक्षर
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	सूत्रों और इसी तरह के गैर-पाठ तत्वों को वैकल्पिक पाठ चाहिए। उनमें वैकल्पिक पाठ जोड़ें।
@@ -1386,8 +1401,8 @@ calendar weekday	Fr	शुक्र
 	Hide layer	परत छिपाएँ
 	Hide menu bar	मेन्यू बार छिपाएँ
 	Hide Others	अन्य छुपाएं
-	Hide password	पासवर्ड छिपाएँ
 	Hide Papel	Papel छिपाएँ
+	Hide password	पासवर्ड छिपाएँ
 	Hide template {name}	टेम्पलेट {name} छिपाएँ
 	Hide toolbars	टूलबार छिपाएँ
 	Hide window controls	विंडो नियंत्रण छिपाएँ
@@ -1494,6 +1509,7 @@ certificate	Intended usage	अभिप्रेत उपयोग
 	Inverted page background	उलटे पृष्ठ की पृष्ठभूमि
 	Inverted text	उलटा पाठ
 	Invisible Rectangle	अदृश्य आयत
+template	Invoice	चालान
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	अनियमित तालिकाएँ कोशिका नेविगेशन में भ्रम पैदा करती हैं। हर पंक्ति को समान संख्या में कोशिकाएँ दें (स्पैन गिनते हुए)।
 	is available	उपलब्ध है
 	is not available yet	अभी उपलब्ध नहीं है
@@ -1511,6 +1527,8 @@ certificate	Issuer	जारीकर्ता
 	Italic	इटैलिक
 	Item List	मद सूची
 	Item:	मद:
+template	Itemised expenses with a total to approve	स्वीकृति के लिए कुल राशि के साथ मदवार व्यय
+template	Itemised, with totals and payment notes	मदवार, कुल और भुगतान संबंधी टिप्पणियों के साथ
 	Items marked Ready work today.	जिन आइटम पर “तैयार” चिह्न है वे आज ही काम करते हैं।
 	its alternate text is inside another element's and will never be read	उसका वैकल्पिक पाठ किसी अन्य तत्व के वैकल्पिक पाठ के भीतर है और कभी पढ़ा नहीं जाएगा
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.
@@ -1520,8 +1538,8 @@ calendar date	January	जनवरी
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript कंसोल
 	JavaScript console…	JavaScript कंसोल…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript बंद है (प्राथमिकताएँ > JavaScript)।
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript बंद है (प्राथमिकताएँ → JavaScript)।
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript बंद है (प्राथमिकताएँ > JavaScript)।
 	JavaScript is turned off by your administrator.	आपके व्यवस्थापक ने JavaScript बंद किया है।
 	JavaScript, e.g. getField("total").value	JavaScript, जैसे getField("total").value
 	JBIG2 (lossless)	JBIG2 (हानिरहित)
@@ -1589,6 +1607,7 @@ certificate	Key usage	कुंजी उपयोग
 	Left:	बाएँ:
 	Less	Less
 	less than a minute left	एक मिनट से कम बचा है
+template	Letter	पत्र
 	LI must be a child of L	LI को L की संतान होना चाहिए
 	Light	हल्का
 	Light blue	हल्का नीला
@@ -1708,6 +1727,7 @@ calendar date	May	मई
 	Measurement snapping	मापन स्नैपिंग
 	Measuring tool	मापन टूल
 	Medium	मध्यम
+template	Meeting minutes	बैठक का कार्यवृत्त
 	Menu	मेनू
 	Merge all windows	सभी विंडो मिलाएँ
 	Merge data files into spreadsheet…	डेटा फ़ाइलों को स्प्रेडशीट में मर्ज करें…
@@ -2131,6 +2151,18 @@ animation effects	On	चालू
 	Panel layout could not be restored: {error}	पैनल लेआउट पुनर्स्थापित नहीं किया जा सका: {error}
 	Panel move was not applied: {error}	पैनल का स्थानांतरण लागू नहीं हुआ: {error}
 	Panels	पैनल
+	Papel can't check this signature yet: {}.	Papel अभी इस हस्ताक्षर की जाँच नहीं कर सकता: {}।
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel सही ढंग से बंद नहीं हुआ। इन दस्तावेज़ों के बदलाव स्वतः सहेजे गए थे:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel बिना ग्राफ़िक्स प्रोसेसर के चित्र बना रहा है, इसलिए धीमा चल सकता है। ग्राफ़िक्स ड्राइवर अपडेट करने से मदद मिल सकती है।
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel आपका चल रहा काम सुरक्षित रख रहा है। फ़ाइल चयनकर्ता काम करने लगे, तो पुनः प्रयास करें चुनें।
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel उन लाइब्रेरी को खोजता है जिन्हें डिवाइस निर्माता इंस्टॉल करते हैं। केवल तभी कोई चुनें जब आपका डिवाइस न मिले।
+	Papel on GitHub	GitHub पर Papel
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel प्रदाता का पेज खोलता है, जहाँ आप अपने CPF, पिन और एक-बार के कोड से साइन इन करते हैं।
+	Papel web page	Papel वेबपेज
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel ऑफ़लाइन काम करता है। जब तक आप कोई प्रोवाइडर न जोड़ें, न टेलीमेट्री है, न खाता और न ही क्लाउड प्रोसेसिंग।
+	Papel {c} is up to date.	Papel {c} अद्यतन है।
+	Papel {v} is available.	Papel {v} उपलब्ध है।
+	Papel's own	Papel का अपना
 	Paper:	कागज़:
 	Paragraph spacing	Paragraph spacing
 	Part of	इसका हिस्सा
@@ -2162,23 +2194,12 @@ animation effects	On	चालू
 	PDF, images, text and Office documents	PDF, छवियाँ, टेक्स्ट और Office दस्तावेज़
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel अभी इस हस्ताक्षर की जाँच नहीं कर सकता: {}।
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel सही ढंग से बंद नहीं हुआ। इन दस्तावेज़ों के बदलाव स्वतः सहेजे गए थे:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel बिना ग्राफ़िक्स प्रोसेसर के चित्र बना रहा है, इसलिए धीमा चल सकता है। ग्राफ़िक्स ड्राइवर अपडेट करने से मदद मिल सकती है।
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel आपका चल रहा काम सुरक्षित रख रहा है। फ़ाइल चयनकर्ता काम करने लगे, तो पुनः प्रयास करें चुनें।
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel उन लाइब्रेरी को खोजता है जिन्हें डिवाइस निर्माता इंस्टॉल करते हैं। केवल तभी कोई चुनें जब आपका डिवाइस न मिले।
-	Papel on GitHub	GitHub पर Papel
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel प्रदाता का पेज खोलता है, जहाँ आप अपने CPF, पिन और एक-बार के कोड से साइन इन करते हैं।
-	Papel web page	Papel वेबपेज
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel ऑफ़लाइन काम करता है। जब तक आप कोई प्रोवाइडर न जोड़ें, न टेलीमेट्री है, न खाता और न ही क्लाउड प्रोसेसिंग।
-	Papel {c} is up to date.	Papel {c} अद्यतन है।
-	Papel {v} is available.	Papel {v} उपलब्ध है।
-	Papel's own	Papel का अपना
 	People may need more time to respond. Check that nothing has a time limit.	जवाब देने में लोगों को अधिक समय चाहिए हो सकता है। जाँचें कि किसी चीज़ की समय सीमा न हो।
 	Percentage	प्रतिशत
 	Perimeter	परिमाप
 	Permissions password	अनुमति पासवर्ड
 	Permitted actions after certifying	प्रमाणित करने के बाद अनुमत क्रियाएँ
+template	Personal	व्यक्तिगत
 	Phone Number	फ़ोन नंबर
 	Phone Numbers	फ़ोन नंबर
 	Photo	फ़ोटो
@@ -2287,6 +2308,7 @@ animation effects	On	चालू
 	Private data of other applications	अन्य ऐप्लिकेशन का निजी डेटा
 	Producer	प्रोड्यूसर
 	product (x)	गुणनफल (x)
+template	Proof of payment, with the way it was paid	भुगतान के तरीके के साथ भुगतान का प्रमाण
 	Properties…	प्रॉपर्टीज़…
 	Protect	सुरक्षित करें
 	Protect & Standardize	सुरक्षित और मानकीकृत करें
@@ -2308,6 +2330,7 @@ certificate	Public key	सार्वजनिक कुंजी
 	Query the printer first to see what it supports.	पहले प्रिंटर से पूछें कि वह क्या सपोर्ट करता है।
 	Quit Papel	Papel बंद करें
 	Quit {app}	{app} बंद करें
+template	Quote	कोटेशन
 	Radio	रेडियो
 	Radio button	रेडियो बटन
 	Radio Button Properties	रेडियो बटन गुण
@@ -2329,6 +2352,7 @@ certificate	Public key	सार्वजनिक कुंजी
 	Reason: 	कारण: 
 	Reasons: {reasons}	कारण: {reasons}
 	Reassign	फिर से असाइन करें
+template	Receipt	रसीद
 	Recent	हाल की फ़ाइलें
 	Recent colours	हाल के रंग
 	Recent files to keep	Recent files to keep
@@ -2375,6 +2399,7 @@ certificate	Public key	सार्वजनिक कुंजी
 	Refresh	ताज़ा करें
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	पंजीकरण फ़ॉर्म
 	Registration marks	रजिस्ट्रेशन मार्क
 	Regularity	नियमितता
 	Rejected	अस्वीकृत
@@ -2566,6 +2591,7 @@ certificate	Public key	सार्वजनिक कुंजी
 	Run form script	फ़ॉर्म स्क्रिप्ट चलाएँ
 	Run JavaScript	JavaScript चलाएँ
 	Running action… file {d} of {t}	क्रिया चल रही है… फ़ाइल {t} में से {d}
+template	Résumé	बायोडेटा
 calendar weekday	Sa	शनि
 	Safety margin (pt)	सुरक्षा मार्जिन (pt)
 	Same as interface	इंटरफ़ेस के समान
@@ -2778,6 +2804,7 @@ certificate	Serial number	क्रमांक
 	Set to zero	शून्य पर सेट करें
 	Settings	सेटिंग्स
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	सात दिन और ज़रूरी बातों के लिए जगह
 	SHA-1 digest	SHA-1 डाइजेस्ट
 certificate	SHA-1 digest	SHA-1 डाइजेस्ट
 	SHA-256 digest	SHA-256 डाइजेस्ट
@@ -2934,6 +2961,7 @@ key	Space	स्पेस
 	Start	प्रारंभ करें
 action wizard	Start	प्रारंभ करें
 	Start Checking	जाँच शुरू करें
+template	Start from a template	टेम्पलेट से शुरू करें
 	Start page number	प्रारंभिक पृष्ठ संख्या
 	Status	स्थिति
 	Steps	चरण
@@ -2954,6 +2982,7 @@ action wizard	Start	प्रारंभ करें
 	Stroke colour	स्ट्रोक रंग
 	Strong	मज़बूत
 	Structure Info	संरचना जानकारी
+template	Study notes	अध्ययन नोट्स
 	Style	शैली
 calendar weekday	Su	रवि
 	Subject	विषय
@@ -3313,6 +3342,7 @@ calendar weekday	Th	गुरु
 	This document is trying to open a local file:	यह दस्तावेज़ एक स्थानीय फ़ाइल खोलने का प्रयास कर रहा है:
 	This document isn't in a folder yet: save it first	यह दस्तावेज़ अभी किसी फ़ोल्डर में नहीं है: पहले इसे सहेजें
 	This document isn't password-protected	यह दस्तावेज़ पासवर्ड-सुरक्षित नहीं है
+	This document's script is asking	इस दस्तावेज़ की स्क्रिप्ट पूछ रही है
 	This drawing exceeds the snapping limit; only the first paths are used.	यह रेखाचित्र स्नैपिंग सीमा से बड़ा है; केवल पहले पथ ही उपयोग में आते हैं।
 	This field is locked. Unlock it to change its properties.	यह फ़ील्ड लॉक है। इसके गुण बदलने के लिए इसे अनलॉक करें।
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	इस फ़ील्ड का फ़ॉन्ट “{c}” ({code}) नहीं बना सकता, इसलिए Papel उसकी जगह ? दिखाता है। मान सहेजा गया है, और दूसरे पीडीएफ़ व्यूअर उसी से फ़ील्ड दोबारा बनाते हैं।
@@ -3350,6 +3380,7 @@ calendar weekday	Th	गुरु
 	This printer only prints in black and white.	यह प्रिंटर केवल श्वेत-श्याम में प्रिंट करता है।
 	This printer only prints one-sided.	यह प्रिंटर केवल एक तरफ़ प्रिंट करता है।
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	इस प्रिंटर का ड्राइवर दूसरे प्रोग्रामों से दोतरफ़ा सेटिंग नहीं लेता, इसलिए उसकी अपनी सेटिंग लागू रहती है। इसे “गुण…” में बदलें।…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	यह अनुरोध दस्तावेज़ से आया है, Papel से नहीं। पासवर्ड तभी दर्ज करें जब आपको इस दस्तावेज़ पर भरोसा हो।
 	this signature can't be removed on its own	इस हस्ताक्षर को अकेले नहीं हटाया जा सकता
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	यह हस्ताक्षर RIPEMD-160 का उपयोग करता है, जो एक पुराना 160-बिट हैश एल्गोरिदम है और हस्ताक्षरों के लिए अब अनुशंसित नहीं है। यह अब भी सत्यापित होता है, पर इस पर भरोसा नहीं करना चाहिए।
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	यह हस्ताक्षर SHA-1 का उपयोग करता है, जो एक कमज़ोर हैश एल्गोरिदम है: इसमें टकराव प्रदर्शित किए जा चुके हैं। यह अब भी सत्यापित होता है, क्योंकि कई वर्षों पहले हस्ताक्षरित दस्तावेज़ इसका उपयोग करते हैं, पर इस पर भरोसा नहीं करना चाहिए।
@@ -3359,9 +3390,11 @@ calendar weekday	Th	गुरु
 	Threshold	Threshold
 	Thumbnail size	Thumbnail size
 	Thumbnails	थंबनेल
+template	Tick things off, with room for notes	कार्यों पर निशान लगाएँ, नोट्स के लिए जगह के साथ
 	Tile scale:	टाइल पैमाना:
 	Time	समय
 	Timed responses	समय-सीमित उत्तर
+template	Timesheet	टाइमशीट
 	Timestamp	टाइमस्टैम्प
 	Timestamp server	टाइमस्टैम्प सर्वर
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	टाइमस्टैम्प और निरस्तीकरण जानकारी के लिए डेस्कटॉप ऐप चाहिए। यहाँ हस्ताक्षर करने के लिए उन्हें प्राथमिकताएँ > हस्ताक्षर में बंद करें।
@@ -3559,6 +3592,7 @@ certificate	Version	संस्करण
 	watermark	वॉटरमार्क
 calendar weekday	We	बुध
 	Weak	कमज़ोर
+template	Weekly planner	साप्ताहिक योजनाकार
 	Welcome to Papel	Papel में आपका स्वागत है
 	What takes up the space in this file, by kind of content.	इस फ़ाइल में स्थान किस प्रकार की सामग्री ने घेरा है, यह दिखाता है।
 	What word or phrase would you like to search for?	आप कौन-सा शब्द या वाक्यांश खोजना चाहेंगे?
@@ -3735,37 +3769,3 @@ calendar weekday	We	बुध
 	− Page {p}	− पृष्ठ {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	इस दस्तावेज़ की स्क्रिप्ट पूछ रही है
-	Document: {name}	दस्तावेज़: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	यह अनुरोध दस्तावेज़ से आया है, Papel से नहीं। पासवर्ड तभी दर्ज करें जब आपको इस दस्तावेज़ पर भरोसा हो।
-template	Start from a template	टेम्पलेट से शुरू करें
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	शांत, तैयार पन्ने जिन्हें आप तुरंत भर सकते हैं। हर एक असली फ़ॉर्म फ़ील्ड वाला सामान्य PDF है।
-template	Business	व्यवसाय
-template	Forms	फ़ॉर्म
-template	Personal	व्यक्तिगत
-template	Invoice	चालान
-template	Itemised, with totals and payment notes	मदवार, कुल और भुगतान संबंधी टिप्पणियों के साथ
-template	Quote	कोटेशन
-template	An offer with terms and a place to accept it	शर्तों और स्वीकार करने की जगह के साथ एक प्रस्ताव
-template	Receipt	रसीद
-template	Proof of payment, with the way it was paid	भुगतान के तरीके के साथ भुगतान का प्रमाण
-template	Letter	पत्र
-template	A clean letterhead and a page to write on	साफ़ लेटरहेड और लिखने के लिए एक पन्ना
-template	Meeting minutes	बैठक का कार्यवृत्त
-template	Attendees, decisions and who does what by when	उपस्थित लोग, निर्णय और कौन क्या कब तक करेगा
-template	Registration form	पंजीकरण फ़ॉर्म
-template	Contact details, choices and a signature	संपर्क विवरण, विकल्प और हस्ताक्षर
-template	Timesheet	टाइमशीट
-template	A week of hours, day by day	एक सप्ताह के घंटे, दिन-दर-दिन
-template	Expense report	व्यय रिपोर्ट
-template	Itemised expenses with a total to approve	स्वीकृति के लिए कुल राशि के साथ मदवार व्यय
-template	Résumé	बायोडेटा
-template	A calm two-column page about you	आपके बारे में दो स्तंभों वाला एक शांत पन्ना
-template	Weekly planner	साप्ताहिक योजनाकार
-template	Seven days and a space for what matters	सात दिन और ज़रूरी बातों के लिए जगह
-template	Checklist	चेकलिस्ट
-template	Tick things off, with room for notes	कार्यों पर निशान लगाएँ, नोट्स के लिए जगह के साथ
-template	Study notes	अध्ययन नोट्स
-template	Cues, notes and a summary, in three zones	कीवर्ड, नोट्स और सारांश, तीन हिस्सों में
-template	Certificate	प्रमाणपत्र
-template	A landscape page to recognise an achievement	उपलब्धि को सम्मान देने के लिए एक आड़ा पन्ना

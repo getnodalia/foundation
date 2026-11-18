@@ -45,6 +45,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	ஒரு புத்தகக்குறியைத் தனக்குள்ளேயே நகர்த்த இயலாது
 	A button	ஒரு பொத்தான்
+template	A calm two-column page about you	உங்களைப் பற்றிய இரு பத்திகளுடன் ஒரு அமைதியான பக்கம்
+template	A clean letterhead and a page to write on	தூய்மையான கடிதத்தலைப்பும் எழுத ஒரு பக்கமும்
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust-இல் எழுதப்பட்ட, தூய அறை முறையிலான திறந்த மூல PDF பயன்பாடு. MIT OR Apache-2.0.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	ஒரு நெடுவரிசை மிகக் குறுகியது: பகுதியை அகலமாக்கவும், நெடுவரிசைக்கு அதிகமாக ஒதுக்கவும், அல்லது குறைவான நெடுவரிசைகள் அல்லது குறைந்த நெடுவரிசை இடைவெளியைப் பயன்படுத்தவும்
 	A diagonal CONFIDENTIAL watermark on every page.	ஒவ்வொரு பக்கத்திலும் குறுக்காக "ரகசியம்" எனும் நீர்க்குறி.
@@ -53,6 +55,7 @@
 	a field named {name} already exists	{name} என்ற பெயரில் ஒரு புலம் ஏற்கனவே உள்ளது
 	A font isn't embedded	ஓர் எழுத்துரு உட்பொதிக்கப்படவில்லை
 	A form field has additional actions	ஒரு படிவப் புலத்தில் கூடுதல் செயல்கள் உள்ளன
+template	A landscape page to recognise an achievement	ஒரு சாதனையை அங்கீகரிக்க ஒரு அகலவாட்டுப் பக்கம்
 	A link	ஓர் இணைப்பு
 	A picture covers page {pages} (a scan?), so the background won't show there.	பக்கம் {pages} ஐ ஒரு படம் மூடுகிறது (ஸ்கேனா?), எனவே அங்கே பின்னணி தெரியாது.
 	A script	ஒரு ஸ்கிரிப்ட்
@@ -62,6 +65,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	சுருக்கம் அட்டவணையின் நோக்கத்தையும் அமைப்பையும் விவரிக்கிறது. ஒவ்வொரு அட்டவணைக்கும் Summary பண்புக்கூறைச் சேர்க்கவும்.
 	a table has 1 to {max} columns	ஓர் அட்டவணையில் 1 முதல் {max} வரை நெடுவரிசைகள் இருக்கலாம்
 	a table has 1 to {max} rows	ஓர் அட்டவணையில் 1 முதல் {max} வரை வரிசைகள் இருக்கலாம்
+template	A week of hours, day by day	ஒரு வாரத்தின் மணிநேரங்கள், நாள் வாரியாக
 	A {} action isn't allowed	{} செயல் அனுமதிக்கப்படுவதில்லை
 	A {} annotation has additional actions	ஒரு {} குறிப்பில் கூடுதல் செயல்கள் உள்ளன
 	A {} annotation has no appearance stream	ஒரு {} குறிப்புக்குத் தோற்ற ஸ்ட்ரீம் இல்லை
@@ -229,6 +233,7 @@
 	An embedded file has no AFRelationship	ஒரு உட்பொதிந்த கோப்பில் AFRelationship இல்லை
 	An image asks to be interpolated	ஒரு படம் இடைச்செருகல் செய்யக் கோருகிறது
 	An image has alternates or OPI information	ஒரு படத்தில் மாற்றுகள் அல்லது OPI தகவல் உள்ளது
+template	An offer with terms and a place to accept it	நிபந்தனைகளுடனும் ஏற்றுக்கொள்ள இடத்துடனும் ஒரு சலுகை
 	An open-source PDF workbench — local, private, and scriptable.	திறந்த மூல PDF பணிமேடை — உள்ளூர், தனிப்பட்ட, ஸ்கிரிப்ட் செய்யக்கூடியது.
 	and {n} more	மேலும் {n}
 	Angle	கோணம்
@@ -279,6 +284,7 @@ calendar date	April	ஏப்ரல்
 	Attachment	இணைப்பு
 	Attachments	இணைப்புகள்
 	Attachments Panel and Page	இணைப்புப் பலகமும் பக்கமும்
+template	Attendees, decisions and who does what by when	பங்கேற்பாளர்கள், முடிவுகள், யார் எதை எப்போது செய்வார்கள்
 	Audit space usage	இட பயன்பாட்டைத் தணிக்கை செய்
 	Audit space usage…	இட பயன்பாட்டைத் தணிக்கை செய்…
 	August	ஆகஸ்ட்
@@ -337,6 +343,7 @@ certificate	Basic constraints	அடிப்படைக் கட்டுப�
 	Browser's print dialog	உலாவியின் அச்சு உரையாடல்
 	Browse…	உலாவு…
 	Bulleted list	புள்ளிப் பட்டியல்
+template	Business	வணிகம்
 	Butt	முனை
 	Button	பொத்தான்
 	Button is checked by default	பொத்தான் இயல்பாகத் தேர்ந்தெடுக்கப்பட்டுள்ளது
@@ -348,6 +355,7 @@ certificate	Basic constraints	அடிப்படைக் கட்டுப�
 	Calculation order	கணக்கீட்டு வரிசை
 	Calibrate from two points	இரு புள்ளிகளிலிருந்து அளவுத்திருத்தம் செய்
 	Callout	விளக்கக்குறிப்பு
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	அமைதியான, தயாரான பக்கங்கள்; உடனே நிரப்பலாம். ஒவ்வொன்றும் உண்மையான படிவப் புலங்களுடன் கூடிய சாதாரண PDF.
 	Can't be read: {e}	படிக்க இயலாது: {e}
 	Cancel	ரத்துசெய்
 	Cancelled	ரத்துசெய்யப்பட்டது
@@ -362,6 +370,7 @@ certificate	Basic constraints	அடிப்படைக் கட்டுப�
 	Center vertically	செங்குத்தாக மையப்படுத்து
 	Center window on screen	சாளரத்தைத் திரையில் மையப்படுத்து
 	Centre	மையம்
+template	Certificate	சான்றிதழ்
 	Certificate authority	சான்றிதழ் அதிகாரம்
 	Certificate Signing	சான்றிதழ் கையொப்பமிடல்
 	Certificate Viewer	சான்றிதழ் பார்வையாளர்
@@ -415,6 +424,7 @@ certificate	Basic constraints	அடிப்படைக் கட்டுப�
 	Checked	தேர்ந்தெடுக்கப்பட்டது
 	Checking Options ({on} of 32 in all categories)	சரிபார்ப்பு விருப்பங்கள் (அனைத்து வகைகளிலும் உள்ள 32 இல் {on})
 	Checking pages…	பக்கங்களைச் சரிபார்க்கிறது…
+template	Checklist	சரிபார்ப்புப் பட்டியல்
 	Checkmark	சரிக்குறி
 	Choose a digital ID.	ஓர் எண்ணிம ஐடியைத் தேர்ந்தெடுக்கவும்.
 	Choose a file…	ஒரு கோப்பைத் தேர்ந்தெடு…
@@ -525,6 +535,7 @@ certificate	Basic constraints	அடிப்படைக் கட்டுப�
 	Conformance level:	இணக்க நிலை:
 	Connected lines	இணைக்கப்பட்ட கோடுகள்
 	Console	கன்சோல்
+template	Contact details, choices and a signature	தொடர்பு விவரங்கள், தேர்வுகள் மற்றும் கையொப்பம்
 	Content copying	உள்ளடக்க நகலெடுப்பு
 	Content copying for accessibility	அணுகல்தன்மைக்கான உள்ளடக்க நகலெடுப்பு
 	Content Streams	உள்ளடக்க ஸ்ட்ரீம்கள்
@@ -624,6 +635,7 @@ certificate	Basic constraints	அடிப்படைக் கட்டுப�
 	Crop pages	பக்கங்களை வெட்டு
 	Cross	குறுக்குக்குறி
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	முக்கிய சொற்கள், குறிப்புகள் மற்றும் சுருக்கம், மூன்று பகுதிகளில்
 	Currency symbol:	நாணயக் குறியீடு:
 	Current page	தற்போதைய பக்கம்
 	Current page ({n})	தற்போதைய பக்கம் ({n})
@@ -761,6 +773,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	ஆவண அமைப்பு தருக்க வாசிப்பு வரிசையை அளிக்கிறது
 	Document Title	ஆவணத் தலைப்பு
 	Document title is showing in title bar	ஆவணத் தலைப்பு தலைப்புப் பட்டையில் காட்டப்படுகிறது
+	Document: {name}	ஆவணம்: {name}
 	Documents and view	ஆவணங்களும் காட்சியும்
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 பக்கங்களுக்கு மேற்பட்ட ஆவணங்களுக்கு வழிசெலுத்த புத்தகக்குறிகள் தேவை. முக்கியப் பிரிவுகளுக்குப் புத்தகக்குறிகளைச் சேர்க்கவும்.
 	Don't save	சேமிக்க வேண்டாம்
@@ -894,6 +907,7 @@ key	Esc	Esc
 	Expand all tools	அனைத்துக் கருவிகளையும் விரிவாக்கு
 	Expand tag	குறிச்சொல்லை விரிவாக்கு
 	Expand top-level bookmarks	மேல்நிலைப் புத்தகக்குறிகளை விரிவாக்கு
+template	Expense report	செலவு அறிக்கை
 	Explain	விளக்கு
 	Export	ஏற்றுமதி செய்
 	Export a PDF	PDF-ஐ ஏற்றுமதி செய்
@@ -1074,6 +1088,7 @@ calendar date	February	பிப்ரவரி
 	Format text	உரையை வடிவமை
 	Format:	வடிவம்:
 	Forms	படிவங்கள்
+template	Forms	படிவங்கள்
 	Forms & Signatures	படிவங்கள் & கையொப்பங்கள்
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	சூத்திரங்கள் மற்றும் அது போன்ற உரையற்ற உறுப்புகளுக்கு மாற்று உரை தேவை. அவற்றுக்கு மாற்று உரையைச் சேர்க்கவும்.
 	Found {n} untagged content problems.	குறியிடப்படாத உள்ளடக்கச் சிக்கல்கள் {n} கண்டறியப்பட்டன.
@@ -1203,6 +1218,7 @@ certificate	Intended usage	நோக்கப் பயன்பாடு
 	Intersections	வெட்டுப்புள்ளிகள்
 	Invert	தலைகீழாக்கு
 	Invisible Rectangle	தெரியாத செவ்வகம்
+template	Invoice	விலைப்பட்டியல்
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	சீரற்ற அட்டவணைகள் கல வழிசெலுத்தலைக் குழப்பும். ஒவ்வொரு வரிசைக்கும் ஒரே எண்ணிக்கையிலான கலங்களைக் கொடுக்கவும் (இணைப்புகளையும் சேர்த்து).
 	is available	கிடைக்கிறது
 	is not available yet	இன்னும் கிடைக்கவில்லை
@@ -1216,6 +1232,8 @@ certificate	Issuer	வழங்குநர்
 	Italic	சாய்வு
 	Item List	உருப்படிப் பட்டியல்
 	Item:	உருப்படி:
+template	Itemised expenses with a total to approve	ஒப்புதலுக்கான மொத்தத்துடன் விவரமான செலவுகள்
+template	Itemised, with totals and payment notes	பொருள்வாரியாக, மொத்தங்களும் கட்டணக் குறிப்புகளுடனும்
 	Items marked Ready work today.	'தயார்' எனக் குறிக்கப்பட்டவை இன்றே செயல்படும்.
 	its alternate text is inside another element's and will never be read	அதன் மாற்று உரை மற்றொரு உறுப்பின் உள்ளே உள்ளது; அது ஒருபோதும் வாசிக்கப்படாது
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	இதன் ஸ்கிரிப்ட் இயங்கும்போது பெயர்களை உருவாக்கிப் புலங்களையும் படிக்கிறது; எனவே அந்தப் படிப்புகளைச் சரிபார்க்க இயலாது.
@@ -1277,6 +1295,7 @@ certificate	Key usage	விசைப் பயன்பாடு
 	Left out: {names}	விடுபட்டவை: {names}
 	Left:	இடது:
 	Less	குறைவு
+template	Letter	கடிதம்
 	LI must be a child of L	LI என்பது L-இன் உட்கூறாக இருக்க வேண்டும்
 	Light	ஒளி
 	Light blue	வெளிர் நீலம்
@@ -1369,6 +1388,7 @@ calendar date	May	மே
 	Measurement snapping	அளவீட்டு ஒட்டுதல்
 	Measuring tool	அளவிடும் கருவி
 	Medium	நடுத்தரம்
+template	Meeting minutes	கூட்ட நிகழ்வுக் குறிப்பு
 	Menu	பட்டி
 	Merge data files into spreadsheet…	தரவுக் கோப்புகளை விரிதாளாக இணை…
 	Merge image fragments	படத் துண்டுகளை ஒன்றிணை
@@ -1702,6 +1722,13 @@ animation effects	On	இயக்கத்தில்
 	Panel layout could not be restored: {error}	பலகத் தளவமைப்பை மீட்டெடுக்க இயலவில்லை: {error}
 	Panel move was not applied: {error}	பலக நகர்வு பயன்படுத்தப்படவில்லை: {error}
 	Panels	பலகங்கள்
+	Papel can't check this signature yet: {}.	இந்தக் கையொப்பத்தை Papel இன்னும் சரிபார்க்க இயலாது: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel இயல்பாக மூடப்படவில்லை. இந்த ஆவணங்களில் தானாகச் சேமிக்கப்பட்ட மாற்றங்கள் இருந்தன:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel வரைகலை செயலி இல்லாமல் வரைகிறது, எனவே மெதுவாக இருக்கலாம். வரைகலை இயக்கியைப் புதுப்பித்தால் உதவலாம்.
+	Papel on GitHub	GitHub-இல் Papel
+	Papel web page	Papel இணையப் பக்கம்
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel இணையம் இல்லாமல் செயல்படும். டெலிமெட்ரி இல்லை, கணக்கு தேவையில்லை, நீங்கள் வழங்குநரைச் சேர்த்தால் மட்டுமே கிளவுட் செயலாக்கம் நடைபெறும்.
+	Papel {v} is available.	Papel {v} கிடைக்கிறது.
 	Paper:	தாள்:
 	Paragraph spacing	பத்தி இடைவெளி
 	Part of	இதன் பகுதி
@@ -1727,18 +1754,12 @@ animation effects	On	இயக்கத்தில்
 	PDF version	PDF பதிப்பு
 	PDF, images and text	PDF, படங்கள் மற்றும் உரை
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	இந்தக் கையொப்பத்தை Papel இன்னும் சரிபார்க்க இயலாது: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel இயல்பாக மூடப்படவில்லை. இந்த ஆவணங்களில் தானாகச் சேமிக்கப்பட்ட மாற்றங்கள் இருந்தன:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel வரைகலை செயலி இல்லாமல் வரைகிறது, எனவே மெதுவாக இருக்கலாம். வரைகலை இயக்கியைப் புதுப்பித்தால் உதவலாம்.
-	Papel on GitHub	GitHub-இல் Papel
-	Papel web page	Papel இணையப் பக்கம்
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel இணையம் இல்லாமல் செயல்படும். டெலிமெட்ரி இல்லை, கணக்கு தேவையில்லை, நீங்கள் வழங்குநரைச் சேர்த்தால் மட்டுமே கிளவுட் செயலாக்கம் நடைபெறும்.
-	Papel {v} is available.	Papel {v} கிடைக்கிறது.
 	People may need more time to respond. Check that nothing has a time limit.	மக்களுக்குப் பதிலளிக்கக் கூடுதல் நேரம் தேவைப்படலாம். எதற்கும் நேர வரம்பு இல்லை என்பதைச் சரிபார்க்கவும்.
 	Percentage	சதவீதம்
 	Perimeter	சுற்றளவு
 	Permissions password	அனுமதிக் கடவுச்சொல்
 	Permitted actions after certifying	சான்றளித்த பிறகு அனுமதிக்கப்படும் செயல்கள்
+template	Personal	தனிப்பட்டது
 	Phone Number	தொலைபேசி எண்
 	Phone Numbers	தொலைபேசி எண்கள்
 	Photo	புகைப்படம்
@@ -1825,6 +1846,7 @@ animation effects	On	இயக்கத்தில்
 	Private data of other applications	பிற பயன்பாடுகளின் தனிப்பட்ட தரவு
 	Producer	உருவாக்கி
 	product (x)	பெருக்குத்தொகை (x)
+template	Proof of payment, with the way it was paid	செலுத்திய முறையுடன் கட்டணத்திற்கான சான்று
 	Properties…	பண்புகள்…
 	Protect	பாதுகா
 	Protect & Standardize	பாதுகா & தரப்படுத்து
@@ -1839,6 +1861,7 @@ certificate	Public key	பொது விசை
 	Purple	ஊதா
 	PushButton	அழுத்துப் பொத்தான்
 	Quality	தரம்
+template	Quote	விலைப்புள்ளி
 	Radio	ரேடியோ
 	Radio button	ரேடியோ பொத்தான்
 	Radio Button Properties	ரேடியோ பொத்தான் பண்புகள்
@@ -1855,6 +1878,7 @@ certificate	Public key	பொது விசை
 	Real name	உண்மைப் பெயர்
 	Reason	காரணம்
 	Reason: 	காரணம்: 
+template	Receipt	ரசீது
 	Recent	சமீபத்தியவை
 	Recent colours	சமீபத்திய நிறங்கள்
 	Recent files to keep	வைத்திருக்க வேண்டிய சமீபத்திய கோப்புகள்
@@ -1892,6 +1916,7 @@ certificate	Public key	பொது விசை
 	Reduce file size	கோப்பு அளவைக் குறை
 	Reduce file size…	கோப்பு அளவைக் குறை…
 	Refresh	புதுப்பி
+template	Registration form	பதிவுப் படிவம்
 	Regularity	சீரான தன்மை
 	Rejected	நிராகரிக்கப்பட்டது
 	Reliable character encoding is provided	நம்பகமான எழுத்துக் குறியாக்கம் வழங்கப்பட்டுள்ளது
@@ -2035,6 +2060,7 @@ certificate	Public key	பொது விசை
 	Run form script	படிவ ஸ்கிரிப்டை இயக்கு
 	Run JavaScript	JavaScript-ஐ இயக்கு
 	Running action… file {d} of {t}	செயலை இயக்குகிறது… {t} இல் கோப்பு {d}
+template	Résumé	சுயவிவரம்
 calendar weekday	Sa	ச
 	Same as interface ({language})	இடைமுகத்தைப் போலவே ({language})
 	Sanitize	தூய்மையாக்கு
@@ -2175,6 +2201,7 @@ certificate	Serial number	வரிசை எண்
 	Set to current page ({n})	தற்போதைய பக்கத்துக்கு அமை ({n})
 	Set to zero	பூஜ்யமாக அமை
 	Settings	அமைப்புகள்
+template	Seven days and a space for what matters	ஏழு நாட்களும் முக்கியமானவற்றுக்கான இடமும்
 	SHA-1 digest	SHA-1 சுருக்கம்
 certificate	SHA-1 digest	SHA-1 சுருக்கம்
 	SHA-256 digest	SHA-256 சுருக்கம்
@@ -2287,6 +2314,7 @@ key	Space	Space
 	Start	தொடக்கம்
 action wizard	Start	தொடங்கு
 	Start Checking	சரிபார்க்கத் தொடங்கு
+template	Start from a template	வார்ப்புருவிலிருந்து தொடங்குங்கள்
 	Start page number	தொடக்கப் பக்க எண்
 	Status	நிலை
 	Steps	படிகள்
@@ -2297,6 +2325,7 @@ action wizard	Start	தொடங்கு
 	Strikethrough text	உரையை வெட்டிக்கோடிடு
 	Strong	வலுவானது
 	Structure Info	அமைப்புத் தகவல்
+template	Study notes	படிப்புக் குறிப்புகள்
 	Style	பாணி
 calendar weekday	Su	ஞா
 	Subject	பொருள்
@@ -2544,6 +2573,7 @@ calendar weekday	Th	வி
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	இந்த ஆவணம் கையொப்பமிடப்பட்டுள்ளது: அதை மீண்டும் எழுதினால் அதன் கையொப்பங்கள் செல்லாததாகிவிடும் (அதற்குப் பதிலாகப் படிப்படியாகச் சேமிக்கவும்)
 	This document is trying to open a local file:	இந்த ஆவணம் ஓர் உள்ளூர் கோப்பைத் திறக்க முயல்கிறது:
 	This document isn't password-protected	இந்த ஆவணம் கடவுச்சொல்லால் பாதுகாக்கப்படவில்லை
+	This document's script is asking	இந்த ஆவணத்தின் ஸ்கிரிப்ட் கேட்கிறது
 	This drawing exceeds the snapping limit; only the first paths are used.	இந்த வரைபடம் ஒட்டுதல் வரம்பை மீறுகிறது; முதல் சில பாதைகள் மட்டுமே பயன்படுத்தப்படுகின்றன.
 	This field is locked. Unlock it to change its properties.	இந்தப் புலம் பூட்டப்பட்டுள்ளது. அதன் பண்புகளை மாற்ற பூட்டைத் திறக்கவும்.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	இந்தப் புலத்தின் எழுத்துருவால் “{c}” ({code}) ஐ வரைய இயலாது, எனவே Papel அதன் இடத்தில் ? ஐக் காட்டுகிறது. மதிப்பு சேமிக்கப்படுகிறது; பிற PDF பார்வையாளர்கள் அதிலிருந்து புலத்தை மீண்டும் வரைவர்.
@@ -2562,6 +2592,7 @@ calendar weekday	Th	வி
 	This PDF uses the unsupported {s} action.	இந்த PDF ஆதரிக்கப்படாத {s} செயலைப் பயன்படுத்துகிறது.
 	This printer offers no settings of its own.	இந்த அச்சுப்பொறி சொந்த அமைப்புகள் எதையும் வழங்கவில்லை.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	இந்த அச்சுப்பொறியின் இயக்கி பிற நிரல்களிலிருந்து இருபக்க அமைப்புகளை ஏற்காது, எனவே அதன் சொந்த அமைப்பு பொருந்தும். அதைப் பண்புகளில் மாற்றவும்…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	இந்தக் கோரிக்கை Papel-இலிருந்து அல்ல, ஆவணத்திலிருந்து வருகிறது. இந்த ஆவணத்தை நம்பினால் மட்டுமே கடவுச்சொல்லை உள்ளிடவும்.
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	இந்தக் கையொப்பம் 2048 பிட்டுகளை விடக் குறுகிய RSA விசையைப் பயன்படுத்துகிறது; இது கையொப்பங்களுக்கு இனி போதுமான வலிமை உடையதாகக் கருதப்படுவதில்லை. அது இன்னும் செல்லுபடியாகிறது, ஆனால் அதை நம்பக் கூடாது.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	இந்தக் கையொப்பம் RIPEMD-160 ஐப் பயன்படுத்துகிறது; இது கையொப்பங்களுக்கு இனி பரிந்துரைக்கப்படாத பழைய 160-பிட் ஹாஷ் வழிமுறை. அது இன்னும் செல்லுபடியாகிறது, ஆனால் அதை நம்பக் கூடாது.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	இந்தக் கையொப்பம் பலவீனமான ஹாஷ் வழிமுறையான SHA-1 ஐப் பயன்படுத்துகிறது: அதில் மோதல்கள் நிரூபிக்கப்பட்டுள்ளன. பல ஆண்டுகளுக்கு முன் கையொப்பமிட்ட பல ஆவணங்கள் அதைப் பயன்படுத்துவதால் அது இன்னும் செல்லுபடியாகிறது, ஆனால் அதை நம்பக் கூடாது.
@@ -2569,9 +2600,11 @@ calendar weekday	Th	வி
 	This web address uses letters from another alphabet, which can look like familiar ones.	இந்த வலை முகவரி வேறொரு எழுத்துமுறையின் எழுத்துகளைப் பயன்படுத்துகிறது; அவை பழக்கமான எழுத்துகளைப் போலத் தோன்றலாம்.
 	Thumbnail size	சிறுபட அளவு
 	Thumbnails	சிறுபடங்கள்
+template	Tick things off, with room for notes	பணிகளைக் குறியிடுங்கள், குறிப்புகளுக்கு இடத்துடன்
 	Tile scale:	ஓடு அளவு:
 	Time	நேரம்
 	Timed responses	நேரக்கட்டுப்பாட்டுப் பதில்கள்
+template	Timesheet	நேரத்தாள்
 	Timestamp	நேர முத்திரை
 	Title	தலைப்பு
 	to	முதல்
@@ -2712,6 +2745,7 @@ certificate	Version	பதிப்பு
 	watermark	நீர்க்குறி
 calendar weekday	We	பு
 	Weak	பலவீனமானது
+template	Weekly planner	வாராந்திரத் திட்டமிடல்
 	Welcome to Papel	Papel-க்கு வரவேற்கிறோம்
 	What takes up the space in this file, by kind of content.	இந்தக் கோப்பில் இடத்தை எது எடுத்துக்கொள்கிறது என்பது, உள்ளடக்க வகை வாரியாக.
 	What word or phrase would you like to search for?	எந்தச் சொல் அல்லது சொற்றொடரைத் தேட விரும்புகிறீர்கள்?
@@ -2863,37 +2897,3 @@ calendar weekday	We	பு
 	… and {n} more	… மேலும் {n}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	இந்த ஆவணத்தின் ஸ்கிரிப்ட் கேட்கிறது
-	Document: {name}	ஆவணம்: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	இந்தக் கோரிக்கை Papel-இலிருந்து அல்ல, ஆவணத்திலிருந்து வருகிறது. இந்த ஆவணத்தை நம்பினால் மட்டுமே கடவுச்சொல்லை உள்ளிடவும்.
-template	Start from a template	வார்ப்புருவிலிருந்து தொடங்குங்கள்
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	அமைதியான, தயாரான பக்கங்கள்; உடனே நிரப்பலாம். ஒவ்வொன்றும் உண்மையான படிவப் புலங்களுடன் கூடிய சாதாரண PDF.
-template	Business	வணிகம்
-template	Forms	படிவங்கள்
-template	Personal	தனிப்பட்டது
-template	Invoice	விலைப்பட்டியல்
-template	Itemised, with totals and payment notes	பொருள்வாரியாக, மொத்தங்களும் கட்டணக் குறிப்புகளுடனும்
-template	Quote	விலைப்புள்ளி
-template	An offer with terms and a place to accept it	நிபந்தனைகளுடனும் ஏற்றுக்கொள்ள இடத்துடனும் ஒரு சலுகை
-template	Receipt	ரசீது
-template	Proof of payment, with the way it was paid	செலுத்திய முறையுடன் கட்டணத்திற்கான சான்று
-template	Letter	கடிதம்
-template	A clean letterhead and a page to write on	தூய்மையான கடிதத்தலைப்பும் எழுத ஒரு பக்கமும்
-template	Meeting minutes	கூட்ட நிகழ்வுக் குறிப்பு
-template	Attendees, decisions and who does what by when	பங்கேற்பாளர்கள், முடிவுகள், யார் எதை எப்போது செய்வார்கள்
-template	Registration form	பதிவுப் படிவம்
-template	Contact details, choices and a signature	தொடர்பு விவரங்கள், தேர்வுகள் மற்றும் கையொப்பம்
-template	Timesheet	நேரத்தாள்
-template	A week of hours, day by day	ஒரு வாரத்தின் மணிநேரங்கள், நாள் வாரியாக
-template	Expense report	செலவு அறிக்கை
-template	Itemised expenses with a total to approve	ஒப்புதலுக்கான மொத்தத்துடன் விவரமான செலவுகள்
-template	Résumé	சுயவிவரம்
-template	A calm two-column page about you	உங்களைப் பற்றிய இரு பத்திகளுடன் ஒரு அமைதியான பக்கம்
-template	Weekly planner	வாராந்திரத் திட்டமிடல்
-template	Seven days and a space for what matters	ஏழு நாட்களும் முக்கியமானவற்றுக்கான இடமும்
-template	Checklist	சரிபார்ப்புப் பட்டியல்
-template	Tick things off, with room for notes	பணிகளைக் குறியிடுங்கள், குறிப்புகளுக்கு இடத்துடன்
-template	Study notes	படிப்புக் குறிப்புகள்
-template	Cues, notes and a summary, in three zones	முக்கிய சொற்கள், குறிப்புகள் மற்றும் சுருக்கம், மூன்று பகுதிகளில்
-template	Certificate	சான்றிதழ்
-template	A landscape page to recognise an achievement	ஒரு சாதனையை அங்கீகரிக்க ஒரு அகலவாட்டுப் பக்கம்

@@ -54,6 +54,8 @@
 	A 3×3 median filter against scan speckle	مرشح وسيط 3×3 لإزالة بقع المسح الضوئي
 	a bookmark cannot be moved inside itself	لا يمكن نقل إشارة مرجعية إلى داخل نفسها
 	A button	زر
+template	A calm two-column page about you	صفحة هادئة بعمودين عنك
+template	A clean letterhead and a page to write on	ترويسة نظيفة وصفحة للكتابة
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	تطبيق PDF مفتوح المصدر مكتوب بلغة Rust بأسلوب الغرفة النظيفة. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	تعذّر حساب لون في هذه الصفحة، فهو معروض بلون بديل.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	أحد الأعمدة ضيق جدًا: اجعل المنطقة أعرض، أو امنح العمود عرضًا أكبر، أو استخدم أعمدة أقل أو مسافة أقل بين الأعمدة
@@ -66,6 +68,7 @@
 	A folder is asked for when a multiple-file run starts	يُطلب اختيار المجلد عند بدء معالجة عدة ملفات
 	A font isn't embedded	أحد الخطوط غير مدمج
 	A form field has additional actions	حقل نموذج له إجراءات إضافية
+template	A landscape page to recognise an achievement	صفحة أفقية لتقدير إنجاز
 	A link	رابط
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	النموذج المحلي ليس نموذجًا سحابيًا ضخمًا: قد يخطئ، والإجابة الطويلة تأخذ وقتها على المعالج. تحقّق من كل أمر حرج، وانتبه لحجم النموذج مقابل هذا الجهاز قبل تنزيله.
@@ -83,6 +86,7 @@
 	A stream uses LZW compression	تدفق يستخدم ضغط LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	الملخص يصف غرض الجدول وتخطيطه. أضف سمة Summary لكل جدول.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	يبقى الجدول الممتد عبر الصفحات متصلًا؛ تتوالى الصفحات واحدة تلو الأخرى في الورقة.
+template	A week of hours, day by day	أسبوع من الساعات، يومًا بيوم
 	A {} action isn't allowed	إجراء {} غير مسموح
 	A {} annotation has additional actions	للتعليق التوضيحي {} إجراءات إضافية
 	A {} annotation has no appearance stream	للتعليق التوضيحي {} بلا مظهر متدفق
@@ -274,6 +278,7 @@
 	An embedded file has no AFRelationship	ملف مضمَّن ليس له AFRelationship
 	An image asks to be interpolated	صورة تطلب الاستيفاء
 	An image has alternates or OPI information	صورة لها بدائل أو معلومات OPI
+template	An offer with terms and a place to accept it	عرض مع الشروط ومكان لقبوله
 	An open-source PDF workbench — local, private, and scriptable.	منضدة عمل مفتوحة المصدر لملفات PDF — محلية وخاصة وقابلة للبرمجة.
 	and {n} more	و{n} أخرى
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	الحركة الوامضة قد تسبب نوبات. افحص السكربتات والوسائط بحثًا عن الوميض.
@@ -338,6 +343,7 @@ calendar date	April	أبريل
 	Attachments	المرفقات
 	Attachments panel	لوحة المرفقات
 	Attachments Panel and Page	لوحة المرفقات والصفحة
+template	Attendees, decisions and who does what by when	الحاضرون والقرارات ومن يفعل ماذا ومتى
 	Audit space usage	تدقيق استخدام المساحة
 	Audit space usage…	تدقيق استخدام المساحة…
 	August	أغسطس
@@ -414,6 +420,7 @@ certificate	Basic constraints	القيود الأساسية
 	Bring your own model (off by default)	استخدم نموذجك الخاص (متوقف افتراضيًا)
 	Browser's print dialog	مربع حوار الطباعة في المتصفح
 	Bulleted list	قائمة نقطية
+template	Business	الأعمال
 	Butt	مستوية
 	Button	زر
 	Button is checked by default	الزر محدد افتراضيًا
@@ -429,6 +436,7 @@ certificate	Basic constraints	القيود الأساسية
 	Calibrate screen	معايرة الشاشة
 	Calibrate…	معايرة…
 	Callout	وسيلة شرح
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	صفحات هادئة جاهزة يمكنك ملؤها فورًا. كل واحدة ملف PDF عادي بحقول نماذج حقيقية.
 	Can't be read: {e}	تتعذر قراءته: {e}
 	Can't save as {level}; nothing was changed:	تعذّر الحفظ بصيغة {level}؛ لم يتغير شيء:
 	Cancel drawing	إلغاء الرسم
@@ -450,6 +458,7 @@ certificate	Basic constraints	القيود الأساسية
 	Centre point	نقطة المركز
 	Centre points	نقاط المركز
 	Certificate	شهادة
+template	Certificate	شهادة
 	Certificate authority	سلطة تصديق
 	Certificate encryption will be applied when you save	سيُطبَّق التشفير بالشهادة عند الحفظ
 	Certificate Signing	توقيع الشهادات
@@ -524,6 +533,7 @@ certificate	Basic constraints	القيود الأساسية
 	Checking pages…	جارٍ فحص الصفحات…
 	Checking the scanner…	جارٍ فحص الماسح…
 	Checking the structure… {n} objects so far	جارٍ فحص البنية… {n} كائن حتى الآن
+template	Checklist	قائمة مراجعة
 	Checkmark	علامة صح
 	Choose a digital ID file	اختر ملف معرّف رقمي
 	Choose a digital ID.	اختر معرّفاً رقمياً.
@@ -549,8 +559,8 @@ certificate	Basic constraints	القيود الأساسية
 	Choose image…	اختيار صورة…
 	Choose individual tools	اختيار الأدوات واحدة واحدة
 	Choose new keys for {command}	اختر مفاتيح جديدة لـ {command}
-	Choose paper by PDF page size	اختيار الورق حسب حجم صفحة PDF
 	Choose Papel for .pdf files in Windows Settings.	اختر Papel لملفات .pdf في إعدادات Windows.
+	Choose paper by PDF page size	اختيار الورق حسب حجم صفحة PDF
 	Choose photo…	اختيار صورة…
 	Choose raw file…	اختيار الملف الخام…
 	Choose reference…	اختيار المرجع…
@@ -664,6 +674,7 @@ certificate	Basic constraints	القيود الأساسية
 	Connected lines	خطوط متصلة
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	متصل عبر الشبكة (خدمات الويب). الخيارات من ذلك المشغّل لا من USB.
 	Console	وحدة التحكم
+template	Contact details, choices and a signature	بيانات الاتصال والخيارات والتوقيع
 	Content copying	نسخ المحتوى
 	Content copying for accessibility	نسخ المحتوى لإمكانية الوصول
 	Content Streams	تدفقات المحتوى
@@ -808,6 +819,7 @@ certificate	Basic constraints	القيود الأساسية
 	Crop pages	اقتصاص الصفحات
 	Crop scanner borders to the paper edge	قص حواف المسح حتى حافة الورق
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	كلمات مفتاحية وملاحظات وملخص في ثلاث مناطق
 	Currency symbol:	رمز العملة:
 	Current document	المستند الحالي
 	Current page ({n})	الصفحة الحالية ({n})
@@ -963,6 +975,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	بنية المستند توفر ترتيب قراءة منطقيًا
 	Document timestamp	ختم زمني للمستند
 	Document title is showing in title bar	عنوان المستند يظهر في شريط العنوان
+	Document: {name}	المستند: {name}
 	Documents	المستندات
 	Documents and view	المستندات والعرض
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	المستندات التي تزيد على 20 صفحة تحتاج إلى إشارات مرجعية للتنقل. أضف إشارات مرجعية للأقسام الرئيسية.
@@ -1132,6 +1145,7 @@ key	Esc	Esc
 	Expand tag	توسيع الوسم
 	Expand top-level bookmarks	توسيع إشارات المستوى الأعلى
 	Expand {folder}	توسيع {folder}
+template	Expense report	تقرير مصروفات
 	Expires {date}	تنتهي في {date}
 	Explain	شرح
 	Explorer selection exceeds the {size} MiB memory limit.	يتجاوز التحديد في مستكشف الملفات حد الذاكرة البالغ {size} ميبيبايت.
@@ -1332,6 +1346,7 @@ calendar date	February	فبراير
 	Format Studio…	استوديو التنسيق…
 	Format text	تنسيق النص
 	Forms	النماذج
+template	Forms	النماذج
 	Forms & Signatures	النماذج والتوقيعات
 	Forms and signing	النماذج والتوقيع
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	الصيغ الرياضية والعناصر غير النصية المماثلة تحتاج إلى نص بديل. أضف نصًا بديلًا لها.
@@ -1398,8 +1413,8 @@ calendar weekday	Fr	جمعة
 	Hide layer	إخفاء الطبقة
 	Hide menu bar	إخفاء شريط القوائم
 	Hide Others	إخفاء الآخرين
-	Hide password	إخفاء كلمة المرور
 	Hide Papel	إخفاء Papel
+	Hide password	إخفاء كلمة المرور
 	Hide template {name}	إخفاء القالب {name}
 	Hide toolbars	إخفاء أشرطة الأدوات
 	Hide window controls	إخفاء عناصر تحكم النافذة
@@ -1509,6 +1524,7 @@ certificate	Intended usage	الاستخدام المقصود
 	Inverted page background	خلفية الصفحة المعكوسة
 	Inverted text	النص المعكوس
 	Invisible Rectangle	مستطيل غير مرئي
+template	Invoice	فاتورة
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	الجداول غير المنتظمة تربك التنقل بين الخلايا. اجعل لكل صف العدد نفسه من الخلايا (مع احتساب الامتدادات).
 	is available	متاح
 	is not available yet	غير متاح بعد
@@ -1525,6 +1541,8 @@ certificate	Issuer	المُصدر
 	it was still in the document afterwards, so the change was undone	بقي في المستند بعد إزالته، لذا تم التراجع عن التغيير
 	Item List	قائمة العناصر
 	Item:	العنصر:
+template	Itemised expenses with a total to approve	مصروفات مفصلة مع إجمالي للموافقة
+template	Itemised, with totals and payment notes	مفصّلة، مع الإجماليات وملاحظات الدفع
 	Items marked Ready work today.	العناصر الموسومة بـ«جاهز» تعمل اليوم.
 	its alternate text is inside another element's and will never be read	نصه البديل داخل نص عنصر آخر ولن يُقرأ أبداً
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	يقرأ سكربته أيضًا حقولًا يبني أسماءها أثناء التشغيل، لذا لا يمكن التحقق من هذه القراءات.
@@ -1534,8 +1552,8 @@ calendar date	January	يناير
 	JavaScript	JavaScript
 	JavaScript Console	وحدة تحكم JavaScript
 	JavaScript console…	وحدة تحكم JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript متوقف (التفضيلات > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript متوقف (التفضيلات > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript متوقف (التفضيلات > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript متوقف من قِبل المسؤول.
 	JavaScript, e.g. getField("total").value	JavaScript، مثلًا getField("total").value
 	JBIG2 (lossless)	JBIG2 (بدون فقدان)
@@ -1596,6 +1614,7 @@ certificate	Key usage	استخدام المفتاح
 	Legacy text encoding	ترميز النص القديم
 	Less	أقل
 	less than a minute left	أقل من دقيقة متبقية
+template	Letter	رسالة
 	LI must be a child of L	LI يجب أن يكون ابنًا لـ L
 	Light blue	أزرق فاتح
 	Light ink	حبر فاتح
@@ -1713,6 +1732,7 @@ calendar date	May	مايو
 	Measurement snapping	انجذاب القياس
 	Measuring tool	أداة القياس
 	MEDIUM (70-89%)	متوسطة (70-89%)
+template	Meeting minutes	محضر اجتماع
 	Menu	القائمة
 	Merge all windows	دمج كل النوافذ
 	Merge data files into spreadsheet…	دمج ملفات البيانات في جدول بيانات…
@@ -2143,6 +2163,17 @@ animation effects	On	مفعّلة
 	Pan & zoom	التحريك والتكبير/التصغير
 	Panel layout could not be restored: {error}	تعذرت استعادة تخطيط اللوحات: {error}
 	Panel move was not applied: {error}	لم يُطبَّق نقل اللوحة: {error}
+	Papel can't check this signature yet: {}.	لا يستطيع Papel التحقق من هذا التوقيع بعد: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	لم يُغلق Papel بشكل طبيعي. هذه المستندات فيها تغييرات حُفظت تلقائيًا:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	يرسم Papel دون معالج رسوميات، لذا قد يكون بطيئًا. تحديث تعريف بطاقة الرسوميات قد يفيد.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	يحتفظ Papel بما كنت تعمل عليه. عندما يعمل منتقي الملفات، اختر حاول مجددًا.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	يبحث Papel عن المكتبات التي يثبّتها مصنّعو الأجهزة. اختر واحدة فقط إذا لم يُعثر على جهازك.
+	Papel on GitHub	Papel على GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	يفتح Papel صفحة المزوّد، حيث تسجّل الدخول برقم CPF ورمز PIN ورمز لمرة واحدة.
+	Papel web page	صفحة Papel على الويب
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	يعمل Papel دون اتصال. لا قياس عن بُعد ولا حساب ولا معالجة سحابية إلا إذا أضفت مزوّدًا.
+	Papel {v} is available.	Papel {v} متاح.
+	Papel's own	شعار Papel
 	Paper & Ink	ورق وحبر
 	Paper:	الورق:
 	Paragraph spacing	تباعد الفقرات
@@ -2182,20 +2213,10 @@ animation effects	On	مفعّلة
 	PDF/A and standards advice	نصائح PDF/A والمعايير
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	لا يستطيع Papel التحقق من هذا التوقيع بعد: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	لم يُغلق Papel بشكل طبيعي. هذه المستندات فيها تغييرات حُفظت تلقائيًا:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	يرسم Papel دون معالج رسوميات، لذا قد يكون بطيئًا. تحديث تعريف بطاقة الرسوميات قد يفيد.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	يحتفظ Papel بما كنت تعمل عليه. عندما يعمل منتقي الملفات، اختر حاول مجددًا.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	يبحث Papel عن المكتبات التي يثبّتها مصنّعو الأجهزة. اختر واحدة فقط إذا لم يُعثر على جهازك.
-	Papel on GitHub	Papel على GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	يفتح Papel صفحة المزوّد، حيث تسجّل الدخول برقم CPF ورمز PIN ورمز لمرة واحدة.
-	Papel web page	صفحة Papel على الويب
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	يعمل Papel دون اتصال. لا قياس عن بُعد ولا حساب ولا معالجة سحابية إلا إذا أضفت مزوّدًا.
-	Papel {v} is available.	Papel {v} متاح.
-	Papel's own	شعار Papel
 	People may need more time to respond. Check that nothing has a time limit.	قد يحتاج الناس إلى وقت أطول للاستجابة. تحقق من أن لا شيء له مهلة زمنية.
 	Permissions password	كلمة مرور الأذونات
 	Permitted actions after certifying	الإجراءات المسموح بها بعد التصديق
+template	Personal	شخصي
 	Phone Number	رقم الهاتف
 	Phone Numbers	أرقام الهواتف
 	Photometric	ضوئي
@@ -2297,6 +2318,7 @@ animation effects	On	مفعّلة
 	Private data of other applications	البيانات الخاصة بالتطبيقات الأخرى
 	Producer	المنتج
 	product (x)	حاصل الضرب (x)
+template	Proof of payment, with the way it was paid	إثبات الدفع مع طريقة الدفع
 	Properties…	خصائص…
 	Protect & Standardize	الحماية والتوحيد القياسي
 	Protect a PDF	حماية ملف PDF
@@ -2317,6 +2339,7 @@ certificate	Public key	المفتاح العام
 	Quit	إنهاء
 	Quit Papel	إنهاء Papel
 	Quit {app}	إنهاء {app}
+template	Quote	عرض سعر
 	Radio	زر اختيار
 	Radio button	زر اختيار
 	Radio Button Properties	خصائص زر الاختيار
@@ -2356,6 +2379,7 @@ certificate	Public key	المفتاح العام
 	Reason: 	السبب: 
 	Reasons: {reasons}	الأسباب: {reasons}
 	Reassign	إعادة التعيين
+template	Receipt	إيصال
 	Recent colours	الألوان الأخيرة
 	Recent files to keep	Recent files to keep
 	Recipients	المستلمون
@@ -2404,6 +2428,7 @@ certificate	Public key	المفتاح العام
 	Refresh lists scanners. It does not feed paper.	التحديث يعيد سرد الماسحات. لا يُدخل ورقاً.
 	Refresh plugins	تحديث الإضافات
 	Region in inches. Leave the width or the height at zero to scan the whole area.	المنطقة بالبوصة. اترك العرض أو الارتفاع صفراً لمسح المساحة كلها.
+template	Registration form	نموذج تسجيل
 	Registration marks	علامات التسجيل
 	Regularity	الانتظام
 	Reject	رفض
@@ -2597,6 +2622,7 @@ review-suggestion	Replacement text	اقتراح النص البديل
 	Run OCR	تشغيل التعرف الضوئي
 	Running action… file {d} of {t}	جارٍ تشغيل الإجراء… الملف {d} من {t}
 	Runtime	المشغّل
+template	Résumé	سيرة ذاتية
 calendar weekday	Sa	سبت
 	Safety margin (pt)	هامش الأمان (نقطة)
 	Same as interface	مثل الواجهة
@@ -2822,6 +2848,7 @@ certificate	Serial number	الرقم التسلسلي
 	Set to current page ({n})	تعيين إلى الصفحة الحالية ({n})
 	Set to zero	تصفير
 	Settings this source offers. Leave a control alone to keep the driver’s value.	إعدادات يعرضها هذا المصدر. اترك عناصرًا دون تغيير للإبقاء على قيمة المشغّل.
+template	Seven days and a space for what matters	سبعة أيام ومساحة لما يهم
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	لعدة ملفات الاسم نفسه، فستكتب نتائجها فوق بعضها؛ لم يُكتب شيء: {list}
 	SHA-1 digest	بصمة SHA-1
 certificate	SHA-1 digest	بصمة SHA-1
@@ -3003,6 +3030,7 @@ document scrollbar width	Standard	قياسي
 	Start	البداية
 action wizard	Start	بدء
 	Start Checking	بدء الفحص
+template	Start from a template	ابدأ من قالب
 	Start page number	رقم صفحة البداية
 	Steps	الخطوات
 	Sticky note	ملاحظة لاصقة
@@ -3026,6 +3054,7 @@ action wizard	Start	بدء
 	Stroke colour	لون الحد
 	Strong	قوية
 	Structure Info	معلومات البنية
+template	Study notes	ملاحظات الدراسة
 calendar weekday	Su	أحد
 certificate	Subject	صاحب الشهادة
 	Submit a form	إرسال نموذج
@@ -3425,6 +3454,7 @@ calendar weekday	Th	خميس
 	This document is trying to open a local file:	يحاول هذا المستند فتح ملف محلي:
 	This document isn't in a folder yet: save it first	هذا المستند ليس في مجلد بعد: احفظه أولاً
 	This document isn't password-protected	هذا المستند غير محمي بكلمة مرور
+	This document's script is asking	نص هذا المستند البرمجي يطلب
 	This drawing exceeds the snapping limit; only the first paths are used.	هذا الرسم يتجاوز حد الانجذاب؛ تُستخدم المسارات الأولى فقط.
 	This field is locked. Unlock it to change its properties.	هذا الحقل مقفل. ألغِ قفله لتغيير خصائصه.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	خط هذا الحقل لا يستطيع رسم «{c}» ({code})، لذا يعرض Papel علامة ? مكانه. القيمة محفوظة، وتعيد برامج عرض PDF الأخرى رسم الحقل منها.
@@ -3470,6 +3500,7 @@ calendar weekday	Th	خميس
 	This printer only prints in black and white.	هذه الطابعة تطبع بالأبيض والأسود فقط.
 	This printer only prints one-sided.	هذه الطابعة تطبع على وجه واحد فقط.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	لا يقبل برنامج تشغيل هذه الطابعة إعدادات الطباعة على الوجهين من البرامج الأخرى، لذا يُطبَّق إعداده الخاص. غيّره من خصائص…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	هذا الطلب صادر عن المستند، لا عن Papel. لا تُدخل كلمة مرور إلا إذا كنت تثق بهذا المستند.
 	this signature can't be removed on its own	لا يمكن إزالة هذا التوقيع وحده
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	يستخدم هذا التوقيع RIPEMD-160، خوارزمية هضم قديمة بطول 160 بت لم تعد موصى بها للتواقيع. لا يزال يصح، لكن لا ينبغي الاعتماد عليه.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	يستخدم هذا التوقيع SHA-1، خوارزمية هضم ضعيفة: أُثبتت تصادمات فيها. لا يزال يصح لأن مستندات كثيرة وقّعت قبل سنوات تستخدمه، لكن لا ينبغي الاعتماد عليه.
@@ -3482,8 +3513,10 @@ calendar weekday	Th	خميس
 	This web address uses letters from another alphabet, which can look like familiar ones.	عنوان الويب هذا يستخدم حروفًا من أبجدية أخرى قد تشبه الحروف المألوفة.
 	Threshold	العتبة
 	Thumbnail size	حجم الصور المصغرة
+template	Tick things off, with room for notes	ضع علامة على المهام مع مساحة للملاحظات
 	Tile scale:	مقياس التجانب:
 	Timed responses	الاستجابات المؤقتة
+template	Timesheet	جدول ساعات العمل
 	Timestamp	ختم زمني
 	Timestamp server	خادم الختم الزمني
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	تحتاج الأختام الزمنية ومعلومات الإلغاء إلى تطبيق سطح المكتب. أوقفها من التفضيلات > التواقيع للتوقيع هنا.
@@ -3678,6 +3711,7 @@ certificate	Version	الإصدار
 	watermark	علامة مائية
 calendar weekday	We	أربعاء
 	Weak	ضعيفة
+template	Weekly planner	مخطط أسبوعي
 	Welcome to Papel	مرحبًا بك في Papel
 	What must go, and what the document is	ما يجب حجبه، وما هو المستند
 	What takes up the space in this file, by kind of content.	ما الذي يشغل المساحة في هذا الملف، حسب نوع المحتوى.
@@ -3865,37 +3899,3 @@ document scrollbar width	Wide	عريض
 	…or paste the raw text here; # headings, - bullets	…أو الصق النص الخام هنا؛ # عناوين، - تعداد نقطي
 	− Page {p}	− صفحة {p}
 	−LOC	−LOC
-	This document's script is asking	نص هذا المستند البرمجي يطلب
-	Document: {name}	المستند: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	هذا الطلب صادر عن المستند، لا عن Papel. لا تُدخل كلمة مرور إلا إذا كنت تثق بهذا المستند.
-template	Start from a template	ابدأ من قالب
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	صفحات هادئة جاهزة يمكنك ملؤها فورًا. كل واحدة ملف PDF عادي بحقول نماذج حقيقية.
-template	Business	الأعمال
-template	Forms	النماذج
-template	Personal	شخصي
-template	Invoice	فاتورة
-template	Itemised, with totals and payment notes	مفصّلة، مع الإجماليات وملاحظات الدفع
-template	Quote	عرض سعر
-template	An offer with terms and a place to accept it	عرض مع الشروط ومكان لقبوله
-template	Receipt	إيصال
-template	Proof of payment, with the way it was paid	إثبات الدفع مع طريقة الدفع
-template	Letter	رسالة
-template	A clean letterhead and a page to write on	ترويسة نظيفة وصفحة للكتابة
-template	Meeting minutes	محضر اجتماع
-template	Attendees, decisions and who does what by when	الحاضرون والقرارات ومن يفعل ماذا ومتى
-template	Registration form	نموذج تسجيل
-template	Contact details, choices and a signature	بيانات الاتصال والخيارات والتوقيع
-template	Timesheet	جدول ساعات العمل
-template	A week of hours, day by day	أسبوع من الساعات، يومًا بيوم
-template	Expense report	تقرير مصروفات
-template	Itemised expenses with a total to approve	مصروفات مفصلة مع إجمالي للموافقة
-template	Résumé	سيرة ذاتية
-template	A calm two-column page about you	صفحة هادئة بعمودين عنك
-template	Weekly planner	مخطط أسبوعي
-template	Seven days and a space for what matters	سبعة أيام ومساحة لما يهم
-template	Checklist	قائمة مراجعة
-template	Tick things off, with room for notes	ضع علامة على المهام مع مساحة للملاحظات
-template	Study notes	ملاحظات الدراسة
-template	Cues, notes and a summary, in three zones	كلمات مفتاحية وملاحظات وملخص في ثلاث مناطق
-template	Certificate	شهادة
-template	A landscape page to recognise an achievement	صفحة أفقية لتقدير إنجاز

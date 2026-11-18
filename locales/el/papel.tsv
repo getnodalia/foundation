@@ -53,6 +53,8 @@
 	A 3×3 median filter against scan speckle	Φίλτρο διάμεσου 3×3 κατά των κηλίδων σάρωσης
 	a bookmark cannot be moved inside itself	ένας σελιδοδείκτης δεν μπορεί να μετακινηθεί μέσα στον εαυτό του
 	A button	Ένα κουμπί
+template	A calm two-column page about you	Μια ήρεμη σελίδα δύο στηλών για εσάς
+template	A clean letterhead and a page to write on	Μια καθαρή επικεφαλίδα και μια σελίδα για γράψιμο
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Μια εφαρμογή PDF ανοικτού κώδικα, αναπτυγμένη ανεξάρτητα σε Rust. Άδεια MIT ή Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Ένα χρώμα σε αυτή τη σελίδα δεν ήταν δυνατό να υπολογιστεί και εμφανίζεται με εναλλακτικό χρώμα.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	μια στήλη είναι πολύ στενή: κάντε την περιοχή φαρδύτερη, δώστε στη στήλη περισσότερο πλάτος ή χρησιμοποιήστε λιγότερες στήλες ή μικρότερη απόσταση στηλών
@@ -64,6 +66,7 @@
 	a field named {name} already exists	υπάρχει ήδη πεδίο με όνομα {name}
 	A folder is asked for when a multiple-file run starts	Ο φάκελος ζητείται όταν ξεκινά επεξεργασία πολλών αρχείων
 	A form field has additional actions	Ένα πεδίο φόρμας περιέχει πρόσθετες ενέργειες
+template	A landscape page to recognise an achievement	Μια οριζόντια σελίδα για την αναγνώριση ενός επιτεύγματος
 	A link	Ένας σύνδεσμος
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Ένα τοπικό μοντέλο δεν είναι ένα κορυφαίο νεφικό μοντέλο: μπορεί να κάνει λάθη, και μια μακριά απάντηση θέλει τον χρόνο της σε επεξεργαστή. Ελέγξτε ό,τι είναι κρίσιμο και προσέξτε το μέγεθος του μοντέλου απέναντι σε αυτόν τον υπολογιστή πριν το κατεβάσετε.
@@ -81,6 +84,7 @@
 	A stream uses LZW compression	Μια ροή χρησιμοποιεί συμπίεση LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Η σύνοψη περιγράφει τον σκοπό και τη διάταξη του πίνακα. Προσθέστε ιδιότητα «Σύνοψη» σε κάθε πίνακα.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Ένας πίνακας που συνεχίζεται σε πολλές σελίδες μένει ενωμένος· οι σελίδες ακολουθούν η μία μετά την άλλη στο φύλλο.
+template	A week of hours, day by day	Μια εβδομάδα ωρών, μέρα με τη μέρα
 	About Papel	Σχετικά με το Papel
 	About {app}	Σχετικά με το {app}
 	about {h} h {m} min left	απομένουν περίπου {h} ώ. {m} λ.
@@ -263,6 +267,7 @@
 	An embedded file has no AFRelationship	Ένα ενσωματωμένο αρχείο δεν έχει ορισμένο AFRelationship
 	An image asks to be interpolated	Μια εικόνα απαιτεί παρεμβολή
 	An image has alternates or OPI information	Μια εικόνα περιέχει εναλλακτικές εκδόσεις ή πληροφορίες OPI
+template	An offer with terms and a place to accept it	Μια προσφορά με όρους και χώρο αποδοχής
 	An open-source PDF workbench — local, private, and scriptable.	Ένα εργαλείο PDF ανοιχτού κώδικα — τοπικό, ιδιωτικό και αυτοματοποιήσιμο.
 	and {n} more	και {n} ακόμη
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Οι κινούμενες εικόνες με έντονο αναβόσβημα μπορεί να προκαλέσουν επιληπτικές κρίσεις. Ελέγξτε τα σενάρια και τα πολυμέσα για τρεμόπαιγμα.
@@ -325,6 +330,7 @@ calendar date	April	Απρίλιος
 	Attachments	Συνημμένα
 	Attachments panel	Πίνακας συνημμένων
 	Attachments Panel and Page	Πίνακας συνημμένων και σελίδα
+template	Attendees, decisions and who does what by when	Συμμετέχοντες, αποφάσεις και ποιος κάνει τι και μέχρι πότε
 	Audit space usage	Ανάλυση χρήσης χώρου
 	Audit space usage…	Έλεγχος χρήσης χώρου…
 	August	Αύγουστος
@@ -401,6 +407,7 @@ calendar date	August	Αύγουστος
 	Bring your own model (off by default)	Χρήση δικού σας μοντέλου (απενεργοποιημένο από προεπιλογή)
 	Browser's print dialog	Παράθυρο εκτύπωσης του προγράμματος περιήγησης
 	Bulleted list	Λίστα με κουκκίδες
+template	Business	Επιχείρηση
 	Butt	Επίπεδο άκρο
 	Button	Κουμπί
 	Button is checked by default	Το κουμπί είναι προεπιλεγμένο
@@ -414,6 +421,7 @@ calendar date	August	Αύγουστος
 	Calculation order	Σειρά υπολογισμού
 	Calibrate from two points	Βαθμονόμηση με δύο σημεία
 	Callout	Πλαίσιο επεξήγησης
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Ήρεμες, έτοιμες σελίδες που μπορείτε να συμπληρώσετε αμέσως. Η καθεμία είναι ένα κανονικό PDF με πραγματικά πεδία φόρμας.
 	Can't be read: {e}	Δεν είναι δυνατή η ανάγνωση: {e}
 	Can't save as {level}; nothing was changed:	Δεν είναι δυνατή η αποθήκευση ως {level}· δεν άλλαξε τίποτα:
 	Cancel drawing	Ακύρωση σχεδίασης
@@ -433,6 +441,7 @@ calendar date	August	Αύγουστος
 	Centre point	Κέντρο
 	Centre points	Κέντρα
 	Certificate	Πιστοποιητικό
+template	Certificate	Πιστοποιητικό
 	Certificate authority	Αρχή πιστοποίησης
 	Certificate encryption will be applied when you save	Η κρυπτογράφηση με πιστοποιητικό θα εφαρμοστεί κατά την αποθήκευση
 	Certificate Viewer	Προβολή πιστοποιητικού
@@ -499,6 +508,7 @@ calendar date	August	Αύγουστος
 	Checking pages…	Έλεγχος σελίδων…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	Έλεγχος δομής… {n} αντικείμενα ως τώρα
+template	Checklist	Λίστα ελέγχου
 	Checkmark	Σημάδι επιλογής
 	Choose a digital ID file	Επιλέξτε αρχείο ψηφιακής ταυτότητας
 	Choose a folder for the exported files	Επιλέξτε φάκελο για τα εξαγόμενα αρχεία
@@ -521,8 +531,8 @@ calendar date	August	Αύγουστος
 	Choose image…	Επιλογή εικόνας…
 	Choose individual tools	Επιλογή μεμονωμένων εργαλείων
 	Choose new keys for {command}	Επιλέξτε νέα πλήκτρα για {command}
-	Choose paper by PDF page size	Επιλογή χαρτιού κατά μέγεθος σελίδας PDF
 	Choose Papel for .pdf files in Windows Settings.	Επιλέξτε το Papel για αρχεία .pdf στις Ρυθμίσεις των Windows.
+	Choose paper by PDF page size	Επιλογή χαρτιού κατά μέγεθος σελίδας PDF
 	Choose photo…	Επιλογή φωτογραφίας…
 	Choose raw file…	Επιλογή ακατέργαστου αρχείου…
 	Choose reference…	Επιλογή αναφοράς…
@@ -633,6 +643,7 @@ calendar date	August	Αύγουστος
 	Connected lines	Συνδεδεμένες γραμμές
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	Κονσόλα
+template	Contact details, choices and a signature	Στοιχεία επικοινωνίας, επιλογές και υπογραφή
 	Content copying	Αντιγραφή περιεχομένου
 	Content copying for accessibility	Αντιγραφή περιεχομένου για προσβασιμότητα
 	Content Streams	Ροές περιεχομένου
@@ -767,6 +778,7 @@ calendar date	August	Αύγουστος
 	Crop pages	Περικοπή σελίδων
 	Crop scanner borders to the paper edge	Περικοπή των περιθωρίων του σαρωτή μέχρι την άκρη του χαρτιού
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Λέξεις-κλειδιά, σημειώσεις και περίληψη, σε τρεις ζώνες
 	Currency symbol:	Σύμβολο νομίσματος:
 	Current document	Τρέχον έγγραφο
 	Current page ({n})	Τρέχουσα σελίδα ({n})
@@ -907,6 +919,7 @@ key	Delete	Διαγραφή
 	Document structure provides a logical reading order	Η δομή του εγγράφου ορίζει λογική σειρά ανάγνωσης
 	Document timestamp	Χρονοσήμανση εγγράφου
 	Document title is showing in title bar	Ο τίτλος του εγγράφου εμφανίζεται στη γραμμή τίτλου
+	Document: {name}	Έγγραφο: {name}
 	Documents and view	Έγγραφα και προβολή
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Τα έγγραφα με περισσότερες από 20 σελίδες χρειάζονται σελιδοδείκτες για πλοήγηση. Προσθέστε σελιδοδείκτες στις κύριες ενότητες.
 	Does not match what was signed	Δεν αντιστοιχεί σε αυτό που υπογράφηκε
@@ -1064,6 +1077,7 @@ key	Esc	Esc
 	Expand tag	Ανάπτυξη ετικέτας
 	Expand top-level bookmarks	Ανάπτυξη σελιδοδεικτών πρώτου επιπέδου
 	Expand {folder}	Ανάπτυξη του {folder}
+template	Expense report	Έκθεση εξόδων
 	Expires {date}	Λήγει στις {date}
 	Explain	Επεξήγηση
 	Explorer selection exceeds the {size} MiB memory limit.	Η επιλογή στην Εξερεύνηση υπερβαίνει το όριο μνήμης των {size} MiB.
@@ -1250,6 +1264,7 @@ calendar date	February	Φεβρουάριος
 	Format Studio…	Στούντιο μορφοποίησης…
 	Format text	Μορφοποίηση κειμένου
 	Forms	Φόρμες
+template	Forms	Φόρμες
 	Forms & Signatures	Φόρμες και υπογραφές
 	Forms and signing	Φόρμες και υπογραφή
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Οι τύποι και παρόμοια μη κειμενικά στοιχεία χρειάζονται εναλλακτικό κείμενο. Προσθέστε το σε αυτά.
@@ -1310,8 +1325,8 @@ calendar date	February	Φεβρουάριος
 	Hide hover previews for highlights without comment text	Απόκρυψη προεπισκοπήσεων κατά την αιώρηση για επισημάνσεις χωρίς κείμενο σχολίου
 	Hide layer	Απόκρυψη επιπέδου
 	Hide menu bar	Απόκρυψη γραμμής μενού
-	Hide password	Απόκρυψη κωδικού πρόσβασης
 	Hide Papel	Απόκρυψη Papel
+	Hide password	Απόκρυψη κωδικού πρόσβασης
 	Hide template {name}	Απόκρυψη προτύπου {name}
 	Hide toolbars	Απόκρυψη γραμμών εργαλείων
 	Hide window controls	Απόκρυψη στοιχείων ελέγχου παραθύρου
@@ -1414,6 +1429,7 @@ key	Home	Αρχή
 	Inverted page background	Φόντο αντεστραμμένης σελίδας
 	Inverted text	Αντεστραμμένο κείμενο
 	Invisible Rectangle	Αόρατο ορθογώνιο
+template	Invoice	Τιμολόγιο
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Οι ανομοιόμορφοι πίνακες δυσκολεύουν την πλοήγηση στα κελιά. Δώστε σε κάθε γραμμή ίδιο πλήθος κελιών, συνυπολογίζοντας τα συγχωνευμένα.
 	is available	είναι διαθέσιμο
 	is not available yet	δεν είναι ακόμη διαθέσιμο
@@ -1427,6 +1443,8 @@ key	Home	Αρχή
 	it was still in the document afterwards, so the change was undone	παρέμενε στο έγγραφο μετά την αφαίρεση, οπότε η αλλαγή αναιρέθηκε
 	Item List	Λίστα στοιχείων
 	Item:	Στοιχείο:
+template	Itemised expenses with a total to approve	Αναλυτικά έξοδα με σύνολο προς έγκριση
+template	Itemised, with totals and payment notes	Αναλυτικό, με σύνολα και σημειώσεις πληρωμής
 	Items marked Ready work today.	Τα στοιχεία με την ένδειξη «Έτοιμο» λειτουργούν ήδη.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Η δέσμη ενεργειών του διαβάζει επίσης πεδία των οποίων τα ονόματα σχηματίζει κατά την εκτέλεση, οπότε αυτές οι αναγνώσεις δεν μπορούν να ελεγχθούν.
 	Its security settings don't allow copying pages	Οι ρυθμίσεις ασφαλείας του δεν επιτρέπουν την αντιγραφή σελίδων
@@ -1435,8 +1453,8 @@ calendar date	January	Ιανουάριος
 	JavaScript	JavaScript
 	JavaScript Console	Κονσόλα JavaScript
 	JavaScript console…	Κονσόλα JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	Η JavaScript είναι απενεργοποιημένη (Προτιμήσεις > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	Η JavaScript είναι απενεργοποιημένη (Προτιμήσεις > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	Η JavaScript είναι απενεργοποιημένη (Προτιμήσεις > JavaScript).
 	JavaScript is turned off by your administrator.	Η JavaScript έχει απενεργοποιηθεί από τον διαχειριστή σας.
 	JavaScript, e.g. getField("total").value	JavaScript, π.χ. getField("total").value
 	JBIG2 (lossless)	JBIG2 (χωρίς απώλειες)
@@ -1492,6 +1510,7 @@ calendar date	June	Ιούνιος
 	Legacy text encoding	Παλαιά κωδικοποίηση κειμένου
 	Less	Less
 	less than a minute left	απομένει λιγότερο από ένα λεπτό
+template	Letter	Επιστολή
 	LI must be a child of L	Το LI πρέπει να είναι θυγατρικό στοιχείο του L
 	Light blue	Ανοιχτό μπλε
 	Light ink	Ανοιχτό μελάνι
@@ -1602,6 +1621,7 @@ calendar date	May	Μάιος
 	Measurement snapping	Προσκόλληση κατά τη μέτρηση
 	Measuring tool	Εργαλείο μέτρησης
 	MEDIUM (70-89%)	ΜΕΣΑΙΑ (70-89%)
+template	Meeting minutes	Πρακτικά συνάντησης
 	Menu	Μενού
 	Merge all windows	Συγχώνευση όλων των παραθύρων
 	Merge data files into spreadsheet…	Συγχώνευση αρχείων δεδομένων σε υπολογιστικό φύλλο…
@@ -1998,6 +2018,15 @@ animation effects	On	Ενεργά
 	Pages:	Σελίδες:
 	Pages: {k} of {n}	Σελίδες: {k} από {n}
 	Pan & zoom	Μετατόπιση και ζουμ
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Το Papel δεν τερματίστηκε κανονικά. Στα παρακάτω έγγραφα αποθηκεύτηκαν αυτόματα αλλαγές:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Το Papel αποδίδει τα γραφικά χωρίς επιτάχυνση από επεξεργαστή γραφικών και ενδέχεται να είναι αργό. Μια ενημέρωση του προγράμματος οδήγησης γραφικών ίσως βοηθήσει.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Το Papel αναζητά τις βιβλιοθήκες που εγκαθιστούν οι κατασκευαστές συσκευών. Επιλέξτε μία μόνο αν δεν βρεθεί η συσκευή σας.
+	Papel on GitHub	Papel στο GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Το Papel ανοίγει τη σελίδα του παρόχου, όπου συνδέεστε με CPF, PIN και κωδικό μίας χρήσης.
+	Papel web page	Ιστότοπος του Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Το Papel λειτουργεί χωρίς σύνδεση στο διαδίκτυο. Χωρίς τηλεμετρία, λογαριασμό ή επεξεργασία στο νέφος, εκτός αν προσθέσετε εσείς υπηρεσία.
+	Papel {v} is available.	Η έκδοση {v} του Papel είναι διαθέσιμη.
+	Papel's own	Του Papel
 	Paper & Ink	Χαρτί και μελάνι
 	Paper:	Χαρτί:
 	Paragraph spacing	Απόσταση παραγράφων
@@ -2036,18 +2065,10 @@ animation effects	On	Ενεργά
 	PDF/A and standards advice	Συμβουλές για PDF/A και πρότυπα
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Το Papel δεν τερματίστηκε κανονικά. Στα παρακάτω έγγραφα αποθηκεύτηκαν αυτόματα αλλαγές:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Το Papel αποδίδει τα γραφικά χωρίς επιτάχυνση από επεξεργαστή γραφικών και ενδέχεται να είναι αργό. Μια ενημέρωση του προγράμματος οδήγησης γραφικών ίσως βοηθήσει.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Το Papel αναζητά τις βιβλιοθήκες που εγκαθιστούν οι κατασκευαστές συσκευών. Επιλέξτε μία μόνο αν δεν βρεθεί η συσκευή σας.
-	Papel on GitHub	Papel στο GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Το Papel ανοίγει τη σελίδα του παρόχου, όπου συνδέεστε με CPF, PIN και κωδικό μίας χρήσης.
-	Papel web page	Ιστότοπος του Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Το Papel λειτουργεί χωρίς σύνδεση στο διαδίκτυο. Χωρίς τηλεμετρία, λογαριασμό ή επεξεργασία στο νέφος, εκτός αν προσθέσετε εσείς υπηρεσία.
-	Papel {v} is available.	Η έκδοση {v} του Papel είναι διαθέσιμη.
-	Papel's own	Του Papel
 	People may need more time to respond. Check that nothing has a time limit.	Οι χρήστες μπορεί να χρειάζονται περισσότερο χρόνο για να απαντήσουν. Βεβαιωθείτε ότι δεν υπάρχει χρονικό όριο.
 	Permissions password	Κωδικός δικαιωμάτων
 	Permitted actions after certifying	Επιτρεπόμενες ενέργειες μετά την πιστοποίηση
+template	Personal	Προσωπικά
 	Phone Number	Αριθμός τηλεφώνου
 	Phone Numbers	Αριθμοί τηλεφώνου
 	Photometric	Photometric
@@ -2148,6 +2169,7 @@ animation effects	On	Ενεργά
 	Private data of other applications	Ιδιωτικά δεδομένα άλλων εφαρμογών
 	Producer	Παραγωγός
 	product (x)	γινόμενο (x)
+template	Proof of payment, with the way it was paid	Απόδειξη πληρωμής, με τον τρόπο πληρωμής
 	Properties…	Ιδιότητες…
 	Protect & Standardize	Προστασία και τυποποίηση
 	Protect a PDF	Προστασία PDF
@@ -2167,6 +2189,7 @@ animation effects	On	Ενεργά
 	Quit	Έξοδος
 	Quit Papel	Τερματισμός Papel
 	Quit {app}	Έξοδος από το {app}
+template	Quote	Προσφορά
 	Radio	Κουμπί επιλογής
 	Radio button	Κουμπί επιλογής
 	Radio Button Properties	Ιδιότητες κουμπιού επιλογής
@@ -2206,6 +2229,7 @@ animation effects	On	Ενεργά
 	Reason: 	Αιτία: 
 	Reasons: {reasons}	Λόγοι: {reasons}
 	Reassign	Εκ νέου ανάθεση
+template	Receipt	Απόδειξη
 	Recent colours	Πρόσφατα χρώματα
 	Recent files to keep	Recent files to keep
 	Recipients	Παραλήπτες
@@ -2251,6 +2275,7 @@ animation effects	On	Ενεργά
 	Reflowable	Αναδιπλούμενη
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	Φόρμα εγγραφής
 	Registration marks	Σημάδια σύμπτωσης
 	Regularity	Ομοιομορφία
 	Reject	Απόρριψη
@@ -2426,6 +2451,7 @@ animation effects	On	Ενεργά
 	Run OCR	Εκτέλεση OCR
 	Running action… file {d} of {t}	Εκτέλεση ενέργειας… αρχείο {d} από {t}
 	Runtime	Runtime
+template	Résumé	Βιογραφικό
 	Safety margin (pt)	Περιθώριο ασφαλείας (pt)
 	Same as interface	Ίδια με το περιβάλλον
 	Same as interface ({language})	Ίδια με τη γλώσσα περιβάλλοντος ({language})
@@ -2637,6 +2663,7 @@ calendar date	September	Σεπτέμβριος
 	Set to current page ({n})	Ορισμός στην τρέχουσα σελίδα ({n})
 	Set to zero	Ορισμός σε μηδέν
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	Επτά ημέρες και χώρος για ό,τι μετράει
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Πολλά αρχεία έχουν το ίδιο όνομα, οπότε τα αποτελέσματά τους θα αντικαθιστούσαν το ένα το άλλο· δεν γράφτηκε τίποτα: {list}
 	SHA-1 digest	Σύνοψη SHA-1
 	SHA-256 digest	Σύνοψη SHA-256
@@ -2802,6 +2829,7 @@ document scrollbar width	Standard	Τυπικό
 	Start	Αρχή
 action wizard	Start	Έναρξη
 	Start Checking	Έναρξη ελέγχου
+template	Start from a template	Ξεκινήστε από ένα πρότυπο
 	Start page number	Αρχικός αριθμός σελίδας
 	Steps	Βήματα
 	Sticky note	Αυτοκόλλητη σημείωση
@@ -2823,6 +2851,7 @@ action wizard	Start	Έναρξη
 	Stroke colour	Χρώμα περιγράμματος
 	Strong	Ισχυρός
 	Structure Info	Πληροφορίες δομής
+template	Study notes	Σημειώσεις μελέτης
 certificate	Subject	Υποκείμενο πιστοποιητικού
 	Submit a form	Υποβολή φόρμας
 	Subscript	Subscript
@@ -3135,6 +3164,7 @@ certificate	Subject	Υποκείμενο πιστοποιητικού
 	This document is trying to open a local file:	Αυτό το έγγραφο προσπαθεί να ανοίξει ένα τοπικό αρχείο:
 	This document isn't in a folder yet: save it first	Αυτό το έγγραφο δεν βρίσκεται ακόμη σε φάκελο: αποθηκεύστε το πρώτα
 	This document isn't password-protected	Το έγγραφο δεν προστατεύεται με κωδικό
+	This document's script is asking	Το σενάριο αυτού του εγγράφου ρωτά
 	This drawing exceeds the snapping limit; only the first paths are used.	Το σχέδιο υπερβαίνει το όριο προσκόλλησης· χρησιμοποιούνται μόνο οι πρώτες διαδρομές.
 	This field is locked. Unlock it to change its properties.	Το πεδίο είναι κλειδωμένο. Ξεκλειδώστε το για να αλλάξετε τις ιδιότητές του.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Η γραμματοσειρά αυτού του πεδίου δεν μπορεί να σχεδιάσει το «{c}» ({code}), γι' αυτό το Papel δείχνει ? στη θέση του. Η τιμή αποθηκεύεται και άλλα προγράμματα προβολής PDF επανασχεδιάζουν το πεδίο από αυτήν.
@@ -3175,6 +3205,7 @@ certificate	Subject	Υποκείμενο πιστοποιητικού
 	This printer only prints in black and white.	Αυτός ο εκτυπωτής εκτυπώνει μόνο σε ασπρόμαυρο.
 	This printer only prints one-sided.	Αυτός ο εκτυπωτής εκτυπώνει μόνο στη μία όψη.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Το πρόγραμμα οδήγησης αυτού του εκτυπωτή δεν δέχεται ρυθμίσεις εκτύπωσης διπλής όψης από άλλα προγράμματα, οπότε ισχύει η δική του ρύθμιση. Αλλάξτε τη στις Ιδιότητες…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Αυτό το αίτημα προέρχεται από το έγγραφο, όχι από το Papel. Εισαγάγετε κωδικό πρόσβασης μόνο αν εμπιστεύεστε αυτό το έγγραφο.
 	this signature can't be removed on its own	αυτή η υπογραφή δεν μπορεί να αφαιρεθεί μόνη της
 	This tab is already first	Αυτή η καρτέλα είναι ήδη πρώτη
 	This tab is already last	Αυτή η καρτέλα είναι ήδη τελευταία
@@ -3182,8 +3213,10 @@ certificate	Subject	Υποκείμενο πιστοποιητικού
 	This web address uses letters from another alphabet, which can look like familiar ones.	Αυτή η διεύθυνση περιέχει γράμματα άλλου αλφαβήτου που μοιάζουν με γνωστούς χαρακτήρες.
 	Threshold	Threshold
 	Thumbnail size	Μέγεθος μικρογραφιών
+template	Tick things off, with room for notes	Τσεκάρετε εργασίες, με χώρο για σημειώσεις
 	Tile scale:	Κλίμακα πλακιδίων:
 	Timed responses	Απαντήσεις με χρονικό περιορισμό
+template	Timesheet	Φύλλο ωρών
 	Timestamp	Χρονοσήμανση
 	Timestamp server	Διακομιστής χρονοσήμανσης
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Οι χρονοσημάνσεις και οι πληροφορίες ανάκλησης χρειάζονται την εφαρμογή υπολογιστή. Απενεργοποιήστε τις στις Προτιμήσεις > Υπογραφές για να υπογράψετε εδώ.
@@ -3366,6 +3399,7 @@ signature pad	Type	Πληκτρολόγηση
 	Warning	Warning
 	watermark	υδατογράφημα
 	Weak	Αδύναμος
+template	Weekly planner	Εβδομαδιαίος προγραμματιστής
 	Welcome to Papel	Καλώς ορίσατε στο Papel
 	What must go, and what the document is	Τι πρέπει να αφαιρεθεί και τι είναι το έγγραφο
 	What takes up the space in this file, by kind of content.	Τι καταλαμβάνει τον χώρο σε αυτό το αρχείο, ανά είδος περιεχομένου.
@@ -3537,37 +3571,3 @@ document scrollbar width	Wide	Πλατύ
 	…or paste the raw text here; # headings, - bullets	…ή επικολλήστε εδώ το ακατέργαστο κείμενο· # επικεφαλίδες, - λίστες
 	− Page {p}	− Σελίδα {p}
 	−LOC	−Γραμμές
-	This document's script is asking	Το σενάριο αυτού του εγγράφου ρωτά
-	Document: {name}	Έγγραφο: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Αυτό το αίτημα προέρχεται από το έγγραφο, όχι από το Papel. Εισαγάγετε κωδικό πρόσβασης μόνο αν εμπιστεύεστε αυτό το έγγραφο.
-template	Start from a template	Ξεκινήστε από ένα πρότυπο
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Ήρεμες, έτοιμες σελίδες που μπορείτε να συμπληρώσετε αμέσως. Η καθεμία είναι ένα κανονικό PDF με πραγματικά πεδία φόρμας.
-template	Business	Επιχείρηση
-template	Forms	Φόρμες
-template	Personal	Προσωπικά
-template	Invoice	Τιμολόγιο
-template	Itemised, with totals and payment notes	Αναλυτικό, με σύνολα και σημειώσεις πληρωμής
-template	Quote	Προσφορά
-template	An offer with terms and a place to accept it	Μια προσφορά με όρους και χώρο αποδοχής
-template	Receipt	Απόδειξη
-template	Proof of payment, with the way it was paid	Απόδειξη πληρωμής, με τον τρόπο πληρωμής
-template	Letter	Επιστολή
-template	A clean letterhead and a page to write on	Μια καθαρή επικεφαλίδα και μια σελίδα για γράψιμο
-template	Meeting minutes	Πρακτικά συνάντησης
-template	Attendees, decisions and who does what by when	Συμμετέχοντες, αποφάσεις και ποιος κάνει τι και μέχρι πότε
-template	Registration form	Φόρμα εγγραφής
-template	Contact details, choices and a signature	Στοιχεία επικοινωνίας, επιλογές και υπογραφή
-template	Timesheet	Φύλλο ωρών
-template	A week of hours, day by day	Μια εβδομάδα ωρών, μέρα με τη μέρα
-template	Expense report	Έκθεση εξόδων
-template	Itemised expenses with a total to approve	Αναλυτικά έξοδα με σύνολο προς έγκριση
-template	Résumé	Βιογραφικό
-template	A calm two-column page about you	Μια ήρεμη σελίδα δύο στηλών για εσάς
-template	Weekly planner	Εβδομαδιαίος προγραμματιστής
-template	Seven days and a space for what matters	Επτά ημέρες και χώρος για ό,τι μετράει
-template	Checklist	Λίστα ελέγχου
-template	Tick things off, with room for notes	Τσεκάρετε εργασίες, με χώρο για σημειώσεις
-template	Study notes	Σημειώσεις μελέτης
-template	Cues, notes and a summary, in three zones	Λέξεις-κλειδιά, σημειώσεις και περίληψη, σε τρεις ζώνες
-template	Certificate	Πιστοποιητικό
-template	A landscape page to recognise an achievement	Μια οριζόντια σελίδα για την αναγνώριση ενός επιτεύγματος

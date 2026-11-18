@@ -44,6 +44,7 @@
 	3×3 Identity Matrix (sparse)	Identitetsmatrix 3×3 (tyndt besat)
 	<< Less	<< Mindre
 	<< Remove	<< Fjern
+@msg	a diagram holds at most {MAX_ITEMS} items	et diagram kan højst indeholde {MAX_ITEMS} elementer
 	a drawing canvas can't be ungrouped	grupperingen af et tegnelærred kan ikke ophæves
 	a drawing canvas can't go inside a text box	et tegnelærred kan ikke placeres i et tekstfelt
 	A file dialog is already open.	En fildialogboks er allerede åben.
@@ -78,6 +79,8 @@
 	Add	Tilføj
 	Add >>	Tilføj >>
 	Add a comment	Tilføj en kommentar
+	Add a language	Tilføj et sprog
+	Add a language…	Tilføj et sprog…
 	Add a Table	Tilføj en tabel
 	Add at least one field.	Tilføj mindst ét felt.
 	Add Chart Element	Tilføj diagramelement
@@ -116,11 +119,13 @@
 	Adjust	Justér
 	Advanced Find	Avanceret søgning
 	Advanced Find…	Avanceret søgning…
+	Afrikaans	afrikaans
 	After:	Efter:
 	Agents	Agenter
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenter, der er forbundet til Letra, kan vise dig beskeder gennem Assistenten. Når de er slået fra, får de at vide, at du helst vil være fri.
 	Ah, Latin. The language of deadlines.	Ah, latin. Deadlinernes modersmål.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, redigeringsfasen. Min favorit. Meget beslutsomt.
+	Albanian	albansk
 	Align	Justering
 	Align Bottom Center	Justér nederst i midten
 	Align Bottom Left	Justér nederst til venstre
@@ -162,10 +167,12 @@
 	Alt:	Alt:
 	Alt\nText	Alternativ\ntekst
 	an agent	en agent
+	An installed Language pack is used after this folder.	En installeret sprogpakke bruges efter denne mappe.
 	And	Og
 	Angle Brackets	Vinkelparenteser
 	Angle Brackets with Separator	Vinkelparenteser med adskiller
 	Angle Brackets with Two Separators	Vinkelparenteser med to adskillere
+	Angola	Angola
 	Animate the caret (it glides and fades)	Animér markøren (den glider og falmer)
 	Animation	Animation
 	Animation effects:	Animationseffekter:
@@ -189,7 +196,10 @@
 	Arch Down	Bue ned
 	Arch Up	Bue op
 	Area	Område
+	Argentina	Argentina
+	Armenian	armensk
 	Arrange	Arranger
+	Arrange All	Arranger alle
 	Arrange\nAll	Arranger\nalle
 	Arrows	Pile
 	Artistic Effects	Kunstneriske effekter
@@ -207,6 +217,8 @@
 	Atmosphere	Atmosfære
 	Attach Template	Vedhæft skabelon
 	Attach…	Vedhæft…
+	Australia	Australien
+	Austria	Østrig
 	Author	Forfatter
 	Auto ({percent}%)	Auto ({percent}%)
 	AutoCorrect	AutoCorrect
@@ -253,6 +265,9 @@
 	Before:	Før:
 	Beginning of Word	Begyndelse af ord
 	Behind Text	Bag tekst
+	Belarus	Belarus
+	Belarusian	hviderussisk
+	Belgium	Belgien
 	Below text	Under tekst
 	Below the item	Under elementet
 	Between	Mellem
@@ -272,6 +287,7 @@
 	Body Text	Brødtekst
 	Body text in a short paragraph to show spacing.	Brødtekst i et kort afsnit for at vise afstand.
 	Bold choice. Ctrl+Z is right there if you need it.	Modigt valg. Ctrl+Z står lige her, hvis du får brug for det.
+	Bolivia	Bolivia
 	Book	Bog
 	Book Title	Bogtitel
 	Book title	Bogtitel
@@ -283,6 +299,8 @@
 	Borders	Kanter
 	Borders and Shading	Kanter og skygge
 	Borders and Shading…	Kanter og skygge…
+	Bosnia and Herzegovina	Bosnien-Hercegovina
+	Bosnian	bosnisk
 	Both Sides	Begge sider
 	Bottom Border	Nederste kant
 	Bottom Left Cell	Nederste venstre celle
@@ -299,23 +317,28 @@
 	Bracket	Parentes
 	Brackets	Kantede parenteser
 	Brackets with Separators	Kantede parenteser med adskillere
+	Brazil	Brasilien
 	Break Link	Ophæv forbindelse
 	Breaks	Skift
 	Breve	Breve
 	Browse in Letra…	Gennemse i Letra…
 	Browse…	Gennemse…
 	Building Block Gallery Content Control	Indholdskontrol til byggeblokgalleri
+	Built in	Indbygget
 	Built-In	Indbygget
 	Built-in style	Indbygget stil
 	Built-in styles can't be deleted.	Indbyggede stile kan ikke slettes.
+	Bulgarian	bulgarsk
 	Bullet	Punkt
 	Bullet Library	Punktbibliotek
 	Bullets	Punktnumre
 	By author	Efter forfatter
+	Cabo Verde	Kap Verde
 	Calendar	Kalender
 	Can't be deleted	Kan ikke slettes
 	Can't find a command? Press {key} and type what you want to do.	Kan du ikke finde en kommando? Tryk på {key}, og skriv, hvad du vil gøre.
 	can't split at the first row	kan ikke opdele ved den første række
+	Canada	Canada
 	Cancel	Annuller
 	Canvas Member	Lærredselement
 	Capitalize Each Word	Sæt initialer i hvert ord
@@ -334,6 +357,8 @@
 	Cases (Three Conditions)	Tilfælde (tre betingelser)
 	Cases (Two Conditions)	Tilfælde (to betingelser)
 	Cases and Stacks	Tilfælde og stablinger
+	Catalan	catalansk
+	Catalan (Valencian)	catalansk (valenciansk)
 	Categories	Kategorier
 	Categories:	Kategorier:
 	Category	Kategori
@@ -406,6 +431,8 @@
 	Checked symbol	Afkrydset symbol
 	Chevron Down	Pil ned
 	Chevron Up	Pil op
+	Chile	Chile
+	China	Kina
 	Chinese (Simplified)	Kinesisk (forenklet)
 	Chinese (Traditional)	Kinesisk (traditionelt)
 	Choose a command	Vælg en kommando
@@ -446,6 +473,7 @@
 	Collapse Selection	Skjul markering
 	Collate copies	Sortér kopier
 	Collect entries from:	Indsaml poster fra:
+	Colombia	Colombia
 	Colon Equal	Kolon med lighedstegn
 	Color model:	Farvemodel:
 	Color only	Kun farve
@@ -531,6 +559,7 @@
 	Cosecant Function	Cosecansfunktion
 	Cosine 2x	Cosinus 2x
 	Cosine Function	Cosinusfunktion
+	Costa Rica	Costa Rica
 	Cotangent Function	Cotangensfunktion
 	Couldn't download {name}: {error}	Kunne ikke hente {name}: {error}
 	Couldn't make Letra the default: {error}	Kunne ikke gøre Letra til standardprogram: {error}
@@ -550,6 +579,7 @@
 	Croatian	Kroatisk
 	Cross-reference	Krydshenvisning
 	Cross-reference:	Krydshenvisning:
+	Cuba	Cuba
 	Cube Root	Kubikrod
 	Current	Nuværende
 	Current - Linear	Nuværende – lineære
@@ -575,6 +605,7 @@
 	Customize Ribbon	Tilpas bånd
 	Customize the Ribbon…	Tilpas båndet…
 	Cycle	Cyklus
+	Cyprus	Cypern
 	Czech	Tjekisk
 	Danish	Dansk
 	Dark	Mørkt
@@ -592,6 +623,8 @@
 	Day	Dag
 	Decimal	Decimal
 	Decorative objects only add visual interest: screen readers skip them.	Dekorative objekter giver kun visuel interesse: skærmlæsere springer dem over.
+	Decorative Text	Dekorativ tekst
+	Decorative Text Styles	Typografier for dekorativ tekst
 	Decrease Font Size	Formindr skriftstørrelse
 	Decrease Indent	Formindr indrykning
 	Default formatting	Standardformatering
@@ -637,10 +670,14 @@
 	development build	udviklingsversion
 	Diagonal	Diagonal
 	Diagonal Dots	Diagonale prikker
+	Diagram	Diagram
+	Diagram Design	Diagramdesign
+	Diagram Styles	Diagramtypografier
 	Diamond	Rombediamond
 	Dictate	Diktér
 	Dictionaries	Ordbøger
 	Dictionaries folder:	Ordbogsmappe:
+	Dictionary files	Ordbogsfiler
 	Different First Page	Forskellige første side
 	Different Odd & Even Pages	Forskellige ulige og lige sider
 	Differential	Differentiale
@@ -680,6 +717,7 @@
 	Documents you open will show up here.	Dokumenter, du åbner, vises her.
 	Does not contain	Indeholder ikke
 	DOI	DOI
+	Dominican Republic	Den Dominikanske Republik
 	Don't add space between paragraphs of the same style	Tilføj ikke mellemrum mellem afsnit i samme stil
 	Don't capitalize after:	Brug ikke store bogstaver efter:
 	Don't hyphenate	Ingen orddeling
@@ -712,6 +750,7 @@
 	Double Vertical Bars	Dobbeltlodrette streger
 	Doughnut	Donut
 	Down	Ned
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Download er slået fra. Et klik på „Tilføj et sprog…“ eller „Installer“ slår det til: Letra henter så sprogpakker og skrifttyper fra GitHub.
 	DRAFT	KLADDE
 	Draft	Kladde
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Træk et rektangel for at tegne en tabel, eller en linje gennem celler for at opdele dem. Esc afbryder.
@@ -726,7 +765,9 @@
 	drop caps can't go in a table	et initial kan ikke placeres i en tabel
 	Drop-Down List Content Control	Indholdskontrolelement: Rulleliste
 	Drops all formatting and pastes plain text.	Fjerner al formatering og sætter ren tekst ind.
+	Dutch, Nederlands or nl	Hollandsk, Nederlands eller nl
 	E-mail Messages	E-mailbeskeder
+	Ecuador	Ecuador
 	Edit Comment	Redigér kommentar
 	Edit Data	Redigér data
 	Edit Document	Rediger dokument
@@ -749,6 +790,8 @@
 	Edition	Udgave
 	Editor	Redaktør
 	Edit…	Rediger…
+	Egypt	Egypten
+	El Salvador	El Salvador
 	Elbow Arrow Connector	Vinklet pilforbindelse
 	Elbow Connector	Vinklet forbindelse
 	Ellipsis	Ellipse
@@ -768,6 +811,7 @@
 	Endnotes to footnotes	Slutnoter til fodnoter
 	English (United Kingdom)	Engelsk (Storbritannien)
 	English (United States)	Engelsk (USA)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Engelsk, dette dokuments sprog og alle installerede sprogpakker. Sprogpakker tilføjer stavekontrolordbøger og orddeling.
 	Engrave	Ritse ind
 	Enlarge symbol	Forstør symbol
 	Enter a number.	Angiv et tal.
@@ -790,8 +834,10 @@
 	Equation Info	Formeloplysninger
 	Equation Number	Formelnummer
 	Equation Options	Formelindstillinger
+	Equatorial Guinea	Ækvatorialguinea
 	Erase Ink	Slet blæk
 	Errors ({n})	Fejl ({n})
+	Esperanto	esperanto
 	Estonian	Estisk
 	Euler's identity	Eulers identitet
 	Even Banded Columns	Lige stribede kolonner
@@ -854,6 +900,7 @@
 	Finish & Merge	Færdigér og flet
 	Finish &\nMerge	Færdigér og\nflet
 	Finished	Afsluttet
+	Finland	Finland
 	Finnish	Finsk
 	First Column	Første kolonne
 	First line	Første linje
@@ -899,6 +946,7 @@
 	Forward	Fremad
 	Fraction	Brøk
 	Fractions (1/2) as fraction characters (½)	Brøker (1/2) som brøksymboler (½)
+	France	Frankrig
 	French (France)	Fransk (Frankrig)
 	From text:	Fra tekst:
 	from Unicode (hex)	fra Unicode (hex)
@@ -911,10 +959,14 @@
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Vidste du det? En tom side er bare en kladde, der ikke har fået det at vide endnu.
 	Function	Funktion
 	Functions	Funktioner
+	Galician	galicisk
 	Gallery	Galleri
 	Geometry	Geometri
+	Georgian	georgisk
 	German (Germany)	Tysk (Tyskland)
+	Germany	Tyskland
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Henter listen over sprogpakker og derefter dette sprogs pakke, hvis der er en.
 	Glow	Glød
 	Glow Colors	Glødfarver
 	Go Back	Gå tilbage
@@ -929,6 +981,7 @@
 	Good evening	God aften
 	Good morning	Godmorgen
 	Grab bag	Blandet
+	Grammar built in	Grammatik er indbygget
 	Grave	Grave
 	Greater than	Større end
 	Greater than or equal	Større end eller lig med
@@ -947,6 +1000,7 @@
 	Grouping Character Above	Grupperingstegn over
 	Grouping Character Below	Grupperingstegn under
 	Grow Font 1 Point	Forøg skriftstørrelse med 1 punkt
+	Guatemala	Guatemala
 	H:	H:
 	Hanging Indent	Hængende indrykning
 	Hat	Hat
@@ -983,12 +1037,15 @@
 	Highlighter	Tekstmarkering
 	Home	Start
 	Home folder	Hjemmappe
+	Honduras	Honduras
+	Hong Kong SAR	Hongkong SAR
 	Horizontal Line	Vandret linje
 	How many pages the whole document has	Antal sider i hele dokumentet
 	How many pages this section has	Antal sider i denne sektion
 	How many words the document holds	Antal ord i dokumentet
 	HTML Format	HTML-format
 	Hue:	Nuance:
+	Hungarian	ungarsk
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Hunspell .aff- og .dic-filer her (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) bruges før systemets.
 	Hyperbolic Cosecant Function	Hyperbolsk cosecansfunktion
 	Hyperbolic Cosine Function	Hyperbolsk cosinusfunktion
@@ -1008,6 +1065,7 @@
 	I'd write something myself, but I'm all nib and no ink.	Jeg ville selv skrive noget, men jeg er en pen spids uden blæk.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	islandsk
 	Icon Color	Ikonfarve
 	Icons	Ikoner
 	Identity Matrices	Identitetsmatricer
@@ -1041,6 +1099,7 @@
 	Index and Tables	Indeks og tabeller
 	Index Heading	Indeksoverskrift
 	Index {n}	Indeks {n}
+	India	Indien
 	Inflate	Udvid
 	Initials:	Initialer:
 	Ink	Blæk
@@ -1061,6 +1120,7 @@
 	Insert Columns to the Left	Indsæt kolonner til venstre
 	Insert Columns to the Right	Indsæt kolonner til højre
 	Insert Date Field	Indsæt datofelt
+	Insert Diagram	Indsæt diagram
 	Insert Endnote	Indsæt slutnote
 	Insert Footnote	Indsæt fodnote
 	Insert Hyperlink	Indsæt hyperlink
@@ -1098,6 +1158,7 @@
 	Inside:	Indeni:
 	Inspect Document	Kontrollér dokument
 	Inspect Styles at Selection	Kontrollér stile ved markering
+	Install spelling ({size})	Installer stavning ({size})
 	Institution	Institution
 	Integral	Integral
 	Integral of e^(−x²)	Integral af e^(−x²)
@@ -1134,15 +1195,23 @@
 	Inverse Sine Function	Inverse sinusfunktion
 	Inverse Tangent Function	Inverse tangensfunktion
 	Ionosphere	Ionosfære
+	Iraq	Irak
+	Ireland	Irland
+	Irish	irsk
 	Is blank	Er tom
 	Is not blank	Er ikke tom
 	Issue	Hæfte
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Det ser ud til, at du skriver et brev. Vil du have en kuvert til det eller en brevskabelon at starte fra?
+	Italy	Italien
+	Its dictionary couldn't be read: {reason}	Dens ordbog kunne ikke læses: {reason}
+	Jamaica	Jamaica
 	Join the ArtCraft community on Discord	Deltag i ArtCraft-fællesskabet på Discord
 	Join us on Discord: discord.gg/artcraft	Følg os på Discord: discord.gg/artcraft
+	Jordan	Jordan
 	Journal	Tidsskrift
 	Justification of a display equation	Justering af en displayformel
 	Justified	Justeret
+	Kazakhstan	Kasakhstan
 	Keep Lines Together	Hold linjer sammen
 	Keep lines together	Hold linjer sammen
 	Keep me around	Bliv bare
@@ -1155,6 +1224,7 @@
 	Keys for this command:	Taster til denne kommando:
 	Keywords	Nøgleord
 	Korean	Koreansk
+	Kuwait	Kuwait
 	Label changes with:	Mærk ændringer med:
 	Label:	Etiket:
 	Labels	Etiketter
@@ -1168,6 +1238,7 @@
 	Last Record	Sidste post
 	Last, First; Last, First	Efternavn, Fornavn; Efternavn, Fornavn
 	Latin text font:	Skrifttype for latinsk tekst:
+	Latvian	lettisk
 	Layout Summary	Layoutoversigt
 	Layouts	Layouts
 	Leader	Udfyldningstegn
@@ -1177,6 +1248,7 @@
 	Leave the equation (Esc)	Forlad formlen (Esc)
 	leave the equation first	forlad først formlen
 	Leave the label out of the caption	Lad etiketten være uden for billedteksten
+	Lebanon	Libanon
 	Left Arrow with Text Above	Venstrepil med tekst ovenfor
 	Left Arrow with Text Below	Venstrepil med tekst nedenfor
 	Left Border	Venstre kant
@@ -1197,6 +1269,8 @@
 	Legend	Forklaring
 	Less than	Mindre end
 	Less than or equal	Mindre end eller lig med
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra er nu standardprogram for Word-dokumenter.
 	Letter headings	Bogstavsoverskrifter
 	Letter template	Brevskabelon
 	Letter-Like Symbols	Bogstavlignende symboler
@@ -1212,6 +1286,7 @@
 	Level 9	Niveau 9
 	Level {n}	Niveau {n}
 	Levels:	Niveauer:
+	Liechtenstein	Liechtenstein
 	Light with Outline	Lys med kontur
 	Limit	Grænse
 	Limit and\nLog	Grænse og\nlog
@@ -1254,6 +1329,7 @@
 	List Table 3 – Green	Listetabel 3 – Grøn
 	List Table 3 – Orange	Listetabel 3 – Orange
 	List Table 3 – Purple	Listetabel 3 – Lilla
+	Lithuanian	litauisk
 	Load System Installed Fonts…	Indlæs systeminstallerede skrifttyper…
 	Loaded {count} system fonts.	Der blev indlæst {count} systemskrifttyper.
 	Local font access is not supported by your browser.	Din browser understøtter ikke adgang til lokale skrifttyper.
@@ -1268,6 +1344,9 @@
 	Logical OR with Limits	Logisk ELLER med grænser
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: fordi de rigtige ord stadig sidder på caféen.
 	Lum:	Lysstyrke:
+	Luxembourg	Luxembourg
+	Macao SAR	Macao SAR
+	Macedonian	makedonsk
 	Macros	Makroer
 	Made from the author and year when empty	Uddannes af forfatter og år, når feltet er tomt
 	Magazine or newspaper article	Artikel i magasin eller avis
@@ -1276,6 +1355,7 @@
 	Main entry:	Hovedelement:
 	Make Letra the default for Word documents…	Gør Letra til standardprogram for Word-dokumenter…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Gør båndet, menuerne og dialogboksene større eller mindre. Auto følger systemets skærmskalering; 100% er én skærmpixel pr. punkt. Dokumentzoom er separat.
+	Malaysia	Malaysia
 	Manage Sources	Administrer kilder
 	Manage Styles	Administrer stile
 	Manage Styles…	Administrer stile…
@@ -1314,6 +1394,7 @@
 	Merge Record #	Fletningspost #
 	Merged PRs	Fletede PR'er
 	Mesosphere	Mesosfære
+	Mexico	Mexico
 	Middle	Midt
 	Midline Dots	Prikker på midtlinjen
 	Minus Equal	Minus med lighedstegn
@@ -1327,6 +1408,8 @@
 	Modify Table Style…	Redigér tabelstil…
 	Modify…	Rediger…
 	Mon	Man
+	Monaco	Monaco
+	Montenegro	Montenegro
 	Month	Måned
 	More >>	Mere >>
 	More Colors…	Flere farver…
@@ -1335,6 +1418,7 @@
 	More Paper Sizes…	Flere papirstørrelser…
 	More Symbols…	Flere symboler…
 	More templates →	Flere skabeloner →
+	Morocco	Marokko
 	Move in Equation	Flyt i formel
 	Move or Resize	Flyt eller ændr størrelse
 	Move Paragraph Down	Flyt afsnit ned
@@ -1348,6 +1432,7 @@
 	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	Flyttede objekter fastgøres til sidens kanter og midten, margenerne og andre objekter. Hold Alt nede for at flytte frit.
 	Moved to	Flyttet til
 	Moves	Flytninger
+	Mozambique	Mozambique
 	Multilevel List	Liste med flere niveauer
 	Multilevel List Library	Listebibliotek med flere niveauer
 	Multiple Pages	Flere sider
@@ -1361,18 +1446,20 @@
 	Navigation	Navigation
 	Navigation Pane	Navigationsrude
 	Negated Relations	Negerede relationer
+	Netherlands	Holland
+	New blank documents are written in this language	Nye tomme dokumenter skrives på dette sprog
 	New Comment	Ny kommentar
 	New comments and tracked changes are recorded under this name and these initials.	Nye kommentarer og sporede ændringer registreres under dette navn og disse initialer.
 	New Document	Nyt dokument
 	New document	Nyt dokument
 	New Documents Based on This Template	Nye dokumenter baseret på denne skabelon
 	New documents based on this template	Nye dokumenter baseret på denne skabelon
+	New documents will use Letra's built-in formatting.	Nye dokumenter bruger WordCrafts indbyggede formatering.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Nye dokumenter bruger WordCrafts indbyggede formatering. Dine gemte standarder kan ikke gendannes. Vil du nulstille?
 	New documents will use this font.	Nye dokumenter bruger denne skrifttype.
 	New documents will use this page setup.	Nye dokumenter bruger denne sideopsætning.
 	New documents will use this paragraph formatting.	Nye dokumenter bruger denne afsnitsformatering.
 	New documents will use this style.	Nye dokumenter bruger denne stil.
-	New documents will use Letra's built-in formatting.	Nye dokumenter bruger WordCrafts indbyggede formatering.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Nye dokumenter bruger WordCrafts indbyggede formatering. Dine gemte standarder kan ikke gendannes. Vil du nulstille?
 	New Drawing Canvas	Nyt lærred
 	New Entry	Ny post
 	New from Template	Ny fra skabelon
@@ -1385,6 +1472,7 @@
 	New Table Style	Ny tabelstil
 	New Table Style…	Ny tabelstil…
 	New word	Nyt ord
+	New Zealand	New Zealand
 	New\nComment	Ny\nkommentar
 	New\nWindow	Nyt\nvindue
 	Next Change	Næste ændring
@@ -1397,6 +1485,7 @@
 	Next sentence	Næste sætning
 	Nib floats over the window with tips and the occasional remark.	Nib svæver over vinduet med tip og en bemærkning i ny og næ.
 	Nib, your assistant. Drag to move; right-click for options.	Nib, din assistent. Træk for at flytte; højreklik for indstillinger.
+	Nicaragua	Nicaragua
 	No	Nej
 	No accessibility issues found.	Ingen tilgængelighedsproblemer fundet.
 	No Border	Ingen kant
@@ -1411,9 +1500,12 @@
 	No grid	Intet gitter
 	No header row	Ingen overskriftsrække
 	No icons match your search.	Ingen ikoner matcher din søgning.
+	No language matches your search.	Intet sprog passer til din søgning.
+	No languages to show yet.	Ingen sprog at vise endnu.
 	No limit	Ingen grænse
 	No Markup	Ingen markeringer
 	No model credits were built into this copy.	Denne kopi indeholder ingen oplysninger om modeller.
+	No other Letra windows are open.	Der er ingen andre Letra-vinduer åbne.
 	No Outline	Ingen kontur
 	No Paragraph Space	Ingen afstand mellem afsnit
 	No printers found. Configure a system printer or export a PDF.	Der blev ikke fundet nogen printere. Konfigurér en systemprinter, eller eksportér en PDF.
@@ -1425,6 +1517,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Der er ikke installeret nogen staveordbog til {language}, så den bliver ikke kontrolleret. Letra leder efter Hunspell-ordbogen {name} i mappen WORDCRAFT_DICTIONARIES og på de sædvanlige systemplaceringer.
 	No templates match your search.	Ingen skabeloner matcher din søgning.
 	No Transform	Ingen transformation
+	No watermark	Intet vandmærke
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Ingen ord endnu. Tilføj til ordbog på et ord med fejl, så lægges det her ind.
 	No-Width Non Break	Nullbredde uden brud
 	No-Width Optional Break	Nullbredde med valgfrit brud
@@ -1440,8 +1533,10 @@
 	Normal Word Document	Almindeligt Word-dokument
 	North	Nord
 	Norwegian (Bokmål)	Norsk (bokmål)
+	Norwegian (Nynorsk)	norsk (nynorsk)
 	Not	Ikke
 	Not available right now	Ikke tilgængelig i øjeblikket
+	Not available yet	Ikke tilgængelig endnu
 	not editing an equation	du redigerer ikke en formel
 	Not equal to	Er ikke lig med
 	Not linked: click a text box	Ikke forbundet: klik på en tekstboks
@@ -1491,8 +1586,8 @@
 	Offset: Top Left	Forskydning: Top til venstre
 	Offset: Top Right	Forskydning: Top til højre
 	On	Til
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Til: markøren glider hen til sin nye placering, når du skriver eller bruger piletasterne, og dens blink toner ud. Fra: den hopper og blinker tydeligt.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Til: Letra åbner på Filer › Start med et tomt dokument, skabeloner og dine seneste dokumenter. Fra: Der åbnes et tomt dokument.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Til: markøren glider hen til sin nye placering, når du skriver eller bruger piletasterne, og dens blink toner ud. Fra: den hopper og blinker tydeligt.
 	One	En
 	One half	En halv
 	One label per recipient	Én etiket pr. modtager
@@ -1572,6 +1667,7 @@
 	Page\nNumber	Side\ntal
 	Pages like 1-3, 5	Sider som 1-3, 5
 	Pages of bookmark:	Sider i bogmærke:
+	Panama	Panama
 	Paper	Papir
 	Paper size:	Papirstørrelse:
 	Paragraph Character	Afsnitssymbol
@@ -1585,6 +1681,7 @@
 	Paragraph Up	Afsnit op
 	Paragraphs	Afsnit
 	Paragraph…	Afsnit…
+	Paraguay	Paraguay
 	Parentheses	Runde parenteser
 	Parentheses with Separator	Runde parenteser med skilletegn
 	Partial Differential	Partiel differentiale
@@ -1607,8 +1704,11 @@
 	Pens	Penne
 	People	Personer
 	Periodical	Periodisk skrift
+	Persian	persisk
 	Personal Templates	Personal Templates
 	Personalize	Tilpas
+	Peru	Peru
+	Philippines	Filippinerne
 	Phonetic Guide	Fonetisk vejledning
 	Pi Over 2	Pi over 2
 	Picas	Picas
@@ -1619,6 +1719,7 @@
 	Picture Content Control	Indholdskontrolelement: Billede
 	Picture Format	Billedformat
 	Picture Styles	Billedstile
+	Picture watermark	Billedvandmærke
 	Pictures	Billeder
 	Pie	Cirkeldiagram
 	Place in This Document	Sted i dette dokument
@@ -1631,6 +1732,7 @@
 	Plus Equal	Plus med lighedstegn
 	Points	Punkt
 	Polish	Polsk
+	Portugal	Portugal
 	Portuguese (Brazil)	Portugisisk (Brasilien)
 	Portuguese (Portugal)	Portugisisk (Portugal)
 	Position	Position
@@ -1686,9 +1788,11 @@
 	Protect Document	Beskyt dokument
 	pt	pt
 	Publisher	Udgiver
+	Puerto Rico	Puerto Rico
 	Put the caret in a content control first.	Sæt først markøren i et indholdskontrolelement.
 	Put the default commands back on the Quick Access Toolbar?	Læg standardkommandoerne tilbage på værktøjslinjen Hurtig adgang?
 	Pyramid	Pyramide
+	Qatar	Qatar
 	Quadratic Root	Andengradsrod
 	Quick Access Toolbar	Værktøjslinjen Hurtig adgang
 	Quick Parts	Hurtige dele
@@ -1847,6 +1951,7 @@
 	Ruler	Lineal
 	Rules	Regler
 	Run-in	På linje med
+	Russia	Rusland
 	Russian	Russisk
 	Résumé	CV
 	SAMPLE	PRØVE
@@ -1873,6 +1978,7 @@
 	Search for templates	Søg efter skabeloner
 	Search icons	Søg i ikoner
 	Search Options	Søgeindstillinger
+	Search:	Søg:
 	Secant Function	Secansfunktion
 	Section Break	Afsnitsskift
 	Section Breaks	Sektionsskift
@@ -1884,14 +1990,17 @@
 	See	Se
 	select a chart first	markér først et diagram
 	select a connector first	markér først en forbindelse
+	select a diagram first	vælg først et diagram
 	select a drawing canvas first	markér først et tegnelærred
 	select a floating picture or shape first	markér først et flydende billede eller en flydende figur
 	select a group first	markér først en gruppe
 	select a picture first	markér først et billede
+	Select a picture first.	Vælg først et billede.
 	select a picture or shape first	markér først et billede eller en figur
 	Select a picture, shape, chart or table to describe it.	Vælg et billede, en figur, et diagram eller en tabel for at beskrive den.
 	Select a printer	Vælg en printer
 	select a shape first	markér først en figur
+	select a shape or decorative text first	vælg først en figur eller dekorativ tekst
 	select a SmartArt graphic first	markér først en SmartArt-grafik
 	select a text box first	markér først et tekstfelt
 	select a text box linked to another first	markér først et tekstfelt, der er sammenkædet med et andet
@@ -1900,6 +2009,7 @@
 	Select Heading and Content	Vælg overskrift og indhold
 	Select Line	Markér linje
 	Select Paragraph	Markér afsnit
+	Select Picture…	Vælg billede…
 	Select Range	Markér område
 	Select Recipients	Vælg modtagere
 	select recipients first	vælg først modtagere
@@ -1919,6 +2029,7 @@
 	Selected Fields	Valgte felter
 	Selected pages	Valgte sider
 	Selection Pane	Markeringsrude
+	Semitransparent	Delvist gennemsigtig
 	Send Backward	Send bagud
 	Send the document straight to the system print dialog, or save a copy in another format below.	Send dokumentet direkte til systemets udskrivningsdialog, eller gem en kopi i et andet format nedenfor.
 	Sentence	Sætning
@@ -1931,9 +2042,11 @@
 	Series {n}	Serie {n}
 	Set	Angiv
 	Set As Default	Angiv som standard
+	Set as default	Brug som standard
 	Set As Default (Font)	Angiv som standard (Skrifttype)
 	Set As Default (Page Setup)	Angiv som standard (Sideopsætning)
 	Set As Default (Paragraph)	Angiv som standard (Afsnit)
+	Set as Default Language	Brug som standardsprog
 	Set Caret	Sæt indsættelsespunkt
 	Set Character Formatting	Angiv tegnformatering
 	Set Date	Angiv dato
@@ -2015,6 +2128,7 @@
 	Sine and cosine series of f(x)	Sinus- og cosinusrække for f(x)
 	Sine Function	Sinusfunktion
 	Sine theta	Sinus theta
+	Singapore	Singapore
 	Single	Enkelt
 	Single Brackets	Enkeltstående parenteser
 	Single Closing Quote	Enkelt lukkende anførselstegn
@@ -2040,6 +2154,8 @@
 	Skip Record If…	Spring post over, hvis…
 	Slant Down	Hældning ned
 	Slant Up	Hældning op
+	Slovak	slovakisk
+	Slovenian	slovensk
 	Small Caps	Små kapitaler
 	Small caps	Små kapitaler
 	Small change	Lille ændring
@@ -2061,6 +2177,7 @@
 	Source type:	Kildetype:
 	Sources in this document:	Kilder i dette dokument:
 	South	Syd
+	South Africa	Sydafrika
 	Space	Mellemrum
 	Space after	Mellemrum efter
 	Space after: {pt} pt	Afstand efter: {pt} pt
@@ -2070,6 +2187,7 @@
 	Spacing	Afstand
 	Spacing (pt):	Afstand (pt):
 	Spacing:	Afstand:
+	Spain	Spanien
 	Spanish (Mexico)	Spansk (Mexico)
 	Spanish (Spain)	Spansk (Spanien)
 	Sparse Matrices	Tyndt besatte matricer
@@ -2156,12 +2274,19 @@
 	Surface Integral	Fladeintegral
 	Surface Integral with Limits	Fladeintegral med grænser
 	Surface Integral with Stacked Limits	Fladeintegral med grænser over og under
+	Swahili	swahili
 	Swap footnotes and endnotes	Byt fodnoter og slutnoter
 	Swedish	Svensk
 	Switch Modes	Skift tilstand
+	Switch Windows	Skift vindue
 	Switch\nModes	Skift\ntilstand
+	Switch\nWindows	Skift\nvindue
+	Switzerland	Schweiz
+	Synchronous Scrolling	Synkron rulning
 	Synonyms	Synonymer
+	Syria	Syrien
 	System	System
+	System dictionary	Systemordbog
 	Tab Character	Tabulator
 	Tab character	Tabulator
 	Tab characters	Tabulatorer
@@ -2189,8 +2314,10 @@
 	Tabs…	Tabulatorer…
 	Tabular List	Tabellarisk liste
 	Tag	Tag
+	Taiwan	Taiwan
 	Take the last match on the page	Tag den sidste forekomst på siden
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Tag dig god tid. Siden løber ingen steder. Det gør jeg heller ikke. Nogensinde.
+	Tamil	tamil
 	Tangent formula	Tangentformel
 	Tangent Function	Tangensfunktion
 	TC entry fields	TC-elementfelter
@@ -2214,9 +2341,11 @@
 	Text size	Tekststørrelse
 	Text snaps to characters	Tekst låses til tegn
 	Text to display:	Tekst, der skal vises:
+	Text watermark	Tekstvandmærke
 	Text Wrapping	Tekstombrydning
 	Text\nBox	Tekst-\nboks
 	Text\nDirection	Tekst-\nretning
+	Thai	thai
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Det format bevarer ikke alt, så dokumentet er stadig åbent. Gem det som et Word-dokument (.docx) for at fortsætte.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Adgangskoden er ikke korrekt. Kontrollér den (adgangskoder skelner mellem store og små bogstaver), og prøv igen.
 	The clipboard is empty.	Udklipsholderen er tom.
@@ -2259,6 +2388,8 @@
 	Thick	Tyk
 	Thickness	Tykkelse
 	this chart was made in another program: Letra shows it but can't edit it	dette diagram er lavet i et andet program: Letra viser det, men kan ikke redigere det
+	this diagram can't be edited	dette diagram kan ikke redigeres
+	this diagram was made in another program: Letra shows it but can't edit it	dette diagram blev oprettet i et andet program: Letra viser det, men kan ikke redigere det
 	This document	Dette dokument
 	This document only?	Kun dette dokument?
 	This field has no options.	Dette felt har ingen indstillinger.
@@ -2313,6 +2444,7 @@ preview	Title	Titel
 	Trademark	Varemærke
 	Trademark Sign	Symbol for varemærke
 	Translate	Oversæt
+	Transparency:	Gennemsigtighed:
 	Transport	Transport
 	Triangle Down	Trekant ned
 	Triangle Up	Trekant op
@@ -2346,6 +2478,8 @@ preview	Title	Titel
 	Type the recipients, or load them from a file.	Skriv modtagerne, eller indlæs dem fra en fil.
 	Typing	Skrivning
 	Typing replaces selected text	Skrivning erstatter markeret tekst
+	U.A.E.	Forenede Arabiske Emirater
+	Ukraine	Ukraine
 	Ukrainian	Ukrainsk
 	Unchecked symbol	Ikke-afkrydset symbol
 	Underbar	Understreg
@@ -2368,6 +2502,9 @@ preview	Title	Titel
 	Union with Plus	Foreningsmængde med plus
 	Union with Subscript-Superscript Limits	Foreningsmængde med grænser i sub- og superskript
 	Unions and Intersections	Foreninger og fællesmængder
+	United Kingdom	Storbritannien
+	United States	USA
+@msg	unknown decorative text style `{id}`	ukendt typografi for dekorativ tekst `{id}`
 	Unlink Fields	Fjern feltforbindelse
 	Unlink\nCitations	Fjern\ncitater
 	Unlock Fields	Lås felter op
@@ -2386,6 +2523,7 @@ preview	Title	Titel
 	UPPERCASE	Store bogstaver
 	URGENT	HASTENDE
 	URL	URL
+	Uruguay	Uruguay
 	Use "a" before a consonant sound	Brug „a” før en konsonant
 	Use "an" before a vowel sound	Brug „an” før en vokal
 	Use an Existing List…	Brug en eksisterende liste…
@@ -2400,15 +2538,18 @@ preview	Title	Titel
 	Value	Værdi
 	Vector A	Vektor A
 	Vector AB	Vektor AB
+	Venezuela	Venezuela
 	Version History	Versionshistorik
 	Version {version} ({build})	Version {version} ({build})
 	Vertical Alignment	Vertikal justering
 	Vertical alignment:	Lodret justering:
 	Vertical Bars	Lodrette streger
 	Vertical Dots	Lodrette prikker
+	Vietnamese	vietnamesisk
 	View	Visning
 	View Alt Text…	Vis alternativ tekst…
 	View Gridlines	Vis gitterlinjer
+	View Side by Side	Vis side om side
 	View State	Visningstilstand
 	View › Focus hides everything but your words. I'll wait outside.	Visning › Fokus skjuler alt undtagen dine ord. Jeg venter udenfor.
 	Views	Visninger
@@ -2423,15 +2564,8 @@ preview	Title	Titel
 	Waiting for Zotero…	Venter på Zotero…
 	Warm Gradient with Outline	Varm gradient med kontur
 	Warnings ({n})	Advarsler ({n})
-	Watermark	Vandmærke
-	No watermark	Intet vandmærke
-	Picture watermark	Billedvandmærke
-	Text watermark	Tekstvandmærke
-	Select Picture…	Vælg billede…
 	Washout	Udvasket
-	Semitransparent	Delvist gennemsigtig
-	Transparency:	Gennemsigtighed:
-	Select a picture first.	Vælg først et billede.
+	Watermark	Vandmærke
 	Wave	Bølge
 	Weather	Vejr
 	Web Layout	Weblayout
@@ -2439,6 +2573,7 @@ preview	Title	Titel
 	Web\nLayout	Web\nlayout
 	Website	Websted
 	Wed	Ons
+	Welsh	walisisk
 	West	Vest
 	When this document was first created	Da dokumentet først blev oprettet
 	When this document was most recently printed	Da dokumentet sidst blev udskrevet
@@ -2466,8 +2601,6 @@ preview	Title	Titel
 	Word XML Document (*.xml)	Word XML-dokument (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt-stile
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra er nu standardprogram for Word-dokumenter.
 	Words	Ord
 	Words only	Kun ord
 	Wrap Text	Ombryd tekst
@@ -2483,6 +2616,8 @@ preview	Title	Titel
 	You haven't saved in a while, and AutoSave is off. Save now?	Du har ikke gemt i et stykke tid, og AutoSave er slået fra. Gem nu?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Du har startet en liste. Tryk på Enter to gange for at afslutte den, eller tryk på Backspace i starten af et punkt for at gøre det til almindelig tekst igen.
 	Your document is now the most saved document in history.	Dit dokument er nu det mest gemte dokument i historien.
+	Your languages	Dine sprog
+	Your own dictionary	Din egen ordbog
 	Your system doesn't report an animation setting, so animation effects stay on.	Dit system rapporterer ikke en animationsindstilling, så animationseffekter forbliver slået til.
 	Your system has animation effects turned off.	Dit system har animationseffekter slået fra.
 	Your system has animation effects turned on.	Dit system har animationseffekter slået til.
@@ -2504,10 +2639,11 @@ preview	Title	Titel
 	{key} turns the selected text into a link.	{key} gør den markerede tekst til et link.
 	{key}+Click to follow link	{key}+klik for at følge linket
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (standard)
 	{language} (no dictionary)	{language} (ingen ordbog)
 	{language} is now the document's default language.	{language} er nu dokumentets standardsprog.
-	{language}: no dictionary found	{language}: ingen ordbog fundet
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra kontrollerer endnu ikke stavning eller grammatik på dette sprog.
+	{language}: no dictionary found	{language}: ingen ordbog fundet
 	{language}: {file}	{language}: {file}
 	{name}   {height} × {width} in	{name}   {height} × {width} tommer
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
@@ -2528,141 +2664,3 @@ preview	Title	Titel
 	✓ None	✓ Ingen
 	➕ New comment	➕ Ny kommentar
 	📂  Browse…	📂  Gennemse…
-	Add a language…	Tilføj et sprog…
-	Add a language	Tilføj et sprog
-	Your languages	Dine sprog
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Engelsk, dette dokuments sprog og alle installerede sprogpakker. Sprogpakker tilføjer stavekontrolordbøger og orddeling.
-	Set as default	Brug som standard
-	New blank documents are written in this language	Nye tomme dokumenter skrives på dette sprog
-	{language} (default)	{language} (standard)
-	Built in	Indbygget
-	Your own dictionary	Din egen ordbog
-	System dictionary	Systemordbog
-	Not available yet	Ikke tilgængelig endnu
-	Grammar built in	Grammatik er indbygget
-	Install spelling ({size})	Installer stavning ({size})
-	Its dictionary couldn't be read: {reason}	Dens ordbog kunne ikke læses: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Download er slået fra. Et klik på „Tilføj et sprog…“ eller „Installer“ slår det til: Letra henter så sprogpakker og skrifttyper fra GitHub.
-	Search:	Søg:
-	Dutch, Nederlands or nl	Hollandsk, Nederlands eller nl
-	No languages to show yet.	Ingen sprog at vise endnu.
-	No language matches your search.	Intet sprog passer til din søgning.
-	An installed Language pack is used after this folder.	En installeret sprogpakke bruges efter denne mappe.
-	Dictionary files	Ordbogsfiler
-	Gets the list of Language packs, then this language's pack if there is one.	Henter listen over sprogpakker og derefter dette sprogs pakke, hvis der er en.
-	Afrikaans	afrikaans
-	Belarusian	hviderussisk
-	Bulgarian	bulgarsk
-	Bosnian	bosnisk
-	Catalan	catalansk
-	Catalan (Valencian)	catalansk (valenciansk)
-	Welsh	walisisk
-	Esperanto	esperanto
-	Persian	persisk
-	Irish	irsk
-	Galician	galicisk
-	Hungarian	ungarsk
-	Armenian	armensk
-	Icelandic	islandsk
-	Georgian	georgisk
-	Lithuanian	litauisk
-	Latvian	lettisk
-	Macedonian	makedonsk
-	Norwegian (Nynorsk)	norsk (nynorsk)
-	Slovak	slovakisk
-	Slovenian	slovensk
-	Albanian	albansk
-	Swahili	swahili
-	Tamil	tamil
-	Thai	thai
-	Vietnamese	vietnamesisk
-	Set as Default Language	Brug som standardsprog
-	U.A.E.	Forenede Arabiske Emirater
-	Angola	Angola
-	Argentina	Argentina
-	Austria	Østrig
-	Australia	Australien
-	Bosnia and Herzegovina	Bosnien-Hercegovina
-	Belgium	Belgien
-	Bolivia	Bolivia
-	Brazil	Brasilien
-	Belarus	Belarus
-	Canada	Canada
-	Switzerland	Schweiz
-	Chile	Chile
-	China	Kina
-	Colombia	Colombia
-	Costa Rica	Costa Rica
-	Cuba	Cuba
-	Cabo Verde	Kap Verde
-	Cyprus	Cypern
-	Germany	Tyskland
-	Dominican Republic	Den Dominikanske Republik
-	Ecuador	Ecuador
-	Egypt	Egypten
-	Spain	Spanien
-	Finland	Finland
-	France	Frankrig
-	United Kingdom	Storbritannien
-	Equatorial Guinea	Ækvatorialguinea
-	Guatemala	Guatemala
-	Hong Kong SAR	Hongkong SAR
-	Honduras	Honduras
-	Ireland	Irland
-	India	Indien
-	Iraq	Irak
-	Italy	Italien
-	Jamaica	Jamaica
-	Jordan	Jordan
-	Kuwait	Kuwait
-	Kazakhstan	Kasakhstan
-	Lebanon	Libanon
-	Liechtenstein	Liechtenstein
-	Luxembourg	Luxembourg
-	Morocco	Marokko
-	Monaco	Monaco
-	Montenegro	Montenegro
-	Macao SAR	Macao SAR
-	Mexico	Mexico
-	Malaysia	Malaysia
-	Mozambique	Mozambique
-	Nicaragua	Nicaragua
-	Netherlands	Holland
-	New Zealand	New Zealand
-	Panama	Panama
-	Peru	Peru
-	Philippines	Filippinerne
-	Puerto Rico	Puerto Rico
-	Portugal	Portugal
-	Paraguay	Paraguay
-	Qatar	Qatar
-	Russia	Rusland
-	Singapore	Singapore
-	El Salvador	El Salvador
-	Syria	Syrien
-	Taiwan	Taiwan
-	Ukraine	Ukraine
-	United States	USA
-	Uruguay	Uruguay
-	Venezuela	Venezuela
-	South Africa	Sydafrika
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Diagram
-	Insert Diagram	Indsæt diagram
-	Diagram Design	Diagramdesign
-	Diagram Styles	Diagramtypografier
-	Decorative Text	Dekorativ tekst
-	Decorative Text Styles	Typografier for dekorativ tekst
-	select a diagram first	vælg først et diagram
-	this diagram was made in another program: Letra shows it but can't edit it	dette diagram blev oprettet i et andet program: Letra viser det, men kan ikke redigere det
-	this diagram can't be edited	dette diagram kan ikke redigeres
-@msg	a diagram holds at most {MAX_ITEMS} items	et diagram kan højst indeholde {MAX_ITEMS} elementer
-@msg	unknown decorative text style `{id}`	ukendt typografi for dekorativ tekst `{id}`
-	select a shape or decorative text first	vælg først en figur eller dekorativ tekst
-	Arrange All	Arranger alle
-	No other Letra windows are open.	Der er ingen andre Letra-vinduer åbne.
-	Switch Windows	Skift vindue
-	Switch\nWindows	Skift\nvindue
-	Synchronous Scrolling	Synkron rulning
-	View Side by Side	Vis side om side

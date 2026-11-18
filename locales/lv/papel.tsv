@@ -11,17 +11,6 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-	Courier can't draw “{c}” ({code}) in other PDF viewers. Choose Helvetica or Times.	Courier nevar attēlot „{c}” ({code}) citos PDF skatītājos. Izvēlieties Helvetica vai Times.
-	the font can't draw it	fonts to nevar attēlot
-	The fonts Papel writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	Fonti, ar kuriem raksta Papel, nevar attēlot „{c}” ({code}), tāpēc visos PDF skatītājos tā vietā redzams ?. Teksts ir saglabāts.
-	The labels are in English: the signature's font can't draw them in this language.	Uzraksti ir angļu valodā: paraksta fonts šajā valodā tos nevar attēlot.
-	The PDF text fonts can't draw “{c}” ({code}). Choose supported text.	PDF teksta fonti nevar attēlot „{c}” ({code}). Izvēlieties atbalstītu tekstu.
-	The signature font can't draw “{c}” ({code}). Type it in Latin, Cyrillic or Greek letters, or use Draw or Image.	Paraksta fonts nevar attēlot „{c}” ({code}). Ierakstiet to ar latīņu, kirilicas vai grieķu burtiem vai izmantojiet „Zīmēt” vai „Attēls”.
-	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	Standarta fonti nevar attēlot „{c}” ({code}). Pagaidām kā tekstu var pievienot tikai Rietumeiropas rakstzīmes.
-	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Šī lauka fonts nevar attēlot „{c}” ({code}), tāpēc Papel tā vietā rāda ?. Vērtība ir saglabāta, un citi PDF skatītāji no tās lauku attēlo no jauna.
-	{chars} can't be written into the PDF yet: Fill & Sign text is Western European only. Pick a numeric format such as dd.mm.yyyy.	{chars} vēl nevar ierakstīt PDF failā: aizpildīšanas un parakstīšanas tekstā var izmantot tikai Rietumeiropas rakstzīmes. Izvēlieties ciparu formātu, piemēram, dd.mm.yyyy.
-	{chars} can't be written into the PDF yet: Fill & Sign text is Western European or Korean only. Pick a numeric format such as dd.mm.yyyy.	{chars} vēl nevar ierakstīt PDF failā: aizpildīšanas un parakstīšanas tekstā var izmantot tikai Rietumeiropas vai korejiešu rakstzīmes. Izvēlieties ciparu formātu, piemēram, dd.mm.yyyy.
-
 	  · not fixable here	  · šeit nav labojams
 	 (page {p})	 ({p}. lapa)
 	 (searching… {s} of {p} pages)	 (meklē… {s} no {p} lapām)
@@ -65,10 +54,10 @@
 	; 1 page skipped	; izlaista 1 lapa
 	; 1 signed file kept its images	; 1 parakstītā failā attēli nav mainīti
 	; cancelled — {n} files were not run	; atcelts — {n} faili netika apstrādāti
-	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; pārvērsts uz {level}, taču vēl ne viss atbilst prasībām ({first}); skatiet Lietot PDF standartus > Saglabāt kā PDF/A
+	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; pārvērsts uz {level}, taču vēl ne viss atbilst prasībām ({first}); skatiet Lietot PDF standartus ▸ Saglabāt kā PDF/A
 	; corrected {n} pages	; labotas {n} lapas
 	; failed: {list}	; neizdevās: {list}
-	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; vēl nav PDF/A: {list} (atveriet tos sadaļā Lietot PDF standartus > Saglabāt kā PDF/A)
+	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; vēl nav PDF/A: {list} (atveriet tos sadaļā Lietot PDF standartus ▸ Saglabāt kā PDF/A)
 	; not saved as {level}: {why}	; nav saglabāts kā {level}: {why}
 	; saved as {level}	; saglabāts kā {level}
 	; skipped: {n}	; izlaisti: {n}
@@ -87,6 +76,8 @@
 	A bitmap image is drawn at {} ppi	Bitkartes attēls ir attēlots ar {} ppi
 	a bookmark cannot be moved inside itself	grāmatzīmi nevar pārvietot tās pašas iekšienē
 	A button	Poga
+template	A calm two-column page about you	Mierīga lapa divās kolonnās par jums
+template	A clean letterhead and a page to write on	Tīra veidlapas galva un lapa rakstīšanai
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Tīrtelpas metodē izstrādāta atvērtā koda PDF lietojumprogramma, kas rakstīta Rust valodā. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	Krāsains attēls ir attēlots ar {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Vienu krāsu šajā lapā neizdevās aprēķināt, tāpēc tā ir parādīta aizstājējkrāsā.
@@ -115,6 +106,7 @@
 	A gray image is drawn at {} ppi	Pelēktoņu attēls ir attēlots ar {} ppi
 	a header cell with no Scope, in a table that doesn't use Headers	galvenes šūna bez Scope tabulā, kas neizmanto Headers
 	A JPEG picture in CMYK can't be converted yet	JPEG attēlu CMYK krāsās vēl nevar pārvērst
+template	A landscape page to recognise an achievement	Guļus lapa sasnieguma atzīšanai
 	A line has width 0, the thinnest the printer can draw	Līnijas platums ir 0, tievākā līnija, ko printeris var uzzīmēt
 	A line is {} pt wide	Līnijas platums ir {} pt
 	A link	Saite
@@ -151,6 +143,7 @@
 	a table has 1 to {max} columns	tabulā ir 1 līdz {max} kolonnām
 	a table has 1 to {max} rows	tabulā ir 1 līdz {max} rindām
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Tabula, kas aizņem vairākas lapas, paliek kopā; lapas seko cita citai lejup pa loksni.
+template	A week of hours, day by day	Nedēļa stundu, diena pēc dienas
 	A {} action isn't allowed	Darbība {} nav atļauta
 	A {} annotation has additional actions	Anotācijai {} ir papildu darbības
 	A {} annotation has no appearance stream	Anotācijai {} nav izskata straumes
@@ -361,6 +354,7 @@
 	An indexed colour space's table is too short to convert	Indeksētas krāsu telpas tabula ir pārāk īsa, lai to pārvērstu
 	An inline image uses {} colour	Iekļautais attēls izmanto {} krāsu
 	An object has additional actions (/AA)	Objektam ir papildu darbības (/AA)
+template	An offer with terms and a place to accept it	Piedāvājums ar nosacījumiem un vietu tā pieņemšanai
 	An open-source PDF workbench — local, private, and scriptable.	Atvērtā koda PDF darbgalds — lokāls, privāts un skriptējams.
 	An optional content configuration has an AS entry	Izvēles satura konfigurācijā ir AS ieraksts
 	and {n} more	un vēl {n}
@@ -434,6 +428,7 @@ calendar date	April	aprīlis
 	Attachments	Pielikumi
 	Attachments panel	Pielikumu panelis
 	Attachments Panel and Page	Pielikumu panelis un lapa
+template	Attendees, decisions and who does what by when	Dalībnieki, lēmumi un kas ko dara līdz kuram laikam
 	Audit space usage	Pārbaudīt vietas izmantojumu
 	Audit space usage…	Pārbaudīt vietas izmantojumu…
 	August	Augusts
@@ -522,6 +517,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Bring your own model (off by default)	Izmantot savu modeli (pēc noklusējuma izslēgts)
 	Browser's print dialog	Pārlūka drukas dialoglodziņš
 	Bulleted list	Saraksts ar aizzīmēm
+template	Business	Uzņēmējdarbība
 	Butt	Taisns gals
 	Button	Poga
 	Button is checked by default	Poga pēc noklusējuma ir atzīmēta
@@ -537,6 +533,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Calibrate screen	Kalibrēt ekrānu
 	Calibrate…	Kalibrēt…
 	Callout	Norādes teksts
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Mierīgas, gatavas lapas, ko varat uzreiz aizpildīt. Katra ir parasts PDF ar īstiem veidlapas laukiem.
 	Can't be read: {e}	Nevar nolasīt: {e}
 	Can't save as {level}; nothing was changed:	Nevar saglabāt kā {level}; nekas netika mainīts:
 	Cancel caption placement	Atcelt paraksta novietošanu
@@ -560,6 +557,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Centre point	Centra punkts
 	Centre points	Centra punkti
 	Certificate	Sertifikāts
+template	Certificate	Sertifikāts
 	Certificate authority	Sertifikācijas iestāde
 	Certificate encryption will be applied when you save	Sertifikāta šifrēšana tiks lietota, kad saglabāsiet
 	Certificate Signing	Sertifikātu parakstīšana
@@ -636,6 +634,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Checking pages…	Pārbauda lapas…
 	Checking the scanner…	Pārbauda skeneri…
 	Checking the structure… {n} objects so far	Pārbauda struktūru… līdz šim {n} objekti
+template	Checklist	Kontrolsaraksts
 	Checkmark	Ķeksītis
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Pārbauda, vai fails der CMYK drukai: fonti, krāsas, attēlu izšķirtspēja, matlīnijas, caurspīdīgums, lapu rāmji, šifrēšana, JavaScript, anotācijas, Trapped un PDF versija
 	Checks not run	Neizpildītās pārbaudes
@@ -672,8 +671,8 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Choose image…	Izvēlēties attēlu…
 	Choose individual tools	Izvēlēties atsevišķus rīkus
 	Choose new keys for {command}	Izvēlieties jaunus taustiņus komandai {command}
-	Choose paper by PDF page size	Izvēlēties papīru pēc PDF lapas izmēra
 	Choose Papel for .pdf files in Windows Settings.	Izvēlieties Papel .pdf failiem Windows iestatījumos.
+	Choose paper by PDF page size	Izvēlēties papīru pēc PDF lapas izmēra
 	Choose photo…	Izvēlēties fotoattēlu…
 	Choose raw file…	Izvēlēties RAW failu…
 	Choose reference…	Izvēlēties atsauci…
@@ -808,6 +807,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Connected lines	Savienotas līnijas
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Pievienots tīklā (Web Services). Opcijas nāk no šī draivera, nevis USB draivera.
 	Console	Konsole
+template	Contact details, choices and a signature	Kontaktinformācija, izvēles un paraksts
 	Content copying	Satura kopēšana
 	Content copying for accessibility	Satura kopēšana pieejamības nolūkos
 	Content not read to the end on pages: {pages}	Saturs nav nolasīts līdz galam lapās: {pages}
@@ -921,6 +921,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Counterclockwise 90 degrees	Pretēji pulksteņrādītāja virzienam par 90 grādiem
 	Counting words… {n} pages read	Skaita vārdus… nolasītas lapas: {n}
 	Country/Region	Valsts/reģions
+	Courier can't draw “{c}” ({code}) in other PDF viewers. Choose Helvetica or Times.	Courier nevar attēlot „{c}” ({code}) citos PDF skatītājos. Izvēlieties Helvetica vai Times.
 	Craft AI runs a local Gemma model on this machine. Nothing you write here leaves it: no account, no cloud service, no telemetry — the panel talks to a model runtime on 127.0.0.1.	Craft AI šajā datorā darbina lokālu Gemma modeli. Nekas, ko šeit rakstāt, to neatstāj: nav konta, mākoņpakalpojuma vai telemetrijas — panelis sazinās ar modeļa izpildvidi adresē 127.0.0.1.
 	Craft AI runs in the native app — it needs a local model runtime.	Craft AI darbojas lokālajā lietotnē — tam vajadzīga lokāla modeļa izpildvide.
 	Craft AI talks to a model runtime on this machine — Ollama, LM Studio or llama.cpp's server — and never to a cloud service. Start one, then Refresh.	Craft AI sazinās ar modeļa izpildvidi šajā datorā — Ollama, LM Studio vai llama.cpp serveri — un nekad ar mākoņpakalpojumu. Palaidiet kādu no tām un pēc tam izvēlieties Atsvaidzināt.
@@ -969,6 +970,7 @@ certificate	Basic constraints	Pamata ierobežojumi
 	Crop pages	Apgriezt lapas
 	Crop scanner borders to the paper edge	Apgriezt skenera malas līdz papīra malai
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Atslēgvārdi, piezīmes un kopsavilkums trijās zonās
 	Currency symbol:	Valūtas simbols:
 	Current document	Pašreizējais dokuments
 	Current page ({n})	Pašreizējā lapa ({n})
@@ -1240,7 +1242,7 @@ key	Delete	Delete
 	Each page on its own sheet, named Page 1, Page 2…	Katra lapa savā lapā, nosaukta Lapa 1, Lapa 2…
 	Each page prints on the standard sheet it matches (A4, US Letter, …); pages of another size print on the paper above. Only with Size.	Katra lapa tiek drukāta uz atbilstošās standarta loksnes (A4, US Letter, …); cita izmēra lapas tiek drukātas uz augstāk norādītā papīra. Tikai ar Izmērs.
 	Each set is a text file in	Katrs komplekts ir teksta fails mapē
-	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Katrs komplekts ir teksta fails palīglīniju komplektu mapē (Iestatījumi > Vienības un palīglīnijas > Atvērt mapi). Rediģējiet to jebkurā teksta redaktorā, nosūtiet citiem vai ievietojiet viņu failus mapē un pēc tam noklikšķiniet uz Pārlādēt. Attālumi tiek mērīti no norādītās malas, tāpēc komplekts der arī citiem lapu izmēriem.
+	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Katrs komplekts ir teksta fails palīglīniju komplektu mapē (Iestatījumi ▸ Vienības un palīglīnijas ▸ Atvērt mapi). Rediģējiet to jebkurā teksta redaktorā, nosūtiet citiem vai ievietojiet viņu failus mapē un pēc tam noklikšķiniet uz Pārlādēt. Attālumi tiek mērīti no norādītās malas, tāpēc komplekts der arī citiem lapu izmēriem.
 	Earlier in calculation order	Agrāk aprēķinu secībā
 	Earlier in tab order	Agrāk tabulēšanas secībā
 	earlier saves are still waiting for the website	iepriekšējās saglabāšanas joprojām gaida tīmekļa vietni
@@ -1349,6 +1351,7 @@ key	Esc	Esc
 	Expand tag	Izvērst marķējumu
 	Expand top-level bookmarks	Izvērst augšējā līmeņa grāmatzīmes
 	Expand {folder}	Izvērst {folder}
+template	Expense report	Izdevumu pārskats
 	Expires {date}	Derīgs līdz {date}
 	Explain	Paskaidrot
 	Explorer selection exceeds the {size} MiB memory limit.	Explorer atlase pārsniedz {size} MiB atmiņas ierobežojumu.
@@ -1609,6 +1612,7 @@ calendar date	February	februāris
 	Format Studio…	Format Studio…
 	Format text	Formatēt tekstu
 	Forms	Veidlapas
+template	Forms	Veidlapas
 	Forms & Signatures	Veidlapas un paraksti
 	Forms and signing	Veidlapas un parakstīšana
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formulām un līdzīgiem elementiem, kas nav teksts, vajadzīgs alternatīvais teksts. Pievienojiet tiem alternatīvo tekstu.
@@ -1696,8 +1700,8 @@ calendar weekday	Fr	Pk
 	Hide hover previews for highlights without comment text	Paslēpt priekšskatījumus, virzot kursoru pār izcēlumiem bez komentāra teksta
 	Hide layer	Paslēpt slāni
 	Hide menu bar	Paslēpt izvēļņu joslu
-	Hide password	Paslēpt paroli
 	Hide Papel	Paslēpt Papel
+	Hide password	Paslēpt paroli
 	Hide template {name}	Paslēpt veidni {name}
 	Hide toolbars	Paslēpt rīkjoslas
 	Hide window controls	Paslēpt loga vadīklas
@@ -1821,6 +1825,7 @@ certificate	Intended usage	Paredzētais lietojums
 	Inverted page background	Invertēts lapas fons
 	Inverted text	Invertēts teksts
 	Invisible Rectangle	Neredzams taisnstūris
+template	Invoice	Rēķins
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Neregulāras tabulas apgrūtina pārvietošanos pa šūnām. Katrā rindā jābūt vienādam šūnu skaitam (ieskaitot apvienotās).
 	is available	ir pieejams
 	is not available yet	vēl nav pieejams
@@ -1840,6 +1845,8 @@ certificate	Issuer	Izdevējs
 	italic	slīpraksts
 	Item List	Vienumu saraksts
 	Item:	Vienums:
+template	Itemised expenses with a total to approve	Detalizēti izdevumi ar apstiprināmu kopsummu
+template	Itemised, with totals and payment notes	Pa pozīcijām, ar kopsummām un maksājuma piezīmēm
 	Items marked Ready work today.	Vienumi, kas atzīmēti kā Gatavs, darbojas jau šodien.
 	its alternate text is inside another element's and will never be read	tā alternatīvais teksts ir cita elementa iekšienē un nekad netiks nolasīts
 	its alternate text, actual text or expansion has no language (Lang)	tā alternatīvajam tekstam, faktiskajam tekstam vai izvērsumam nav valodas (Lang)
@@ -1853,8 +1860,8 @@ calendar date	January	janvāris
 	JavaScript and actions	JavaScript un darbības
 	JavaScript Console	JavaScript konsole
 	JavaScript console…	JavaScript konsole…
-	JavaScript is turned off (Preferences → JavaScript).	JavaScript ir izslēgts (Iestatījumi > JavaScript).
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ir izslēgts (Iestatījumi > JavaScript).
+	JavaScript is turned off (Preferences → JavaScript).	JavaScript ir izslēgts (Iestatījumi → JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ir izslēgts (Iestatījumi ▸ JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript ir izslēdzis jūsu administrators.
 	JavaScript, e.g. getField("total").value	JavaScript, piem., getField("total").value
 	JBIG2 (lossless)	JBIG2 (bezzudumu)
@@ -1924,6 +1931,7 @@ certificate	Key usage	Atslēgas lietojums
 	Left-to-right text	Teksts no kreisās uz labo
 	Legacy text encoding	Mantotais teksta kodējums
 	less than a minute left	atlikusi mazāk nekā minūte
+template	Letter	Vēstule
 	Level {n}	{n}. līmenis
 	LI must be a child of L	LI jābūt L pakārtotajam elementam
 	Light blue	Gaiši zils
@@ -2059,6 +2067,7 @@ calendar date	May	maijs
 	Measurement snapping	Mērījumu piesaiste
 	Measuring tool	Mērīšanas rīks
 	MEDIUM (70-89%)	VIDĒJA (70-89%)
+template	Meeting minutes	Sanāksmes protokols
 	Menu	Izvēlne
 	Merge all windows	Apvienot visus logus
 	Merge data files into spreadsheet…	Apvienot datu failus izklājlapā…
@@ -2250,7 +2259,7 @@ calendar weekday	Mo	Pr
 	No release notes were provided.	Laidiena piezīmes netika sniegtas.
 	No saved measurements in this view.	Šajā skatā nav saglabātu mērījumu.
 	No saved sets yet	Vēl nav saglabātu komplektu
-	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	Vēl nav saglabātu komplektu. Noklikšķiniet ar peles labo pogu uz lineāla > Saglabāt palīglīnijas kā komplektu… vai ievietojiet komplekta failu mapē.
+	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	Vēl nav saglabātu komplektu. Noklikšķiniet ar peles labo pogu uz lineāla ▸ Saglabāt palīglīnijas kā komplektu… vai ievietojiet komplekta failu mapē.
 	No scanned pages were cleaned up.	Skenētās lapas netika notīrītas.
 	No scanner found	Skeneris nav atrasts
 	No scanner is connected.	Nav pievienots neviens skeneris.
@@ -2547,6 +2556,18 @@ animation effects	On	Ieslēgti
 	Panel layout could not be restored: {error}	Neizdevās atjaunot paneļu izkārtojumu: {error}
 	Panel move was not applied: {error}	Paneļa pārvietošana netika lietota: {error}
 	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Pārbīdot vai automātiski ritinot ar vidējo pogu (ritenīti), lapa pārvietojas pretējā virzienā.
+	Papel can't check this signature yet: {}.	Papel vēl nevar pārbaudīt šo parakstu: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel netika izslēgts normāli. Šajos dokumentos bija automātiski saglabātas izmaiņas:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel zīmē bez grafikas procesora, tāpēc var darboties lēni. Var palīdzēt grafikas draivera atjaunināšana.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel saglabā to, ko darījāt. Kad failu atlasītājs darbosies, izvēlieties Mēģināt vēlreiz.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel meklē bibliotēkas, ko instalē ierīču ražotāji. Izvēlieties kādu tikai tad, ja ierīce netiek atrasta.
+	Papel on GitHub	Papel GitHub vietnē
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel atver pakalpojumu sniedzēja lapu, kurā piesakāties ar savu CPF, PIN un vienreizējo kodu.
+	Papel web page	Papel tīmekļa lapa
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel darbojas bezsaistē. Bez telemetrijas, bez konta un bez mākoņapstrādes, ja vien nepievienojat pakalpojumu sniedzēju.
+	Papel {c} is up to date.	Papel {c} ir jaunākā versija.
+	Papel {v} is available.	Ir pieejams Papel {v}.
+	Papel's own	Papel logotips
 	Paper & Ink	Papīrs un tinte
 	Paper size	Papīra izmērs
 	Paper:	Papīrs:
@@ -2588,22 +2609,11 @@ animation effects	On	Ieslēgti
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 iegulst drukas nosacījuma ICC profilu: izvēlieties profila failu
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel vēl nevar pārbaudīt šo parakstu: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel netika izslēgts normāli. Šajos dokumentos bija automātiski saglabātas izmaiņas:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel zīmē bez grafikas procesora, tāpēc var darboties lēni. Var palīdzēt grafikas draivera atjaunināšana.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel saglabā to, ko darījāt. Kad failu atlasītājs darbosies, izvēlieties Mēģināt vēlreiz.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel meklē bibliotēkas, ko instalē ierīču ražotāji. Izvēlieties kādu tikai tad, ja ierīce netiek atrasta.
-	Papel on GitHub	Papel GitHub vietnē
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel atver pakalpojumu sniedzēja lapu, kurā piesakāties ar savu CPF, PIN un vienreizējo kodu.
-	Papel web page	Papel tīmekļa lapa
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel darbojas bezsaistē. Bez telemetrijas, bez konta un bez mākoņapstrādes, ja vien nepievienojat pakalpojumu sniedzēju.
-	Papel {c} is up to date.	Papel {c} ir jaunākā versija.
-	Papel {v} is available.	Ir pieejams Papel {v}.
-	Papel's own	Papel logotips
 	People may need more time to respond. Check that nothing has a time limit.	Lietotājiem var būt vajadzīgs vairāk laika atbildei. Pārbaudiet, vai nekam nav laika ierobežojuma.
 	Permissions password	Atļauju parole
 	Permitted actions after certifying	Pēc sertificēšanas atļautās darbības
 	Perpendicular	Perpendikulāri
+template	Personal	Personiskais
 	Phone Number	Tālruņa numurs
 	Phone Numbers	Tālruņu numuri
 	Photometric	Fotometrisks
@@ -2718,6 +2728,7 @@ animation effects	On	Ieslēgti
 	Profile: {profile}	Profils: {profile}
 	Projected	Projicēts
 	Projected coordinate matrix	Projicēto koordinātu matrica
+template	Proof of payment, with the way it was paid	Maksājuma apliecinājums ar maksāšanas veidu
 	Properties…	Rekvizīti…
 	Protect & Standardize	Aizsardzība un standarti
 	Protect a PDF	Aizsargāt PDF
@@ -2740,6 +2751,7 @@ certificate	Public key	Publiskā atslēga
 	Quit	Iziet
 	Quit Papel	Iziet no Papel
 	Quit {app}	Iziet no {app}
+template	Quote	Piedāvājums
 	Radio	Radiopoga
 	Radio button	Radiopoga
 	Radio Button Properties	Radiopogas rekvizīti
@@ -2781,6 +2793,7 @@ certificate	Public key	Publiskā atslēga
 	Reason: 	Iemesls: 
 	Reasons: {reasons}	Iemesli: {reasons}
 	Reassign	Piešķirt no jauna
+template	Receipt	Kvīts
 	Recent colours	Nesenās krāsas
 	Recent files to keep	Saglabājamie nesenie faili
 	Recipients	Adresāti
@@ -2833,6 +2846,7 @@ certificate	Public key	Publiskā atslēga
 	Refresh lists scanners. It does not feed paper.	Atsvaidzināt parāda skenerus. Tas nepadod papīru.
 	Refresh plugins	Atsvaidzināt spraudņus
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Apgabals collās. Atstājiet platumu vai augstumu nulli, lai skenētu visu laukumu.
+template	Registration form	Reģistrācijas veidlapa
 	Registration marks	Salāgošanas atzīmes
 	Registration residual	Reģistrācijas atlikums
 	Regularity	Regularitāte
@@ -2997,7 +3011,7 @@ review-suggestion	Replacement text	Aizstājošais teksts
 	Right Header Text	Galvenes teksts pa labi
 	Right to left (RTL)	No labās uz kreiso (RTL)
 	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	Ar peles labo pogu uz palīglīnijas: krāsa, Rekvizīti… (krāsa, biezums, etiķete, visas lapas) un Dzēst. Dubultklikšķis arī atver Rekvizīti.
-	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Ar peles labo pogu uz lineāla > Saglabāt palīglīnijas kā komplektu… saglabā palīglīnijas, vienību un, ja vēlaties, režģi ar nosaukumu un saīsni. {first} … {last} rāda un paslēpj komplektu virs jebkura dokumenta; Rediģēt dokumentā tos atkal pārvērš par pārvietojamām palīglīnijām.
+	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Ar peles labo pogu uz lineāla ▸ Saglabāt palīglīnijas kā komplektu… saglabā palīglīnijas, vienību un, ja vēlaties, režģi ar nosaukumu un saīsni. {first} … {last} rāda un paslēpj komplektu virs jebkura dokumenta; Rediģēt dokumentā tos atkal pārvērš par pārvietojamām palīglīnijām.
 	Right-to-left page order	Lapu secība no labās uz kreiso
 	Right-to-left page order in two-page view	Lapu secība no labās uz kreiso divu lapu skatā
 	Right-to-left text	Teksts no labās uz kreiso
@@ -3043,6 +3057,7 @@ review-suggestion	Replacement text	Aizstājošais teksts
 	Running action… file {d} of {t}	Izpilda darbību… {d}. fails no {t}
 	Runs the Accessibility Checker's rules	Izpilda pieejamības pārbaudītāja kārtulas
 	Runtime	Izpildvide
+template	Résumé	Dzīvesstāsts
 calendar weekday	Sa	Se
 	Safety margin (pt)	Drošības piemale (pt)
 	Same as interface	Tāda pati kā saskarnei
@@ -3291,6 +3306,7 @@ certificate	Serial number	Sērijas numurs
 	Set Trapped to False	Iestatīt Trapped uz False
 	Set Trapped to True	Iestatīt Trapped uz True
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Šī avota piedāvātie iestatījumi. Neaiztieciet vadīklu, lai saglabātu draivera vērtību.
+template	Seven days and a space for what matters	Septiņas dienas un vieta svarīgajam
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Vairākiem failiem ir vienāds nosaukums, tāpēc to rezultāti cits citu pārrakstītu; nekas netika ierakstīts: {list}
 	SHA-1 digest	SHA-1 kontrolsumma
 certificate	SHA-1 digest	SHA-1 kontrolsumma
@@ -3384,7 +3400,7 @@ key	Shift	Shift
 	Signatures and seals are not carried over or checked.	Paraksti un zīmogi netiek pārnesti vai pārbaudīti.
 	Signatures made under a trusted certificate are shown as valid. Trust only certificates from a source you trust, and compare each fingerprint with the one its authority publishes.	Paraksti, kas veikti ar uzticamu sertifikātu, tiek rādīti kā derīgi. Uzticieties tikai sertifikātiem no uzticama avota un salīdziniet katru ciparvirkni ar tās iestādes publicēto.
 	Signatures panel	Parakstu panelis
-	Signed after this signature, so what they signed includes it: {names}.	Parakstīts pēc šī paraksta, tāpēc to parakstītais to ietver: {names}.
+	Signed after this signature, so what they signed includes it: {names}.	Parakstīja pēc šī paraksta, tāpēc tas ir iekļauts viņu parakstītajā versijā: {names}.
 	Signed and all signatures are valid.	Parakstīts, un visi paraksti ir derīgi.
 	Signed and saved to {path}	Parakstīts un saglabāts: {path}
 	Signed and saved to {path}, without some revocation information: {problems}	Parakstīts un saglabāts: {path}, bez daļas atsaukšanas informācijas: {problems}
@@ -3455,7 +3471,7 @@ scroll speed	Slow	Lēni
 key	Space	Atstarpe
 	Space Audit	Vietas pārbaude
 	Spacing between copies	Atstatums starp kopijām
-	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Atstatums, nobīde, apakšiedaļas, krāsa un biezums ir sadaļā Iestatījumi > Vienības un palīglīnijas.
+	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Atstatums, nobīde, apakšiedaļas, krāsa un biezums ir sadaļā Iestatījumi ▸ Vienības un palīglīnijas.
 	spans two paragraphs	aizņem divas rindkopas
 	Speed:	Ātrums:
 	Spelling checks stay on this device.	Pareizrakstības pārbaude paliek šajā ierīcē.
@@ -3492,6 +3508,7 @@ document scrollbar width	Standard	Standarta
 	Start	Sākt
 action wizard	Start	Sākums
 	Start Checking	Sākt pārbaudi
+template	Start from a template	Sāciet ar veidni
 	Start page number	Sākuma lapas numurs
 	Steps	Soļi
 	Stick to a side:	Piestiprināt pie malas:
@@ -3517,6 +3534,7 @@ action wizard	Start	Sākums
 	Strong	Spēcīgs
 	Structure Info	Struktūras informācija
 	Structure type {} doesn't map to a standard type	Struktūras veids {} nekartējas uz standarta veidu
+template	Study notes	Mācību piezīmes
 calendar weekday	Su	Sv
 certificate	Subject	Subjekts
 	Submit a form	Iesniegt veidlapu
@@ -3723,10 +3741,12 @@ calendar weekday	Th	Ce
 	The file trailer has no document ID	Faila beigu daļā nav dokumenta ID
 	the first heading is an H{n}; headings should not skip levels	pirmais virsraksts ir H{n}; virsrakstu līmeņus nevajadzētu izlaist
 	the first row number can be at most {max}	pirmās rindas numurs var būt ne lielāks par {max}
+	the font can't draw it	fonts to nevar attēlot
 	The font must include Latin letters and numbers for interface controls.	Fontā jābūt latīņu burtiem un cipariem saskarnes vadīklām.
 	The font {} has characters with no Unicode value	Fontā {} ir rakstzīmes bez Unicode vērtības
 	The font {} isn't embedded	Fonts {} nav iegults
 	The font {} maps characters to U+0000, U+FEFF or U+FFFE	Fonts {} kartē rakstzīmes uz U+0000, U+FEFF vai U+FFFE
+	The fonts Papel writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	Fonti, ar kuriem raksta Papel, nevar attēlot „{c}” ({code}), tāpēc visos PDF skatītājos tā vietā redzams ?. Teksts ir saglabāts.
 	The form asks to be submitted to {u}; Papel doesn't send form data. Save the document to keep your entries.	Veidlapa prasa iesniegšanu uz {u}; Papel veidlapu datus nesūta. Saglabājiet dokumentu, lai paturētu ievadīto.
 	The form asks viewers to make appearances (NeedAppearances)	Veidlapa prasa skatītājiem veidot izskatus (NeedAppearances)
 	The form's purpose and its fields (names, types, tab order)	Veidlapas nolūks un tās lauki (nosaukumi, veidi, tabulēšanas secība)
@@ -3748,6 +3768,7 @@ calendar weekday	Th	Ce
 	The key is on the device, which signs once it has its PIN.	Atslēga ir ierīcē, kas paraksta, kad saņem savu PIN.
 	The key is on {device}, which asks for approval itself (a PIN pad, or an app on your phone).	Atslēga ir ierīcē {device}, kas pati prasa apstiprinājumu (PIN tastatūra vai lietotne tālrunī).
 	The Keychain's digital IDs couldn't be listed: {e}	Neizdevās parādīt atslēgu saišķa digitālos ID: {e}
+	The labels are in English: the signature's font can't draw them in this language.	Uzraksti ir angļu valodā: paraksta fonts šajā valodā tos nevar attēlot.
 	The language {} isn't a valid language tag	Valoda {} nav derīgs valodas tags
 	The linked PDF opened, but its named destination was not applied.	Saistītais PDF atvērts, bet tā nosauktais mērķis netika lietots.
 	The linked PDF opened, but its page destination was out of range.	Saistītais PDF atvērts, bet tā lapas mērķis bija ārpus diapazona.
@@ -3800,6 +3821,7 @@ calendar weekday	Th	Ce
 	The password must have at least 8 characters.	Parolē jābūt vismaz 8 rakstzīmēm.
 	The passwords and the restrictions are removed when you save.	Paroles un ierobežojumi tiek noņemti, kad saglabājat.
 	The passwords do not match.	Paroles nesakrīt.
+	The PDF text fonts can't draw “{c}” ({code}). Choose supported text.	PDF teksta fonti nevar attēlot „{c}” ({code}). Izvēlieties atbalstītu tekstu.
 	The PDF/X output intent has neither an embedded profile nor a characterization in the ICC registry	PDF/X izvades nolūkam nav ne iegulta profila, ne raksturojuma ICC reģistrā
 	The PDF/X output intent has no embedded profile (DestOutputProfile)	PDF/X izvades nolūkam nav iegulta profila (DestOutputProfile)
 	The PDF/X output intent has no OutputConditionIdentifier	PDF/X izvades nolūkam nav OutputConditionIdentifier
@@ -3873,6 +3895,7 @@ calendar weekday	Th	Ce
 	The signature could not be checked ({}).	Parakstu neizdevās pārbaudīt ({}).
 	The signature could not be read ({}).	Parakstu neizdevās nolasīt ({}).
 	The signature could not be verified ({}).	Parakstu neizdevās verificēt ({}).
+	The signature font can't draw “{c}” ({code}). Type it in Latin, Cyrillic or Greek letters, or use Draw or Image.	Paraksta fonts nevar attēlot „{c}” ({code}). Ierakstiet to ar latīņu, kirilicas vai grieķu burtiem vai izmantojiet „Zīmēt” vai „Attēls”.
 	The signature has no valid byte range.	Parakstam nav derīga baitu diapazona.
 	The signature includes an embedded timestamp.	Paraksts ietver iegultu laikspiedolu.
 	The signature is BER-encoded (indefinite lengths) rather than DER; it was read leniently.	Paraksts ir BER kodēts (nenoteikti garumi), nevis DER; tas nolasīts saudzīgi.
@@ -3910,6 +3933,7 @@ calendar weekday	Th	Ce
 	The smart card's digital IDs couldn't be listed: {e}	Neizdevās parādīt viedkartes digitālos ID: {e}
 	The split files aren't protected: the original's security settings don't carry over.	Sadalītie faili nav aizsargāti: oriģināla drošības iestatījumi netiek pārnesti.
 	The spot colour {} has an alternate that can't be converted to CMYK yet	Tīrtoņa krāsai {} ir alternatīva, ko vēl nevar pārvērst par CMYK
+	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	Standarta fonti nevar attēlot „{c}” ({code}). Pagaidām kā tekstu var pievienot tikai Rietumeiropas rakstzīmes.
 	The standard it must meet and where the file goes	Standarts, kam tam jāatbilst, un kur nonāk fails
 	The standard structure type {} is mapped to a type that isn't standard	Standarta struktūras veids {} ir kartēts uz veidu, kas nav standarta
 	The structure type {} isn't standard and isn't mapped to a standard type	Struktūras veids {} nav standarta un nav kartēts uz standarta veidu
@@ -4015,8 +4039,10 @@ calendar weekday	Th	Ce
 	This document is trying to open a local file:	Šis dokuments mēģina atvērt lokālu failu:
 	This document isn't in a folder yet: save it first	Šis dokuments vēl nav mapē: vispirms saglabājiet to
 	This document isn't password-protected	Šis dokuments nav aizsargāts ar paroli
+	This document's script is asking	Šī dokumenta skripts jautā
 	This drawing exceeds the snapping limit; only the first paths are used.	Šis zīmējums pārsniedz piesaistes ierobežojumu; tiek izmantoti tikai pirmie ceļi.
 	This field is locked. Unlock it to change its properties.	Šis lauks ir bloķēts. Atbloķējiet to, lai mainītu rekvizītus.
+	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Šī lauka fonts nevar attēlot „{c}” ({code}), tāpēc Papel tā vietā rāda ?. Vērtība ir saglabāta, un citi PDF skatītāji no tās lauku attēlo no jauna.
 	This file can't be used as the logo: it's larger than {max} MB.	Šo failu nevar izmantot kā logotipu: tas ir lielāks par {max} MB.
 	This file can't be used as the logo: its path isn't valid UTF-8, so it couldn't be saved with the settings.	Šo failu nevar izmantot kā logotipu: tā ceļš nav derīgs UTF-8, tāpēc to nevarēja saglabāt ar iestatījumiem.
 	This file changed on disk. Reload it to see the new version; your unsaved changes will be lost.	Šis fails diskā mainījās. Pārlādējiet to, lai redzētu jauno versiju; jūsu nesaglabātās izmaiņas tiks zaudētas.
@@ -4040,7 +4066,7 @@ calendar weekday	Th	Ce
 	This is the last PDF in its folder	Šis ir pēdējais PDF tā mapē
 	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	Šis ir pēdējais mēģinājums, pirms marķiera PIN tiek bloķēts. Nepareizs PIN to var bloķēt neatgriezeniski.
 	This key is used for “{what}” and can't be changed.	Šis taustiņš tiek izmantots darbībai „{what}” un nav maināms.
-	This key moves around the interface on its own. Add Ctrl to use it.	Šis taustiņš pats pārvieto pa saskarni. Pievienojiet Ctrl, lai to izmantotu.
+	This key moves around the interface on its own. Add Ctrl to use it.	Šis taustiņš pats pārvietojas pa saskarni. Pievienojiet Ctrl, lai to izmantotu.
 	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Šis lielais fails tiek lasīts no diska, lai taupītu atmiņu, tāpēc to vēl nevar rediģēt, aizpildīt vai parakstīt.
 	This machine: {ram} GB RAM, {disk} GB free	Šis dators: {ram} GB RAM, {disk} GB brīvi
 	This measurement needs at least {n} points.	Šim mērījumam vajadzīgi vismaz {n} punkti.
@@ -4061,8 +4087,9 @@ calendar weekday	Th	Ce
 	This printer only prints in black and white.	Šis printeris drukā tikai melnbalti.
 	This printer only prints one-sided.	Šis printeris drukā tikai vienpusēji.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Šī printera draiveris nepieņem abpusējās drukas iestatījumus no citām programmām, tāpēc tiek lietots tā paša iestatījums. Mainiet to sadaļā Rekvizīti…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Šis pieprasījums nāk no dokumenta, nevis no Papel. Ievadiet paroli tikai tad, ja uzticaties šim dokumentam.
 	this signature can't be removed on its own	šo parakstu nevar noņemt atsevišķi
-	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Šis paraksts izmanto RSA atslēgu, kas īsāka par 2048 bitiem un parakstiem vairs netiek uzskatīta par pietiekami stipru. Tas joprojām tiek validēts, bet uz to nevajadzētu paļauties.
+	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Šis paraksts izmanto par 2048 bitiem īsāku RSA atslēgu, kas parakstiem vairs netiek uzskatīta par pietiekami stipru. Tas joprojām tiek validēts, bet uz to nevajadzētu paļauties.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Šis paraksts izmanto RIPEMD-160, mantotu 160 bitu jaucējalgoritmu, kas parakstiem vairs netiek ieteikts. Tas joprojām tiek validēts, bet uz to nevajadzētu paļauties.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	Šis paraksts izmanto SHA-1, vāju jaucējalgoritmu, kam ir pierādītas sadursmes. Tas joprojām tiek validēts, jo daudzi pirms gadiem parakstīti dokumenti to izmanto, bet uz to nevajadzētu paļauties.
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	šo parakstīšanas pakalpojumu nevar izmantot: tam vajadzīga OAuth pieteikšanās pārlūkā, ko Papel vēl neatbalsta
@@ -4074,11 +4101,13 @@ calendar weekday	Th	Ce
 	This web address uses letters from another alphabet, which can look like familiar ones.	Šajā tīmekļa adresē ir cita alfabēta burti, kas var izskatīties pēc pazīstamiem.
 	Thousands separator	Tūkstošu atdalītājs
 	Thumbnail size	Sīktēlu izmērs
+template	Tick things off, with room for notes	Atzīmējiet uzdevumus, ar vietu piezīmēm
 	Tile scale:	Plāksnīšu mērogs:
 	Timed responses	Atbildes noteiktā laikā
+template	Timesheet	Darba laika uzskaite
 	Timestamp	Laikspiedols
 	Timestamp server	Laikspiedolu serveris
-	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Laikspiedoliem un atsaukšanas informācijai nepieciešama datora lietotne. Lai parakstītu šeit, izslēdziet tos sadaļā Iestatījumi > Paraksti.
+	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Laikspiedoliem un atsaukšanas informācijai nepieciešama datora lietotne. Lai parakstītu šeit, izslēdziet tos sadaļā Iestatījumi ▸ Paraksti.
 	Tint Strength	Tonējuma stiprums
 	to	līdz
 	To change locked fields, also set Locked to No.	Lai mainītu bloķētus laukus, iestatiet arī Bloķēts uz Nē.
@@ -4282,9 +4311,9 @@ certificate	Version	Versija
 	View release page…	Skatīt laidiena lapu…
 	View revision {n}	Skatīt {n}. pārskatījumu
 	View signed version	Skatīt parakstīto versiju
-	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Skats > Režģis ({grid}) zīmē režģi virs lapām; Skats > Piesaistīt režģim ({snap}) piesaista velkamu palīglīniju režģim.
-	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Skats > Palīglīnijas ({guides}) tās paslēpj un parāda; Skats > Notīrīt palīglīnijas noņem šī dokumenta palīglīnijas. Palīglīnijas nekad netiek saglabātas PDF failā.
-	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Skats > Lineāli ({rulers}) rāda lineālu virs lapām un blakus tām. Noklikšķiniet uz stūra starp tiem, lai pārslēgtu nākamo vienību, vai ar peles labo pogu uz lineāla, lai to izvēlētos.
+	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Skats ▸ Režģis ({grid}) zīmē režģi virs lapām; Skats ▸ Piesaistīt režģim ({snap}) piesaista velkamu palīglīniju režģim.
+	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Skats ▸ Palīglīnijas ({guides}) tās paslēpj un parāda; Skats ▸ Notīrīt palīglīnijas noņem šī dokumenta palīglīnijas. Palīglīnijas nekad netiek saglabātas PDF failā.
+	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Skats ▸ Lineāli ({rulers}) rāda lineālu virs lapām un blakus tām. Noklikšķiniet uz stūra starp tiem, lai pārslēgtu nākamo vienību, vai ar peles labo pogu uz lineāla, lai to izvēlētos.
 	Viewing	Skatīšana
 	Viewport	Skatlauks
 	Viewport rectangle in page points (x, y, width, height)	Skatlauka taisnstūris lapas punktos (x, y, platums, augstums)
@@ -4306,6 +4335,7 @@ certificate	Version	Versija
 	watermark	ūdenszīme
 calendar weekday	We	Tr
 	Weak	Vājš
+template	Weekly planner	Nedēļas plānotājs
 	Welcome to Papel	Laipni lūdzam Papel
 	What must go, and what the document is	Kam jāpazūd un kas ir šis dokuments
 	What takes up the space in this file, by kind of content.	Kas šajā failā aizņem vietu pēc satura veida.
@@ -4375,6 +4405,8 @@ document scrollbar width	Wide	Plats
 	{0}: {1}	{0}: {1}
 	{batch} — 1 field renamed	{batch} — pārdēvēts 1 lauks
 	{batch} — fields renamed	{batch} — lauki pārdēvēti
+	{chars} can't be written into the PDF yet: Fill & Sign text is Western European only. Pick a numeric format such as dd.mm.yyyy.	{chars} vēl nevar ierakstīt PDF failā: aizpildīšanas un parakstīšanas tekstā var izmantot tikai Rietumeiropas rakstzīmes. Izvēlieties ciparu formātu, piemēram, dd.mm.yyyy.
+	{chars} can't be written into the PDF yet: Fill & Sign text is Western European or Korean only. Pick a numeric format such as dd.mm.yyyy.	{chars} vēl nevar ierakstīt PDF failā: aizpildīšanas un parakstīšanas tekstā var izmantot tikai Rietumeiropas vai korejiešu rakstzīmes. Izvēlieties ciparu formātu, piemēram, dd.mm.yyyy.
 	{c} of {n}{more}	{c} no {n}{more}
 	{dpi} pixels/inch	{dpi} pikseļi collā
 @plural	{fields} builds some field names as it runs, so those reads aren't checked.|{fields} build some field names as they run, so those reads aren't checked.	{fields} darbības laikā veido dažu lauku nosaukumus, tāpēc šie nolasījumi netiek pārbaudīti.|{fields} darbības laikā veido dažu lauku nosaukumus, tāpēc šie nolasījumi netiek pārbaudīti.|{fields} darbības laikā veido dažu lauku nosaukumus, tāpēc šie nolasījumi netiek pārbaudīti.
@@ -4529,36 +4561,3 @@ document scrollbar width	Wide	Plats
 	…or paste the raw text here; # headings, - bullets	…vai ielīmējiet RAW tekstu šeit; # virsraksti, - aizzīmes
 	− Page {p}	− {p}. lapa
 	−LOC	−LOC
-	This document's script is asking	Šī dokumenta skripts jautā
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Šis pieprasījums nāk no dokumenta, nevis no Papel. Ievadiet paroli tikai tad, ja uzticaties šim dokumentam.
-template	Start from a template	Sāciet ar veidni
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Mierīgas, gatavas lapas, ko varat uzreiz aizpildīt. Katra ir parasts PDF ar īstiem veidlapas laukiem.
-template	Business	Uzņēmējdarbība
-template	Forms	Veidlapas
-template	Personal	Personiskais
-template	Invoice	Rēķins
-template	Itemised, with totals and payment notes	Pa pozīcijām, ar kopsummām un maksājuma piezīmēm
-template	Quote	Piedāvājums
-template	An offer with terms and a place to accept it	Piedāvājums ar nosacījumiem un vietu tā pieņemšanai
-template	Receipt	Kvīts
-template	Proof of payment, with the way it was paid	Maksājuma apliecinājums ar maksāšanas veidu
-template	Letter	Vēstule
-template	A clean letterhead and a page to write on	Tīra veidlapas galva un lapa rakstīšanai
-template	Meeting minutes	Sanāksmes protokols
-template	Attendees, decisions and who does what by when	Dalībnieki, lēmumi un kas ko dara līdz kuram laikam
-template	Registration form	Reģistrācijas veidlapa
-template	Contact details, choices and a signature	Kontaktinformācija, izvēles un paraksts
-template	Timesheet	Darba laika uzskaite
-template	A week of hours, day by day	Nedēļa stundu, diena pēc dienas
-template	Expense report	Izdevumu pārskats
-template	Itemised expenses with a total to approve	Detalizēti izdevumi ar apstiprināmu kopsummu
-template	Résumé	Dzīvesstāsts
-template	A calm two-column page about you	Mierīga lapa divās kolonnās par jums
-template	Weekly planner	Nedēļas plānotājs
-template	Seven days and a space for what matters	Septiņas dienas un vieta svarīgajam
-template	Checklist	Kontrolsaraksts
-template	Tick things off, with room for notes	Atzīmējiet uzdevumus, ar vietu piezīmēm
-template	Study notes	Mācību piezīmes
-template	Cues, notes and a summary, in three zones	Atslēgvārdi, piezīmes un kopsavilkums trijās zonās
-template	Certificate	Sertifikāts
-template	A landscape page to recognise an achievement	Guļus lapa sasnieguma atzīšanai

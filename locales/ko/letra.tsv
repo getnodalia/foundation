@@ -43,9 +43,11 @@
 	3×3 Identity Matrix (sparse)	3×3 단위 행렬 (희소)
 	<< Less	<< 간단히
 	<< Remove	<< 제거
+@msg	a diagram holds at most {MAX_ITEMS} items	다이어그램에는 최대 {MAX_ITEMS}개의 항목을 넣을 수 있습니다
 	a drawing canvas can't be ungrouped	그리기 캔버스는 그룹 해제할 수 없습니다
 	a drawing canvas can't go inside a text box	그리기 캔버스는 텍스트 상자 안에 넣을 수 없습니다
 	A file dialog is already open.	파일 대화 상자가 이미 열려 있습니다.
+	A free word processor, written in Rust.	Rust로 작성된 자유 워드 프로세서입니다.
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust로 처음부터 새로 만든 무료 오픈 소스 워드 프로세서입니다.\nArtCraft 팀의 Crafting Apps 제품군에 속합니다.
 	a group holding Word ink can't be ungrouped yet	Word 잉크가 들어 있는 그룹은 아직 그룹 해제할 수 없습니다
 	A mail merge field	메일 병합 필드
@@ -71,11 +73,15 @@
 	Accept This Change	이 변경 내용 수락
 	Accessed on	접속 날짜
 	Accessibility Pane	접근성 창
+	Account	계정
 	Acute	아큐트(´)
 	Add >>	추가 >>
+	Add a language	언어 추가
+	Add a language…	언어 추가…
 	Add a Table	표 추가
 	Add at least one field.	필드를 하나 이상 추가하세요.
 	Add Chart Element	차트 요소 추가
+	Add Condition	조건 넣기
 	Add Field	필드 추가
 	Add Font…	글꼴 추가…
 	Add gradient stop	그라데이션 중지점 추가
@@ -95,6 +101,7 @@
 	Add to Document	문서에 추가
 	Add to Quick Access Toolbar	빠른 실행 도구 모음에 추가
 	Add to Style Gallery	스타일 갤러리에 추가
+	Add whether it is above or below	위인지 아래인지 덧붙이기
 	Add/Edit\nBibliography	참고 문헌\n추가/편집
 	Add/Edit\nCitation	인용\n추가/편집
 	Add\nNote	메모\n추가
@@ -110,11 +117,13 @@
 	Address\nBlock	주소\n블록
 	Advanced Find	고급 찾기
 	Advanced Find…	고급 찾기…
+	Afrikaans	아프리칸스어
 	After:	뒤쪽:
 	Agents	에이전트
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Letra에 연결된 에이전트는 도우미를 통해 메시지를 보여 줄 수 있습니다. 음소거하면 에이전트에게 원하지 않는다고 알려 줍니다.
 	Ah, Latin. The language of deadlines.	아, 라틴어군요. 마감 직전에 다들 쓰는 언어죠.
 	Ah, the editing phase. My favourite. Very decisive.	아, 편집 단계군요. 제가 제일 좋아하는 시간이에요. 아주 결단력 있으시네요.
+	Albanian	알바니아어
 	Align Bottom Center	아래쪽 가운데 맞춤
 	Align Bottom Left	아래쪽 왼쪽 맞춤
 	Align Bottom Right	아래쪽 오른쪽 맞춤
@@ -151,9 +160,12 @@
 	Alt:	대체 텍스트:
 	Alt\nText	대체\n텍스트
 	an agent	에이전트
+	An installed Language pack is used after this folder.	설치된 언어 팩은 이 폴더 다음에 사용됩니다.
+	And	그리고
 	Angle Brackets	꺾쇠 괄호
 	Angle Brackets with Separator	구분 기호 있는 꺾쇠 괄호
 	Angle Brackets with Two Separators	구분 기호 두 개 있는 꺾쇠 괄호
+	Angola	앙골라
 	Animate the caret (it glides and fades)	커서 애니메이션 (부드럽게 이동하고 희미해짐)
 	Animation effects:	애니메이션 효과:
 	Annotation Reference	메모 참조
@@ -176,13 +188,17 @@
 	Arch Down	아래쪽 아치
 	Arch Up	위쪽 아치
 	Area	영역형
+	Argentina	아르헨티나
+	Armenian	아르메니아어
 	Arrange	정렬
+	Arrange All	모두 정렬
 	Arrange\nAll	모두\n정렬
 	Article I.	제 I 조
 	Artistic Effects	예술 효과
 	As Recommended	권장 순서
 	As you type	입력할 때
 	ASAP	신속 처리
+	Ascending	오름차순
 	Asian text font:	아시아 문자 글꼴:
 	Asian Typography	아시아 문자 조판
 	Assign	할당
@@ -194,6 +210,9 @@
 	Atmosphere	분위기
 	Attach Template	서식 파일 연결
 	Attach…	첨부…
+	Australia	오스트레일리아
+	Austria	오스트리아
+	Auto ({percent}%)	자동 ({percent}%)
 	AutoCorrect	자동 고침
 	AutoCorrect Options	자동 고침 옵션
 	AutoFit	자동 맞춤
@@ -222,6 +241,7 @@
 	AutoSave saves every change to the file (needs a saved document)	자동 저장은 모든 변경 내용을 파일에 저장합니다(문서를 먼저 저장해야 함).
 	AutoSave writes your changes to the file a moment after you stop typing.	입력을 멈추면 잠시 후 자동 저장이 변경 내용을 파일에 기록합니다.
 	AutoText	상용구
+	Back	뒤로
 	Backspace	백스페이스
 	Balloons	말풍선
 	Banded Columns	줄무늬 열
@@ -241,6 +261,9 @@
 	Before:	앞쪽:
 	Beginning of Word	단어 시작
 	Behind Text	텍스트 뒤
+	Belarus	벨라루스
+	Belarusian	벨라루스어
+	Belgium	벨기에
 	Below text	텍스트 아래
 	Below the item	항목 아래
 	Between	사이
@@ -258,6 +281,7 @@
 	Body Text	본문
 	Body text in a short paragraph to show spacing.	간격을 보여 주기 위한 짧은 단락의 본문 텍스트입니다.
 	Bold choice. Ctrl+Z is right there if you need it.	과감한 선택이네요. 필요하면 Ctrl+Z가 바로 옆에 있어요.
+	Bolivia	볼리비아
 	Book	도서
 	Book Title	책 제목
 	Book title	도서 제목
@@ -268,6 +292,8 @@
 	Border\nPainter	테두리\n그리기
 	Borders and Shading	테두리 및 음영
 	Borders and Shading…	테두리 및 음영…
+	Bosnia and Herzegovina	보스니아 헤르체고비나
+	Bosnian	보스니아어
 	Both Sides	양쪽
 	Bottom Border	아래쪽 테두리
 	Bottom Left Cell	왼쪽 아래 셀
@@ -283,20 +309,26 @@
 	Bracket	괄호
 	Brackets	대괄호
 	Brackets with Separators	구분 기호 있는 대괄호
+	Brazil	브라질
 	Break Link	연결 끊기
 	Breaks	나누기
 	Breve	브레베
 	Browse in Letra…	Letra에서 찾아보기…
 	Building Block Gallery Content Control	문서 블록 갤러리 콘텐츠 컨트롤
+	Built in	기본 제공
 	Built-In	기본 제공
 	Built-in style	기본 제공 스타일
 	Built-in styles can't be deleted.	기본 제공 스타일은 삭제할 수 없습니다.
+	Bulgarian	불가리아어
 	Bullet Library	글머리 기호 라이브러리
 	Bullets	글머리 기호
 	By author	작성자별
+	Cabo Verde	카보베르데
 	Calendar	달력
 	Can't be deleted	삭제할 수 없음
 	Can't find a command? Press {key} and type what you want to do.	명령을 찾을 수 없나요? {key} 키를 누르고 하고 싶은 일을 입력하세요.
+	can't split at the first row	첫 줄에서는 나눌 수 없습니다
+	Canada	캐나다
 	Canvas Member	캔버스 구성원
 	Capitalize Each Word	각 단어의 첫 글자를 대문자로
 	Capitalize first letter of sentences	문장 첫 글자를 대문자로 바꾸기
@@ -313,6 +345,8 @@
 	Cases (Three Conditions)	경우 (조건 3개)
 	Cases (Two Conditions)	경우 (조건 2개)
 	Cases and Stacks	경우 및 쌓기
+	Catalan	카탈루냐어
+	Catalan (Valencian)	카탈루냐어(발렌시아어)
 	Categories	범주
 	Categories:	범주:
 	Category {n}	범주 {n}
@@ -375,6 +409,7 @@
 	Check Box Content Control	확인란 콘텐츠 컨트롤
 	Check Compatibility	호환성 검사
 	Check for Errors	오류 검사
+	Check for updates…	업데이트 확인…
 	Check Spelling as You Type	입력할 때 맞춤법 검사
 	Check spelling as you type	입력할 때 맞춤법 검사
 	Check\nAccessibility	접근성\n검사
@@ -382,6 +417,8 @@
 	Checked symbol	선택된 기호
 	Chevron Down	아래쪽 갈매기형
 	Chevron Up	위쪽 갈매기형
+	Chile	칠레
+	China	중국
 	Chinese (Simplified)	중국어(간체)
 	Chinese (Traditional)	중국어(번체)
 	Choose a command	명령 선택
@@ -419,6 +456,7 @@
 	Collapse Selection	선택 영역 축소
 	Collate copies	한 부씩 인쇄
 	Collect entries from:	항목 수집 위치:
+	Colombia	콜롬비아
 	Colon Equal	콜론 등호
 	Color model:	색 모델:
 	Color only	색만
@@ -451,6 +489,7 @@
 	Community\nDiscord	커뮤니티\nDiscord
 	Compact	간결하게
 	Compare Documents	문서 비교
+	Compare to	비교할 값
 	Compared: {changes} changes	비교 결과: 변경 내용 {changes}개
 	Comparing with another file needs the desktop app.	다른 파일과 비교하려면 데스크톱 앱이 필요합니다.
 	Comparison settings	비교 설정
@@ -497,6 +536,7 @@
 	Cosecant Function	코시컨트 함수
 	Cosine 2x	코사인 2x
 	Cosine Function	코사인 함수
+	Costa Rica	코스타리카
 	Cotangent Function	코탄젠트 함수
 	Couldn't download {name}: {error}	{name}을(를) 다운로드하지 못했습니다: {error}
 	Couldn't make Letra the default: {error}	Letra를 기본 앱으로 설정하지 못했습니다: {error}
@@ -512,12 +552,10 @@
 	Create Link	연결 만들기
 	Create New Style	새 스타일 만들기
 	Create Source	원본 만들기
+	Croatian	크로아티아어
 	Cross-reference	상호 참조
 	Cross-reference:	상호 참조:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} 키를 누르면 새 페이지가 시작됩니다. 페이지가 넘어갈 때까지 Enter를 누르는 것보다 훨씬 깔끔해요.
-	{key} finds and replaces text, formatting and special characters.	{key} 키를 누르면 텍스트, 서식, 특수 문자를 찾아 바꿀 수 있습니다.
-	{key} turns the selected text into a link.	{key} 키를 누르면 선택한 텍스트가 링크로 바뀝니다.
-	{key} counts your words, characters and paragraphs.	{key} 키를 누르면 단어, 문자, 단락 수를 세어 줍니다.
+	Cuba	쿠바
 	Cube Root	세제곱근
 	Current - Linear	현재 - 선형
 	Current - Professional	현재 - 전문
@@ -530,6 +568,7 @@
 	Custom Margins…	사용자 지정 여백…
 	Custom mark:	사용자 지정 표시:
 	Custom range	사용자 지정 범위
+	Custom size	직접 정한 크기
 	Custom Table of Contents…	사용자 지정 목차…
 	Custom Watermark	사용자 지정 워터마크
 	Custom Watermark…	사용자 지정 워터마크…
@@ -540,6 +579,7 @@
 	Customize Ribbon	리본 사용자 지정
 	Customize the Ribbon…	리본 사용자 지정…
 	Cycle	주기
+	Cyprus	키프로스
 	Czech	체코어
 	Danish	덴마크어
 	Dark Mode	어두운 모드
@@ -554,6 +594,8 @@
 	Day	일
 	Decimal	소수점
 	Decorative objects only add visual interest: screen readers skip them.	장식용 개체는 시각적 효과만 더하며, 화면 읽기 프로그램에서 건너뜁니다.
+	Decorative Text	장식 텍스트
+	Decorative Text Styles	장식 텍스트 스타일
 	Decrease Indent	들여쓰기 줄이기
 	Deep	진하게
 	Default formatting	기본 서식
@@ -595,7 +637,13 @@
 	Developer	개발 도구
 	development build	개발 빌드
 	Diagonal Dots	대각선 점
+	Diagram	다이어그램
+	Diagram Design	다이어그램 디자인
+	Diagram Styles	다이어그램 스타일
 	Dictate	받아쓰기
+	Dictionaries	사전
+	Dictionaries folder:	사전 폴더:
+	Dictionary files	사전 파일
 	Different First Page	첫 페이지 다르게 지정
 	Different Odd & Even Pages	홀수 페이지와 짝수 페이지 다르게 지정
 	Differential	미분
@@ -620,10 +668,12 @@
 	DO NOT COPY	복사 금지
 	Do Not Show in TOC	목차에 표시 안 함
 	Do you want to save changes to {name}?	{name}의 변경 내용을 저장하시겠습니까?
+	Document background	문서 배경
 	Document End	문서 끝
 	Document Formatting	문서 서식
 	Document Grid	문서 눈금
 	Document Information	문서 정보
+	Document name	문서 이름
 	Document Property	문서 속성
 	Document Start	문서 시작
 	Document template:	문서 서식 파일:
@@ -631,7 +681,9 @@
 	Document1	문서1
 	Document\nPreferences	문서\n설정
 	Documents you open will show up here.	열어 본 문서가 여기에 표시됩니다.
+	Does not contain	포함하지 않음
 	DOI	DOI
+	Dominican Republic	도미니카 공화국
 	Don't add space between paragraphs of the same style	같은 스타일의 단락 사이에 간격을 추가하지 않음
 	Don't capitalize after:	다음 뒤에는 대문자로 바꾸지 않음:
 	Don't hyphenate	하이픈 넣지 않음
@@ -662,6 +714,7 @@
 	Double Underline	이중 밑줄
 	Double Vertical Bars	이중 세로선
 	Doughnut	도넛형
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	다운로드가 꺼져 있습니다. “언어 추가…” 또는 “설치”를 클릭하면 켜지며, 그러면 Letra가 GitHub에서 언어 팩과 글꼴을 다운로드합니다.
 	DRAFT	초안
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	사각형을 끌어 표를 그리거나 셀을 가로지르는 선을 그어 셀을 나누세요. Esc 키를 누르면 중지됩니다.
 	Draw Ink	잉크 그리기
@@ -677,9 +730,12 @@
 	Drop-Down List Content Control	드롭다운 목록 콘텐츠 컨트롤
 	Dropped	본문 안
 	Drops all formatting and pastes plain text.	모든 서식을 제거하고 일반 텍스트로 붙여넣습니다.
+	Dutch, Nederlands or nl	네덜란드어, Nederlands 또는 nl
 	E-mail Messages	전자 메일 메시지
+	Ecuador	에콰도르
 	Edit Comment	댓글 편집
 	Edit Data	데이터 편집
+	Edit Document	문서 고치기
 	Edit Equation	수식 편집
 	Edit Field Code	필드 코드 편집
 	Edit Field…	필드 편집…
@@ -699,6 +755,8 @@
 	Editing — edit the document directly	편집 — 문서를 직접 편집합니다
 	Edition	판
 	Editor	편집기
+	Egypt	이집트
+	El Salvador	엘살바도르
 	Elbow Arrow Connector	꺾은선 화살표 연결선
 	Elbow Connector	꺾은선 연결선
 	Em Dash	긴 대시
@@ -726,6 +784,7 @@
 	English (South Africa)	영어(남아프리카 공화국)
 	English (United Kingdom)	영어(영국)
 	English (United States)	영어(미국)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	영어, 이 문서의 언어, 설치된 모든 언어 팩. 언어 팩은 맞춤법 사전과 하이픈 넣기를 추가합니다.
 	Engrave	음각
 	Enlarge symbol	기호 확대
 	Enter a number.	숫자를 입력하세요.
@@ -733,21 +792,26 @@
 	Enter in Equation	수식에서 Enter 입력
 	Enter page number:	페이지 번호 입력:
 	Entry marked.	색인 항목을 표시했습니다.
+	Envelope #10	봉투 #10
 	Envelope Address	봉투 주소
+	Envelope DL	봉투 DL
 	Envelope Return	봉투 회신 주소
 	Envelope size:	봉투 크기:
 	Envelopes	봉투
 	Equal by Definition	정의에 의한 등호
 	Equal column width	열 너비 같게
 	Equal Equal	이중 등호
+	Equal to	같음
 	Equals:	같음:
 	Equation	수식
 	Equation Gallery	수식 갤러리
 	Equation Info	수식 정보
 	Equation Number	수식 번호
 	Equation Options	수식 옵션
+	Equatorial Guinea	적도 기니
 	Erase Ink	잉크 지우기
 	Errors ({n})	오류({n})
+	Esperanto	에스페란토
 	Estonian	에스토니아어
 	Euler's identity	오일러 항등식
 	Even Banded Columns	짝수 줄무늬 열
@@ -761,6 +825,7 @@
 	Exactly {n}	정확히 {n}
 	Exceptions (optional)	예외(선택 사항)
 	Exceptions…	예외…
+	Existing File or Web Page	기존 파일 또는 웹 페이지
 	Expand or Collapse Heading	제목 확장 또는 축소
 	Exponential	지수 함수
 	Exponential series	지수 급수
@@ -769,8 +834,6 @@
 	Extend Selection	선택 영역 확장
 	Extend Selection by Units	단위별로 선택 영역 확장
 	Extra space	불필요한 공백
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} 키를 누르면 마지막 작업이 반복됩니다. 제목 열 개 서식 지정이 순식간에 클릭 한 번과 키 아홉 번으로 끝나요.
-	{key} checks the spelling and grammar of the whole document.	{key} 키를 누르면 문서 전체의 맞춤법 및 문법을 검사합니다.
 	Faster: {command} is {key} on the keyboard.	더 빠른 방법: {command} 기능은 키보드에서 {key}입니다.
 	Field code:	필드 코드:
 	Field Codes	필드 코드
@@ -789,6 +852,7 @@
 	Fill color:	채우기 색:
 	Filling in forms	양식 작성
 	Film	영화
+	Filter and Sort	거르기와 정렬
 	Filter Recipients	받는 사람 필터
 	Find in list:	목록에서 찾기:
 	Find Next Editable Region	다음 편집 가능 영역 찾기
@@ -801,6 +865,7 @@
 	Finish & Merge	완료 및 병합
 	Finish &\nMerge	완료 및\n병합
 	Finished	완료됨
+	Finland	핀란드
 	Finnish	핀란드어
 	First Column	첫 번째 열
 	First line	첫 줄
@@ -845,6 +910,7 @@
 	Forward	앞으로
 	Fraction	분수
 	Fractions (1/2) as fraction characters (½)	분수(1/2)를 분수 문자(½)로 바꾸기
+	France	프랑스
 	French (France)	프랑스어(프랑스)
 	From Bottom Left Corner	왼쪽 아래 모서리에서
 	From Bottom Right Corner	오른쪽 아래 모서리에서
@@ -857,12 +923,17 @@
 	From:	시작:
 	Full page of the same label	같은 레이블 전체 페이지
 	Full Screen View	전체 화면 보기
+	Full\nScreen	전체\n화면
 	Fun fact: a blank page is just a draft that hasn't been told yet.	재미있는 사실: 빈 페이지는 아직 아무 말도 받지 못한 초안일 뿐이에요.
 	Function	함수
 	Functions	함수
+	Galician	갈리시아어
 	Gallery	Gallery
+	Georgian	조지아어
 	German (Germany)	독일어(독일)
+	Germany	독일
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	언어 팩 목록을 가져온 다음, 이 언어의 팩이 있으면 그것을 가져옵니다.
 	Glow	광채
 	Glow Colors	광채 색
 	Go Back	뒤로 이동
@@ -870,6 +941,7 @@
 	Go to	이동
 	Go To (⌘⌥G)	이동(⌘⌥G)
 	Go to Record	레코드로 이동
+	Go to what:	이동할 대상:
 	Go To…	이동…
 	Gone! Like it was never written. Mostly because it now wasn't.	사라졌다! 처음부터 안 쓴 것처럼요. 사실 이제 정말 안 쓴 거니까요.
 	Good afternoon	좋은 오후입니다
@@ -879,7 +951,10 @@
 	Gradient	그라데이션
 	Gradient fill	그라데이션 채우기
 	Gradient stops	그라데이션 중지점
+	Grammar built in	문법 검사 기본 제공
 	Grave	그레이브(`)
+	Greater than	보다 큼
+	Greater than or equal	크거나 같음
 	Greek	그리스어
 	Greek Letters	그리스 문자
 	Green:	초록:
@@ -894,6 +969,7 @@
 	Grouping Character Above	위 묶음 문자
 	Grouping Character Below	아래 묶음 문자
 	Grow Font 1 Point	글꼴 크기 1포인트 키우기
+	Guatemala	과테말라
 	H:	높이:
 	Hanging Indent	내어쓰기
 	Hat	모자(^)
@@ -911,6 +987,7 @@
 	Hebrew	히브리어
 	Hex:	16진수:
 	Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?	안녕하세요! 글쓰기 도우미 Nib이에요. 팁, 바로 가기 키, 그리고 가끔은 묻지도 않은 의견을 드려요. 계속 함께 있을까요?
+	Hidden bookmarks	숨은 책갈피
 	Hide Codes	코드 숨기기
 	Hide from style lists	스타일 목록에서 숨기기
 	Hide Ink	잉크 숨기기
@@ -925,12 +1002,16 @@
 	Hindi	힌디어 숫자
 	Hollow	속이 빈 모양
 	Home folder	홈 폴더
+	Honduras	온두라스
+	Hong Kong SAR	홍콩 특별행정구
 	Horizontal Line	가로줄
 	How many pages the whole document has	문서 전체 페이지 수
 	How many pages this section has	이 구역의 페이지 수
 	How many words the document holds	문서의 단어 수
 	HTML Format	HTML 형식
 	Hue:	색조:
+	Hungarian	헝가리어
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	이 폴더의 Hunspell .aff, .dic 파일(pl_PL, pt_BR, it_IT, hr_HR, tr_TR)을 시스템의 것보다 먼저 씁니다.
 	Hyperbolic Cosecant Function	쌍곡 코시컨트 함수
 	Hyperbolic Cosine Function	쌍곡 코사인 함수
 	Hyperbolic Cotangent Function	쌍곡 코탄젠트 함수
@@ -949,6 +1030,7 @@
 	I'd write something myself, but I'm all nib and no ink.	저도 무언가 쓰고 싶지만, 펜촉만 있고 잉크는 한 방울도 없어요.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	아이슬란드어
 	Icon Color	아이콘 색
 	Icons	아이콘
 	Identity Matrices	단위 행렬
@@ -968,6 +1050,7 @@
 	In Front of Text	텍스트 앞
 	In Line with Text	텍스트 줄 안
 	In margin	여백에
+	In the margin	여백에
 	Include label and number	레이블 및 번호 포함
 	Include level number from:	다음 수준 번호 포함:
 	Include page numbers	페이지 번호 포함
@@ -981,6 +1064,7 @@
 	Index and Tables	색인 및 목차
 	Index Heading	색인 제목
 	Index {n}	색인 {n}
+	India	인도
 	Indonesian	인도네시아어
 	Initial column width:	초기 열 너비:
 	Initials:	이니셜:
@@ -1002,6 +1086,7 @@
 	Insert Columns to the Left	왼쪽에 열 삽입
 	Insert Columns to the Right	오른쪽에 열 삽입
 	Insert Date Field	날짜 필드 삽입
+	Insert Diagram	다이어그램 삽입
 	Insert Endnote	미주 삽입
 	Insert Footnote	각주 삽입
 	Insert Hyperlink	하이퍼링크 삽입
@@ -1037,6 +1122,7 @@
 	Inside Vertical Border	안쪽 세로 테두리
 	Inside:	안쪽:
 	Inspect Styles at Selection	선택 영역의 스타일 검사
+	Install spelling ({size})	맞춤법 설치({size})
 	Institution	기관
 	Integral	적분
 	Integral of e^(−x²)	e^(−x²)의 적분
@@ -1069,14 +1155,24 @@
 	Inverse Sine Function	역 사인 함수
 	Inverse Tangent Function	역 탄젠트 함수
 	Ionosphere	전리층
+	Iraq	이라크
+	Ireland	아일랜드
+	Irish	아일랜드어
+	Is blank	비어 있음
+	Is not blank	비어 있지 않음
 	Issue	호
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	편지를 쓰시는 것 같네요. 봉투를 만들까요, 아니면 편지 서식 파일로 시작할까요?
+	Italy	이탈리아
+	Its dictionary couldn't be read: {reason}	사전을 읽을 수 없습니다: {reason}
+	Jamaica	자메이카
 	Join the ArtCraft community on Discord	Discord에서 ArtCraft 커뮤니티에 참여하세요
 	Join us on Discord: discord.gg/artcraft	Discord에서 함께하세요: discord.gg/artcraft
+	Jordan	요르단
 	Journal	학술지
 	Justification	맞춤
 	Justification of a display equation	별도 행 수식의 맞춤
 	Justified	양쪽 맞춤
+	Kazakhstan	카자흐스탄
 	Keep Lines Together	현재 단락의 모든 줄을 한 페이지에 유지
 	Keep lines together	현재 단락의 모든 줄을 한 페이지에 유지
 	Keep me around	계속 있어 주세요
@@ -1086,10 +1182,13 @@
 	Keep with next	다음 단락과 함께 유지
 	Keeps the fonts and formatting of the copied text.	복사한 텍스트의 글꼴과 서식을 유지합니다.
 	Kerning for fonts:	글꼴 커닝:
+	Keyboard shortcuts	바로 가기 키
 	Keyboard shortcuts:	바로 가기 키:
 	Keys for this command:	이 명령의 키:
+	Kuwait	쿠웨이트
 	Label changes with:	변경 내용 작성자 표시:
 	Label:	레이블:
+	Language Preferences…	언어 기본 설정…
 	Large\nOperator	큰\n연산자
 	Largest Only	공간이 넓은 쪽만
 	Lasso Select	올가미 선택
@@ -1098,14 +1197,17 @@
 	Last Record	마지막 레코드
 	Last, First; Last, First	성, 이름; 성, 이름
 	Latin text font:	라틴 문자 글꼴:
+	Latvian	라트비아어
 	Layout Summary	레이아웃 요약
 	Layouts	레이아웃
 	Leader	채움선
 	Leave a recipient out of the merge when a field has this value.	필드 값이 이 값인 경우 병합에서 받는 사람을 제외합니다.
 	Leave Equation	수식 종료
+	Leave out the date and time of comments and tracked changes when saving	저장할 때 메모와 고침 기록의 날짜와 시간 빼기
 	Leave the equation (Esc)	수식 종료 (Esc)
 	leave the equation first	먼저 수식에서 나가세요
 	Leave the label out of the caption	캡션에서 레이블 제외
+	Lebanon	레바논
 	Left Arrow with Text Above	위에 텍스트가 있는 왼쪽 화살표
 	Left Arrow with Text Below	아래에 텍스트가 있는 왼쪽 화살표
 	Left Border	왼쪽 테두리
@@ -1124,6 +1226,10 @@
 	Leftwards Harpoon Above	위 왼쪽 작살 화살표
 	Legal style numbering	법률 형식 번호 매기기
 	Legend	범례
+	Less than	보다 작음
+	Less than or equal	작거나 같음
+	Letra	Letra
+	Letra is now the default app for Word documents.	이제 Letra가 Word 문서의 기본 앱입니다.
 	Letter headings	문자별 제목
 	Letter template	편지 서식 파일
 	Letter-Like Symbols	문자형 기호
@@ -1139,6 +1245,8 @@
 	Level 9	수준 9
 	Level {n}	수준 {n}
 	Levels:	수준:
+	Licences	라이선스
+	Liechtenstein	리히텐슈타인
 	Light Variations	밝은 그라데이션
 	Light with Outline	윤곽선 있는 밝은색
 	Limit	극한
@@ -1177,6 +1285,7 @@
 	Link entries to their headings	항목을 제목에 연결
 	Link level to style:	수준을 스타일에 연결:
 	Link to Previous	이전 머리글/바닥글과 연결
+	Link to:	연결 대상:
 	Linked style (paragraph and character)	연결된 스타일 (단락 및 문자)
 	Links and References	링크 및 참조
 	Link…	링크…
@@ -1189,6 +1298,7 @@
 	List Table 3 – Purple	목록 표 3 – 보라
 	Lit from Bottom	아래에서 조명
 	Lit from Top	위에서 조명
+	Lithuanian	리투아니아어
 	Load System Installed Fonts…	시스템에 설치된 글꼴 불러오기…
 	Loaded {count} system fonts.	시스템 글꼴 {count}개를 불러왔습니다.
 	Local font access is not supported by your browser.	이 브라우저는 로컬 글꼴 액세스를 지원하지 않습니다.
@@ -1204,13 +1314,19 @@
 	Logical OR with Limits	논리합 (한계 포함)
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: 진짜 글은 아직 카페에서 쉬는 중이라서요.
 	Lum:	명도:
+	Luxembourg	룩셈부르크
+	Macao SAR	마카오 특별행정구
+	Macedonian	마케도니아어
 	Macros	매크로
 	Made from the author and year when empty	비어 있으면 저자와 연도로 생성
 	Magazine or newspaper article	잡지 또는 신문 기사
 	Mail Merge	메일 병합
 	Mailings	편지
 	Main entry:	주 항목:
+	Main menu	주 메뉴
 	Make Letra the default for Word documents…	Word 문서의 기본 앱으로 Letra 설정…
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	도구 줄, 메뉴, 대화 상자를 더 크게 또는 작게 합니다. 자동은 시스템의 화면 배율을 따르며, 100% 는 1포인트에 화면 한 픽셀입니다. 문서 확대/축소는 따로 정합니다.
+	Malaysia	말레이시아
 	Manage Sources	출처 관리
 	Manage Styles	스타일 관리
 	Manage Styles…	스타일 관리…
@@ -1248,12 +1364,15 @@
 	Merge Formatting	서식 병합
 	Merge Record #	병합 레코드 번호
 	Mesosphere	중간권
+	Mexico	멕시코
 	Midline Dots	가운데 점
 	Minimum	최솟값
 	Minus Equal	빼기 등호
 	Mirror indents	좌우 대칭 들여쓰기
+	Mirror margins	좌우 대칭 여백
 	Mirrored	좌우 대칭
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. 다른 작성자의 오픈 소스 작업이 포함되어 있습니다. NOTICE를 참조하세요.
 	mm	mm
 	Moderate	보통
 	Modify Style	스타일 수정
@@ -1261,16 +1380,20 @@
 	Modify Table Style…	표 스타일 수정…
 	Modify…	수정…
 	Mon	월
+	Monaco	모나코
+	Montenegro	몬테네그로
 	Month	월
 	More >>	더 보기 >>
 	More Colors…	색 더 보기…
 	More Columns…	열 더 보기…
 	More Commands…	명령 더 보기…
 	More Gradients…	기타 그라데이션…
+	More Paper Sizes…	다른 용지 크기…
 	More Symbols…	기호 더 보기…
 	More tabs	탭 더 보기
 	More templates →	템플릿 더 보기 →
 	More Underlines…	밑줄 더 보기…
+	Morocco	모로코
 	Move in Equation	수식 내에서 이동
 	Move or Resize	이동 또는 크기 조정
 	Move Paragraph Down	단락 아래로 이동
@@ -1281,8 +1404,10 @@
 	Move Table by Dragging	드래그하여 표 이동
 	Move with Text	텍스트와 함께 이동
 	Moved from	이동한 위치(시작)
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	옮기는 개체가 쪽의 가장자리와 가운데, 여백, 다른 개체에 맞춰 붙습니다. 자유롭게 옮기려면 Alt 를 누르고 있으세요.
 	Moved to	이동한 위치(끝)
 	Moves	이동
+	Mozambique	모잠비크
 	Multilevel List	다단계 목록
 	Multilevel List Library	다단계 목록 라이브러리
 	Multiple Pages	여러 페이지
@@ -1295,16 +1420,18 @@
 	Nature	자연
 	Navigation Pane	탐색 창
 	Negated Relations	부정 관계
+	Netherlands	네덜란드
+	New blank documents are written in this language	새 빈 문서는 이 언어로 작성됩니다
 	New Comment	새 댓글
 	New comments and tracked changes are recorded under this name and these initials.	새 댓글과 변경 내용 추적은 이 이름과 이니셜로 기록됩니다.
 	New Documents Based on This Template	이 서식 파일을 기반으로 하는 새 문서
 	New documents based on this template	이 서식 파일을 기반으로 하는 새 문서
+	New documents will use Letra's built-in formatting.	새 문서에 Letra의 기본 제공 서식이 사용됩니다.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	새 문서에는 Letra의 기본 제공 서식이 사용됩니다. 저장한 기본값은 복구할 수 없습니다. 재설정하시겠습니까?
 	New documents will use this font.	새 문서에 이 글꼴이 사용됩니다.
 	New documents will use this page setup.	새 문서에 이 페이지 설정이 사용됩니다.
 	New documents will use this paragraph formatting.	새 문서에 이 단락 서식이 사용됩니다.
 	New documents will use this style.	새 문서에 이 스타일이 사용됩니다.
-	New documents will use Letra's built-in formatting.	새 문서에 Letra의 기본 제공 서식이 사용됩니다.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	새 문서에는 Letra의 기본 제공 서식이 사용됩니다. 저장한 기본값은 복구할 수 없습니다. 재설정하시겠습니까?
 	New Drawing Canvas	새 그리기 캔버스
 	New Entry	새 항목
 	New Label	새 레이블
@@ -1315,6 +1442,7 @@
 	New Table Style	새 표 스타일
 	New Table Style…	새 표 스타일…
 	New word	새 단어
+	New Zealand	뉴질랜드
 	New\nComment	새\n댓글
 	New\nWindow	새\n창
 	Next Comment	다음 댓글
@@ -1326,11 +1454,13 @@
 	Next sentence	다음 문장
 	Nib floats over the window with tips and the occasional remark.	Nib은 팁과 가끔 한마디를 건네며 창 위에 떠 있습니다.
 	Nib, your assistant. Drag to move; right-click for options.	도우미 Nib입니다. 끌어서 옮기고, 마우스 오른쪽 단추로 옵션을 엽니다.
+	Nicaragua	니카라과
 	No accessibility issues found.	접근성 문제가 없습니다.
 	No Border	테두리 없음
 	No changes (read only)	변경 내용 없음(읽기 전용)
 	No Color	색 없음
 	No contributor data was built into this copy.	이 빌드에는 기여자 정보가 포함되지 않았습니다.
+	No document is open. Create a document or open one first.	열려 있는 문서가 없습니다. 문서를 만들거나 먼저 여세요.
 	no equation at the caret	커서 위치에 수식이 없습니다
 	No errors found: every merge field is in the recipient list.	오류가 없습니다. 모든 병합 필드가 받는 사람 목록에 있습니다.
 	No Fill	채우기 없음
@@ -1340,8 +1470,11 @@
 	No grid	눈금 없음
 	No header row	머리글 행 없음
 	No icons match your search.	검색 조건에 맞는 아이콘이 없습니다.
+	No language matches your search.	검색과 일치하는 언어가 없습니다.
+	No languages to show yet.	아직 표시할 언어가 없습니다.
 	No Markup	변경 내용 표시 안 함
 	No model credits were built into this copy.	이 빌드에는 모델 크레딧이 포함되지 않았습니다.
+	No other Letra windows are open.	열려 있는 다른 Letra 창이 없습니다.
 	No Outline	윤곽선 없음
 	No Paragraph Space	단락 간격 없음
 	No printers found. Configure a system printer or export a PDF.	프린터를 찾을 수 없습니다. 시스템 프린터를 설정하거나 PDF로 내보내세요.
@@ -1350,8 +1483,10 @@
 	No Soft Edges	부드러운 가장자리 없음
 	No sources yet.	아직 원본이 없습니다.
 	No Spacing	간격 없음
+	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} 맞춤법 사전이 설치되어 있지 않아 검사하지 않습니다. Letra 는 Hunspell 사전 {name} 을 WORDCRAFT_DICTIONARIES 폴더와 시스템의 보통 위치에서 찾습니다.
 	No templates match your search.	검색과 일치하는 템플릿이 없습니다.
 	No Transform	변형 없음
+	No watermark	워터마크 없음
 	No words yet. Add to Dictionary on a misspelled word puts it here.	아직 단어가 없습니다. 맞춤법이 틀린 단어에서 사전에 추가를 선택하면 여기에 표시됩니다.
 	No-Width Non Break	폭 없는 줄 바꿈 방지 문자
 	No-Width Optional Break	폭 없는 선택적 줄 바꿈 문자
@@ -1368,14 +1503,18 @@
 	Normal Word Document	일반 Word 문서
 	North	북쪽
 	Norwegian (Bokmål)	노르웨이어(보크몰)
+	Norwegian (Nynorsk)	노르웨이어(뉘노르스크)
 	Not	아님
 	Not available right now	현재 사용할 수 없음
+	Not available yet	아직 사용할 수 없음
 	not editing an equation	수식을 편집하고 있지 않습니다
+	Not equal to	같지 않음
 	Not linked: click a text box	연결되지 않음: 텍스트 상자를 클릭하세요
 	Not now	나중에
 	Not saved	저장되지 않음
 	Not saved yet	아직 저장되지 않음
 	Not set	설정 안 됨
+	Not set: the system's usual places	정하지 않음: 시스템의 보통 위치
 	Not used by any command	어떤 명령에서도 사용되지 않음
 	Not {name}	{name} 아님
 	Nothing	없음
@@ -1391,6 +1530,7 @@
 	Number of rows:	행 수:
 	Number of the page the field sits on	필드가 있는 페이지 번호
 	Number of the section the field sits in	필드가 있는 구역 번호
+	Number only, without the label's words	이름표 글 없이 번호만
 	Number style for this level:	이 수준의 번호 스타일:
 	Number the equation; the number sits at the right margin (or type # then the number)	수식에 번호를 매깁니다. 번호는 오른쪽 여백에 놓입니다 (또는 #를 입력한 다음 번호를 입력하세요)
 	Numbering	번호 매기기
@@ -1416,8 +1556,8 @@
 	Offset: Top Left	오프셋: 왼쪽 위
 	Offset: Top Right	오프셋: 오른쪽 위
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	이전 메뉴 키: Alt, {keys}. 계속 입력하거나 Esc 키를 눌러 취소하세요.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	사용: 입력하거나 방향키를 누르면 커서가 새 위치로 부드럽게 이동하고 깜박임이 서서히 사라집니다. 사용 안 함: 커서가 바로 이동하고 깜박임이 켜졌다 꺼집니다.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	켜기: Letra를 실행하면 파일 › 홈에 빈 문서, 서식 파일 및 최근 문서가 표시됩니다. 끄기: 빈 문서가 열립니다.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	사용: 입력하거나 방향키를 누르면 커서가 새 위치로 부드럽게 이동하고 깜박임이 서서히 사라집니다. 사용 안 함: 커서가 바로 이동하고 깜박임이 켜졌다 꺼집니다.
 	One	하나
 	One half	2분의 1
 	One label per recipient	받는 사람마다 레이블 하나
@@ -1426,6 +1566,7 @@
 	One-sided	단면 인쇄
 	Only allow this kind of editing:	다음 유형의 편집만 허용:
 	Only comments can be added, except in regions marked editable.	편집 가능으로 표시된 영역을 제외하고 주석만 추가할 수 있습니다.
+	Only for the selected text	고른 글에만
 	Only form fields can be filled in.	양식 필드만 채울 수 있습니다.
 	only in Outline view	개요 보기에서만 사용할 수 있습니다
 	Only in this document	이 문서에서만
@@ -1441,6 +1582,7 @@
 	Operator Structures	연산자 구조
 	Operators	연산자
 	Optional Hyphen	임의 하이픈
+	Or	또는
 	Or save a copy in another format:	또는 다른 형식으로 사본 저장:
 	Ordinals (1st) as superscript	서수(1st)를 위 첨자로 바꾸기
 	Organizer	구성 도우미
@@ -1498,6 +1640,8 @@
 	Page\nNumber	페이지\n번호
 	Pages like 1-3, 5	페이지 범위(예: 1-3, 5)
 	Pages of bookmark:	책갈피 페이지:
+	Panama	파나마
+	Paper size:	용지 크기:
 	Paragraph Character	단락 문자
 	Paragraph Details	단락 세부 정보
 	Paragraph Down	단락 아래로
@@ -1509,8 +1653,10 @@
 	Paragraph Up	단락 위로
 	Paragraphs	단락
 	Paragraph…	단락…
+	Paraguay	파라과이
 	Parentheses	소괄호
 	Parentheses with Separator	구분 기호 있는 소괄호
+	Part of Nodalia	Nodalia의 일부
 	Partial Differential	편미분
 	Password:	암호:
 	Paste (⌘V)	붙여넣기(⌘V)
@@ -1529,9 +1675,12 @@
 	Pens	펜
 	People	사람
 	Periodical	정기간행물
+	Persian	페르시아어
 	Personal	개인
 	Personal Templates	개인 서식 파일
 	Personalize	개인 설정
+	Peru	페루
+	Philippines	필리핀
 	Phonetic Guide	윗주
 	pi	pi
 	Pi Over 2	2분의 파이
@@ -1542,8 +1691,10 @@
 	Picture Content Control	그림 콘텐츠 컨트롤
 	Picture Format	그림 서식
 	Picture Styles	그림 스타일
+	Picture watermark	그림 워터마크
 	Pictures	그림
 	Pie	원형
+	Place in This Document	이 문서 안의 위치
 	Placeholder text	미리 입력된 텍스트
 	Plain Table 1	일반 표 1
 	Plain text (*.txt)	일반 텍스트 (*.txt)
@@ -1552,6 +1703,7 @@
 	Plus Equal	더하기 등호
 	Points and above	pt 이상
 	Polish	폴란드어
+	Portugal	포르투갈
 	Portuguese (Brazil)	포르투갈어(브라질)
 	Portuguese (Portugal)	포르투갈어(포르투갈)
 	Possible spelling mistake	맞춤법 오류 가능성
@@ -1579,11 +1731,13 @@
 	Print job submitted: {receipt}	인쇄 작업을 전송했습니다: {receipt}
 	Print Layout	인쇄 레이아웃
 	Print Markup	변경 내용 표시 인쇄
+	Print settings	인쇄 설정
 	Print the page color	페이지 배경색 인쇄
 	Print to PDF	PDF로 인쇄
 	Print\nLayout	인쇄\n레이아웃
 	Printer default	프린터 기본값
 	Printer discovery failed.	프린터 검색에 실패했습니다.
+	Privacy for this document	이 문서의 개인 정보
 	Privacy Options	개인 정보 옵션
 	Privacy Settings	개인 정보 설정
 	Process	프로세스
@@ -1602,12 +1756,15 @@
 	Protect Document	문서 보호
 	pt	pt
 	Publisher	출판사
+	Puerto Rico	푸에르토리코
 	Put the caret in a content control first.	먼저 콘텐츠 컨트롤 안에 커서를 놓으세요.
 	Put the default commands back on the Quick Access Toolbar?	빠른 실행 도구 모음에 기본 명령을 복원하시겠습니까?
+	Qatar	카타르
 	Quadratic Root	이차 근호
 	Quick Access Toolbar	빠른 실행 도구 모음
 	Quick Parts	빠른 문서 요소
 	Quick Tables	빠른 표
+	Quit	끝내기
 	Quote	인용
 	Radical	근호
 	Radical with Degree	차수가 있는 근호
@@ -1622,6 +1779,7 @@
 	Reading Column Width	읽기 열 너비
 	Reading Highlight	읽기 강조 표시
 	Reading Line Spacing	읽기 줄 간격
+	Reading Mode	읽기 모드
 	Reading Speed	읽기 속도
 	Reading Text Size	읽기 텍스트 크기
 	Reads the clipboard's rich text and keeps its formatting.	클립보드의 서식 있는 텍스트를 읽어 서식을 유지합니다.
@@ -1653,6 +1811,7 @@
 	Relative to original picture size	원래 그림 크기 기준
 	Relaxed	여유 있게
 	Remove Added Font	추가된 글꼴 제거
+	Remove condition	조건 지우기
 	Remove Content Control	콘텐츠 컨트롤 제거
 	Remove every custom shortcut and restore the built-in keys?	모든 사용자 지정 바로 가기 키를 제거하고 기본 키로 복원하시겠습니까?
 	Remove every custom tab and group and show all tabs again?	모든 사용자 지정 탭과 그룹을 제거하고 모든 탭을 다시 표시하시겠습니까?
@@ -1662,6 +1821,7 @@
 	Remove gradient stop	그라데이션 중지점 제거
 	Remove Header	머리글 제거
 	Remove Hyperlink	하이퍼링크 제거
+	Remove my name from comments, changes and file properties when saving	저장할 때 메모, 고침, 파일 속성에서 내 이름 지우기
 	Remove Password	암호 제거
 	Remove Pen	펜 제거
 	Remove recipient	받는 사람 제거
@@ -1672,14 +1832,6 @@
 	Remove the control once edited	편집 후 컨트롤 제거
 	Remove the space before the punctuation	문장 부호 앞의 공백을 제거하세요
 	Remove Watermark	워터마크 제거
-	No watermark	워터마크 없음
-	Picture watermark	그림 워터마크
-	Text watermark	텍스트 워터마크
-	Select Picture…	그림 선택…
-	Washout	흐리게
-	Semitransparent	반투명
-	Transparency:	투명도:
-	Select a picture first.	먼저 그림을 선택하세요.
 	Rename Document	문서 이름 바꾸기
 	Reopen	다시 열기
 	Repeat as header row on each page	각 페이지에서 머리글 행으로 반복
@@ -1691,8 +1843,10 @@
 	Replace text as you type	입력할 때 텍스트 바꾸기
 	Replace with:	바꿀 내용:
 	Replay	다시 재생
+	Report a problem	문제 보고
 	Research	리서치
 	Researcher	리서치 도구
+	Researcher needs an online service; Letra keeps your documents offline.	조사 도우미는 온라인 서비스가 필요합니다. Letra 는 문서를 오프라인으로 보관합니다.
 	Reset All…	모두 초기화…
 	Reset Character Formatting	문자 서식 초기화
 	Reset Crop	자르기 재설정
@@ -1757,6 +1911,7 @@
 	Ruby text:	윗주 텍스트:
 	Rules	규칙
 	Run-in	한 줄 내 배치
+	Russia	러시아
 	Résumé	이력서
 	SAMPLE	견본
 	Sat:	채도:
@@ -1768,11 +1923,13 @@
 	Save these pages as PDF…	이 페이지를 PDF로 저장…
 	Saved. Saved again. Still saved. It's very saved.	저장했어요. 또 저장했어요. 여전히 저장됨. 아주 확실히 저장됐어요.
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	.dotx 서식 파일을 서식 파일 폴더에 저장합니다. 파일 › 새로 만들기의 개인 아래에 표시됩니다.
+	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} 저장을 취소해서 문서는 그대로 열려 있고 잃은 것은 없습니다.
 	Sayings	한마디
 	Sayings:	한마디:
 	Scale	배율
 	Scale Drawing	그리기 크기 조정
 	Scatter	분산형
+	Screen paper color:	화면 용지 색:
 	Script	스크립트
 	Scripts	첨자
 	Scroll ribbon left	리본을 왼쪽으로 스크롤
@@ -1783,6 +1940,7 @@
 	Search for templates	템플릿 검색
 	Search icons	아이콘 검색
 	Search Options	검색 옵션
+	Search:	검색:
 	Secant Function	시컨트 함수
 	Section 1.01	제 1.01 절
 	Section Break	구역 나누기
@@ -1795,14 +1953,17 @@
 	See	참조
 	select a chart first	먼저 차트를 선택하세요
 	select a connector first	먼저 연결선을 선택하세요
+	select a diagram first	먼저 다이어그램을 선택하세요
 	select a drawing canvas first	먼저 그리기 캔버스를 선택하세요
 	select a floating picture or shape first	먼저 떠 있는 그림이나 도형을 선택하세요
 	select a group first	먼저 그룹을 선택하세요
 	select a picture first	먼저 그림을 선택하세요
+	Select a picture first.	먼저 그림을 선택하세요.
 	select a picture or shape first	먼저 그림이나 도형을 선택하세요
 	Select a picture, shape, chart or table to describe it.	설명할 그림, 도형, 차트 또는 표를 선택하세요.
 	Select a printer	프린터 선택
 	select a shape first	먼저 도형을 선택하세요
+	select a shape or decorative text first	먼저 도형이나 장식 텍스트를 선택하세요
 	Select a shape, text box or drawing canvas to format its fill.	채우기 서식을 지정할 도형, 텍스트 상자 또는 그리기 캔버스를 선택하세요.
 	select a SmartArt graphic first	먼저 SmartArt 그래픽을 선택하세요
 	select a text box first	먼저 텍스트 상자를 선택하세요
@@ -1812,6 +1973,7 @@
 	Select Heading and Content	제목 및 내용 선택
 	Select Line	줄 선택
 	Select Paragraph	단락 선택
+	Select Picture…	그림 선택…
 	Select Range	범위 선택
 	Select Recipients	받는 사람 선택
 	select recipients first	먼저 받는 사람을 선택하세요
@@ -1824,12 +1986,14 @@
 	Select Text	텍스트 선택
 	Select Text with Similar Formatting	서식이 비슷한 텍스트 선택
 	Select text, then tick who can still edit it.	텍스트를 선택한 다음 계속 편집할 사용자를 선택하세요.
+	select two or more cells to merge	합칠 칸을 둘 이상 고르세요
 	select two or more pictures or shapes first (Shift+click)	먼저 그림이나 도형을 두 개 이상 선택하세요 (Shift+클릭)
 	Select Word	단어 선택
 	Select\nRecipients	받는 사람\n선택
 	Selected Fields	선택한 필드
 	Selected text	선택한 텍스트
 	Selection Pane	선택 창
+	Semitransparent	반투명
 	Send the document straight to the system print dialog, or save a copy in another format below.	문서를 시스템 인쇄 대화 상자로 바로 보내거나, 아래에서 다른 형식으로 사본을 저장하세요.
 	Sentence	문장
 	Sentence case.	문장식 대소문자.
@@ -1841,15 +2005,18 @@
 	Series name	계열 이름
 	Series {n}	계열 {n}
 	Set As Default	기본값으로 설정
+	Set as default	기본값으로 설정
 	Set As Default (Font)	기본값으로 설정 (글꼴)
 	Set As Default (Page Setup)	기본값으로 설정 (페이지 설정)
 	Set As Default (Paragraph)	기본값으로 설정 (단락)
+	Set as Default Language	기본 언어로 설정
 	Set Caret	커서 설정
 	Set Character Formatting	문자 서식 설정
 	Set Date	날짜 설정
 	Set Equation	수식 설정
 	Set Numbering Value	번호 값 설정
 	Set Paragraph Formatting	단락 서식 설정
+	Set Proofing Language…	맞춤법 언어 정하기…
 	Setting:	설정:
 	Shading	음영
 	Shadow, glow and soft edges	그림자, 광채 및 부드러운 가장자리
@@ -1859,10 +2026,10 @@
 	Shape Outline	도형 윤곽선
 	Shape Styles	도형 스타일
 	Shapes	도형
-	{key} starts a new line without starting a new paragraph.	{key} 키를 누르면 새 단락 없이 줄만 바꿉니다.
 	Shift+Tab	Shift+Tab
 	Shipping labels	배송 레이블
 	Shortcut key:	바로 가기 키:
+	Show alignment guides when moving pictures and shapes	그림과 도형을 옮길 때 맞춤 안내선 보이기
 	Show all formatting marks	모든 서식 기호 표시
 	Show All Levels	모든 수준 표시
 	Show all revisions inline	모든 수정 내용을 본문에 표시
@@ -1873,6 +2040,9 @@
 	Show every bibliography field	모든 참고 문헌 필드 표시
 	Show First Line Only	첫 줄만 표시
 	Show in the Styles gallery	스타일 갤러리에 표시
+	Show its list number	목록 번호 보이기
+	Show its number relative to this field	이 필드 기준의 상대 번호 보이기
+	Show its number with all higher levels	모든 상위 단계를 붙인 번호 보이기
 	Show KeyTips (Alt or F10)	KeyTips 표시(Alt 또는 F10)
 	Show Level	수준 표시
 	Show Level 1	수준 1 표시
@@ -1921,6 +2091,7 @@
 	Sine and cosine series of f(x)	f(x)의 사인·코사인 급수
 	Sine Function	사인 함수
 	Sine theta	사인 세타
+	Singapore	싱가포르
 	Single	한 줄
 	Single Brackets	단일 괄호
 	Single Closing Quote	닫는 작은따옴표
@@ -1946,6 +2117,8 @@
 	Skip Record If…	조건에 따라 레코드 건너뛰기…
 	Slant Down	아래쪽 기울임
 	Slant Up	위쪽 기울임
+	Slovak	슬로바키아어
+	Slovenian	슬로베니아어
 	Small caps	작은 대문자
 	Small change	작은 변화량
 	Smart quotes instead of straight quotes	곧은 따옴표 대신 스마트 따옴표 사용
@@ -1955,16 +2128,22 @@
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	부드럽게 스크롤하고 확대/축소하며 메뉴와 단추가 서서히 나타납니다. 끄면 모든 변경 사항이 즉시 표시됩니다.
 	Soft Edges	부드러운 가장자리
 	Soft Glow	부드러운 광채
+	Soft gray	부드러운 회색
+	Soft green	부드러운 녹색
 	Solid Accent	강조 단색
 	Solid fill	단색 채우기
 	Sometimes	가끔
+	Sort by	정렬 기준
+	Sort by:	정렬 기준:
 	Sort order:	정렬 순서:
 	Sort Recipients	받는 사람 정렬
+	Source code	소스 코드
 	Source code: github.com/storytold/wordcraft	소스 코드: github.com/storytold/wordcraft
 	Source Manager	원본 관리자
 	Source type:	원본 유형:
 	Sources in this document:	이 문서의 원본:
 	South	남쪽
+	South Africa	남아프리카 공화국
 	Space	공백
 	Space after	단락 뒤 간격
 	Space after: {pt} pt	단락 뒤 간격: {pt} pt
@@ -1972,6 +2151,7 @@
 	Space before/after:	앞/뒤 간격:
 	Space before: {pt} pt	단락 앞 간격: {pt} pt
 	Spacing (pt):	간격 (pt):
+	Spain	스페인
 	Spanish (Mexico)	스페인어(멕시코)
 	Spanish (Spain)	스페인어(스페인)
 	Sparse Matrices	희소 행렬
@@ -2002,6 +2182,7 @@
 	Start Mail\nMerge	편지 병합\n시작
 	Start-up	시작 화면
 	State	주/도
+	Status bar count:	상태 표시줄 개수:
 	Still there? I can hear you thinking.	아직 계세요? 생각하는 소리가 들려요.
 	Stop Protection	보호 중지
 	Stop Reading	읽기 중지
@@ -2017,17 +2198,20 @@
 	Studio handbook (sample)	스튜디오 핸드북 (샘플)
 	Style based on:	기준 스타일:
 	Style Inspector	스타일 검사기
+	Style name:	스타일 이름:
 	Style Set	스타일 모음
 	Style: {style}	스타일: {style}
 	Styles Pane	스타일 창
 	Styles:	스타일:
 	Subentry:	하위 항목:
+	Submit print job	인쇄 작업 보내기
 	Submitting print job…	인쇄 작업 전송 중…
 	Subscript-Superscript	아래·위 첨자
 	Subscripts and Superscripts	아래·위 첨자
 	Subset:	하위 집합:
 	Subtle Emphasis	은은한 강조
 	Subtle Reference	은은한 참조
+	Suggested	추천
 	Sum	합계
 	Sum of cosines	코사인의 합
 	Sum or difference of sines	사인의 합 또는 차
@@ -2043,12 +2227,19 @@
 	Surface Integral	면적분
 	Surface Integral with Limits	면적분 (한계 포함)
 	Surface Integral with Stacked Limits	면적분 (위아래 한계 포함)
+	Swahili	스와힐리어
 	Swap footnotes and endnotes	각주와 미주 바꾸기
 	Swedish	스웨덴어
 	Switch Modes	모드 전환
+	Switch Windows	창 전환
 	Switch\nModes	모드\n전환
+	Switch\nWindows	창\n전환
+	Switzerland	스위스
 	Symbols	기호
+	Synchronous Scrolling	동기 스크롤
 	Synonyms	유의어
+	Syria	시리아
+	System dictionary	시스템 사전
 	Tab Character	탭 문자
 	Tab character	탭 문자
 	Tab characters	탭 문자
@@ -2075,7 +2266,10 @@
 	Tabs…	탭…
 	Tabular List	표 형식 목록
 	Tag	태그
+	Taiwan	대만
+	Take the last match on the page	쪽에서 마지막으로 찾은 것 쓰기
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	천천히 하세요. 페이지는 어디 안 가요. 저도요. 영원히.
+	Tamil	타밀어
 	Tangent formula	탄젠트 공식
 	Tangent Function	탄젠트 함수
 	TC entry fields	TC 항목 필드
@@ -2093,15 +2287,19 @@
 	Text from File	파일에서 텍스트 가져오기
 	Text Highlight Color	텍스트 강조 색
 	Text indent at:	텍스트 들여쓰기 위치:
+	Text of the nearest paragraph with a given style (running headers)	정한 스타일을 쓴 가장 가까운 문단의 글 (쪽 머리글용)
 	Text Outline	텍스트 윤곽선
 	Text over Colon Equal	콜론 등호 위 텍스트
 	Text over Equal	등호 위 텍스트
 	Text Pane	텍스트 창
+	Text size	글자 크기
 	Text snaps to characters	텍스트를 문자에 맞춤
 	Text to display:	표시할 텍스트:
+	Text watermark	텍스트 워터마크
 	Text Wrapping	텍스트 배치
 	Text\nBox	텍스트\n상자
 	Text\nDirection	텍스트\n방향
+	Thai	태국어
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	이 형식은 모든 내용을 보존하지 못하므로 문서는 계속 열려 있습니다. 계속하려면 Word 문서 (.docx)로 저장하세요.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	암호가 올바르지 않습니다. 암호는 대/소문자를 구분하므로 확인한 후 다시 시도하세요.
 	The clipboard is empty.	클립보드가 비어 있습니다.
@@ -2112,6 +2310,8 @@
 	the document is protected	문서가 보호되어 있습니다
 	The document is read only, except for regions marked editable.	문서는 읽기 전용이며 편집 가능으로 표시된 영역만 편집할 수 있습니다.
 	The document will be saved with a password. Save it to protect it.	문서는 암호를 설정하여 저장됩니다. 문서를 보호하려면 저장하세요.
+	The document you are editing keeps the names and dates; only the saved file leaves them out.	고치고 있는 문서에는 이름과 날짜가 그대로 남고, 저장한 파일에서만 빠집니다.
+	The margins don't fit on a page this size; make the margins smaller first.	이 크기의 쪽에는 여백이 맞지 않습니다. 먼저 여백을 줄이세요.
 	The measurement must be between {min} and {max}.	측정값은 {min}에서 {max} 사이여야 합니다.
 	The new style takes the formatting of the current paragraph.	새 스타일은 현재 단락의 서식을 사용합니다.
 	The Normal template couldn't be read, so this document uses Letra's built-in formatting.	기본 서식 파일을 읽을 수 없어 이 문서는 Letra의 기본 제공 서식을 사용합니다.
@@ -2131,18 +2331,25 @@
 	Theme Fonts	테마 글꼴
 	Theme List	테마 목록
 	Themes	테마
+	Then by	다음 기준
 	Then insert:	다음 삽입:
+	there is no ink to replay	다시 재생할 잉크가 없습니다
 	there is nothing to undo	실행 취소할 작업이 없습니다
+	there's no citation after the caret	커서 뒤에 인용이 없습니다
 	Thesaurus	유의어 사전
 	These marks show even when Show/Hide ¶ is off.	이 기호는 표시/숨기기 ¶가 꺼져 있어도 표시됩니다.
 	These merge fields aren't in the recipient list:	다음 병합 필드는 받는 사람 목록에 없습니다:
+	These settings will be used for new documents.	이 설정은 새 문서에 쓰입니다.
 	Thick	굵게
 	this chart was made in another program: Letra shows it but can't edit it	이 차트는 다른 프로그램에서 만들어졌습니다: Letra에서 표시할 수는 있지만 편집할 수는 없습니다
+	this diagram can't be edited	이 다이어그램은 편집할 수 없습니다
+	this diagram was made in another program: Letra shows it but can't edit it	이 다이어그램은 다른 프로그램에서 만들어졌습니다. Letra에서 표시할 수 있지만 편집할 수는 없습니다
 	This document	이 문서
 	This document only?	이 문서만?
 	This field has no options.	이 필드에는 옵션이 없습니다.
 	This folder can't be read: {error}	이 폴더를 읽을 수 없습니다: {error}
 	This font has no characters to show.	이 글꼴에는 표시할 문자가 없습니다.
+	this item is already at the top level	이 항목은 이미 가장 위 단계입니다
 	This page	이 페이지
 	This password type isn't supported.	이 암호 유형은 지원되지 않습니다.
 	This point forward	현재 위치부터
@@ -2188,6 +2395,7 @@ preview	Title	제목
 	Tracking	추적
 	Trademark	상표
 	Trademark Sign	상표 기호
+	Transparency:	투명도:
 	Transport	교통
 	Triangle Down	아래쪽 삼각형
 	Triangle Up	위쪽 삼각형
@@ -2197,12 +2405,14 @@ preview	Title	제목
 	Triple Integral	삼중 적분
 	Triple Integral with Limits	삼중 적분 (한계 포함)
 	Triple Integral with Stacked Limits	삼중 적분 (위아래 한계 포함)
+	Trust Center	보안 센터
 	Tue	화
 	Turkish	터키어
 	Two	2단
 	Two-sided printing	양면 인쇄
 	Two-sided: long edge	양면 인쇄(긴 쪽 넘김)
 	Two-sided: short edge	양면 인쇄(짧은 쪽 넘김)
+	Type +2 or -1 to move from the page you are on.	지금 있는 쪽에서 움직일 만큼 +2 또는 -1 을 입력하세요.
 	Type a command, e.g. "insert table"	명령 입력 (예: "insert table")
 	Type a New List…	새 목록 입력…
 	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	5 cm 또는 300 px처럼 원하는 단위로 크기를 입력하세요. 다른 쪽도 함께 바뀌어 그림의 비율이 유지됩니다.
@@ -2219,6 +2429,8 @@ preview	Title	제목
 	Type the recipients, or load them from a file.	받는 사람을 입력하거나 파일에서 불러오세요.
 	Typing	입력
 	Typing replaces selected text	입력한 텍스트로 선택한 텍스트 바꾸기
+	U.A.E.	아랍에미리트
+	Ukraine	우크라이나
 	Ukrainian	우크라이나어
 	Unchecked symbol	선택되지 않은 기호
 	Underbar	밑줄
@@ -2238,6 +2450,9 @@ preview	Title	제목
 	Union with Plus	플러스 합집합
 	Union with Subscript-Superscript Limits	합집합 (아래·위 첨자 한계 포함)
 	Unions and Intersections	합집합과 교집합
+	United Kingdom	영국
+	United States	미국
+@msg	unknown decorative text style `{id}`	알 수 없는 장식 텍스트 스타일 `{id}`
 	Unlink Fields	필드 연결 해제
 	Unlink\nCitations	인용\n연결 해제
 	Unlock Fields	필드 잠금 해제
@@ -2254,6 +2469,7 @@ preview	Title	제목
 	Update to Match Selection	선택 영역에 맞게 업데이트
 	URGENT	긴급
 	URL	URL
+	Uruguay	우루과이
 	Use "a" before a consonant sound	자음 소리 앞에는 "a"를 사용하세요
 	Use "an" before a vowel sound	모음 소리 앞에는 "an"을 사용하세요
 	Use an Existing List…	기존 목록 사용…
@@ -2268,14 +2484,17 @@ preview	Title	제목
 	User templates:	사용자 서식 파일:
 	Vector A	벡터 A
 	Vector AB	벡터 AB
+	Venezuela	베네수엘라
 	Version History	버전 기록
 	Version {version} ({build})	버전 {version} ({build})
 	Vertical Alignment	세로 맞춤
 	Vertical alignment:	세로 맞춤:
 	Vertical Bars	세로선
 	Vertical Dots	세로 점
+	Vietnamese	베트남어
 	View Alt Text…	대체 텍스트 보기…
 	View Gridlines	눈금선 표시
+	View Side by Side	나란히 보기
 	View State	보기 상태
 	View › Focus hides everything but your words. I'll wait outside.	보기 › 집중을 사용하면 글자 외에는 모두 숨겨집니다. 저는 밖에서 기다릴게요.
 	Views	보기
@@ -2285,9 +2504,12 @@ preview	Title	제목
 	Volume Integral with Limits	체적분 (한계 포함)
 	Volume Integral with Stacked Limits	체적분 (위아래 한계 포함)
 	W:	너비:
+	Waiting for the save to finish…	저장이 끝나기를 기다리는 중…
 	Waiting for Zotero…	Zotero 응답 대기 중…
+	Warm cream	따뜻한 크림색
 	Warm Gradient with Outline	윤곽선 있는 따뜻한 그라데이션
 	Warnings ({n})	경고({n})
+	Washout	흐리게
 	Wave	물결
 	Weather	날씨
 	Web Layout	웹 레이아웃
@@ -2295,6 +2517,7 @@ preview	Title	제목
 	Web\nLayout	웹\n레이아웃
 	Wed	수
 	Weight	굵기
+	Welsh	웨일스어
 	West	서쪽
 	When this document was first created	이 문서를 처음 만든 날짜
 	When this document was most recently printed	이 문서를 가장 최근에 인쇄한 날짜
@@ -2311,7 +2534,9 @@ preview	Title	제목
 	Widow/Orphan control	고아 줄 및 과부 줄 제어
 	Width and spacing	너비 및 간격
 	Wildcards (regex)	와일드카드 (정규식)
+	Window controls:	창 제어 버튼:
 	With:	다음으로:
+	Word 2003 XML Document (*.xml)	Word 2003 XML 문서 (*.xml)
 	Word Count	단어 수
 	Word document	Word 문서
 	Word document (*.docx)	Word 문서 (*.docx)
@@ -2321,8 +2546,6 @@ preview	Title	제목
 	Word XML Document (*.xml)	Word XML 문서 (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt 스타일
-	Letra	Letra
-	Letra is now the default app for Word documents.	이제 Letra가 Word 문서의 기본 앱입니다.
 	Words only	단어만
 	Wrap Text	텍스트 줄 바꿈
 	Wrap Text Sides	텍스트 배치 측면
@@ -2333,10 +2556,13 @@ preview	Title	제목
 	x bar	x 윗줄
 	Year	연도
 	Yields	결과
+	You can also right-click the count in the status bar to change it.	상태 표시줄의 개수를 마우스 오른쪽 단추로 클릭해도 변경할 수 있습니다.
 	You haven't saved in a while, and AutoSave is off. Save now?	한동안 저장하지 않으셨고 자동 저장도 꺼져 있어요. 지금 저장할까요?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	목록을 시작하셨네요. 끝내려면 Enter를 두 번 누르고, 일반 텍스트로 되돌리려면 항목 처음에서 Backspace를 누르세요.
 	Your changes will be lost if you don't save them.	저장하지 않으면 변경 내용이 사라집니다.
 	Your document is now the most saved document in history.	이 문서는 이제 역사상 가장 많이 저장된 문서예요.
+	Your languages	내 언어
+	Your own dictionary	내 사전
 	Your system doesn't report an animation setting, so animation effects stay on.	시스템에서 애니메이션 설정을 확인할 수 없어 애니메이션 효과를 켜 둡니다.
 	Your system has animation effects turned off.	시스템에서 애니메이션 효과가 꺼져 있습니다.
 	Your system has animation effects turned on.	시스템에서 애니메이션 효과가 켜져 있습니다.
@@ -2349,11 +2575,27 @@ preview	Title	제목
 	{contributors} contributors · {commits} commits	기여자 {contributors}명 · 커밋 {commits}개
 	{count} items highlighted	{count}개 항목 강조 표시됨
 	{count} of {total} pages will print	페이지 {count}/{total}개를 인쇄합니다
+	{count} of {total} recipients will be merged.	받는 사람 {total} 명 중 {count} 명을 병합합니다.
 	{group} settings	{group} 설정
+	{key} checks the spelling and grammar of the whole document.	{key} 키를 누르면 문서 전체의 맞춤법 및 문법을 검사합니다.
+	{key} counts your words, characters and paragraphs.	{key} 키를 누르면 단어, 문자, 단락 수를 세어 줍니다.
+	{key} finds and replaces text, formatting and special characters.	{key} 키를 누르면 텍스트, 서식, 특수 문자를 찾아 바꿀 수 있습니다.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} 키를 누르면 마지막 작업이 반복됩니다. 제목 열 개 서식 지정이 순식간에 클릭 한 번과 키 아홉 번으로 끝나요.
+	{key} starts a new line without starting a new paragraph.	{key} 키를 누르면 새 단락 없이 줄만 바꿉니다.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} 키를 누르면 새 페이지가 시작됩니다. 페이지가 넘어갈 때까지 Enter를 누르는 것보다 훨씬 깔끔해요.
+	{key} turns the selected text into a link.	{key} 키를 누르면 선택한 텍스트가 링크로 바뀝니다.
 	{key}+Click to follow link	{key}+클릭하여 링크 열기
+	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language}(기본값)
+	{language} (no dictionary)	{language} (사전 없음)
+	{language} ({region})	{language}({region})
 	{language} is now the document's default language.	{language}을(를) 문서의 기본 언어로 설정했습니다.
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra는 아직 이 언어의 맞춤법 및 문법을 검사하지 않습니다.
+	{language}: no dictionary found	{language}: 사전을 찾지 못함
+	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} 외 {n}개
+	{name}   {height} × {width} in	{name}   {height} × {width} 인치
+	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{name} already exists. Choose Save again to replace it.	{name}이(가) 이미 있습니다. 바꾸려면 저장을 다시 선택하세요.
 	{name} is protected with a password.	{name} 문서는 암호로 보호됩니다.
 	{name} wasn't found.	{name}을(를) 찾을 수 없습니다.
@@ -2362,258 +2604,14 @@ preview	Title	제목
 	{n} pt	{n} pt
 	{selected} of {words} words	전체 {words}개 중 {selected}개 선택
 	{size} pt	{size} pt
+	{width} × {height} mm	{width} × {height} mm
 	{width} × {height} pixels	{width} × {height} 픽셀
 	{words} words	단어 {words}개
 	{words} words and counting. Literally. I'm counting.	{words}단어, 계속 늘어나는 중. 진짜로요. 제가 세고 있어요.
 	{words} words! I'd throw confetti but I'd have to clean it up.	{words}단어! 축하 종이를 날리고 싶지만 정리는 제가 해야 해서요.
 	{words} words. That's {words} more than I've written today.	{words}단어. 제가 오늘 쓴 것보다 {words}단어 더 많네요.
 	“{text}” ({row}, {series}) isn't a number.	“{text}”({row}, {series})은(는) 숫자가 아닙니다.
+	‹ About Letra	‹ Letra 정보
 	✓ None	✓ 없음
 	➕ New comment	➕ 새 메모
 	📂  Browse…	📂  찾아보기…
-	In the margin	여백에
-	No document is open. Create a document or open one first.	열려 있는 문서가 없습니다. 문서를 만들거나 먼저 여세요.
-	Only for the selected text	고른 글에만
-	Show alignment guides when moving pictures and shapes	그림과 도형을 옮길 때 맞춤 안내선 보이기
-	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	옮기는 개체가 쪽의 가장자리와 가운데, 여백, 다른 개체에 맞춰 붙습니다. 자유롭게 옮기려면 Alt 를 누르고 있으세요.
-	{language} (no dictionary)	{language} (사전 없음)
-	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} 맞춤법 사전이 설치되어 있지 않아 검사하지 않습니다. Letra 는 Hunspell 사전 {name} 을 WORDCRAFT_DICTIONARIES 폴더와 시스템의 보통 위치에서 찾습니다.
-	Word 2003 XML Document (*.xml)	Word 2003 XML 문서 (*.xml)
-	Print settings	인쇄 설정
-	Submit print job	인쇄 작업 보내기
-	Dictionaries	사전
-	Dictionaries folder:	사전 폴더:
-	Not set: the system's usual places	정하지 않음: 시스템의 보통 위치
-	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	이 폴더의 Hunspell .aff, .dic 파일(pl_PL, pt_BR, it_IT, hr_HR, tr_TR)을 시스템의 것보다 먼저 씁니다.
-	{language}: {file}	{language}: {file}
-	{language}: no dictionary found	{language}: 사전을 찾지 못함
-	Mirror margins	좌우 대칭 여백
-	Existing File or Web Page	기존 파일 또는 웹 페이지
-	Link to:	연결 대상:
-	Place in This Document	이 문서 안의 위치
-	Auto ({percent}%)	자동 ({percent}%)
-	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	도구 줄, 메뉴, 대화 상자를 더 크게 또는 작게 합니다. 자동은 시스템의 화면 배율을 따르며, 100% 는 1포인트에 화면 한 픽셀입니다. 문서 확대/축소는 따로 정합니다.
-	Croatian	크로아티아어
-	Text of the nearest paragraph with a given style (running headers)	정한 스타일을 쓴 가장 가까운 문단의 글 (쪽 머리글용)
-	Style name:	스타일 이름:
-	Hidden bookmarks	숨은 책갈피
-	Sort by:	정렬 기준:
-	Full\nScreen	전체\n화면
-	{name}   {height} × {width} in	{name}   {height} × {width} 인치
-	{name}   {height} × {width} mm	{name}   {height} × {width} mm
-	{width} × {height} mm	{width} × {height} mm
-	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; Letra keeps your documents offline.	조사 도우미는 온라인 서비스가 필요합니다. Letra 는 문서를 오프라인으로 보관합니다.
-	These settings will be used for new documents.	이 설정은 새 문서에 쓰입니다.
-	can't split at the first row	첫 줄에서는 나눌 수 없습니다
-	select two or more cells to merge	합칠 칸을 둘 이상 고르세요
-	there is no ink to replay	다시 재생할 잉크가 없습니다
-	there's no citation after the caret	커서 뒤에 인용이 없습니다
-	this item is already at the top level	이 항목은 이미 가장 위 단계입니다
-	Envelope #10	봉투 #10
-	Envelope DL	봉투 DL
-	Reading Mode	읽기 모드
-	Text size	글자 크기
-	Edit Document	문서 고치기
-	Go to what:	이동할 대상:
-	Type +2 or -1 to move from the page you are on.	지금 있는 쪽에서 움직일 만큼 +2 또는 -1 을 입력하세요.
-	Suggested	추천
-	Set Proofing Language…	맞춤법 언어 정하기…
-	Language Preferences…	언어 기본 설정…
-	Trust Center	보안 센터
-	Privacy for this document	이 문서의 개인 정보
-	Remove my name from comments, changes and file properties when saving	저장할 때 메모, 고침, 파일 속성에서 내 이름 지우기
-	Leave out the date and time of comments and tracked changes when saving	저장할 때 메모와 고침 기록의 날짜와 시간 빼기
-	The document you are editing keeps the names and dates; only the saved file leaves them out.	고치고 있는 문서에는 이름과 날짜가 그대로 남고, 저장한 파일에서만 빠집니다.
-	Waiting for the save to finish…	저장이 끝나기를 기다리는 중…
-	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} 저장을 취소해서 문서는 그대로 열려 있고 잃은 것은 없습니다.
-	Paper size:	용지 크기:
-	Custom size	직접 정한 크기
-	More Paper Sizes…	다른 용지 크기…
-	The margins don't fit on a page this size; make the margins smaller first.	이 크기의 쪽에는 여백이 맞지 않습니다. 먼저 여백을 줄이세요.
-	Document name	문서 이름
-	Account	계정
-	Filter and Sort	거르기와 정렬
-	And	그리고
-	Or	또는
-	Compare to	비교할 값
-	Add Condition	조건 넣기
-	Remove condition	조건 지우기
-	Sort by	정렬 기준
-	Then by	다음 기준
-	Ascending	오름차순
-	Equal to	같음
-	Not equal to	같지 않음
-	Less than	보다 작음
-	Greater than	보다 큼
-	Less than or equal	작거나 같음
-	Greater than or equal	크거나 같음
-	Is blank	비어 있음
-	Is not blank	비어 있지 않음
-	Does not contain	포함하지 않음
-	{count} of {total} recipients will be merged.	받는 사람 {total} 명 중 {count} 명을 병합합니다.
-	Take the last match on the page	쪽에서 마지막으로 찾은 것 쓰기
-	Show its list number	목록 번호 보이기
-	Show its number relative to this field	이 필드 기준의 상대 번호 보이기
-	Show its number with all higher levels	모든 상위 단계를 붙인 번호 보이기
-	Number only, without the label's words	이름표 글 없이 번호만
-	Add whether it is above or below	위인지 아래인지 덧붙이기
-	Add a language…	언어 추가…
-	Add a language	언어 추가
-	Your languages	내 언어
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	영어, 이 문서의 언어, 설치된 모든 언어 팩. 언어 팩은 맞춤법 사전과 하이픈 넣기를 추가합니다.
-	Set as default	기본값으로 설정
-	New blank documents are written in this language	새 빈 문서는 이 언어로 작성됩니다
-	{language} (default)	{language}(기본값)
-	Built in	기본 제공
-	Your own dictionary	내 사전
-	System dictionary	시스템 사전
-	Not available yet	아직 사용할 수 없음
-	Grammar built in	문법 검사 기본 제공
-	Install spelling ({size})	맞춤법 설치({size})
-	Its dictionary couldn't be read: {reason}	사전을 읽을 수 없습니다: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	다운로드가 꺼져 있습니다. “언어 추가…” 또는 “설치”를 클릭하면 켜지며, 그러면 Letra가 GitHub에서 언어 팩과 글꼴을 다운로드합니다.
-	Search:	검색:
-	Dutch, Nederlands or nl	네덜란드어, Nederlands 또는 nl
-	No languages to show yet.	아직 표시할 언어가 없습니다.
-	No language matches your search.	검색과 일치하는 언어가 없습니다.
-	An installed Language pack is used after this folder.	설치된 언어 팩은 이 폴더 다음에 사용됩니다.
-	Dictionary files	사전 파일
-	Gets the list of Language packs, then this language's pack if there is one.	언어 팩 목록을 가져온 다음, 이 언어의 팩이 있으면 그것을 가져옵니다.
-	Afrikaans	아프리칸스어
-	Belarusian	벨라루스어
-	Bulgarian	불가리아어
-	Bosnian	보스니아어
-	Catalan	카탈루냐어
-	Catalan (Valencian)	카탈루냐어(발렌시아어)
-	Welsh	웨일스어
-	Esperanto	에스페란토
-	Persian	페르시아어
-	Irish	아일랜드어
-	Galician	갈리시아어
-	Hungarian	헝가리어
-	Armenian	아르메니아어
-	Icelandic	아이슬란드어
-	Georgian	조지아어
-	Lithuanian	리투아니아어
-	Latvian	라트비아어
-	Macedonian	마케도니아어
-	Norwegian (Nynorsk)	노르웨이어(뉘노르스크)
-	Slovak	슬로바키아어
-	Slovenian	슬로베니아어
-	Albanian	알바니아어
-	Swahili	스와힐리어
-	Tamil	타밀어
-	Thai	태국어
-	Vietnamese	베트남어
-	Set as Default Language	기본 언어로 설정
-	{language} ({region})	{language}({region})
-	U.A.E.	아랍에미리트
-	Angola	앙골라
-	Argentina	아르헨티나
-	Austria	오스트리아
-	Australia	오스트레일리아
-	Bosnia and Herzegovina	보스니아 헤르체고비나
-	Belgium	벨기에
-	Bolivia	볼리비아
-	Brazil	브라질
-	Belarus	벨라루스
-	Canada	캐나다
-	Switzerland	스위스
-	Chile	칠레
-	China	중국
-	Colombia	콜롬비아
-	Costa Rica	코스타리카
-	Cuba	쿠바
-	Cabo Verde	카보베르데
-	Cyprus	키프로스
-	Germany	독일
-	Dominican Republic	도미니카 공화국
-	Ecuador	에콰도르
-	Egypt	이집트
-	Spain	스페인
-	Finland	핀란드
-	France	프랑스
-	United Kingdom	영국
-	Equatorial Guinea	적도 기니
-	Guatemala	과테말라
-	Hong Kong SAR	홍콩 특별행정구
-	Honduras	온두라스
-	Ireland	아일랜드
-	India	인도
-	Iraq	이라크
-	Italy	이탈리아
-	Jamaica	자메이카
-	Jordan	요르단
-	Kuwait	쿠웨이트
-	Kazakhstan	카자흐스탄
-	Lebanon	레바논
-	Liechtenstein	리히텐슈타인
-	Luxembourg	룩셈부르크
-	Morocco	모로코
-	Monaco	모나코
-	Montenegro	몬테네그로
-	Macao SAR	마카오 특별행정구
-	Mexico	멕시코
-	Malaysia	말레이시아
-	Mozambique	모잠비크
-	Nicaragua	니카라과
-	Netherlands	네덜란드
-	New Zealand	뉴질랜드
-	Panama	파나마
-	Peru	페루
-	Philippines	필리핀
-	Puerto Rico	푸에르토리코
-	Portugal	포르투갈
-	Paraguay	파라과이
-	Qatar	카타르
-	Russia	러시아
-	Singapore	싱가포르
-	El Salvador	엘살바도르
-	Syria	시리아
-	Taiwan	대만
-	Ukraine	우크라이나
-	United States	미국
-	Uruguay	우루과이
-	Venezuela	베네수엘라
-	South Africa	남아프리카 공화국
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	다이어그램
-	Insert Diagram	다이어그램 삽입
-	Diagram Design	다이어그램 디자인
-	Diagram Styles	다이어그램 스타일
-	Decorative Text	장식 텍스트
-	Decorative Text Styles	장식 텍스트 스타일
-	select a diagram first	먼저 다이어그램을 선택하세요
-	this diagram was made in another program: Letra shows it but can't edit it	이 다이어그램은 다른 프로그램에서 만들어졌습니다. Letra에서 표시할 수 있지만 편집할 수는 없습니다
-	this diagram can't be edited	이 다이어그램은 편집할 수 없습니다
-@msg	a diagram holds at most {MAX_ITEMS} items	다이어그램에는 최대 {MAX_ITEMS}개의 항목을 넣을 수 있습니다
-@msg	unknown decorative text style `{id}`	알 수 없는 장식 텍스트 스타일 `{id}`
-	select a shape or decorative text first	먼저 도형이나 장식 텍스트를 선택하세요
-	Arrange All	모두 정렬
-	No other Letra windows are open.	열려 있는 다른 Letra 창이 없습니다.
-	Switch Windows	창 전환
-	Switch\nWindows	창\n전환
-	Synchronous Scrolling	동기 스크롤
-	View Side by Side	나란히 보기
-	A free word processor, written in Rust.	Rust로 작성된 자유 워드 프로세서입니다.
-	Back	뒤로
-	Licences	라이선스
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. 다른 작성자의 오픈 소스 작업이 포함되어 있습니다. NOTICE를 참조하세요.
-	Part of Nodalia	Nodalia의 일부
-	Report a problem	문제 보고
-	Source code	소스 코드
-	Window controls:	창 제어 버튼:
-	‹ About Letra	‹ Letra 정보
-	Keyboard shortcuts	바로 가기 키
-	Check for updates…	업데이트 확인…
-	Quit	끝내기
-	Main menu	주 메뉴
-	Screen paper color:	화면 용지 색:
-	Document background	문서 배경
-	Soft green	부드러운 녹색
-	Warm cream	따뜻한 크림색
-	Soft gray	부드러운 회색
-	Status bar count:	상태 표시줄 개수:
-	You can also right-click the count in the status bar to change it.	상태 표시줄의 개수를 마우스 오른쪽 단추로 클릭해도 변경할 수 있습니다.

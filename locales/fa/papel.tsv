@@ -45,6 +45,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	نشانک را نمی‌توان داخل خودش جابهجا کرد
 	A button	یک دکمه
+template	A calm two-column page about you	صفحه‌ای آرام با دو ستون درباره شما
+template	A clean letterhead and a page to write on	سربرگی تمیز و صفحه‌ای برای نوشتن
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	یک برنامه PDF متن باز و clean-room نوشته‌شده با Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	یک رنگ در این صفحه محاسبه نشد و با رنگ جایگزین نمایش داده می‌شود.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	یک ستون بیش از حد باریک است: ناحیه را پهن‌تر کنید، سهم بیشتری به ستون بدهید، یا ستون‌های کمتر یا فاصله ستون کمتری به کار ببرید
@@ -54,6 +56,7 @@
 	a field named {name} already exists	فیلدی با نام {name} از قبل وجود دارد
 	A font isn't embedded	قلمی جا‌سازی نشده است
 	A form field has additional actions	یک فیلد فرم کنش‌های افزودنی دارد
+template	A landscape page to recognise an achievement	صفحه‌ای افقی برای قدردانی از یک دستاورد
 	A link	یک پیوند
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A script	یک اسکریپت
@@ -63,6 +66,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	خلاصه هدف و چیدمان جدول را توصیف می‌کند. به هر جدول ویژگی Summary بی‌فزایید.
 	a table has 1 to {max} columns	یک جدول از ۱ تا {max} ستون دارد
 	a table has 1 to {max} rows	یک جدول از ۱ تا {max} سطر دارد
+template	A week of hours, day by day	یک هفته ساعت، روز به روز
 	A {} action isn't allowed	اقدام {} مجاز نیست
 	A {} annotation has additional actions	یادداشت {} اقدام‌های اضافی دارد
 	A {} annotation has no appearance stream	یادداشت {} جریان ظاهری ندارد
@@ -227,6 +231,7 @@
 	An embedded file has no AFRelationship	یک فایل جا‌سازی‌شده AFRelationship ندارد
 	An image asks to be interpolated	یک تصویر درخواست درون‌یابی دارد
 	An image has alternates or OPI information	یک تصویر جانشین‌ها یا اطلاعات OPI دارد
+template	An offer with terms and a place to accept it	پیشنهادی با شرایط و جایی برای پذیرش آن
 	An open-source PDF workbench — local, private, and scriptable.	یک میزکار PDF متن باز — محلی، خصوصی و قابل اسکریپت‌نویسی.
 	and {n} more	و {n} مورد دیگر
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	پویانمایی چشمکزن می‌تواند باعث تشنج شود. اسکریپت‌ها و رسانه‌ها را از نظر سوسو بررسی کنید.
@@ -270,6 +275,7 @@ calendar date	April	آوریل
 	Attachment	پیوست
 	Attachments	پیوست‌ها
 	Attachments Panel and Page	پنل پیوست‌ها و صفحه
+template	Attendees, decisions and who does what by when	حاضران، تصمیم‌ها و اینکه چه کسی چه کاری را تا چه زمانی انجام می‌دهد
 	Audit space usage	بررسی میزان فضای مصرفی
 	Audit space usage…	بررسی میزان فضای مصرفی…
 	August	اوت
@@ -324,6 +330,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Bring your own model (off by default)	مدل خودتان را بی‌آورید (به‌طور پیش‌فرض خاموش)
 	Browser's print dialog	پنجره چاپ مرورگر
 	Bulleted list	فهرست نشانهدار
+template	Business	کسب‌وکار
 	Butt	انت‌های صاف
 	Button	دکمه
 	Button is checked by default	دکمه به‌طور پیش‌فرض علامت خورده است
@@ -334,6 +341,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Calculation order	ترتیب محاسبه
 	Calibrate from two points	کالیبره کردن از دو نقطه
 	Callout	فراخوان
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	صفحه‌های آرام و آماده که می‌توانید فوراً پر کنید. هر کدام یک پی‌دی‌اف معمولی با فیلدهای فرم واقعی است.
 	Can't be read: {e}	خوانده نمی‌شود: {e}
 	Cancel drawing	لغو ترسیم
 	Cancelled	لغو‌شده
@@ -349,6 +357,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Centre	وسطچین
 	Centre point	نقطه مرکز
 	Centre points	نقاط مرکز
+template	Certificate	گواهی
 	Certificate authority	مرجع گواهی
 	Certificate Signing	امضای گواهی
 	Certificate Viewer	نمایشگر گواهی
@@ -402,6 +411,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Checkbox	کادر انتخاب
 	Checked	علامتخورده
 	Checking Options ({on} of 32 in all categories)	گزینه‌های بررسی ({on} از ۳۲ در همه دسته‌ها)
+template	Checklist	فهرست بازبینی
 	Checkmark	علامت تیک
 	Choose a digital ID.	یک شناسه دیجیتال انتخاب کنید.
 	Choose a file…	انتخاب یک فایل…
@@ -503,6 +513,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Conformance level:	سطح انطباق:
 	Connected lines	خطوط متصل
 	Console	کنسول
+template	Contact details, choices and a signature	اطلاعات تماس، گزینه‌ها و امضا
 	Content copying	کپی محتوا
 	Content copying for accessibility	کپی محتوا برای دسترس‌پذیری
 	Content Streams	جریان‌های محتوا
@@ -605,6 +616,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Crop pages	برش صفحه‌ها
 	Cross	ضرب در
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	کلیدواژه‌ها، یادداشت‌ها و خلاصه در سه ناحیه
 	Currency symbol:	نماد واحد پول:
 	Current page	صفحه جاری
 	Current page ({n})	صفحه کنونی ({n})
@@ -728,6 +740,7 @@ key	Delete	Delete
 	document structure	ساختار سند
 	Document structure provides a logical reading order	ساختار سند ترتیب خواندن منطقی را فراهم می‌کند
 	Document title is showing in title bar	عنوان سند در نوار عنوان نمایش داده می‌شود
+	Document: {name}	سند: {name}
 	Documents and view	سند‌ها و نمایش
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	اسناد بیش از ۲۰ صفحه برای پیمایش به نشانک نیاز دارند. برای بخش‌های اصلی نشانک بی‌فزایید.
 	Don't save	ذخیره نکن
@@ -857,6 +870,7 @@ key	Esc	Esc
 	Expand tag	گستردن برچسب
 	Expand top-level bookmarks	گشادن نشانک‌های سطح اول
 	Expand {folder}	باز کردن {folder}
+template	Expense report	گزارش هزینه‌ها
 	Explain	توضیح
 	Export	برونبری
 	Export a PDF	برونبرد یک PDF
@@ -1027,6 +1041,7 @@ calendar date	February	فوریه
 	Form fill-in and digital signatures	پُرکردن فرم و امضا‌های دیجیتال
 	Format text	قالب‌بندی متن
 	Forms	فرم‌ها
+template	Forms	فرم‌ها
 	Forms & Signatures	فرم‌ها و امضاها
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	فرمول‌ها و عناصر غیر‌متنی مشابه به متن جایگزین نیاز دارند. به آن‌ها متن جایگزین بی‌فزایید.
 	Found {n} untagged content problems.	{n} مشکل محتوای بدون برچسب یافت شد.
@@ -1149,6 +1164,7 @@ certificate	Intended usage	کاربرد موردنظر
 	Intersections	تقاطع‌ها
 	Invert	وارون
 	Invisible Rectangle	مستطیل نامرئی
+template	Invoice	فاکتور
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	جدول‌های نامنظم پیمایش خانه‌ها را گیج‌کننده می‌کنند. به هر سطر تعداد یکسان خانه بدهید (با احتساب ادغام‌ها).
 	is available	در دسترس است
 	is not available yet	هنوز در دسترس نیست
@@ -1162,6 +1178,8 @@ certificate	Issuer	صادر‌کننده
 	Italic	کج
 	Item List	فهرست موارد
 	Item:	مورد:
+template	Itemised expenses with a total to approve	هزینه‌های جزئی با جمع کل برای تأیید
+template	Itemised, with totals and payment notes	ردیف‌به‌ردیف، با جمع‌ها و یادداشت‌های پرداخت
 	Items marked Ready work today.	مواردی که با برچسب آماده مشخص شدهاند امروز کار می‌کنند.
 	its alternate text is inside another element's and will never be read	متن جایگزین آن داخل متن عنصری دیگر است و هرگز خوانده نمی‌شود
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	اسکریپت آن فیلد‌هایی را هم می‌خواند که نامشان را هنگام اجرا می‌سازد، پس این خواندن‌ها قابل بررسی نیستند.
@@ -1171,8 +1189,8 @@ calendar date	January	ژانویه
 	JavaScript	JavaScript
 	JavaScript Console	کنسول JavaScript
 	JavaScript console…	کنسول JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript خاموش است (ترجیحات > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript خاموش است (ترجیحات → JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript خاموش است (ترجیحات > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript توسط سرپرست شما خاموش شده است.
 	JavaScript, e.g. getField("total").value	JavaScript، مثلاً getField("total").value
 	JBIG2 (lossless)	JBIG2 (بدون اتلاف)
@@ -1216,6 +1234,7 @@ certificate	Key usage	کاربرد کلید
 	Left Header Text	متن سرصفحه چپ
 	Left out: {names}	کنار گذاشته‌شده: {names}
 	less than a minute left	کمتر از یک دقیقه مانده
+template	Letter	نامه
 	LI must be a child of L	LI باید فرزند L باشد
 	Light blue	آبی روشن
 	Light ink	جوهر روشن
@@ -1299,6 +1318,7 @@ calendar date	May	مه
 	Measurement information	اطلاعات اندازه‌گیری
 	Measurement snapping	چسبیدن اندازه‌گیری
 	Measuring tool	ابزار اندازه‌گیری
+template	Meeting minutes	صورت‌جلسه
 	Menu	منو
 	Merge all windows	ادغام همه پنجره‌ها
 	Merge data files into spreadsheet…	ادغام فایل‌های داده در صفحهگسترده…
@@ -1615,6 +1635,13 @@ animation effects	On	روشن
 	Pages: {k} of {n}	صفحه‌ها: {k} از {n}
 	Panel layout could not be restored: {error}	چیدمان پنل باز‌گردانده نشد: {error}
 	Panel move was not applied: {error}	جابه‌جایی پنل اعمال نشد: {error}
+	Papel can't check this signature yet: {}.	Papel هنوز نمی‌تواند این امضا را بررسی کند: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel به درستی بسته نشد. این سند‌ها تغییراتی داشتند که ذخیره خودکار شدهاند:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel بدون پردازنده گرافیکی رسم می‌کند، بنابراین ممکن است کند باشد. به‌روز‌رسانی درایور گرافیکی می‌تواند کمک کند.
+	Papel on GitHub	Papel در GitHub
+	Papel web page	صفحه وب Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel آفلاین کار می‌کند. بدون تله سنجی، بدون حساب کاربری و بدون پردازش ابری، مگر اینکه ارائه دهند‌ه ای اضافه کنید.
+	Papel {v} is available.	Papel {v} در دسترس است.
 	Paper:	کاغذ:
 	Paragraph spacing	فاصله بند‌ها
 	Part of	بخشی از
@@ -1640,16 +1667,10 @@ animation effects	On	روشن
 	PDF, images and text	PDF، تصاویر و متن
 	PDF, images, text and Office documents	PDF، تصاویر، متن و اسناد Office
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel هنوز نمی‌تواند این امضا را بررسی کند: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel به درستی بسته نشد. این سند‌ها تغییراتی داشتند که ذخیره خودکار شدهاند:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel بدون پردازنده گرافیکی رسم می‌کند، بنابراین ممکن است کند باشد. به‌روز‌رسانی درایور گرافیکی می‌تواند کمک کند.
-	Papel on GitHub	Papel در GitHub
-	Papel web page	صفحه وب Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel آفلاین کار می‌کند. بدون تله سنجی، بدون حساب کاربری و بدون پردازش ابری، مگر اینکه ارائه دهند‌ه ای اضافه کنید.
-	Papel {v} is available.	Papel {v} در دسترس است.
 	People may need more time to respond. Check that nothing has a time limit.	ممکن است افراد به زمان بیشتری برای پاسخ نیاز داشته باشند. بررسی کنید که چیزی محدودیت زمانی نداشته باشد.
 	Permissions password	گذرواژه مجوز‌ها
 	Permitted actions after certifying	کنش‌های مجاز پس از گواهی کردن
+template	Personal	شخصی
 	Phone Number	شماره تلفن
 	Phone Numbers	شماره‌های تلفن
 	Pick a tool in the quick bar, or type above.	ابزاری در نوار سریع انتخاب کنید، یا در بالا تایپ کنید.
@@ -1721,6 +1742,7 @@ animation effects	On	روشن
 	Private data of other applications	داده‌های خصوصی سایر برنامه‌ها
 	Producer	تولید‌کننده
 	product (x)	حاصلضرب (x)
+template	Proof of payment, with the way it was paid	مدرک پرداخت همراه با روش پرداخت
 	Properties…	ویژگی‌ها…
 	Protect & Standardize	محافظت و استانداردسازی
 	Protect a PDF	محافظت از یک PDF
@@ -1731,6 +1753,7 @@ animation effects	On	روشن
 	Public key	کلید عمومی
 certificate	Public key	کلید عمومی
 	PushButton	دکمه فشاری
+template	Quote	پیش‌فاکتور
 	Radio	دکمه رادیویی
 	Radio button	دکمه رادیویی
 	Radio Button Properties	ویژگی‌های دکمه رادیویی
@@ -1747,6 +1770,7 @@ certificate	Public key	کلید عمومی
 	Reason	دلیل
 	Reason: 	دلیل: 
 	Reassign	واگذاری دوباره
+template	Receipt	رسید
 	Recent colours	رنگ‌های اخیر
 	Recent files to keep	Recent files to keep
 	Recognize Text	شناسایی متن
@@ -1782,6 +1806,7 @@ certificate	Public key	کلید عمومی
 	Reduce file size…	کاهش اندازه فایل…
 	Reference point: {point} (Tab: next)	نقطه مرجع: {point} (Tab: بعدی)
 	Refresh	تازه‌سازی
+template	Registration form	فرم ثبت‌نام
 	Regularity	نظم
 	Rejected	رد‌شده
 	Reliable character encoding is provided	رمز‌گذاری نویسه قابل‌اطمینان فراهم شده است
@@ -1912,6 +1937,7 @@ certificate	Public key	کلید عمومی
 	Run form script	اجرای اسکریپت فرم
 	Run JavaScript	اجرای JavaScript
 	Running action… file {d} of {t}	در حال اجرای کنش… فایل {d} از {t}
+template	Résumé	رزومه
 calendar weekday	Sa	شن
 	Same as interface ({language})	یکسان با رابط کاربری ({language})
 	Same as text	همانند متن
@@ -2054,6 +2080,7 @@ certificate	Serial number	شماره سریال
 	Set the image of {name}	تعیین تصویر {name}
 	Set to current page ({n})	تعیین به‌عنوان صفحه فعلی ({n})
 	Set to zero	تنظیم به صفر
+template	Seven days and a space for what matters	هفت روز و جایی برای مهم‌ترین چیزها
 	SHA-1 digest	چکیده SHA-1
 certificate	SHA-1 digest	چکیده SHA-1
 	SHA-256 digest	چکیده SHA-256
@@ -2167,6 +2194,7 @@ key	Space	فاصله
 	Start	شروع
 action wizard	Start	شروع
 	Start Checking	شروع بررسی
+template	Start from a template	شروع از یک الگو
 	Start page number	شماره صفحه شروع
 	Steps	گام‌ها
 	Sticky note	یادداشت چسبان
@@ -2181,6 +2209,7 @@ action wizard	Start	شروع
 	Strikethrough text	خط خوردگی متن
 	Strong	قوی
 	Structure Info	اطلاعات ساختار
+template	Study notes	یادداشت‌های مطالعه
 calendar weekday	Su	یک
 certificate	Subject	دارنده
 	Submit a form	ارسال یک فرم
@@ -2429,6 +2458,7 @@ calendar weekday	Th	پن
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	این سند امضا شده است: باز‌نویسی آن امضا‌هایش را بی‌اعتبار می‌کند (در عوض آن را به‌صورت افزایشی ذخیره کنید)
 	This document is trying to open a local file:	این سند تلاش می‌کند یک فایل محلی را باز کند:
 	This document isn't password-protected	این سند با گذرواژه محافظت نشده است
+	This document's script is asking	اسکریپت این سند می‌پرسد
 	This drawing exceeds the snapping limit; only the first paths are used.	این ترسیم از حد چسبیدن فرا‌تر می‌رود؛ فقط مسیر‌های اول استفاده می‌شوند.
 	This field is locked. Unlock it to change its properties.	این فیلد قفل است. برای تغییر ویژگی‌هایش آن را باز کنید.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	قلم این فیلد نمی‌تواند «{c}» را بکشد ({code})، بنابراین Papel به‌جای آن ? نشان می‌دهد. مقدار ذخیره می‌شود و سایر نمایشگر‌های PDF فیلد را از آن باز‌ترسیم می‌کنند.
@@ -2454,14 +2484,17 @@ calendar weekday	Th	پن
 	This PDF uses the unsupported {s} action.	این PDF از کنش {s} پشتیبانی‌نشده استفاده می‌کند.
 	This printer offers no settings of its own.	این چاپگر تنظیمات اختصاصی خود را ارائه نمی‌دهد.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	درایور این چاپگر تنظیمات دوطرفه را از برنامه‌های دیگر نمی‌پذیرد، بنابراین تنظیم خودش اعمال می‌شود. آن را در «ویژگی‌ها…» تغییر دهید…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	این درخواست از سند است، نه از Papel. فقط در صورتی گذرواژه وارد کنید که به این سند اعتماد دارید.
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	این امضا از یک کلید RSA کوتاه‌تر از ۲۰۴۸ بیت استفاده می‌کند که دیگر برای امضا‌ها بهاندازهٔ کافی قوی در نظر گرفته نمی‌شود. همچنان معتبر است، اما نباید به آن اعتماد کرد.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	این امضا از RIPEMD-160 استفاده می‌کند، یک الگوریتم هش قدیمی ۱۶۰ بیتی که دیگر برای امضا توصیه نمی‌شود. همچنان معتبر است، اما نباید به آن اعتماد کرد.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	این امضا از SHA-1 استفاده می‌کند، یک الگوریتم هش ضعیف: برخورد‌ها در آن به اثبات رسیده است. همچنان معتبر است چون بسیاری از اسناد امضا‌شده سال‌ها پیش از آن استفاده می‌کنند، اما نباید به آن اعتماد کرد.
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	این نشانی وب حروفی از الفبا‌های مختلف را با هم می‌آمیزد؛ روشی رایج برای جعل نام سایت دیگر.
 	This web address uses letters from another alphabet, which can look like familiar ones.	این نشانی وب از حروف الفبای دی‌گری استفاده می‌کند که می‌توانند شبیه حروف آشنا به نظر برسند.
 	Thumbnail size	اندازه بندانگشتی‌ها
+template	Tick things off, with room for notes	کارها را علامت بزنید، با جا برای یادداشت
 	Tile scale:	مقیاس کاشی:
 	Timed responses	پاسخ‌های زماندار
+template	Timesheet	برگه ساعت کار
 	Timestamp	مهر زمانی
 	to	تا
 	To change locked fields, also set Locked to No.	برای تغییر فیلد‌های قفل‌شده، «قفل‌شده» را هم روی «خیر» بگذارید.
@@ -2598,6 +2631,7 @@ certificate	Version	نگارش
 	watermark	واترمارک
 calendar weekday	We	چه
 	Weak	ضعیف
+template	Weekly planner	برنامه‌ریز هفتگی
 	Welcome to Papel	به Papel خوش آمدید
 	What takes up the space in this file, by kind of content.	چه چیزی فضای این فایل را اشغال می‌کند، بر حسب نوع محتوا.
 	What word or phrase would you like to search for?	چه واژه یا عبارتی را می‌خواهید جستوجو کنید؟
@@ -2748,37 +2782,3 @@ calendar weekday	We	چه
 	… and {n} more	… و {n} مورد دیگر
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	اسکریپت این سند می‌پرسد
-	Document: {name}	سند: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	این درخواست از سند است، نه از Papel. فقط در صورتی گذرواژه وارد کنید که به این سند اعتماد دارید.
-template	Start from a template	شروع از یک الگو
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	صفحه‌های آرام و آماده که می‌توانید فوراً پر کنید. هر کدام یک پی‌دی‌اف معمولی با فیلدهای فرم واقعی است.
-template	Business	کسب‌وکار
-template	Forms	فرم‌ها
-template	Personal	شخصی
-template	Invoice	فاکتور
-template	Itemised, with totals and payment notes	ردیف‌به‌ردیف، با جمع‌ها و یادداشت‌های پرداخت
-template	Quote	پیش‌فاکتور
-template	An offer with terms and a place to accept it	پیشنهادی با شرایط و جایی برای پذیرش آن
-template	Receipt	رسید
-template	Proof of payment, with the way it was paid	مدرک پرداخت همراه با روش پرداخت
-template	Letter	نامه
-template	A clean letterhead and a page to write on	سربرگی تمیز و صفحه‌ای برای نوشتن
-template	Meeting minutes	صورت‌جلسه
-template	Attendees, decisions and who does what by when	حاضران، تصمیم‌ها و اینکه چه کسی چه کاری را تا چه زمانی انجام می‌دهد
-template	Registration form	فرم ثبت‌نام
-template	Contact details, choices and a signature	اطلاعات تماس، گزینه‌ها و امضا
-template	Timesheet	برگه ساعت کار
-template	A week of hours, day by day	یک هفته ساعت، روز به روز
-template	Expense report	گزارش هزینه‌ها
-template	Itemised expenses with a total to approve	هزینه‌های جزئی با جمع کل برای تأیید
-template	Résumé	رزومه
-template	A calm two-column page about you	صفحه‌ای آرام با دو ستون درباره شما
-template	Weekly planner	برنامه‌ریز هفتگی
-template	Seven days and a space for what matters	هفت روز و جایی برای مهم‌ترین چیزها
-template	Checklist	فهرست بازبینی
-template	Tick things off, with room for notes	کارها را علامت بزنید، با جا برای یادداشت
-template	Study notes	یادداشت‌های مطالعه
-template	Cues, notes and a summary, in three zones	کلیدواژه‌ها، یادداشت‌ها و خلاصه در سه ناحیه
-template	Certificate	گواهی
-template	A landscape page to recognise an achievement	صفحه‌ای افقی برای قدردانی از یک دستاورد

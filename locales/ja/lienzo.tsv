@@ -77,6 +77,7 @@
 	A brush preset with this name already exists	この名前のブラシプリセットは既に存在します
 	A frame supports affine transforms; select its image for perspective transforms	フレームはアフィン変換に対応しています。遠近法変換を行うにはフレーム内の画像を選択してください
 	A frame supports affine transforms; select its image to warp it	フレームはアフィン変換に対応しています。ワープするにはフレーム内の画像を選択してください
+	A newer report format is retained. Its details cannot be displayed.	新しい形式のレポートが保持されています。詳細は表示できません。
 	A picked document is no longer a grayscale document of the same size.	選択したドキュメントの一つが、同じサイズのグレースケールのドキュメントではなくなりました。
 	A picked document is no longer open.	選択したドキュメントの一つが開かれていません。
 	A save to {name} is still running; try again when it finishes	{name} への保存がまだ実行中です。完了してからもう一度お試しください
@@ -171,6 +172,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	続行を許可
 	Allow Non-Linear History	非線形のヒストリーを許可
 	Allow scripts to connect	スクリプトからの接続を許可
+	Alpha Percentile	アルファのパーセンタイル
+	Alpha Weighted	アルファで重み付け
 	Alt-click a plane to set the clone source	Alt キーを押しながら平面をクリックしてコピー元を設定
 	Alt-click to define a source point to clone from	Alt+クリックでコピー元を指定
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt+クリックはデスクトップに取られました（Alt+ドラッグでウィンドウを移動する設定です）。デスクトップのウィンドウ移動キーを Super に変更するか、ウィンドウ › 修飾キーで Alt を固定してください。
@@ -595,6 +598,7 @@ cameraRaw	Color	カラー
 	Color Noise Reduction	カラーノイズの軽減
 	Color Overlay	カラーオーバーレイ
 	Color Overlay…	カラーオーバーレイ…
+	Color Percentile	色のパーセンタイル
 	Color picker	カラーピッカー
 	Color Picker (Crop Shield Color)	カラーピッカー (切り抜きシールドのカラー)
 	Color Picker (Fill Color)	カラーピッカー (塗りつぶしカラー)
@@ -645,6 +649,7 @@ cameraRaw	Color	カラー
 	Cone - Inverted	円錐 - 反転
 	Confirm or cancel the open action step dialog first	先に開いているアクションのステップのダイアログを確定またはキャンセルしてください
 	Conform	適合
+	Connectivity	連結性
 	Consolidate All to Here	すべてをここに統合
 	Consolidate All to Tabs	すべてをタブに統合
 	Constant	一定
@@ -675,6 +680,7 @@ cameraRaw	Color	カラー
 	Control port	制御ポート
 	Control:	コントロール:
 	Conté Crayon	コンテ
+	Conversion not implemented	変換は未実装
 	Convert for Smart Filters	スマートフィルター用に変換
 	Convert Frames > Video Layers	フレームを変換 > ビデオレイヤー
 	Convert Point Tool	アンカーポイントの変換ツール
@@ -860,6 +866,7 @@ cameraRaw	Color	カラー
 cameraData	Date Taken	撮影日時
 	DateTime Original	撮影日時
 	Day For Night	デイ・フォー・ナイト
+	DDS Import	DDS インポート
 	DDS Options	DDS オプション
 	De-Interlace…	インターレース解除…
 	Decontaminate	混入を除去
@@ -962,6 +969,7 @@ cameraData	Date Taken	撮影日時
 	Disable Filter Mask	フィルターマスクを無効にする
 	Disable Layer Mask	レイヤーマスクを無効にする
 	Disable Smart Filters	スマートフィルターを無効にする
+	Disc	円形近傍
 	Discard Layers and Save a Copy	レイヤーを破棄してコピーを保存
 	Discard the embedded profile (don't color manage)	埋め込みプロファイルを破棄 (カラーマネジメントしない)
 	Discontiguous	不連続
@@ -1050,6 +1058,7 @@ cameraData	Date Taken	撮影日時
 	Dust & Scratches…	ダスト&スクラッチ…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	カラースライダーを動的に変化
+	Each	各チャンネル
 	East asian	東アジア
 	East Asian Features	東アジア言語の機能
 	Edge Detection	エッジの検出
@@ -1256,6 +1265,7 @@ cameraData	F-Stop	絞り値
 	Flip Canvas Vertical	カンバスを垂直方向に反転
 	Flip Horizontal	水平方向に反転
 	Flip Vertical	垂直方向に反転
+	Flip vertically	垂直に反転
 	Flip X	X 反転
 	Flip X Jitter	X 反転のジッター
 	Flip Y	Y 反転
@@ -1529,12 +1539,14 @@ cameraData	Focal Length (35 mm)	焦点距離 (35 mm 換算)
 	Import Brushes…	ブラシを読み込み…
 	Import Brushes… (.abr or image)	ブラシを読み込み…(.abr または画像)
 	Import Brushes… (.abr)	ブラシを読み込み…(.abr)
+	Import Conversion Report	インポート変換レポート
 	Import Image…	画像を読み込み…
 	Import keyboard shortcuts?	キーボードショートカットを読み込みますか？
 	Import Presets	プリセットを読み込み
 	Import Shortcuts…	ショートカットを読み込む…
 	Import Styles…	スタイルを読み込み…
 	Import Swatches…	スウォッチを読み込み…
+	Import-time outcomes. Editing uses native Lienzo rules.	インポート時の処理結果です。編集にはLienzo標準のルールを使用します。
 	Imported	読み込み済み
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group} からブラシ {n} 個を読み込みました
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{file} から {n} 個のショートカットを読み込みました。OK をクリックすると保持されます。
@@ -1599,6 +1611,7 @@ cameraData	Focal Length (35 mm)	焦点距離 (35 mm 換算)
 	Invalid guide layout	ガイドレイアウトが無効です
 	Invalid nested file drop	入れ子のファイルドロップは無効です
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	無効な数値です。{min}% から {max}% までの整数が必要です。以前の値が挿入されました。
+	Invalid optional data	任意データが不正です
 	Invalid {mode} profile	無効な {mode} プロファイル
 	Inverse	選択範囲を反転
 	Invert	階調の反転
@@ -1674,6 +1687,7 @@ fontWeight	Italic	斜体
 	Layer from Background…	背景からレイヤーへ…
 	Layer Knocks Out Drop Shadow	レイヤーでドロップシャドウを抜く
 	Layer Mask	レイヤーマスク
+	Layer mask	レイヤーマスク
 	Layer Mask Display Options…	レイヤーマスクの表示オプション…
 	Layer Mask Hides Effects	レイヤーマスクで効果を隠す
 	Layer Properties	レイヤープロパティ
@@ -1711,6 +1725,17 @@ cameraData	Lens	レンズ
 	Letter Spacing	文字間隔
 	Level Based	レベル基準
 	Levels	レベル補正
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	このセッションでは Lienzo がシステムのクリップボードにアクセスできません。Wayland では、Flatpak のサンドボックスが他のアプリの画像を読み取るためのプロトコルを隠します。
+	Lienzo Defaults	Lienzo 初期設定
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	このコンピューターで、別の画像編集アプリのキーボードショートカットセット {set} が見つかりました。{n} 個のショートカットが Lienzo と異なります。読み込みますか？
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo は CPU で画像を合成しています。ウィンドウは引き続きグラフィックスアダプターを使用する場合があります。
+	Lienzo Manages Colors	Lienzo でカラーを管理
+	Lienzo on GitHub	GitHub 上の Lienzo
+	Lienzo Website	Lienzo の Web サイト
+	Lienzo website	Lienzo の Web サイト
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust で書かれた、オープンソースのネイティブ画像エディター。
+	Lienzo — Screen Color Picker	Lienzo — スクリーンカラーピッカー
 	Ligature	合字
 cameraRaw	Light	ライト
 fontWeight	Light	細字
@@ -1771,6 +1796,7 @@ cameraRaw	Lights	明部
 	Load settings from a Camera Raw .xmp file	Camera Raw の .xmp ファイルから設定を読み込む
 	Load Settings…	設定を読み込み…
 	Load the brush after each stroke	ストロークごとにブラシに補充
+	Load transparency as alpha channel	透明部分をアルファチャンネルとして読み込む
 	Loaded contours from {file}	{file} からカーブを読み込みました
 	Loaded RAW Develop settings from {file}	{file} から RAW現像 の設定を読み込みました
 	Loaded RAW Develop settings from {file} ({n} not supported)	{file} から RAW現像 の設定を読み込みました（未対応: {n}）
@@ -1911,6 +1937,7 @@ fontWeight	Medium	中間
 	Minimum Diameter	最小の直径
 	Minimum Roundness	最小の真円率
 	Minimum…	最小値…
+	Mipmaps as separate layers	ミップマップを個別のレイヤーとして
 	Missing delete command	削除コマンドがありません
 	Missing glyph protection	字形欠落の保護
 	Missing Profiles: Ask When Opening	プロファイルなし: 開くときに確認
@@ -1959,9 +1986,15 @@ cameraData	Model	モデル
 	My Brushes	マイブラシ
 	name	名前
 	Name (A–Z)	名前 (A–Z)
+	Native approximation	ネイティブによる近似
+	Native capability limit	ネイティブ機能の制限
+	Native equivalent	ネイティブの同等表現
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland ではネイティブのファイルドラッグ＆ドロップはまだ利用できません。[ファイル › 開く] を使うか、ファイルマネージャーで画像をコピーして {paste} で貼り付けてください。
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Wayland ではネイティブのファイルのドラッグ&ドロップにまだ対応していません。ファイル › 開く を使うか、XWayland 上で `WAYLAND_DISPLAY= photocraft` として Lienzo を実行してください。
 	Native file drag-and-drop is unavailable	Wayland ではネイティブのファイルドラッグ＆ドロップを利用できません
+	Native layer {id} (removed; historical reference)	ネイティブレイヤー {id}（削除済み・過去の参照）
+	Native layer: {name}	ネイティブレイヤー: {name}
+	Native rules	ネイティブのルール
 	Nearest Neighbor	ニアレストネイバー
 	Nearest neighbor	ニアレストネイバー
 	Nearest Neighbor (hard edges)	ニアレストネイバー (ハードエッジ)
@@ -2029,7 +2062,9 @@ cameraData	Model	モデル
 	No character style	文字スタイルなし
 	No Color Management	カラーマネジメントなし
 	No contributor data was built into this copy.	このコピーにはコントリビューターのデータが含まれていません。
+	No conversion report was recorded.	変換レポートは記録されていません。
 	No document	ドキュメントなし
+	No entries on this page.	このページに項目はありません。
 	No favorite fonts yet: click the star beside a font to add it.	お気に入りのフォントはまだありません。フォントの横の星をクリックして追加してください。
 	No fonts match these filters.	このフィルターに一致するフォントはありません。
 	No Layer Comps	レイヤーカンプなし
@@ -2056,6 +2091,7 @@ cameraData	Model	モデル
 	Noise Luminance	ノイズ (輝度)
 	Noise Luminance Detail	ノイズ (輝度のディテール)
 	Noise Reduction	ノイズ軽減
+	Nonessential data skipped	必須でないデータを省略
 	Nonlinear History	非線形ヒストリー
 	Normal tip	通常の先端
 	Not a web color: click for the nearest web color	Web カラーではありません: クリックすると最も近い Web カラーになります
@@ -2104,10 +2140,12 @@ cameraData	Model	モデル
 	Open As	形式を指定して開く
 	Open as smart object	スマートオブジェクトとして開く
 	Open As…	形式を指定して開く…
+	Open cancelled	開くのをキャンセルしました
 	Open color-less EXR as ACEScg	色空間のないEXRをACEScgとして開く
 	Open documents as tabs	ドキュメントをタブで開く
 	Open Document…	開く…
 	Open EXR Parts…	EXRパートを開く…
+	Open failed: {error}	開くのに失敗しました: {error}
 	Open paths use centered strokes	開いたパスの線は中央に配置されます
 	open source	オープンソース
 	Open the release page to choose an installer for your system.	リリースページでお使いのシステム用のインストーラーを選択してください。
@@ -2216,17 +2254,6 @@ cameraData	Model	モデル
 	Photo (8 × 10 in)	写真 (8 × 10 in)
 	Photo Filter	写真フィルター
 	Photo Filter…	写真フィルター…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	このセッションでは Lienzo がシステムのクリップボードにアクセスできません。Wayland では、Flatpak のサンドボックスが他のアプリの画像を読み取るためのプロトコルを隠します。
-	Lienzo Defaults	Lienzo 初期設定
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	このコンピューターで、別の画像編集アプリのキーボードショートカットセット {set} が見つかりました。{n} 個のショートカットが Lienzo と異なります。読み込みますか？
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo は CPU で画像を合成しています。ウィンドウは引き続きグラフィックスアダプターを使用する場合があります。
-	Lienzo Manages Colors	Lienzo でカラーを管理
-	Lienzo on GitHub	GitHub 上の Lienzo
-	Lienzo Website	Lienzo の Web サイト
-	Lienzo website	Lienzo の Web サイト
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust で書かれた、オープンソースのネイティブ画像エディター。
-	Lienzo — Screen Color Picker	Lienzo — スクリーンカラーピッカー
 	Photography	写真
 	Photomerge	写真を貼り合わせ
 	Photomerge…	写真を貼り合わせ…
@@ -2292,6 +2319,7 @@ cameraData	Model	モデル
 	Posterize…	ポスタリゼーション…
 	PostScript (72 points/inch)	PostScript (72 ポイント/インチ)
 	Precise	精密
+	Precision conversion	精度変換
 	Presentation	プレゼンテーション
 	Preserve Details	ディテールを保持
 	Preserve details	ディテールを保持
@@ -2521,6 +2549,7 @@ fontWeight	Regular	標準
 	Resolution: {dpi} pixels/inch	解像度: {dpi} ピクセル/インチ
 	Resolve Missing Fonts	不足しているフォントを解決
 	Resolve Missing Fonts…	不足しているフォントを解決…
+	Resource unavailable	リソースを利用できません
 	Response curve	応答カーブ
 	Restore	元に戻す (縮小)
 	Restore All	すべて復元
@@ -2531,6 +2560,8 @@ fontWeight	Regular	標準
 	Restore Original Edge	元のエッジを復元
 	Restore original size	元のサイズに戻す
 	Restrictive (Web)	制限 (Web)
+	Retained, not applied	保持済み・未適用
+	Retention limit	保持容量の上限
 	Reticulation	粒状化
 	Retry GPU	GPU を再試行
 	Retry GPU requires a restart. Save your work first.	GPU の再試行には再起動が必要です。先に作業を保存してください。
@@ -2912,6 +2943,7 @@ curves	Smooth	スムーズ
 	Source Channel	ソースのチャンネル
 	Source Files	ソースファイル
 	Source Invert	ソースを反転
+	Source item	元の項目
 	Source Layer	ソースレイヤー
 	Source1 Channel	ソース 1 のチャンネル
 	Source1 Invert	ソース 1 を反転
@@ -3197,6 +3229,8 @@ fontWeight	Thin	極細
 	Units & Rulers	単位・定規
 	Units & Rulers…	単位・定規…
 	Unix	Unix
+	Unknown outcome	不明な処理結果
+	Unknown reason	不明な理由
 	Unlink Layer Mask	レイヤーマスクのリンクを解除
 	Unlink the mask from the layer	マスクとレイヤーのリンクを解除
 	Unlock: picking a preset replaces these settings	ロック解除: プリセットを選ぶとこの設定は置き換わります
@@ -3360,12 +3394,14 @@ fontWeight	Thin	極細
 	Zoom with trackpad pinch	トラックパッドのピンチでズーム
 	{added}, {removed} subtracted	{added}、除外 {removed} 個
 	{file} is not a style library (.asl)	{file} はスタイルライブラリ (.asl) ではありません
+	{first}–{last} of {total}	{total}件中 {first}–{last}件
 	{key} to subtract	{key} で削除
 	{key}-click to set the source	{key}+クリックでソースを設定
 	{label} is writing the file and can no longer be canceled	{label} はファイルを書き込み中のため、キャンセルできません
 	{message} ({note})	{message}（{note}）
 	{mode} Color · {bits} bit	{mode} カラー · {bits} ビット
 	{name} (Photoshop)	{name}（Photoshop）
+	{name} ({width} × {height})	{name}（{width} × {height}）
 	{name} can't keep everything in this document	{name} にはこのドキュメントの内容をすべて保存できません
 	{name} options	{name} のオプション
 	{name} Properties	{name} のプロパティ
@@ -3377,6 +3413,7 @@ fontWeight	Thin	極細
 @plural	{n} item|{n} items	{n} 件
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	このカンプに記録されたレイヤー {n} 個が削除されました。カンプを更新するか、警告を消去してください。
 @plural	{n} layer|{n} layers	{n} レイヤー
+@plural	{n} mip level|{n} mip levels	{n} MIPレベル
 	{n} of {max} sample points	{max} 個中 {n} 個のサンプルポイント
 @plural	{n} plane|{n} planes	{n} 個の平面
 @plural	{n} preset|{n} presets	{n} 個のプリセット

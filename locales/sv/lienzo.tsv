@@ -73,6 +73,7 @@
 	95%	95 %
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PR:er, {commits} commits, +{added} / −{deleted} rader (Δ {delta}), +{binAdded} / −{binDeleted} binära resurser, {first} – {last}
 	A brush preset with this name already exists	Det finns redan en penselförinställning med det här namnet
+	A newer report format is retained. Its details cannot be displayed.	Ett nyare rapportformat har bevarats. Dess detaljer kan inte visas.
 	A picked document is no longer a grayscale document of the same size.	Ett av de valda dokumenten är inte längre ett gråskaledokument i samma storlek.
 	A picked document is no longer open.	Ett av de valda dokumenten är inte längre öppet.
 	A save to {name} is still running; try again when it finishes	En sparning till {name} pågår fortfarande; försök igen när den är klar
@@ -177,6 +178,8 @@
 	Allow Non-Linear History	Tillåt icke-linjär historik
 	Allow scripts to connect	Tillåt skript att ansluta
 	Alpha	Alfa
+	Alpha Percentile	Alfapercentil
+	Alpha Weighted	Alfaviktad
 	Alt-click a plane to set the clone source	Alt-klicka på ett plan för att ange klonkällan
 	Alt-click to define a source point to clone from	Alt-klicka för att ange en källpunkt att klona från
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-klicket gick till skrivbordsmiljön, som flyttar fönster med Alt-dra. Ställ in dess tangent för fönsterflytt på Super, eller lås Alt i Fönster › Modifieringstangenter.
@@ -668,6 +671,7 @@ cameraRaw	Color Mixer	Färgmixer
 	Color Noise Reduction	Brusreducering för färg
 	Color Overlay	Färgöverlägg
 	Color Overlay…	Färgöverlägg…
+	Color Percentile	Färgpercentil
 	Color picker	Färgväljare
 	Color Picker (Background Color)	Färgväljare (bakgrundsfärg)
 	Color Picker (Crop Shield Color)	Färgväljare (färg för beskärningsskydd)
@@ -724,6 +728,7 @@ cameraRaw	Color Priority	Färgprioritet
 	Confirm	Bekräfta
 	Confirm or cancel the open action step dialog first	Bekräfta eller avbryt den öppna dialogrutan för åtgärdssteget först
 	Conform	Anpassa
+	Connectivity	Konnektivitet
 	Consolidate All to Here	Samla alla här
 	Consolidate All to Tabs	Samla alla i flikar
 	Constant	Konstant
@@ -755,6 +760,7 @@ cameraRaw	Contrast	Kontrast
 	Control port	Kontrollport
 	Control:	Kontroll:
 	Conté Crayon	Conté-krita
+	Conversion not implemented	Konvertering inte implementerad
 	Convert for Smart Filters	Konvertera för smarta filter
 	Convert Frames > Video Layers	Konvertera bildrutor > videolager
 	Convert Point Tool	Verktyget Konvertera punkt
@@ -1082,6 +1088,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Disable Smart Filters	Inaktivera smarta filter
 	Disable Symmetry Path	Inaktivera symmetribana
 	Disabled	Inaktiverad
+	Disc	Skiva
 	Discard Changes	Ignorera ändringar
 	Discard Layers and Save a Copy	Släng lager och spara en kopia
 	Discard the embedded profile (don't color manage)	Ignorera den inbäddade profilen (ingen färghantering)
@@ -1181,6 +1188,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dynamiska färgreglage
 	Dynamics	Dynamik
+	Each	Var och en
 	East asian	Östasiatisk
 	East Asian Features	Östasiatiska funktioner
 	Edge Detection	Kantidentifiering
@@ -1730,6 +1738,7 @@ cameraRaw	Hue	Nyans
 	Import Brushes…	Importera penslar…
 	Import Brushes… (.abr or image)	Importera penslar… (.abr eller bild)
 	Import Brushes… (.abr)	Importera penslar… (.abr)
+	Import Conversion Report	Rapport om importkonvertering
 	Import Image	Importera bild
 	Import keyboard shortcuts?	Vill du importera kortkommandon?
 	Import Options	Importalternativ
@@ -1739,6 +1748,7 @@ cameraRaw	Hue	Nyans
 	Import Shortcuts…	Importera kortkommandon…
 	Import Styles…	Importera stilar…
 	Import Swatches…	Importera färgrutor…
+	Import-time outcomes. Editing uses native Lienzo rules.	Resultat vid import. Redigering följer PhotoCrafts inbyggda regler.
 	Imported	Importerad
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	Importerade {n} pensel från {file}|Importerade {n} penslar från {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Importerade {n} pensel från {group}|Importerade {n} penslar från {group}
@@ -1813,6 +1823,7 @@ cameraRaw	Hue	Nyans
 	Interval	Intervall
 	Invalid delete command	Ogiltigt borttagningskommando
 	Invalid guide layout	Ogiltig stödlinjelayout
+	Invalid optional data	Ogiltiga valfria data
 	Invalid panel layout; restored the default dock	Ogiltig panellayout; standarddockningen har återställts
 	Invalid {mode} profile	Ogiltig {mode}-profil
 	Inverse	Omvänd
@@ -1893,6 +1904,7 @@ fontWeight	Italic	Kursiv
 	Layer from Background…	Lager från bakgrund…
 	Layer Knocks Out Drop Shadow	Lagret sparar ut skuggan
 	Layer Mask	Lagermask
+	Layer mask	Lagermask
 	layer mask	lagermask
 	Layer Mask Display Options…	Visningsalternativ för lagermask…
 	Layer Mask Hides Effects	Lagermasken döljer effekter
@@ -1937,6 +1949,18 @@ cameraData	Lens	Objektiv
 	Level	Nivå
 	Level Based	Nivåbaserad
 	Level:	Nivå:
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo kommer inte åt systemets urklipp i den här sessionen. Under Wayland döljer en Flatpak-sandlåda protokollet som bilder från andra appar läses via.
+	Lienzo Defaults	Lienzo-standard
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo hittade din uppsättning kortkommandon {set} från en annan bildredigerare på den här datorn: {n} av dess kortkommandon skiljer sig från PhotoCrafts. Vill du importera den?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo använder CPU-bildkompositören. Fönstret kan fortfarande använda ditt grafikkort.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo fortsätter att försöka; tills en sparning lyckas går ändrade inställningar förlorade när programmet stängs.
+	Lienzo Manages Colors	Lienzo hanterar färger
+	Lienzo on GitHub	Lienzo på GitHub
+	Lienzo Website	PhotoCrafts webbplats
+	Lienzo website	PhotoCrafts webbplats
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — en inbyggd bildredigerare med öppen källkod, skriven i Rust.
+	Lienzo — Screen Color Picker	Lienzo — Skärmfärgväljare
 	Ligature	Ligatur
 	Light	Ljus
 cameraRaw	Light	Ljus
@@ -2231,9 +2255,15 @@ cameraData	Model	Modell
 	Multiple Flames Various Length	Flera lågor med olika längd
 	My Brushes	Mina penslar
 	name	namn
+	Native approximation	Inbyggd approximation
+	Native capability limit	Begränsning i inbyggd funktion
+	Native equivalent	Inbyggd motsvarighet
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Inbyggt dra och släpp av filer stöds inte på Wayland ännu. Använd Arkiv › Öppna, eller kopiera bilden i filhanteraren och klistra in den med {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Inbyggt dra och släpp av filer stöds inte på Wayland ännu. Använd Arkiv › Öppna, eller kör Lienzo under XWayland med `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Inbyggt dra och släpp av filer är inte tillgängligt
+	Native layer {id} (removed; historical reference)	Inbyggt lager {id} (borttaget; historisk referens)
+	Native layer: {name}	Inbyggt lager: {name}
+	Native rules	Inbyggda regler
 	Nearest	Närmaste
 	Nearest Neighbor	Närmaste granne
 	Nearest neighbor	Närmaste granne
@@ -2306,8 +2336,10 @@ cameraData	Model	Modell
 layerLabel	No Color	Ingen färg
 	No Color Management	Ingen färghantering
 	No contributor data was built into this copy.	Ingen information om medverkande är inbyggd i den här kopian.
+	No conversion report was recorded.	Ingen konverteringsrapport registrerades.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Ingen egen form ”{name}”: välj en i alternativfältet eller Fönster › Former
 	No Dither	Ingen dithering
+	No entries on this page.	Inga poster på denna sida.
 	No favorite fonts yet: click the star beside a font to add it.	Inga favoritteckensnitt än: klicka på stjärnan bredvid ett teckensnitt för att lägga till det.
 	No fonts match these filters.	Inga teckensnitt matchar de här filtren.
 	No Image	Ingen bild
@@ -2341,6 +2373,7 @@ layerLabel	No Color	Ingen färg
 	Noise Reduction	Brusreducering
 cameraRaw	Noise Reduction	Brusreducering
 	none	ingen
+	Nonessential data skipped	Icke nödvändiga data hoppades över
 	Nonlinear History	Icke-linjär historik
 	Normal tip	Normal spets
 	Not a web color: click for the nearest web color	Inte en webbfärg: klicka för närmaste webbfärg
@@ -2539,18 +2572,6 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Photo Filter	Fotofilter
 	Photo Filter…	Fotofilter…
 	Photocopy	Fotokopia
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo kommer inte åt systemets urklipp i den här sessionen. Under Wayland döljer en Flatpak-sandlåda protokollet som bilder från andra appar läses via.
-	Lienzo Defaults	Lienzo-standard
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo hittade din uppsättning kortkommandon {set} från en annan bildredigerare på den här datorn: {n} av dess kortkommandon skiljer sig från PhotoCrafts. Vill du importera den?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo använder CPU-bildkompositören. Fönstret kan fortfarande använda ditt grafikkort.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo fortsätter att försöka; tills en sparning lyckas går ändrade inställningar förlorade när programmet stängs.
-	Lienzo Manages Colors	Lienzo hanterar färger
-	Lienzo on GitHub	Lienzo på GitHub
-	Lienzo Website	PhotoCrafts webbplats
-	Lienzo website	PhotoCrafts webbplats
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — en inbyggd bildredigerare med öppen källkod, skriven i Rust.
-	Lienzo — Screen Color Picker	Lienzo — Skärmfärgväljare
 	Photography	Fotografi
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -2626,6 +2647,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Posterize…	Posterisera…
 	PostScript (72 points/inch)	PostScript (72 punkter/tum)
 	Precise	Exakt
+	Precision conversion	Precisionskonvertering
 	Preferences can't be saved	Inställningarna kan inte sparas
 	Preferences saved	Inställningarna har sparats
 	Preferences were reset: {error}	Inställningarna återställdes: {error}
@@ -2890,6 +2912,7 @@ fontWeight	Regular	Normal
 	Resolution: {dpi} pixels/inch	Upplösning: {dpi} pixlar/tum
 	Resolve Missing Fonts	Lös saknade teckensnitt
 	Resolve Missing Fonts…	Lös saknade teckensnitt…
+	Resource unavailable	Resursen är inte tillgänglig
 	Response curve	Responskurva
 	Restart	Starta om
 	Restart Required	Omstart krävs
@@ -2902,6 +2925,8 @@ fontWeight	Regular	Normal
 	Restore original size	Återställ ursprunglig storlek
 	Restrictive (Web)	Begränsad (webb)
 	Resume	Återuppta
+	Retained, not applied	Bevarat, inte tillämpat
+	Retention limit	Bevarandegräns
 	Reticulation	Retikulering
 	Retry	Försök igen
 	Retry GPU	Försök med GPU igen
@@ -3323,6 +3348,7 @@ curves	Smooth	Jämna ut
 	Source Channel	Källkanal
 	Source Files	Källfiler
 	Source Invert	Invertera källa
+	Source item	Källobjekt
 	Source Layer	Källager
 	Source1 Channel	Kanal för källa 1
 	Source1 Invert	Invertera källa 1
@@ -3650,6 +3676,8 @@ cameraRaw	Tone Histogram	Tonhistogram
 	Units & Rulers…	Enheter och linjaler…
 	Unix	Unix
 	unknown	okänd
+	Unknown outcome	Okänt resultat
+	Unknown reason	Okänd orsak
 	unknown type	okänd typ
 	Unlink	Ta bort länk
 	Unlink Layer Mask	Ta bort länk till lagermask
@@ -3849,6 +3877,7 @@ navigator	Zoom	Zoom
 	Zoom with trackpad pinch	Zooma genom att nypa på styrplattan
 	{added}, {removed} subtracted	{added}, {removed} subtraherade
 	{file} is not a style library (.asl)	{file} är inte ett stilbibliotek (.asl)
+	{first}–{last} of {total}	{first}–{last} av {total}
 	{index} of {total}	{index} av {total}
 	{key} to subtract	{key} för att subtrahera
 	{key}-click to set the source	{key}-klicka för att ange källan

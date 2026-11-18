@@ -48,6 +48,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	ບໍ່ສາມາດຍ້າຍບຸກມາກເຂົ້າໄປໄວ້ໃນຕົວມັນເອງໄດ້
 	A button	ປຸ່ມ
+template	A calm two-column page about you	ໜ້າສອງຖັນທີ່ສະຫງົບກ່ຽວກັບທ່ານ
+template	A clean letterhead and a page to write on	ຫົວຈົດໝາຍທີ່ສະອາດ ແລະ ໜ້າສຳລັບຂຽນ
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	ແອັບພລິເຄຊັນ PDF ໂອເພນຊອດແບບ clean-room ທີ່ຂຽນດ້ວຍ Rust. ພາຍໃຕ້ສັນຍາອະນຸຍາດ MIT ຫຼື Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	ບໍ່ສາມາດຄຳນວນສີໜຶ່ງໃນໜ້ານີ້ໄດ້ ຈຶ່ງສະແດງດ້ວຍສີສຳຮອງ.
 	A cover on the scanner is open.	A cover on the scanner is open.
@@ -55,6 +57,7 @@
 	a document must keep at least one page	ເອກະສານຕ້ອງເຫຼືອໄວ້ຢ່າງໜ້ອຍໜຶ່ງໜ້າ
 	A document needs at least one page: copy instead	ເອກະສານຕ້ອງມີຢ່າງໜ້ອຍໜຶ່ງໜ້າ: ໃຫ້ສຳເນົາແທນ
 	A form field has additional actions	ຊ່ອງຟອມມີການກະທຳເພີ່ມເຕີມ
+template	A landscape page to recognise an achievement	ໜ້າແນວນອນເພື່ອຍົກຍ້ອງຜົນສຳເລັດ
 	A link	ລິ້ງ
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	ໂລໂກ້ ຫຼື ຊື່ ຢູ່ທາງຊ້າຍຂອງແທັບ, ບ່ອນທີ່ແຖບຫົວຂໍ້ຈະສະແດງ: ຂອງ Papel ເອງ ຫຼື ຂອງບໍລິສັດທ່ານ.
@@ -67,6 +70,7 @@
 	A stream refers to an external file	ສະຕຣີມອ້າງອີງເຖິງໄຟລ໌ພາຍນອກ
 	A stream uses LZW compression	ສະຕຣີມໃຊ້ການບີບອັດແບບ LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	ບົດສະຫຼຸບຫຍໍ້ອະທິບາຍເຖິງຈຸດປະສົງ ແລະ ໂຄງຮ່າງຂອງຕາຕະລາງ. ເພີ່ມຄຸນລັກສະນະ Summary ໃສ່ແຕ່ລະຕາຕະລາງ.
+template	A week of hours, day by day	ຊົ່ວໂມງໜຶ່ງອາທິດ ມື້ຕໍ່ມື້
 	About	ກ່ຽວກັບ
 	About Papel	ກ່ຽວກັບ Papel
 	About {app}	ກ່ຽວກັບ {app}
@@ -234,6 +238,7 @@
 	An embedded file has no AFRelationship	ໄຟລ໌ຝັງບໍ່ມີ AFRelationship
 	An image asks to be interpolated	ຮູບພາບຮ້ອງຂໍໃຫ້ມີການແຊກແຊງຄ່າສີ (interpolate)
 	An image has alternates or OPI information	ຮູບພາບມີຮູບສຳຮອງ ຫຼື ຂໍ້ມູນ OPI
+template	An offer with terms and a place to accept it	ຂໍ້ສະເໜີພ້ອມເງື່ອນໄຂ ແລະ ບ່ອນຍອມຮັບ
 	An open-source PDF workbench — local, private, and scriptable.	ເຄື່ອງມືຈັດການ PDF ແບບໂອເພນຊອຣ໌ສ — ເຮັດວຽກໃນເຄື່ອງ, ເປັນສ່ວນຕົວ ແລະ ຂຽນສະຄຣິບໄດ້.
 	and {n} more	ແລະ ອີກ {n} ລາຍການ
 	Angle	ມຸມ
@@ -283,6 +288,7 @@
 	Attachments	ໄຟລ໌ແນບ
 	Attachments panel	ແຜງໄຟລ໌ແນບ
 	Attachments Panel and Page	ແຜງໄຟລ໌ແນບ ແລະ ໜ້າ
+template	Attendees, decisions and who does what by when	ຜູ້ເຂົ້າຮ່ວມ ມະຕິ ແລະ ໃຜເຮັດຫຍັງພາຍໃນເວລາໃດ
 	Audit space usage	ກວດສອບການໃຊ້ພື້ນທີ່
 	Audit space usage…	ກວດສອບການໃຊ້ພື້ນທີ່…
 	August	ສິງຫາ
@@ -352,6 +358,7 @@
 	Bring your own model (off by default)	ໃຊ້ໂມເດວຂອງທ່ານເອງ (ປິດໄວ້ເປັນຄ່າເລີ່ມຕົ້ນ)
 	Browser's print dialog	ກ່ອງຂໍ້ຄວາມການພິມຂອງບຣາວເຊີ
 	Browse…	ເລືອກເບິ່ງ…
+template	Business	ທຸລະກິດ
 	Butt	ຮາບພຽງ
 	Button	ປຸ່ມ
 	Button is checked by default	ເລືອກປຸ່ມເປັນຄ່າເລີ່ມຕົ້ນ
@@ -362,6 +369,7 @@
 	Calculate	ຄຳນວນ
 	Calibrate from two points	ປັບທຽບມາດຕາສ່ວນຈາກສອງຈຸດ
 	Callout	ຄຳບັນຍາຍຊີ້ບອກ
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	ໜ້າສຳເລັດຮູບທີ່ສະຫງົບ ແລະ ຕື່ມໄດ້ທັນທີ. ແຕ່ລະໜ້າເປັນ PDF ທຳມະດາທີ່ມີຊ່ອງແບບຟອມຈິງ.
 	Can't be read: {e}	ບໍ່ສາມາດອ່ານໄດ້: {e}
 	Cancel	ຍົກເລີກ
 	Cancel drawing	ຍົກເລີກການແຕ້ມ
@@ -380,6 +388,7 @@
 	Centre	ຈັດເຄິ່ງກາງ
 	Centre point	ຈຸດສູນກາງ
 	Centre points	ຈຸດສູນກາງ
+template	Certificate	ໃບຢັ້ງຢືນ
 	Certificate Viewer	ຕົວເບິ່ງໃບຢັ້ງຢືນ
 	Certificates	ໃບຢັ້ງຢືນ
 	Certified by {by}	ຢັ້ງຢືນໂດຍ {by}
@@ -440,6 +449,7 @@
 	Checking Options ({on} of 32 in all categories)	ຕົວເລືອກການກວດສອບ ({on} ຈາກທັງໝົດ 32 ລາຍການໃນທຸກໝວດ)
 	Checking pages…	ກຳລັງກວດສອບໜ້າ…
 	Checking the scanner…	Checking the scanner…
+template	Checklist	ລາຍການກວດສອບ
 	Checkmark	ເຄື່ອງໝາຍຖືກ
 	Choose a folder for the exported files	ເລືອກໂຟນເດີສຳລັບໄຟລ໌ທີ່ສົ່ງອອກ
 	Choose a folder for the extracted pages	ເລືອກໂຟນເດີສຳລັບໜ້າທີ່ແຍກອອກມາ
@@ -563,6 +573,7 @@
 	Connected lines	ເສັ້ນເຊື່ອມຕໍ່
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	ຄອນໂຊລ
+template	Contact details, choices and a signature	ຂໍ້ມູນຕິດຕໍ່ ຕົວເລືອກ ແລະ ລາຍເຊັນ
 	Content copying	ການສຳເນົາເນື້ອໃນ
 	Content copying for accessibility	ການສຳເນົາເນື້ອໃນເພື່ອການເຂົ້າເຖິງ
 	Content Streams	ສະຕຣີມເນື້ອຫາ
@@ -677,6 +688,7 @@
 	Crop pages	ຕັດຂອບໜ້າ
 	Cross	ເຄື່ອງໝາຍກາກະບາດ
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	ຄຳສຳຄັນ ບັນທຶກ ແລະ ສະຫຼຸບ ໃນສາມສ່ວນ
 	Currency symbol:	ສັນຍະລັກສະກຸນເງິນ:
 	Current page	ໜ້າປະຈຸບັນ
 	Current page ({n})	ໜ້າປັດຈຸບັນ ({n})
@@ -813,6 +825,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	ໂຄງສ້າງເອກະສານມີລຳດັບການອ່ານຕາມເຫດຜົນ
 	Document Title	ຊື່ເອກະສານ
 	Document title is showing in title bar	ຊື່ເອກະສານກຳລັງສະແດງຢູ່ແຖບຫົວຂໍ້
+	Document: {name}	ເອກະສານ: {name}
 	Documents	ເອກະສານ
 	Documents and view	ເອກະສານ ແລະ ການເບິ່ງ
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	ເອກະສານທີ່ມີຫຼາຍກວ່າ 20 ໜ້າຕ້ອງມີບຸກມາກເພື່ອນຳທາງ. ເພີ່ມບຸກມາກສຳລັບພາກສ່ວນຫຼັກ.
@@ -947,6 +960,7 @@ key	Esc	Esc
 	Expand tag	ຂະຫຍາຍແທັກ
 	Expand top-level bookmarks	ຂະຫຍາຍບຸກມາກລະດັບເທິງສຸດ
 	Expand {folder}	ຂະຫຍາຍ {folder}
+template	Expense report	ລາຍງານຄ່າໃຊ້ຈ່າຍ
 	Explain	ອະທິບາຍ
 	Export	ສົ່ງອອກ
 	Export & Convert	ສົ່ງອອກ ແລະ ປ່ຽນຮູບແບບ
@@ -1126,6 +1140,7 @@ scroll speed	Fast	ໄວ
 	Format text	ຈັດຮູບແບບຂໍ້ຄວາມ
 	Format:	ຮູບແບບ:
 	Forms	ຟອມ
+template	Forms	ແບບຟອມ
 	Forms & Signatures	ຟອມ & ລາຍເຊັນ
 	Forms and signing	ຟອມ ແລະ ການເຊັນ
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	ສູດຄິດໄລ່ ແລະ ອົງປະກອບທີ່ບໍ່ແມ່ນຂໍ້ຄວາມທີ່ຄ້າຍຄືກັນຕ້ອງມີຂໍ້ຄວາມທົດແທນ. ເພີ່ມຂໍ້ຄວາມທົດແທນໃຫ້ອົງປະກອບເຫຼົ່ານັ້ນ.
@@ -1192,8 +1207,8 @@ scroll speed	Fast	ໄວ
 	Hide layer	ເຊື່ອງຊັ້ນຂໍ້ມູນ
 	Hide menu bar	ເຊື່ອງແຖບເມນູ
 	Hide Others	ເຊື່ອງອື່ນໆ
-	Hide password	ເຊື່ອງລະຫັດຜ່ານ
 	Hide Papel	ເຊື່ອງ Papel
+	Hide password	ເຊື່ອງລະຫັດຜ່ານ
 	Hide template {name}	ເຊື່ອງແມ່ແບບ {name}
 	Hide toolbars	ເຊື່ອງແຖບເຄື່ອງມື
 	Hide window controls	ເຊື່ອງປຸ່ມຄວບຄຸມປ່ອງຢ້ຽມ
@@ -1289,6 +1304,7 @@ key	Home	Home
 	Inverted page background	ພື້ນຫຼັງໜ້າທີ່ປີ້ນສີ
 	Inverted text	ຂໍ້ຄວາມທີ່ປີ້ນສີ
 	Invisible Rectangle	ຮູບສີ່ແຈສາກທີ່ເບິ່ງບໍ່ເຫັນ
+template	Invoice	ໃບແຈ້ງໜີ້
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	ຕາຕະລາງທີ່ບໍ່ສະໝ່ຳສະເໝີຈະເຮັດໃຫ້ການນຳທາງລະຫວ່າງຕາລາງສັບສົນ. ກຳນົດໃຫ້ທຸກແຖວມີຈຳນວນຕາລາງເທົ່າກັນ (ລວມທັງການລວມຕາລາງ).
 	is available	ໃຊ້ງານໄດ້
 	is not available yet	ຍັງບໍ່ທັນສາມາດໃຊ້ງານໄດ້ເທື່ອ
@@ -1302,6 +1318,8 @@ key	Home	Home
 	Italic	ຕົວອຽງ
 	Item List	ລາຍຊື່ລາຍການ
 	Item:	ລາຍການ:
+template	Itemised expenses with a total to approve	ຄ່າໃຊ້ຈ່າຍແຍກລາຍການພ້ອມຍອດລວມເພື່ອອະນຸມັດ
+template	Itemised, with totals and payment notes	ແຍກລາຍການ ພ້ອມຍອດລວມ ແລະ ໝາຍເຫດການຊຳລະ
 	Items marked Ready work today.	ລາຍການທີ່ໝາຍວ່າ ພ້ອມແລ້ວ ສາມາດໃຊ້ງານໄດ້ໃນຕອນນີ້.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.
 	Its security settings don't allow copying pages	ການຕັ້ງຄ່າຄວາມປອດໄພບໍ່ອະນຸຍາດໃຫ້ສຳເນົາໜ້າ
@@ -1309,8 +1327,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	ຄອນໂຊລ JavaScript
 	JavaScript console…	ຄອນໂຊລ JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ຖືກປິດຢູ່ (ການຕັ້ງຄ່າ > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript ຖືກປິດຢູ່ (ການຕັ້ງຄ່າ → JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ຖືກປິດຢູ່ (ການຕັ້ງຄ່າ > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript ຖືກປິດໂດຍຜູ້ເບິ່ງແຍງລະບົບຂອງທ່ານ.
 	JavaScript, e.g. getField("total").value	JavaScript ເຊັ່ນ getField("total").value
 	JBIG2 (lossless)	JBIG2 (ບໍ່ສູນເສຍ)
@@ -1367,6 +1385,7 @@ key	Home	Home
 	Left out: {names}	ຍົກເວັ້ນ: {names}
 	Left:	ຊ້າຍ:
 	less than a minute left	ເຫຼືອບໍ່ເຖິງໜຶ່ງນາທີ
+template	Letter	ຈົດໝາຍ
 	LI must be a child of L	LI ຕ້ອງເປັນອົງປະກອບລູກຂອງ L
 	Light	ແຈ້ງ
 	Light blue	ຟ້າອ່ອນ
@@ -1472,6 +1491,7 @@ key	Home	Home
 	Measurement snapping	ການດູດຈັບການວັດແທກ
 	Measuring tool	ເຄື່ອງມືວັດແທກ
 	Medium	ປານກາງ
+template	Meeting minutes	ບົດບັນທຶກກອງປະຊຸມ
 	Menu	ເມນູ
 	Merge all windows	ລວມໜ້າຕ່າງທັງໝົດ
 	Merge data files into spreadsheet…	ຮວມໄຟລ໌ຂໍ້ມູນເຂົ້າໃນສະເປຣດຊີດ…
@@ -1799,6 +1819,16 @@ animation effects	On	ເປີດ
 	Pages: {k} of {n}	ໜ້າ: {k} ຈາກ {n}
 	Pan & zoom	ເລື່ອນ ແລະ ຊູມ
 	Panels	ແຜງ
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel ບໍ່ໄດ້ປິດລົງຢ່າງປົກກະຕິ. ເອກະສານເຫຼົ່ານີ້ມີການປ່ຽນແປງທີ່ຖືກບັນທຶກອັດຕະໂນມັດໄວ້:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel ກຳລັງແຕ້ມສະແດງຜົນໂດຍບໍ່ໃຊ້ໜ່ວຍປະມວນຜົນກຣາບຟິກ, ເຊິ່ງອາດເຮັດໃຫ້ຊ້າ. ການອັບເດດໄດຣເວີກຣາບຟິກອາດຊ່ວຍໄດ້.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ຊອກຫາຫ້ອງສະໝຸດທີ່ຜູ້ຜະລິດອຸປະກອນຕິດຕັ້ງ. ເລືອກອັນໜຶ່ງສະເພາະເມື່ອບໍ່ພົບອຸປະກອນຂອງທ່ານ.
+	Papel on GitHub	Papel ເທິງ GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel ເປີດໜ້າຂອງຜູ້ໃຫ້ບໍລິການ ເຊິ່ງທ່ານເຂົ້າສູ່ລະບົບດ້ວຍ CPF, PIN ແລະ ລະຫັດໃຊ້ຄັ້ງດຽວ.
+	Papel web page	ໜ້າເວັບ Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel ເຮັດວຽກແບບອອບລາຍ. ບໍ່ມີການສົ່ງຂໍ້ມູນການໃຊ້ງານ, ບໍ່ຕ້ອງມີບັນຊີ ແລະ ບໍ່ມີການປະມວນຜົນເທິງຄລາວ ເວັ້ນເສຍແຕ່ທ່ານຈະເພີ່ມຜູ້ໃຫ້ບໍລິການ.
+	Papel {c} is up to date.	Papel {c} ເປັນເວີຊັນລ່າສຸດແລ້ວ.
+	Papel {v} is available.	ມີ Papel {v} ພ້ອມໃຫ້ໃຊ້ງານແລ້ວ.
+	Papel's own	ຂອງ Papel ເອງ
 	Paper:	ເຈ້ຍ:
 	Part of	ສ່ວນໜຶ່ງຂອງ
 	Part of this page isn't shown: its content goes past the most Papel draws for one page.	ບາງສ່ວນຂອງໜ້ານີ້ບໍ່ໄດ້ສະແດງ: ເນື້ອຫາຂອງມັນເກີນຂີດສູງສຸດທີ່ Papel ແຕ້ມສຳລັບໜຶ່ງໜ້າ.
@@ -1827,21 +1857,12 @@ animation effects	On	ເປີດ
 	PDF, images and text	PDF, ຮູບພາບ ແລະ ຂໍ້ຄວາມ
 	PDF, images, text and Office documents	PDF, ຮູບພາບ, ຂໍ້ຄວາມ ແລະ ເອກະສານ Office
 	PDF/A…	PDF/A…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel ບໍ່ໄດ້ປິດລົງຢ່າງປົກກະຕິ. ເອກະສານເຫຼົ່ານີ້ມີການປ່ຽນແປງທີ່ຖືກບັນທຶກອັດຕະໂນມັດໄວ້:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel ກຳລັງແຕ້ມສະແດງຜົນໂດຍບໍ່ໃຊ້ໜ່ວຍປະມວນຜົນກຣາບຟິກ, ເຊິ່ງອາດເຮັດໃຫ້ຊ້າ. ການອັບເດດໄດຣເວີກຣາບຟິກອາດຊ່ວຍໄດ້.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ຊອກຫາຫ້ອງສະໝຸດທີ່ຜູ້ຜະລິດອຸປະກອນຕິດຕັ້ງ. ເລືອກອັນໜຶ່ງສະເພາະເມື່ອບໍ່ພົບອຸປະກອນຂອງທ່ານ.
-	Papel on GitHub	Papel ເທິງ GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel ເປີດໜ້າຂອງຜູ້ໃຫ້ບໍລິການ ເຊິ່ງທ່ານເຂົ້າສູ່ລະບົບດ້ວຍ CPF, PIN ແລະ ລະຫັດໃຊ້ຄັ້ງດຽວ.
-	Papel web page	ໜ້າເວັບ Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel ເຮັດວຽກແບບອອບລາຍ. ບໍ່ມີການສົ່ງຂໍ້ມູນການໃຊ້ງານ, ບໍ່ຕ້ອງມີບັນຊີ ແລະ ບໍ່ມີການປະມວນຜົນເທິງຄລາວ ເວັ້ນເສຍແຕ່ທ່ານຈະເພີ່ມຜູ້ໃຫ້ບໍລິການ.
-	Papel {c} is up to date.	Papel {c} ເປັນເວີຊັນລ່າສຸດແລ້ວ.
-	Papel {v} is available.	ມີ Papel {v} ພ້ອມໃຫ້ໃຊ້ງານແລ້ວ.
-	Papel's own	ຂອງ Papel ເອງ
 	People may need more time to respond. Check that nothing has a time limit.	ຜູ້ໃຊ້ອາດຕ້ອງການເວລາເພີ່ມເຕີມໃນການຕອບສະໜອງ. ກວດສອບໃຫ້ແນ່ໃຈວ່າບໍ່ມີສິ່ງໃດກຳນົດເວລາ.
 	Percentage	ເປີເຊັນ
 	Perimeter	ລວງຮອບ
 	Permissions password	ລະຫັດຜ່ານການອະນຸຍາດ
 	Permitted actions after certifying	ການກະທຳທີ່ອະນຸຍາດຫຼັງຈາກການຢັ້ງຢືນ
+template	Personal	ສ່ວນຕົວ
 	Phone Number	ເບີໂທລະສັບ
 	Phone Numbers	ເບີໂທລະສັບ
 	Photo	ຮູບຖ່າຍ
@@ -1932,6 +1953,7 @@ animation effects	On	ເປີດ
 	Privacy	ຄວາມເປັນສ່ວນຕົວ
 	Private data of other applications	ຂໍ້ມູນສ່ວນຕົວຂອງແອັບພລິເຄຊັນອື່ນ
 	product (x)	ຜົນຄູນ (×)
+template	Proof of payment, with the way it was paid	ຫຼັກຖານການຊຳລະພ້ອມວິທີຊຳລະ
 	Properties…	ຄຸນສົມບັດ…
 	Protect	ປ້ອງກັນ
 	Protect & Standardize	ປ້ອງກັນ & ມາດຕະຖານ
@@ -1948,6 +1970,7 @@ animation effects	On	ເປີດ
 	Quality	ຄຸນນະພາບ
 	Quit Papel	ອອກຈາກ Papel
 	Quit {app}	ອອກຈາກ {app}
+template	Quote	ໃບສະເໜີລາຄາ
 	Radio	ປຸ່ມເລືອກທາງດຽວ
 	Radio button	ປຸ່ມຕົວເລືອກ
 	Radio Button Properties	ຄຸນສົມບັດຂອງປຸ່ມຕົວເລືອກ
@@ -1964,6 +1987,7 @@ animation effects	On	ເປີດ
 	Reason	ເຫດຜົນ
 	Reason: 	ເຫດຜົນ: 
 	Reassign	ກຳນົດໃໝ່
+template	Receipt	ໃບຮັບເງິນ
 	Recent	ຫຼ້າສຸດ
 	Recent colours	ສີທີ່ໃຊ້ຫຼ້າສຸດ
 	Recent files to keep	Recent files to keep
@@ -2005,6 +2029,7 @@ animation effects	On	ເປີດ
 	Refresh	ໂຫຼດຄືນໃໝ່
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	ແບບຟອມລົງທະບຽນ
 	Regularity	ຄວາມສະໝ່ຳສະເໝີ
 	Rejected	ປະຕິເສດແລ້ວ
 	Reliable character encoding is provided	ມີການເຂົ້າລະຫັດຕົວອັກສອນທີ່ເຊື່ອຖືໄດ້
@@ -2154,6 +2179,7 @@ animation effects	On	ເປີດ
 	Run form script	ດຳເນີນການສະຄຣິບຟອມ
 	Run JavaScript	ດຳເນີນການ JavaScript
 	Running action… file {d} of {t}	ກຳລັງດຳເນີນການກະທຳ… ໄຟລ໌ {d} ຈາກ {t}
+template	Résumé	ຊີວະປະຫວັດ
 	Same as interface	ຄືກັບສ່ວນຕິດຕໍ່
 	Same as interface ({language})	ຄືກັບພາສາລະບົບ ({language})
 	Same as text	ຄືກັບຂໍ້ຄວາມ
@@ -2331,6 +2357,7 @@ animation effects	On	ເປີດ
 	Set to zero	ຕັ້ງເປັນສູນ
 	Settings	ການຕັ້ງຄ່າ
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	ເຈັດມື້ ແລະ ບ່ອນສຳລັບສິ່ງສຳຄັນ
 	SHA-1 digest	SHA-1 ໄດເຈສ
 	SHA-256 digest	SHA-256 ໄດເຈສ
 	Shadings	ການໄລ່ລະດັບສີ
@@ -2460,6 +2487,7 @@ key	Space	Space
 	Star	ດາວ
 	Start	ເລີ່ມຕົ້ນ
 	Start Checking	ເລີ່ມການກວດສອບ
+template	Start from a template	ເລີ່ມຈາກແມ່ແບບ
 	Start page number	ໝາຍເລກໜ້າເລີ່ມຕົ້ນ
 	Status	ສະຖານະ
 	Steps	ຂັ້ນຕອນ
@@ -2476,6 +2504,7 @@ key	Space	Space
 	Stroke colour	ສີເສັ້ນ
 	Strong	ແຂງແຮງ
 	Structure Info	ຂໍ້ມູນໂຄງສ້າງ
+template	Study notes	ບັນທຶກການຮຽນ
 	Style	ຮູບແບບ
 	Subject	ເລື່ອງ
 	Submit a form	ສົ່ງຟອມ
@@ -2701,6 +2730,7 @@ key	Space	Space
 	This document is trying to open a local file:	ເອກະສານນີ້ກຳລັງພະຍາຍາມເປີດໄຟລ໌ພາຍໃນເຄື່ອງ:
 	This document isn't in a folder yet: save it first	ເອກະສານນີ້ຍັງບໍ່ຢູ່ໃນໂຟນເດີໃດ: ບັນທຶກມັນກ່ອນ
 	This document isn't password-protected	ເອກະສານນີ້ບໍ່ໄດ້ຖືກປົກປ້ອງດ້ວຍລະຫັດຜ່ານ
+	This document's script is asking	ສະຄຣິບຂອງເອກະສານນີ້ກຳລັງຖາມ
 	This drawing exceeds the snapping limit; only the first paths are used.	ຮູບແຕ້ມນີ້ເກີນຂີດຈຳກັດການດູດຈັບ; ຈະໃຊ້ສະເພາະເສັ້ນທາງເດີນຊຸດທຳອິດເທົ່ານັ້ນ.
 	This field is locked. Unlock it to change its properties.	ຊ່ອງຂໍ້ມູນນີ້ຖືກລັອກຢູ່. ປົດລັອກເພື່ອປ່ຽນຄຸນສົມບັດຂອງມັນ.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	ຟອນຂອງຊ່ອງນີ້ບໍ່ສາມາດສະແດງ “{c}” ({code}) ໄດ້, ດັ່ງນັ້ນ Papel ຈຶ່ງສະແດງ ? ແທນ. ຄ່ານີ້ຖືກບັນທຶກໄວ້ ແລະ ໂປຣແກຣມອ່ານ PDF ອື່ນໆຈະແຕ້ມສະແດງຜົນຊ່ອງຂໍ້ມູນຄືນໃໝ່ຈາກຄ່ານັ້ນ.
@@ -2729,13 +2759,16 @@ key	Space	Space
 	This PDF uses the unsupported {s} action.	PDF ນີ້ໃຊ້ການກະທຳ {s} ທີ່ຍັງບໍ່ຮອງຮັບ.
 	This printer offers no settings of its own.	ເຄື່ອງພິມນີ້ບໍ່ມີການຕັ້ງຄ່າສະເພາະຂອງຕົນເອງ.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	ໄດຣເວີຂອງເຄື່ອງພິມນີ້ບໍ່ຮັບການຕັ້ງຄ່າການພິມສອງໜ້າຈາກໂປຣແກຣມອື່ນ, ດັ່ງນັ້ນຈຶ່ງໃຊ້ການຕັ້ງຄ່າຂອງມັນເອງ. ປ່ຽນແປງໄດ້ທີ່ ຄຸນສົມບັດ…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	ຄຳຂໍນີ້ມາຈາກເອກະສານ, ບໍ່ແມ່ນຈາກ Papel. ໃສ່ລະຫັດຜ່ານສະເພາະເມື່ອທ່ານໄວ້ວາງໃຈເອກະສານນີ້ເທົ່ານັ້ນ.
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	ທີ່ຢູ່ເວັບນີ້ມີການປະສົມຕົວອັກສອນຈາກລະບົບຕົວຂຽນທີ່ຕ່າງກັນ, ເຊິ່ງເປັນວິທີທົ່ວໄປໃນການປອມແປງຊື່ເວັບໄຊອື່ນ.
 	This web address uses letters from another alphabet, which can look like familiar ones.	ທີ່ຢູ່ເວັບນີ້ໃຊ້ຕົວອັກສອນຈາກລະບົບຕົວຂຽນອື່ນ, ເຊິ່ງອາດເບິ່ງຄືກັບຕົວອັກສອນທີ່ຄຸ້ນເຄີຍ.
 	Threshold	Threshold
 	Thumbnails	ຮູບຫຍໍ້
+template	Tick things off, with room for notes	ຕິກວຽກທີ່ເຮັດແລ້ວ ພ້ອມບ່ອນສຳລັບບັນທຶກ
 	Tile scale:	ມາດຕາສ່ວນການຮຽງຕໍ່:
 	Time	ເວລາ
 	Timed responses	ການຕອບສະໜອງຕາມກຳນົດເວລາ
+template	Timesheet	ໃບບັນທຶກເວລາ
 	Timestamp	ການລົງເວລາ
 	Title	ຊື່ຫົວຂໍ້
 	to	ຫາ
@@ -2900,6 +2933,7 @@ signature pad	Type	ພິມ
 	Watermark	ລາຍນ້ຳ
 	watermark	ລາຍນ້ຳ
 	Weak	ອ່ອນແອ
+template	Weekly planner	ແຜນປະຈຳອາທິດ
 	Welcome to Papel	ຍິນດີຕ້ອນຮັບສູ່ Papel
 	What takes up the space in this file, by kind of content.	ສິ່ງທີ່ກິນພື້ນທີ່ໃນໄຟລ໌ນີ້, ໂດຍແບ່ງຕາມປະເພດເນື້ອຫາ.
 	What word or phrase would you like to search for?	ທ່ານຕ້ອງການຄົ້ນຫາຄຳສັບ ຫຼື ວະລີໃດ?
@@ -3033,37 +3067,3 @@ signature pad	Type	ພິມ
 	− Page {p}	− ໜ້າ {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	ສະຄຣິບຂອງເອກະສານນີ້ກຳລັງຖາມ
-	Document: {name}	ເອກະສານ: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	ຄຳຂໍນີ້ມາຈາກເອກະສານ, ບໍ່ແມ່ນຈາກ Papel. ໃສ່ລະຫັດຜ່ານສະເພາະເມື່ອທ່ານໄວ້ວາງໃຈເອກະສານນີ້ເທົ່ານັ້ນ.
-template	Start from a template	ເລີ່ມຈາກແມ່ແບບ
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	ໜ້າສຳເລັດຮູບທີ່ສະຫງົບ ແລະ ຕື່ມໄດ້ທັນທີ. ແຕ່ລະໜ້າເປັນ PDF ທຳມະດາທີ່ມີຊ່ອງແບບຟອມຈິງ.
-template	Business	ທຸລະກິດ
-template	Forms	ແບບຟອມ
-template	Personal	ສ່ວນຕົວ
-template	Invoice	ໃບແຈ້ງໜີ້
-template	Itemised, with totals and payment notes	ແຍກລາຍການ ພ້ອມຍອດລວມ ແລະ ໝາຍເຫດການຊຳລະ
-template	Quote	ໃບສະເໜີລາຄາ
-template	An offer with terms and a place to accept it	ຂໍ້ສະເໜີພ້ອມເງື່ອນໄຂ ແລະ ບ່ອນຍອມຮັບ
-template	Receipt	ໃບຮັບເງິນ
-template	Proof of payment, with the way it was paid	ຫຼັກຖານການຊຳລະພ້ອມວິທີຊຳລະ
-template	Letter	ຈົດໝາຍ
-template	A clean letterhead and a page to write on	ຫົວຈົດໝາຍທີ່ສະອາດ ແລະ ໜ້າສຳລັບຂຽນ
-template	Meeting minutes	ບົດບັນທຶກກອງປະຊຸມ
-template	Attendees, decisions and who does what by when	ຜູ້ເຂົ້າຮ່ວມ ມະຕິ ແລະ ໃຜເຮັດຫຍັງພາຍໃນເວລາໃດ
-template	Registration form	ແບບຟອມລົງທະບຽນ
-template	Contact details, choices and a signature	ຂໍ້ມູນຕິດຕໍ່ ຕົວເລືອກ ແລະ ລາຍເຊັນ
-template	Timesheet	ໃບບັນທຶກເວລາ
-template	A week of hours, day by day	ຊົ່ວໂມງໜຶ່ງອາທິດ ມື້ຕໍ່ມື້
-template	Expense report	ລາຍງານຄ່າໃຊ້ຈ່າຍ
-template	Itemised expenses with a total to approve	ຄ່າໃຊ້ຈ່າຍແຍກລາຍການພ້ອມຍອດລວມເພື່ອອະນຸມັດ
-template	Résumé	ຊີວະປະຫວັດ
-template	A calm two-column page about you	ໜ້າສອງຖັນທີ່ສະຫງົບກ່ຽວກັບທ່ານ
-template	Weekly planner	ແຜນປະຈຳອາທິດ
-template	Seven days and a space for what matters	ເຈັດມື້ ແລະ ບ່ອນສຳລັບສິ່ງສຳຄັນ
-template	Checklist	ລາຍການກວດສອບ
-template	Tick things off, with room for notes	ຕິກວຽກທີ່ເຮັດແລ້ວ ພ້ອມບ່ອນສຳລັບບັນທຶກ
-template	Study notes	ບັນທຶກການຮຽນ
-template	Cues, notes and a summary, in three zones	ຄຳສຳຄັນ ບັນທຶກ ແລະ ສະຫຼຸບ ໃນສາມສ່ວນ
-template	Certificate	ໃບຢັ້ງຢືນ
-template	A landscape page to recognise an achievement	ໜ້າແນວນອນເພື່ອຍົກຍ້ອງຜົນສຳເລັດ

@@ -83,6 +83,7 @@
 	A file is still being placed; try again when it has finished.	ایک فائل ابھی رکھی جا رہی ہے؛ مکمل ہونے کے بعد دوبارہ کوشش کریں۔
 	A frame supports affine transforms; select its image for perspective transforms	فریم صرف affine تبدیلیوں کی حمایت کرتا ہے؛ پرسپیکٹو تبدیلیوں کے لیے اس کی تصویر منتخب کریں
 	A frame supports affine transforms; select its image to warp it	فریم صرف affine تبدیلیوں کی حمایت کرتا ہے؛ وارپ کرنے کے لیے اس کی تصویر منتخب کریں
+	A newer report format is retained. Its details cannot be displayed.	رپورٹ کا ایک نیا فارمیٹ محفوظ ہے۔ اس کی تفصیلات نہیں دکھائی جا سکتیں۔
 	A save to {name} is still running; try again when it finishes	{name} میں محفوظ کرنا ابھی جاری ہے؛ مکمل ہونے پر دوبارہ کوشش کریں
 	A:	A:
 	About	بارے میں
@@ -200,6 +201,8 @@
 	Allow Non-Linear History	غیر لکیری تاریخ کی اجازت دیں
 	Allow scripts to connect	اسکرپٹس کو جڑنے کی اجازت دیں
 	Alpha	الفا
+	Alpha Percentile	الفا پرسنٹائل
+	Alpha Weighted	الفا سے وزن شدہ
 	Alt	Alt
 	Alt-click a plane to set the clone source	کلون ماخذ مقرر کرنے کے لیے کسی سطح پر Alt-کلک کریں
 	Alt-click to define a source point to clone from	کلون کے لیے ماخذ نقطہ متعین کرنے کے لیے Alt-کلک کریں
@@ -769,6 +772,7 @@ cameraRaw	Color Grading	رنگ گریڈنگ
 	Color Noise Reduction	رنگ شور میں کمی
 	Color Overlay	رنگ اوورلے
 	Color Overlay…	رنگ اوورلے…
+	Color Percentile	رنگ کا پرسنٹائل
 	Color Picker	رنگ چنندہ
 	Color picker	رنگ چنندہ
 	Color Picker (Background Color)	رنگ چنندہ (پس منظر کا رنگ)
@@ -840,6 +844,7 @@ cameraRaw	Color Grading	رنگ گریڈنگ
 	Confirm	تصدیق کریں
 	Confirm or cancel the open action step dialog first	پہلے کھلے ایکشن قدم ڈائیلاگ کی تصدیق یا منسوخی کریں
 	Conform	موافق بنائیں
+	Connectivity	اتصال
 	Consolidate All to Tabs	سب کو ٹیبز میں یکجا کریں
 	Constant	مستقل
 	Constrain proportions	تناسب برقرار رکھیں
@@ -870,6 +875,7 @@ cameraRaw	Color Grading	رنگ گریڈنگ
 	Control port	کنٹرول پورٹ
 	Control:	کنٹرول:
 	Conté Crayon	کونٹے کریون
+	Conversion not implemented	تبدیلی نافذ نہیں کی گئی
 	Convert for Smart Filters	سمارٹ فلٹرز کے لیے تبدیل کریں
 	Convert Frames > Video Layers	فریمز > ویڈیو تہوں میں تبدیل کریں
 	Convert Point Tool	پوائنٹ تبدیل کرنے کا ٹول
@@ -1237,6 +1243,7 @@ cameraData	Date Taken	تصویر لینے کی تاریخ
 	Disable Smart Filters	سمارٹ فلٹرز غیر فعال کریں
 	Disable Symmetry Path	سمیٹری پاتھ غیر فعال کریں
 	Disabled	غیر فعال
+	Disc	دائرہ نما پڑوس
 	Discard Changes	تبدیلیاں ضائع کریں
 	Discard Layers and Save a Copy	تہیں ضائع کریں اور ایک نقل محفوظ کریں
 	Discard the embedded profile (don't color manage)	ایمبیڈڈ پروفائل مسترد کریں (رنگ منظم نہ کریں)
@@ -1354,6 +1361,7 @@ cameraData	Date Taken	تصویر لینے کی تاریخ
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	متحرک رنگ سلائیڈرز
 	Dynamics	حرکیات
+	Each	ہر ایک
 	East asian	مشرقی ایشیائی
 	East Asian Features	مشرقی ایشیائی خصوصیات
 	Edge	کنارہ
@@ -2004,6 +2012,7 @@ cameraRaw	Hue	رنگت
 	Import brushes (.abr)	برشز درآمد کریں (.abr)
 	Import Brushes…	برشز درآمد کریں…
 	Import Brushes… (.abr or image)	برشز درآمد کریں… (.abr یا تصویر)
+	Import Conversion Report	درآمدی تبدیلی کی رپورٹ
 	Import Image	تصویر درآمد کریں
 	Import Image…	تصویر درآمد کریں…
 	Import keyboard shortcuts?	کی بورڈ شارٹ کٹس درآمد کریں؟
@@ -2013,6 +2022,7 @@ cameraRaw	Hue	رنگت
 	Import Shortcuts…	شارٹ کٹس درآمد کریں…
 	Import Styles…	اسٹائلز درآمد کریں…
 	Import Swatches…	نمونے درآمد کریں…
+	Import-time outcomes. Editing uses native Lienzo rules.	درآمد کے وقت کے نتائج۔ ترمیم میں Lienzo کے داخلی قواعد استعمال ہوتے ہیں۔
 	Imported	درآمد شدہ
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{file} سے {n} برش درآمد ہوا|{file} سے {n} برشز درآمد ہوئے
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group} سے {n} برش درآمد ہوا|{group} سے {n} برشز درآمد ہوئے
@@ -2101,6 +2111,7 @@ cameraRaw	Hue	رنگت
 	Invalid frame transform	فریم کی غلط تبدیلی
 	Invalid guide layout	رہنما ترتیب درست نہیں
 	Invalid nested file drop	غلط نیسٹڈ فائل ڈراپ
+	Invalid optional data	غلط اختیاری ڈیٹا
 	Invalid panel layout; restored the default dock	غلط پینل لے آؤٹ؛ ڈیفالٹ ڈاک بحال ہو گیا
 	Invalid {mode} profile	غلط {mode} پروفائل
 	Inverse	الٹ
@@ -2195,6 +2206,7 @@ fontWeight	Italic	ترچھا
 	Layer from Background…	پس منظر سے تہہ…
 	Layer Knocks Out Drop Shadow	تہہ ڈراپ شیڈو کو ناک آؤٹ کرتی ہے
 	Layer Mask	تہہ ماسک
+	Layer mask	تہہ کا ماسک
 	layer mask	تہہ ماسک
 	Layer Mask Display Options…	تہہ ماسک کی نمائش کے اختیارات…
 	Layer Mask Hides Effects	تہہ ماسک اثرات چھپاتا ہے
@@ -2252,6 +2264,21 @@ cameraData	Lens	لینز
 	Levels…	لیولز…
 	Libraries	لائبریریاں
 	Library	لائبریری
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo اس سیشن میں سسٹم کلپ بورڈ تک نہیں پہنچ سکا۔ Wayland پر، Flatpak سینڈ باکس وہ پروٹوکول چھپاتا ہے جس سے دوسری ایپس کی تصاویر پڑھی جاتی ہیں۔
+	Lienzo Defaults	Lienzo ڈیفالٹس
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo نے اس کمپیوٹر پر ایک اور امیج ایڈیٹر سے آپ کا کی بورڈ شارٹ کٹ سیٹ {set} پایا: اس کے {n} شارٹ کٹس Lienzo سے مختلف ہیں۔ اسے درآمد کریں؟
+	Lienzo is up to date.	Lienzo اپ ٹو ڈیٹ ہے۔
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo CPU تصویری کمپوزیٹر استعمال کر رہا ہے۔ ونڈو پھر بھی آپ کا گرافکس ایڈاپٹر استعمال کر سکتی ہے۔
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo دوبارہ کوشش جاری رکھتا ہے؛ جب تک محفوظ کرنا کامیاب نہ ہو، بند ہونے پر ترجیحی تبدیلیاں ضائع ہو جاتی ہیں۔
+	Lienzo Manages Colors	Lienzo رنگوں کا نظم کرتا ہے
+	Lienzo on GitHub	Lienzo GitHub پر
+	Lienzo Updates	Lienzo اپ ڈیٹس
+	Lienzo Website	Lienzo ویب سائٹ
+	Lienzo website	Lienzo ویب سائٹ
+	Lienzo {version} is available.	Lienzo {version} دستیاب ہے۔
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — ایک اوپن سورس، نیٹو امیج ایڈیٹر جو Rust میں لکھا گیا ہے۔
+	Lienzo — Screen Color Picker	Lienzo — اسکرین رنگ چنندہ
 	Ligature	لگیچر
 	Light	ہلکا
 cameraRaw	Light	روشنی
@@ -2589,9 +2616,15 @@ cameraData	Model	ماڈل
 	name	نام
 	Name (A–Z)	نام (A–Z)
 	Name:	نام:
+	Native approximation	داخلی تخمینہ
+	Native capability limit	داخلی صلاحیت کی حد
+	Native equivalent	داخلی مساوی متبادل
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	نیٹو فائل ڈریگ اینڈ ڈراپ ابھی تک Wayland پر سپورٹ نہیں ہے۔ فائل > کھولیں استعمال کریں، یا اپنے فائل مینیجر میں تصویر کاپی کریں اور {paste} کے ساتھ چسپاں کریں۔
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	نیٹو فائل ڈریگ اینڈ ڈراپ ابھی تک Wayland پر سپورٹ نہیں ہے۔ فائل > کھولیں استعمال کریں، یا Lienzo کو XWayland کے تحت `WAYLAND_DISPLAY= photocraft` کے ساتھ چلائیں۔
 	Native file drag-and-drop is unavailable	نیٹو فائل ڈریگ اینڈ ڈراپ دستیاب نہیں
+	Native layer {id} (removed; historical reference)	داخلی تہہ {id} (ہٹا دی گئی؛ تاریخی حوالہ)
+	Native layer: {name}	داخلی تہہ: {name}
+	Native rules	داخلی قواعد
 	Navigator	نیویگیٹر
 	Nearest	قریب ترین
 	Nearest Neighbor	قریب ترین پڑوسی
@@ -2681,11 +2714,13 @@ cameraData	Model	ماڈل
 layerLabel	No Color	بلا رنگ
 	No Color Management	کوئی رنگ انتظام نہیں
 	No contributor data was built into this copy.	اس کاپی میں کوئی شراکت دار ڈیٹا شامل نہیں کیا گیا۔
+	No conversion report was recorded.	تبدیلی کی کوئی رپورٹ درج نہیں ہوئی۔
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	کوئی مخصوص شکل "{name}" نہیں: اختیارات بار میں یا ونڈو > شکلیں میں ایک چنیں
 	No Dither	کوئی ڈیدر نہیں
 	No Document	کوئی دستاویز نہیں
 	No document	کوئی دستاویز نہیں
 	No document open	کوئی دستاویز کھلی نہیں
+	No entries on this page.	اس صفحے پر کوئی اندراج نہیں ہے۔
 	No favorite fonts yet: click the star beside a font to add it.	ابھی تک کوئی پسندیدہ فونٹس نہیں: شامل کرنے کے لیے فونٹ کے ساتھ ستارے پر کلک کریں۔
 	No fonts match these filters.	ان فلٹرز سے کوئی فونٹ مماثل نہیں۔
 	No Image	کوئی تصویر نہیں
@@ -2725,6 +2760,7 @@ layerLabel	No Color	بلا رنگ
 	Noise Luminance Detail	شور لومینینس تفصیل
 	Noise Reduction	شور میں کمی
 	None	کوئی نہیں
+	Nonessential data skipped	غیر ضروری ڈیٹا چھوڑ دیا گیا
 	Nonlinear History	غیر لکیری تاریخ
 	Normal	نارمل
 	Normal tip	نارمل ٹپ
@@ -2970,21 +3006,6 @@ cameraRaw	Orange	نارنجی
 	Photo Filter	فوٹو فلٹر
 	Photo Filter…	فوٹو فلٹر…
 	Photocopy	فوٹو کاپی
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo اس سیشن میں سسٹم کلپ بورڈ تک نہیں پہنچ سکا۔ Wayland پر، Flatpak سینڈ باکس وہ پروٹوکول چھپاتا ہے جس سے دوسری ایپس کی تصاویر پڑھی جاتی ہیں۔
-	Lienzo Defaults	Lienzo ڈیفالٹس
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo نے اس کمپیوٹر پر ایک اور امیج ایڈیٹر سے آپ کا کی بورڈ شارٹ کٹ سیٹ {set} پایا: اس کے {n} شارٹ کٹس Lienzo سے مختلف ہیں۔ اسے درآمد کریں؟
-	Lienzo is up to date.	Lienzo اپ ٹو ڈیٹ ہے۔
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo CPU تصویری کمپوزیٹر استعمال کر رہا ہے۔ ونڈو پھر بھی آپ کا گرافکس ایڈاپٹر استعمال کر سکتی ہے۔
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo دوبارہ کوشش جاری رکھتا ہے؛ جب تک محفوظ کرنا کامیاب نہ ہو، بند ہونے پر ترجیحی تبدیلیاں ضائع ہو جاتی ہیں۔
-	Lienzo Manages Colors	Lienzo رنگوں کا نظم کرتا ہے
-	Lienzo on GitHub	Lienzo GitHub پر
-	Lienzo Updates	Lienzo اپ ڈیٹس
-	Lienzo Website	Lienzo ویب سائٹ
-	Lienzo website	Lienzo ویب سائٹ
-	Lienzo {version} is available.	Lienzo {version} دستیاب ہے۔
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — ایک اوپن سورس، نیٹو امیج ایڈیٹر جو Rust میں لکھا گیا ہے۔
-	Lienzo — Screen Color Picker	Lienzo — اسکرین رنگ چنندہ
 	Photography	فوٹوگرافی
 	Photomerge	فوٹو مرج
 	Photomerge…	فوٹو مرج…
@@ -3064,6 +3085,7 @@ cameraRaw	Orange	نارنجی
 	Posterize…	پوسٹرائز…
 	PostScript (72 points/inch)	پوسٹ اسکرپٹ (72 پوائنٹس/انچ)
 	Precise	درست
+	Precision conversion	درستی کی تبدیلی
 	Preferences	ترجیحات
 	Preferences can't be saved	ترجیحات محفوظ نہیں ہو سکتیں
 	Preferences saved	ترجیحات محفوظ ہو گئیں
@@ -3374,6 +3396,7 @@ fontWeight	Regular	عام
 	Resolution: {dpi} pixels/inch	ریزولوشن: {dpi} پکسلز/انچ
 	Resolve Missing Fonts	غائب فونٹس حل کریں
 	Resolve Missing Fonts…	غائب فونٹس حل کریں…
+	Resource unavailable	وسیلہ دستیاب نہیں
 	Response curve	ردعمل کا وکر
 	Restart	دوبارہ آغاز کریں
 	Restart Required	دوبارہ آغاز درکار ہے
@@ -3388,6 +3411,8 @@ fontWeight	Regular	عام
 	Restrictive (Web)	پابندی والا (ویب)
 	Result	نتیجہ
 	Resume	دوبارہ شروع کریں
+	Retained, not applied	محفوظ، لاگو نہیں کیا گیا
+	Retention limit	محفوظ رکھنے کی حد
 	Reticulation	ریٹیکولیشن
 	Retry	دوبارہ کوشش کریں
 	Retry GPU	GPU دوبارہ کوشش کریں
@@ -3891,6 +3916,7 @@ curves	Smooth	ہموار
 	Source Channel	ماخذ چینل
 	Source Files	ماخذ فائلیں
 	Source Invert	ماخذ الٹائیں
+	Source item	ماخذ کا جزو
 	Source Layer	ماخذ تہہ
 	Source1 Channel	ماخذ1 چینل
 	Source1 Invert	ماخذ1 الٹائیں
@@ -4289,6 +4315,8 @@ cameraRaw	Tint	ٹنٹ
 	Unix	Unix
 	Unknown	نامعلوم
 	unknown	نامعلوم
+	Unknown outcome	نامعلوم نتیجہ
+	Unknown reason	نامعلوم وجہ
 	unknown type	نامعلوم قسم
 	Unlink	غیر مربوط کریں
 	Unlink Layer Mask	تہہ ماسک غیر مربوط کریں
@@ -4348,6 +4376,7 @@ cameraRaw	Tint	ٹنٹ
 	Username	صارف نام
 	Uses the foreground and background colors.	پیش منظر اور پس منظر رنگ استعمال کرتا ہے۔
 	Uses the foreground and background colours.	پیش منظر اور پس منظر رنگ استعمال کرتا ہے۔
+	Value	قدر
 	Vanishing Point	وینشنگ پوائنٹ
 	Vanishing Point is not active	وینشنگ پوائنٹ فعال نہیں ہے
 	Vanishing Point: click four corners to create a plane	وینشنگ پوائنٹ: سطح بنانے کے لیے چار کونوں پر کلک کریں
@@ -4519,6 +4548,7 @@ navigator	Zoom	زوم
 	Zoom with trackpad pinch	ٹریک پیڈ پنچ سے زوم کریں
 	{added}, {removed} subtracted	{added}, {removed} منہا شدہ
 	{file} is not a style library (.asl)	{file} اسٹائل لائبریری (.asl) نہیں ہے
+	{first}–{last} of {total}	کل {total} میں سے {first}–{last}
 	{index} of {total}	{total} میں سے {index}
 	{key} to subtract	منہا کرنے کے لیے {key}
 	{key}-click to set the source	ماخذ مقرر کرنے کے لیے {key}-کلک کریں

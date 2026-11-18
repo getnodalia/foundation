@@ -75,6 +75,7 @@
 	A brush preset with this name already exists	Ya existe un ajuste preestablecido de pincel con este nombre
 	A frame supports affine transforms; select its image for perspective transforms	Un marco admite transformaciones afines; seleccione su imagen para transformaciones de perspectiva
 	A frame supports affine transforms; select its image to warp it	Un marco admite transformaciones afines; seleccione su imagen para deformarla
+	A newer report format is retained. Its details cannot be displayed.	Se conserva un informe en un formato más reciente. No se pueden mostrar sus detalles.
 	A picked document is no longer a grayscale document of the same size.	Uno de los documentos elegidos ya no es un documento en escala de grises del mismo tamaño.
 	A picked document is no longer open.	Uno de los documentos elegidos ya no está abierto.
 	A save to {name} is still running; try again when it finishes	Todavía se está guardando {name}; inténtelo de nuevo cuando termine
@@ -178,6 +179,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Permitir continuar
 	Allow Non-Linear History	Permitir historia no lineal
 	Allow scripts to connect	Permitir que las secuencias de comandos se conecten
+	Alpha Percentile	Percentil de alfa
+	Alpha Weighted	Ponderado por alfa
 	Alt-click a plane to set the clone source	Haga Alt-clic en un plano para definir el origen de clonación
 	Alt-click to define a source point to clone from	Alt+clic para definir un punto de origen de clonación
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	El Alt+clic lo recibió el escritorio, que mueve ventanas con Alt+arrastrar. Cambie su tecla para mover ventanas a Super o bloquee Alt en Ventana › Teclas modificadoras.
@@ -622,6 +625,7 @@ cameraRaw	Color Grading	Gradación de color
 	Color Noise Reduction	Reducción de ruido de color
 	Color Overlay	Superposición de color
 	Color Overlay…	Superposición de color…
+	Color Percentile	Percentil de color
 	Color picker	Selector de color
 	Color Picker (Background Color)	Selector de color (color de fondo)
 	Color Picker (Crop Shield Color)	Selector de color (Color del escudo de recorte)
@@ -673,6 +677,7 @@ cameraRaw	Color Grading	Gradación de color
 	Confirm	Confirmar
 	Confirm or cancel the open action step dialog first	Confirme o cancele primero el cuadro de diálogo abierto del paso de la acción
 	Conform	Conformar
+	Connectivity	Conectividad
 	Consolidate All to Here	Consolidar todo aquí
 	Consolidate All to Tabs	Consolidar todo en pestañas
 	Constant	Constante
@@ -702,6 +707,7 @@ cameraRaw	Color Grading	Gradación de color
 	Control port	Puerto de control
 	Control:	Control:
 	Conté Crayon	Lápiz Conté
+	Conversion not implemented	Conversión no implementada
 	Convert for Smart Filters	Convertir para filtros inteligentes
 	Convert Frames > Video Layers	Convertir fotogramas > Capas de vídeo
 	Convert Point Tool	Herramienta Convertir punto
@@ -890,6 +896,7 @@ cameraRaw	Darks	Oscuros
 cameraData	Date Taken	Fecha de captura
 	DateTime Original	Fecha y hora originales
 	Day For Night	Noche americana
+	DDS Import	Importar DDS
 	DDS Options	Opciones de DDS
 	De-Interlace…	Desentrelazar…
 	Decontaminate	Descontaminar
@@ -997,6 +1004,7 @@ cameraData	Date Taken	Fecha de captura
 	Disable Smart Filters	Desactivar filtros inteligentes
 	Disable Symmetry Path	Desactivar trazado de simetría
 	Disabled	Desactivado
+	Disc	Disco
 	Discard Changes	Descartar cambios
 	Discard Layers and Save a Copy	Descartar capas y guardar una copia
 	Discard the embedded profile (don't color manage)	Descartar el perfil incrustado (no gestionar el color)
@@ -1086,6 +1094,7 @@ cameraData	Date Taken	Fecha de captura
 	Dust & Scratches…	Polvo y arañazos…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Deslizadores de color dinámicos
+	Each	Cada uno
 	East asian	Asia oriental
 	East Asian Features	Funciones de Asia oriental
 	Edge Detection	Detección de bordes
@@ -1317,6 +1326,7 @@ cameraData	F-Stop	Número f
 	Flip Canvas Vertical	Voltear el lienzo verticalmente
 	Flip Horizontal	Voltear horizontal
 	Flip Vertical	Voltear vertical
+	Flip vertically	Voltear verticalmente
 	Flip X	Voltear X
 	Flip X Jitter	Variación de volteo X
 	Flip Y	Voltear Y
@@ -1592,6 +1602,7 @@ cameraRaw	Hue	Tono
 	Import brushes (.abr)	Importar pinceles (.abr)
 	Import Brushes…	Importar pinceles…
 	Import Brushes… (.abr or image)	Importar pinceles… (.abr o imagen)
+	Import Conversion Report	Informe de conversión de importación
 	Import Image	Importar imagen
 	Import Image…	Importar imagen…
 	Import keyboard shortcuts?	¿Importar métodos abreviados de teclado?
@@ -1601,6 +1612,7 @@ cameraRaw	Hue	Tono
 	Import Shortcuts…	Importar métodos abreviados…
 	Import Styles…	Importar estilos…
 	Import Swatches…	Importar muestras…
+	Import-time outcomes. Editing uses native Lienzo rules.	Resultados al importar. La edición utiliza las reglas nativas de Lienzo.
 	Imported	Importado
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	Se importó {n} pincel de {file}|Se importaron {n} pinceles de {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Se importó {n} pincel de {group}|Se importaron {n} pinceles de {group}
@@ -1674,6 +1686,7 @@ cameraRaw	Hue	Tono
 	Invalid guide layout	Disposición de guías no válida
 	Invalid nested file drop	Soltado de archivo anidado no válido
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Entrada numérica no válida. Se requiere un número entero entre {min}% y {max}%. Se ha insertado el valor anterior.
+	Invalid optional data	Datos opcionales no válidos
 	Invalid panel layout; restored the default dock	Disposición de paneles no válida; se restauró el acoplamiento predeterminado
 	Invalid {mode} profile	Perfil {mode} no válido
 	Inverse	Invertir
@@ -1746,6 +1759,7 @@ fontWeight	Italic	Cursiva
 	Layer from Background…	Capa a partir del fondo…
 	Layer Knocks Out Drop Shadow	La capa cubre la sombra paralela
 	Layer Mask	Máscara de capa
+	Layer mask	Máscara de capa
 	layer mask	máscara de capa
 	Layer Mask Display Options…	Opciones de visualización de máscara de capa…
 	Layer Mask Hides Effects	La máscara de capa oculta los efectos
@@ -1786,6 +1800,18 @@ cameraData	Lens	Objetivo
 	Lens Info	Información del objetivo
 	Letter Spacing	Espacio entre caracteres
 	Level Based	Basado en niveles
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo no puede acceder al portapapeles del sistema en esta sesión. En Wayland, el entorno aislado de Flatpak oculta el protocolo con el que se leen las imágenes de otras aplicaciones.
+	Lienzo Defaults	Valores por defecto de Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo encontró en este equipo su conjunto de métodos abreviados de teclado {set} de otro editor de imágenes: {n} de sus métodos abreviados difieren de los de Lienzo. ¿Desea importarlo?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo compone las imágenes en la CPU. La ventana aún puede usar el adaptador gráfico.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo seguirá intentándolo; hasta que el guardado se complete, los cambios de preferencias se perderán al cerrar.
+	Lienzo Manages Colors	Lienzo gestiona el color
+	Lienzo on GitHub	Lienzo en GitHub
+	Lienzo Website	Sitio web de Lienzo
+	Lienzo website	Sitio web de Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — un editor de imágenes nativo y de código abierto escrito en Rust.
+	Lienzo — Screen Color Picker	Lienzo — Selector de color de pantalla
 	Ligature	Ligadura
 	Light	Fina
 cameraRaw	Light	Luz
@@ -1844,6 +1870,7 @@ cameraRaw	Lights	Claros
 	Load settings from a Camera Raw .xmp file	Cargar ajustes desde un archivo .xmp de Camera Raw
 	Load Settings…	Cargar ajustes…
 	Load the brush after each stroke	Cargar el pincel después de cada trazo
+	Load transparency as alpha channel	Cargar transparencia como canal alfa
 	Loaded contours from {file}	Contornos cargados de {file}
 	Loaded RAW Develop settings from {file}	Ajustes de Revelado RAW cargados desde {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Ajustes de Revelado RAW cargados desde {file} ({n} no compatibles)
@@ -1995,6 +2022,7 @@ fontWeight	Medium	Medio
 	Minimum Diameter	Diámetro mínimo
 	Minimum Roundness	Redondez mínima
 	Minimum…	Mínimo…
+	Mipmaps as separate layers	Mipmaps como capas independientes
 	Missing delete command	Falta el comando de eliminación
 	Missing glyph protection	Protección de glifos faltantes
 	Missing Profiles: Ask When Opening	Perfiles no disponibles: preguntar al abrir
@@ -2050,9 +2078,15 @@ cameraData	Model	Modelo
 	Multiple Flames Various Length	Varias llamas de distinta longitud
 	My Brushes	Mis pinceles
 	name	nombre
+	Native approximation	Aproximación nativa
+	Native capability limit	Límite de las funciones nativas
+	Native equivalent	Equivalente nativo
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Arrastrar y soltar archivos de forma nativa aún no es compatible con Wayland. Use Archivo › Abrir, o copie la imagen en su gestor de archivos y péguela con {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Arrastrar y soltar archivos de forma nativa aún no es compatible con Wayland. Use Archivo › Abrir o ejecute Lienzo mediante XWayland con `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Arrastrar y soltar archivos de forma nativa no está disponible en Wayland
+	Native layer {id} (removed; historical reference)	Capa nativa {id} (eliminada; referencia histórica)
+	Native layer: {name}	Capa nativa: {name}
+	Native rules	Reglas nativas
 	Nearest Neighbor	Vecino más cercano
 	Nearest neighbor	Vecino más cercano
 	Nearest Neighbor (hard edges)	Vecino más cercano (bordes duros)
@@ -2123,10 +2157,12 @@ cameraData	Model	Modelo
 layerLabel	No Color	Sin color
 	No Color Management	Sin gestión de color
 	No contributor data was built into this copy.	Esta copia no incluye datos de colaboradores.
+	No conversion report was recorded.	No se registró ningún informe de conversión.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	No hay ninguna forma personalizada «{name}»: elija una en la barra de opciones o en Ventana › Formas
 	No Document	Sin documento
 	No document	Sin documento
 	No document open	Ningún documento abierto
+	No entries on this page.	No hay entradas en esta página.
 	No favorite fonts yet: click the star beside a font to add it.	Aún no hay fuentes favoritas: haz clic en la estrella junto a una fuente para añadirla.
 	No fonts match these filters.	Ninguna fuente coincide con estos filtros.
 	No Image	Ninguna imagen
@@ -2158,6 +2194,7 @@ layerLabel	No Color	Sin color
 	Noise Luminance	Luminancia del ruido
 	Noise Luminance Detail	Detalle de luminancia del ruido
 	Noise Reduction	Reducción de ruido
+	Nonessential data skipped	Datos no esenciales omitidos
 	Nonlinear History	Historial no lineal
 	Normal tip	Punta normal
 	Not a web color: click for the nearest web color	No es un color web: haga clic para el color web más cercano
@@ -2209,10 +2246,12 @@ layerLabel	No Color	Sin color
 	Open As	Abrir como
 	Open as smart object	Abrir como objeto inteligente
 	Open As…	Abrir como…
+	Open cancelled	Apertura cancelada
 	Open color-less EXR as ACEScg	Abrir EXR sin espacio de color como ACEScg
 	Open documents as tabs	Abrir los documentos como pestañas
 	Open Document…	Abrir…
 	Open EXR Parts…	Abrir partes EXR…
+	Open failed: {error}	Error al abrir: {error}
 	Open File	Abrir archivo
 	Open Folder	Abrir carpeta
 	Open Image	Abrir imagen
@@ -2337,18 +2376,6 @@ cameraRaw	Orange	Naranjas
 	Photo (8 × 10 in)	Foto (8 × 10 pulg.)
 	Photo Filter	Filtro de fotografía
 	Photo Filter…	Filtro de fotografía…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo no puede acceder al portapapeles del sistema en esta sesión. En Wayland, el entorno aislado de Flatpak oculta el protocolo con el que se leen las imágenes de otras aplicaciones.
-	Lienzo Defaults	Valores por defecto de Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo encontró en este equipo su conjunto de métodos abreviados de teclado {set} de otro editor de imágenes: {n} de sus métodos abreviados difieren de los de Lienzo. ¿Desea importarlo?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo compone las imágenes en la CPU. La ventana aún puede usar el adaptador gráfico.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo seguirá intentándolo; hasta que el guardado se complete, los cambios de preferencias se perderán al cerrar.
-	Lienzo Manages Colors	Lienzo gestiona el color
-	Lienzo on GitHub	Lienzo en GitHub
-	Lienzo Website	Sitio web de Lienzo
-	Lienzo website	Sitio web de Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — un editor de imágenes nativo y de código abierto escrito en Rust.
-	Lienzo — Screen Color Picker	Lienzo — Selector de color de pantalla
 	Photography	Fotografía
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -2417,6 +2444,7 @@ cameraRaw	Orange	Naranjas
 	Posterize…	Posterizar…
 	PostScript (72 points/inch)	PostScript (72 puntos/pulgada)
 	Precise	Preciso
+	Precision conversion	Conversión de precisión
 	Preferences can't be saved	No se pueden guardar las preferencias
 	Preferences saved	Preferencias guardadas
 	Preferences were reset: {error}	Se restablecieron las preferencias: {error}
@@ -2658,6 +2686,7 @@ fontWeight	Regular	Normal
 	Resolution: {dpi} pixels/inch	Resolución: {dpi} píxeles/pulgada
 	Resolve Missing Fonts	Resolver fuentes que faltan
 	Resolve Missing Fonts…	Resolver fuentes que faltan…
+	Resource unavailable	Recurso no disponible
 	Response curve	Curva de respuesta
 	Restart	Reiniciar
 	Restart Required	Es necesario reiniciar
@@ -2669,6 +2698,8 @@ fontWeight	Regular	Normal
 	Restore Original Edge	Restaurar borde original
 	Restore original size	Restaurar el tamaño original
 	Restrictive (Web)	Restrictivo (web)
+	Retained, not applied	Conservado, sin aplicar
+	Retention limit	Límite de conservación
 	Reticulation	Reticulación
 	Retry	Reintentar
 	Retry GPU	Reintentar GPU
@@ -3069,6 +3100,7 @@ curves	Smooth	Suavizar
 	Some settings could not be saved; the raws stay open	No se pudieron guardar algunos ajustes; los raw siguen abiertos
 	Sort By Name	Ordenar por nombre
 	Source Files	Archivos de origen
+	Source item	Elemento de origen
 	Source Layer	Capa de origen
 	Source: not set ({key}-click with Clone Stamp)	Origen: no establecido ({key}-clic con Tampón de clonar)
 	Source: set	Origen: establecido
@@ -3363,6 +3395,8 @@ cameraRaw	Tint	Matiz
 	Units & Rulers…	Unidades y reglas…
 	Unix	Unix
 	unknown	desconocido
+	Unknown outcome	Resultado desconocido
+	Unknown reason	Motivo desconocido
 	unknown type	tipo desconocido
 	Unlink	Desenlazar
 	Unlink Layer Mask	Desvincular máscara de capa
@@ -3536,6 +3570,7 @@ navigator	Zoom	Zoom
 	Zoom with trackpad pinch	Zoom con el pellizco del trackpad
 	{added}, {removed} subtracted	{added}, {removed} restados
 	{file} is not a style library (.asl)	{file} no es una biblioteca de estilos (.asl)
+	{first}–{last} of {total}	{first}–{last} de {total}
 	{index} of {total}	{index} de {total}
 	{key} to subtract	{key} para restar
 	{key}-click to set the source	{key}-clic para establecer el origen
@@ -3545,6 +3580,7 @@ navigator	Zoom	Zoom
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Color {mode} · {bits} bits
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} no puede conservar todo lo que tiene este documento
 	{name} options	Opciones de {name}
 	{name} Properties	Propiedades de {name}
@@ -3555,6 +3591,7 @@ navigator	Zoom	Zoom
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	No se pudo cargar {n} archivo: {errors}|No se pudieron cargar {n} archivos: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	Se eliminó {n} capa registrada por esta composición. Actualice la composición o borre la advertencia.|Se eliminaron {n} capas registradas por esta composición. Actualice la composición o borre la advertencia.
 @plural	{n} layer|{n} layers	{n} capa|{n} capas
+@plural	{n} mip level|{n} mip levels	{n} nivel mip|{n} niveles mip
 	{n} of {max} sample points	{n} de {max} puntos de muestreo
 @plural	{n} plane|{n} planes	{n} plano|{n} planos
 @plural	{n} preset|{n} presets	{n} ajuste preestablecido|{n} ajustes preestablecidos

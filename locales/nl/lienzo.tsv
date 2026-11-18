@@ -77,6 +77,7 @@
 	A brush preset with this name already exists	Er bestaat al een penseelvoorinstelling met deze naam
 	A frame supports affine transforms; select its image for perspective transforms	Een kader ondersteunt affiene transformaties; selecteer de afbeelding voor perspectieftransformaties
 	A frame supports affine transforms; select its image to warp it	Een kader ondersteunt affiene transformaties; selecteer de afbeelding om deze te verdraaien
+	A newer report format is retained. Its details cannot be displayed.	Een rapport in een nieuwer formaat is bewaard. De details kunnen niet worden weergegeven.
 	A picked document is no longer a grayscale document of the same size.	Een gekozen document is geen grijswaardendocument van hetzelfde formaat meer.
 	A picked document is no longer open.	Een gekozen document is niet meer geopend.
 	A save to {name} is still running; try again when it finishes	Er wordt nog opgeslagen naar {name}; probeer het opnieuw zodra dat klaar is
@@ -174,6 +175,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Doorgaan toestaan
 	Allow Non-Linear History	Niet-lineaire geschiedenis toestaan
 	Allow scripts to connect	Scripts toestaan verbinding te maken
+	Alpha Percentile	Alfapercentiel
+	Alpha Weighted	Alfagewogen
 	Alt-click a plane to set the clone source	Alt-klik op een vlak om de kloonbron in te stellen
 	Alt-click to define a source point to clone from	Alt-klik om een bronpunt te definiëren om van te klonen
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	De Alt-klik ging naar het bureaublad, dat vensters verplaatst met Alt-slepen. Stel daar de toets voor het verplaatsen van vensters in op Super, of vergrendel Alt via Venster › Wijzigingstoetsen.
@@ -608,6 +611,7 @@ cameraRaw	Color Grading	Kleurgradatie
 	Color Noise Reduction	Kleurruisonderdrukking
 	Color Overlay	Kleurbedekking
 	Color Overlay…	Kleurbedekking…
+	Color Percentile	Kleurpercentiel
 	Color picker	Kleurkiezer
 	Color Picker (Crop Shield Color)	Kleurkiezer (kleur van uitsnijscherm)
 	Color Picker (Fill Color)	Kleurkiezer (vulkleur)
@@ -655,6 +659,7 @@ cameraRaw	Color Grading	Kleurgradatie
 	Confirm	Bevestigen
 	Confirm or cancel the open action step dialog first	Bevestig of annuleer eerst het geopende dialoogvenster van de handelingsstap
 	Conform	Aanpassen
+	Connectivity	Connectiviteit
 	Consolidate All to Here	Alles hier samenvoegen
 	Consolidate All to Tabs	Alles samenvoegen in tabbladen
 	Constant	Constant
@@ -684,6 +689,7 @@ cameraRaw	Color Grading	Kleurgradatie
 	Control port	Besturingspoort
 	Control:	Besturing:
 	Conté Crayon	Contékrijt
+	Conversion not implemented	Conversie niet geïmplementeerd
 	Convert for Smart Filters	Omzetten voor slimme filters
 	Convert Frames > Video Layers	Frames omzetten > videolagen
 	Convert Point Tool	Punt-converteergereedschap
@@ -868,6 +874,7 @@ cameraRaw	Darks	Donkere tinten
 cameraData	Date Taken	Opnamedatum
 	DateTime Original	Oorspronkelijke datum en tijd
 	Day For Night	Dag voor nacht
+	DDS Import	DDS importeren
 	DDS Options	DDS-opties
 	De-Interlace	Deïnterliniëren
 	De-Interlace…	Deïnterliniëren…
@@ -976,6 +983,7 @@ cameraData	Date Taken	Opnamedatum
 	Disable Mask	Masker uitschakelen
 	Disable Smart Filters	Slimme filters uitschakelen
 	Disabled	Uitgeschakeld
+	Disc	Cirkelvormige omgeving
 	Discard Changes	Wijzigingen negeren
 	Discard Layers and Save a Copy	Lagen negeren en kopie opslaan
 	Discard the embedded profile (don't color manage)	Het ingesloten profiel negeren (geen kleurbeheer)
@@ -1066,6 +1074,7 @@ cameraData	Date Taken	Opnamedatum
 	Dust & Scratches…	Stof en krassen…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dynamische kleurschuifregelaars
+	Each	Elk kanaal
 	East asian	Oost-Aziatisch
 	East Asian Features	Oost-Aziatische functies
 	Edge Detection	Randdetectie
@@ -1292,6 +1301,7 @@ cameraData	F-Stop	Diafragma
 	Flatten Image	Afbeelding afvlakken
 	Flip Canvas Horizontal	Canvas horizontaal spiegelen
 	Flip Canvas Vertical	Canvas verticaal spiegelen
+	Flip vertically	Verticaal spiegelen
 	Flip X	X spiegelen
 	Flip X Jitter	Variatie X spiegelen
 	Flip Y	Y spiegelen
@@ -1564,6 +1574,7 @@ cameraRaw	Hue	Kleurtoon
 	Import brushes (.abr)	Penselen (.abr) importeren
 	Import Brushes…	Penselen importeren…
 	Import Brushes… (.abr or image)	Penselen importeren… (.abr of afbeelding)
+	Import Conversion Report	Rapport over importconversie
 	Import Image	Afbeelding importeren
 	Import Image…	Afbeelding importeren…
 	Import keyboard shortcuts?	Sneltoetsen importeren?
@@ -1573,6 +1584,7 @@ cameraRaw	Hue	Kleurtoon
 	Import Shortcuts…	Sneltoetsen importeren…
 	Import Styles…	Stijlen importeren…
 	Import Swatches…	Stalen importeren…
+	Import-time outcomes. Editing uses native Lienzo rules.	Resultaten op het moment van importeren. Bewerken volgt de eigen regels van Lienzo.
 	Imported	Geïmporteerd
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{n} penseel geïmporteerd uit {group}|{n} penselen geïmporteerd uit {group}
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{n} sneltoetsen geïmporteerd uit {file}. Klik op OK om ze te behouden.
@@ -1643,6 +1655,7 @@ cameraRaw	Hue	Kleurtoon
 	Invalid guide layout	Ongeldige hulplijnindeling
 	Invalid nested file drop	Ongeldige geneste bestandsneerzetting
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Ongeldige numerieke invoer. Er is een geheel getal tussen {min}% en {max}% vereist. De vorige waarde is ingevoegd.
+	Invalid optional data	Ongeldige optionele gegevens
 	Invalid {mode} profile	Ongeldig {mode}-profiel
 	Inverse	Omkeren
 	Invert All	Alles omkeren
@@ -1712,6 +1725,7 @@ fontWeight	Italic	Cursief
 	Layer from Background…	Laag uit achtergrond…
 	Layer Knocks Out Drop Shadow	Laag ponst slagschaduw uit
 	Layer Mask	Laagmasker
+	Layer mask	Laagmasker
 	Layer Mask Display Options…	Weergaveopties voor laagmasker…
 	Layer Properties	Laageigenschappen
 	Layer Style	Laagstijl
@@ -1752,6 +1766,17 @@ cameraData	Lens	Lens
 	Lens Info	Lensinformatie
 	Letter Spacing	Letterafstand
 	Level Based	Op basis van niveau
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo heeft in deze sessie geen toegang tot het systeemklembord. Onder Wayland verbergt een Flatpak-sandbox het protocol waarmee afbeeldingen uit andere apps worden gelezen.
+	Lienzo Defaults	Lienzo-standaard
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo heeft op deze computer je sneltoetsenset {set} van een andere beeldbewerker gevonden: {n} van de sneltoetsen wijken af van die van Lienzo. Importeren?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo gebruikt de CPU-beeldcompositor. Het venster kan nog steeds je grafische adapter gebruiken.
+	Lienzo Manages Colors	Lienzo beheert kleuren
+	Lienzo on GitHub	Lienzo op GitHub
+	Lienzo Website	Website van Lienzo
+	Lienzo website	Website van Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — een opensource, native afbeeldingseditor geschreven in Rust.
+	Lienzo — Screen Color Picker	Lienzo — Schermkleurkiezer
 	Ligature	Ligatuur
 cameraRaw	Light	Licht
 fontWeight	Light	Mager
@@ -1811,6 +1836,7 @@ cameraRaw	Lights	Lichte tinten
 	Load settings from a Camera Raw .xmp file	Instellingen laden uit een Camera Raw-.xmp-bestand
 	Load Settings…	Instellingen laden…
 	Load the brush after each stroke	Penseel laden na elke streek
+	Load transparency as alpha channel	Transparantie als alfakanaal laden
 	Loaded contours from {file}	Contouren geladen uit {file}
 	Loaded RAW Develop settings from {file}	RAW-ontwikkeling-instellingen geladen uit {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	RAW-ontwikkeling-instellingen geladen uit {file} ({n} niet ondersteund)
@@ -1958,6 +1984,7 @@ fontWeight	Medium	Medium
 	Minimum Diameter	Minimale diameter
 	Minimum Roundness	Minimale rondheid
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmaps als aparte lagen
 	Missing delete command	Verwijderopdracht ontbreekt
 	Missing glyph protection	Bescherming tegen ontbrekende glyphs
 	Missing Profiles: Ask When Opening	Ontbrekende profielen: vragen bij openen
@@ -2007,9 +2034,15 @@ cameraData	Model	Model
 	Multiple Flames Various Length	Meerdere vlammen van verschillende lengte
 	My Brushes	Mijn penselen
 	name	naam
+	Native approximation	Eigen benadering
+	Native capability limit	Beperking van eigen functies
+	Native equivalent	Eigen equivalent
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Bestanden slepen en neerzetten wordt nog niet ondersteund onder Wayland. Gebruik Bestand › Openen, of kopieer de afbeelding in je bestandsbeheerder en plak deze met {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Bestanden slepen en neerzetten wordt nog niet ondersteund onder Wayland. Gebruik Bestand › Openen, of start Lienzo onder XWayland met `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Bestanden slepen en neerzetten is niet beschikbaar
+	Native layer {id} (removed; historical reference)	Eigen laag {id} (verwijderd; historische verwijzing)
+	Native layer: {name}	Eigen laag: {name}
+	Native rules	Eigen regels
 	Nearest Neighbor	Naaste buur
 	Nearest neighbor	Naaste buur
 	Nearest Neighbor (hard edges)	Naaste buur (harde randen)
@@ -2077,6 +2110,8 @@ cameraData	Model	Model
 layerLabel	No Color	Geen kleur
 	No Color Management	Geen kleurbeheer
 	No contributor data was built into this copy.	Er zijn geen bijdragersgegevens in deze versie ingebouwd.
+	No conversion report was recorded.	Er is geen conversierapport vastgelegd.
+	No entries on this page.	Geen vermeldingen op deze pagina.
 	No favorite fonts yet: click the star beside a font to add it.	Nog geen favoriete lettertypen: klik op de ster naast een lettertype om het toe te voegen.
 	No fonts match these filters.	Geen lettertypen voldoen aan deze filters.
 	No Image	Geen afbeelding
@@ -2107,6 +2142,7 @@ layerLabel	No Color	Geen kleur
 	Noise Luminance	Luminantieruis
 	Noise Luminance Detail	Detail luminantieruis
 	Noise Reduction	Ruisonderdrukking
+	Nonessential data skipped	Niet-essentiële gegevens overgeslagen
 	Nonlinear History	Niet-lineaire geschiedenis
 	Normal tip	Normale punt
 	Not a web color: click for the nearest web color	Geen webkleur: klik voor de dichtstbijzijnde webkleur
@@ -2155,10 +2191,12 @@ layerLabel	No Color	Geen kleur
 	Open As	Openen als
 	Open as smart object	Openen als slim object
 	Open As…	Openen als…
+	Open cancelled	Openen geannuleerd
 	Open color-less EXR as ACEScg	EXR zonder kleurruimte als ACEScg openen
 	Open documents as tabs	Documenten openen als tabbladen
 	Open Document…	Openen…
 	Open EXR Parts…	EXR-delen openen…
+	Open failed: {error}	Openen mislukt: {error}
 	Open File	Bestand openen
 	Open Folder	Map openen
 	Open Image	Afbeelding openen
@@ -2282,17 +2320,6 @@ cameraRaw	Orange	Oranje
 	Photo (8 × 10 in)	Foto (8 × 10 inch)
 	Photo Filter	Fotofilter
 	Photo Filter…	Fotofilter…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo heeft in deze sessie geen toegang tot het systeemklembord. Onder Wayland verbergt een Flatpak-sandbox het protocol waarmee afbeeldingen uit andere apps worden gelezen.
-	Lienzo Defaults	Lienzo-standaard
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo heeft op deze computer je sneltoetsenset {set} van een andere beeldbewerker gevonden: {n} van de sneltoetsen wijken af van die van Lienzo. Importeren?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo gebruikt de CPU-beeldcompositor. Het venster kan nog steeds je grafische adapter gebruiken.
-	Lienzo Manages Colors	Lienzo beheert kleuren
-	Lienzo on GitHub	Lienzo op GitHub
-	Lienzo Website	Website van Lienzo
-	Lienzo website	Website van Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — een opensource, native afbeeldingseditor geschreven in Rust.
-	Lienzo — Screen Color Picker	Lienzo — Schermkleurkiezer
 	Photography	Fotografie
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -2358,6 +2385,7 @@ cameraRaw	Orange	Oranje
 	Posterize…	Posteriseren…
 	PostScript (72 points/inch)	PostScript (72 punten/inch)
 	Precise	Nauwkeurig
+	Precision conversion	Precisieconversie
 	Presentation	Presentatie
 	Preserve Details	Details behouden
 	Preserve details	Details behouden
@@ -2596,6 +2624,7 @@ fontWeight	Regular	Normaal
 	Resolution: {dpi} pixels/inch	Resolutie: {dpi} pixels/inch
 	Resolve Missing Fonts	Ontbrekende lettertypen oplossen
 	Resolve Missing Fonts…	Ontbrekende lettertypen oplossen…
+	Resource unavailable	Bron niet beschikbaar
 	Response curve	Responscurve
 	Restart	Opnieuw starten
 	Restart Required	Herstart vereist
@@ -2607,6 +2636,8 @@ fontWeight	Regular	Normaal
 	Restore Original Edge	Oorspronkelijke rand herstellen
 	Restore original size	Oorspronkelijke grootte herstellen
 	Restrictive (Web)	Beperkt (web)
+	Retained, not applied	Bewaard, niet toegepast
+	Retention limit	Bewaarlimiet
 	Reticulation	Reticulatie
 	Retry	Opnieuw proberen
 	Retry GPU	GPU opnieuw proberen
@@ -3002,6 +3033,7 @@ curves	Smooth	Vloeiend maken
 	Some settings could not be saved; the raws stay open	Sommige instellingen konden niet worden opgeslagen; de raws blijven open
 	Sort By Name	Sorteren op naam
 	Source Files	Bronbestanden
+	Source item	Bronitem
 	Source Layer	Bronlaag
 	Source: not set ({key}-click with Clone Stamp)	Bron: niet ingesteld ({key}-klik met kloonstempel)
 	Source: set	Bron: ingesteld
@@ -3284,6 +3316,8 @@ cameraRaw	Tint	Tint
 	Units & Rulers	Eenheden en linialen
 	Units & Rulers…	Eenheden en linialen…
 	Unix	Unix
+	Unknown outcome	Onbekend resultaat
+	Unknown reason	Onbekende reden
 	Unlink Layer Mask	Laagmasker ontkoppelen
 	Unlink the mask from the layer	Het masker loskoppelen van de laag
 	Unlock: picking a preset replaces these settings	Ontgrendelen: een voorinstelling kiezen vervangt deze instellingen
@@ -3329,6 +3363,7 @@ cameraRaw	Tint	Tint
 	Use the embedded profile ({profile})	Het ingesloten profiel gebruiken ({profile})
 	Use:	Gebruiken:
 	Uses the foreground and background colors.	Gebruikt de voorgrond- en achtergrondkleur.
+	Value	Waarde
 	Vanishing Point	Verdwijnpunt
 	Vanishing Point is not active	Verdwijnpunt is niet actief
 	Vanishing Point: click four corners to create a plane	Verdwijnpunt: klik op vier hoeken om een vlak te maken
@@ -3455,12 +3490,14 @@ cameraRaw	Yellow	Geel
 	Zoom with trackpad pinch	Zoomen met knijpgebaar op trackpad
 	{added}, {removed} subtracted	{added}, {removed} afgetrokken
 	{file} is not a style library (.asl)	{file} is geen stijlbibliotheek (.asl)
+	{first}–{last} of {total}	{first}–{last} van {total}
 	{key} to subtract	{key} om af te trekken
 	{key}-click to set the source	{key}-klik om de bron in te stellen
 	{label} is writing the file and can no longer be canceled	{label} schrijft het bestand en kan niet meer worden geannuleerd
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	{mode}-kleur · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} kan niet alles in dit document bewaren
 	{name} options	Opties voor {name}
 	{name} Properties	Eigenschappen van {name}
@@ -3472,6 +3509,7 @@ cameraRaw	Yellow	Geel
 @plural	{n} item|{n} items	{n} element|{n} elementen
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} laag die deze compositie vastlegt, is verwijderd. Werk de compositie bij of wis de waarschuwing.|{n} lagen die deze compositie vastlegt, zijn verwijderd. Werk de compositie bij of wis de waarschuwing.
 @plural	{n} layer|{n} layers	{n} laag|{n} lagen
+@plural	{n} mip level|{n} mip levels	{n} mipniveau|{n} mipniveaus
 	{n} of {max} sample points	{n} van {max} steekproefpunten
 @plural	{n} plane|{n} planes	{n} vlak|{n} vlakken
 @plural	{n} preset|{n} presets	{n} voorinstelling|{n} voorinstellingen

@@ -27,9 +27,11 @@
 	3. Start enforcement	3. 開始保護
 	<< Less	<< 較少
 	<< Remove	<< 移除
+@msg	a diagram holds at most {MAX_ITEMS} items	一個圖示最多包含 {MAX_ITEMS} 個項目
 	a drawing canvas can't be ungrouped	繪圖畫布無法取消群組
 	a drawing canvas can't go inside a text box	繪圖畫布不能放在文字方塊內
 	A file dialog is already open.	已有一個檔案對話方塊開啟中。
+	A free word processor, written in Rust.	一款以 Rust 撰寫的自由文書處理軟體。
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	一款以 Rust 從零開始撰寫的免費開源文書處理軟體。\n屬於 ArtCraft 團隊的 Crafting Apps 系列。
 	a group holding Word ink can't be ungrouped yet	包含 Word 筆跡的群組暫時無法取消群組
 	A mail merge field	合併列印欄位
@@ -54,6 +56,8 @@
 	Accessibility Pane	協助工具窗格
 	Account	帳戶
 	Add >>	新增 >>
+	Add a language	新增語言
+	Add a language…	新增語言…
 	Add a Table	新增表格
 	Add at least one field.	請至少新增一個欄位。
 	Add Chart Element	新增圖表項目
@@ -94,11 +98,13 @@
 	Address\nBlock	地址區塊
 	Advanced Find	進階尋找
 	Advanced Find…	進階尋找…
+	Afrikaans	南非荷蘭文
 	After:	段落後：
 	Agents	代理程式
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	連線到 Letra 的代理程式可以透過助理向你顯示訊息。靜音後，代理程式會得知你不想接收。
 	Ah, Latin. The language of deadlines.	啊，拉丁文。交稿前最流行的語言。
 	Ah, the editing phase. My favourite. Very decisive.	啊，修改階段。我的最愛。真果斷。
+	Albanian	阿爾巴尼亞文
 	Align Bottom Center	靠下置中對齊
 	Align Bottom Left	靠下靠左對齊
 	Align Bottom Right	靠下靠右對齊
@@ -132,7 +138,9 @@
 	Alt:	替代文字：
 	Alt\nText	替代\n文字
 	an agent	代理程式
+	An installed Language pack is used after this folder.	已安裝的語言套件會在此資料夾之後使用。
 	And	且
+	Angola	安哥拉
 	Animate the caret (it glides and fades)	為游標加上動畫（平滑移動並淡入淡出）
 	Animation effects:	動畫效果：
 	Annoying	煩人
@@ -152,7 +160,10 @@
 	Arch Down	下彎弧形
 	Arch Up	上彎弧形
 	Area	區域圖
+	Argentina	阿根廷
+	Armenian	亞美尼亞文
 	Arrange	排列
+	Arrange All	全部排列
 	Arrange\nAll	全部排列
 	Arrow	箭號
 	Article I.	第 I 條
@@ -169,6 +180,8 @@
 	Atmosphere	大氣
 	Attach Template	附加範本
 	Attach…	附加…
+	Australia	澳洲
+	Austria	奧地利
 	AutoCorrect	自動校正
 	AutoCorrect Options	自動校正選項
 	AutoFit	自動調整
@@ -197,6 +210,7 @@
 	AutoSave saves every change to the file (needs a saved document)	自動儲存會將每次變更寫入檔案（文件需已儲存）
 	AutoSave writes your changes to the file a moment after you stop typing.	停止輸入片刻後，自動儲存會將變更寫入檔案。
 	AutoText	自動圖文集
+	Back	返回
 	Backspace	退格
 	Balloons	註解方塊
 	Banded Columns	帶狀欄
@@ -213,6 +227,9 @@
 	Before:	段落前：
 	Beginning of Word	單字開頭
 	Behind Text	文字之後
+	Belarus	白俄羅斯
+	Belarusian	白俄羅斯文
+	Belgium	比利時
 	Below text	文字下方
 	Below the item	項目下方
 	Between	段落之間
@@ -227,6 +244,7 @@
 	Blue:	藍色:
 	Body Text	本文
 	Bold choice. Ctrl+Z is right there if you need it.	大膽的選擇。需要的話，Ctrl+Z 就在旁邊。
+	Bolivia	玻利維亞
 	Book	書籍
 	Book title	書名
 	Bookmark	書籤
@@ -236,6 +254,8 @@
 	Border\nPainter	框線複製
 	Borders and Shading	框線及網底
 	Borders and Shading…	框線及網底…
+	Bosnia and Herzegovina	波士尼亞與赫塞哥維納
+	Bosnian	波士尼亞文
 	Both Sides	兩側
 	Bottom Border	下框線
 	Bottom Left Cell	左下儲存格
@@ -244,20 +264,25 @@
 	Bottom Right Cell	右下儲存格
 	Box	方框
 	Bracket	括號
+	Brazil	巴西
 	Breaks	分隔設定
 	Bring Forward	上移一層
 	Browse in Letra…	在 Letra 中瀏覽…
 	Building Block Gallery Content Control	建置組塊庫內容控制項
+	Built in	內建
 	Built-In	內建
 	Built-in style	內建樣式
 	Built-in styles can't be deleted.	無法刪除內建樣式。
+	Bulgarian	保加利亞文
 	Bullet Library	項目符號庫
 	Bullets	項目符號
 	By author	依作者
+	Cabo Verde	維德角
 	Calendar	行事曆
 	Can't be deleted	無法刪除
 	Can't find a command? Press {key} and type what you want to do.	找不到指令？按 {key}，然後輸入你想做的事。
 	can't split at the first row	無法在第一列處分割表格
+	Canada	加拿大
 	Canvas Member	畫布成員
 	Capitalize Each Word	每個單字字首大寫
 	Capitalize first letter of sentences	句首字母大寫
@@ -270,6 +295,8 @@
 	Careful, any further back and we'll undo the invention of paper.	小心，再退下去，連造紙術都要被復原掉了。
 	Caret Character	插入號
 	Case changes	大小寫變更
+	Catalan	加泰隆尼亞文
+	Catalan (Valencian)	加泰隆尼亞文（瓦倫西亞文）
 	Categories	類別
 	Categories:	類別：
 	Category {n}	類別 {n}
@@ -319,6 +346,7 @@
 	Check Box Content Control	核取方塊內容控制項
 	Check Compatibility	檢查相容性
 	Check for Errors	檢查錯誤
+	Check for updates…	檢查更新…
 	Check Spelling as You Type	輸入時檢查拼字
 	Check spelling as you type	輸入時檢查拼字
 	Check\nAccessibility	檢查協助工具
@@ -326,6 +354,8 @@
 	Checked symbol	已勾選符號
 	Chevron Down	向下V形
 	Chevron Up	向上V形
+	Chile	智利
+	China	中國
 	Chinese (Simplified)	中文（簡體）
 	Chinese (Traditional)	中文（繁體）
 	Choose a command	選擇命令
@@ -359,6 +389,7 @@
 	Collapse Selection	摺疊選取範圍
 	Collate copies	逐份列印
 	Collect entries from:	項目來源：
+	Colombia	哥倫比亞
 	Color model:	色彩模式:
 	Color only	僅色彩
 	Color:	色彩：
@@ -416,6 +447,7 @@
 	Correct accidental usage of cAPS LOCK key	更正意外使用 Caps Lock 鍵造成的大小寫錯誤
 	Correct TWo INitial CApitals	更正前兩個字母連續大寫
 	Corrections	校正
+	Costa Rica	哥斯大黎加
 	Couldn't download {name}: {error}	無法下載 {name}：{error}
 	Couldn't make Letra the default: {error}	無法將 Letra 設為預設應用程式：{error}
 	Couldn't open {path}: {error}	無法開啟 {path}：{error}
@@ -434,10 +466,7 @@
 	Crop	裁剪
 	Cross-reference	交互參照
 	Cross-reference:	交互參照：
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} 可以開始新的一頁。比一直按 Enter 直到換頁整齊多了。
-	{key} finds and replaces text, formatting and special characters.	{key} 可以尋找及取代文字、格式和特殊字元。
-	{key} turns the selected text into a link.	{key} 可以將選取的文字變成連結。
-	{key} counts your words, characters and paragraphs.	{key} 可以計算字數、字元數和段落數。
+	Cuba	古巴
 	Current page	目前頁面
 	Current Position	目前位置
 	Current record	目前記錄
@@ -459,6 +488,7 @@
 	Customize Ribbon	自訂功能區
 	Customize the Ribbon…	自訂功能區…
 	Cycle	循環
+	Cyprus	賽普勒斯
 	Czech	捷克文
 	Danish	丹麥文
 	Dark Mode	深色模式
@@ -473,6 +503,8 @@
 	Day	日
 	Decimal	小數點對齊
 	Decorative objects only add visual interest: screen readers skip them.	裝飾用物件只增添視覺效果：螢幕助讀程式會略過它們。
+	Decorative Text	裝飾文字
+	Decorative Text Styles	裝飾文字樣式
 	Decrease Font Size	縮小字型大小
 	Decrease Indent	減少縮排
 	Deep	深沉
@@ -512,9 +544,13 @@
 	Developer	開發人員
 	development build	開發版本
 	Diagonal	斜向
+	Diagram	圖示
+	Diagram Design	圖示設計
+	Diagram Styles	圖示樣式
 	Dictate	聽寫
 	Dictionaries	字典
 	Dictionaries folder:	字典資料夾：
+	Dictionary files	字典檔案
 	Different First Page	首頁不同
 	Different Odd & Even Pages	奇偶頁不同
 	Direct formatting	直接格式設定
@@ -533,6 +569,7 @@
 	Do not check spelling or grammar	不要檢查拼字或文法
 	Do Not Show in TOC	不在目錄中顯示
 	Do you want to save changes to {name}?	是否儲存對 {name} 的變更？
+	Document background	文件背景
 	Document End	文件結尾
 	Document Formatting	文件格式設定
 	Document Grid	文件格線
@@ -547,6 +584,7 @@
 	Documents you open will show up here.	開啟過的文件會顯示在這裡。
 	Does not contain	不包含
 	DOI	DOI
+	Dominican Republic	多明尼加共和國
 	Don't add space between paragraphs of the same style	相同樣式的段落之間不新增間距
 	Don't capitalize after:	不在以下內容後大寫:
 	Don't hyphenate	不斷字
@@ -563,6 +601,7 @@
 	Double strikethrough	雙刪除線
 	Double Underline	雙底線
 	Doughnut	環圈圖
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	下載功能已關閉。按一下「新增語言…」或「安裝」會將其開啟，之後 Letra 會從 GitHub 下載語言套件與字型。
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	拖出矩形以繪製表格，或拖出穿過儲存格的線條以分割儲存格。按 Esc 結束。
 	Draw	繪圖
 	Draw Ink	繪製筆跡
@@ -578,7 +617,9 @@
 	Drop-Down List Content Control	下拉式清單內容控制項
 	Dropped	下沉
 	Drops all formatting and pastes plain text.	移除所有格式，貼上純文字。
+	Dutch, Nederlands or nl	荷蘭文、Nederlands 或 nl
 	E-mail Messages	電子郵件
+	Ecuador	厄瓜多
 	Edit Comment	編輯註解
 	Edit Data	編輯資料
 	Edit Document	編輯文件
@@ -601,6 +642,8 @@
 	Editing — edit the document directly	編輯 — 直接編輯文件
 	Edition	版次
 	Editor	編輯器
+	Egypt	埃及
+	El Salvador	薩爾瓦多
 	Elbow Arrow Connector	肘形箭頭接點
 	Elbow Connector	肘形接點
 	Emboss	浮凸
@@ -621,6 +664,7 @@
 	English (South Africa)	英文（南非）
 	English (United Kingdom)	英文（英國）
 	English (United States)	英文（美國）
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英文、此文件的語言，以及每個已安裝的語言套件。語言套件會加入拼字字典與斷字規則。
 	Engrave	陰刻
 	Enlarge symbol	放大符號
 	Enter a number.	請輸入數字。
@@ -639,8 +683,10 @@
 	Equation Info	方程式資訊
 	Equation Number	方程式編號
 	Equation Options	方程式選項
+	Equatorial Guinea	赤道幾內亞
 	Erase Ink	擦除筆跡
 	Errors ({n})	錯誤 ({n})
+	Esperanto	世界語
 	Estonian	愛沙尼亞文
 	Even Banded Columns	偶數帶狀欄
 	Even Banded Rows	偶數帶狀列
@@ -660,8 +706,6 @@
 	Export Page as PNG	將頁面匯出為 PNG
 	Extend Selection	擴大選取範圍
 	Extend Selection by Units	按單位擴大選取範圍
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} 可以重複上一個動作。設定十個標題的格式，一下子就變成點一下再按九下。
-	{key} checks the spelling and grammar of the whole document.	{key} 可以檢查整份文件的拼字及文法。
 	Faster: {command} is {key} on the keyboard.	更快的方法：{command} 的鍵盤快速鍵是 {key}。
 	Field	功能變數
 	Field code:	功能變數代碼：
@@ -695,6 +739,7 @@
 	Finish & Merge	完成與合併
 	Finish &\nMerge	完成與合併
 	Finished	已完成
+	Finland	芬蘭
 	Finnish	芬蘭文
 	First	首次
 	First Column	第一欄
@@ -738,6 +783,7 @@
 	Forward	快轉
 	Fraction	分數
 	Fractions (1/2) as fraction characters (½)	分數 (1/2) 取代為分數字元 (½)
+	France	法國
 	French (France)	法文（法國）
 	From Bottom Left Corner	從左下角
 	From Bottom Right Corner	從右下角
@@ -753,9 +799,13 @@
 	Full\nScreen	全螢幕
 	Fun fact: a blank page is just a draft that hasn't been told yet.	冷知識：空白頁只是一份還沒被告知內容的草稿。
 	Function	函數
+	Galician	加利西亞文
 	Gallery	畫廊
+	Georgian	喬治亞文
 	German (Germany)	德文（德國）
+	Germany	德國
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	取得語言套件清單，然後取得此語言的語言套件（若有）。
 	Glow Colors	光暈色彩
 	Go Back	返回上次編輯位置
 	Go To	移至
@@ -771,6 +821,7 @@
 	Grab bag	隨機展示
 	Gradient fill	漸層填滿
 	Gradient stops	漸層停駐點
+	Grammar built in	已內建文法檢查
 	Greater than	大於
 	Greater than or equal	大於或等於
 	Greek	希臘文
@@ -779,6 +830,7 @@
 	Greeting\nLine	問候語
 	Gridlines	格線
 	Grow Font 1 Point	字型放大 1 點
+	Guatemala	瓜地馬拉
 	H:	高：
 	Hanging Indent	首行凸排
 	Header	頁首
@@ -812,12 +864,15 @@
 	Hindi	印地
 	Home	常用
 	Home folder	個人資料夾
+	Honduras	宏都拉斯
+	Hong Kong SAR	香港特別行政區
 	Horizontal Line	水平線
 	How many pages the whole document has	文件的頁數
 	How many pages this section has	本節的頁數
 	How many words the document holds	文件的字數
 	HTML Format	HTML 格式
 	Hue:	色調:
+	Hungarian	匈牙利文
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	此資料夾中的 Hunspell .aff 與 .dic 檔案 (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) 優先於系統中的檔案。
 	Hyphenate at:	斷字位置：
 	Hyphenate words in CAPS	大寫單字斷字
@@ -829,6 +884,7 @@
 	I'd write something myself, but I'm all nib and no ink.	我也想自己寫點文字，可惜我是支沒墨水的筆。
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	冰島文
 	Icon Color	圖示色彩
 	Icons	圖示
 	If…Then…Else	如果…則…否則
@@ -861,6 +917,7 @@
 	Indents	縮排
 	Indents and Spacing	縮排和間距
 	Index and Tables	索引和目錄
+	India	印度
 	Indonesian	印尼文
 	Initial column width:	初始欄寬：
 	Initials:	縮寫：
@@ -882,6 +939,7 @@
 	Insert Columns to the Left	插入左方欄
 	Insert Columns to the Right	插入右方欄
 	Insert Date Field	插入日期欄位
+	Insert Diagram	插入圖示
 	Insert Endnote	插入章節附註
 	Insert Footnote	插入註腳
 	Insert Hyperlink	插入超連結
@@ -917,6 +975,7 @@
 	Inside Vertical Border	內部垂直框線
 	Inside:	內側：
 	Inspect Styles at Selection	檢查選取範圍的樣式
+	Install spelling ({size})	安裝拼字檢查（{size}）
 	Institution	機構
 	Integral	積分
 	Interface language:	介面語言：
@@ -926,16 +985,24 @@
 	Internet addresses as links	網際網路位址取代為連結
 	Intersection	Intersection
 	Ionosphere	電離層
+	Iraq	伊拉克
+	Ireland	愛爾蘭
+	Irish	愛爾蘭文
 	Is blank	空白
 	Is not blank	非空白
 	Issue	期號
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	看起來你在寫信。要為它加個信封，還是從信函範本開始？
+	Italy	義大利
+	Its dictionary couldn't be read: {reason}	無法讀取其字典：{reason}
+	Jamaica	牙買加
 	Join the ArtCraft community on Discord	加入 Discord 上的 ArtCraft 社群
 	Join us on Discord: discord.gg/artcraft	在 Discord 上加入我們：discord.gg/artcraft
+	Jordan	約旦
 	Journal	期刊
 	Justification	對齊方式
 	Justified	左右對齊
 	Justify	左右對齊
+	Kazakhstan	哈薩克
 	Keep Lines Together	段落中不分頁
 	Keep lines together	段落中不分頁
 	Keep me around	留下來吧
@@ -945,8 +1012,10 @@
 	Keep with next	與下段同頁
 	Keeps the fonts and formatting of the copied text.	保留所複製文字的字型和格式。
 	Kerning for fonts:	字型的字距調整：
+	Keyboard shortcuts	鍵盤快速鍵
 	Keyboard shortcuts:	鍵盤快速鍵：
 	Keys for this command:	此命令的按鍵：
+	Kuwait	科威特
 	Label changes with:	變更標記為:
 	Label:	標籤：
 	Language Preferences…	語言喜好設定…
@@ -959,6 +1028,7 @@
 	Last Record	最後一筆記錄
 	Last, First; Last, First	姓, 名; 姓, 名
 	Latin text font:	拉丁文字字型：
+	Latvian	拉脫維亞文
 	Layout Summary	版面配置摘要
 	Layouts	版面配置
 	Leader	前置字元
@@ -968,6 +1038,7 @@
 	Leave the equation (Esc)	離開方程式 (Esc)
 	leave the equation first	請先離開公式
 	Leave the label out of the caption	標號中不含標籤
+	Lebanon	黎巴嫩
 	Left Border	左框線
 	Left border	左框線
 	Left indent	左縮排
@@ -979,12 +1050,16 @@
 	Legend	圖例
 	Less than	小於
 	Less than or equal	小於或等於
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra 現在是 Word 文件的預設應用程式。
 	Letter	信函
 	Letter headings	字母標題
 	Letter template	信函範本
 	Letters	信函
 	Level {n}	第 {n} 階
 	Levels:	階層：
+	Licences	授權
+	Liechtenstein	列支敦斯登
 	Light Variations	淺色變化
 	Light with Outline	淺色加外框
 	Limit and\nLog	極限與\n對數
@@ -1028,6 +1103,7 @@
 	List entries	清單項目
 	Lit from Bottom	底部照亮
 	Lit from Top	頂部照亮
+	Lithuanian	立陶宛文
 	Load System Installed Fonts…	載入系統已安裝字型…
 	Loaded {count} system fonts.	已載入 {count} 個系統字型。
 	Local font access is not supported by your browser.	您的瀏覽器不支援存取本機字型。
@@ -1037,14 +1113,19 @@
 	Lock Fields	鎖定功能變數
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum：因為真正的文字還在路上。
 	Lum:	亮度:
+	Luxembourg	盧森堡
+	Macao SAR	澳門特別行政區
+	Macedonian	馬其頓文
 	Macros	巨集
 	Made from the author and year when empty	留空時由作者和年份產生
 	Magazine or newspaper article	雜誌或報紙文章
 	Mail Merge	合併列印
 	Mailings	郵件
 	Main entry:	主索引項：
+	Main menu	主選單
 	Make Letra the default for Word documents…	將 Letra 設為 Word 文件的預設應用程式…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	放大或縮小功能區、功能表與對話方塊。「自動」依循系統的顯示縮放；100% 為每點一個螢幕像素。文件縮放另行設定。
+	Malaysia	馬來西亞
 	Manage Sources	管理來源
 	Manage Styles	管理樣式
 	Manage Styles…	管理樣式…
@@ -1079,10 +1160,12 @@
 	Merge Formatting	合併格式設定
 	Merge Record #	合併記錄編號
 	Mesosphere	中氣層
+	Mexico	墨西哥
 	Mirror indents	對稱縮排
 	Mirror margins	左右對稱邊界
 	Mirrored	左右對稱
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0。著作權所有 (c) 2026 ArtCraft 團隊及 Letra 貢獻者。
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0。包含其他作者的開放原始碼成果；請參閱 NOTICE。
 	mm	公釐
 	Moderate	中等
 	Modify Style	修改樣式
@@ -1090,6 +1173,8 @@
 	Modify Table Style…	修改表格樣式…
 	Modify…	修改…
 	Mon	週一
+	Monaco	摩納哥
+	Montenegro	蒙特內哥羅
 	Month	月
 	More >>	更多 >>
 	More Colors…	其他色彩…
@@ -1101,6 +1186,7 @@
 	More tabs	更多索引標籤
 	More templates →	更多範本 →
 	More Underlines…	其他底線…
+	Morocco	摩洛哥
 	Move in Equation	在方程式中移動
 	Move or Resize	移動或調整大小
 	Move Paragraph Down	下移段落
@@ -1116,6 +1202,7 @@
 	Moved to	移動到
 	Moved to:	移動到:
 	Moves	移動
+	Mozambique	莫三比克
 	Multilevel List	多層次清單
 	Multilevel List Library	多層次清單庫
 	Multiple Pages	多頁
@@ -1126,17 +1213,19 @@
 	Narrow  {size} all	窄  四周 {size}
 	Nature	自然
 	Navigation Pane	功能窗格
+	Netherlands	荷蘭
+	New blank documents are written in this language	新的空白文件會以此語言書寫
 	New Comment	新增註解
 	New comments and tracked changes are recorded under this name and these initials.	新的註解和追蹤修訂會以此名稱和縮寫記錄。
 	New Document	新文件
 	New Documents Based on This Template	以此範本為基礎的新文件
 	New documents based on this template	以此範本為基礎的新文件
+	New documents will use Letra's built-in formatting.	新文件將使用 Letra 的內建格式設定。
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	新文件將使用 Letra 的內建格式設定。已儲存的預設值將無法復原。要重設嗎？
 	New documents will use this font.	新文件將使用此字型。
 	New documents will use this page setup.	新文件將使用此版面設定。
 	New documents will use this paragraph formatting.	新文件將使用此段落格式設定。
 	New documents will use this style.	新文件將使用此樣式。
-	New documents will use Letra's built-in formatting.	新文件將使用 Letra 的內建格式設定。
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	新文件將使用 Letra 的內建格式設定。已儲存的預設值將無法復原。要重設嗎？
 	New Drawing Canvas	新增繪圖畫布
 	New Entry	新增項目
 	New Label	新增標籤
@@ -1148,6 +1237,7 @@
 	New Table Style…	新增表格樣式…
 	New Window	開新視窗
 	New word	新單字
+	New Zealand	紐西蘭
 	New\nComment	新增註解
 	New\nWindow	開新視窗
 	Next Comment	下一個註解
@@ -1159,6 +1249,7 @@
 	Next sentence	下一句
 	Nib floats over the window with tips and the occasional remark.	Nib 漂浮在視窗上方，提供提示，偶爾也發表點意見。
 	Nib, your assistant. Drag to move; right-click for options.	你的助理 Nib。拖曳可移動；按右鍵開啟選項。
+	Nicaragua	尼加拉瓜
 	No accessibility issues found.	找不到協助工具問題。
 	No Border	無框線
 	No changes (read only)	不允許任何變更 (唯讀)
@@ -1174,9 +1265,12 @@
 	No grid	無格線
 	No header row	無標題列
 	No icons match your search.	沒有符合搜尋的圖示。
+	No language matches your search.	沒有符合搜尋的語言。
+	No languages to show yet.	尚無可顯示的語言。
 	No limit	不限
 	No Markup	無標記
 	No model credits were built into this copy.	此版本未內建模型致謝資訊。
+	No other Letra windows are open.	沒有其他開啟的 Letra 視窗。
 	No Outline	無外框
 	No Paragraph Space	無段落間距
 	No printers found. Configure a system printer or export a PDF.	找不到印表機。請在系統中設定印表機或匯出 PDF。
@@ -1187,6 +1281,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	未安裝{language}的拼字字典，因此不會檢查該語言。Letra 會在 WORDCRAFT_DICTIONARIES 資料夾和常見的系統位置尋找 Hunspell 字典 {name}。
 	No templates match your search.	沒有符合搜尋的範本。
 	No Transform	無轉換
+	No watermark	無浮水印
 	No words yet. Add to Dictionary on a misspelled word puts it here.	還沒有單字。對拼字錯誤的單字選擇「新增至字典」會將它放在這裡。
 	No-Width Non Break	無寬度不分行
 	No-Width Optional Break	無寬度選擇性分行
@@ -1199,8 +1294,10 @@
 	Normal Word Document	一般文件
 	North	北區
 	Norwegian (Bokmål)	挪威文（巴克摩）
+	Norwegian (Nynorsk)	挪威文（新挪威文）
 	Not	非
 	Not available right now	目前無法使用
+	Not available yet	尚無法使用
 	not editing an equation	未在編輯方程式
 	Not equal to	不等於
 	Not linked: click a text box	未連結：請按一下文字方塊
@@ -1248,8 +1345,8 @@
 	Offset: Top Right	位移：右上
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	舊功能表鍵: Alt, {keys}。繼續輸入，或按 Esc 取消。
 	Omit	省略
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	開啟：輸入或使用方向鍵時，游標會平滑移動到新位置，閃爍時淡入淡出。關閉：游標直接跳到新位置，閃爍時直接顯示和隱藏。
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	開：Letra 開啟時顯示「檔案 › 常用」，其中有空白文件、範本和最近使用的文件。關：直接開啟空白文件。
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	開啟：輸入或使用方向鍵時，游標會平滑移動到新位置，閃爍時淡入淡出。關閉：游標直接跳到新位置，閃爍時直接顯示和隱藏。
 	One	一欄
 	One label per recipient	每位收件人一個標籤
 	One line per item. Enter adds an item.	每個項目一行。按 Enter 新增項目。
@@ -1323,6 +1420,7 @@
 	Page\nNumber	頁碼
 	Pages like 1-3, 5	頁碼,如 1-3, 5
 	Pages of bookmark:	書籤所在頁：
+	Panama	巴拿馬
 	Paper size:	紙張大小：
 	Paragraph Character	段落符號
 	Paragraph Details	段落詳細資料
@@ -1335,6 +1433,8 @@
 	Paragraph Up	上移一段
 	Paragraphs	段落數
 	Paragraph…	段落…
+	Paraguay	巴拉圭
+	Part of Nodalia	Nodalia 的一部分
 	Password:	密碼：
 	Paste (⌘V)	貼上 (⌘V)
 	Paste All	全部貼上
@@ -1353,9 +1453,12 @@
 	Pens	畫筆
 	People	人物
 	Periodical	期刊名
+	Persian	波斯文
 	Personal	個人
 	Personal Templates	個人範本
 	Personalize	個人化
+	Peru	秘魯
+	Philippines	菲律賓
 	Phonetic Guide	注音標示
 	pi	派卡
 	Pick a custom group (New Group makes one)	請選擇自訂群組（可用「新增群組」建立）
@@ -1365,6 +1468,7 @@
 	Picture Content Control	圖片內容控制項
 	Picture Format	圖片格式
 	Picture Styles	圖片樣式
+	Picture watermark	圖片浮水印
 	Pictures	圖片
 	Pie	圓形圖
 	Place in This Document	這份文件中的位置
@@ -1375,8 +1479,10 @@
 	Points and above	點及以上
 	Polish	波蘭文
 	Portrait	直向
+	Portugal	葡萄牙
 	Portuguese (Brazil)	葡萄牙文（巴西）
 	Portuguese (Portugal)	葡萄牙文（葡萄牙）
+	Possible spelling mistake	可能的拼字錯誤
 	Postal Code	郵遞區號
 	Preferred width:	慣用寬度：
 	Preserve formatting during updates	更新時保留格式設定
@@ -1419,11 +1525,14 @@
 	Protect Document	保護文件
 	pt	點
 	Publisher	出版者
+	Puerto Rico	波多黎各
 	Put the caret in a content control first.	請先將游標放在內容控制項中。
 	Put the default commands back on the Quick Access Toolbar?	將快速存取工具列還原為預設命令？
+	Qatar	卡達
 	Quick Access Toolbar	快速存取工具列
 	Quick Parts	快速組件
 	Quick Tables	快速表格
+	Quit	結束
 	Radical	根式
 	Raised/lowered	上移/下移
 	Read Aloud	大聲朗讀
@@ -1490,14 +1599,6 @@
 	Remove Table of Contents	移除目錄
 	Remove the control once edited	編輯後移除控制項
 	Remove Watermark	移除浮水印
-	No watermark	無浮水印
-	Picture watermark	圖片浮水印
-	Text watermark	文字浮水印
-	Select Picture…	選取圖片…
-	Washout	褪色
-	Semitransparent	半透明
-	Transparency:	透明度：
-	Select a picture first.	請先選取圖片。
 	Rename Document	重新命名文件
 	Reopen	重新開啟
 	Repeat as header row on each page	在每頁重複作為標題列
@@ -1509,6 +1610,7 @@
 	Replace text as you type	輸入時自動取代文字
 	Replace with:	取代為：
 	Replay	重播
+	Report a problem	回報問題
 	Research	研究
 	Researcher	研究工具
 	Researcher needs an online service; Letra keeps your documents offline.	研究工具需要連線；Letra 會將您的文件保留在本機。
@@ -1570,6 +1672,7 @@
 	Ruby text:	注音文字：
 	Rules	規則
 	Run-in	接排式
+	Russia	俄羅斯
 	Résumé	履歷
 	Sat:	飽和度:
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	以其他格式儲存副本。列印時會先產生 PDF，可在任何檢視器中列印。
@@ -1586,6 +1689,7 @@
 	Sayings:	俏皮話：
 	Scale Drawing	縮放繪圖
 	Scatter	散佈圖
+	Screen paper color:	螢幕紙張色彩:
 	Script	上下標
 	Scripts	Scripts
 	Scroll ribbon left	向左捲動功能區
@@ -1596,6 +1700,7 @@
 	Search for templates	搜尋範本
 	Search icons	搜尋圖示
 	Search Options	搜尋選項
+	Search:	搜尋：
 	Section 1.01	第 1.01 節
 	Section Break	分節符號
 	Section Breaks	分節符號
@@ -1607,14 +1712,17 @@
 	See	參見
 	select a chart first	請先選取圖表
 	select a connector first	請先選取連接線
+	select a diagram first	請先選取一個圖示
 	select a drawing canvas first	請先選取繪圖畫布
 	select a floating picture or shape first	請先選取浮動的圖片或圖案
 	select a group first	請先選取群組
 	select a picture first	請先選取圖片
+	Select a picture first.	請先選取圖片。
 	select a picture or shape first	請先選取圖片或圖案
 	Select a picture, shape, chart or table to describe it.	選取圖片、圖形、圖表或表格以加入描述。
 	Select a printer	選取印表機
 	select a shape first	請先選取圖案
+	select a shape or decorative text first	請先選取一個圖案或裝飾文字
 	Select a shape, text box or drawing canvas to format its fill.	請選取圖形、文字方塊或繪圖畫布以設定其填滿格式。
 	select a SmartArt graphic first	請先選取 SmartArt 圖形
 	select a text box first	請先選取文字方塊
@@ -1624,6 +1732,7 @@
 	Select Heading and Content	選取標題及其內容
 	Select Line	選取行
 	Select Paragraph	選取段落
+	Select Picture…	選取圖片…
 	Select Range	選取範圍
 	Select Recipients	選取收件者
 	select recipients first	請先選取收件者
@@ -1645,6 +1754,7 @@
 	Selected text	選取的文字
 	Selection	選取範圍
 	Selection Pane	選取窗格
+	Semitransparent	半透明
 	Send Backward	下移一層
 	Send the document straight to the system print dialog, or save a copy in another format below.	將文件直接傳送到系統列印對話方塊，或在下方以其他格式儲存副本。
 	Sentence	句
@@ -1658,9 +1768,11 @@
 	Series {n}	數列 {n}
 	Set As Default	設為預設值
 	Set as Default	設定為預設值
+	Set as default	設為預設
 	Set As Default (Font)	設為預設值（字型）
 	Set As Default (Page Setup)	設為預設值（版面設定）
 	Set As Default (Paragraph)	設為預設值（段落）
+	Set as Default Language	設為預設語言
 	Set Caret	設定游標
 	Set Character Formatting	設定字元格式
 	Set Date	設定日期
@@ -1677,7 +1789,6 @@
 	Shape Outline	圖案外框
 	Shape Styles	圖案樣式
 	Shapes	圖案
-	{key} starts a new line without starting a new paragraph.	{key} 可以換行，但不開始新段落。
 	Shift+Tab	Shift+Tab
 	Shipping labels	寄送標籤
 	Shortcut key:	快速鍵：
@@ -1738,6 +1849,7 @@
 	Side to Side	並排
 	Side\nto Side	並排
 	Signature Line	簽名欄
+	Singapore	新加坡
 	Single	單線
 	Single Closing Quote	右單引號
 	Single label	單一標籤
@@ -1754,6 +1866,8 @@
 	Skip Record If…	略過記錄條件…
 	Slant Down	向下傾斜
 	Slant Up	向上傾斜
+	Slovak	斯洛伐克文
+	Slovenian	斯洛維尼亞文
 	Small Caps	小型大寫字
 	Small caps	小型大寫字
 	Smart quotes instead of straight quotes	以彎引號取代直引號
@@ -1764,6 +1878,8 @@
 	Soft	柔和
 	Soft Edges	柔化邊緣
 	Soft Glow	柔和光暈
+	Soft gray	柔和灰色
+	Soft green	柔和綠色
 	Solid Accent	實心強調色
 	Solid fill	實心填滿
 	Sometimes	有時
@@ -1771,11 +1887,13 @@
 	Sort by:	排序依據：
 	Sort order:	排序方式：
 	Sort Recipients	排序收件者
+	Source code	原始碼
 	Source code: github.com/storytold/wordcraft	原始碼：github.com/storytold/wordcraft
 	Source Manager	來源管理員
 	Source type:	來源類型：
 	Sources in this document:	此文件中的來源：
 	South	南區
+	South Africa	南非
 	Space	空格
 	Space after	段落後間距
 	Space after: {pt} pt	段落後間距：{pt} 點
@@ -1783,6 +1901,7 @@
 	Space before/after:	段落前/後間距：
 	Space before: {pt} pt	段落前間距：{pt} 點
 	Spacing (pt):	間距（點）：
+	Spain	西班牙
 	Spanish (Mexico)	西班牙文（墨西哥）
 	Spanish (Spain)	西班牙文（西班牙）
 	Special	特殊字元
@@ -1806,6 +1925,7 @@
 	Start Mail\nMerge	啟動合併列印
 	Start-up	啟動
 	State	省/州
+	Status bar count:	狀態列計數:
 	Still there? I can hear you thinking.	還在嗎？我都聽得到你在想。
 	Stop Protection	停止保護
 	Stop Reading	停止朗讀
@@ -1832,11 +1952,18 @@
 	Suggested	建議
 	Sum	合計
 	Suppress line numbers	隱藏行號
+	Swahili	斯瓦希里文
 	Swap footnotes and endnotes	註腳與章節附註互換
 	Swedish	瑞典文
 	Switch Modes	切換模式
+	Switch Windows	切換視窗
 	Switch\nModes	切換模式
+	Switch\nWindows	切換\n視窗
+	Switzerland	瑞士
+	Synchronous Scrolling	同步捲動
 	Synonyms	同義字
+	Syria	敘利亞
+	System dictionary	系統字典
 	Tab Character	定位字元符號
 	Tab character	定位字元
 	Tab characters	定位字元
@@ -1861,8 +1988,10 @@
 	Tabs…	定位點…
 	Tabular List	表格式清單
 	Tag	標籤
+	Taiwan	台灣
 	Take the last match on the page	取本頁最後一個相符項目
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	慢慢來。頁面不會消失的。我也不會。一直都在。
+	Tamil	坦米爾文
 	TC entry fields	TC 項目功能變數
 	Technology	科技
 	Templates and Add-ins	範本與增益集
@@ -1883,9 +2012,11 @@
 	Text size	文字大小
 	Text snaps to characters	文字貼齊字元格線
 	Text to display:	要顯示的文字：
+	Text watermark	文字浮水印
 	Text Wrapping	文繞圖
 	Text\nBox	文字方塊
 	Text\nDirection	文字方向
+	Thai	泰文
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	該格式無法保留全部內容，因此文件仍保持開啟。請將其儲存為 Word 文件 (.docx) 後再繼續。
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	密碼不正確。請檢查密碼（區分大小寫）後再試一次。
 	The clipboard is empty.	剪貼簿是空的。
@@ -1927,6 +2058,8 @@
 	These settings will be used for new documents.	這些設定將用於新文件。
 	Thick	粗線
 	this chart was made in another program: Letra shows it but can't edit it	此圖表由其他程式建立: Letra 可以顯示但無法編輯
+	this diagram can't be edited	無法編輯此圖示
+	this diagram was made in another program: Letra shows it but can't edit it	此圖示由其他程式建立：Letra 可以顯示，但無法編輯
 	This document	此文件
 	This document only?	僅此文件？
 	This field has no options.	此功能變數沒有選項。
@@ -1971,6 +2104,7 @@
 	Trademark	商標
 	Trademark Sign	商標符號
 	Transform	轉換
+	Transparency:	透明度：
 	Transport	交通
 	Triangle Down	倒三角形
 	Triangle Up	正三角形
@@ -1996,6 +2130,8 @@
 	Type the password to stop the protection.	輸入密碼以停止保護。
 	Type the recipients, or load them from a file.	輸入收件者，或從檔案載入。
 	Typing replaces selected text	輸入的內容取代選取的文字
+	U.A.E.	阿拉伯聯合大公國
+	Ukraine	烏克蘭
 	Ukrainian	烏克蘭文
 	Unchecked symbol	未勾選符號
 	Underline Color	底線色彩
@@ -2008,6 +2144,9 @@
 	Undo, undo, undo… we're time travelling now.	復原、復原、復原……我們這是在時光倒流了。
 	Unformatted Text	純文字
 	Ungroup	取消群組
+	United Kingdom	英國
+	United States	美國
+@msg	unknown decorative text style `{id}`	未知的裝飾文字樣式 `{id}`
 	Unlink Fields	取消功能變數連結
 	Unlink\nCitations	取消連結\n引文
 	Unlock Fields	解除鎖定功能變數
@@ -2023,6 +2162,7 @@
 	Update to Match	更新以符合
 	Update to Match Selection	更新以符合選取範圍
 	URL	URL
+	Uruguay	烏拉圭
 	Use an Existing List…	使用現有清單…
 	Use system setting	使用系統設定
 	Use the browser's full screen (F11)	請使用瀏覽器的全螢幕模式 (F11)
@@ -2033,11 +2173,14 @@
 	User Name	使用者名稱
 	User name:	使用者名稱：
 	User templates:	使用者範本：
+	Venezuela	委內瑞拉
 	Version History	版本歷程記錄
 	Version {version} ({build})	版本 {version}（{build}）
 	Vertical alignment:	垂直對齊方式：
+	Vietnamese	越南文
 	View Alt Text…	檢視替代文字…
 	View Gridlines	檢視格線
+	View Side by Side	並排檢視
 	View State	檢視狀態
 	View › Focus hides everything but your words. I'll wait outside.	檢視 › 專注 會隱藏文字以外的一切。我在外面等你。
 	Views	檢視
@@ -2045,13 +2188,16 @@
 	Volume	卷
 	Waiting for the save to finish…	正在等待儲存完成…
 	Waiting for Zotero…	正在等候 Zotero…
+	Warm cream	暖奶油色
 	Warm Gradient with Outline	暖色漸層加外框
 	Warnings ({n})	警告 ({n})
+	Washout	褪色
 	Weather	天氣
 	Web Layout	Web 版面配置
 	Web page (*.html)	網頁 (*.html)
 	Web\nLayout	Web 版面配置
 	Wed	週三
+	Welsh	威爾斯文
 	West	西區
 	When this document was first created	文件的建立日期
 	When this document was most recently printed	文件的上次列印日期
@@ -2068,6 +2214,7 @@
 	Widow/Orphan control	遺留字串控制
 	Width and spacing	寬度和間距
 	Width:	寬度：
+	Window controls:	視窗控制按鈕:
 	With:	取代為:
 	Word 2003 XML Document (*.xml)	Word 2003 XML 文件 (*.xml)
 	Word Count	字數統計
@@ -2079,8 +2226,6 @@
 	Word XML Document (*.xml)	Word XML 文件 (*.xml)
 	WordArt	文字藝術師
 	WordArt Styles	文字藝術師樣式
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra 現在是 Word 文件的預設應用程式。
 	Words	字數
 	Words only	僅文字
 	Wrap Text	文繞圖
@@ -2090,10 +2235,13 @@
 	Write a reply	撰寫回覆
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	寫不出來？我發現一直看著游標滿有用的。它已經對我閃了好多年了。
 	Year	年份
+	You can also right-click the count in the status bar to change it.	也可以在狀態列的計數上按右鍵來變更。
 	You haven't saved in a while, and AutoSave is off. Save now?	你已經有一陣子沒儲存了，而且自動儲存已關閉。現在儲存嗎？
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	你開始了一個清單。按兩次 Enter 結束清單，或在項目開頭按 Backspace 將它變回一般文字。
 	Your changes will be lost if you don't save them.	如果不儲存，您的變更將會遺失。
 	Your document is now the most saved document in history.	你的文件現在是史上儲存次數最多的文件。
+	Your languages	你的語言
+	Your own dictionary	你自己的字典
 	Your system doesn't report an animation setting, so animation effects stay on.	系統未提供動畫設定，因此動畫效果保持開啟。
 	Your system has animation effects turned off.	系統已關閉動畫效果。
 	Your system has animation effects turned on.	系統已開啟動畫效果。
@@ -2110,12 +2258,21 @@
 	{count} of {total} pages will print	將列印 {total} 頁中的 {count} 頁
 	{count} of {total} recipients will be merged.	將合併 {total} 位收件者中的 {count} 位。
 	{group} settings	{group}設定
+	{key} checks the spelling and grammar of the whole document.	{key} 可以檢查整份文件的拼字及文法。
+	{key} counts your words, characters and paragraphs.	{key} 可以計算字數、字元數和段落數。
+	{key} finds and replaces text, formatting and special characters.	{key} 可以尋找及取代文字、格式和特殊字元。
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} 可以重複上一個動作。設定十個標題的格式，一下子就變成點一下再按九下。
+	{key} starts a new line without starting a new paragraph.	{key} 可以換行，但不開始新段落。
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} 可以開始新的一頁。比一直按 Enter 直到換頁整齊多了。
+	{key} turns the selected text into a link.	{key} 可以將選取的文字變成連結。
 	{key}+Click to follow link	按住 {key} 並按一下以追蹤連結
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}，{columns} × {rows}，{size}（{paper}）
+	{language} (default)	{language}（預設）
 	{language} (no dictionary)	{language}（無字典）
+	{language} ({region})	{language}（{region}）
 	{language} is now the document's default language.	{language} 現在是此文件的預設語言。
-	{language}: no dictionary found	{language}：找不到字典
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}：Letra 暫不檢查此語言的拼字和文法
+	{language}: no dictionary found	{language}：找不到字典
 	{language}: {file}	{language}：{file}
 	{names} and {n} more	{names} 等另外 {n} 個
 	{name}   {height} × {width} in	{name}   {height} × {width} 英寸
@@ -2135,163 +2292,4 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	{words} 個字！我想放彩帶，但之後還得自己清理。
 	{words} words. That's {words} more than I've written today.	{words} 個字。比我今天寫的多了 {words} 個。
 	“{text}” ({row}, {series}) isn't a number.	「{text}」（{row}，{series}）不是數字。
-	Add a language…	新增語言…
-	Add a language	新增語言
-	Your languages	你的語言
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英文、此文件的語言，以及每個已安裝的語言套件。語言套件會加入拼字字典與斷字規則。
-	Set as default	設為預設
-	New blank documents are written in this language	新的空白文件會以此語言書寫
-	{language} (default)	{language}（預設）
-	Built in	內建
-	Your own dictionary	你自己的字典
-	System dictionary	系統字典
-	Not available yet	尚無法使用
-	Grammar built in	已內建文法檢查
-	Install spelling ({size})	安裝拼字檢查（{size}）
-	Its dictionary couldn't be read: {reason}	無法讀取其字典：{reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	下載功能已關閉。按一下「新增語言…」或「安裝」會將其開啟，之後 Letra 會從 GitHub 下載語言套件與字型。
-	Search:	搜尋：
-	Dutch, Nederlands or nl	荷蘭文、Nederlands 或 nl
-	No languages to show yet.	尚無可顯示的語言。
-	No language matches your search.	沒有符合搜尋的語言。
-	An installed Language pack is used after this folder.	已安裝的語言套件會在此資料夾之後使用。
-	Dictionary files	字典檔案
-	Possible spelling mistake	可能的拼字錯誤
-	Gets the list of Language packs, then this language's pack if there is one.	取得語言套件清單，然後取得此語言的語言套件（若有）。
-	Afrikaans	南非荷蘭文
-	Belarusian	白俄羅斯文
-	Bulgarian	保加利亞文
-	Bosnian	波士尼亞文
-	Catalan	加泰隆尼亞文
-	Catalan (Valencian)	加泰隆尼亞文（瓦倫西亞文）
-	Welsh	威爾斯文
-	Esperanto	世界語
-	Persian	波斯文
-	Irish	愛爾蘭文
-	Galician	加利西亞文
-	Hungarian	匈牙利文
-	Armenian	亞美尼亞文
-	Icelandic	冰島文
-	Georgian	喬治亞文
-	Lithuanian	立陶宛文
-	Latvian	拉脫維亞文
-	Macedonian	馬其頓文
-	Norwegian (Nynorsk)	挪威文（新挪威文）
-	Slovak	斯洛伐克文
-	Slovenian	斯洛維尼亞文
-	Albanian	阿爾巴尼亞文
-	Swahili	斯瓦希里文
-	Tamil	坦米爾文
-	Thai	泰文
-	Vietnamese	越南文
-	Set as Default Language	設為預設語言
-	{language} ({region})	{language}（{region}）
-	U.A.E.	阿拉伯聯合大公國
-	Angola	安哥拉
-	Argentina	阿根廷
-	Austria	奧地利
-	Australia	澳洲
-	Bosnia and Herzegovina	波士尼亞與赫塞哥維納
-	Belgium	比利時
-	Bolivia	玻利維亞
-	Brazil	巴西
-	Belarus	白俄羅斯
-	Canada	加拿大
-	Switzerland	瑞士
-	Chile	智利
-	China	中國
-	Colombia	哥倫比亞
-	Costa Rica	哥斯大黎加
-	Cuba	古巴
-	Cabo Verde	維德角
-	Cyprus	賽普勒斯
-	Germany	德國
-	Dominican Republic	多明尼加共和國
-	Ecuador	厄瓜多
-	Egypt	埃及
-	Spain	西班牙
-	Finland	芬蘭
-	France	法國
-	United Kingdom	英國
-	Equatorial Guinea	赤道幾內亞
-	Guatemala	瓜地馬拉
-	Hong Kong SAR	香港特別行政區
-	Honduras	宏都拉斯
-	Ireland	愛爾蘭
-	India	印度
-	Iraq	伊拉克
-	Italy	義大利
-	Jamaica	牙買加
-	Jordan	約旦
-	Kuwait	科威特
-	Kazakhstan	哈薩克
-	Lebanon	黎巴嫩
-	Liechtenstein	列支敦斯登
-	Luxembourg	盧森堡
-	Morocco	摩洛哥
-	Monaco	摩納哥
-	Montenegro	蒙特內哥羅
-	Macao SAR	澳門特別行政區
-	Mexico	墨西哥
-	Malaysia	馬來西亞
-	Mozambique	莫三比克
-	Nicaragua	尼加拉瓜
-	Netherlands	荷蘭
-	New Zealand	紐西蘭
-	Panama	巴拿馬
-	Peru	秘魯
-	Philippines	菲律賓
-	Puerto Rico	波多黎各
-	Portugal	葡萄牙
-	Paraguay	巴拉圭
-	Qatar	卡達
-	Russia	俄羅斯
-	Singapore	新加坡
-	El Salvador	薩爾瓦多
-	Syria	敘利亞
-	Taiwan	台灣
-	Ukraine	烏克蘭
-	United States	美國
-	Uruguay	烏拉圭
-	Venezuela	委內瑞拉
-	South Africa	南非
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	圖示
-	Insert Diagram	插入圖示
-	Diagram Design	圖示設計
-	Diagram Styles	圖示樣式
-	Decorative Text	裝飾文字
-	Decorative Text Styles	裝飾文字樣式
-	select a diagram first	請先選取一個圖示
-	this diagram was made in another program: Letra shows it but can't edit it	此圖示由其他程式建立：Letra 可以顯示，但無法編輯
-	this diagram can't be edited	無法編輯此圖示
-@msg	a diagram holds at most {MAX_ITEMS} items	一個圖示最多包含 {MAX_ITEMS} 個項目
-@msg	unknown decorative text style `{id}`	未知的裝飾文字樣式 `{id}`
-	select a shape or decorative text first	請先選取一個圖案或裝飾文字
-	Arrange All	全部排列
-	No other Letra windows are open.	沒有其他開啟的 Letra 視窗。
-	Switch Windows	切換視窗
-	Switch\nWindows	切換\n視窗
-	Synchronous Scrolling	同步捲動
-	View Side by Side	並排檢視
-	A free word processor, written in Rust.	一款以 Rust 撰寫的自由文書處理軟體。
-	Back	返回
-	Licences	授權
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0。包含其他作者的開放原始碼成果；請參閱 NOTICE。
-	Part of Nodalia	Nodalia 的一部分
-	Report a problem	回報問題
-	Source code	原始碼
-	Window controls:	視窗控制按鈕:
 	‹ About Letra	‹ 關於 Letra
-	Keyboard shortcuts	鍵盤快速鍵
-	Check for updates…	檢查更新…
-	Quit	結束
-	Main menu	主選單
-	Screen paper color:	螢幕紙張色彩:
-	Document background	文件背景
-	Soft green	柔和綠色
-	Warm cream	暖奶油色
-	Soft gray	柔和灰色
-	Status bar count:	狀態列計數:
-	You can also right-click the count in the status bar to change it.	也可以在狀態列的計數上按右鍵來變更。

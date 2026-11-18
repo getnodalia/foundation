@@ -46,6 +46,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	বুকমার্ককে নিজের ভেতরে সরানো যায় না
 	A button	একটি বোতাম
+template	A calm two-column page about you	আপনার সম্পর্কে দুই কলামের একটি শান্ত পাতা
+template	A clean letterhead and a page to write on	পরিচ্ছন্ন লেটারহেড এবং লেখার জন্য একটি পাতা
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust-এ লেখা স্বাধীনভাবে নির্মিত, উন্মুক্ত-উৎস PDF অ্যাপ। MIT OR Apache-2.0।
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	একটি কলাম খুব সরু: এলাকা আরও চওড়া করুন, কলামটিকে এর বেশি অংশ দিন, অথবা কম কলাম বা কম কলামের ব্যবধান ব্যবহার করুন
 	A diagonal CONFIDENTIAL watermark on every page.	প্রতি পৃষ্ঠায় তির্যক CONFIDENTIAL জলছাপ।
@@ -54,6 +56,7 @@
 	a field named {name} already exists	{name} নামের একটি ঘর আগে থেকেই আছে
 	A font isn't embedded	একটি ফন্ট এমবেড করা নেই
 	A form field has additional actions	ফর্মের একটি ঘরে অতিরিক্ত ক্রিয়া আছে
+template	A landscape page to recognise an achievement	কোনো অর্জনকে স্বীকৃতি দেওয়ার জন্য একটি আড়াআড়ি পাতা
 	A link	একটি লিংক
 	A picture covers page {pages} (a scan?), so the background won't show there.	পৃষ্ঠা {pages} একটি ছবিতে ঢাকা (স্ক্যান?), তাই সেখানে পটভূমি দেখা যাবে না।
 	A script	একটি স্ক্রিপ্ট
@@ -63,6 +66,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	সারসংক্ষেপ সারণির উদ্দেশ্য ও বিন্যাস বর্ণনা করে। প্রতি সারণিতে Summary বৈশিষ্ট্য যোগ করুন।
 	a table has 1 to {max} columns	সারণিতে 1 থেকে {max}টি কলাম থাকে
 	a table has 1 to {max} rows	সারণিতে 1 থেকে {max}টি সারি থাকে
+template	A week of hours, day by day	এক সপ্তাহের ঘণ্টা, দিন ধরে ধরে
 	A {} action isn't allowed	{} কাজ অনুমোদিত নয়
 	A {} annotation has additional actions	একটি {} টীকায় অতিরিক্ত কাজ আছে
 	A {} annotation has no appearance stream	একটি {} টীকার কোনো চেহারা স্ট্রিম নেই
@@ -225,6 +229,7 @@
 	An embedded file has no AFRelationship	এমবেড করা ফাইলে AFRelationship নেই
 	An image asks to be interpolated	একটি ছবি ইন্টারপোলেশন চায়
 	An image has alternates or OPI information	একটি ছবিতে বিকল্প বা OPI তথ্য আছে
+template	An offer with terms and a place to accept it	শর্ত এবং গ্রহণ করার জায়গাসহ একটি প্রস্তাব
 	An open-source PDF workbench — local, private, and scriptable.	একটি ওপেন-সোর্স PDF কর্মক্ষেত্র — স্থানীয়, ব্যক্তিগত এবং স্ক্রিপ্টযোগ্য।
 	and {n} more	এবং আরও {n}টি
 	Animation effects	অ্যানিমেশন ইফেক্ট
@@ -272,6 +277,7 @@ calendar date	April	এপ্রিল
 	Attachment	সংযুক্তি
 	Attachments	সংযুক্তি
 	Attachments Panel and Page	সংযুক্তি প্যানেল ও পৃষ্ঠা
+template	Attendees, decisions and who does what by when	উপস্থিত ব্যক্তি, সিদ্ধান্ত এবং কে কী কখন করবে
 	Audit space usage	জায়গার ব্যবহার পরীক্ষা করুন
 	Audit space usage…	জায়গার ব্যবহার পরীক্ষা করুন…
 	August	আগস্ট
@@ -324,6 +330,7 @@ certificate	Basic constraints	মৌলিক সীমাবদ্ধতা
 	Browser's print dialog	ব্রাউজারের প্রিন্ট ডায়ালগ
 	Browse…	ব্রাউজ করুন…
 	Bulleted list	বুলেট তালিকা
+template	Business	ব্যবসা
 	Butt	সমতল প্রান্ত
 	Button	বোতাম
 	Button is checked by default	বোতাম শুরুতে নির্বাচিত থাকবে
@@ -335,6 +342,7 @@ certificate	Basic constraints	মৌলিক সীমাবদ্ধতা
 	Calculation order	গণনার ক্রম
 	Calibrate from two points	দুটি বিন্দু দিয়ে ক্যালিব্রেট করুন
 	Callout	কলআউট
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	শান্ত, তৈরি পাতা যা আপনি এখনই পূরণ করতে পারেন। প্রতিটি আসল ফর্ম ঘরসহ একটি সাধারণ PDF।
 	Can't be read: {e}	পড়া যায় না: {e}
 	Cancel	বাতিল করুন
 	Cancelled	বাতিল
@@ -348,6 +356,7 @@ certificate	Basic constraints	মৌলিক সীমাবদ্ধতা
 	Center vertically	উল্লম্বভাবে কেন্দ্রে রাখুন
 	Center window on screen	উইন্ডো পর্দার মাঝখানে রাখুন
 	Centre	মাঝখানে
+template	Certificate	সনদ
 	Certificate authority	সনদ কর্তৃপক্ষ
 	Certificate Signing	সনদ স্বাক্ষর
 	Certificate Viewer	সনদ দর্শক
@@ -400,6 +409,7 @@ certificate	Basic constraints	মৌলিক সীমাবদ্ধতা
 	Checked	টিক দেওয়া
 	Checking Options ({on} of 32 in all categories)	পরীক্ষার বিকল্প (সব বিভাগে 32টির মধ্যে {on})
 	Checking pages…	পৃষ্ঠা যাচাই করা হচ্ছে…
+template	Checklist	চেকলিস্ট
 	Checkmark	টিক চিহ্ন
 	Choose a digital ID.	একটি ডিজিটাল পরিচয় বেছে নিন।
 	Choose a file…	একটি ফাইল বেছে নিন…
@@ -503,6 +513,7 @@ certificate	Basic constraints	মৌলিক সীমাবদ্ধতা
 	Conformance level:	সঙ্গতির স্তর:
 	Connected lines	যুক্ত রেখা
 	Console	কনসোল
+template	Contact details, choices and a signature	যোগাযোগের তথ্য, পছন্দ এবং স্বাক্ষর
 	Content copying	বিষয়বস্তু কপি করা
 	Content copying for accessibility	অভিগম্যতার জন্য বিষয়বস্তু কপি
 	Content Streams	বিষয়বস্তুর স্ট্রিম
@@ -599,6 +610,7 @@ certificate	Basic constraints	মৌলিক সীমাবদ্ধতা
 	Crop pages	পৃষ্ঠা ছাঁটুন
 	Cross	ক্রস চিহ্ন
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	কীওয়ার্ড, নোট ও সারসংক্ষেপ, তিনটি অংশে
 	Currency symbol:	মুদ্রার প্রতীক:
 	Current page ({n})	বর্তমান পৃষ্ঠা ({n})
 	Current page only	শুধু বর্তমান পৃষ্ঠা
@@ -727,6 +739,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	নথির কাঠামো যৌক্তিক পাঠক্রম দেয়
 	Document Title	নথির শিরোনাম
 	Document title is showing in title bar	শিরোনাম বারে নথির শিরোনাম দেখানো হচ্ছে
+	Document: {name}	নথি: {name}
 	Documents and view	নথি ও দৃশ্য
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 পৃষ্ঠার বেশি নথিতে চলাচলের জন্য বুকমার্ক দরকার। প্রধান বিভাগগুলোর বুকমার্ক যোগ করুন।
 	Don't save	সংরক্ষণ করবেন না
@@ -854,6 +867,7 @@ key	Esc	Esc
 	Expand all tools	সব সরঞ্জাম প্রসারিত করুন
 	Expand tag	ট্যাগ প্রসারিত করুন
 	Expand top-level bookmarks	শীর্ষস্তরের বুকমার্ক প্রসারিত করুন
+template	Expense report	খরচের প্রতিবেদন
 	Explain	ব্যাখ্যা করুন
 	Export	রপ্তানি করুন
 	Export a PDF	PDF রপ্তানি করুন
@@ -1026,6 +1040,7 @@ calendar date	February	ফেব্রুয়ারি
 	Format text	লেখার বিন্যাস বদলান
 	Format:	বিন্যাস:
 	Forms	ফর্ম
+template	Forms	ফর্ম
 	Forms & Signatures	ফর্ম ও স্বাক্ষর
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	সূত্র ও অনুরূপ লেখাবিহীন উপাদানে বিকল্প লেখা দরকার। সেগুলোতে বিকল্প লেখা যোগ করুন।
 	Found {n} untagged content problems.	ট্যাগবিহীন বিষয়বস্তুর {n}টি সমস্যা পাওয়া গেছে।
@@ -1142,6 +1157,7 @@ certificate	Intended usage	উদ্দিষ্ট ব্যবহার
 	Invert	বিপরীত করুন
 	Invert middle-button drag	মাঝের বোতামে টানার দিক উল্টান
 	Invisible Rectangle	অদৃশ্য আয়তক্ষেত্র
+template	Invoice	চালান
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	অসম সারণিতে ঘরগুলোর মধ্যে চলাচল বিভ্রান্তিকর। বিস্তার গণনা করে প্রতি সারিতে সমানসংখ্যক ঘর দিন।
 	is available	পাওয়া যাচ্ছে
 	is not available yet	এখনও পাওয়া যাচ্ছে না
@@ -1155,6 +1171,8 @@ certificate	Issuer	ইস্যুকারী
 	italic	তির্যক
 	Item List	আইটেমের তালিকা
 	Item:	আইটেম:
+template	Itemised expenses with a total to approve	অনুমোদনের জন্য মোটসহ আইটেমভিত্তিক খরচ
+template	Itemised, with totals and payment notes	আইটেমসহ, মোট ও পরিশোধের নোটসহ
 	Items marked Ready work today.	প্রস্তুত হিসেবে চিহ্নিত সুবিধা এখনই কাজ করে।
 	its alternate text is inside another element's and will never be read	এর বিকল্প লেখা অন্য একটি উপাদানের বিকল্প লেখার ভেতরে আছে, তাই কখনও পড়া হবে না
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	এর স্ক্রিপ্ট চলার সময় নাম তৈরি করে এমন ঘরও পড়ে, তাই সেগুলো যাচাই করা যায় না।
@@ -1207,6 +1225,7 @@ certificate	Key usage	কী-এর ব্যবহার
 	Left Header Text	বাম শীর্ষলেখের লেখা
 	Left out: {names}	বাদ পড়েছে: {names}
 	Left:	বাম:
+template	Letter	চিঠি
 	Level {n}	স্তর {n}
 	LI must be a child of L	LI অবশ্যই L-এর সন্তান হতে হবে
 	Light blue	হালকা নীল
@@ -1287,6 +1306,7 @@ calendar date	May	মে
 	Measurement information	পরিমাপের তথ্য
 	Measurement snapping	পরিমাপ স্ন্যাপিং
 	Measuring tool	মাপার সরঞ্জাম
+template	Meeting minutes	সভার কার্যবিবরণী
 	Menu	মেনু
 	Merge data files into spreadsheet…	ডেটা ফাইল স্প্রেডশিটে একত্র করুন…
 	Merge image fragments	ছবির খণ্ডগুলো একত্র করুন
@@ -1596,6 +1616,13 @@ animation effects	On	চালু
 	Panel layout could not be restored: {error}	প্যানেলের বিন্যাস পুনরুদ্ধার করা যায়নি: {error}
 	Panel move was not applied: {error}	প্যানেল সরানো প্রয়োগ হয়নি: {error}
 	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	মাঝের (চাকা) বোতাম দিয়ে সরালে বা স্বয়ংক্রিয়ভাবে স্ক্রোল করলে পৃষ্ঠা উল্টো দিকে যায়।
+	Papel can't check this signature yet: {}.	Papel এখনও এই স্বাক্ষর যাচাই করতে পারে না: {}।
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel স্বাভাবিকভাবে বন্ধ হয়নি। এই নথিগুলোর পরিবর্তন স্বয়ংক্রিয়ভাবে সংরক্ষিত ছিল:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel গ্রাফিক্স প্রসেসর ছাড়া আঁকছে, তাই ধীর হতে পারে। গ্রাফিক্স ড্রাইভার হালনাগাদ করলে উপকার হতে পারে।
+	Papel on GitHub	GitHub-এ Papel
+	Papel web page	Papel ওয়েব পৃষ্ঠা
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel অফলাইনে কাজ করে। আপনি কোনো প্রদানকারী যোগ না করলে টেলিমেট্রি, অ্যাকাউন্ট বা ক্লাউড প্রক্রিয়াকরণ নেই।
+	Papel {v} is available.	Papel {v} পাওয়া যাচ্ছে।
 	Paper:	কাগজ:
 	Paragraph spacing	অনুচ্ছেদের ব্যবধান
 	Part of	এর অংশ
@@ -1620,16 +1647,10 @@ animation effects	On	চালু
 	PDF version	PDF সংস্করণ
 	PDF, images and text	PDF, ছবি ও লেখা
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel এখনও এই স্বাক্ষর যাচাই করতে পারে না: {}।
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel স্বাভাবিকভাবে বন্ধ হয়নি। এই নথিগুলোর পরিবর্তন স্বয়ংক্রিয়ভাবে সংরক্ষিত ছিল:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel গ্রাফিক্স প্রসেসর ছাড়া আঁকছে, তাই ধীর হতে পারে। গ্রাফিক্স ড্রাইভার হালনাগাদ করলে উপকার হতে পারে।
-	Papel on GitHub	GitHub-এ Papel
-	Papel web page	Papel ওয়েব পৃষ্ঠা
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel অফলাইনে কাজ করে। আপনি কোনো প্রদানকারী যোগ না করলে টেলিমেট্রি, অ্যাকাউন্ট বা ক্লাউড প্রক্রিয়াকরণ নেই।
-	Papel {v} is available.	Papel {v} পাওয়া যাচ্ছে।
 	People may need more time to respond. Check that nothing has a time limit.	উত্তর দিতে মানুষের বেশি সময় লাগতে পারে। কোনো সময়সীমা নেই তা নিশ্চিত করুন।
 	Permissions password	অনুমতির পাসওয়ার্ড
 	Permitted actions after certifying	প্রত্যয়নের পরে অনুমোদিত ক্রিয়া
+template	Personal	ব্যক্তিগত
 	Phone Number	ফোন নম্বর
 	Phone Numbers	ফোন নম্বর
 	Pick a tool in the quick bar, or type above.	দ্রুত বারে সরঞ্জাম বাছুন অথবা উপরে লিখুন।
@@ -1709,6 +1730,7 @@ animation effects	On	চালু
 	Private data of other applications	অন্য অ্যাপের ব্যক্তিগত তথ্য
 	Producer	প্রস্তুতকারক
 	product (x)	গুণফল (x)
+template	Proof of payment, with the way it was paid	পরিশোধের পদ্ধতিসহ পরিশোধের প্রমাণ
 	Properties…	বৈশিষ্ট্য…
 	Protect	সুরক্ষিত করুন
 	Protect & Standardize	সুরক্ষা ও মানকরণ
@@ -1720,6 +1742,7 @@ animation effects	On	চালু
 	Public key	পাবলিক কী
 certificate	Public key	পাবলিক কী
 	PushButton	চাপার বোতাম
+template	Quote	কোটেশন
 	Radio	রেডিও বোতাম
 	Radio button	রেডিও বোতাম
 	Radio Button Properties	রেডিও বোতামের বৈশিষ্ট্য
@@ -1734,6 +1757,7 @@ certificate	Public key	পাবলিক কী
 	Reads {name}, which the form doesn't have, so it gets no value there.	{name} পড়ে, যা এই ফর্মে নেই, তাই সেখান থেকে কোনো মান পায় না।
 	Reason	কারণ
 	Reason: 	কারণ: 
+template	Receipt	রসিদ
 	Recent colours	সাম্প্রতিক রং
 	Recent files to keep	যতগুলো সাম্প্রতিক ফাইল রাখা হবে
 	Recognize Text	লেখা শনাক্ত করুন
@@ -1768,6 +1792,7 @@ certificate	Public key	পাবলিক কী
 	Reduce file size	ফাইলের আকার কমান
 	Reduce file size…	ফাইলের আকার কমান…
 	Refresh	রিফ্রেশ করুন
+template	Registration form	নিবন্ধন ফর্ম
 	Regularity	নিয়মিততা
 	Rejected	প্রত্যাখ্যাত
 	Reliable character encoding is provided	নির্ভরযোগ্য অক্ষর এনকোডিং দেওয়া আছে
@@ -1903,6 +1928,7 @@ certificate	Public key	পাবলিক কী
 	Run form script	ফর্মের স্ক্রিপ্ট চালান
 	Run JavaScript	JavaScript চালান
 	Running action… file {d} of {t}	ক্রিয়া চলছে… {t}-এর মধ্যে ফাইল {d}
+template	Résumé	জীবনবৃত্তান্ত
 calendar weekday	Sa	শ
 	Same as interface ({language})	ইন্টারফেসের মতো ({language})
 	Sanitize	ব্যক্তিগত তথ্য সরান
@@ -2037,6 +2063,7 @@ certificate	Serial number	ক্রমিক নম্বর
 	Set the image of {name}	{name}-এর ছবি নির্ধারণ করুন
 	Set to current page ({n})	বর্তমান পৃষ্ঠা ({n}) নির্ধারণ করুন
 	Set to zero	শূন্য করুন
+template	Seven days and a space for what matters	সাত দিন এবং গুরুত্বপূর্ণ বিষয়ের জন্য জায়গা
 	SHA-1 digest	SHA-1 ডাইজেস্ট
 certificate	SHA-1 digest	SHA-1 ডাইজেস্ট
 	SHA-256 digest	SHA-256 ডাইজেস্ট
@@ -2143,6 +2170,7 @@ key	Space	স্পেস
 	Start	শুরু
 action wizard	Start	শুরু করুন
 	Start Checking	পরীক্ষা শুরু করুন
+template	Start from a template	টেমপ্লেট থেকে শুরু করুন
 	Start page number	শুরুর পৃষ্ঠা নম্বর
 	Steps	ধাপ
 	Stick to a side:	একটি পাশে আটকে রাখুন:
@@ -2153,6 +2181,7 @@ action wizard	Start	শুরু করুন
 	Strikethrough text	লেখার ওপর কাটার দাগ দিন
 	Strong	শক্তিশালী
 	Structure Info	কাঠামোর তথ্য
+template	Study notes	পড়াশোনার নোট
 	Style	ধরন
 calendar weekday	Su	র
 certificate	Subject	সনদের ধারক
@@ -2396,6 +2425,7 @@ calendar weekday	Th	বৃ
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	এই নথি স্বাক্ষরিত: পুনরায় লিখলে স্বাক্ষর অবৈধ হবে (পরিবর্তে ক্রমবর্ধমানভাবে সংরক্ষণ করুন)
 	This document is trying to open a local file:	এই নথিটি একটি স্থানীয় ফাইল খোলার চেষ্টা করছে:
 	This document isn't password-protected	এই নথি পাসওয়ার্ড-সুরক্ষিত নয়
+	This document's script is asking	এই নথির স্ক্রিপ্ট জানতে চাইছে
 	This drawing exceeds the snapping limit; only the first paths are used.	এই অঙ্কন স্ন্যাপিং সীমা ছাড়িয়েছে; শুধু প্রথম দিকের পথ ব্যবহার করা হয়।
 	This field is locked. Unlock it to change its properties.	এই ঘর লক করা। বৈশিষ্ট্য বদলাতে আনলক করুন।
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	এই ঘরের ফন্ট “{c}” ({code}) আঁকতে পারে না, তাই Papel এর জায়গায় ? দেখায়। মানটি সংরক্ষিত থাকে, এবং অন্যান্য PDF ভিউয়ার সেখান থেকে ঘরটি নতুন করে আঁকে।
@@ -2414,6 +2444,7 @@ calendar weekday	Th	বৃ
 	This PDF uses the unsupported {s} action.	এই PDF অসমর্থিত {s} কাজ ব্যবহার করে।
 	This printer offers no settings of its own.	এই প্রিন্টারের নিজস্ব কোনো সেটিং নেই।
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	এই প্রিন্টারের ড্রাইভার অন্য প্রোগ্রাম থেকে দুই-পাশের সেটিং নেয় না, তাই এর নিজস্ব সেটিং প্রযোজ্য। এটি বদলাতে যান: বৈশিষ্ট্য…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	এই অনুরোধটি নথি থেকে এসেছে, Papel থেকে নয়। এই নথিকে বিশ্বাস করলে তবেই পাসওয়ার্ড লিখুন।
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	এই স্বাক্ষরে 2048 বিটের চেয়ে ছোট একটি RSA কী ব্যবহার করা হয়েছে, যা স্বাক্ষরের জন্য আর যথেষ্ট শক্তিশালী বলে বিবেচিত হয় না। এটি এখনও যাচাইয়ে উত্তীর্ণ হয়, তবে এর ওপর নির্ভর করা উচিত নয়।
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	এই স্বাক্ষরে RIPEMD-160 ব্যবহার করা হয়েছে, যা একটি পুরোনো 160-বিটের হ্যাশ অ্যালগরিদম এবং স্বাক্ষরের জন্য আর সুপারিশ করা হয় না। এটি এখনও যাচাইয়ে উত্তীর্ণ হয়, তবে এর ওপর নির্ভর করা উচিত নয়।
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	এই স্বাক্ষরে SHA-1 ব্যবহার করা হয়েছে, যা একটি দুর্বল হ্যাশ অ্যালগরিদম: এতে সংঘর্ষ ঘটানো সম্ভব বলে প্রমাণিত হয়েছে। বহু বছর আগে স্বাক্ষরিত অনেক নথি এটি ব্যবহার করে বলে এটি এখনও যাচাইয়ে উত্তীর্ণ হয়, তবে এর ওপর নির্ভর করা উচিত নয়।
@@ -2421,8 +2452,10 @@ calendar weekday	Th	বৃ
 	This web address uses letters from another alphabet, which can look like familiar ones.	এই ওয়েব ঠিকানায় অন্য লিপির অক্ষর আছে, যা পরিচিত অক্ষরের মতো দেখাতে পারে।
 	Thumbnail size	ছোট ছবির আকার
 	Thumbnails	ছোট ছবি
+template	Tick things off, with room for notes	কাজে টিক দিন, নোটের জন্য জায়গাসহ
 	Tile scale:	টাইল স্কেল:
 	Timed responses	সময়সীমাবদ্ধ উত্তর
+template	Timesheet	টাইমশিট
 	Timestamp	সময়-মোহর
 	to	পর্যন্ত
 	To change locked fields, also set Locked to No.	লক করা ঘর বদলাতে লক করা আছে বিকল্পটিও না করুন।
@@ -2554,6 +2587,7 @@ certificate	Version	সংস্করণ
 	watermark	জলছাপ
 calendar weekday	We	বু
 	Weak	দুর্বল
+template	Weekly planner	সাপ্তাহিক পরিকল্পনাকারী
 	Welcome to Papel	Papel-এ স্বাগতম
 	What takes up the space in this file, by kind of content.	এই ফাইলে কোন ধরনের বিষয়বস্তু কতটা জায়গা নিচ্ছে।
 	What word or phrase would you like to search for?	কোন শব্দ বা বাক্যাংশ খুঁজতে চান?
@@ -2697,37 +2731,3 @@ calendar weekday	We	বু
 	… and {n} more	… এবং আরও {n}টি
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	এই নথির স্ক্রিপ্ট জানতে চাইছে
-	Document: {name}	নথি: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	এই অনুরোধটি নথি থেকে এসেছে, Papel থেকে নয়। এই নথিকে বিশ্বাস করলে তবেই পাসওয়ার্ড লিখুন।
-template	Start from a template	টেমপ্লেট থেকে শুরু করুন
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	শান্ত, তৈরি পাতা যা আপনি এখনই পূরণ করতে পারেন। প্রতিটি আসল ফর্ম ঘরসহ একটি সাধারণ PDF।
-template	Business	ব্যবসা
-template	Forms	ফর্ম
-template	Personal	ব্যক্তিগত
-template	Invoice	চালান
-template	Itemised, with totals and payment notes	আইটেমসহ, মোট ও পরিশোধের নোটসহ
-template	Quote	কোটেশন
-template	An offer with terms and a place to accept it	শর্ত এবং গ্রহণ করার জায়গাসহ একটি প্রস্তাব
-template	Receipt	রসিদ
-template	Proof of payment, with the way it was paid	পরিশোধের পদ্ধতিসহ পরিশোধের প্রমাণ
-template	Letter	চিঠি
-template	A clean letterhead and a page to write on	পরিচ্ছন্ন লেটারহেড এবং লেখার জন্য একটি পাতা
-template	Meeting minutes	সভার কার্যবিবরণী
-template	Attendees, decisions and who does what by when	উপস্থিত ব্যক্তি, সিদ্ধান্ত এবং কে কী কখন করবে
-template	Registration form	নিবন্ধন ফর্ম
-template	Contact details, choices and a signature	যোগাযোগের তথ্য, পছন্দ এবং স্বাক্ষর
-template	Timesheet	টাইমশিট
-template	A week of hours, day by day	এক সপ্তাহের ঘণ্টা, দিন ধরে ধরে
-template	Expense report	খরচের প্রতিবেদন
-template	Itemised expenses with a total to approve	অনুমোদনের জন্য মোটসহ আইটেমভিত্তিক খরচ
-template	Résumé	জীবনবৃত্তান্ত
-template	A calm two-column page about you	আপনার সম্পর্কে দুই কলামের একটি শান্ত পাতা
-template	Weekly planner	সাপ্তাহিক পরিকল্পনাকারী
-template	Seven days and a space for what matters	সাত দিন এবং গুরুত্বপূর্ণ বিষয়ের জন্য জায়গা
-template	Checklist	চেকলিস্ট
-template	Tick things off, with room for notes	কাজে টিক দিন, নোটের জন্য জায়গাসহ
-template	Study notes	পড়াশোনার নোট
-template	Cues, notes and a summary, in three zones	কীওয়ার্ড, নোট ও সারসংক্ষেপ, তিনটি অংশে
-template	Certificate	সনদ
-template	A landscape page to recognise an achievement	কোনো অর্জনকে স্বীকৃতি দেওয়ার জন্য একটি আড়াআড়ি পাতা

@@ -29,6 +29,7 @@
 	90° Counter Clockwise	90° वामावर्त
 	A frame supports affine transforms; select its image for perspective transforms	फ़्रेम एफ़ाइन रूपांतरणों का समर्थन करता है; परिप्रेक्ष्य रूपांतरणों के लिए उसकी छवि चुनें
 	A frame supports affine transforms; select its image to warp it	फ़्रेम एफ़ाइन रूपांतरणों का समर्थन करता है; वार्प करने के लिए उसकी छवि चुनें
+	A newer report format is retained. Its details cannot be displayed.	नए प्रारूप की रिपोर्ट सुरक्षित रखी गई है। उसका विवरण प्रदर्शित नहीं किया जा सकता।
 	A picked document is no longer a grayscale document of the same size.	चुना गया एक डॉक्यूमेंट अब उसी आकार का ग्रेस्केल डॉक्यूमेंट नहीं है।
 	A picked document is no longer open.	चुना गया एक डॉक्यूमेंट अब खुला नहीं है।
 	Accelerated	त्वरित
@@ -42,6 +43,8 @@
 	Aligned	संरेखित
 	All	सभी
 	All Layers	सभी लेयर्स
+	Alpha Percentile	अल्फ़ा प्रतिशतक
+	Alpha Weighted	अल्फ़ा से भारित
 	Amount	मात्रा
 cameraRaw	Amount	मात्रा
 	Angle:	एंगल:
@@ -66,6 +69,7 @@ cameraRaw	Aqua	एक्वा
 cameraRaw	Balance	संतुलन
 	Before (Y)	पहले (Y)
 cameraRaw	Before (Y)	पहले (Y)
+	Black	काला
 	Black & White…	ब्लैक एंड व्हाइट…
 	Black Point Compensation	Black Point Compensation
 	Blacks	ब्लैक्स
@@ -119,6 +123,7 @@ cameraRaw	Color Detail	रंग विवरण
 cameraRaw	Color Grading	कलर ग्रेडिंग
 	Color Mixer	कलर मिक्सर
 cameraRaw	Color Mixer	कलर मिक्सर
+	Color Percentile	रंग प्रतिशतक
 	Color Priority	रंग प्राथमिकता
 cameraRaw	Color Priority	रंग प्राथमिकता
 	Color Range…	रंग सीमा…
@@ -126,6 +131,7 @@ cameraRaw	Color Priority	रंग प्राथमिकता
 	Color Sampler Tool	कलर सैंपलर टूल
 	Color Table	रंग तालिका
 	Color:	कलर:
+	Connectivity	संयोजकता
 	Consolidate All to Here	सभी को यहाँ समेकित करें
 	Consolidate All to Tabs	सभी को टैब में समेकित करें
 	Content-aware fill	सामग्री-आधारित भरण
@@ -135,6 +141,7 @@ cameraRaw	Color Priority	रंग प्राथमिकता
 	Contract…	संकुचित करें…
 	Contrast	कंट्रास्ट
 cameraRaw	Contrast	कंट्रास्ट
+	Conversion not implemented	रूपांतरण लागू नहीं किया गया है
 	Convert Point Tool	कन्वर्ट पॉइंट टूल
 	Convert to Frame…	फ़्रेम में बदलें…
 	Convert to Shape…	Convert to Shape…
@@ -160,6 +167,7 @@ cameraRaw	Curve	कर्व
 	Dab	थपका
 	Darks	डार्क्स
 cameraRaw	Darks	डार्क्स
+	DDS Import	DDS इम्पोर्ट
 	Decontaminate	Decontaminate
 	Decontaminate Colors	रंग शुद्ध करें
 	Decrease Brush Hardness	Decrease Brush Hardness
@@ -183,8 +191,10 @@ cameraRaw	Detail	डिटेल
 	Determines if pixel data outside the crop box is retained or deleted	निर्धारित करता है कि क्रॉप फ़्रेम के बाहर के पिक्सेल रखे जाएँ या हटाए जाएँ
 	Developing {name}	{name} विकसित किया जा रहा है
 cameraRaw	Developing {name}	{name} विकसित किया जा रहा है
+	Diamond	समचतुर्भुज
 	Direct Selection Tool	डायरेक्ट चयन टूल
 	Disable	अक्षम करें
+	Disc	वृत्ताकार पड़ोस
 	Displays pop-up help for the fill methods	भरण विधियों के लिए पॉप-अप सहायता दिखाता है
 	Distort	विरूपित करें
 	Distribute Heights	ऊंचाइयाँ वितरित करें
@@ -198,6 +208,7 @@ cameraRaw	Developing {name}	{name} विकसित किया जा रह
 	Duplicate Channel	चैनल को डुप्लीकेट करें
 	Duplicate Layer…	लेयर को डुप्लीकेट करें…
 	Duplicate…	डुप्लीकेट…
+	Each	प्रत्येक चैनल
 	Edge Detection	किनारा पहचान
 	Edit	एडिट
 	Edit Brush…	ब्रश संपादित करें…
@@ -238,6 +249,7 @@ cameraRaw	Feather	फ़ेदर
 	Flatten Image	इमेज फ़्लैट करें
 	Flip Horizontal	क्षैतिज पलटें
 	Flip Vertical	लंबवत पलटें
+	Flip vertically	लंबवत पलटें
 	Floating point	फ़्लोटिंग पॉइंट
 	Flow	प्रवाह
 	Flow:	फ्लो:
@@ -250,6 +262,7 @@ cameraRaw	Feather	फ़ेदर
 	Full-resolution preview unavailable	पूर्ण-रिज़ॉल्यूशन पूर्वावलोकन अनुपलब्ध है
 cameraRaw	Full-resolution preview unavailable	पूर्ण-रिज़ॉल्यूशन पूर्वावलोकन अनुपलब्ध है
 	Gamma	गामा
+	Gaussian	गॉसियन
 	General…	सामान्य…
 	Global	ग्लोबल
 cameraRaw	Global	ग्लोबल
@@ -294,7 +307,9 @@ cameraRaw	Hue	ह्यू
 	Image Rotation	इमेज रोटेशन
 	Image Size…	इमेज साइज़…
 	Import	इम्पोर्ट करें
+	Import Conversion Report	आयात रूपांतरण रिपोर्ट
 	Import Image…	छवि आयात करें…
+	Import-time outcomes. Editing uses native Lienzo rules.	आयात के समय के परिणाम। संपादन में Lienzo के मूल नियम लागू होते हैं।
 	Impressionist	प्रभाववादी
 	Inches	इंच
 	Increase Brush Hardness	Increase Brush Hardness
@@ -308,6 +323,7 @@ cameraRaw	Hue	ह्यू
 	Invalid frame transform	अमान्य फ़्रेम रूपांतरण
 	Invalid nested file drop	अमान्य नेस्टेड फ़ाइल ड्रॉप
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	अमान्य संख्यात्मक प्रविष्टि। {min}% और {max}% के बीच एक पूर्णांक आवश्यक है। पिछला मान डाला गया।
+	Invalid optional data	अमान्य वैकल्पिक डेटा
 	Inverse	उल्टा करें
 	Invert	इन्वर्ट
 	Keep Relative Position During Layer Reordering	लेयर्स का क्रम बदलते समय सापेक्ष स्थिति बनाए रखें
@@ -319,6 +335,7 @@ cameraRaw	Hue	ह्यू
 	Layer deleted, but confirmation preference could not be saved: {error}	लेयर हटा दी गई, लेकिन पुष्टि की प्राथमिकता सहेजी नहीं जा सकी: {error}
 	Layer from Background	बैकग्राउंड से लेयर
 	Layer Mask	लेयर मास्क
+	Layer mask	परत मास्क
 	Layer Style	लेयर स्टाइल
 	Layers	लेयर्स
 	Layer…	लेयर…
@@ -336,6 +353,7 @@ cameraRaw	Load settings from a Camera Raw .xmp file	Camera Raw .xmp फ़ाइ
 	Load Settings…	सेटिंग्स लोड करें…
 cameraRaw	Load Settings…	सेटिंग्स लोड करें…
 	Load the brush after each stroke	हर स्ट्रोक के बाद ब्रश लोड करें
+	Load transparency as alpha channel	पारदर्शिता को ऐल्फ़ा चैनल के रूप में लोड करें
 	Loaded RAW Develop settings from {file}	{file} से RAW डेवलप सेटिंग्स लोड की गईं
 cameraRaw	Loaded RAW Develop settings from {file}	{file} से RAW डेवलप सेटिंग्स लोड की गईं
 	Loaded RAW Develop settings from {file} ({n} not supported)	{file} से RAW डेवलप सेटिंग्स लोड की गईं ({n} समर्थित नहीं)
@@ -367,6 +385,7 @@ cameraRaw	Midpoint	मिडपॉइंट
 	Midtones	मिडटोन्स
 cameraRaw	Midtones	मिडटोन्स
 	Millimeters	मिलीमीटर
+	Mipmaps as separate layers	मिपमैप्स को अलग लेयर्स के रूप में
 	Missing delete command	हटाने का कमांड नहीं मिला
 	Mix	मिश्रण
 	Mixer Brush	मिक्सर ब्रश
@@ -380,6 +399,12 @@ cameraRaw	Midtones	मिडटोन्स
 	Move Toolbar to the Left	टूलबार को बाएँ ले जाएँ
 	Move Toolbar to the Right	टूलबार को दाएँ ले जाएँ
 	Name:	नेम:
+	Native approximation	मूल अनुमानित रूप
+	Native capability limit	मूल क्षमताओं की सीमा
+	Native equivalent	मूल समकक्ष
+	Native layer {id} (removed; historical reference)	मूल परत {id} (हटाई गई; ऐतिहासिक संदर्भ)
+	Native layer: {name}	मूल परत: {name}
+	Native rules	मूल नियम
 	Navigator	नेविगेटर
 	Netscape Gray	Netscape धूसर
 	New	नया
@@ -394,10 +419,14 @@ cameraRaw	Midtones	मिडटोन्स
 	New Spot Channel…	नया स्पॉट चैनल…
 	New Workspace…	नया कार्यस्थान…
 	New…	नया…
+	Next	अगला
 	Next Brush	Next Brush
 	No	नहीं
+	No conversion report was recorded.	कोई रूपांतरण रिपोर्ट दर्ज नहीं की गई।
+	No entries on this page.	इस पृष्ठ पर कोई प्रविष्टि नहीं है।
 	Noise Reduction	नॉइज़ रिडक्शन
 cameraRaw	Noise Reduction	नॉइज़ रिडक्शन
+	Nonessential data skipped	गैरज़रूरी डेटा छोड़ा गया
 	Not enough grayscale documents for this mode.	इस मोड के लिए पर्याप्त ग्रेस्केल डॉक्यूमेंट नहीं हैं।
 	Note Tool	नोट टूल
 	Object Aware	ऑब्जेक्ट-आधारित
@@ -408,7 +437,9 @@ cameraRaw	OK	ठीक है
 	Opacity:	ओपेसिटी:
 	Open	खोलें
 cameraRaw	Open	खोलें
+	Open cancelled	खोलना रद्द किया गया
 	Open Document…	खोलें…
+	Open failed: {error}	खोलने में विफल: {error}
 	Open Recent	हाल ही में खोले गए
 	Opened {name}	{name} खोला गया
 cameraRaw	Opened {name}	{name} खोला गया
@@ -450,8 +481,10 @@ cameraRaw	Paint Overlay	पेंट ओवरले
 	Polygon Tool	पॉलीगोन टूल
 	Polygonal Lasso Tool	पॉलीगोनल लैस्सो टूल
 	Posterize…	पोस्टराइज़ करें…
+	Precision conversion	परिशुद्धता रूपांतरण
 	Preferences	प्राथमिकताएं
 	Presets:	प्रीसेट्स:
+	Previous	पिछला
 	Previous Brush	Previous Brush
 	Print One Copy	एक प्रति प्रिंट करें
 	Print…	प्रिंट करें…
@@ -490,6 +523,7 @@ cameraRaw	Red	लाल
 	Refine Strokes	Refine Strokes
 	Remember Settings	सेटिंग्स याद रखें
 	Rename Layer…	लेयर का नाम बदलें…
+	Repeat	दोहराएँ
 	Replace Image…	छवि बदलें…
 	Reselect	पुनः चयन करें
 	Reset	रीसेट करें
@@ -497,6 +531,9 @@ cameraRaw	Red	लाल
 	Reset Essentials	एसेंशियल्स रीसेट करें
 	Reset the crop box, image rotation, and aspect ratio settings	क्रॉप फ़्रेम, छवि घुमाव और पक्षानुपात रीसेट करें
 	Resolution:	रिज़ॉल्यूशन:
+	Resource unavailable	संसाधन उपलब्ध नहीं है
+	Retained, not applied	सुरक्षित रखा, लागू नहीं किया
+	Retention limit	संग्रह सीमा
 	Reveal All	सभी दिखाएँ
 	Reveal in Explorer	Explorer में दिखाएँ
 	Reveal in Finder	Finder में दिखाएँ
@@ -579,11 +616,13 @@ cameraRaw	Size	आकार
 	Smudge Tool	स्मज टूल
 	Snap	स्नैप
 	Snap To	पर स्नैप करें
+	Source item	स्रोत आइटम
 	Spacing:	स्पेसिंग:
 	Specify Channels:	चैनल्स निर्दिष्ट करें:
 	Split Channels	चैनल्स विभाजित करें
 	Sponge Tool	स्पंज टूल
 	Spot Healing Brush Tool	स्पॉट हीलिंग ब्रश टूल
+	Square	वर्ग
 	Status Bar	स्टेटस बार
 	Step by Step	चरण दर चरण
 	Stop	रोकें
@@ -622,11 +661,15 @@ cameraRaw	Tone Histogram	टोन हिस्टोग्राम
 	Tools…	टूल्स…
 	Transform	रूपांतरण करें
 	Transform Selection	चयन रूपांतरित करें
+	Transparent	पारदर्शी
 	Triangle Tool	ट्रायंगल टूल
 	Trim…	ट्रिम करें…
 	Type	टाइप
 	Undo	पूर्ववत करें
 	Units	इकाइयाँ
+	Unknown outcome	अज्ञात परिणाम
+	Unknown reason	अज्ञात कारण
+	Value	मान
 	Vertical Type Mask Tool	वर्टिकल टाइप मास्क टूल
 	Vertical Type Tool	वर्टिकल टाइप टूल
 	Vibrance	वाइब्रेंस
@@ -639,6 +682,7 @@ cameraRaw	Vignetting	विगनेटिंग
 	W	W
 	Warp	मोड़ें
 	Wet	गीला
+	White	सफ़ेद
 	White Balance: As Shot	व्हाइट बैलेंस: शॉट के अनुसार
 cameraRaw	White Balance: As Shot	व्हाइट बैलेंस: शॉट के अनुसार
 	Whites	व्हाइट्स
@@ -647,6 +691,7 @@ cameraRaw	Whites	व्हाइट्स
 	Window	विंडो
 	Workspace	कार्यस्थान
 	Workspace…	कार्यस्थान…
+	Wrap	लपेटें
 	X	X
 	Y	Y
 	Yellow	पीला
@@ -656,13 +701,16 @@ cameraRaw	Yellow	पीला
 	Zoom In	ज़ूम इन
 	Zoom Out	ज़ूम आउट
 	Zoom Tool	ज़ूम टूल
+	{first}–{last} of {total}	कुल {total} में से {first}–{last}
 	{message} ({note})	{message} ({note})
+	{name} ({width} × {height})	{name} ({width} × {height})
 @plural	{n} action file loaded|{n} action files loaded	{n} एक्शन फ़ाइल लोड हुई|{n} एक्शन फ़ाइलें लोड हुईं
 @plural	{n} action|{n} actions	{n} एक्शन|{n} एक्शन
 @plural	{n} document|{n} documents	{n} दस्तावेज़|{n} दस्तावेज़
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} फ़ाइल लोड नहीं हो सकी: {errors}|{n} फ़ाइलें लोड नहीं हो सकीं: {errors}
 @plural	{n} item|{n} items	{n} आइटम|{n} आइटम्स
 @plural	{n} layer|{n} layers	{n} लेयर|{n} लेयर्स
+@plural	{n} mip level|{n} mip levels	{n} मिप स्तर|{n} मिप स्तर
 @plural	{n} pixel|{n} pixels	{n} पिक्सेल|{n} पिक्सेल्स
 @plural	{n} step has no Lienzo equivalent yet|{n} steps have no Lienzo equivalent yet	{n} चरण का अभी Lienzo में कोई समकक्ष नहीं है|{n} चरणों का अभी Lienzo में कोई समकक्ष नहीं है
 	{set} from {file} replaced the one from {earlier}	{file} के सेट {set} ने {earlier} वाले सेट की जगह ले ली

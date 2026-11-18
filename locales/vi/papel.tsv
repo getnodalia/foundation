@@ -51,6 +51,8 @@
 	A bitmap image is drawn at {} ppi	Một ảnh một bit được vẽ ở {} ppi
 	a bookmark cannot be moved inside itself	không thể di chuyển dấu trang vào bên trong chính nó
 	A button	Một nút
+template	A calm two-column page about you	Một trang hai cột nhẹ nhàng về bạn
+template	A clean letterhead and a page to write on	Tiêu đề thư gọn gàng và một trang để viết
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Ứng dụng PDF mã nguồn mở, viết lại độc lập (clean-room) bằng Rust. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	Một ảnh màu được vẽ ở {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Không thể tính một màu trên trang này nên màu đó được hiển thị bằng màu thay thế.
@@ -77,6 +79,7 @@
 	A gray image is drawn at {} ppi	Một ảnh xám được vẽ ở {} ppi
 	a header cell with no Scope, in a table that doesn't use Headers	ô tiêu đề không có Scope, trong một bảng không dùng Headers
 	A JPEG picture in CMYK can't be converted yet	Ảnh JPEG ở CMYK chưa thể chuyển đổi
+template	A landscape page to recognise an achievement	Một trang ngang để ghi nhận thành tích
 	A line has width 0, the thinnest the printer can draw	Một đường có độ dày 0, mảnh nhất mà máy in vẽ được
 	A line is {} pt wide	Một đường dày {} pt
 	A link	Một liên kết
@@ -110,6 +113,7 @@
 	a table has 1 to {max} columns	một bảng có từ 1 đến {max} cột
 	a table has 1 to {max} rows	một bảng có từ 1 đến {max} hàng
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Bảng trải qua nhiều trang được giữ liền nhau; các trang nối tiếp nhau xuống dưới trang tính.
+template	A week of hours, day by day	Một tuần giờ làm, từng ngày một
 	A {} action isn't allowed	Hành động {} không được phép
 	A {} annotation has additional actions	Chú thích {} có các hành động bổ sung
 	A {} annotation has no appearance stream	Chú thích {} không có luồng diện mạo
@@ -301,6 +305,7 @@
 	An indexed colour space's table is too short to convert	Bảng của một không gian màu chỉ mục quá ngắn để chuyển đổi
 	An inline image uses {} colour	Một ảnh nội tuyến dùng màu {}
 	An object has additional actions (/AA)	Một đối tượng có hành động bổ sung (/AA)
+template	An offer with terms and a place to accept it	Một đề nghị có điều khoản và chỗ để chấp nhận
 	An open-source PDF workbench — local, private, and scriptable.	Bộ công cụ PDF mã nguồn mở — chạy cục bộ, riêng tư và có thể viết kịch bản.
 	An optional content configuration has an AS entry	Một cấu hình nội dung tùy chọn có mục AS
 	and {n} more	và {n} mục nữa
@@ -357,6 +362,7 @@ calendar date	April	tháng 4
 	Attachments	Tệp đính kèm
 	Attachments panel	Bảng tệp đính kèm
 	Attachments Panel and Page	Bảng Tệp đính kèm và trang
+template	Attendees, decisions and who does what by when	Người tham dự, quyết định và ai làm gì, khi nào
 	Audit space usage	Kiểm tra dung lượng sử dụng
 	Audit space usage…	Kiểm tra dung lượng sử dụng…
 	August	Tháng 8
@@ -423,6 +429,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Bring your own model (off by default)	Dùng mô hình của riêng bạn (mặc định tắt)
 	Browser's print dialog	Hộp thoại in của trình duyệt
 	Bulleted list	Danh sách dấu đầu dòng
+template	Business	Kinh doanh
 	Butt	Cụt
 	Button	Nút
 	Button is checked by default	Nút được chọn theo mặc định
@@ -438,6 +445,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Calibrate screen	Hiệu chỉnh màn hình
 	Calibrate…	Hiệu chỉnh…
 	Callout	Khung chú thích
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Những trang dựng sẵn, nhẹ nhàng, có thể điền ngay. Mỗi trang là một tệp PDF bình thường với các trường biểu mẫu thật.
 	Can't be read: {e}	Không thể đọc: {e}
 	Can't save as {level}; nothing was changed:	Không thể lưu thành {level}; không có gì thay đổi:
 	Cancel drawing	Hủy vẽ
@@ -458,6 +466,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Centre point	Tâm
 	Centre points	Các tâm
 	Certificate	Chứng chỉ
+template	Certificate	Chứng nhận
 	Certificate authority	Tổ chức chứng thực
 	Certificate encryption will be applied when you save	Mã hóa bằng chứng chỉ sẽ được áp dụng khi bạn lưu
 	Certificate Signing	Ký chứng chỉ
@@ -528,6 +537,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Checking pages…	Đang kiểm tra các trang…
 	Checking the scanner…	Đang kiểm tra máy quét…
 	Checking the structure… {n} objects so far	Đang kiểm tra cấu trúc… {n} đối tượng cho đến nay
+template	Checklist	Danh sách kiểm tra
 	Checkmark	Dấu kiểm
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Kiểm tra tệp cho in CMYK: phông chữ, màu, độ phân giải ảnh, đường siêu mảnh, độ trong suốt, các hộp trang, mã hóa, JavaScript, chú thích, Trapped và phiên bản PDF
 	Checks not run	Các bước kiểm tra chưa chạy
@@ -665,6 +675,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Connected lines	Các đường nối liền
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Kết nối qua mạng (Dịch vụ Web). Các tùy chọn lấy từ trình điều khiển đó, không phải trình điều khiển USB.
 	Console	Bảng điều khiển
+template	Contact details, choices and a signature	Thông tin liên hệ, lựa chọn và chữ ký
 	Content copying	Sao chép nội dung
 	Content copying for accessibility	Sao chép nội dung cho trợ năng
 	Content not read to the end on pages: {pages}	Nội dung chưa được đọc hết trên các trang: {pages}
@@ -806,6 +817,7 @@ certificate	Basic constraints	Ràng buộc cơ bản
 	Crop scanner borders to the paper edge	Cắt bỏ viền bản quét theo mép giấy
 	Cross	Dấu chéo
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Từ khóa, ghi chú và tóm tắt, trong ba vùng
 	Currency symbol:	Ký hiệu tiền tệ:
 	Current document	Tài liệu hiện tại
 	Current page ({n})	Trang hiện tại ({n})
@@ -1113,6 +1125,7 @@ key	Esc	Esc
 	Expand tag	Mở rộng thẻ
 	Expand top-level bookmarks	Mở rộng các dấu trang cấp cao nhất
 	Expand {folder}	Mở rộng {folder}
+template	Expense report	Báo cáo chi phí
 	Expires {date}	Hết hạn {date}
 	Explain	Giải thích
 	Export & Convert	Xuất & Chuyển đổi
@@ -1341,6 +1354,7 @@ calendar date	February	tháng 2
 	Format lines	Định dạng các đường
 	Format text	Định dạng văn bản
 	Forms	Biểu mẫu
+template	Forms	Biểu mẫu
 	Forms & Signatures	Biểu mẫu và chữ ký
 	Forms and signing	Biểu mẫu và ký
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Công thức và các phần tử không phải văn bản tương tự cần có văn bản thay thế. Hãy thêm văn bản thay thế cho chúng.
@@ -1404,8 +1418,8 @@ calendar weekday	Fr	T6
 	Hide layer	Ẩn lớp
 	Hide menu bar	Ẩn thanh trình đơn
 	Hide Others	Ẩn mục khác
-	Hide password	Ẩn mật khẩu
 	Hide Papel	Ẩn Papel
+	Hide password	Ẩn mật khẩu
 	Hide template {name}	Ẩn mẫu {name}
 	Hide toolbars	Ẩn thanh công cụ
 	Hide window controls	Ẩn các nút điều khiển cửa sổ
@@ -1512,6 +1526,7 @@ certificate	Intended usage	Mục đích sử dụng
 	Inverted page background	Nền trang đã đảo màu
 	Inverted text	Văn bản đã đảo màu
 	Invisible Rectangle	Hình chữ nhật ẩn
+template	Invoice	Hóa đơn
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Các bảng không đều gây khó cho việc điều hướng ô. Hãy cho mọi hàng cùng số ô (tính cả các ô gộp).
 	is available	có sẵn
 	is not available yet	chưa có sẵn
@@ -1528,6 +1543,8 @@ certificate	Issuer	Tổ chức cấp
 	it was still in the document afterwards, so the change was undone	sau khi gỡ, chữ ký vẫn còn trong tài liệu nên thay đổi đã được hoàn tác
 	Item List	Danh sách mục
 	Item:	Mục:
+template	Itemised expenses with a total to approve	Chi phí chi tiết kèm tổng số để phê duyệt
+template	Itemised, with totals and payment notes	Chi tiết từng khoản, có tổng và ghi chú thanh toán
 	Items marked Ready work today.	Các mục được đánh dấu Sẵn sàng hoạt động ngay hôm nay.
 	its alternate text is inside another element's and will never be read	văn bản thay thế của nó nằm trong văn bản thay thế của phần tử khác và sẽ không bao giờ được đọc
 	its alternate text, actual text or expansion has no language (Lang)	văn bản thay thế, văn bản thực hoặc phần mở rộng của nó không có ngôn ngữ (Lang)
@@ -1541,8 +1558,8 @@ calendar date	January	tháng 1
 	JavaScript and actions	JavaScript và hành động
 	JavaScript Console	Bảng điều khiển JavaScript
 	JavaScript console…	Bảng điều khiển JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript đã bị tắt (Tùy chọn > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript đã bị tắt (Tùy chọn > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript đã bị tắt (Tùy chọn > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript đã bị quản trị viên của bạn tắt.
 	JavaScript, e.g. getField("total").value	JavaScript, ví dụ getField("total").value
 	JBIG2 (lossless)	JBIG2 (không mất dữ liệu)
@@ -1604,6 +1621,7 @@ certificate	Key usage	Mục đích sử dụng khóa
 	Legacy text encoding	Bảng mã văn bản cũ
 	Less	Less
 	less than a minute left	còn chưa đến một phút
+template	Letter	Thư
 	LI must be a child of L	LI phải là con của L
 	Light blue	Xanh lam nhạt
 	Light ink	Mực sáng
@@ -1713,6 +1731,7 @@ calendar date	May	tháng 5
 	Measurement information	Thông tin phép đo
 	Measurement snapping	Bắt dính phép đo
 	Measuring tool	Công cụ đo
+template	Meeting minutes	Biên bản cuộc họp
 	Menu	Trình đơn
 	Merge all windows	Gộp tất cả cửa sổ
 	Merge data files into spreadsheet…	Gộp các tệp dữ liệu vào bảng tính…
@@ -2141,6 +2160,17 @@ animation effects	On	Bật
 	Pan & zoom	Xoay & thu phóng
 	Panel layout could not be restored: {error}	Không thể khôi phục bố cục bảng: {error}
 	Panel move was not applied: {error}	Việc di chuyển bảng chưa được áp dụng: {error}
+	Papel can't check this signature yet: {}.	Papel chưa thể kiểm tra chữ ký này: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel không đóng bình thường. Các tài liệu này có thay đổi đã được tự động lưu:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel đang vẽ mà không có bộ xử lý đồ họa, nên có thể chậm. Cập nhật trình điều khiển đồ họa có thể giúp ích.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel đang giữ lại việc bạn đang làm. Khi trình chọn tệp hoạt động, hãy chọn Thử lại.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel tìm các thư viện mà nhà sản xuất thiết bị cài đặt. Chỉ chọn một thư viện nếu không tìm thấy thiết bị của bạn.
+	Papel on GitHub	Papel trên GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel mở trang của nhà cung cấp, nơi bạn đăng nhập bằng CPF, mã PIN và mã dùng một lần.
+	Papel web page	Trang web Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel hoạt động ngoại tuyến. Không thu thập dữ liệu sử dụng, không cần tài khoản, và không xử lý đám mây trừ khi bạn thêm nhà cung cấp.
+	Papel {v} is available.	Papel {v} đã có sẵn.
+	Papel's own	Của Papel
 	Paper & Ink	Giấy & Mực
 	Paper:	Giấy:
 	Paragraph spacing	Khoảng cách đoạn
@@ -2174,20 +2204,10 @@ animation effects	On	Bật
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 nhúng hồ sơ ICC của điều kiện in: hãy chọn một tệp hồ sơ
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel chưa thể kiểm tra chữ ký này: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel không đóng bình thường. Các tài liệu này có thay đổi đã được tự động lưu:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel đang vẽ mà không có bộ xử lý đồ họa, nên có thể chậm. Cập nhật trình điều khiển đồ họa có thể giúp ích.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel đang giữ lại việc bạn đang làm. Khi trình chọn tệp hoạt động, hãy chọn Thử lại.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel tìm các thư viện mà nhà sản xuất thiết bị cài đặt. Chỉ chọn một thư viện nếu không tìm thấy thiết bị của bạn.
-	Papel on GitHub	Papel trên GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel mở trang của nhà cung cấp, nơi bạn đăng nhập bằng CPF, mã PIN và mã dùng một lần.
-	Papel web page	Trang web Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel hoạt động ngoại tuyến. Không thu thập dữ liệu sử dụng, không cần tài khoản, và không xử lý đám mây trừ khi bạn thêm nhà cung cấp.
-	Papel {v} is available.	Papel {v} đã có sẵn.
-	Papel's own	Của Papel
 	People may need more time to respond. Check that nothing has a time limit.	Mọi người có thể cần thêm thời gian để phản hồi. Hãy kiểm tra rằng không có gì bị giới hạn thời gian.
 	Permissions password	Mật khẩu quyền hạn
 	Permitted actions after certifying	Các hành động được phép sau khi chứng nhận
+template	Personal	Cá nhân
 	Phone Number	Số điện thoại
 	Phone Numbers	Số điện thoại
 	Photometric	Trắc quang
@@ -2290,6 +2310,7 @@ animation effects	On	Bật
 	Producer	Ứng dụng sản xuất
 	product (x)	tích (x)
 	Profile: {profile}	Hồ sơ: {profile}
+template	Proof of payment, with the way it was paid	Chứng từ thanh toán, kèm hình thức thanh toán
 	Properties…	Thuộc tính…
 	Protect & Standardize	Bảo vệ và chuẩn hóa
 	Protect a PDF	Bảo vệ một PDF
@@ -2310,6 +2331,7 @@ certificate	Public key	Khóa công khai
 	Quit	Thoát
 	Quit Papel	Thoát Papel
 	Quit {app}	Thoát {app}
+template	Quote	Báo giá
 	Radio	Radio
 	Radio button	Nút radio
 	Radio Button Properties	Thuộc tính nút radio
@@ -2332,6 +2354,7 @@ certificate	Public key	Khóa công khai
 	Reason: 	Lý do: 
 	Reasons: {reasons}	Lý do: {reasons}
 	Reassign	Gán lại
+template	Receipt	Biên lai
 	Recent colours	Màu gần đây
 	Recent files to keep	Recent files to keep
 	Recipients	Người nhận
@@ -2376,6 +2399,7 @@ certificate	Public key	Khóa công khai
 	Refresh lists scanners. It does not feed paper.	Làm mới sẽ liệt kê lại máy quét. Thao tác này không nạp giấy.
 	Refresh plugins	Làm mới plugin
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Vùng tính bằng inch. Để chiều rộng hoặc chiều cao bằng không để quét toàn bộ vùng.
+template	Registration form	Biểu mẫu đăng ký
 	Registration marks	Dấu chồng màu
 	Regularity	Tính đều đặn
 	Rejected	Đã từ chối
@@ -2561,6 +2585,7 @@ review-suggestion	Replacement text	Văn bản được thay vào
 	Run JavaScript	Chạy JavaScript
 	Running action… file {d} of {t}	Đang chạy hành động… tệp {d} trên {t}
 	Runs the Accessibility Checker's rules	Chạy các quy tắc của Trình kiểm tra trợ năng
+template	Résumé	Sơ yếu lý lịch
 calendar weekday	Sa	T7
 	Safety margin (pt)	Lề an toàn (pt)
 	Same as interface	Giống giao diện
@@ -2777,6 +2802,7 @@ certificate	Serial number	Số sê-ri
 	Set Trapped to False	Đặt Trapped thành False
 	Set Trapped to True	Đặt Trapped thành True
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Các cài đặt nguồn này cung cấp. Để nguyên một điều khiển để giữ giá trị của trình điều khiển.
+template	Seven days and a space for what matters	Bảy ngày và chỗ cho điều quan trọng
 	SHA-1 digest	Giá trị băm SHA-1
 certificate	SHA-1 digest	Giá trị băm SHA-1
 	SHA-256 digest	Giá trị băm SHA-256
@@ -2947,6 +2973,7 @@ document scrollbar width	Standard	Tiêu chuẩn
 	Start	Bắt đầu
 action wizard	Start	Bắt đầu
 	Start Checking	Bắt đầu kiểm tra
+template	Start from a template	Bắt đầu từ một mẫu
 	Start page number	Số trang bắt đầu
 	Steps	Các bước
 	Sticky note	Ghi chú dán
@@ -2968,6 +2995,7 @@ action wizard	Start	Bắt đầu
 	Strong	Mạnh
 	Structure Info	Thông tin cấu trúc
 	Structure type {} doesn't map to a standard type	Kiểu cấu trúc {} không ánh xạ sang một kiểu chuẩn
+template	Study notes	Ghi chú học tập
 calendar weekday	Su	CN
 certificate	Subject	Chủ thể chứng chỉ
 	Submit a form	Gửi một biểu mẫu
@@ -3415,6 +3443,7 @@ calendar weekday	Th	T5
 	This document is trying to open a local file:	Tài liệu này đang cố mở một tệp cục bộ:
 	This document isn't in a folder yet: save it first	Tài liệu này chưa nằm trong thư mục nào: hãy lưu trước
 	This document isn't password-protected	Tài liệu này không được bảo vệ bằng mật khẩu
+	This document's script is asking	Tập lệnh của tài liệu này đang hỏi
 	This drawing exceeds the snapping limit; only the first paths are used.	Bản vẽ này vượt quá giới hạn bắt dính; chỉ các đường đầu tiên được sử dụng.
 	This field is locked. Unlock it to change its properties.	Trường này đã bị khóa. Hãy mở khóa để thay đổi thuộc tính của nó.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Phông chữ của trường này không thể vẽ “{c}” ({code}), nên Papel hiển thị ? thay thế. Giá trị vẫn được lưu, và các trình xem PDF khác vẽ lại trường từ giá trị đó.
@@ -3456,6 +3485,7 @@ calendar weekday	Th	T5
 	This printer only prints in black and white.	Máy in này chỉ in đen trắng.
 	This printer only prints one-sided.	Máy in này chỉ in một mặt.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Trình điều khiển của máy in này không nhận cài đặt in hai mặt từ các chương trình khác, nên cài đặt riêng của nó được áp dụng. Hãy thay đổi trong Thuộc tính…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Yêu cầu này đến từ tài liệu, không phải từ Papel. Chỉ nhập mật khẩu nếu bạn tin cậy tài liệu này.
 	this signature can't be removed on its own	không thể gỡ riêng chữ ký này
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Chữ ký này dùng khóa RSA ngắn hơn 2048 bit, không còn được coi là đủ mạnh cho chữ ký. Nó vẫn xác thực được, nhưng không nên dựa vào nó.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Chữ ký này dùng RIPEMD-160, một thuật toán băm 160 bit cũ không còn được khuyến nghị cho chữ ký. Nó vẫn xác thực được, nhưng không nên dựa vào nó.
@@ -3466,8 +3496,10 @@ calendar weekday	Th	T5
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Địa chỉ web này trộn lẫn các chữ cái từ nhiều bảng chữ cái khác nhau, một cách phổ biến để giả mạo tên của trang khác.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Địa chỉ web này dùng chữ cái từ một bảng chữ cái khác, có thể trông giống các chữ quen thuộc.
 	Thumbnail size	Kích thước hình thu nhỏ
+template	Tick things off, with room for notes	Đánh dấu công việc, có chỗ ghi chú
 	Tile scale:	Tỷ lệ lát:
 	Timed responses	Phản hồi có giới hạn thời gian
+template	Timesheet	Bảng chấm công
 	Timestamp	Dấu thời gian
 	Timestamp server	Máy chủ dấu thời gian
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Dấu thời gian và thông tin thu hồi cần ứng dụng máy tính. Hãy tắt chúng trong Tùy chọn > Chữ ký để ký tại đây.
@@ -3651,6 +3683,7 @@ certificate	Version	Phiên bản
 	watermark	hình mờ
 calendar weekday	We	T4
 	Weak	Yếu
+template	Weekly planner	Kế hoạch tuần
 	Welcome to Papel	Chào mừng đến với Papel
 	What takes up the space in this file, by kind of content.	Dung lượng mà từng loại nội dung chiếm trong tệp này.
 	What word or phrase would you like to search for?	Bạn muốn tìm từ hoặc cụm từ nào?
@@ -3854,36 +3887,3 @@ document scrollbar width	Wide	Rộng
 	… and {} more on this page	… và thêm {} trên trang này
 	− Page {p}	− Trang {p}
 	−LOC	−LOC
-	This document's script is asking	Tập lệnh của tài liệu này đang hỏi
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Yêu cầu này đến từ tài liệu, không phải từ Papel. Chỉ nhập mật khẩu nếu bạn tin cậy tài liệu này.
-template	Start from a template	Bắt đầu từ một mẫu
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Những trang dựng sẵn, nhẹ nhàng, có thể điền ngay. Mỗi trang là một tệp PDF bình thường với các trường biểu mẫu thật.
-template	Business	Kinh doanh
-template	Forms	Biểu mẫu
-template	Personal	Cá nhân
-template	Invoice	Hóa đơn
-template	Itemised, with totals and payment notes	Chi tiết từng khoản, có tổng và ghi chú thanh toán
-template	Quote	Báo giá
-template	An offer with terms and a place to accept it	Một đề nghị có điều khoản và chỗ để chấp nhận
-template	Receipt	Biên lai
-template	Proof of payment, with the way it was paid	Chứng từ thanh toán, kèm hình thức thanh toán
-template	Letter	Thư
-template	A clean letterhead and a page to write on	Tiêu đề thư gọn gàng và một trang để viết
-template	Meeting minutes	Biên bản cuộc họp
-template	Attendees, decisions and who does what by when	Người tham dự, quyết định và ai làm gì, khi nào
-template	Registration form	Biểu mẫu đăng ký
-template	Contact details, choices and a signature	Thông tin liên hệ, lựa chọn và chữ ký
-template	Timesheet	Bảng chấm công
-template	A week of hours, day by day	Một tuần giờ làm, từng ngày một
-template	Expense report	Báo cáo chi phí
-template	Itemised expenses with a total to approve	Chi phí chi tiết kèm tổng số để phê duyệt
-template	Résumé	Sơ yếu lý lịch
-template	A calm two-column page about you	Một trang hai cột nhẹ nhàng về bạn
-template	Weekly planner	Kế hoạch tuần
-template	Seven days and a space for what matters	Bảy ngày và chỗ cho điều quan trọng
-template	Checklist	Danh sách kiểm tra
-template	Tick things off, with room for notes	Đánh dấu công việc, có chỗ ghi chú
-template	Study notes	Ghi chú học tập
-template	Cues, notes and a summary, in three zones	Từ khóa, ghi chú và tóm tắt, trong ba vùng
-template	Certificate	Chứng nhận
-template	A landscape page to recognise an achievement	Một trang ngang để ghi nhận thành tích

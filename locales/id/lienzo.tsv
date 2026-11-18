@@ -78,6 +78,7 @@
 	A brush preset with this name already exists	Preset kuas dengan nama ini sudah ada
 	A frame supports affine transforms; select its image for perspective transforms	Bingkai mendukung transformasi afin; pilih gambarnya untuk transformasi perspektif
 	A frame supports affine transforms; select its image to warp it	Bingkai mendukung transformasi afin; pilih gambarnya untuk dilengkungkan
+	A newer report format is retained. Its details cannot be displayed.	Laporan dalam format yang lebih baru disimpan. Detailnya tidak dapat ditampilkan.
 	A picked document is no longer a grayscale document of the same size.	Salah satu dokumen yang dipilih bukan lagi dokumen grayscale dengan ukuran yang sama.
 	A picked document is no longer open.	Salah satu dokumen yang dipilih sudah tidak terbuka.
 	A save to {name} is still running; try again when it finishes	Penyimpanan ke {name} masih berjalan; coba lagi setelah selesai
@@ -173,6 +174,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Non-Linear History	Izinkan Riwayat Non-Linier
 	Allow scripts to connect	Izinkan skrip terhubung
 	Alpha	Alpha
+	Alpha Percentile	Persentil Alfa
+	Alpha Weighted	Berbobot Alfa
 	Alt-click a plane to set the clone source	Alt-klik sebuah bidang untuk menetapkan sumber kloning
 	Alt-click to define a source point to clone from	Alt-klik untuk menentukan titik sumber yang mau di-clone
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-klik diambil oleh desktop, yang memindahkan jendela dengan Alt-seret. Atur tombol pemindah jendelanya ke Super, atau kunci Alt di Jendela › Tombol Pengubah.
@@ -548,6 +551,7 @@ fontWeight	Bold	Tebal
 	Color Noise Reduction	Pengurangan Noise Warna
 	Color Overlay	Overlay Warna
 	Color Overlay…	Lapisan Warna…
+	Color Percentile	Persentil Warna
 	Color Picker	Pemilih Warna
 	Color picker	Pemilih warna
 	Color Picker (Crop Shield Color)	Pemilih Warna (Warna Perisai Crop)
@@ -596,6 +600,7 @@ fontWeight	Bold	Tebal
 	Cone - Inverted	Kerucut - Terbalik
 	Confirm or cancel the open action step dialog first	Konfirmasi atau batalkan dulu dialog langkah tindakan yang terbuka
 	Conform	Conform
+	Connectivity	Konektivitas
 	Consolidate All to Here	Gabungkan Semua ke Sini
 	Consolidate All to Tabs	Gabungkan Semua ke Tab
 	Constant	Konstan
@@ -623,6 +628,7 @@ fontWeight	Bold	Tebal
 	Control port	Port kontrol
 	Control:	Kontrol:
 	Conté Crayon	Conté Crayon
+	Conversion not implemented	Konversi belum diimplementasikan
 	Convert for Smart Filters	Konversi untuk Smart Filter
 	Convert Frames > Video Layers	Konversi Frame > Layer Video
 	Convert Point Tool	Alat Convert Point
@@ -781,6 +787,7 @@ cameraRaw	Darks	Nada Gelap
 	Data Sets…	Data Set…
 cameraData	Date Taken	Tanggal Diambil
 	DateTime Original	DateTime Original
+	DDS Import	Impor DDS
 	DDS Options	Opsi DDS
 	De-Interlace…	De-Interlace…
 	Decontaminate	Dekontaminasi
@@ -876,6 +883,7 @@ cameraData	Date Taken	Tanggal Diambil
 	Disable Filter Mask	Nonaktifkan Mask Filter
 	Disable Layer Mask	Nonaktifkan Mask Layer
 	Disable Smart Filters	Nonaktifkan Smart Filter
+	Disc	Lingkungan Melingkar
 	Discard Layers and Save a Copy	Buang Layer dan Simpan Salinan
 	Discard the embedded profile (don't color manage)	Buang profil tertanam (tanpa manajemen warna)
 	Discontiguous	Tidak Berdekatan
@@ -958,6 +966,7 @@ cameraData	Date Taken	Tanggal Diambil
 	Dust & Scratches…	Debu & Goresan…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Slider warna dinamis
+	Each	Setiap Kanal
 	East asian	Asia Timur
 	East Asian Features	Fitur Asia Timur
 	Edge Detection	Deteksi Tepi
@@ -1149,6 +1158,7 @@ cameraData	F-Stop	Bukaan
 	Flip Canvas Vertical	Balik Kanvas Vertikal
 	Flip Horizontal	Balik Horizontal
 	Flip Vertical	Balik Vertikal
+	Flip vertically	Balik vertikal
 	Flip X	Balik X
 	Flip X Jitter	Jitter Balik X
 	Flip Y	Balik Y
@@ -1375,12 +1385,14 @@ cameraData	Focal Length (35 mm)	Panjang Fokal (35 mm)
 	Import brushes (.abr)	Impor kuas (.abr)
 	Import Brushes…	Impor Kuas…
 	Import Brushes… (.abr or image)	Impor Kuas… (.abr atau gambar)
+	Import Conversion Report	Laporan Konversi Impor
 	Import Image…	Impor Gambar…
 	Import keyboard shortcuts?	Impor pintasan keyboard?
 	Import Presets	Impor Preset
 	Import Shortcuts…	Impor Pintasan…
 	Import Styles…	Impor Gaya…
 	Import Swatches…	Impor Swatch…
+	Import-time outcomes. Editing uses native Lienzo rules.	Hasil pada saat impor. Pengeditan menggunakan aturan asli Lienzo.
 	Imported	Diimpor
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{n} kuas diimpor dari {group}
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{n} pintasan diimpor dari {file}. Klik OK untuk menyimpannya.
@@ -1439,6 +1451,7 @@ cameraData	Focal Length (35 mm)	Panjang Fokal (35 mm)
 	Invalid guide layout	Tata letak panduan tidak valid
 	Invalid nested file drop	Penjatuhan berkas bersarang tidak valid
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Entri numerik tidak valid. Diperlukan bilangan bulat antara {min}% dan {max}%. Nilai sebelumnya telah disisipkan.
+	Invalid optional data	Data opsional tidak valid
 	Invalid {mode} profile	Profil {mode} tidak valid
 	Inverse	Kebalikan
 	Invert All	Balikkan Semua
@@ -1502,6 +1515,7 @@ fontWeight	Italic	Miring
 	Layer from Background…	Layer dari Background…
 	Layer Knocks Out Drop Shadow	Layer Menembus Bayangan Jatuh
 	Layer Mask	Mask Layer
+	Layer mask	Masker lapisan
 	Layer Mask Display Options…	Opsi Tampilan Mask Layer…
 	Layer Style	Gaya Layer
 	Layer Via Copy	Layer via Salin
@@ -1529,6 +1543,17 @@ cameraData	Lens	Lensa
 	Lens Flare…	Lens Flare…
 	Lens Info	Info Lensa
 	Letter Spacing	Spasi Huruf
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo tidak dapat mengakses papan klip sistem dalam sesi ini. Di Wayland, sandbox Flatpak menyembunyikan protokol yang digunakan untuk membaca gambar dari aplikasi lain.
+	Lienzo Defaults	Bawaan Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo menemukan set pintasan keyboard Anda {set} dari editor gambar lain di komputer ini: {n} pintasannya berbeda dari Lienzo. Impor?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo menggunakan kompositor gambar CPU. Jendela mungkin masih menggunakan adaptor grafis Anda.
+	Lienzo Manages Colors	Lienzo Mengelola Warna
+	Lienzo on GitHub	Lienzo di GitHub
+	Lienzo Website	Situs Web Lienzo
+	Lienzo website	Situs web Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — editor gambar native open-source yang ditulis dengan Rust.
+	Lienzo — Screen Color Picker	Lienzo — Pemilih Warna Layar
 	Ligature	Ligatur
 	Light	Light
 cameraRaw	Light	Cahaya
@@ -1587,6 +1612,7 @@ cameraRaw	Lights	Nada Terang
 	Load settings from a Camera Raw .xmp file	Muat pengaturan dari berkas .xmp Camera Raw
 	Load Settings…	Muat Pengaturan…
 	Load the brush after each stroke	Muat kuas setelah setiap goresan
+	Load transparency as alpha channel	Muat transparansi sebagai kanal alfa
 	Loaded contours from {file}	Kontur dimuat dari {file}
 	Loaded RAW Develop settings from {file}	Pengaturan Pengembangan RAW dimuat dari {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Pengaturan Pengembangan RAW dimuat dari {file} ({n} tidak didukung)
@@ -1716,6 +1742,7 @@ fontWeight	Medium	Sedang
 	Minimum Diameter	Diameter Minimum
 	Minimum Roundness	Kebulatan Minimum
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmap sebagai lapisan terpisah
 	Missing delete command	Perintah hapus tidak tersedia
 	Missing glyph protection	Perlindungan glyph hilang
 	Missing Profiles: Ask When Opening	Profil Hilang: Tanya Saat Membuka
@@ -1758,8 +1785,14 @@ cameraData	Model	Model
 	Multichannel	Multichannel
 	My Brushes	Kuas Saya
 	name	nama
+	Native approximation	Pendekatan asli
+	Native capability limit	Batas kemampuan asli
+	Native equivalent	Padanan asli
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Seret dan lepas berkas native belum didukung di Wayland. Gunakan Berkas › Buka, atau salin gambar di pengelola berkas lalu tempel dengan {paste}.
 	Native file drag-and-drop is unavailable	Seret dan lepas berkas native tidak tersedia
+	Native layer {id} (removed; historical reference)	Lapisan asli {id} (dihapus; referensi historis)
+	Native layer: {name}	Lapisan asli: {name}
+	Native rules	Aturan asli
 	Nearest Neighbor	Nearest Neighbor
 	Nearest neighbor	Nearest neighbor
 	Nearest Neighbor (hard edges)	Nearest Neighbor (tepi keras)
@@ -1830,8 +1863,10 @@ cameraData	Model	Model
 	No character style	Tanpa gaya karakter
 	No Color Management	Tanpa Manajemen Warna
 	No contributor data was built into this copy.	Salinan ini tidak memuat data kontributor.
+	No conversion report was recorded.	Tidak ada laporan konversi yang dicatat.
 	No Dither	Tanpa Dither
 	No document open	Tidak ada dokumen yang terbuka
+	No entries on this page.	Tidak ada entri di halaman ini.
 	No favorite fonts yet: click the star beside a font to add it.	Belum ada font favorit: klik bintang di samping font untuk menambahkannya.
 	No fonts match these filters.	Tidak ada font yang cocok dengan filter ini.
 	No Layer Comps	Tidak Ada Layer Comp
@@ -1855,6 +1890,7 @@ cameraData	Model	Model
 	No tool presets.	Tidak ada preset alat.
 	Noise	Noise
 	Noise Reduction	Pengurangan Noise
+	Nonessential data skipped	Data tidak esensial dilewati
 	Nonlinear History	Riwayat Nonlinear
 	Normal tip	Ujung normal
 	Not a web color: click for the nearest web color	Bukan warna web: klik untuk warna web terdekat
@@ -1897,10 +1933,12 @@ cameraData	Model	Model
 	Open a document to use the timeline.	Buka dokumen untuk memakai timeline.
 	Open as smart object	Buka sebagai smart object
 	Open As…	Buka Sebagai…
+	Open cancelled	Buka dibatalkan
 	Open color-less EXR as ACEScg	Buka EXR tanpa informasi warna sebagai ACEScg
 	Open documents as tabs	Buka dokumen sebagai tab
 	Open Document…	Buka…
 	Open EXR Parts…	Buka bagian EXR…
+	Open failed: {error}	Gagal membuka: {error}
 	Open paths use centered strokes	Jalur terbuka menggunakan goresan tengah
 	open source	sumber terbuka
 	Open the release page to choose an installer for your system.	Buka halaman rilis untuk memilih penginstal bagi sistem Anda.
@@ -2005,17 +2043,6 @@ cameraData	Model	Model
 	Photo (8 × 10 in)	Foto (8 × 10 in)
 	Photo Filter	Filter Foto
 	Photo Filter…	Filter Foto…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo tidak dapat mengakses papan klip sistem dalam sesi ini. Di Wayland, sandbox Flatpak menyembunyikan protokol yang digunakan untuk membaca gambar dari aplikasi lain.
-	Lienzo Defaults	Bawaan Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo menemukan set pintasan keyboard Anda {set} dari editor gambar lain di komputer ini: {n} pintasannya berbeda dari Lienzo. Impor?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo menggunakan kompositor gambar CPU. Jendela mungkin masih menggunakan adaptor grafis Anda.
-	Lienzo Manages Colors	Lienzo Mengelola Warna
-	Lienzo on GitHub	Lienzo di GitHub
-	Lienzo Website	Situs Web Lienzo
-	Lienzo website	Situs web Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — editor gambar native open-source yang ditulis dengan Rust.
-	Lienzo — Screen Color Picker	Lienzo — Pemilih Warna Layar
 	Photography	Fotografi
 	Photomerge…	Photomerge…
 	Pick a different document for each channel.	Pilih dokumen yang berbeda untuk setiap channel.
@@ -2066,6 +2093,7 @@ cameraData	Model	Model
 	Posterize…	Posterisasi…
 	PostScript (72 points/inch)	PostScript (72 poin/inci)
 	Precise	Presisi
+	Precision conversion	Konversi presisi
 	Presentation	Presentasi
 	Preserve Details	Pertahankan Detail
 	Preserve details	Pertahankan detail
@@ -2271,6 +2299,7 @@ fontWeight	Regular	Reguler
 	Resize Windows to Fit	Ubah ukuran jendela agar pas
 	Resolution: {dpi} pixels/inch	Resolusi: {dpi} piksel/inci
 	Resolve Missing Fonts…	Selesaikan Font yang Hilang…
+	Resource unavailable	Sumber daya tidak tersedia
 	Response curve	Kurva respons
 	Restore All	Pulihkan Semua
 	Restore All Frames	Pulihkan Semua Frame
@@ -2280,6 +2309,8 @@ fontWeight	Regular	Reguler
 	Restore Original Edge	Pulihkan Tepi Asli
 	Restore original size	Pulihkan ukuran asli
 	Restrictive (Web)	Restriktif (Web)
+	Retained, not applied	Disimpan, tidak diterapkan
+	Retention limit	Batas penyimpanan
 	Reticulation	Reticulation
 	Retry GPU	Coba GPU Lagi
 	Retry GPU requires a restart. Save your work first.	Mencoba GPU lagi memerlukan mulai ulang. Simpan pekerjaan Anda terlebih dahulu.
@@ -2623,6 +2654,7 @@ curves	Smooth	Haluskan
 	Some settings could not be saved; the raws stay open	Beberapa pengaturan tidak dapat disimpan; raw tetap terbuka
 	Sort By Name	Urutkan Menurut Nama
 	Source Files	File Sumber
+	Source item	Item sumber
 	Source: not set ({key}-click with Clone Stamp)	Sumber: belum diatur ({key}-klik dengan Clone Stamp)
 	Source: set	Sumber: sudah diatur
 	Source: {name}	Sumber: {name}
@@ -2859,6 +2891,8 @@ cameraRaw	Tint	Rona
 	Units & Rulers…	Satuan & Penggaris…
 	Unix	Unix
 	Unknown	Tidak Diketahui
+	Unknown outcome	Hasil tidak diketahui
+	Unknown reason	Alasan tidak diketahui
 	Unlink Layer Mask	Lepas Tautan Mask Layer
 	Unlink the mask from the layer	Lepas tautan mask dari layer
 	Unlock: picking a preset replaces these settings	Buka kunci: memilih preset akan mengganti pengaturan ini
@@ -2969,6 +3003,7 @@ cameraRaw	Tint	Rona
 	Workspace	Ruang Kerja
 	Workspace…	Ruang Kerja…
 	World ready	World-ready
+	Wrap	Bungkus
 	Write xmp sidecars	Tulis berkas pendamping XMP
 	X11	X11
 	XOR	XOR
@@ -2983,12 +3018,14 @@ cameraRaw	Tint	Rona
 	Zoom with trackpad pinch	Zoom dengan cubit trackpad
 	{added}, {removed} subtracted	{added}, {removed} dikurangi
 	{file} is not a style library (.asl)	{file} bukan pustaka gaya (.asl)
+	{first}–{last} of {total}	{first}–{last} dari {total}
 	{key} to subtract	{key} untuk mengurangi
 	{key}-click to set the source	{key}-klik untuk mengatur sumber
 	{label} is writing the file and can no longer be canceled	{label} sedang menulis berkas dan tidak dapat dibatalkan lagi
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Warna {mode} · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} tidak dapat menyimpan semua isi dokumen ini
 	{name} options	Opsi {name}
 	{name} Properties	Properti {name}
@@ -3000,6 +3037,7 @@ cameraRaw	Tint	Rona
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} layer yang direkam oleh layer comp ini telah dihapus. Perbarui layer comp, atau hapus peringatannya.
 @plural	{n} Layer|{n} Layers	{n} Layer
 @plural	{n} layer|{n} layers	{n} layer
+@plural	{n} mip level|{n} mip levels	{n} level mip
 	{n} of {max} sample points	{n} dari {max} titik sampel
 @plural	{n} plane|{n} planes	{n} bidang
 @plural	{n} preset|{n} presets	{n} preset

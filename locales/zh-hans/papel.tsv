@@ -56,6 +56,8 @@
 	`{command}` {when}	`{command}` {when}
 	A 3×3 median filter against scan speckle	3×3 中值滤波，去除扫描噪点
 	a bookmark cannot be moved inside itself	无法将书签移入其自身内部
+template	A calm two-column page about you	关于你的宁静双栏页面
+template	A clean letterhead and a page to write on	简洁的信头和可书写的页面
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	用 Rust 从零编写的开源 PDF 应用。MIT OR Apache-2.0 许可。
 	A colour on this page couldn't be computed and is shown in a fallback colour.	此页面上的某种颜色无法计算，已使用替代颜色显示。
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	某列太窄：请加宽区域、给该列更多宽度，或减少列数或列间距
@@ -67,6 +69,7 @@
 	a field named {name} already exists	已存在名为 {name} 的字段
 	A folder is asked for when a multiple-file run starts	多文件运行开始时会询问文件夹
 	A form field has additional actions	表单字段包含附加动作
+template	A landscape page to recognise an achievement	用于表彰成就的横向页面
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	本地模型不是最先进的云端模型：它可能出错，较长的回答在处理器上需要时间。重要事项请务必核实，下载前也请留意模型大小与这台机器是否匹配。
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	在标签左侧、标题栏通常显示的位置放一个徽标或名称：Papel 自己的，或你公司的。
@@ -82,6 +85,7 @@
 	A stream uses LZW compression	数据流使用 LZW 压缩
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	摘要描述表格的用途和布局。请为每个表格添加 Summary 属性。
 	A table that runs across pages stays together; the pages follow one another down the sheet.	跨页的表格保持完整；各页在工作表中依次向下排列。
+template	A week of hours, day by day	一周的工时，逐日记录
 	About Papel	关于 Papel
 	About {app}	关于 {app}
 	about {h} h {m} min left	剩余约 {h} 小时 {m} 分钟
@@ -269,6 +273,7 @@
 	An embedded file has no AFRelationship	嵌入文件缺少 AFRelationship
 	An image asks to be interpolated	图像要求进行插值
 	An image has alternates or OPI information	图像包含替代图像或 OPI 信息
+template	An offer with terms and a place to accept it	附条件并留有接受位置的报价
 	An open-source PDF workbench — local, private, and scriptable.	开源 PDF 工作台——本地、私密、可编写脚本。
 	and {n} more	以及另外 {n} 个
 	Angular unit	角度单位
@@ -337,6 +342,7 @@
 	Attachments	附件
 	Attachments panel	附件面板
 	Attachments Panel and Page	附件面板和页面
+template	Attendees, decisions and who does what by when	出席者、决定事项，以及谁在何时前做什么
 	Audit space usage	审计空间使用情况
 	Audit space usage…	审计空间使用情况…
 	August	八月
@@ -413,6 +419,7 @@
 	Bring your own model (off by default)	自备模型（默认关闭）
 	Browser's print dialog	浏览器的打印对话框
 	Bulleted list	项目符号列表
+template	Business	商务
 	Butt	平头
 	Button	按钮
 	Button is checked by default	默认选中按钮
@@ -428,6 +435,7 @@
 	Calibrate screen	校准屏幕
 	Calibrate…	校准…
 	Callout	标注
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	宁静、现成的页面，可立即填写。每一份都是带有真实表单域的普通 PDF。
 	Can't be read: {e}	无法读取：{e}
 	Can't save as {level}; nothing was changed:	无法另存为 {level}；未做任何更改：
 	Cancel caption placement	取消标题放置
@@ -451,6 +459,7 @@
 	Centre point	中心
 	Centre points	中心点
 	Certificate	证书
+template	Certificate	证书
 	Certificate encryption will be applied when you save	证书加密将在保存时应用
 	Certificate Viewer	证书查看器
 	Certificates	证书
@@ -518,6 +527,7 @@
 	Checking pages…	正在检查页面…
 	Checking the scanner…	正在检查扫描仪…
 	Checking the structure… {n} objects so far	正在检查结构… 已检查 {n} 个对象
+template	Checklist	清单
 	Checkmark	对勾
 	Chinese (Simplified) and English	简体中文和英语
 	Choose a control point inside the viewport.	请选择视口内的控制点。
@@ -547,8 +557,8 @@
 	Choose image…	选择图像…
 	Choose individual tools	逐个选择工具
 	Choose new keys for {command}	为 {command} 选择新按键
-	Choose paper by PDF page size	按 PDF 页面大小选择纸张
 	Choose Papel for .pdf files in Windows Settings.	请在 Windows 设置中为 .pdf 文件选择 Papel。
+	Choose paper by PDF page size	按 PDF 页面大小选择纸张
 	Choose photo…	选择照片…
 	Choose raw file…	选择原始文件…
 	Choose reference…	选择参考文件…
@@ -674,6 +684,7 @@
 	Connected lines	连接线
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	通过网络（Web 服务）连接。选项来自该驱动，而非 USB 驱动。
 	Console	控制台
+template	Contact details, choices and a signature	联系方式、选项和签名
 	Content copying	内容复制
 	Content copying for accessibility	为无障碍复制内容
 	Content Streams	内容流
@@ -816,6 +827,7 @@
 	Crop pages	裁剪页面
 	Crop scanner borders to the paper edge	将扫描边框裁剪至纸张边缘
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	提示词、笔记和总结，分为三个区域
 	Currency symbol:	货币符号：
 	Current document	当前文档
 	Current page ({n})	当前页（第 {n} 页）
@@ -969,6 +981,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	文档结构提供逻辑阅读顺序
 	Document timestamp	文档时间戳
 	Document title is showing in title bar	标题栏中显示文档标题
+	Document: {name}	文档：{name}
 	Documents and view	文档与视图
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	超过 20 页的文档需要书签以便导航。请为主要章节添加书签。
 	Does not match what was signed	与所签内容不一致
@@ -1142,6 +1155,7 @@ key	Esc	Esc
 	Expand tag	展开标签
 	Expand top-level bookmarks	展开顶层书签
 	Expand {folder}	展开 {folder}
+template	Expense report	费用报销单
 	Expires {date}	到期 {date}
 	Explain	解释
 	Explorer selection exceeds the {size} MiB memory limit.	资源管理器中的所选文件超出 {size} MiB 内存限制。
@@ -1342,6 +1356,7 @@ scroll speed	Fast	快
 	Format Studio…	格式工作室…
 	Format text	设置文本格式
 	Forms	表单
+template	Forms	表单
 	Forms & Signatures	表单和签名
 	Forms and signing	表单与签名
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	公式及类似非文本元素需要替代文本。请为它们添加替代文本。
@@ -1406,8 +1421,8 @@ scroll speed	Fast	快
 	Hide hover previews for highlights without comment text	隐藏无评论文字的高亮的悬停预览
 	Hide layer	隐藏图层
 	Hide menu bar	隐藏菜单栏
-	Hide password	隐藏密码
 	Hide Papel	隐藏 Papel
+	Hide password	隐藏密码
 	Hide template {name}	隐藏模板 {name}
 	Hide toolbars	隐藏工具栏
 	Hide window controls	隐藏窗口控件
@@ -1515,6 +1530,7 @@ key	Home	Home
 	Inverted page background	反转页面背景
 	Inverted text	反转文本
 	Invisible Rectangle	不可见矩形
+template	Invoice	发票
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	不规则表格会干扰单元格导航。请让每行具有相同数量的单元格（计入跨度）。
 	is available	可用
 	is not available yet	暂不可用
@@ -1528,6 +1544,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	移除后它仍在文档中，因此已撤销此更改
 	Item List	项目列表
 	Item:	项目：
+template	Itemised expenses with a total to approve	逐项费用，附待批准的合计
+template	Itemised, with totals and payment notes	逐项列出，含合计和付款备注
 	Items marked Ready work today.	标记为就绪的项目现已可用。
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	其脚本还会读取运行时才拼出名称的字段，因此无法检查这些读取。
 	Its security settings don't allow copying pages	其安全设置不允许复制页面
@@ -1535,8 +1553,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript 控制台
 	JavaScript console…	JavaScript 控制台…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript 已关闭（首选项 → JavaScript）。
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript 已关闭（首选项 → JavaScript）。
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript 已关闭（首选项 → JavaScript）。
 	JavaScript is turned off by your administrator.	JavaScript 已被管理员关闭。
 	JavaScript, e.g. getField("total").value	JavaScript，例如 getField("total").value
 	JBIG2 (lossless)	JBIG2（无损）
@@ -1594,6 +1612,7 @@ key	Home	Home
 	Legacy text encoding	旧版文本编码
 	Less	收起
 	less than a minute left	剩余不到 1 分钟
+template	Letter	信函
 	LI must be a child of L	LI 必须是 L 的子级
 	Light blue	浅蓝色
 	Light ink	浅色墨迹
@@ -1717,6 +1736,7 @@ key	Home	Home
 	Measurement snapping	测量吸附
 	Measuring tool	测量工具
 	MEDIUM (70-89%)	中（70-89%）
+template	Meeting minutes	会议纪要
 	Menu	菜单
 	Merge all windows	合并所有窗口
 	Merge data files into spreadsheet…	将数据文件合并到电子表格…
@@ -2136,6 +2156,16 @@ animation effects	On	开
 	Pages:	页面：
 	Pages: {k} of {n}	页面：{k}/{n}
 	Pan & zoom	平移和缩放
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel 未正常关闭。以下文档的更改已自动保存：
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel 正在不使用图形处理器的情况下绘制，因此可能较慢。更新显卡驱动程序可能会有帮助。
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel 正在保留你刚才的操作。文件选择器恢复正常后，请选择“重试”。
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel 会查找设备厂商安装的库。仅当找不到你的设备时才需要选择。
+	Papel on GitHub	GitHub 上的 Papel
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel 会打开提供商页面，你在那里用 CPF、PIN 和一次性验证码登录。
+	Papel web page	Papel 网页
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel 可离线工作。无遥测、无账号，除非您自行添加服务商，否则无云端处理。
+	Papel {v} is available.	Papel {v} 可用。
+	Papel's own	Papel 自己的
 	Paper & Ink	纸与墨
 	Paper size	纸张大小
 	Paper:	纸张：
@@ -2176,20 +2206,11 @@ animation effects	On	开
 	PDF/A and standards advice	PDF/A 与标准建议
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel 未正常关闭。以下文档的更改已自动保存：
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel 正在不使用图形处理器的情况下绘制，因此可能较慢。更新显卡驱动程序可能会有帮助。
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel 正在保留你刚才的操作。文件选择器恢复正常后，请选择“重试”。
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel 会查找设备厂商安装的库。仅当找不到你的设备时才需要选择。
-	Papel on GitHub	GitHub 上的 Papel
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel 会打开提供商页面，你在那里用 CPF、PIN 和一次性验证码登录。
-	Papel web page	Papel 网页
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel 可离线工作。无遥测、无账号，除非您自行添加服务商，否则无云端处理。
-	Papel {v} is available.	Papel {v} 可用。
-	Papel's own	Papel 自己的
 	People may need more time to respond. Check that nothing has a time limit.	人们可能需要更多时间来响应。请检查确认没有时间限制。
 	Permissions password	权限密码
 	Permitted actions after certifying	认证后允许的操作
 	Perpendicular	垂直距离
+template	Personal	个人
 	Phone Number	电话号码
 	Phone Numbers	电话号码
 	Photometric	光度
@@ -2295,6 +2316,7 @@ animation effects	On	开
 	product (x)	求积 (x)
 	Projected	投影坐标
 	Projected coordinate matrix	投影坐标矩阵
+template	Proof of payment, with the way it was paid	附付款方式的付款凭证
 	Properties…	属性…
 	Protect & Standardize	保护和标准化
 	Protect a PDF	保护 PDF
@@ -2316,6 +2338,7 @@ animation effects	On	开
 	Quit	退出
 	Quit Papel	退出 Papel
 	Quit {app}	退出 {app}
+template	Quote	报价单
 	Radio	单选按钮
 	Radio button	单选按钮
 	Radio Button Properties	单选按钮属性
@@ -2357,6 +2380,7 @@ animation effects	On	开
 	Reason: 	原因：
 	Reasons: {reasons}	原因：{reasons}
 	Reassign	重新分配
+template	Receipt	收据
 	Recent colours	最近使用的颜色
 	Recent files to keep	Recent files to keep
 	Recipients	收件人
@@ -2408,6 +2432,7 @@ animation effects	On	开
 	Refresh lists scanners. It does not feed paper.	刷新会重新列出扫描仪。不会进纸。
 	Refresh plugins	刷新插件
 	Region in inches. Leave the width or the height at zero to scan the whole area.	区域（英寸）。宽度或高度留 0 则扫描整页。
+template	Registration form	报名表
 	Registration marks	套准标记
 	Registration residual	配准残差
 	Regularity	规则性
@@ -2592,6 +2617,7 @@ animation effects	On	开
 	Run OCR	运行 OCR
 	Running action… file {d} of {t}	正在运行操作…第{d}个文件，共{t}个
 	Runtime	运行环境
+template	Résumé	简历
 	Safety margin (pt)	安全边距（磅）
 	Same as interface	与界面相同
 	Same as interface ({language})	与界面相同（{language}）
@@ -2820,6 +2846,7 @@ animation effects	On	开
 	Set to current page ({n})	设为当前页（第 {n} 页）
 	Set to zero	置零
 	Settings this source offers. Leave a control alone to keep the driver’s value.	此来源提供的设置。不改动则保留驱动的值。
+template	Seven days and a space for what matters	七天，并为重要的事留出空间
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	多个文件同名，其结果会相互覆盖；未写入任何内容：{list}
 	Shadings	着色
 	Shared Field Properties	共享字段属性
@@ -3001,6 +3028,7 @@ document scrollbar width	Standard	标准
 	Standards	标准
 	Start	开始
 	Start Checking	开始检查
+template	Start from a template	从模板开始
 	Start page number	起始页码
 	Steps	步骤
 	Sticky note	附注
@@ -3023,6 +3051,7 @@ document scrollbar width	Standard	标准
 	Stroke colour	描边颜色
 	Strong	强
 	Structure Info	结构信息
+template	Study notes	学习笔记
 	Submit a form	提交表单
 	Submit a form with GET	提交表单 (GET)
 	Submit FDF data	提交 FDF 数据
@@ -3359,6 +3388,7 @@ document scrollbar width	Standard	标准
 	This document is trying to open a local file:	此文档正尝试打开本地文件：
 	This document isn't in a folder yet: save it first	此文档尚未保存在文件夹中：请先保存
 	This document isn't password-protected	本文档未受密码保护
+	This document's script is asking	此文档的脚本正在询问
 	This drawing exceeds the snapping limit; only the first paths are used.	此图面超过吸附上限；仅使用最前面的路径。
 	This field is locked. Unlock it to change its properties.	此字段已锁定。解锁后可更改其属性。
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	此字段的字体无法显示“{c}”（{code}），Papel 会在该处显示 ?。值已保存，其他 PDF 阅读器会根据该值重新绘制此字段。
@@ -3404,6 +3434,7 @@ document scrollbar width	Standard	标准
 	This printer only prints in black and white.	此打印机仅支持黑白打印。
 	This printer only prints one-sided.	此打印机仅支持单面打印。
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	此打印机的驱动程序不接受其他程序的双面打印设置，因此使用其自身设置。更改位置：属性…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	此请求来自文档，而非 Papel。仅在您信任此文档时才输入密码。
 	this signature can't be removed on its own	此签名无法单独移除
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	无法使用此签名服务：它需要在浏览器中进行 OAuth 登录，而 Papel 尚不支持
 	This tab is already first	此标签页已是第一个
@@ -3414,8 +3445,10 @@ document scrollbar width	Standard	标准
 	This web address uses letters from another alphabet, which can look like familiar ones.	此网址使用了其他字母表的字母，它们可能看起来像熟悉的字母。
 	Thousands separator	千位分隔符
 	Thumbnail size	缩略图大小
+template	Tick things off, with room for notes	勾选事项，并留有备注空间
 	Tile scale:	平铺比例：
 	Timed responses	限时响应
+template	Timesheet	工时表
 	Timestamp	时间戳
 	Timestamp server	时间戳服务器
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	时间戳和吊销信息需要桌面应用。要在此处签名，请在 首选项 → 签名 中将其关闭。
@@ -3618,6 +3651,7 @@ document scrollbar width	Standard	标准
 	Warning	Warning
 	watermark	水印
 	Weak	弱
+template	Weekly planner	每周计划
 	Welcome to Papel	欢迎使用 Papel
 	What must go, and what the document is	需要遮盖的内容，以及文档的用途
 	What takes up the space in this file, by kind of content.	此文件的空间被哪些内容占用，按内容类型列出。
@@ -3788,37 +3822,3 @@ document scrollbar width	Wide	宽
 	…or paste the raw text here; # headings, - bullets	…或在此粘贴原始文本；# 标题，- 项目符号
 	− Page {p}	− 第 {p} 页
 	−LOC	删除行
-	This document's script is asking	此文档的脚本正在询问
-	Document: {name}	文档：{name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	此请求来自文档，而非 Papel。仅在您信任此文档时才输入密码。
-template	Start from a template	从模板开始
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	宁静、现成的页面，可立即填写。每一份都是带有真实表单域的普通 PDF。
-template	Business	商务
-template	Forms	表单
-template	Personal	个人
-template	Invoice	发票
-template	Itemised, with totals and payment notes	逐项列出，含合计和付款备注
-template	Quote	报价单
-template	An offer with terms and a place to accept it	附条件并留有接受位置的报价
-template	Receipt	收据
-template	Proof of payment, with the way it was paid	附付款方式的付款凭证
-template	Letter	信函
-template	A clean letterhead and a page to write on	简洁的信头和可书写的页面
-template	Meeting minutes	会议纪要
-template	Attendees, decisions and who does what by when	出席者、决定事项，以及谁在何时前做什么
-template	Registration form	报名表
-template	Contact details, choices and a signature	联系方式、选项和签名
-template	Timesheet	工时表
-template	A week of hours, day by day	一周的工时，逐日记录
-template	Expense report	费用报销单
-template	Itemised expenses with a total to approve	逐项费用，附待批准的合计
-template	Résumé	简历
-template	A calm two-column page about you	关于你的宁静双栏页面
-template	Weekly planner	每周计划
-template	Seven days and a space for what matters	七天，并为重要的事留出空间
-template	Checklist	清单
-template	Tick things off, with room for notes	勾选事项，并留有备注空间
-template	Study notes	学习笔记
-template	Cues, notes and a summary, in three zones	提示词、笔记和总结，分为三个区域
-template	Certificate	证书
-template	A landscape page to recognise an achievement	用于表彰成就的横向页面

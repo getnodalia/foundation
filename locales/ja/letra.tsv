@@ -29,9 +29,11 @@
 	3. Start enforcement	3. 保護の開始
 	<< Less	<< 表示を減らす
 	<< Remove	<< 削除
+@msg	a diagram holds at most {MAX_ITEMS} items	図解には最大 {MAX_ITEMS} 個の項目を含められます
 	a drawing canvas can't be ungrouped	描画キャンバスはグループ解除できません
 	a drawing canvas can't go inside a text box	描画キャンバスはテキスト ボックス内に配置できません
 	A file dialog is already open.	ファイル ダイアログが既に開いています。
+	A free word processor, written in Rust.	Rust で書かれた自由なワープロ。
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust でゼロから書かれた、無料のオープンソース ワープロです。\nArtCraft チームの Crafting Apps のひとつです。
 	a group holding Word ink can't be ungrouped yet	Word のインクを含むグループはまだグループ解除できません
 	A mail merge field	差し込み用のフィールド
@@ -57,6 +59,8 @@
 	Account	アカウント
 	Add >>	追加 >>
 	Add a comment	コメントを追加
+	Add a language	言語を追加
+	Add a language…	言語を追加…
 	Add a Table	表を追加
 	Add at least one field.	フィールドを1つ以上追加してください。
 	Add Chart Element	グラフ要素の追加
@@ -97,11 +101,13 @@
 	Advanced	詳細
 	Advanced Find	高度な検索
 	Advanced Find…	高度な検索…
+	Afrikaans	アフリカーンス語
 	After:	段落後:
 	Agents	エージェント
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Letra に接続したエージェントは、アシスタントを通じてメッセージを表示できます。ミュートすると、エージェントには受け取りたくないことが伝えられます。
 	Ah, Latin. The language of deadlines.	おっ、ラテン語。しめ切り直前によく使われる言語ですね。
 	Ah, the editing phase. My favourite. Very decisive.	おっ、編集の時間ですね。わたしのお気に入りです。決めるのが早い。
+	Albanian	アルバニア語
 	Align	配置
 	Align Bottom Center	下揃え (中央)
 	Align Bottom Left	下揃え (左)
@@ -135,7 +141,9 @@
 	Alt:	代替テキスト:
 	Alt\nText	代替\nテキスト
 	an agent	エージェント
+	An installed Language pack is used after this folder.	インストール済みの言語パックは、このフォルダーの後に使われます。
 	And	かつ
+	Angola	アンゴラ
 	Animate the caret (it glides and fades)	カーソルをアニメーション表示する（滑らかに移動してフェードする）
 	Animation effects:	アニメーション効果:
 	Annoying	しつこく
@@ -155,7 +163,10 @@
 	Arch Down	下向きアーチ
 	Arch Up	上向きアーチ
 	Area	面
+	Argentina	アルゼンチン
+	Armenian	アルメニア語
 	Arrange	配置
+	Arrange All	整列
 	Arrange\nAll	整列
 	Article I.	第 I 条
 	Artistic Effects	アート効果
@@ -172,6 +183,8 @@
 	Atmosphere	大気
 	Attach Template	テンプレートの添付
 	Attach…	添付…
+	Australia	オーストラリア
+	Austria	オーストリア
 	AutoCorrect	オートコレクト
 	AutoCorrect Options	オートコレクトのオプション
 	AutoFit	自動調整
@@ -200,6 +213,7 @@
 	AutoSave saves every change to the file (needs a saved document)	自動保存は変更のたびにファイルへ保存します（保存済みの文書が必要です）
 	AutoSave writes your changes to the file a moment after you stop typing.	自動保存は、入力を止めて少したつと変更をファイルに書き込みます。
 	AutoText	定型句
+	Back	戻る
 	Balloons	吹き出し
 	Banded Columns	縞模様（列）
 	Banded Rows	縞模様（行）
@@ -215,6 +229,9 @@
 	Before:	段落前:
 	Beginning of Word	単語の先頭
 	Behind Text	背面
+	Belarus	ベラルーシ
+	Belarusian	ベラルーシ語
+	Belgium	ベルギー
 	Below text	本文の直後
 	Below the item	項目の下
 	Between	段落の間
@@ -229,6 +246,7 @@
 	Blue:	青:
 	Body Text	本文
 	Bold choice. Ctrl+Z is right there if you need it.	なかなかの選択ですね。必要なら Ctrl+Z はすぐそこです。
+	Bolivia	ボリビア
 	Book	書籍
 	Book title	書籍名
 	Bookmark	ブックマーク
@@ -239,6 +257,8 @@
 	Borders	罫線
 	Borders and Shading	罫線と網かけ
 	Borders and Shading…	罫線と網かけ…
+	Bosnia and Herzegovina	ボスニア・ヘルツェゴビナ
+	Bosnian	ボスニア語
 	Both Sides	両側
 	Bottom Border	下罫線
 	Bottom Left Cell	左下のセル
@@ -247,22 +267,27 @@
 	Bottom Right Cell	右下のセル
 	Box	囲み
 	Bracket	かっこ
+	Brazil	ブラジル
 	Break Link	リンクの解除
 	Breaks	区切り
 	Bring Forward	前面へ移動
 	Browse in Letra…	Letra で参照…
 	Building Block Gallery Content Control	構成要素ギャラリー コンテンツ コントロール
+	Built in	内蔵
 	Built-In	組み込み
 	Built-in style	組み込みスタイル
 	Built-in styles can't be deleted.	組み込みスタイルは削除できません。
+	Bulgarian	ブルガリア語
 	Bullet	行頭文字
 	Bullet Library	行頭文字ライブラリ
 	Bullets	箇条書き
 	By author	校閲者別
+	Cabo Verde	カーボベルデ
 	Calendar	カレンダー
 	Can't be deleted	削除できない
 	Can't find a command? Press {key} and type what you want to do.	コマンドが見つかりませんか? {key} を押して、やりたいことを入力してください。
 	can't split at the first row	先頭の行では表を分割できません
+	Canada	カナダ
 	Canvas Member	キャンバス内の図形
 	Capitalize Each Word	各単語の先頭を大文字にする
 	Capitalize first letter of sentences	文の先頭文字を大文字にする
@@ -276,6 +301,8 @@
 	Careful, any further back and we'll undo the invention of paper.	気をつけて。これ以上戻ると、紙の発明まで元に戻してしまいます。
 	Caret Character	キャレット記号
 	Case changes	大文字/小文字の変更
+	Catalan	カタルーニャ語
+	Catalan (Valencian)	カタルーニャ語（バレンシア語）
 	Categories	カテゴリ
 	Categories:	分類:
 	Category {n}	カテゴリ {n}
@@ -327,6 +354,7 @@
 	Check Box Content Control	チェック ボックス コンテンツ コントロール
 	Check Compatibility	互換性チェック
 	Check for Errors	エラーのチェック
+	Check for updates…	アップデートを確認…
 	Check Spelling as You Type	入力時にスペル チェックを行う
 	Check spelling as you type	入力中にスペル チェックを行う
 	Check\nAccessibility	アクセシビリティ チェック
@@ -334,6 +362,8 @@
 	Checked symbol	オンの記号
 	Chevron Down	下向き山形
 	Chevron Up	上向き山形
+	Chile	チリ
+	China	中国
 	Chinese (Simplified)	中国語（簡体字）
 	Chinese (Traditional)	中国語（繁体字）
 	Choose a command	コマンドを選択
@@ -369,6 +399,7 @@
 	Collapse Selection	選択範囲を縮小
 	Collate copies	部単位で印刷
 	Collect entries from:	項目の取得元:
+	Colombia	コロンビア
 	Color model:	カラー モデル:
 	Color only	色のみ
 	Color: {color}	色: {color}
@@ -428,6 +459,7 @@
 	Correct accidental usage of cAPS LOCK key	Caps Lock キーの押し間違いを修正する
 	Correct TWo INitial CApitals	先頭 2 文字の大文字を修正する
 	Corrections	修整
+	Costa Rica	コスタリカ
 	Couldn't download {name}: {error}	{name} をダウンロードできませんでした: {error}
 	Couldn't make Letra the default: {error}	Letra を既定のアプリにできませんでした: {error}
 	Couldn't open {path}: {error}	{path} を開けませんでした: {error}
@@ -446,10 +478,7 @@
 	Crop	トリミング
 	Cross-reference	相互参照
 	Cross-reference:	相互参照:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} で新しいページを始められます。ページが変わるまで Enter を押し続けるより、ずっとスマートです。
-	{key} finds and replaces text, formatting and special characters.	{key} で文字列、書式、特殊文字を検索して置換できます。
-	{key} turns the selected text into a link.	{key} で選択した文字列をリンクにできます。
-	{key} counts your words, characters and paragraphs.	{key} で単語数、文字数、段落数を数えられます。
+	Cuba	キューバ
 	Current Position	現在の位置
 	Current record	現在のレコード
 	Current style: {style}	現在のスタイル: {style}
@@ -471,6 +500,7 @@
 	Customize the Ribbon…	リボンのユーザー設定…
 	Customize…	ユーザー設定…
 	Cycle	循環
+	Cyprus	キプロス
 	Czech	チェコ語
 	Danish	デンマーク語
 	Dark Mode	ダーク モード
@@ -485,6 +515,8 @@
 	Day	日
 	Decimal	小数点揃え
 	Decorative objects only add visual interest: screen readers skip them.	装飾用のオブジェクトは見た目を整えるだけなので、スクリーン リーダーは読み上げません。
+	Decorative Text	装飾文字
+	Decorative Text Styles	装飾文字のスタイル
 	Decrease Font Size	フォント サイズの縮小
 	Decrease Indent	インデントを減らす
 	Deep	ディープ
@@ -524,9 +556,13 @@
 	Developer	開発
 	development build	開発ビルド
 	Diagonal	対角線
+	Diagram	図解
+	Diagram Design	図解のデザイン
+	Diagram Styles	図解のスタイル
 	Dictate	ディクテーション
 	Dictionaries	辞書
 	Dictionaries folder:	辞書フォルダー:
+	Dictionary files	辞書ファイル
 	Different First Page	先頭ページのみ別指定
 	Different Odd & Even Pages	奇数/偶数ページ別指定
 	Direct formatting	直接の書式
@@ -545,6 +581,7 @@
 	Do not check spelling or grammar	スペルチェックと文章校正を行わない
 	Do Not Show in TOC	目次に表示しない
 	Do you want to save changes to {name}?	{name} への変更を保存しますか?
+	Document background	文書の背景
 	Document End	文書の末尾
 	Document Formatting	ドキュメントの書式設定
 	Document Grid	文書グリッド
@@ -560,6 +597,7 @@
 	Documents you open will show up here.	開いた文書がここに表示されます。
 	Does not contain	含まない
 	DOI	DOI
+	Dominican Republic	ドミニカ共和国
 	Don't add space between paragraphs of the same style	同じスタイルの段落間に間隔を追加しない
 	Don't capitalize after:	次の後は大文字にしない:
 	Don't hyphenate	ハイフネーションなし
@@ -576,6 +614,7 @@
 	Double strikethrough	二重取り消し線
 	Double Underline	二重下線
 	Doughnut	ドーナツ
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	ダウンロードはオフです。「言語を追加…」または「インストール」をクリックするとオンになり、Letra は GitHub から言語パックとフォントをダウンロードします。
 	Draft	下書き
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	四角形をドラッグして表を描くか、セルを横切る線を引いて分割します。Esc で終了します。
 	Draw Ink	インクで描く
@@ -591,7 +630,9 @@
 	Drop-Down List Content Control	ドロップダウン リスト コンテンツ コントロール
 	Dropped	本文内に表示
 	Drops all formatting and pastes plain text.	書式をすべて取り除き、プレーン テキストとして貼り付けます。
+	Dutch, Nederlands or nl	オランダ語、Nederlands または nl
 	E-mail Messages	電子メール
+	Ecuador	エクアドル
 	Edit Comment	コメントを編集
 	Edit Data	データの編集
 	Edit Document	文書の編集
@@ -615,6 +656,8 @@
 	Edition	版
 	Editor	エディター
 	Effects	文字飾り
+	Egypt	エジプト
+	El Salvador	エルサルバドル
 	Elbow Arrow Connector	カギ線矢印コネクタ
 	Elbow Connector	カギ線コネクタ
 	Em Dash	エム ダッシュ
@@ -639,6 +682,7 @@
 	English (South Africa)	英語（南アフリカ）
 	English (United Kingdom)	英語（英国）
 	English (United States)	英語（米国）
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英語、この文書の言語、インストール済みのすべての言語パック。言語パックはスペルチェック用の辞書とハイフネーションを追加します。
 	Engrave	浮き彫り
 	Enlarge symbol	記号を拡大
 	Enter a number.	数値を入力してください。
@@ -657,8 +701,10 @@
 	Equation Info	数式の情報
 	Equation Number	数式番号
 	Equation Options	数式のオプション
+	Equatorial Guinea	赤道ギニア
 	Erase Ink	インクを消す
 	Errors ({n})	エラー ({n})
+	Esperanto	エスペラント語
 	Estonian	エストニア語
 	Even Banded Columns	偶数の縞模様（列）
 	Even Banded Rows	偶数の縞模様（行）
@@ -681,8 +727,6 @@
 	Exported {path}	{path} にエクスポートしました
 	Extend Selection	選択範囲の拡張
 	Extend Selection by Units	単位ごとに選択範囲を拡張
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} で直前の操作を繰り返せます。見出し 10 個の書式設定も、1 クリックと 9 回のキー操作で完了。
-	{key} checks the spelling and grammar of the whole document.	{key} で文書全体のスペル チェックと文章校正を行います。
 	Faster: {command} is {key} on the keyboard.	時短ワザ: {command} はキーボードの {key} でできます。
 	Field code:	フィールド コード:
 	Field Codes	フィールド コード
@@ -715,6 +759,7 @@
 	Finish & Merge	完了と差し込み
 	Finish &\nMerge	完了と差し込み
 	Finished	完了
+	Finland	フィンランド
 	Finnish	フィンランド語
 	First Column	最初の列
 	First line	最初の行
@@ -758,6 +803,7 @@
 	Forward	早送り
 	Fraction	分数
 	Fractions (1/2) as fraction characters (½)	分数 (1/2) を分数文字 (½) に
+	France	フランス
 	French (France)	フランス語（フランス）
 	From Bottom Left Corner	左下の角から
 	From Bottom Right Corner	右下の角から
@@ -774,10 +820,14 @@
 	Full\nScreen	全画面\n表示
 	Fun fact: a blank page is just a draft that hasn't been told yet.	ちなみに: 白紙とは、まだ何も言われていない下書きのことです。
 	Function	関数
+	Galician	ガリシア語
 	Gallery	ギャラリー
 	General	全般
+	Georgian	ジョージア語
 	German (Germany)	ドイツ語（ドイツ）
+	Germany	ドイツ
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	言語パックの一覧を取得し、続いてこの言語のパックがあればそれを取得します。
 	Glow	光彩
 	Glow Colors	光彩の色
 	Go Back	前の編集位置に戻る
@@ -794,6 +844,7 @@
 	Grab bag	ランダム表示
 	Gradient fill	グラデーションの塗りつぶし
 	Gradient stops	グラデーションの分岐点
+	Grammar built in	文法チェック内蔵
 	Graphic	図
 	Greater than	より大きい
 	Greater than or equal	以上
@@ -804,6 +855,7 @@
 	Gridlines	グリッド線
 	Group	グループ化
 	Grow Font 1 Point	フォントを 1 ポイント拡大
+	Guatemala	グアテマラ
 	H:	高さ:
 	Hanging Indent	ぶら下げインデント
 	Header	ヘッダー
@@ -838,12 +890,15 @@
 	Hindi	ヒンディー
 	Hollow	中抜き
 	Home folder	ホーム フォルダー
+	Honduras	ホンジュラス
+	Hong Kong SAR	香港特別行政区
 	Horizontal Line	横線
 	How many pages the whole document has	文書のページ数
 	How many pages this section has	セクションのページ数
 	How many words the document holds	文書の単語数
 	HTML Format	HTML 形式
 	Hue:	色合い:
+	Hungarian	ハンガリー語
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	このフォルダーの Hunspell .aff と .dic ファイル (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) は、システムのものより優先して使われます。
 	Hyphenate at:	ハイフネーション位置:
 	Hyphenate words in CAPS	大文字の単語をハイフネーションする
@@ -854,6 +909,7 @@
 	I'd write something myself, but I'm all nib and no ink.	自分でも何か書きたいんですが、なにしろペン先だけで、インクが空なんです。
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	アイスランド語
 	Icon Color	アイコンの色
 	Icons	アイコン
 	If…Then…Else	条件 (If…Then…Else)
@@ -887,6 +943,7 @@
 	Indents and Spacing	インデントと間隔
 	Index	索引
 	Index and Tables	索引と目次
+	India	インド
 	Indonesian	インドネシア語
 	Initial column width:	列の幅の初期値:
 	Initials:	イニシャル:
@@ -908,6 +965,7 @@
 	Insert Columns to the Left	左に列を挿入
 	Insert Columns to the Right	右に列を挿入
 	Insert Date Field	日付フィールドの挿入
+	Insert Diagram	図解を挿入
 	Insert Endnote	文末脚注の挿入
 	Insert Footnote	脚注の挿入
 	Insert Hyperlink	ハイパーリンクの挿入
@@ -944,6 +1002,7 @@
 	Inside:	内側:
 	Inspect Document	ドキュメント検査
 	Inspect Styles at Selection	選択箇所のスタイルを調べる
+	Install spelling ({size})	スペルチェックをインストール（{size}）
 	Institution	機関
 	Integral	積分
 	Interface language:	表示言語:
@@ -953,15 +1012,23 @@
 	Internet addresses as links	インターネットのアドレスをリンクに
 	Intersection	Intersection
 	Ionosphere	電離圏
+	Iraq	イラク
+	Ireland	アイルランド
+	Irish	アイルランド語
 	Is blank	空白
 	Is not blank	空白ではない
 	Issue	号
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	手紙を書いているようですね。封筒を用意しますか? それともレター テンプレートから始めますか?
+	Italy	イタリア
+	Its dictionary couldn't be read: {reason}	辞書を読み込めませんでした: {reason}
+	Jamaica	ジャマイカ
 	Join the ArtCraft community on Discord	Discord の ArtCraft コミュニティに参加
 	Join us on Discord: discord.gg/artcraft	Discord で参加: discord.gg/artcraft
+	Jordan	ヨルダン
 	Journal	学術誌
 	Justification	配置
 	Justified	両端揃え
+	Kazakhstan	カザフスタン
 	Keep Lines Together	段落を分割しない
 	Keep lines together	段落を分割しない
 	Keep me around	近くにいて
@@ -971,8 +1038,10 @@
 	Keep with next	次の段落と分離しない
 	Keeps the fonts and formatting of the copied text.	コピーしたテキストのフォントと書式を保持します。
 	Kerning for fonts:	カーニングを行う:
+	Keyboard shortcuts	キーボード ショートカット
 	Keyboard shortcuts:	キーボード ショートカット:
 	Keys for this command:	このコマンドのキー:
+	Kuwait	クウェート
 	Label changes with:	変更者のラベル:
 	Label:	ラベル:
 	Language Preferences…	言語の設定…
@@ -985,6 +1054,7 @@
 	Last Record	最後のレコード
 	Last, First; Last, First	姓, 名; 姓, 名
 	Latin text font:	ラテン文字のフォント:
+	Latvian	ラトビア語
 	Layout Summary	レイアウトの概要
 	Layouts	レイアウト
 	Leader	リーダー
@@ -994,6 +1064,7 @@
 	Leave the equation (Esc)	数式を終了 (Esc)
 	leave the equation first	先に数式から出てください
 	Leave the label out of the caption	ラベルを図表番号に含めない
+	Lebanon	レバノン
 	Left Border	左罫線
 	Left border	左罫線
 	Left indent	左インデント
@@ -1005,11 +1076,15 @@
 	Legend	凡例
 	Less than	より小さい
 	Less than or equal	以下
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra が Word 文書の既定のアプリになりました。
 	Letter headings	文字見出し
 	Letter template	レター テンプレート
 	Letters	レター
 	Level {n}	レベル {n}
 	Levels:	レベル:
+	Licences	ライセンス
+	Liechtenstein	リヒテンシュタイン
 	Light Variations	明るいバリエーション
 	Light with Outline	明るい色と輪郭
 	Limit and\nLog	極限と\n対数
@@ -1054,6 +1129,7 @@
 	List entries	リストの項目
 	Lit from Bottom	下から照明
 	Lit from Top	上から照明
+	Lithuanian	リトアニア語
 	Load System Installed Fonts…	インストール済みシステムフォントを読み込む…
 	Loaded {count} system fonts.	{count} 個のシステムフォントを読み込みました。
 	Local font access is not supported by your browser.	お使いのブラウザーはローカルフォントへのアクセスに対応していません。
@@ -1064,14 +1140,19 @@
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: 本物の文章は、まだカフェでのんびりしているので。
 	lowercase	小文字
 	Lum:	明るさ:
+	Luxembourg	ルクセンブルク
+	Macao SAR	マカオ特別行政区
+	Macedonian	マケドニア語
 	Macros	マクロ
 	Made from the author and year when empty	空欄なら著者と年から作成
 	Magazine or newspaper article	雑誌・新聞の記事
 	Mail Merge	差し込み印刷
 	Mailings	差し込み文書
 	Main entry:	主項目:
+	Main menu	メイン メニュー
 	Make Letra the default for Word documents…	Letra を Word 文書の既定のアプリにする…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	リボン、メニュー、ダイアログを拡大または縮小します。自動はシステムの表示倍率に従います。100% は 1 ポイントあたり画面の 1 ピクセルです。文書のズームは別に設定します。
+	Malaysia	マレーシア
 	Manage Sources	資料文献の管理
 	Manage Styles	スタイルの管理
 	Manage Styles…	スタイルの管理…
@@ -1106,10 +1187,12 @@
 	Merge Formatting	書式を結合
 	Merge Record #	差し込みレコード番号
 	Mesosphere	中間圏
+	Mexico	メキシコ
 	Mirror indents	左右対称のインデント
 	Mirror margins	見開きページ
 	Mirrored	見開きページ
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0。Copyright (c) 2026 ArtCraft チームおよび Letra の貢献者。
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0。他の作者によるオープンソースの成果を含みます。NOTICE をご覧ください。
 	mm	mm
 	Moderate	やや狭い
 	Modify Style	スタイルの変更
@@ -1117,6 +1200,8 @@
 	Modify Table Style…	表スタイルの変更…
 	Modify…	変更…
 	Mon	月
+	Monaco	モナコ
+	Montenegro	モンテネグロ
 	Month	月
 	More >>	オプション >>
 	More Colors…	その他の色…
@@ -1128,6 +1213,7 @@
 	More tabs	その他のタブ
 	More templates →	その他のテンプレート →
 	More Underlines…	その他の下線…
+	Morocco	モロッコ
 	Move in Equation	数式内で移動
 	Move or Resize	移動またはサイズ変更
 	Move Paragraph Down	段落を下へ移動
@@ -1143,6 +1229,7 @@
 	Moved to	移動先
 	Moved to:	移動先:
 	Moves	移動
+	Mozambique	モザンビーク
 	Multilevel List	アウトライン
 	Multilevel List Library	アウトライン ライブラリ
 	Multiple Pages	複数ページ
@@ -1153,18 +1240,20 @@
 	Narrow  {size} all	狭い  上下左右 {size}
 	Nature	自然
 	Navigation Pane	ナビゲーション ウィンドウ
+	Netherlands	オランダ
+	New blank documents are written in this language	新しい白紙の文書はこの言語で書かれます
 	New Comment	新しいコメント
 	New comments and tracked changes are recorded under this name and these initials.	新しいコメントと変更履歴は、この名前とイニシャルで記録されます。
 	New Document	新規文書
 	New document	新規文書
 	New Documents Based on This Template	このテンプレートを基にした新しい文書
 	New documents based on this template	このテンプレートを基にした新しい文書
+	New documents will use Letra's built-in formatting.	新しい文書では Letra の組み込みの書式が使われます。
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	新しい文書では Letra の組み込みの書式が使われます。保存した既定の設定は元に戻せません。リセットしますか?
 	New documents will use this font.	新しい文書ではこのフォントが使われます。
 	New documents will use this page setup.	新しい文書ではこのページ設定が使われます。
 	New documents will use this paragraph formatting.	新しい文書ではこの段落書式が使われます。
 	New documents will use this style.	新しい文書ではこのスタイルが使われます。
-	New documents will use Letra's built-in formatting.	新しい文書では Letra の組み込みの書式が使われます。
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	新しい文書では Letra の組み込みの書式が使われます。保存した既定の設定は元に戻せません。リセットしますか?
 	New Drawing Canvas	新しい描画キャンバス
 	New Entry	新しいエントリ
 	New Group	新しいグループ
@@ -1178,6 +1267,7 @@
 	New Table Style…	新しい表スタイル…
 	New Window	新しいウィンドウ
 	New word	新しい単語
+	New Zealand	ニュージーランド
 	New\nComment	新しいコメント
 	New\nWindow	新しいウィンドウ
 	New…	新規作成…
@@ -1191,6 +1281,7 @@
 	Next sentence	次の文
 	Nib floats over the window with tips and the occasional remark.	Nib はヒントや時々ひと言を添えて、ウィンドウの上に浮かんでいます。
 	Nib, your assistant. Drag to move; right-click for options.	アシスタントの Nib です。ドラッグで移動、右クリックでオプション。
+	Nicaragua	ニカラグア
 	No accessibility issues found.	アクセシビリティの問題は見つかりませんでした。
 	No Border	枠なし
 	No changes (read only)	変更不可 (読み取り専用)
@@ -1206,8 +1297,11 @@
 	No grid	グリッドなし
 	No header row	見出し行なし
 	No icons match your search.	検索に一致するアイコンはありません。
+	No language matches your search.	検索に一致する言語はありません。
+	No languages to show yet.	表示できる言語はまだありません。
 	No Markup	変更履歴/コメントなし
 	No model credits were built into this copy.	このビルドにはモデルのクレジットが含まれていません。
+	No other Letra windows are open.	ほかに開いている Letra のウィンドウはありません。
 	No Outline	輪郭なし
 	No Paragraph Space	段落間隔なし
 	No printers found. Configure a system printer or export a PDF.	プリンターが見つかりません。システムにプリンターを設定するか、PDF をエクスポートしてください。
@@ -1218,6 +1312,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language}のスペルチェック辞書がインストールされていないため、チェックされません。Letra は Hunspell 辞書 {name} を WORDCRAFT_DICTIONARIES フォルダーと通常のシステムの場所から探します。
 	No templates match your search.	検索に一致するテンプレートはありません。
 	No Transform	変形なし
+	No watermark	透かしなし
 	No words yet. Add to Dictionary on a misspelled word puts it here.	まだ単語はありません。スペルミスの単語で [辞書に追加] を選ぶと、ここに追加されます。
 	No-Width Non Break	幅なし改行禁止
 	No-Width Optional Break	幅なし任意改行
@@ -1229,8 +1324,10 @@
 	Normal Word Document	通常の文書
 	North	北
 	Norwegian (Bokmål)	ノルウェー語（ブークモール）
+	Norwegian (Nynorsk)	ノルウェー語（ニーノシュク）
 	Not	否定
 	Not available right now	現在は使用できません
+	Not available yet	まだ利用できません
 	not editing an equation	数式を編集していません
 	Not equal to	等しくない
 	Not linked: click a text box	リンクされていません: テキスト ボックスをクリックしてください
@@ -1277,8 +1374,8 @@
 	Offset: Top Left	オフセット: 左上
 	Offset: Top Right	オフセット: 右上
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	旧メニュー キー: Alt, {keys}。続けて入力するか、Esc キーで取り消します。
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	オン: 入力や矢印キーの操作でカーソルが新しい位置へ滑らかに移動し、点滅もフェードします。オフ: カーソルは瞬時に移動し、点滅は表示と非表示が切り替わるだけです。
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	オン: Letra は [ファイル] › [ホーム] で開き、白紙の文書、テンプレート、最近使った文書を表示します。オフ: 白紙の文書を開きます。
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	オン: 入力や矢印キーの操作でカーソルが新しい位置へ滑らかに移動し、点滅もフェードします。オフ: カーソルは瞬時に移動し、点滅は表示と非表示が切り替わるだけです。
 	One	1 段
 	One label per recipient	宛先ごとに 1 枚のラベル
 	One line per item. Enter adds an item.	1 行に 1 項目。Enter キーで項目を追加します。
@@ -1352,6 +1449,7 @@
 	Page\nNumber	ページ番号
 	Pages like 1-3, 5	ページ指定(例: 1-3, 5)
 	Pages of bookmark:	ブックマークのページ:
+	Panama	パナマ
 	Paper size:	用紙サイズ:
 	Paragraph Character	段落記号文字
 	Paragraph Details	段落の詳細
@@ -1364,6 +1462,8 @@
 	Paragraph Up	前の段落へ
 	Paragraphs	段落数
 	Paragraph…	段落…
+	Paraguay	パラグアイ
+	Part of Nodalia	Nodalia の一部
 	Password:	パスワード:
 	Paste (⌘V)	貼り付け (⌘V)
 	Paste All	すべて貼り付け
@@ -1381,9 +1481,12 @@
 	Pens	ペン
 	People	人物
 	Periodical	定期刊行物
+	Persian	ペルシア語
 	Personal	個人用
 	Personal Templates	個人用テンプレート
 	Personalize	個人設定
+	Peru	ペルー
+	Philippines	フィリピン
 	Phonetic Guide	ルビ
 	pi	pi
 	Pick a custom group (New Group makes one)	ユーザー設定グループを選んでください (新しいグループで作成できます)
@@ -1393,6 +1496,7 @@
 	Picture Content Control	画像コンテンツ コントロール
 	Picture Format	図の形式
 	Picture Styles	図のスタイル
+	Picture watermark	画像の透かし
 	Pictures	画像
 	Pie	円
 	Place in This Document	このドキュメント内
@@ -1402,8 +1506,10 @@
 	Play/Pause	再生/一時停止
 	Points and above	pt 以上
 	Polish	ポーランド語
+	Portugal	ポルトガル
 	Portuguese (Brazil)	ポルトガル語（ブラジル）
 	Portuguese (Portugal)	ポルトガル語（ポルトガル）
+	Possible spelling mistake	スペルミスの可能性
 	Postal Code	郵便番号
 	Preferred width:	推奨幅:
 	Preserve formatting during updates	更新時に書式を保持する
@@ -1447,11 +1553,14 @@
 	PRs	PR
 	pt	pt
 	Publisher	出版社
+	Puerto Rico	プエルトリコ
 	Put the caret in a content control first.	先にカーソルをコンテンツ コントロールに置いてください。
 	Put the default commands back on the Quick Access Toolbar?	クイック アクセス ツール バーを既定のコマンドに戻しますか?
+	Qatar	カタール
 	Quick Access Toolbar	クイック アクセス ツール バー
 	Quick Parts	クイック パーツ
 	Quick Tables	クイック表作成
+	Quit	終了
 	Radial	放射
 	Radical	べき乗根
 	Raised/lowered	上げ/下げ
@@ -1520,14 +1629,6 @@
 	Remove Table of Contents	目次の削除
 	Remove the control once edited	編集したらコントロールを削除する
 	Remove Watermark	透かしの削除
-	No watermark	透かしなし
-	Picture watermark	画像の透かし
-	Text watermark	テキストの透かし
-	Select Picture…	画像を選択…
-	Washout	薄色
-	Semitransparent	半透明
-	Transparency:	透明度:
-	Select a picture first.	先に画像を選択してください。
 	Rename	名前の変更
 	Rename Document	ドキュメント名の変更
 	Rename Style	スタイル名の変更
@@ -1543,6 +1644,7 @@
 	Replace with:	置換後の文字列:
 	Replace:	修正文字列:
 	Replay	再生
+	Report a problem	問題を報告
 	Research	調査
 	Researcher	リサーチツール
 	Researcher needs an online service; Letra keeps your documents offline.	リサーチツールにはオンライン サービスが必要です。Letra では文書はオフラインのままです。
@@ -1606,6 +1708,7 @@
 	Ruler	ルーラー
 	Rules	ルール
 	Run-in	追い込み
+	Russia	ロシア
 	Résumé	履歴書
 	Sat:	鮮やかさ:
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	コピーを別の形式で保存します。印刷は PDF を経由し、任意のビューアーから印刷できます。
@@ -1622,6 +1725,7 @@
 	Scale	倍率
 	Scale Drawing	描画の拡大縮小
 	Scatter	散布図
+	Screen paper color:	画面上の用紙の色:
 	Script	上付き/下付き
 	Scripts	Scripts
 	Scroll ribbon left	リボンを左にスクロール
@@ -1632,6 +1736,7 @@
 	Search for templates	テンプレートを検索
 	Search icons	アイコンを検索
 	Search Options	検索オプション
+	Search:	検索:
 	Section 1.01	第 1.01 節
 	Section Break	セクション区切り
 	Section Breaks	セクション区切り
@@ -1643,14 +1748,17 @@
 	See	参照
 	select a chart first	先にグラフを選択してください
 	select a connector first	先にコネクタを選択してください
+	select a diagram first	先に図解を選択してください
 	select a drawing canvas first	先に描画キャンバスを選択してください
 	select a floating picture or shape first	先に浮動の画像または図形を選択してください
 	select a group first	先にグループを選択してください
 	select a picture first	先に画像を選択してください
+	Select a picture first.	先に画像を選択してください。
 	select a picture or shape first	先に画像または図形を選択してください
 	Select a picture, shape, chart or table to describe it.	説明する画像、図形、グラフ、または表を選択してください。
 	Select a printer	プリンターを選択
 	select a shape first	先に図形を選択してください
+	select a shape or decorative text first	先に図形または装飾文字を選択してください
 	Select a shape, text box or drawing canvas to format its fill.	塗りつぶしを設定する図形、テキスト ボックス、または描画キャンバスを選択してください。
 	select a SmartArt graphic first	先に SmartArt グラフィックを選択してください
 	select a text box first	先にテキスト ボックスを選択してください
@@ -1661,6 +1769,7 @@
 	Select Line	行の選択
 	Select Objects	オブジェクトの選択
 	Select Paragraph	段落の選択
+	Select Picture…	画像を選択…
 	Select Range	範囲の選択
 	Select Recipients	宛先の選択
 	select recipients first	先に宛先を選択してください
@@ -1680,6 +1789,7 @@
 	Selected Fields	選択したフィールド
 	Selected text	選択したテキスト
 	Selection Pane	オブジェクトの選択と表示
+	Semitransparent	半透明
 	Send Backward	背面へ移動
 	Send the document straight to the system print dialog, or save a copy in another format below.	文書をシステムの印刷ダイアログに直接送るか、下で別の形式のコピーを保存します。
 	Sentence	文
@@ -1693,9 +1803,11 @@
 	Series {n}	系列 {n}
 	Set As Default	既定に設定
 	Set as Default	既定に設定
+	Set as default	既定に設定
 	Set As Default (Font)	既定に設定 (フォント)
 	Set As Default (Page Setup)	既定に設定 (ページ設定)
 	Set As Default (Paragraph)	既定に設定 (段落)
+	Set as Default Language	既定の言語に設定
 	Set Caret	カーソル位置の設定
 	Set Character Formatting	文字書式の設定
 	Set Date	日付を設定
@@ -1713,7 +1825,6 @@
 	Shape Outline	図形の枠線
 	Shape Styles	図形のスタイル
 	Shapes	図形
-	{key} starts a new line without starting a new paragraph.	{key} で、新しい段落にせずに改行できます。
 	Shift+Tab	Shift+Tab
 	Shipping labels	配送ラベル
 	Shortcut key:	ショートカット キー:
@@ -1774,6 +1885,7 @@
 	Side to Side	左右に並べる
 	Side\nto Side	左右に並べる
 	Signature Line	署名欄
+	Singapore	シンガポール
 	Single	一重線
 	Single Closing Quote	一重引用符 (閉じ)
 	Single label	1 枚のラベル
@@ -1789,6 +1901,8 @@
 	Skip Record If…	レコードをスキップする条件…
 	Slant Down	右下がり
 	Slant Up	右上がり
+	Slovak	スロバキア語
+	Slovenian	スロベニア語
 	Small Caps	小型英大文字
 	Small caps	小型英大文字
 	Smart quotes instead of straight quotes	左右の区別がない引用符を区別がある引用符に
@@ -1798,6 +1912,8 @@
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	スクロールやズームのなめらかな動きと、メニューやボタンのフェード表示です。「オフ」にすると、すべての変化がすぐに表示されます。
 	Soft Edges	輪郭のぼかし
 	Soft Glow	柔らかい光彩
+	Soft gray	やわらかいグレー
+	Soft green	やわらかい緑
 	Solid Accent	アクセントの単色
 	Solid fill	単色の塗りつぶし
 	Sometimes	ときどき
@@ -1805,11 +1921,13 @@
 	Sort by:	並べ替え:
 	Sort order:	並べ替え順:
 	Sort Recipients	宛先の並べ替え
+	Source code	ソースコード
 	Source code: github.com/storytold/wordcraft	ソース コード: github.com/storytold/wordcraft
 	Source Manager	資料文献の管理
 	Source type:	資料文献の種類:
 	Sources in this document:	この文書の資料文献:
 	South	南
+	South Africa	南アフリカ
 	Space	スペース
 	Space after	段落後の間隔
 	Space after: {pt} pt	後の間隔: {pt} pt
@@ -1817,6 +1935,7 @@
 	Space before/after:	段落前/後の間隔:
 	Space before: {pt} pt	前の間隔: {pt} pt
 	Spacing (pt):	間隔 (pt):
+	Spain	スペイン
 	Spanish (Mexico)	スペイン語（メキシコ）
 	Spanish (Spain)	スペイン語（スペイン）
 	Special	特殊文字
@@ -1844,6 +1963,7 @@
 	Start-up	起動
 	State	都道府県
 	Statistics	統計
+	Status bar count:	ステータス バーのカウント:
 	Still there? I can hear you thinking.	まだいます? 考えている音が聞こえますよ。
 	Stop Protection	保護の中止
 	Stop Reading	読み上げを停止
@@ -1870,12 +1990,19 @@
 	Suggested	おすすめ
 	Sum	計
 	Suppress line numbers	行番号を表示しない
+	Swahili	スワヒリ語
 	Swap footnotes and endnotes	脚注と文末脚注を入れ替え
 	Swedish	スウェーデン語
 	Switch Modes	モードの切り替え
+	Switch Windows	ウィンドウの切り替え
 	Switch\nModes	モードの切り替え
+	Switch\nWindows	ウィンドウの\n切り替え
+	Switzerland	スイス
 	Symbols	記号と特殊文字
+	Synchronous Scrolling	同時にスクロール
 	Synonyms	類義語
+	Syria	シリア
+	System dictionary	システム辞書
 	Tab Character	タブ文字
 	Tab character	タブ文字
 	Tab characters	タブ
@@ -1900,8 +2027,10 @@
 	Tabs…	タブ…
 	Tabular List	表形式の一覧
 	Tag	タグ
+	Taiwan	台湾
 	Take the last match on the page	ページ内で最後に一致したものを使う
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	ごゆっくり。ページはどこにも行きません。わたしもです。ずっと。
+	Tamil	タミル語
 	TC entry fields	TC 項目フィールド
 	Technology	テクノロジー
 	Templates and Add-ins	テンプレートとアドイン
@@ -1922,9 +2051,11 @@
 	Text size	文字サイズ
 	Text snaps to characters	文字をグリッドに合わせる
 	Text to display:	表示文字列:
+	Text watermark	テキストの透かし
 	Text Wrapping	文字列の折り返し
 	Text\nBox	テキスト ボックス
 	Text\nDirection	文字列の方向
+	Thai	タイ語
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	その形式ではすべてを保存できないため、文書は開いたままです。続けるには Word 文書 (.docx) として保存してください。
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	パスワードが正しくありません。確認して（大文字と小文字は区別されます）もう一度お試しください。
 	The clipboard is empty.	クリップボードは空です。
@@ -1966,6 +2097,8 @@
 	These settings will be used for new documents.	これらの設定は新しい文書に使用されます。
 	Thick	太線
 	this chart was made in another program: Letra shows it but can't edit it	このグラフは別のプログラムで作成されました: Letra で表示できますが編集はできません
+	this diagram can't be edited	この図解は編集できません
+	this diagram was made in another program: Letra shows it but can't edit it	この図解は別のプログラムで作成されました。Letra では表示できますが編集できません
 	This document	この文書
 	This document only?	この文書のみ?
 	This field has no options.	このフィールドにはオプションがありません。
@@ -2010,6 +2143,7 @@
 	Trademark	商標
 	Trademark Sign	商標記号
 	Transparency	透明度
+	Transparency:	透明度:
 	Transport	乗り物
 	Triangle Down	下向き三角形
 	Triangle Up	上向き三角形
@@ -2034,6 +2168,8 @@
 	Type the password to stop the protection.	保護を中止するにはパスワードを入力してください。
 	Type the recipients, or load them from a file.	宛先を入力するか、ファイルから読み込みます。
 	Typing replaces selected text	入力時に選択文字列を置き換える
+	U.A.E.	アラブ首長国連邦
+	Ukraine	ウクライナ
 	Ukrainian	ウクライナ語
 	Unchecked symbol	オフの記号
 	Underline Color	下線の色
@@ -2046,6 +2182,9 @@
 	Undo {n} Actions	{n} 件の操作を元に戻す
 	Undo, undo, undo… we're time travelling now.	元に戻す、元に戻す、元に戻す… もうタイムトラベルですね。
 	Unformatted Text	書式なしテキスト
+	United Kingdom	英国
+	United States	米国
+@msg	unknown decorative text style `{id}`	不明な装飾文字のスタイル `{id}`
 	Unlink Fields	フィールドのリンク解除
 	Unlink\nCitations	引用文献の\nリンク解除
 	Unlock Fields	フィールドのロック解除
@@ -2062,6 +2201,7 @@
 	Update to Match Selection	選択箇所と一致するように更新
 	UPPERCASE	大文字
 	URL	URL
+	Uruguay	ウルグアイ
 	Use an Existing List…	既存のリストを使用…
 	Use system setting	システム設定を使用
 	Use the browser's full screen (F11)	ブラウザーの全画面表示を使用してください (F11)
@@ -2072,12 +2212,15 @@
 	User Name	ユーザー名
 	User name:	ユーザー名:
 	User templates:	ユーザー テンプレート:
+	Venezuela	ベネズエラ
 	Version History	バージョン履歴
 	Version {version} ({build})	バージョン {version}（{build}）
 	Vertical Alignment	垂直方向の配置
 	Vertical alignment:	垂直方向の配置:
+	Vietnamese	ベトナム語
 	View Alt Text…	代替テキストを表示…
 	View Gridlines	グリッド線の表示
+	View Side by Side	並べて比較
 	View State	表示の状態
 	View › Focus hides everything but your words. I'll wait outside.	表示 › フォーカス で、文字以外はすべて隠れます。わたしは外で待ってますね。
 	Views	表示
@@ -2086,8 +2229,10 @@
 	W:	幅:
 	Waiting for the save to finish…	保存が完了するのを待っています…
 	Waiting for Zotero…	Zotero を待っています…
+	Warm cream	あたたかいクリーム
 	Warm Gradient with Outline	暖色のグラデーションと輪郭
 	Warnings ({n})	警告 ({n})
+	Washout	薄色
 	Wave	波線
 	Weather	天気
 	Web Layout	Web レイアウト
@@ -2095,6 +2240,7 @@
 	Web\nLayout	Web レイアウト
 	Wed	水
 	Weight	太さ
+	Welsh	ウェールズ語
 	West	西
 	When this document was first created	文書の作成日
 	When this document was most recently printed	文書の最終印刷日
@@ -2110,6 +2256,7 @@
 	Widow/Orphan Control	改ページ時 1 行残して段落を区切らない
 	Widow/Orphan control	改ページ時 1 行残して段落を区切らない
 	Width and spacing	幅と間隔
+	Window controls:	ウィンドウ操作ボタン:
 	With:	修正後の文字列:
 	Word 2003 XML Document (*.xml)	Word 2003 XML ドキュメント (*.xml)
 	Word Count	文字カウント
@@ -2121,8 +2268,6 @@
 	Word XML Document (*.xml)	Word XML ドキュメント (*.xml)
 	WordArt	ワードアート
 	WordArt Styles	ワードアートのスタイル
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra が Word 文書の既定のアプリになりました。
 	Words only	単語のみ
 	Wrap Text	文字列の折り返し
 	Wrap Text Sides	文字を配置する側
@@ -2131,10 +2276,13 @@
 	Write a reply	返信を入力
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	書けなくなりました? カーソルを見つめるといいですよ。あの子、何年もわたしに向かって点滅してますから。
 	Year	年
+	You can also right-click the count in the status bar to change it.	ステータス バーのカウントを右クリックしても変更できます。
 	You haven't saved in a while, and AutoSave is off. Save now?	しばらく保存していませんし、自動保存もオフです。今すぐ保存しますか?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	リストを始めましたね。終わらせるには Enter を 2 回、項目の先頭で Backspace を押すとただの文字に戻ります。
 	Your changes will be lost if you don't save them.	保存しないと、変更内容は失われます。
 	Your document is now the most saved document in history.	この文書は、これまでで一番保存された文書になりました。
+	Your languages	使用する言語
+	Your own dictionary	独自の辞書
 	Your system doesn't report an animation setting, so animation effects stay on.	システムからアニメーションの設定を取得できないため、アニメーション効果はオンのままです。
 	Your system has animation effects turned off.	システムのアニメーション効果はオフです。
 	Your system has animation effects turned on.	システムのアニメーション効果はオンです。
@@ -2151,12 +2299,21 @@
 	{count} of {total} pages will print	{total} ページ中 {count} ページを印刷します
 	{count} of {total} recipients will be merged.	差し込む宛先: {total} 件中 {count} 件
 	{group} settings	{group} の設定
+	{key} checks the spelling and grammar of the whole document.	{key} で文書全体のスペル チェックと文章校正を行います。
+	{key} counts your words, characters and paragraphs.	{key} で単語数、文字数、段落数を数えられます。
+	{key} finds and replaces text, formatting and special characters.	{key} で文字列、書式、特殊文字を検索して置換できます。
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} で直前の操作を繰り返せます。見出し 10 個の書式設定も、1 クリックと 9 回のキー操作で完了。
+	{key} starts a new line without starting a new paragraph.	{key} で、新しい段落にせずに改行できます。
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} で新しいページを始められます。ページが変わるまで Enter を押し続けるより、ずっとスマートです。
+	{key} turns the selected text into a link.	{key} で選択した文字列をリンクにできます。
 	{key}+Click to follow link	{key} キーを押しながらクリックしてリンク先を表示
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}、{columns} × {rows}、{size} ({paper})
+	{language} (default)	{language}（既定）
 	{language} (no dictionary)	{language}（辞書なし）
+	{language} ({region})	{language}（{region}）
 	{language} is now the document's default language.	{language} がこの文書の既定の言語になりました。
-	{language}: no dictionary found	{language}: 辞書が見つかりません
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra はこの言語のスペルと文法をまだチェックしません。
+	{language}: no dictionary found	{language}: 辞書が見つかりません
 	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} ほか {n} 件
 	{name}   {height} × {width} in	{name}   {height} × {width} インチ
@@ -2176,163 +2333,4 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	{words} 語! パーティーを開きたいけど、片付けるのはわたしなので。
 	{words} words. That's {words} more than I've written today.	{words} 語。わたしが今日書いた分より {words} 語も上回っています。
 	“{text}” ({row}, {series}) isn't a number.	「{text}」（{row}、{series}）は数値ではありません。
-	Add a language…	言語を追加…
-	Add a language	言語を追加
-	Your languages	使用する言語
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英語、この文書の言語、インストール済みのすべての言語パック。言語パックはスペルチェック用の辞書とハイフネーションを追加します。
-	Set as default	既定に設定
-	New blank documents are written in this language	新しい白紙の文書はこの言語で書かれます
-	{language} (default)	{language}（既定）
-	Built in	内蔵
-	Your own dictionary	独自の辞書
-	System dictionary	システム辞書
-	Not available yet	まだ利用できません
-	Grammar built in	文法チェック内蔵
-	Install spelling ({size})	スペルチェックをインストール（{size}）
-	Its dictionary couldn't be read: {reason}	辞書を読み込めませんでした: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	ダウンロードはオフです。「言語を追加…」または「インストール」をクリックするとオンになり、Letra は GitHub から言語パックとフォントをダウンロードします。
-	Search:	検索:
-	Dutch, Nederlands or nl	オランダ語、Nederlands または nl
-	No languages to show yet.	表示できる言語はまだありません。
-	No language matches your search.	検索に一致する言語はありません。
-	An installed Language pack is used after this folder.	インストール済みの言語パックは、このフォルダーの後に使われます。
-	Dictionary files	辞書ファイル
-	Possible spelling mistake	スペルミスの可能性
-	Gets the list of Language packs, then this language's pack if there is one.	言語パックの一覧を取得し、続いてこの言語のパックがあればそれを取得します。
-	Afrikaans	アフリカーンス語
-	Belarusian	ベラルーシ語
-	Bulgarian	ブルガリア語
-	Bosnian	ボスニア語
-	Catalan	カタルーニャ語
-	Catalan (Valencian)	カタルーニャ語（バレンシア語）
-	Welsh	ウェールズ語
-	Esperanto	エスペラント語
-	Persian	ペルシア語
-	Irish	アイルランド語
-	Galician	ガリシア語
-	Hungarian	ハンガリー語
-	Armenian	アルメニア語
-	Icelandic	アイスランド語
-	Georgian	ジョージア語
-	Lithuanian	リトアニア語
-	Latvian	ラトビア語
-	Macedonian	マケドニア語
-	Norwegian (Nynorsk)	ノルウェー語（ニーノシュク）
-	Slovak	スロバキア語
-	Slovenian	スロベニア語
-	Albanian	アルバニア語
-	Swahili	スワヒリ語
-	Tamil	タミル語
-	Thai	タイ語
-	Vietnamese	ベトナム語
-	Set as Default Language	既定の言語に設定
-	{language} ({region})	{language}（{region}）
-	U.A.E.	アラブ首長国連邦
-	Angola	アンゴラ
-	Argentina	アルゼンチン
-	Austria	オーストリア
-	Australia	オーストラリア
-	Bosnia and Herzegovina	ボスニア・ヘルツェゴビナ
-	Belgium	ベルギー
-	Bolivia	ボリビア
-	Brazil	ブラジル
-	Belarus	ベラルーシ
-	Canada	カナダ
-	Switzerland	スイス
-	Chile	チリ
-	China	中国
-	Colombia	コロンビア
-	Costa Rica	コスタリカ
-	Cuba	キューバ
-	Cabo Verde	カーボベルデ
-	Cyprus	キプロス
-	Germany	ドイツ
-	Dominican Republic	ドミニカ共和国
-	Ecuador	エクアドル
-	Egypt	エジプト
-	Spain	スペイン
-	Finland	フィンランド
-	France	フランス
-	United Kingdom	英国
-	Equatorial Guinea	赤道ギニア
-	Guatemala	グアテマラ
-	Hong Kong SAR	香港特別行政区
-	Honduras	ホンジュラス
-	Ireland	アイルランド
-	India	インド
-	Iraq	イラク
-	Italy	イタリア
-	Jamaica	ジャマイカ
-	Jordan	ヨルダン
-	Kuwait	クウェート
-	Kazakhstan	カザフスタン
-	Lebanon	レバノン
-	Liechtenstein	リヒテンシュタイン
-	Luxembourg	ルクセンブルク
-	Morocco	モロッコ
-	Monaco	モナコ
-	Montenegro	モンテネグロ
-	Macao SAR	マカオ特別行政区
-	Mexico	メキシコ
-	Malaysia	マレーシア
-	Mozambique	モザンビーク
-	Nicaragua	ニカラグア
-	Netherlands	オランダ
-	New Zealand	ニュージーランド
-	Panama	パナマ
-	Peru	ペルー
-	Philippines	フィリピン
-	Puerto Rico	プエルトリコ
-	Portugal	ポルトガル
-	Paraguay	パラグアイ
-	Qatar	カタール
-	Russia	ロシア
-	Singapore	シンガポール
-	El Salvador	エルサルバドル
-	Syria	シリア
-	Taiwan	台湾
-	Ukraine	ウクライナ
-	United States	米国
-	Uruguay	ウルグアイ
-	Venezuela	ベネズエラ
-	South Africa	南アフリカ
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	図解
-	Insert Diagram	図解を挿入
-	Diagram Design	図解のデザイン
-	Diagram Styles	図解のスタイル
-	Decorative Text	装飾文字
-	Decorative Text Styles	装飾文字のスタイル
-	select a diagram first	先に図解を選択してください
-	this diagram was made in another program: Letra shows it but can't edit it	この図解は別のプログラムで作成されました。Letra では表示できますが編集できません
-	this diagram can't be edited	この図解は編集できません
-@msg	a diagram holds at most {MAX_ITEMS} items	図解には最大 {MAX_ITEMS} 個の項目を含められます
-@msg	unknown decorative text style `{id}`	不明な装飾文字のスタイル `{id}`
-	select a shape or decorative text first	先に図形または装飾文字を選択してください
-	Arrange All	整列
-	No other Letra windows are open.	ほかに開いている Letra のウィンドウはありません。
-	Switch Windows	ウィンドウの切り替え
-	Switch\nWindows	ウィンドウの\n切り替え
-	Synchronous Scrolling	同時にスクロール
-	View Side by Side	並べて比較
-	A free word processor, written in Rust.	Rust で書かれた自由なワープロ。
-	Back	戻る
-	Licences	ライセンス
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0。他の作者によるオープンソースの成果を含みます。NOTICE をご覧ください。
-	Part of Nodalia	Nodalia の一部
-	Report a problem	問題を報告
-	Source code	ソースコード
-	Window controls:	ウィンドウ操作ボタン:
 	‹ About Letra	‹ Letra について
-	Keyboard shortcuts	キーボード ショートカット
-	Check for updates…	アップデートを確認…
-	Quit	終了
-	Main menu	メイン メニュー
-	Screen paper color:	画面上の用紙の色:
-	Document background	文書の背景
-	Soft green	やわらかい緑
-	Warm cream	あたたかいクリーム
-	Soft gray	やわらかいグレー
-	Status bar count:	ステータス バーのカウント:
-	You can also right-click the count in the status bar to change it.	ステータス バーのカウントを右クリックしても変更できます。

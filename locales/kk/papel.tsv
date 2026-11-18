@@ -53,6 +53,8 @@
 	A 3×3 median filter against scan speckle	Скан дақтарына қарсы 3×3 медиандық сүзгі
 	a bookmark cannot be moved inside itself	бетбелгіні өз ішіне жылжытуға болмайды
 	A button	Түйме
+template	A calm two-column page about you	Сіз туралы екі бағанды тыныш бет
+template	A clean letterhead and a page to write on	Таза бланк және жазуға арналған бет
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust тілінде жазылған, clean-room әдісімен әзірленген ашық бастапқы кодты PDF қосымшасы. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Бұл беттегі түсті есептеу мүмкін болмады, сондықтан ол алмастырушы түспен көрсетілген.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	баған тым тар: аймақты кеңейтіңіз, бағанға көбірек ен беріңіз немесе бағандар санын не бағандар аралығын азайтыңыз
@@ -64,6 +66,7 @@
 	a field named {name} already exists	{name} атты өріс бар
 	A folder is asked for when a multiple-file run starts	Қалта бірнеше файлды өңдеу басталғанда сұралады
 	A form field has additional actions	Форма өрісінде қосымша әрекеттер бар
+template	A landscape page to recognise an achievement	Жетістікті мойындауға арналған көлденең бет
 	A link	Сілтеме
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Жергілікті модель — құздық моделі емес: ол қате жіберуі мүмкін, ал ұзақ жауап процессорда уақыт алады. Маңызды нәрсені тексеріңіз және модельді жүктеп алмас бұрын оның өлшемін осы машинаға салыстырыңыз.
@@ -81,6 +84,7 @@
 	A stream uses LZW compression	Ағын LZW қысуын қолданады
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Түйіндеме кестенің мақсаты мен құрылысын сипаттайды. Әр кестеге Summary атрибутын қосыңыз.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Бірнеше бетке созылған кесте біртұтас қалады; беттер парақта бірінен соң бірі төмен қарай жалғасады.
+template	A week of hours, day by day	Бір апталық сағаттар, күн сайын
 	About Papel	Papel туралы
 	About {app}	{app} туралы
 	about {h} h {m} min left	шамамен {h} сағ {m} мин қалды
@@ -266,6 +270,7 @@
 	An embedded file has no AFRelationship	Енгізілген файлда AFRelationship жоқ
 	An image asks to be interpolated	Кескін интерполяцияны сұрайды
 	An image has alternates or OPI information	Кескінде баламалар немесе OPI ақпараты бар
+template	An offer with terms and a place to accept it	Шарттары мен келісім беретін орны бар ұсыныс
 	An open-source PDF workbench — local, private, and scriptable.	Ашық бастапқы кодты PDF жұмыс орны — жергілікті, жеке әрі скрипттерді қолдайтын.
 	and {n} more	және тағы {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Жыпылықтаған анимация құрыс ұстамаларын тудыруы мүмкін. Скрипттер мен медианы жыпылықтауға тексеріңіз.
@@ -330,6 +335,7 @@ calendar date	April	Сәуір
 	Attachments	Тіркемелер
 	Attachments panel	Тіркемелер панелі
 	Attachments Panel and Page	Тіркемелер панелі және бет
+template	Attendees, decisions and who does what by when	Қатысушылар, шешімдер және кім неге дейін не істейді
 	Audit space usage	Кеңістікті пайдалануды тексеру
 	Audit space usage…	Кеңістікті пайдалануды тексеру…
 	August	Тамыз
@@ -404,6 +410,7 @@ calendar date	August	Тамыз
 	Bring your own model (off by default)	Өз моделіңізді пайдаланыңыз (әдепкіде өшірулі)
 	Browser's print dialog	Браузердің басып шығару терезесі
 	Bulleted list	Таңбалауыш тізім
+template	Business	Бизнес
 	Butt	Кесілген
 	Button	Түйме
 	Button is checked by default	Түйме әдепкі бойынша таңдалады
@@ -419,6 +426,7 @@ calendar date	August	Тамыз
 	Calibrate screen	Экранды калибрлеу
 	Calibrate…	Калибрлеу…
 	Callout	Көрсетпе
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Бірден толтыруға болатын тыныш, дайын беттер. Әрқайсысы нақты форма өрістері бар қарапайым PDF.
 	Can't be read: {e}	Оқу мүмкін емес: {e}
 	Can't save as {level}; nothing was changed:	{level} ретінде сақтау мүмкін емес; ештеңе өзгертілмеді:
 	Cancel drawing	Сызуды тоқтату
@@ -440,6 +448,7 @@ calendar date	August	Тамыз
 	Centre point	Орталық
 	Centre points	Орталықтар
 	Certificate	Сертификат
+template	Certificate	Сертификат
 	Certificate authority	Сертификаттау орталығы
 	Certificate encryption will be applied when you save	Сертификатпен шифрлау сақтау кезінде қолданылады
 	Certificate Viewer	Сертификатты көру
@@ -509,6 +518,7 @@ calendar date	August	Тамыз
 	Checking pages…	Беттер тексерілуде…
 	Checking the scanner…	Сканер тексерілуде…
 	Checking the structure… {n} objects so far	Құрылым тексерілуде… әзірге {n} нысан
+template	Checklist	Тексеру тізімі
 	Checkmark	Дәлбелгі
 	Choose a digital ID file	Цифрлық ID файлын таңдаңыз
 	Choose a folder for the exported files	Экспортталатын файлдар үшін қалта таңдаңыз
@@ -531,8 +541,8 @@ calendar date	August	Тамыз
 	Choose image…	Сурет таңдау…
 	Choose individual tools	Құралдарды жеке таңдау
 	Choose new keys for {command}	{command} үшін жаңа пернелерді таңдаңыз
-	Choose paper by PDF page size	Қағазды PDF беті өлшемі бойынша таңдау
 	Choose Papel for .pdf files in Windows Settings.	Windows параметрлерінде .pdf файлдары үшін Papel қолданбасын таңдаңыз.
+	Choose paper by PDF page size	Қағазды PDF беті өлшемі бойынша таңдау
 	Choose photo…	Суретті таңдау…
 	Choose raw file…	Бастапқы файлды таңдау…
 	Choose reference…	Үлгіні таңдау…
@@ -647,6 +657,7 @@ calendar date	August	Тамыз
 	Connected lines	Сынық сызық
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Желі арқылы (Web Services) қосылған. Параметрлер USB емес, сол драйверден.
 	Console	Консоль
+template	Contact details, choices and a signature	Байланыс деректері, таңдаулар және қол
 	Content copying	Мазмұнды көшіру
 	Content copying for accessibility	Мазмұнды қолжетімділік үшін көшіру
 	Content Streams	Мазмұн ағындары
@@ -784,6 +795,7 @@ calendar date	August	Тамыз
 	Crop pages	Беттерді қиып алу
 	Crop scanner borders to the paper edge	Сканерленген суретті қағаз шетіне дейін қию
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Негізгі сөздер, жазбалар және қорытынды, үш аймақта
 	Currency symbol:	Валюта таңбасы:
 	Current document	Ағымдағы құжат
 	Current page ({n})	Ағымдағы бет ({n})
@@ -927,6 +939,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Құжат құрылымы логикалық оқу ретін қамтамасыз етеді
 	Document timestamp	Құжаттың уақыт белгісі
 	Document title is showing in title bar	Құжат тақырыбы атау жолағында көрсетіледі
+	Document: {name}	Құжат: {name}
 	Documents	Құжаттар
 	Documents and view	Құжаттар және көрініс
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 беттен асатын құжаттарда навигация үшін бетбелгілер қажет. Негізгі бөлімдерге бетбелгілер қосыңыз.
@@ -1091,6 +1104,7 @@ key	Esc	Esc
 	Expand tag	Тегті жаю
 	Expand top-level bookmarks	Жоғарғы деңгей бетбелгілерін жаю
 	Expand {folder}	{folder} жаю
+template	Expense report	Шығыстар есебі
 	Expires {date}	Мерзімі: {date} дейін
 	Explain	Түсіндіру
 	Explorer selection exceeds the {size} MiB memory limit.	Жетектеушідегі таңдау {size} MiB жад шегінен асады.
@@ -1283,6 +1297,7 @@ calendar date	February	Ақпан
 	Format Studio…	Пішімдеу студиясы…
 	Format text	Мәтінді пішімдеу
 	Forms	Формалар
+template	Forms	Пішіндер
 	Forms & Signatures	Пішіндер және қолтаңбалар
 	Forms and signing	Пішіндер және қол қою
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Формулалар мен ұқсас мәтінге жатпайтын элементтерге балама мәтін қажет. Оларға балама мәтін қосыңыз.
@@ -1347,8 +1362,8 @@ calendar date	February	Ақпан
 	Hide layer	Қабатты жасыру
 	Hide menu bar	Мәзір жолағын жасыру
 	Hide Others	Басқаларын жасыру
-	Hide password	Құпиясөзді жасыру
 	Hide Papel	Papel жасыру
+	Hide password	Құпиясөзді жасыру
 	Hide template {name}	{name} үлгісін жасыру
 	Hide toolbars	Құралдар тақталарын жасыру
 	Hide window controls	Терезе басқару элементтерін жасыру
@@ -1456,6 +1471,7 @@ key	Home	Home
 	Inverted page background	Инверсияланған бет фоны
 	Inverted text	Инверсияланған мәтін
 	Invisible Rectangle	Көрінбейтін тіктөртбұрыш
+template	Invoice	Шот-фактура
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Біркелкі емес кестелер ұяшықтар арасындағы навигацияны шатастырады. Әр жолдағы ұяшықтар санын бірдей етіңіз (біріктіруді есептегенде).
 	is available	қолжетімді
 	is not available yet	әлі қолжетімді емес
@@ -1469,6 +1485,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	алып тастағаннан кейін ол құжатта қалды, сондықтан өзгеріс болдырылмады
 	Item List	Элементтер тізімі
 	Item:	Элемент:
+template	Itemised expenses with a total to approve	Бекітуге арналған қорытындысы бар егжей-тегжейлі шығыстар
+template	Itemised, with totals and payment notes	Жолдары бойынша, қорытындылар мен төлем ескертпелерімен
 	Items marked Ready work today.	«Дайын» деп белгіленген элементтер бүгін-ақ жұмыс істейді.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Оның скрипті атауларын орындалу кезінде құрастыратын өрістерді де оқиды, сондықтан бұл оқуларды тексеру мүмкін емес.
 	Its security settings don't allow copying pages	Оның қауіпсіздік параметрлері беттерді көшіруге рұқсат бермейді
@@ -1477,8 +1495,8 @@ calendar date	January	Қаңтар
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript консолі
 	JavaScript console…	JavaScript консолі…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript өшірулі (Параметрлер > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript өшірулі (Параметрлер > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript өшірулі (Параметрлер > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript-ті әкімшіңіз өшірген.
 	JavaScript, e.g. getField("total").value	JavaScript, мысалы getField("total").value
 	JBIG2 (lossless)	JBIG2 (шығынсыз)
@@ -1535,6 +1553,7 @@ calendar date	June	Маусым
 	Legacy text encoding	Ескі мәтін кодтауы
 	Less	Азырақ
 	less than a minute left	бір минуттан аз қалды
+template	Letter	Хат
 	LI must be a child of L	LI L ішінде болуы тиіс
 	Light blue	Ашық көк
 	Light ink	Ашық сия
@@ -1650,6 +1669,7 @@ calendar date	May	Мамыр
 	Measurement snapping	Өлшеуді түйістіру
 	Measuring tool	Өлшеу құралы
 	MEDIUM (70-89%)	ОРТАША (70-89%)
+template	Meeting minutes	Жиын хаттамасы
 	Menu	Мәзір
 	Merge all windows	Барлық терезелерді біріктіру
 	Merge data files into spreadsheet…	Деректер файлдарын электронды кестеге біріктіру…
@@ -2052,6 +2072,16 @@ animation effects	On	Қосулы
 	Pages:	Беттер:
 	Pages: {k} of {n}	Беттер: {k}, барлығы {n}
 	Pan & zoom	Панорамалау және масштабтау
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel қалыпты жабылмады. Осы құжаттардың өзгерістері автосақталды:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel графикалық процессорсыз сурет салуда, сондықтан баяу жұмыс істеуі мүмкін. Графикалық драйверді жаңарту көмектесуі мүмкін.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel істеп жатқан жұмысыңызды сақтап тұр. Файл таңдағыш жұмыс істей бастағанда, Қайталап көру түймесін таңдаңыз.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel құрылғы өндірушілері орнататын кітапханаларды іздейді. Құрылғыңыз табылмаса ғана біреуін таңдаңыз.
+	Papel on GitHub	GitHub-тағы Papel
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel провайдер бетін ашады, онда CPF, PIN және бір реттік кодпен кіресіз.
+	Papel web page	Papel веб-сайты
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel офлайн жұмыс істейді. Провайдер қоспағаныңызша телеметрия да, тіркелгі де, бұлтта өңдеу де жоқ.
+	Papel {v} is available.	Papel {v} қолжетімді.
+	Papel's own	Papel-тың өзінікі
 	Paper & Ink	Қағаз бен сия
 	Paper:	Қағаз:
 	Paragraph spacing	Абзац аралығы
@@ -2092,19 +2122,10 @@ animation effects	On	Қосулы
 	PDF/A and standards advice	PDF/A және стандарттарға кеңес
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel қалыпты жабылмады. Осы құжаттардың өзгерістері автосақталды:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel графикалық процессорсыз сурет салуда, сондықтан баяу жұмыс істеуі мүмкін. Графикалық драйверді жаңарту көмектесуі мүмкін.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel істеп жатқан жұмысыңызды сақтап тұр. Файл таңдағыш жұмыс істей бастағанда, Қайталап көру түймесін таңдаңыз.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel құрылғы өндірушілері орнататын кітапханаларды іздейді. Құрылғыңыз табылмаса ғана біреуін таңдаңыз.
-	Papel on GitHub	GitHub-тағы Papel
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel провайдер бетін ашады, онда CPF, PIN және бір реттік кодпен кіресіз.
-	Papel web page	Papel веб-сайты
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel офлайн жұмыс істейді. Провайдер қоспағаныңызша телеметрия да, тіркелгі де, бұлтта өңдеу де жоқ.
-	Papel {v} is available.	Papel {v} қолжетімді.
-	Papel's own	Papel-тың өзінікі
 	People may need more time to respond. Check that nothing has a time limit.	Адамдарға жауап беру үшін қосымша уақыт қажет болуы мүмкін. Уақыт шектеулері жоқ екенін тексеріңіз.
 	Permissions password	Рұқсаттар құпиясөзі
 	Permitted actions after certifying	Куәландырғаннан кейінгі рұқсат етілген әрекеттер
+template	Personal	Жеке
 	Phone Number	Телефон нөмірі
 	Phone Numbers	Телефон нөмірлері
 	Photometric	Фотометрия
@@ -2204,6 +2225,7 @@ animation effects	On	Қосулы
 	Privacy	Жекелік
 	Private data of other applications	Басқа қосымшалардың жеке деректері
 	product (x)	көбейтіндісі (x)
+template	Proof of payment, with the way it was paid	Төлем тәсілі көрсетілген төлем растамасы
 	Properties…	Сипаттар…
 	Protect & Standardize	Қорғау және стандарттау
 	Protect a PDF	PDF қорғау
@@ -2223,6 +2245,7 @@ animation effects	On	Қосулы
 	Quit	Шығу
 	Quit Papel	Papel-тан шығу
 	Quit {app}	{app} бағдарламасынан шығу
+template	Quote	Баға ұсынысы
 	Radio	Радио түймесі
 	Radio button	Ауыстырғыш
 	Radio Button Properties	Радио түймесінің сипаттары
@@ -2262,6 +2285,7 @@ animation effects	On	Қосулы
 	Reason: 	Себебі: 
 	Reasons: {reasons}	Себептері: {reasons}
 	Reassign	Қайта тағайындау
+template	Receipt	Түбіртек
 	Recent colours	Соңғы түстер
 	Recent files to keep	Recent files to keep
 	Recipients	Алушылар
@@ -2311,6 +2335,7 @@ animation effects	On	Қосулы
 	Refresh lists scanners. It does not feed paper.	Жаңарту сканерлерді қайта тізімдейді. Қағаз бермейді.
 	Refresh plugins	Плагиндерді жаңарту
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Аймақ дюйммен. Толық аумақ үшін ені немесе биіктігін нөл қалдырыңыз.
+template	Registration form	Тіркеу пішіні
 	Registration marks	Тіркеу белгілері
 	Regularity	Біркелкілік
 	Reject	Қабылдамау
@@ -2492,6 +2517,7 @@ animation effects	On	Қосулы
 	Run OCR	OCR іске қосу
 	Running action… file {d} of {t}	Әрекет орындалуда… файл {d}/{t}
 	Runtime	Runtime
+template	Résumé	Түйіндеме
 	Safety margin (pt)	Қорғаныш жиегі (пт)
 	Same as interface	Интерфейспен бірдей
 	Same as interface ({language})	Интерфейспен бірдей ({language})
@@ -2710,6 +2736,7 @@ calendar date	September	Қыркүйек
 	Set to current page ({n})	Ағымдағы бетке орнату ({n})
 	Set to zero	Нөлге орнату
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Осы дереккөз ұсынатын параметрлер. Драйвер мәнін сақтау үшін басқаруды қозғамаңыз.
+template	Seven days and a space for what matters	Жеті күн және маңыздыға арналған орын
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Бірнеше файлдың аты бірдей, сондықтан олардың нәтижелері бірін-бірі қайта жазар еді; ештеңе жазылмады: {list}
 	SHA-1 digest	SHA-1 хеші
 	SHA-256 digest	SHA-256 хеші
@@ -2884,6 +2911,7 @@ document scrollbar width	Standard	Стандартты
 	Start	Басталуы
 action wizard	Start	Бастау
 	Start Checking	Тексеруді бастау
+template	Start from a template	Үлгіден бастаңыз
 	Start page number	Бастапқы бет нөмірі
 	Steps	Қадамдар
 	Sticky note	Жапсырма жазба
@@ -2906,6 +2934,7 @@ action wizard	Start	Бастау
 	Stroke colour	Контур түсі
 	Strong	Күшті
 	Structure Info	Құрылым ақпараты
+template	Study notes	Оқу жазбалары
 certificate	Subject	Субъект
 	Submit a form	Форманы жіберу
 	Submit PDF document	PDF құжатын жіберу
@@ -3237,6 +3266,7 @@ certificate	Subject	Субъект
 	This document is trying to open a local file:	Бұл құжат жергілікті файлды ашуға әрекеттеніп жатыр:
 	This document isn't in a folder yet: save it first	Бұл құжат әлі ешбір қалтада жоқ: алдымен оны сақтаңыз
 	This document isn't password-protected	Бұл құжат құпиясөзбен қорғалмаған
+	This document's script is asking	Осы құжаттың скрипті сұрап тұр
 	This drawing exceeds the snapping limit; only the first paths are used.	Бұл сызба түйістіру шегінен асады; тек алғашқы контурлар қолданылады.
 	This field is locked. Unlock it to change its properties.	Бұл өріс құлыпталған. Сипаттарын өзгерту үшін оның құлпын ашыңыз.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Бұл өрістің қаріпі «{c}» ({code}) таңбасын сала алмайды, сондықтан Papel оның орнына ? көрсетеді. Мән сақталады, ал басқа PDF қарау құралдары өрісті соған қарап қайта салады.
@@ -3280,6 +3310,7 @@ certificate	Subject	Субъект
 	This printer only prints in black and white.	Бұл принтер тек ақ-қара басады.
 	This printer only prints one-sided.	Бұл принтер тек бір жағына басады.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Бұл принтердің драйвері басқа бағдарламалардан екі жақты басып шығару баптауларын қабылдамайды, сондықтан өз баптауы қолданылады. Оны мына жерден өзгертіңіз: Сипаттар…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Бұл сұрау Papel-тан емес, құжаттан келді. Құпиясөзді осы құжатқа сенсеңіз ғана енгізіңіз.
 	this signature can't be removed on its own	бұл қолтаңбаны жеке алып тастау мүмкін емес
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	бұл қолтаңба қызметін пайдалану мүмкін емес: ол браузерде OAuth арқылы кіруді талап етеді, ал Papel оны әлі қолдамайды
 	This tab is already first	Бұл қойынды бірінші орында тұр
@@ -3290,8 +3321,10 @@ certificate	Subject	Субъект
 	This web address uses letters from another alphabet, which can look like familiar ones.	Бұл веб-адрес басқа әліпбидің әріптерін қолданады, олар таныс әріптер сияқты көрінуі мүмкін.
 	Threshold	Шек
 	Thumbnail size	Нобай өлшемі
+template	Tick things off, with room for notes	Тапсырмаларды белгілеңіз, жазбаларға орын бар
 	Tile scale:	Фрагменттердің масштабы:
 	Timed responses	Уақытпен шектеулі жауаптар
+template	Timesheet	Уақыт табелі
 	Timestamp	Уақыт белгісі
 	Timestamp server	Уақыт белгісі сервері
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Уақыт белгілері мен кері шақыру туралы мәліметке жұмыс үстелі қолданбасы қажет. Осы жерде қол қою үшін оларды Баптаулар > Қолтаңбалар бөлімінде өшіріңіз.
@@ -3478,6 +3511,7 @@ signature pad	Type	Теру
 	Waiting in the printer's queue	Принтер кезегінде күтуде
 	watermark	су белгісі
 	Weak	Әлсіз
+template	Weekly planner	Апталық жоспарлағыш
 	Welcome to Papel	Papel-ге қош келдіңіз
 	What must go, and what the document is	Не жойылуы керек және құжат не туралы
 	What takes up the space in this file, by kind of content.	Бұл файлдағы орынды не алып жатыр, мазмұн түрі бойынша.
@@ -3648,37 +3682,3 @@ document scrollbar width	Wide	Кең
 	…or paste the raw text here; # headings, - bullets	…немесе бастапқы мәтінді осында қойыңыз; # тақырыптар, - тізімдер
 	− Page {p}	− {p}-бет
 	−LOC	−LOC
-	This document's script is asking	Осы құжаттың скрипті сұрап тұр
-	Document: {name}	Құжат: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Бұл сұрау Papel-тан емес, құжаттан келді. Құпиясөзді осы құжатқа сенсеңіз ғана енгізіңіз.
-template	Start from a template	Үлгіден бастаңыз
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Бірден толтыруға болатын тыныш, дайын беттер. Әрқайсысы нақты форма өрістері бар қарапайым PDF.
-template	Business	Бизнес
-template	Forms	Пішіндер
-template	Personal	Жеке
-template	Invoice	Шот-фактура
-template	Itemised, with totals and payment notes	Жолдары бойынша, қорытындылар мен төлем ескертпелерімен
-template	Quote	Баға ұсынысы
-template	An offer with terms and a place to accept it	Шарттары мен келісім беретін орны бар ұсыныс
-template	Receipt	Түбіртек
-template	Proof of payment, with the way it was paid	Төлем тәсілі көрсетілген төлем растамасы
-template	Letter	Хат
-template	A clean letterhead and a page to write on	Таза бланк және жазуға арналған бет
-template	Meeting minutes	Жиын хаттамасы
-template	Attendees, decisions and who does what by when	Қатысушылар, шешімдер және кім неге дейін не істейді
-template	Registration form	Тіркеу пішіні
-template	Contact details, choices and a signature	Байланыс деректері, таңдаулар және қол
-template	Timesheet	Уақыт табелі
-template	A week of hours, day by day	Бір апталық сағаттар, күн сайын
-template	Expense report	Шығыстар есебі
-template	Itemised expenses with a total to approve	Бекітуге арналған қорытындысы бар егжей-тегжейлі шығыстар
-template	Résumé	Түйіндеме
-template	A calm two-column page about you	Сіз туралы екі бағанды тыныш бет
-template	Weekly planner	Апталық жоспарлағыш
-template	Seven days and a space for what matters	Жеті күн және маңыздыға арналған орын
-template	Checklist	Тексеру тізімі
-template	Tick things off, with room for notes	Тапсырмаларды белгілеңіз, жазбаларға орын бар
-template	Study notes	Оқу жазбалары
-template	Cues, notes and a summary, in three zones	Негізгі сөздер, жазбалар және қорытынды, үш аймақта
-template	Certificate	Сертификат
-template	A landscape page to recognise an achievement	Жетістікті мойындауға арналған көлденең бет

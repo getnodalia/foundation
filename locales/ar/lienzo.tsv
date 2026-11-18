@@ -70,6 +70,7 @@
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} طلب سحب، {commits} إيداع، +{added} / −{deleted} سطر (Δ {delta})، +{binAdded} / −{binDeleted} أصل ثنائي، {first} – {last}
 	A brush preset with this name already exists	يوجد إعداد مسبق للفرشاة بهذا الاسم بالفعل
+	A newer report format is retained. Its details cannot be displayed.	تم الاحتفاظ بتنسيق أحدث للتقرير. لا يمكن عرض تفاصيله.
 	A picked document is no longer a grayscale document of the same size.	أحد المستندات المختارة لم يعد مستندًا بتدرج الرمادي بالحجم نفسه.
 	A picked document is no longer open.	أحد المستندات المختارة لم يعد مفتوحًا.
 	A save to {name} is still running; try again when it finishes	لا تزال عملية حفظ في {name} جارية؛ حاول مرة أخرى عند انتهائها
@@ -158,6 +159,8 @@
 	Allow Non-Linear History	السماح بالسجل غير الخطي
 	Allow scripts to connect	السماح للبرامج النصية بالاتصال
 	Alpha	ألفا
+	Alpha Percentile	مئين ألفا
+	Alpha Weighted	مرجّح بألفا
 	Alt	Alt
 	Alt-click a plane to set the clone source	انقر مع Alt على مستوى لتعيين مصدر النسخ
 	Alt-click to define a source point to clone from	انقر مع Alt لتحديد نقطة مصدر للنسخ منها
@@ -580,6 +583,7 @@ fontWeight	Bold	غامق
 	Color Mode	وضع الألوان
 	Color Overlay	تراكب اللون
 	Color Overlay…	تراكب لوني…
+	Color Percentile	المئين اللوني
 	Color picker	منتقي الألوان
 	Color Picker (Crop Shield Color)	منتقي الألوان (لون درع الاقتصاص)
 	Color Picker (Fill Color)	منتقي الألوان (لون التعبئة)
@@ -623,6 +627,7 @@ fontWeight	Bold	غامق
 	Cone - Inverted	مخروط - معكوس
 	Confirm or cancel the open action step dialog first	أكد أو ألغِ مربع حوار خطوة الإجراء المفتوح أولًا
 	Conform	مطابقة
+	Connectivity	الاتصالية
 	Consolidate All to Here	توحيد الكل هنا
 	Consolidate All to Tabs	توحيد الكل في علامات تبويب
 	Constant	ثابت
@@ -650,6 +655,7 @@ fontWeight	Bold	غامق
 	Control port	منفذ التحكم
 	Control:	التحكم:
 	Conté Crayon	قلم Conté
+	Conversion not implemented	التحويل غير منفَّذ
 	Convert for Smart Filters	تحويل للفلاتر الذكية
 	Convert Point Tool	أداة تحويل النقطة
 	Convert to Embedded	تحويل إلى مضمّن
@@ -911,6 +917,7 @@ cameraData	Date Taken	تاريخ الالتقاط
 	Disable Filter Mask	تعطيل قناع الفلتر
 	Disable Layer Mask	تعطيل قناع الطبقة
 	Disable Smart Filters	تعطيل الفلاتر الذكية
+	Disc	قرص
 	Discard Layers and Save a Copy	تجاهل الطبقات وحفظ نسخة
 	Discard the embedded profile (don't color manage)	تجاهل ملف التعريف المضمّن (دون إدارة الألوان)
 	Discontiguous	غير متجاور
@@ -999,6 +1006,7 @@ cameraData	Date Taken	تاريخ الالتقاط
 	Dust & Scratches…	غبار وخدوش…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	منزلقات ألوان ديناميكية
+	Each	كلٌّ على حدة
 	East asian	شرق آسيوي
 	East Asian Features	ميزات شرق آسيا
 	Edge	الحافة
@@ -1458,11 +1466,13 @@ cameraData	Focal Length (35 mm)	البعد البؤري (35 مم)
 	Import brushes (.abr)	استيراد الفُرش (.abr)
 	Import Brushes…	استيراد الفُرش…
 	Import Brushes… (.abr or image)	استيراد الفُرش… (.abr أو صورة)
+	Import Conversion Report	تقرير تحويل الاستيراد
 	Import keyboard shortcuts?	هل تريد استيراد اختصارات لوحة المفاتيح؟
 	Import Presets	استيراد الإعدادات المسبقة
 	Import Shortcuts…	استيراد الاختصارات…
 	Import Styles…	استيراد الأنماط…
 	Import Swatches…	استيراد عينات الألوان…
+	Import-time outcomes. Editing uses native Lienzo rules.	نتائج الاستيراد. يخضع التحرير لقواعد Lienzo.
 	Imported	مستورد
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	تم استيراد {n} فرشاة من {file}|تم استيراد {n} فرشاة من {file}|تم استيراد {n} فرشاتين من {file}|تم استيراد {n} فرش من {file}|تم استيراد {n} فرشاة من {file}|تم استيراد {n} فرشاة من {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	تم استيراد {n} فرشاة من {group}|تم استيراد {n} فرشاة من {group}|تم استيراد {n} فرشاتين من {group}|تم استيراد {n} فرش من {group}|تم استيراد {n} فرشاة من {group}|تم استيراد {n} فرشاة من {group}
@@ -1530,6 +1540,7 @@ cameraData	Focal Length (35 mm)	البعد البؤري (35 مم)
 	Interval	الفاصل
 	Invalid delete command	أمر حذف غير صالح
 	Invalid guide layout	تخطيط خطوط توجيه غير صالح
+	Invalid optional data	بيانات اختيارية غير صالحة
 	Invalid {mode} profile	ملف تعريف {mode} غير صالح
 	Inverse	عكس التحديد
 	Invert All	عكس الكل
@@ -1597,6 +1608,7 @@ fontWeight	Italic	مائل
 	Layer from Background…	طبقة من الخلفية…
 	Layer Knocks Out Drop Shadow	الطبقة تقتطع الظل المسقط
 	Layer Mask	قناع الطبقة
+	Layer mask	قناع الطبقة
 	Layer Mask Display Options…	خيارات عرض قناع الطبقة…
 	Layer Mask Hides Effects	قناع الطبقة يخفي التأثيرات
 	Layer Style	نمط الطبقة
@@ -1634,6 +1646,17 @@ cameraData	Lens	العدسة
 	Level:	المستوى:
 	Levels	المستويات
 	Levels…	المستويات…
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	لا يستطيع Lienzo الوصول إلى حافظة النظام في هذه الجلسة. على Wayland، يُخفي صندوق الحماية Flatpak البروتوكول الذي تُقرأ عبره الصور من التطبيقات الأخرى.
+	Lienzo Defaults	الإعدادات الافتراضية لـ Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	عثر Lienzo على مجموعة اختصارات لوحة المفاتيح {set} الخاصة بك من محرر صور آخر على هذا الكمبيوتر: {n} من اختصاراتها تختلف عن اختصارات Lienzo. هل تريد استيرادها؟
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	يستخدم Lienzo مركب الصور على CPU. قد تظل النافذة تستخدم محول الرسومات لديك.
+	Lienzo Manages Colors	Lienzo يدير الألوان
+	Lienzo on GitHub	Lienzo على GitHub
+	Lienzo Website	موقع Lienzo
+	Lienzo website	موقع Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — محرر صور أصلي ومفتوح المصدر مكتوب بلغة Rust.
+	Lienzo — Screen Color Picker	Lienzo — منتقي ألوان الشاشة
 cameraRaw	Light	الضوء
 fontWeight	Light	خفيف
 	Light Blue	أزرق فاتح
@@ -1888,8 +1911,14 @@ cameraData	Model	الطراز
 	Multiply	ضرب
 	My Brushes	الفُرش الخاصة بي
 	name	الاسم
+	Native approximation	تقريب بإمكانات Lienzo
+	Native capability limit	حد إمكانات Lienzo
+	Native equivalent	مكافئ بإمكانات Lienzo
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	السحب والإفلات الأصلي للملفات غير مدعوم على Wayland بعد. استخدم ملف › فتح، أو انسخ الصورة في مدير الملفات والصقها باستخدام {paste}.
 	Native file drag-and-drop is unavailable	السحب والإفلات الأصلي للملفات غير متاح
+	Native layer {id} (removed; historical reference)	طبقة Lienzo ‏{id} (أزيلت؛ مرجع تاريخي)
+	Native layer: {name}	طبقة Lienzo: ‏{name}
+	Native rules	قواعد Lienzo
 	Navigator	الملاح
 	Nearest	أقرب جار
 	Nearest Neighbor	أقرب جار
@@ -1957,9 +1986,11 @@ cameraData	Model	الطراز
 layerLabel	No Color	بلا لون
 	No Color Management	بدون إدارة ألوان
 	No contributor data was built into this copy.	لم يتم تضمين بيانات المساهمين في هذه النسخة.
+	No conversion report was recorded.	لم يُسجَّل تقرير تحويل.
 	No Dither	بلا ترقيش
 	No document	لا يوجد مستند
 	No document open	لا يوجد مستند مفتوح
+	No entries on this page.	لا توجد إدخالات في هذه الصفحة.
 	No favorite fonts yet: click the star beside a font to add it.	لا توجد خطوط مفضلة بعد: انقر على النجمة بجانب الخط لإضافته.
 	No fonts match these filters.	لا توجد خطوط تطابق عوامل التصفية هذه.
 	No matching commands	لا توجد أوامر مطابقة
@@ -1982,6 +2013,7 @@ layerLabel	No Color	بلا لون
 	Noise	تشويش
 	Noise Reduction	تقليل التشويش
 	None	بلا
+	Nonessential data skipped	تم تجاوز البيانات غير الضرورية
 	Normal	عادي
 	Normal tip	رأس عادي
 	Not a web color: click for the nearest web color	ليس لون ويب: انقر لأقرب لون ويب
@@ -2141,17 +2173,6 @@ layerLabel	No Color	بلا لون
 	Photo Filter	فلتر الصور
 	Photo Filter…	فلتر الصور…
 	Photocopy	نسخ ضوئي
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	لا يستطيع Lienzo الوصول إلى حافظة النظام في هذه الجلسة. على Wayland، يُخفي صندوق الحماية Flatpak البروتوكول الذي تُقرأ عبره الصور من التطبيقات الأخرى.
-	Lienzo Defaults	الإعدادات الافتراضية لـ Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	عثر Lienzo على مجموعة اختصارات لوحة المفاتيح {set} الخاصة بك من محرر صور آخر على هذا الكمبيوتر: {n} من اختصاراتها تختلف عن اختصارات Lienzo. هل تريد استيرادها؟
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	يستخدم Lienzo مركب الصور على CPU. قد تظل النافذة تستخدم محول الرسومات لديك.
-	Lienzo Manages Colors	Lienzo يدير الألوان
-	Lienzo on GitHub	Lienzo على GitHub
-	Lienzo Website	موقع Lienzo
-	Lienzo website	موقع Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — محرر صور أصلي ومفتوح المصدر مكتوب بلغة Rust.
-	Lienzo — Screen Color Picker	Lienzo — منتقي ألوان الشاشة
 	Photography	التصوير الفوتوغرافي
 	Photomerge…	Photomerge…
 	Picas	بيكا
@@ -2212,6 +2233,7 @@ layerLabel	No Color	بلا لون
 	Posterize…	تقليل درجات اللون…
 	PostScript (72 points/inch)	PostScript (72 نقطة/بوصة)
 	Precise	دقيق
+	Precision conversion	تحويل دقة التمثيل
 	Presentation	عرض تقديمي
 	Preserve	الاحتفاظ
 	Preserve Details	الحفاظ على التفاصيل
@@ -2441,6 +2463,7 @@ fontWeight	Regular	عادي
 	Resize Windows to Fit	تغيير حجم النوافذ لتلائم
 	Resolution: {dpi} pixels/inch	الدقة: {dpi} بكسل/بوصة
 	Resolve Missing Fonts…	حل مشكلة الخطوط المفقودة…
+	Resource unavailable	المورد غير متاح
 	Response curve	منحنى الاستجابة
 	Restore All	استعادة الكل
 	Restore All Frames	استعادة كل الإطارات
@@ -2450,6 +2473,8 @@ fontWeight	Regular	عادي
 	Restore original size	استعادة الحجم الأصلي
 	Restrictive (Web)	مقيّد (ويب)
 	Result	النتيجة
+	Retained, not applied	محتفَظ به، غير مطبَّق
+	Retention limit	حد الاحتفاظ
 	Reticulation	تشبيك
 	Retry GPU	إعادة محاولة GPU
 	Retry GPU requires a restart. Save your work first.	تتطلب إعادة محاولة GPU إعادة التشغيل. احفظ عملك أولًا.
@@ -2825,6 +2850,7 @@ curves	Smooth	تنعيم
 	Source Channel	القناة المصدر
 	Source Files	الملفات المصدر
 	Source Invert	عكس المصدر
+	Source item	عنصر المصدر
 	Source1 Channel	القناة المصدر 1
 	Source1 Invert	عكس المصدر 1
 	Source2 Channel	القناة المصدر 2
@@ -3094,6 +3120,8 @@ fontWeight	Thin	رفيع
 	Unite Shapes at Overlap	تقاطع مناطق الأشكال
 	Units & Rulers	الوحدات والمساطر
 	Units & Rulers…	الوحدات والمساطر…
+	Unknown outcome	نتيجة غير معروفة
+	Unknown reason	سبب غير معروف
 	Unlink Layer Mask	إلغاء ربط قناع الطبقة
 	Unlink the mask from the layer	إلغاء ربط القناع بالطبقة
 	Unlock: picking a preset replaces these settings	إلغاء القفل: اختيار إعداد مسبق يستبدل هذه الإعدادات
@@ -3250,6 +3278,7 @@ fontWeight	Thin	رفيع
 	Zoom with trackpad pinch	التكبير بقرص لوحة اللمس
 	{added}, {removed} subtracted	{added}، وطُرح {removed}
 	{file} is not a style library (.asl)	{file} ليس مكتبة أنماط (.asl)
+	{first}–{last} of {total}	{first}–{last} من {total}
 	{index} of {total}	{index} من {total}
 	{key} to subtract	{key} للطرح
 	{key}-click to set the source	{key}+نقر لضبط المصدر

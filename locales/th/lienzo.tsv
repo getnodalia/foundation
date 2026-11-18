@@ -79,6 +79,7 @@
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PRs, {commits} คอมมิต, +{added} / −{deleted} บรรทัด (Δ {delta}), +{binAdded} / −{binDeleted} สินทรัพย์ไบนารี, {first} – {last}
 	A brush preset with this name already exists	มีแปรงที่ตั้งไว้ล่วงหน้าด้วยชื่อนี้อยู่แล้ว
+	A newer report format is retained. Its details cannot be displayed.	เก็บรายงานรูปแบบที่ใหม่กว่าไว้แล้ว ไม่สามารถแสดงรายละเอียดได้
 	A save to {name} is still running; try again when it finishes	การบันทึกไปยัง {name} ยังคงทำงานอยู่ ลองอีกครั้งเมื่อเสร็จสิ้น
 	A:	ตอบ:
 	About	เกี่ยวกับ
@@ -195,6 +196,8 @@
 	Allow Non-Linear History	อนุญาตประวัติที่ไม่ใช่เชิงเส้น
 	Allow scripts to connect	อนุญาตให้สคริปต์เชื่อมต่อ
 	Alpha	อัลฟ่า
+	Alpha Percentile	เปอร์เซ็นไทล์อัลฟา
+	Alpha Weighted	ถ่วงน้ำหนักด้วยอัลฟา
 	Alt	Alt
 	Alt-click a plane to set the clone source	คลิก Alt บนระนาบเพื่อตั้งค่าแหล่งที่มาของโคลน
 	Alt-click to define a source point to clone from	คลิก Alt เพื่อกำหนดจุดต้นทางที่จะโคลน
@@ -773,6 +776,7 @@ cameraRaw	Color Mixer	เครื่องผสมสี
 	Color Noise Reduction	การลดสัญญาณรบกวนสี
 	Color Overlay	การซ้อนทับสี
 	Color Overlay…	การซ้อนทับสี…
+	Color Percentile	เปอร์เซ็นไทล์สี
 	Color Picker	ตัวเลือกสี
 	Color picker	ตัวเลือกสี
 	Color Picker (Background Color)	เครื่องมือเลือกสี (สีพื้นหลัง)
@@ -844,6 +848,7 @@ cameraRaw	Color Priority	ลำดับความสำคัญของส�
 	Confirm	ยืนยัน
 	Confirm or cancel the open action step dialog first	ยืนยันหรือยกเลิกกล่องโต้ตอบขั้นตอนการดำเนินการที่เปิดอยู่ก่อน
 	Conform	สอดคล้อง
+	Connectivity	การเชื่อมต่อของพิกเซล
 	Consolidate All to Tabs	รวมทั้งหมดไว้ในแท็บ
 	Constant	ค่าคงที่
 	Constrain proportions	จำกัดสัดส่วน
@@ -875,6 +880,7 @@ cameraRaw	Contrast	คอนทราสต์
 	Control port	พอร์ตควบคุม
 	Control:	การควบคุม:
 	Conté Crayon	คอนเต้ เครยอน
+	Conversion not implemented	ยังไม่ได้พัฒนาการแปลงนี้
 	Convert	แปลง
 	Convert for Smart Filters	แปลงสำหรับสมาร์ตฟิลเตอร์
 	Convert Frames > Video Layers	แปลงเฟรม > เลเยอร์วิดีโอ
@@ -1246,6 +1252,7 @@ cameraRaw	Developing {name}	กำลังพัฒนา {name}
 	Disable Smart Filters	ปิดการใช้งานฟิลเตอร์อัจฉริยะ
 	Disable Symmetry Path	ปิดการใช้งานเส้นทางสมมาตร
 	Disabled	ปิดการใช้งาน
+	Disc	บริเวณข้างเคียงรูปวงกลม
 	Discard Changes	ยกเลิกการเปลี่ยนแปลง
 	Discard Layers and Save a Copy	ละทิ้งเลเยอร์และบันทึกสำเนา
 	Discard the embedded profile (don't color manage)	ละทิ้งโปรไฟล์ที่ฝังไว้ (อย่าจัดการสี)
@@ -1363,6 +1370,7 @@ cameraRaw	Developing {name}	กำลังพัฒนา {name}
 	DVCPRO HD 1080/HDV 1080 (1.5)	ดีวีซีโปร HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	แถบเลื่อนสีแบบไดนามิก
 	Dynamics	ไดนามิกส์
+	Each	แต่ละรายการ
 	East asian	เอเชียตะวันออก
 	East Asian Features	คุณสมบัติของเอเชียตะวันออก
 	Edge	ขอบ
@@ -2021,6 +2029,7 @@ cameraRaw	Hue	สี
 	Import Brushes…	นำเข้าแปรง…
 	Import Brushes… (.abr or image)	นำเข้าแปรง… (.abr หรือภาพ)
 	Import Brushes… (.abr)	นำเข้าแปรง… (.abr)
+	Import Conversion Report	รายงานการแปลงเมื่อนำเข้า
 	Import Image	นำเข้าภาพ
 	Import keyboard shortcuts?	นำเข้าแป้นพิมพ์ลัดใช่ไหม
 	Import Options	ตัวเลือกการนำเข้า
@@ -2030,6 +2039,7 @@ cameraRaw	Hue	สี
 	Import Shortcuts…	นำเข้าทางลัด…
 	Import Styles…	นำเข้าสไตล์…
 	Import Swatches…	นำเข้าตัวอย่าง…
+	Import-time outcomes. Editing uses native Lienzo rules.	ผลลัพธ์ขณะนำเข้า การแก้ไขใช้กฎภายในของ Lienzo
 	Imported	นำเข้า
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	นำเข้า {n} แปรงจาก {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	นำเข้า {n} แปรงจาก {group}
@@ -2116,6 +2126,7 @@ cameraRaw	Hue	สี
 	Interval	ช่วงเวลา
 	Invalid delete command	คำสั่งลบไม่ถูกต้อง
 	Invalid guide layout	รูปแบบคำแนะนำไม่ถูกต้อง
+	Invalid optional data	ข้อมูลเสริมไม่ถูกต้อง
 	Invalid panel layout; restored the default dock	เค้าโครงแผงไม่ถูกต้อง คืนค่าท่าเรือเริ่มต้น
 	Invalid {mode} profile	โปรไฟล์ {mode} ไม่ถูกต้อง
 	Inverse	กลับด้าน
@@ -2214,6 +2225,7 @@ fontWeight	Italic	ตัวเอียง
 	Layer from Background…	เลเยอร์จากพื้นหลัง…
 	Layer Knocks Out Drop Shadow	เลเยอร์ทำให้ Drop Shadow หลุดออกมา
 	Layer Mask	มาสก์เลเยอร์
+	Layer mask	มาสก์เลเยอร์
 	layer mask	มาสก์เลเยอร์
 	Layer Mask Display Options…	ตัวเลือกการแสดงเลเยอร์มาสก์…
 	Layer Mask Hides Effects	Layer Mask ซ่อนเอฟเฟกต์
@@ -2271,6 +2283,21 @@ cameraData	Lens	เลนส์
 	Levels…	ระดับ…
 	Libraries	ห้องสมุด
 	Library	ห้องสมุด
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo ไม่สามารถเข้าถึงคลิปบอร์ดของระบบในเซสชันนี้ บน Wayland แซนด์บ็อกซ์ Flatpak จะซ่อนโปรโตคอลที่ภาพจากแอปอื่นถูกอ่านผ่าน
+	Lienzo Defaults	ค่าเริ่มต้นของ Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo พบชุดแป้นพิมพ์ลัดของคุณ {set} จากโปรแกรมแก้ไขภาพอื่นบนคอมพิวเตอร์เครื่องนี้: ทางลัด {n} แตกต่างจากของ Lienzo นำเข้าเหรอ?
+	Lienzo is up to date.	Lienzo เป็นเวอร์ชันล่าสุดแล้ว
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo กำลังใช้ตัวแต่งภาพ CPU หน้าต่างอาจยังคงใช้อะแดปเตอร์กราฟิกของคุณ
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo พยายามอีกครั้ง จนกว่าการบันทึกจะสำเร็จ การเปลี่ยนแปลงการตั้งค่าจะสูญหายไปเมื่อปิด
+	Lienzo Manages Colors	Lienzo จัดการสี
+	Lienzo on GitHub	Lienzoบน GitHub
+	Lienzo Updates	อัพเดตLienzo
+	Lienzo Website	เว็บไซต์Lienzo
+	Lienzo website	เว็บไซต์Lienzo
+	Lienzo {version} is available.	Lienzo {version} พร้อมใช้งานแล้ว
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — โปรแกรมแก้ไขภาพแบบโอเพ่นซอร์สที่เขียนด้วยภาษา Rust
+	Lienzo — Screen Color Picker	Lienzo — ตัวเลือกสีของหน้าจอ
 	Ligature	มัด
 	Light	เบา
 cameraRaw	Light	เบา
@@ -2612,9 +2639,15 @@ cameraData	Model	รุ่น
 	name	ชื่อ
 	Name (A–Z)	ชื่อ (ก-ฮ)
 	Name:	ชื่อ:
+	Native approximation	ค่าประมาณภายในโปรแกรม
+	Native capability limit	ขีดจำกัดความสามารถภายในโปรแกรม
+	Native equivalent	เทียบเท่าภายในโปรแกรม
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland ยังไม่รองรับการลากและวางไฟล์เนทิฟ ใช้ไฟล์ › เปิดหรือคัดลอกภาพในตัวจัดการไฟล์ของคุณแล้ววางด้วย {paste}
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Wayland ยังไม่รองรับการลากและวางไฟล์เนทิฟ ใช้ไฟล์ › เปิดหรือเรียกใช้ Lienzo ภายใต้ XWayland ด้วย `WAYLAND_DISPLAY= photocraft`
 	Native file drag-and-drop is unavailable	การลากและวางไฟล์เนทิฟไม่พร้อมใช้งาน
+	Native layer {id} (removed; historical reference)	เลเยอร์ภายใน {id} (ถูกลบ; การอ้างอิงในอดีต)
+	Native layer: {name}	เลเยอร์ภายใน: {name}
+	Native rules	กฎภายในโปรแกรม
 	Navigator	นาวิเกเตอร์
 	Nearest	ใกล้ที่สุด
 	Nearest Neighbor	เพื่อนบ้านที่ใกล้ที่สุด
@@ -2701,11 +2734,13 @@ cameraData	Model	รุ่น
 layerLabel	No Color	ไม่มีสี
 	No Color Management	ไม่มีการจัดการสี
 	No contributor data was built into this copy.	ไม่มีข้อมูลผู้ร่วมสร้างไว้ในสำเนานี้
+	No conversion report was recorded.	ไม่มีการบันทึกรายงานการแปลง
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	ไม่มีรูปร่างที่กำหนดเอง "{name}": เลือกหนึ่งรูปร่างในแถบตัวเลือกหรือหน้าต่าง › รูปร่าง
 	No Dither	ไม่มีดิเธอร์
 	No Document	ไม่มีเอกสาร
 	No document	ไม่มีเอกสาร
 	No document open	ไม่มีการเปิดเอกสาร
+	No entries on this page.	ไม่มีรายการในหน้านี้
 	No favorite fonts yet: click the star beside a font to add it.	ยังไม่มีแบบอักษรโปรด: คลิกดาวข้างแบบอักษรเพื่อเพิ่ม
 	No fonts match these filters.	ไม่มีแบบอักษรที่ตรงกับฟิลเตอร์เหล่านี้
 	No Image	ไม่มีภาพ
@@ -2742,6 +2777,7 @@ layerLabel	No Color	ไม่มีสี
 cameraRaw	Noise Reduction	ลดเสียงรบกวน
 	None	ไม่มี
 	none	ไม่มี
+	Nonessential data skipped	ข้ามข้อมูลที่ไม่จำเป็น
 	Nonlinear History	ประวัติศาสตร์ไม่เชิงเส้น
 	Normal	ปกติ
 	Normal tip	ทิปปกติ
@@ -2980,21 +3016,6 @@ cameraRaw	Paint Overlay	การทาสีทับซ้อน
 	Photo Filter	ฟิลเตอร์ภาพถ่าย
 	Photo Filter…	ฟิลเตอร์ภาพถ่าย…
 	Photocopy	ถ่ายเอกสาร
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo ไม่สามารถเข้าถึงคลิปบอร์ดของระบบในเซสชันนี้ บน Wayland แซนด์บ็อกซ์ Flatpak จะซ่อนโปรโตคอลที่ภาพจากแอปอื่นถูกอ่านผ่าน
-	Lienzo Defaults	ค่าเริ่มต้นของ Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo พบชุดแป้นพิมพ์ลัดของคุณ {set} จากโปรแกรมแก้ไขภาพอื่นบนคอมพิวเตอร์เครื่องนี้: ทางลัด {n} แตกต่างจากของ Lienzo นำเข้าเหรอ?
-	Lienzo is up to date.	Lienzo เป็นเวอร์ชันล่าสุดแล้ว
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo กำลังใช้ตัวแต่งภาพ CPU หน้าต่างอาจยังคงใช้อะแดปเตอร์กราฟิกของคุณ
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo พยายามอีกครั้ง จนกว่าการบันทึกจะสำเร็จ การเปลี่ยนแปลงการตั้งค่าจะสูญหายไปเมื่อปิด
-	Lienzo Manages Colors	Lienzo จัดการสี
-	Lienzo on GitHub	Lienzoบน GitHub
-	Lienzo Updates	อัพเดตLienzo
-	Lienzo Website	เว็บไซต์Lienzo
-	Lienzo website	เว็บไซต์Lienzo
-	Lienzo {version} is available.	Lienzo {version} พร้อมใช้งานแล้ว
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — โปรแกรมแก้ไขภาพแบบโอเพ่นซอร์สที่เขียนด้วยภาษา Rust
-	Lienzo — Screen Color Picker	Lienzo — ตัวเลือกสีของหน้าจอ
 	Photography	การถ่ายภาพ
 	Photomerge	ผสานภาพ
 	Photomerge…	รวมภาพ…
@@ -3077,6 +3098,7 @@ cameraRaw	Paint Overlay	การทาสีทับซ้อน
 	Posterize…	โพสเตอร์ไรซ์…
 	PostScript (72 points/inch)	PostScript (72 จุด/นิ้ว)
 	Precise	แม่นยำ
+	Precision conversion	การแปลงความแม่นยำ
 	Preferences	การตั้งค่า
 	Preferences can't be saved	ไม่สามารถบันทึกการตั้งค่าได้
 	Preferences saved	บันทึกการตั้งค่าแล้ว
@@ -3394,6 +3416,7 @@ fontWeight	Regular	ปกติ
 	Resolution: {dpi} pixels/inch	ความละเอียด: {dpi} พิกเซล/นิ้ว
 	Resolve Missing Fonts	แก้ไขแบบอักษรที่หายไป
 	Resolve Missing Fonts…	แก้ไขแบบอักษรที่หายไป…
+	Resource unavailable	ทรัพยากรไม่พร้อมใช้งาน
 	Response curve	เส้นโค้งการตอบสนอง
 	Restart	รีสตาร์ท
 	Restart Required	จำเป็นต้องรีสตาร์ท
@@ -3408,6 +3431,8 @@ fontWeight	Regular	ปกติ
 	Restrictive (Web)	จำกัด (เว็บ)
 	Result	ผลลัพธ์
 	Resume	ดำเนินการต่อ
+	Retained, not applied	เก็บไว้ แต่ไม่ได้นำไปใช้
+	Retention limit	ขีดจำกัดการเก็บรักษา
 	Reticulation	การกำหนดซ้ำ
 	Retry	ลองอีกครั้ง
 	Retry GPU	ลอง GPU อีกครั้ง
@@ -3900,6 +3925,7 @@ curves	Smooth	เรียบเนียน
 	Source Channel	ช่องทางต้นทาง
 	Source Files	ไฟล์ต้นฉบับ
 	Source Invert	แหล่งที่มากลับด้าน
+	Source item	รายการต้นฉบับ
 	Source Layer	เลเยอร์แหล่งที่มา
 	Source1 Channel	ที่มา1ช่อง
 	Source1 Invert	แหล่งที่มา 1 ผกผัน
@@ -4291,6 +4317,8 @@ cameraRaw	Tone Histogram	โทนฮิสโตแกรม
 	Unix	ยูนิกซ์
 	Unknown	ไม่ทราบ
 	unknown	ไม่ทราบ
+	Unknown outcome	ผลลัพธ์ที่ไม่ทราบ
+	Unknown reason	เหตุผลที่ไม่ทราบ
 	unknown type	ประเภทที่ไม่รู้จัก
 	Unlink	ยกเลิกการเชื่อมโยง
 	Unlink Layer Mask	ยกเลิกการเชื่อมโยงเลเยอร์มาสก์
@@ -4349,6 +4377,7 @@ cameraRaw	Tone Histogram	โทนฮิสโตแกรม
 	Username	ชื่อผู้ใช้
 	Uses the foreground and background colors.	ใช้สีพื้นหน้าและพื้นหลัง
 	Uses the foreground and background colours.	ใช้สีพื้นหน้าและพื้นหลัง
+	Value	ค่า
 	Vanishing Point	จุดที่หายไป
 	Vanishing Point is not active	Vanishing Point ใช้งานไม่ได้
 	Vanishing Point: click four corners to create a plane	จุดที่หายไป: คลิกมุมทั้งสี่เพื่อสร้างระนาบ
@@ -4527,6 +4556,7 @@ navigator	Zoom	ซูม
 	Zoom with trackpad pinch	ซูมด้วยการบีบแทร็กแพด
 	{added}, {removed} subtracted	{added}, {removed} ลบแล้ว
 	{file} is not a style library (.asl)	{file} ไม่ใช่ไลบรารีสไตล์ (.asl)
+	{first}–{last} of {total}	{first}–{last} จาก {total}
 	{index} of {total}	{index} of {total}
 	{key} to subtract	{key} ที่จะลบ
 	{key}-click to set the source	{key}-คลิกเพื่อตั้งค่าแหล่งที่มา

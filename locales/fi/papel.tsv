@@ -53,6 +53,8 @@
 	A bitmap image is drawn at {} ppi	Bittikarttakuva piirretään tarkkuudella {} ppi
 	a bookmark cannot be moved inside itself	kirjanmerkkiä ei voi siirtää itsensä sisään
 	A button	Painike
+template	A calm two-column page about you	Rauhallinen kaksipalstainen sivu sinusta
+template	A clean letterhead and a page to write on	Selkeä kirjepohja ja sivu kirjoittamista varten
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Puhtaan huoneen menetelmällä kehitetty avoimen lähdekoodin PDF-sovellus, kirjoitettu Rustilla. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	Värikuva piirretään tarkkuudella {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Tämän sivun väriä ei voitu laskea, joten se näytetään varavärillä.
@@ -79,6 +81,7 @@
 	A gray image is drawn at {} ppi	Harmaasävykuva piirretään tarkkuudella {} ppi
 	a header cell with no Scope, in a table that doesn't use Headers	otsikkosolu ilman Scopea taulukossa, joka ei käytä Headersia
 	A JPEG picture in CMYK can't be converted yet	CMYK-JPEG-kuvaa ei vielä voi muuntaa
+template	A landscape page to recognise an achievement	Vaakasivu saavutuksen tunnustamiseen
 	A line has width 0, the thinnest the printer can draw	Viivan leveys on 0, ohuin, jonka tulostin voi piirtää
 	A line is {} pt wide	Viivan leveys on {} pt
 	A link	Linkki
@@ -112,6 +115,7 @@
 	a table has 1 to {max} columns	taulukossa on 1–{max} saraketta
 	a table has 1 to {max} rows	taulukossa on 1–{max} riviä
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Taulukko, joka jatkuu usealle sivulle, pysyy yhtenä; sivut seuraavat toisiaan alaspäin arkilla.
+template	A week of hours, day by day	Viikon tunnit päivä päivältä
 	A {} action isn't allowed	{}-toiminto ei ole sallittu
 	A {} annotation has additional actions	{}-merkinnällä on lisätoimintoja
 	A {} annotation has no appearance stream	{}-merkinnällä ei ole ulkoasuvirtaa
@@ -307,6 +311,7 @@
 	An indexed colour space's table is too short to convert	Indeksoidun väriavaruuden taulukko on liian lyhyt muunnettavaksi
 	An inline image uses {} colour	Upotettu kuva käyttää väriä {}
 	An object has additional actions (/AA)	Objektilla on lisätoimintoja (/AA)
+template	An offer with terms and a place to accept it	Tarjous ehtoineen ja tilaa sen hyväksymiselle
 	An open-source PDF workbench — local, private, and scriptable.	Avoimen lähdekoodin PDF-työpöytä – paikallinen, yksityinen ja skriptattava.
 	An optional content configuration has an AS entry	Valinnaisen sisällön määrityksessä on AS-avain
 	and {n} more	ja {n} muuta
@@ -364,6 +369,7 @@ calendar date	April	huhtikuuta
 	Attachments	Liitteet
 	Attachments panel	Liitepaneeli
 	Attachments Panel and Page	Liitepaneeli ja sivu
+template	Attendees, decisions and who does what by when	Osallistujat, päätökset ja kuka tekee mitä milloin
 	Audit space usage	Tarkastele tilankäyttöä
 	Audit space usage…	Tarkastele tilankäyttöä…
 	August	Elokuu
@@ -439,6 +445,7 @@ certificate	Basic constraints	Perusrajoitukset
 	Browser's print dialog	Selaimen tulostusikkuna
 	Browse…	Selaa…
 	Bulleted list	Bulleted list
+template	Business	Yritys
 	Butt	Tasapää
 	Button	Painike
 	Button is checked by default	Painike on oletuksena valittuna
@@ -451,6 +458,7 @@ certificate	Basic constraints	Perusrajoitukset
 	Calculation order	Calculation order
 	Calibrate from two points	Kalibroi kahdesta pisteestä
 	Callout	Selite
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Rauhallisia, valmiita sivuja, jotka voit täyttää heti. Jokainen on tavallinen PDF, jossa on aitoja lomakekenttiä.
 	Can't be read: {e}	Ei voi lukea: {e}
 	Can't save as {level}; nothing was changed:	Ei voi tallentaa muotoon {level}; mitään ei muutettu:
 	Cancel drawing	Peruuta piirtäminen
@@ -472,6 +480,7 @@ certificate	Basic constraints	Perusrajoitukset
 	Centre point	Keskus
 	Centre points	Keskukset
 	Certificate	Varmenne
+template	Certificate	Todistus
 	Certificate authority	Varmentaja
 	Certificate encryption will be applied when you save	Varmennesalaus otetaan käyttöön tallennettaessa
 	Certificate Signing	Varmenteiden allekirjoitus
@@ -542,6 +551,7 @@ certificate	Basic constraints	Perusrajoitukset
 	Checking pages…	Tarkistetaan sivuja…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	Tarkistetaan rakennetta… {n} objektia tähän mennessä
+template	Checklist	Tarkistuslista
 	Checkmark	Valintamerkki
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Tarkistaa tiedoston CMYK-painatusta varten: fontit, värit, kuvien tarkkuus, hiusviivat, läpinäkyvyys, sivun laatikot, salaus, JavaScript, merkinnät, Trapped ja PDF-versio
 	Checks not run	Suorittamattomat tarkistukset
@@ -682,6 +692,7 @@ certificate	Basic constraints	Perusrajoitukset
 	Connected lines	Yhdistetyt viivat
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	Konsoli
+template	Contact details, choices and a signature	Yhteystiedot, valinnat ja allekirjoitus
 	Content copying	Sisällön kopiointi
 	Content copying for accessibility	Sisällön kopiointi saavutettavuutta varten
 	Content not read to the end on pages: {pages}	Sisältöä ei luettu loppuun sivuilla: {pages}
@@ -816,6 +827,7 @@ certificate	Basic constraints	Perusrajoitukset
 	Crop pages	Rajaa sivut
 	Crop scanner borders to the paper edge	Rajaa skannerin reunat paperin reunaan
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Avainsanat, muistiinpanot ja yhteenveto kolmella alueella
 	Currency symbol:	Valuuttasymboli:
 	Current page	Nykyinen sivu
 	Current page ({n})	Nykyinen sivu ({n})
@@ -1124,6 +1136,7 @@ key	Esc	Esc
 	Expand tag	Laajenna tagi
 	Expand top-level bookmarks	Laajenna ylimmän tason kirjanmerkit
 	Expand {folder}	Laajenna {folder}
+template	Expense report	Kulukorvaus
 	Expires {date}	Vanhenee {date}
 	Explain	Selitä
 	Export & Convert	Vie ja muunna
@@ -1358,6 +1371,7 @@ calendar date	February	helmikuuta
 	Format lines	Muotoile viivat
 	Format text	Muotoile teksti
 	Forms	Lomakkeet
+template	Forms	Lomakkeet
 	Forms & Signatures	Lomakkeet ja allekirjoitukset
 	Forms and signing	Lomakkeet ja allekirjoitus
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Kaavat ja vastaavat muut kuin tekstielementit tarvitsevat vaihtoehtoisen tekstin. Lisää niihin vaihtoehtoinen teksti.
@@ -1423,8 +1437,8 @@ calendar weekday	Fr	Pe
 	Hide layer	Piilota taso
 	Hide menu bar	Piilota valikkorivi
 	Hide Others	Kätke muut
-	Hide password	Piilota salasana
 	Hide Papel	Kätke Papel
+	Hide password	Piilota salasana
 	Hide template {name}	Piilota malli {name}
 	Hide toolbars	Piilota työkalurivit
 	Hide window controls	Piilota ikkunan ohjaimet
@@ -1528,6 +1542,7 @@ certificate	Intended usage	Käyttötarkoitus
 	Inverted page background	Käännetyn sivun tausta
 	Inverted text	Käännetty teksti
 	Invisible Rectangle	Näkymätön suorakulmio
+template	Invoice	Lasku
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Epäsäännölliset taulukot sekoittavat solujen välillä siirtymisen. Anna jokaiselle riville sama määrä soluja (yhdistetyt solut mukaan lukien).
 	is available	on käytettävissä
 	is not available yet	ei ole vielä käytettävissä
@@ -1546,6 +1561,8 @@ certificate	Issuer	Myöntäjä
 	italic	kursivoitu
 	Item List	Kohdeluettelo
 	Item:	Kohde:
+template	Itemised expenses with a total to approve	Eritellyt kulut ja hyväksyttävä loppusumma
+template	Itemised, with totals and payment notes	Erittely, loppusummat ja maksuhuomautukset
 	Items marked Ready work today.	Valmis-merkityt kohteet toimivat jo nyt.
 	its alternate text is inside another element's and will never be read	sen vaihtoehtoinen teksti on toisen elementin vaihtoehtoisen tekstin sisällä, eikä sitä lueta koskaan
 	its alternate text, actual text or expansion has no language (Lang)	sen vaihtoehtoisella tekstillä, todellisella tekstillä tai laajennuksella ei ole kieltä (Lang)
@@ -1559,8 +1576,8 @@ calendar date	January	tammikuuta
 	JavaScript and actions	JavaScript ja toiminnot
 	JavaScript Console	JavaScript-konsoli
 	JavaScript console…	JavaScript-konsoli…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript on poistettu käytöstä (Asetukset > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript on poistettu käytöstä (Asetukset > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript on poistettu käytöstä (Asetukset > JavaScript).
 	JavaScript is turned off by your administrator.	Järjestelmänvalvoja on poistanut JavaScriptin käytöstä.
 	JavaScript, e.g. getField("total").value	JavaScript, esim. getField("total").value
 	JBIG2 (lossless)	JBIG2 (häviötön)
@@ -1624,6 +1641,7 @@ certificate	Key usage	Avaimen käyttö
 	Left out: {names}	Jätettiin pois: {names}
 	Less	Less
 	less than a minute left	alle minuutti jäljellä
+template	Letter	Kirje
 	Level {n}	Taso {n}
 	LI must be a child of L	LI:n on oltava L-elementin alielementti
 	Light blue	Vaaleansininen
@@ -1734,6 +1752,7 @@ calendar date	May	toukokuuta
 	Measurement snapping	Mittauksen tartunta
 	Measuring tool	Mittaustyökalu
 	Medium	Kohtalainen
+template	Meeting minutes	Kokouspöytäkirja
 	Menu	Valikko
 	Merge all windows	Yhdistä kaikki ikkunat
 	Merge data files into spreadsheet…	Yhdistä datatiedostot laskentataulukkoon…
@@ -2158,6 +2177,18 @@ animation effects	On	Käytössä
 	Panel layout could not be restored: {error}	Paneelien asettelua ei voitu palauttaa: {error}
 	Panel move was not applied: {error}	Paneelin siirtoa ei toteutettu: {error}
 	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Panorointi tai automaattinen vieritys keskipainikkeella (rullalla) siirtää sivua vastakkaiseen suuntaan.
+	Papel can't check this signature yet: {}.	Papel ei vielä pysty tarkistamaan tätä allekirjoitusta: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel ei sulkeutunut normaalisti. Näiden asiakirjojen muutokset tallennettiin automaattisesti:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel piirtää ilman grafiikkasuoritinta, joten se voi olla hidas. Näytönohjaimen ajurin päivittäminen voi auttaa.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel säilyttää keskeneräisen työsi. Kun tiedostonvalitsin toimii, valitse Yritä uudelleen.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel etsii laitevalmistajien asentamat kirjastot. Valitse kirjasto vain, jos laitettasi ei löydy.
+	Papel on GitHub	Papel GitHubissa
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel avaa palveluntarjoajan sivun, jolla kirjaudut CPF:llä, PIN-koodilla ja kertakäyttökoodilla.
+	Papel web page	PdfCraftin verkkosivu
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel toimii ilman verkkoyhteyttä. Ei telemetriaa, ei tiliä eikä pilvikäsittelyä, ellei palveluntarjoajaa lisätä.
+	Papel {c} is up to date.	Papel {c} on ajan tasalla.
+	Papel {v} is available.	Papel {v} on saatavilla.
+	Papel's own	PdfCraftin oma
 	Paper:	Paperi:
 	Paragraph spacing	Paragraph spacing
 	Part of	Osa kokonaisuutta
@@ -2187,23 +2218,12 @@ animation effects	On	Käytössä
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 upottaa painoehdon ICC-profiilin: valitse profiilitiedosto
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel ei vielä pysty tarkistamaan tätä allekirjoitusta: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel ei sulkeutunut normaalisti. Näiden asiakirjojen muutokset tallennettiin automaattisesti:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel piirtää ilman grafiikkasuoritinta, joten se voi olla hidas. Näytönohjaimen ajurin päivittäminen voi auttaa.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel säilyttää keskeneräisen työsi. Kun tiedostonvalitsin toimii, valitse Yritä uudelleen.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel etsii laitevalmistajien asentamat kirjastot. Valitse kirjasto vain, jos laitettasi ei löydy.
-	Papel on GitHub	Papel GitHubissa
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel avaa palveluntarjoajan sivun, jolla kirjaudut CPF:llä, PIN-koodilla ja kertakäyttökoodilla.
-	Papel web page	PdfCraftin verkkosivu
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel toimii ilman verkkoyhteyttä. Ei telemetriaa, ei tiliä eikä pilvikäsittelyä, ellei palveluntarjoajaa lisätä.
-	Papel {c} is up to date.	Papel {c} on ajan tasalla.
-	Papel {v} is available.	Papel {v} on saatavilla.
-	Papel's own	PdfCraftin oma
 	People may need more time to respond. Check that nothing has a time limit.	Käyttäjät voivat tarvita enemmän aikaa vastaamiseen. Tarkista, ettei missään ole aikarajaa.
 	Percentage	Prosentti
 	Perimeter	Ympärysmitta
 	Permissions password	Käyttöoikeuksien salasana
 	Permitted actions after certifying	Sallitut toiminnot varmentamisen jälkeen
+template	Personal	Henkilökohtainen
 	Phone Number	Puhelinnumero
 	Phone Numbers	Puhelinnumerot
 	Photo	Kuva
@@ -2306,6 +2326,7 @@ animation effects	On	Käytössä
 	Producer	PDF-tuottaja
 	product (x)	tulo (x)
 	Profile: {profile}	Profiili: {profile}
+template	Proof of payment, with the way it was paid	Maksutodiste maksutapoineen
 	Properties…	Ominaisuudet…
 	Protect	Suojaa
 	Protect & Standardize	Suojaa ja standardoi
@@ -2324,6 +2345,7 @@ certificate	Public key	Julkinen avain
 	Query the printer first to see what it supports.	Kysy ensin tulostimelta, mitä se tukee.
 	Quit Papel	Lopeta Papel
 	Quit {app}	Lopeta {app}
+template	Quote	Tarjous
 	Radio	Valintanappi
 	Radio button	Valintanappi
 	Radio Button Properties	Valintanapin ominaisuudet
@@ -2343,6 +2365,7 @@ certificate	Public key	Julkinen avain
 	Reason: 	Syy: 
 	Reasons: {reasons}	Syyt: {reasons}
 	Reassign	Siirrä
+template	Receipt	Kuitti
 	Recent colours	Viimeisimmät värit
 	Recent files to keep	Säilytettävät viimeisimmät tiedostot
 	Recipients	Vastaanottajat
@@ -2384,6 +2407,7 @@ certificate	Public key	Julkinen avain
 	Reflowable	Uudelleen rivittyvä
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	Ilmoittautumislomake
 	Registration marks	Rekisterimerkit
 	Regularity	Säännöllisyys
 	Rejected	Hylätty
@@ -2572,6 +2596,7 @@ review-suggestion	Replacement text	Korvaava teksti
 	Run JavaScript	Suorita JavaScript
 	Running action… file {d} of {t}	Suoritetaan toimintoa… tiedosto {d}/{t}
 	Runs the Accessibility Checker's rules	Suorittaa saavutettavuuden tarkistimen säännöt
+template	Résumé	Ansioluettelo
 calendar weekday	Sa	La
 	Safety margin (pt)	Turvamarginaali (pt)
 	Same as interface	Sama kuin käyttöliittymä
@@ -2786,6 +2811,7 @@ certificate	Serial number	Sarjanumero
 	Set Trapped to False	Aseta Trapped arvoon False
 	Set Trapped to True	Aseta Trapped arvoon True
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	Seitsemän päivää ja tilaa tärkeälle
 	SHA-1 digest	SHA-1-tiiviste
 certificate	SHA-1 digest	SHA-1-tiiviste
 	SHA-256 digest	SHA-256-tiiviste
@@ -2943,6 +2969,7 @@ key	Space	Välilyönti
 	Start	Alku
 action wizard	Start	Aloita
 	Start Checking	Aloita tarkistus
+template	Start from a template	Aloita mallista
 	Start page number	Aloitussivunumero
 	Steps	Vaiheet
 	Stick to a side:	Kiinnitä reunaan:
@@ -2963,6 +2990,7 @@ action wizard	Start	Aloita
 	Strong	Vahva
 	Structure Info	Rakennetiedot
 	Structure type {} doesn't map to a standard type	Rakennetyyppi {} ei vastaa mitään vakiotyyppiä
+template	Study notes	Opiskelumuistiinpanot
 calendar weekday	Su	Su
 	Subject	Aihe
 certificate	Subject	Kohde
@@ -3399,6 +3427,7 @@ calendar weekday	Th	To
 	This document is trying to open a local file:	Tämä asiakirja yrittää avata paikallisen tiedoston:
 	This document isn't in a folder yet: save it first	Tämä asiakirja ei ole vielä missään kansiossa: tallenna se ensin
 	This document isn't password-protected	Tätä asiakirjaa ei ole suojattu salasanalla
+	This document's script is asking	Tämän asiakirjan skripti kysyy
 	This drawing exceeds the snapping limit; only the first paths are used.	Tämä piirustus ylittää tartunnan rajan; vain ensimmäiset polut käytetään.
 	This field is locked. Unlock it to change its properties.	Kenttä on lukittu. Avaa lukitus muuttaaksesi sen ominaisuuksia.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Tämän kentän fontti ei pysty piirtämään merkkiä ”{c}” ({code}), joten Papel näyttää sen tilalla merkin ?. Arvo tallennetaan, ja muut PDF-katseluohjelmat piirtävät kentän sen perusteella uudelleen.
@@ -3437,6 +3466,7 @@ calendar weekday	Th	To
 	This printer only prints in black and white.	Tämä tulostin tulostaa vain mustavalkoisena.
 	This printer only prints one-sided.	Tämä tulostin tulostaa vain yksipuolisesti.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Tämän tulostimen ohjain ei hyväksy kaksipuolisuusasetuksia muilta ohjelmilta, joten sen oma asetus on voimassa. Muuta sitä kohdassa Ominaisuudet…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Tämä pyyntö tulee asiakirjasta, ei PdfCraftista. Kirjoita salasana vain, jos luotat tähän asiakirjaan.
 	this signature can't be removed on its own	tätä allekirjoitusta ei voi poistaa yksinään
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Tämä allekirjoitus käyttää RIPEMD-160:tä, vanhaa 160-bittistä tiivistealgoritmia, jota ei enää suositella allekirjoituksiin. Se hyväksytään yhä, mutta siihen ei pidä luottaa.
@@ -3447,9 +3477,11 @@ calendar weekday	Th	To
 	Threshold	Threshold
 	Thumbnail size	Thumbnail size
 	Thumbnails	Pikkukuvat
+template	Tick things off, with room for notes	Rastita tehtävät, tilaa muistiinpanoille
 	Tile scale:	Paloittelun skaala:
 	Time	Aika
 	Timed responses	Ajastetut vastaukset
+template	Timesheet	Tuntilista
 	Timestamp	Aikaleima
 	Timestamp server	Aikaleimapalvelin
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Aikaleimat ja sulkutiedot vaativat työpöytäsovelluksen. Poista ne käytöstä kohdassa Asetukset > Allekirjoitukset, jotta voit allekirjoittaa tässä.
@@ -3645,6 +3677,7 @@ certificate	Version	Versio
 	watermark	vesileima
 calendar weekday	We	Ke
 	Weak	Heikko
+template	Weekly planner	Viikkosuunnitelma
 	Welcome to Papel	Tervetuloa PdfCraftiin
 	What takes up the space in this file, by kind of content.	Mikä tässä tiedostossa vie tilaa, sisältötyypeittäin.
 	What word or phrase would you like to search for?	Mitä sanaa tai ilmausta haluat hakea?
@@ -3853,36 +3886,3 @@ calendar weekday	We	Ke
 	− Page {p}	− Sivu {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	Tämän asiakirjan skripti kysyy
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Tämä pyyntö tulee asiakirjasta, ei PdfCraftista. Kirjoita salasana vain, jos luotat tähän asiakirjaan.
-template	Start from a template	Aloita mallista
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Rauhallisia, valmiita sivuja, jotka voit täyttää heti. Jokainen on tavallinen PDF, jossa on aitoja lomakekenttiä.
-template	Business	Yritys
-template	Forms	Lomakkeet
-template	Personal	Henkilökohtainen
-template	Invoice	Lasku
-template	Itemised, with totals and payment notes	Erittely, loppusummat ja maksuhuomautukset
-template	Quote	Tarjous
-template	An offer with terms and a place to accept it	Tarjous ehtoineen ja tilaa sen hyväksymiselle
-template	Receipt	Kuitti
-template	Proof of payment, with the way it was paid	Maksutodiste maksutapoineen
-template	Letter	Kirje
-template	A clean letterhead and a page to write on	Selkeä kirjepohja ja sivu kirjoittamista varten
-template	Meeting minutes	Kokouspöytäkirja
-template	Attendees, decisions and who does what by when	Osallistujat, päätökset ja kuka tekee mitä milloin
-template	Registration form	Ilmoittautumislomake
-template	Contact details, choices and a signature	Yhteystiedot, valinnat ja allekirjoitus
-template	Timesheet	Tuntilista
-template	A week of hours, day by day	Viikon tunnit päivä päivältä
-template	Expense report	Kulukorvaus
-template	Itemised expenses with a total to approve	Eritellyt kulut ja hyväksyttävä loppusumma
-template	Résumé	Ansioluettelo
-template	A calm two-column page about you	Rauhallinen kaksipalstainen sivu sinusta
-template	Weekly planner	Viikkosuunnitelma
-template	Seven days and a space for what matters	Seitsemän päivää ja tilaa tärkeälle
-template	Checklist	Tarkistuslista
-template	Tick things off, with room for notes	Rastita tehtävät, tilaa muistiinpanoille
-template	Study notes	Opiskelumuistiinpanot
-template	Cues, notes and a summary, in three zones	Avainsanat, muistiinpanot ja yhteenveto kolmella alueella
-template	Certificate	Todistus
-template	A landscape page to recognise an achievement	Vaakasivu saavutuksen tunnustamiseen

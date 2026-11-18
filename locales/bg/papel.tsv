@@ -54,6 +54,8 @@
 	`{command}` {when}	`{command}` {when}
 	A 3×3 median filter against scan speckle	Медианен филтър 3×3 срещу петна от сканирането
 	a bookmark cannot be moved inside itself	отметка не може да бъде преместена в самата себе си
+template	A calm two-column page about you	Спокойна страница в две колони за вас
+template	A clean letterhead and a page to write on	Чист бланков заглавен ред и страница за писане
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Независимо разработено PDF приложение с отворен код, написано на Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Цвят на тази страница не можа да бъде изчислен и е показан с резервен цвят.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	колона е твърде тясна: направете областта по-широка, дайте ѝ повече място или използвайте по-малко колони или по-малко разстояние между тях
@@ -65,6 +67,7 @@
 	a field named {name} already exists	вече съществува поле с име {name}
 	A folder is asked for when a multiple-file run starts	Папката се избира при стартиране на обработка на няколко файла
 	A form field has additional actions	Поле на формуляр има допълнителни действия
+template	A landscape page to recognise an achievement	Хоризонтална страница за признание на постижение
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Локалният модел не е водещ облачен модел: може да греши, а дълъг отговор отнема време на процесор. Проверявайте важното и съобразявайте размера на модела с тази машина, преди да го изтеглите.
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Лого или име вляво от разделите, където би ги показала заглавната лента: на Papel или на вашата фирма.
@@ -80,6 +83,7 @@
 	A stream uses LZW compression	Поток използва LZW компресия
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Резюмето описва предназначението и оформлението на таблицата. Добавете атрибут Summary към всяка таблица.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Таблица, която продължава на няколко страници, остава цяла; страниците следват една след друга надолу по листа.
+template	A week of hours, day by day	Седмица часове, ден по ден
 	About	За програмата
 	About Papel	За Papel
 	About {app}	Относно {app}
@@ -268,6 +272,7 @@
 	An embedded file has no AFRelationship	Вграден файл няма AFRelationship
 	An image asks to be interpolated	Изображение изисква интерполация
 	An image has alternates or OPI information	Изображение има алтернативи или OPI информация
+template	An offer with terms and a place to accept it	Предложение с условия и място за приемането му
 	An open-source PDF workbench — local, private, and scriptable.	PDF работна среда с отворен код — локална, поверителна и програмируема.
 	and {n} more	и още {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Мигащата анимация може да предизвика пристъпи. Проверете скриптовете и мултимедията за трептене.
@@ -333,6 +338,7 @@
 	Attachments	Прикачени файлове
 	Attachments panel	Панел с прикачени файлове
 	Attachments Panel and Page	Панел „Прикачени файлове“ и страница
+template	Attendees, decisions and who does what by when	Присъстващи, решения и кой какво прави до кога
 	Audit space usage	Анализ на използваното пространство
 	Audit space usage…	Анализ на използваното място…
 	August	Август
@@ -405,6 +411,7 @@
 	Bring your own model (off by default)	Използвайте собствен модел (изключено по подразбиране)
 	Browser's print dialog	Диалог за печат на браузъра
 	Bulleted list	Списък с водещи символи
+template	Business	Бизнес
 	Butt	Тъп край
 	Button	Бутон
 	Button is checked by default	Бутонът е избран по подразбиране
@@ -420,6 +427,7 @@
 	Calibrate screen	Калибриране на екрана
 	Calibrate…	Калибриране…
 	Callout	Изнесена бележка
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Спокойни, готови страници, които можете да попълните веднага. Всяка е обикновен PDF с истински полета за формуляр.
 	Can't be read: {e}	Не може да бъде прочетен: {e}
 	Can't save as {level}; nothing was changed:	Не може да се запише като {level}; нищо не е променено:
 	Cancel drawing	Отказ от рисуването
@@ -442,6 +450,7 @@
 	Centre point	Център
 	Centre points	Центрове
 	Certificate	Сертификат
+template	Certificate	Сертификат
 	Certificate encryption will be applied when you save	Шифроването със сертификат ще бъде приложено при записване
 	Certificate Viewer	Преглед на сертификати
 	Certificates	Сертификати
@@ -508,6 +517,7 @@
 	Checking pages…	Проверка на страниците…
 	Checking the scanner…	Проверка на скенера…
 	Checking the structure… {n} objects so far	Проверка на структурата… досега {n} обекта
+template	Checklist	Контролен списък
 	Checkmark	Отметка
 	Choose a digital ID file	Изберете файл с цифров идентификатор
 	Choose a folder for the exported files	Изберете папка за експортираните файлове
@@ -530,8 +540,8 @@
 	Choose image…	Избор на изображение…
 	Choose individual tools	Избор на отделни инструменти
 	Choose new keys for {command}	Изберете нови клавиши за {command}
-	Choose paper by PDF page size	Избор на хартия според размера на PDF страницата
 	Choose Papel for .pdf files in Windows Settings.	Изберете Papel за файловете .pdf в настройките на Windows.
+	Choose paper by PDF page size	Избор на хартия според размера на PDF страницата
 	Choose photo…	Избор на снимка…
 	Choose raw file…	Избор на суров файл…
 	Choose reference…	Избор на образец…
@@ -655,6 +665,7 @@
 	Connected lines	Свързани линии
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Свързан през мрежата (уеб услуги). Опциите идват от този драйвер, не от USB.
 	Console	Конзола
+template	Contact details, choices and a signature	Данни за контакт, избори и подпис
 	Content copying	Копиране на съдържание
 	Content copying for accessibility	Копиране на съдържание за достъпност
 	Content Streams	Потоци на съдържанието
@@ -797,6 +808,7 @@
 	Crop scanner borders to the paper edge	Изрязване на сканираното до ръба на хартията
 	Cross	Кръстче
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Ключови думи, бележки и резюме в три зони
 	Currency symbol:	Символ за валута:
 	Current document	Текущ документ
 	Current page	Текуща страница
@@ -949,6 +961,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Структурата на документа осигурява логически ред на четене
 	Document timestamp	Времеви печат на документа
 	Document title is showing in title bar	Заглавието на документа се показва в заглавната лента
+	Document: {name}	Документ: {name}
 	Documents and view	Документи и изглед
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Документите с повече от 20 страници се нуждаят от отметки за навигация. Добавете отметки за основните раздели.
 	Does not match what was signed	Не съответства на подписаното
@@ -1115,6 +1128,7 @@ key	Esc	Esc
 	Expand tag	Разгъни тага
 	Expand top-level bookmarks	Разгъни отметките от първо ниво
 	Expand {folder}	Разгъни {folder}
+template	Expense report	Отчет за разходи
 	Expires {date}	Изтича на {date}
 	Explain	Обясни
 	Explorer selection exceeds the {size} MiB memory limit.	Изборът в Explorer надвишава ограничението от {size} MiB памет.
@@ -1315,6 +1329,7 @@ scroll speed	Fast	Висока
 	Format Studio…	Студио за форматиране…
 	Format text	Форматирай текст
 	Forms	Формуляри
+template	Forms	Формуляри
 	Forms & Signatures	Формуляри и подписи
 	Forms and signing	Формуляри и подписване
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Формулите и подобни нетекстови елементи се нуждаят от алтернативен текст. Добавете им алтернативен текст.
@@ -1375,8 +1390,8 @@ scroll speed	Fast	Висока
 	Hide layer	Скрий слоя
 	Hide menu bar	Скрий лентата с менюта
 	Hide Others	Скриване на останалите
-	Hide password	Скрий паролата
 	Hide Papel	Скрий Papel
+	Hide password	Скрий паролата
 	Hide template {name}	Скрий шаблон {name}
 	Hide toolbars	Скрий лентите с инструменти
 	Hide window controls	Скрий контролите на прозореца
@@ -1485,6 +1500,7 @@ key	Home	Home
 	Inverted page background	Фон на обърнатата страница
 	Inverted text	Обърнат текст
 	Invisible Rectangle	Невидим правоъгълник
+template	Invoice	Фактура
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Неравномерните таблици объркват навигацията по клетки. Дайте на всеки ред еднакъв брой клетки (като броите обединените).
 	is available	е налично
 	is not available yet	все още не е налично
@@ -1498,6 +1514,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	след премахването той още беше в документа, затова промяната е отменена
 	Item List	Списък с елементи
 	Item:	Елемент:
+template	Itemised expenses with a total to approve	Подробни разходи с обща сума за одобрение
+template	Itemised, with totals and payment notes	По позиции, с общи суми и бележки за плащане
 	Items marked Ready work today.	Елементите, отбелязани като „Готово“, работят още сега.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Скриптът му чете и полета, чиито имена съставя по време на изпълнение, затова тези четения не могат да бъдат проверени.
 	Its security settings don't allow copying pages	Настройките му за защита не позволяват копиране на страници
@@ -1505,8 +1523,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	Конзола за JavaScript
 	JavaScript console…	JavaScript конзола…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript е изключен (Настройки > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript е изключен (Настройки > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript е изключен (Настройки > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript е изключен от вашия администратор.
 	JavaScript, e.g. getField("total").value	JavaScript, напр. getField("total").value
 	JBIG2 (lossless)	JBIG2 (без загуби)
@@ -1563,6 +1581,7 @@ key	Home	Home
 	Less	Less
 	less than a minute left	остава по-малко от минута
 	Letter	Letter
+template	Letter	Писмо
 	LI must be a child of L	LI трябва да е дъщерен елемент на L
 	Light	Светъл
 	Light blue	Светлосиньо
@@ -1675,6 +1694,7 @@ key	Home	Home
 	Measurement snapping	Прилепване при измерване
 	Measuring tool	Инструмент за измерване
 	MEDIUM (70-89%)	СРЕДНА (70-89%)
+template	Meeting minutes	Протокол от заседание
 	Menu	Меню
 	Merge all windows	Обединяване на всички прозорци
 	Merge data files into spreadsheet…	Обедини файлове с данни в електронна таблица…
@@ -2083,6 +2103,16 @@ animation effects	On	Включени
 	Pages:	Страници:
 	Pages: {k} of {n}	Страници: {k} от {n}
 	Pan & zoom	Панорама и мащабиране
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel не беше затворен нормално. Тези документи имат автоматично записани промени:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel рисува без графичен процесор, затова може да е бавен. Обновяването на графичния драйвер може да помогне.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel запазва това, върху което работехте. Когато изборът на файлове заработи, изберете Опитай отново.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel търси библиотеките, които инсталират производителите на устройства. Изберете библиотека само ако устройството ви не е намерено.
+	Papel on GitHub	Papel в GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel отваря страницата на доставчика, където влизате с CPF, PIN и еднократен код.
+	Papel web page	Уебстраница на Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel работи офлайн. Без телеметрия, без акаунт и без обработка в облака, освен ако не добавите доставчик.
+	Papel {v} is available.	Налична е Papel {v}.
+	Papel's own	На Papel
 	Paper & Ink	Хартия и мастило
 	Paper size	Размер на хартията
 	Paper:	Хартия:
@@ -2126,19 +2156,10 @@ animation effects	On	Включени
 	PDF/A and standards advice	Съвети за PDF/A и стандартите
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel не беше затворен нормално. Тези документи имат автоматично записани промени:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel рисува без графичен процесор, затова може да е бавен. Обновяването на графичния драйвер може да помогне.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel запазва това, върху което работехте. Когато изборът на файлове заработи, изберете Опитай отново.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel търси библиотеките, които инсталират производителите на устройства. Изберете библиотека само ако устройството ви не е намерено.
-	Papel on GitHub	Papel в GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel отваря страницата на доставчика, където влизате с CPF, PIN и еднократен код.
-	Papel web page	Уебстраница на Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel работи офлайн. Без телеметрия, без акаунт и без обработка в облака, освен ако не добавите доставчик.
-	Papel {v} is available.	Налична е Papel {v}.
-	Papel's own	На Papel
 	People may need more time to respond. Check that nothing has a time limit.	Някои хора може да се нуждаят от повече време за отговор. Проверете дали нищо няма времево ограничение.
 	Permissions password	Парола за разрешения
 	Permitted actions after certifying	Разрешени действия след сертифициране
+template	Personal	Лични
 	Phone Number	Телефонен номер
 	Phone Numbers	Телефонни номера
 	Photometric	Фотометрия
@@ -2240,6 +2261,7 @@ animation effects	On	Включени
 	Privacy	Поверителност
 	Private data of other applications	Лични данни на други приложения
 	product (x)	произведението (x)
+template	Proof of payment, with the way it was paid	Доказателство за плащане с начина на плащане
 	Properties…	Свойства…
 	Protect & Standardize	Защита и стандартизация
 	Protect a PDF	Защити PDF
@@ -2261,6 +2283,7 @@ animation effects	On	Включени
 	Quit	Изход
 	Quit Papel	Изход от Papel
 	Quit {app}	Изход от {app}
+template	Quote	Оферта
 	Radio	Радиобутон
 	Radio button	Радиобутон
 	Radio Button Properties	Свойства на радиобутон
@@ -2300,6 +2323,7 @@ animation effects	On	Включени
 	Reason: 	Причина: 
 	Reasons: {reasons}	Причини: {reasons}
 	Reassign	Преназначаване
+template	Receipt	Разписка
 	Recent colours	Последни цветове
 	Recent files to keep	Recent files to keep
 	Recipients	Получатели
@@ -2351,6 +2375,7 @@ animation effects	On	Включени
 	Refresh lists scanners. It does not feed paper.	Опресни отново изброява скенерите. Не подава хартия.
 	Refresh plugins	Обновяване на плъгините
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Област в инчове. Оставете ширина или височина нула за цялата площ.
+template	Registration form	Регистрационен формуляр
 	Registration marks	Знаци за регистрация
 	Regularity	Регулярност
 	Reject	Отхвърли
@@ -2534,6 +2559,7 @@ animation effects	On	Включени
 	Run OCR	Стартирай OCR
 	Running action… file {d} of {t}	Изпълнение на действие… файл {d} от {t}
 	Runtime	Рантайм
+template	Résumé	Автобиография
 	Safety margin (pt)	Предпазно поле (pt)
 	Same as interface	Като интерфейса
 	Same as interface ({language})	Като интерфейса ({language})
@@ -2758,6 +2784,7 @@ animation effects	On	Включени
 	Set to current page ({n})	Задай текущата страница ({n})
 	Set to zero	Задай нула
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Настройки, които този източник предлага. Оставете контрола за стойността на драйвера.
+template	Seven days and a space for what matters	Седем дни и място за важното
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Няколко файла имат едно и също име, затова резултатите им биха се презаписали; нищо не е записано: {list}
 	Shadings	Преливания
 	Shared Field Properties	Общи свойства на полетата
@@ -2936,6 +2963,7 @@ document scrollbar width	Standard	Стандартна
 	Start	Начало
 action wizard	Start	Старт
 	Start Checking	Започни проверката
+template	Start from a template	Започнете от шаблон
 	Start page number	Начален номер на страница
 	Steps	Стъпки
 	Sticky note	Бележка
@@ -2958,6 +2986,7 @@ action wizard	Start	Старт
 	Stroke colour	Цвят на контура
 	Strong	Силна
 	Structure Info	Информация за структурата
+template	Study notes	Учебни бележки
 	Submit a form	Изпрати формуляр
 	Submit a form with GET	Изпрати формуляр (GET)
 	Submit FDF data	Изпращане на FDF данни
@@ -3288,6 +3317,7 @@ action wizard	Start	Старт
 	This document is trying to open a local file:	Този документ се опитва да отвори локален файл:
 	This document isn't in a folder yet: save it first	Този документ още не е в папка: първо го запазете
 	This document isn't password-protected	Този документ не е защитен с парола
+	This document's script is asking	Скриптът на този документ пита
 	This drawing exceeds the snapping limit; only the first paths are used.	Този чертеж надвишава ограничението за прилепване; използват се само първите контури.
 	This field is locked. Unlock it to change its properties.	Това поле е заключено. Отключете го, за да промените свойствата му.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Шрифтът на това поле не може да покаже „{c}“ ({code}), затова Papel показва ? на негово място. Стойността е запазена и другите програми за PDF преначертават полето по нея.
@@ -3332,6 +3362,7 @@ action wizard	Start	Старт
 	This printer only prints in black and white.	Този принтер печата само в черно и бяло.
 	This printer only prints one-sided.	Този принтер печата само от едната страна.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Драйверът на този принтер не приема настройки за двустранен печат от други програми и прилага собствената си настройка. Променете я от Свойства…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Тази заявка идва от документа, а не от Papel. Въвеждайте парола само ако имате доверие на този документ.
 	this signature can't be removed on its own	този подпис не може да се премахне самостоятелно
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	тази услуга за подписване не може да се използва: тя изисква вход с OAuth в браузър, който Papel все още не поддържа
 	This tab is already first	Този раздел вече е първи
@@ -3341,8 +3372,10 @@ action wizard	Start	Старт
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Този уеб адрес смесва букви от различни азбуки — често използван начин за имитиране на името на друг сайт.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Този уеб адрес използва букви от друга азбука, които може да изглеждат като познати.
 	Thumbnail size	Размер на миниатюрите
+template	Tick things off, with room for notes	Отбелязвайте задачите, с място за бележки
 	Tile scale:	Мащаб на плочките:
 	Timed responses	Времеви ограничения за отговор
+template	Timesheet	Присъствен лист
 	Timestamp	Времеви печат
 	Timestamp server	Сървър за времеви печати
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Времевите печати и информацията за отмяна изискват настолното приложение. Изключете ги от Предпочитания > Подписи, за да подпишете тук.
@@ -3530,6 +3563,7 @@ signature pad	Type	Въвеждане
 	Waiting in the printer's queue	Чака в опашката на принтера
 	watermark	воден знак
 	Weak	Слаба
+template	Weekly planner	Седмичен планер
 	Welcome to Papel	Добре дошли в Papel
 	What must go, and what the document is	Какво трябва да изчезне и какъв е документът
 	What takes up the space in this file, by kind of content.	Какво заема мястото в този файл, по вид съдържание.
@@ -3699,37 +3733,3 @@ document scrollbar width	Wide	Широка
 	…or paste the raw text here; # headings, - bullets	…или поставете суровия текст тук; # заглавия, - списъци
 	− Page {p}	− Страница {p}
 	−LOC	−LOC
-	This document's script is asking	Скриптът на този документ пита
-	Document: {name}	Документ: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Тази заявка идва от документа, а не от Papel. Въвеждайте парола само ако имате доверие на този документ.
-template	Start from a template	Започнете от шаблон
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Спокойни, готови страници, които можете да попълните веднага. Всяка е обикновен PDF с истински полета за формуляр.
-template	Business	Бизнес
-template	Forms	Формуляри
-template	Personal	Лични
-template	Invoice	Фактура
-template	Itemised, with totals and payment notes	По позиции, с общи суми и бележки за плащане
-template	Quote	Оферта
-template	An offer with terms and a place to accept it	Предложение с условия и място за приемането му
-template	Receipt	Разписка
-template	Proof of payment, with the way it was paid	Доказателство за плащане с начина на плащане
-template	Letter	Писмо
-template	A clean letterhead and a page to write on	Чист бланков заглавен ред и страница за писане
-template	Meeting minutes	Протокол от заседание
-template	Attendees, decisions and who does what by when	Присъстващи, решения и кой какво прави до кога
-template	Registration form	Регистрационен формуляр
-template	Contact details, choices and a signature	Данни за контакт, избори и подпис
-template	Timesheet	Присъствен лист
-template	A week of hours, day by day	Седмица часове, ден по ден
-template	Expense report	Отчет за разходи
-template	Itemised expenses with a total to approve	Подробни разходи с обща сума за одобрение
-template	Résumé	Автобиография
-template	A calm two-column page about you	Спокойна страница в две колони за вас
-template	Weekly planner	Седмичен планер
-template	Seven days and a space for what matters	Седем дни и място за важното
-template	Checklist	Контролен списък
-template	Tick things off, with room for notes	Отбелязвайте задачите, с място за бележки
-template	Study notes	Учебни бележки
-template	Cues, notes and a summary, in three zones	Ключови думи, бележки и резюме в три зони
-template	Certificate	Сертификат
-template	A landscape page to recognise an achievement	Хоризонтална страница за признание на постижение

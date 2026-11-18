@@ -26,6 +26,7 @@
 	3. Start enforcement	3. Покретање заштите
 	<< Less	<< Мање
 	<< Remove	<< Уклони
+@msg	a diagram holds at most {MAX_ITEMS} items	дијаграм може да садржи највише {MAX_ITEMS} ставки
 	a drawing canvas can't be ungrouped	платно за цртање не може да се разгрупише
 	a drawing canvas can't go inside a text box	платно за цртање не може да се стави у оквир за текст
 	A file dialog is already open.	Дијалог за фајлове је већ отворен.
@@ -52,6 +53,8 @@
 	Accessibility Pane	Окно приступачности
 	Account	Налог
 	Add >>	Додај >>
+	Add a language	Додај језик
+	Add a language…	Додај језик…
 	Add a Table	Додај табелу
 	Add at least one field.	Додајте бар једно поље.
 	Add Chart Element	Додај елемент графикона
@@ -91,11 +94,13 @@
 	Address\nBlock	Блок\nадресе
 	Advanced Find	Напредна претрага
 	Advanced Find…	Напредна претрага…
+	Afrikaans	африканс
 	After:	После:
 	Agents	Агенти
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Агенти повезани са Letra-ом могу да вам приказују поруке преко асистента. Када су утишани, обавештавају се да то не желите.
 	Ah, Latin. The language of deadlines.	А, латински. Мртав језик — матерњи језик крајњих рокова.
 	Ah, the editing phase. My favourite. Very decisive.	А, фаза уређивања. Моја омиљена. Веома одлучно.
+	Albanian	албански
 	Align Bottom Center	Поравнај доле по средини
 	Align Bottom Left	Поравнај доле лево
 	Align Bottom Right	Поравнај доле десно
@@ -127,8 +132,10 @@
 	Alt:	Алт. текст:
 	Alt\nText	Алтернативни\nтекст
 	an agent	агент
+	An installed Language pack is used after this folder.	Инсталирани језички пакет користи се после овог фолдера.
 	And	И
 	Angle	Угао
+	Angola	Ангола
 	Animate the caret (it glides and fades)	Анимирај курсор (клизи и постепено се гаси)
 	Animation effects:	Ефекти анимације:
 	Annoying	Досадно
@@ -147,6 +154,9 @@
 	Arabic	Арапски
 	Arch Down	Лук надоле
 	Arch Up	Лук нагоре
+	Argentina	Аргентина
+	Armenian	јерменски
+	Arrange All	Распореди све
 	Arrange\nAll	Распореди\nсве
 	Article I.	Члан I.
 	Artistic Effects	Уметнички ефекти
@@ -162,6 +172,8 @@
 	Atmosphere	Атмосфера
 	Attach Template	Приложи шаблон
 	Attach…	Приложи…
+	Australia	Аустралија
+	Austria	Аустрија
 	AutoCorrect	Аутоматска исправка
 	AutoCorrect Options	Опције аутоматске исправке
 	AutoFit	Аутоматско уклапање
@@ -205,6 +217,9 @@
 	Before:	Пре:
 	Beginning of Word	Почетак речи
 	Behind Text	Иза текста
+	Belarus	Белорусија
+	Belarusian	белоруски
+	Belgium	Белгија
 	Below text	Испод текста
 	Below the item	Испод ставке
 	Between	Између пасуса
@@ -217,6 +232,7 @@
 	Blue:	Плава:
 	Body Text	Основни текст
 	Bold choice. Ctrl+Z is right there if you need it.	Храбар избор. Ctrl+Z је ту ако затреба.
+	Bolivia	Боливија
 	Book	Књига
 	Book title	Наслов књиге
 	Bookmark	Обележивач
@@ -226,6 +242,8 @@
 	Border\nPainter	Копирање\nивица
 	Borders and Shading	Ивице и сенчење
 	Borders and Shading…	Ивице и сенчење…
+	Bosnia and Herzegovina	Босна и Херцеговина
+	Bosnian	босански
 	Both Sides	Обе стране
 	Bottom Border	Доња ивица
 	Bottom Left Cell	Доња лева ћелија
@@ -234,19 +252,24 @@
 	Bottom Right Cell	Доња десна ћелија
 	Box	Оквир
 	Bracket	Заграда
+	Brazil	Бразил
 	Breaks	Прекиди
 	Browse in Letra…	Потражи у Letra-у…
 	Building Block Gallery Content Control	Контрола садржаја за галерију градивних блокова
+	Built in	Уграђено
 	Built-In	Уграђено
 	Built-in style	Уграђени стил
 	Built-in styles can't be deleted.	Уграђени стилови не могу да се обришу.
+	Bulgarian	бугарски
 	Bullet Library	Библиотека ознака
 	Bullets	Ознаке
 	By author	По аутору
+	Cabo Verde	Зеленортска Острва
 	Calendar	Календар
 	Can't be deleted	Не може да се избрише
 	Can't find a command? Press {key} and type what you want to do.	Не можете да нађете команду? Притисните {key} и откуцајте шта желите да урадите.
 	can't split at the first row	табела не може да се подели код првог реда
+	Canada	Канада
 	Canvas Member	Члан платна
 	Capitalize Each Word	Велико почетно слово сваке речи
 	Capitalize first letter of sentences	Велико прво слово реченице
@@ -259,6 +282,8 @@
 	Careful, any further back and we'll undo the invention of paper.	Пажљиво, још мало уназад и опозваћемо проналазак папира.
 	Caret Character	Знак капице
 	Case changes	Промене величине слова
+	Catalan	каталонски
+	Catalan (Valencian)	каталонски (валенсијски)
 	Categories	Категорије
 	Categories:	Категорије:
 	Category {n}	Категорија {n}
@@ -313,6 +338,8 @@
 	Checked symbol	Симбол за потврђено
 	Chevron Down	Шеврон надоле
 	Chevron Up	Шеврон нагоре
+	Chile	Чиле
+	China	Кина
 	Chinese (Simplified)	Кинески (поједностављени)
 	Chinese (Traditional)	Кинески (традиционални)
 	Choose a command	Изаберите команду
@@ -346,6 +373,7 @@
 	Collapse Selection	Скупи избор
 	Collate copies	Сложи копије
 	Collect entries from:	Ставке узети из:
+	Colombia	Колумбија
 	Color model:	Модел боја:
 	Color only	Само боја
 	Color: {color}	Боја: {color}
@@ -398,6 +426,7 @@
 	Correct accidental usage of cAPS LOCK key	Исправи случајно укључен cAPS LOCK
 	Correct TWo INitial CApitals	Исправи ДВа ПОчетна велика слова
 	Corrections	Исправке
+	Costa Rica	Костарика
 	Couldn't download {name}: {error}	Преузимање {name} није успело: {error}
 	Couldn't make Letra the default: {error}	Letra није могао да постане подразумевана апликација: {error}
 	Couldn't open {path}: {error}	Није могуће отворити {path}: {error}
@@ -415,10 +444,7 @@
 	Croatian	Хрватски
 	Cross-reference	Унакрсна референца
 	Cross-reference:	Унакрсна референца:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} почиње нову страницу. Много уредније него притискати Enter док се не деси.
-	{key} finds and replaces text, formatting and special characters.	{key} проналази и замењује текст, обликовање и специјалне знакове.
-	{key} turns the selected text into a link.	{key} претвара изабрани текст у везу.
-	{key} counts your words, characters and paragraphs.	{key} броји ваше речи, знакове и пасусе.
+	Cuba	Куба
 	Current Position	Тренутни положај
 	Current record	Тренутни запис
 	Current style: {style}	Тренутни стил: {style}
@@ -439,6 +465,7 @@
 	Customize Ribbon	Прилагоди траку
 	Customize the Ribbon…	Прилагоди траку…
 	Cycle	Циклус
+	Cyprus	Кипар
 	Czech	Чешки
 	Danish	Дански
 	Dark Mode	Тамни режим
@@ -453,6 +480,8 @@
 	Day	Дан
 	Decimal	Децимални
 	Decorative objects only add visual interest: screen readers skip them.	Декоративни објекти само доприносе изгледу: читачи екрана их прескачу.
+	Decorative Text	Украсни текст
+	Decorative Text Styles	Стилови украсног текста
 	Decrease Indent	Смањи увлачење
 	Deep	Дубок
 	Default formatting	Подразумевано обликовање
@@ -489,9 +518,13 @@
 	Detect language automatically	Аутоматски препознај језик
 	Developer	Програмер
 	development build	развојна верзија
+	Diagram	Дијаграм
+	Diagram Design	Дизајн дијаграма
+	Diagram Styles	Стилови дијаграма
 	Dictate	Диктирање
 	Dictionaries	Речници
 	Dictionaries folder:	Фасцикла речника:
+	Dictionary files	Датотеке речника
 	Different First Page	Другачија прва страна
 	Different Odd & Even Pages	Другачије непарне и парне стране
 	Direct formatting	Директно форматирање
@@ -525,6 +558,7 @@
 	Documents you open will show up here.	Документи које отворите појавиће се овде.
 	Does not contain	Не садржи
 	DOI	DOI
+	Dominican Republic	Доминиканска Република
 	Don't add space between paragraphs of the same style	Без размака између пасуса истог стила
 	Don't capitalize after:	Без великог слова после:
 	Don't hyphenate	Без дељења речи
@@ -541,6 +575,7 @@
 	Double strikethrough	Дупло прецртано
 	Double Underline	Дупло подвучено
 	Doughnut	Прстенасти
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Преузимање је искључено. Клик на „Додај језик…“ или „Инсталирај“ укључује га: тада Letra преузима језичке пакете и фонтове са GitHub-а.
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Превуците правоугаоник да нацртате табелу или линију преко ћелија да их поделите. Esc завршава.
 	Draw Ink	Цртај мастилом
 	Draw Table	Нацртај табелу
@@ -555,7 +590,9 @@
 	Drop-Down List Content Control	Контрола садржаја за падајућу листу
 	Dropped	У тексту
 	Drops all formatting and pastes plain text.	Уклања све форматирање и лепи обичан текст.
+	Dutch, Nederlands or nl	Холандски, Nederlands или nl
 	E-mail Messages	Поруке е-поште
+	Ecuador	Еквадор
 	Edit Comment	Уреди коментар
 	Edit Data	Уреди податке
 	Edit Document	Уреди документ
@@ -578,6 +615,8 @@
 	Editing — edit the document directly	Уређивање — мењајте документ директно
 	Edition	Издање
 	Editor	Уредник
+	Egypt	Египат
+	El Salvador	Салвадор
 	Elbow Arrow Connector	Угаони конектор са стрелицом
 	Elbow Connector	Угаони конектор
 	Enclose Characters	Уоквири знакове
@@ -597,6 +636,7 @@
 	English (South Africa)	Енглески (Јужна Африка)
 	English (United Kingdom)	Енглески (Велика Британија)
 	English (United States)	Енглески (САД)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Енглески, језици овог документа и сваки инсталирани језички пакет. Језички пакети додају речнике за правопис и дељење речи.
 	Engrave	Урезано
 	Enlarge symbol	Увећај симбол
 	Enter a number.	Унесите број.
@@ -615,8 +655,10 @@
 	Equation Info	Информације о формули
 	Equation Number	Број формуле
 	Equation Options	Опције формуле
+	Equatorial Guinea	Екваторијална Гвинеја
 	Erase Ink	Обриши мастило
 	Errors ({n})	Грешке ({n})
+	Esperanto	есперанто
 	Estonian	Естонски
 	Even Banded Columns	Парне тракасте колоне
 	Even Banded Rows	Парни тракасти редови
@@ -635,8 +677,6 @@
 	Export Page as PNG	Извези страну као PNG
 	Extend Selection	Прошири избор
 	Extend Selection by Units	Прошири избор по јединицама
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} понавља последњу радњу. Форматирање десет наслова одједном постаје један клик и девет притисака.
-	{key} checks the spelling and grammar of the whole document.	{key} проверава правопис и граматику целог документа.
 	Faster: {command} is {key} on the keyboard.	Брже: {command} је {key} на тастатури.
 	Field code:	Код поља:
 	Field Codes	Кодови поља
@@ -667,6 +707,7 @@
 	Finish & Merge	Заврши и споји
 	Finish &\nMerge	Заврши\nи споји
 	Finished	Завршено
+	Finland	Финска
 	Finnish	Фински
 	First Column	Прва колона
 	First line	Први ред
@@ -707,6 +748,7 @@
 	Forward	Напред
 	Fraction	Разломак
 	Fractions (1/2) as fraction characters (½)	Разломци (1/2) као знакови разломка (½)
+	France	Француска
 	French (France)	Француски (Француска)
 	From Bottom Left Corner	Из угла доле лево
 	From Bottom Right Corner	Из угла доле десно
@@ -722,9 +764,13 @@
 	Full\nScreen	Цео\nекран
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Занимљивост: празна страница је само нацрт коме још нико није рекао шта ће бити.
 	Function	Функција
+	Galician	галицијски
 	Gallery	Галерија
+	Georgian	грузијски
 	German (Germany)	Немачки (Немачка)
+	Germany	Немачка
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Преузима списак језичких пакета, затим пакет овог језика ако постоји.
 	Glow Colors	Боје сјаја
 	Go Back	Врати се назад
 	Go To	Иди на
@@ -741,6 +787,7 @@
 	Gradient	Прелив
 	Gradient fill	Преливајућа попуна
 	Gradient stops	Тачке прелива
+	Grammar built in	Граматика је уграђена
 	Greater than	Веће од
 	Greater than or equal	Веће или једнако
 	Greek	Грчки
@@ -749,6 +796,7 @@
 	Greeting\nLine	Ред\nпоздрава
 	Gridlines	Линије мреже
 	Grow Font 1 Point	Увећај фонт за 1 тачку
+	Guatemala	Гватемала
 	H:	В:
 	Hanging Indent	Увлачење висеће линије
 	Header	Заглавље
@@ -779,12 +827,15 @@
 	Highlight\nMerge Fields	Истакни\nпоља за спајање
 	Highlighter	Маркер
 	Home folder	Лична фасцикла
+	Honduras	Хондурас
+	Hong Kong SAR	Хонгконг САР
 	Horizontal Line	Хоризонтална линија
 	How many pages the whole document has	Број страница у документу
 	How many pages this section has	Број страница у одељку
 	How many words the document holds	Број речи у документу
 	HTML Format	HTML формат
 	Hue:	Нијанса:
+	Hungarian	мађарски
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Hunspell .aff и .dic датотеке из ове фасцикле (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) користе се пре системских.
 	Hyphenate at:	Подели на:
 	Hyphenate words in CAPS	Дели речи написане ВЕЛИКИМ СЛОВИМА
@@ -795,6 +846,7 @@
 	I'd write something myself, but I'm all nib and no ink.	И сам бих нешто написао, али ја сам перо без мастила. Сав у притиску, а ни слова.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	исландски
 	Icon Color	Боја иконице
 	Icons	Иконице
 	If…Then…Else	Ако…Онда…Иначе
@@ -826,6 +878,7 @@
 	Indents	Увлачења
 	Indents and Spacing	Увлачења и размаци
 	Index and Tables	Индекси и табеле
+	India	Индија
 	Indonesian	Индонежански
 	Initial column width:	Почетна ширина колоне:
 	Initials:	Иницијали:
@@ -847,6 +900,7 @@
 	Insert Columns to the Left	Уметни колоне лево
 	Insert Columns to the Right	Уметни колоне десно
 	Insert Date Field	Уметни поље датума
+	Insert Diagram	Уметни дијаграм
 	Insert Endnote	Уметни ендноту
 	Insert Footnote	Уметни фусноту
 	Insert Hyperlink	Уметни хипервезе
@@ -882,6 +936,7 @@
 	Inside Vertical Border	Унутрашња вертикална ивица
 	Inside:	Унутра:
 	Inspect Styles at Selection	Прегледај стилове избора
+	Install spelling ({size})	Инсталирај правопис ({size})
 	Institution	Институција
 	Integral	Интеграл
 	Interface language:	Језик интерфејса:
@@ -890,14 +945,22 @@
 	Interface\nTheme	Тема\nинтерфејса
 	Internet addresses as links	Интернет адресе као везе
 	Ionosphere	Јоносфера
+	Iraq	Ирак
+	Ireland	Ирска
+	Irish	ирски
 	Is blank	Празно
 	Is not blank	Није празно
 	Issue	Број
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Изгледа да пишете писмо. Да ли вам треба коверта за њега или шаблон писма за почетак?
+	Italy	Италија
+	Its dictionary couldn't be read: {reason}	Његов речник није могао да се прочита: {reason}
+	Jamaica	Јамајка
 	Join the ArtCraft community on Discord	Придружите се ArtCraft заједници на Discord-у
 	Join us on Discord: discord.gg/artcraft	Придружите нам се на Discord-у: discord.gg/artcraft
+	Jordan	Јордан
 	Journal	Часопис
 	Justified	Обострано поравнато
+	Kazakhstan	Казахстан
 	Keep Lines Together	Задржи редове заједно
 	Keep lines together	Задржи редове заједно
 	Keep me around	Остани
@@ -909,6 +972,7 @@
 	Kerning for fonts:	Кернинг фонтова:
 	Keyboard shortcuts:	Пречице на тастатури:
 	Keys for this command:	Тастери за ову команду:
+	Kuwait	Кувајт
 	Label changes with:	Означи измене са:
 	Label:	Ознака:
 	Language Preferences…	Језичке поставке…
@@ -920,6 +984,7 @@
 	Last Record	Последњи запис
 	Last, First; Last, First	Презиме, Име; Презиме, Име
 	Latin text font:	Фонт латиничног текста:
+	Latvian	летонски
 	Layout Summary	Преглед распореда
 	Layouts	Распореди
 	Leader	Попуна
@@ -929,6 +994,7 @@
 	Leave the equation (Esc)	Напусти једначину (Esc)
 	leave the equation first	прво изађите из једначине
 	Leave the label out of the caption	Изостави ознаку из натписа
+	Lebanon	Либан
 	Left Border	Лева ивица
 	Left border	Лева ивица
 	Left indent	Увлачење слева
@@ -940,11 +1006,14 @@
 	Legend	Легенда
 	Less than	Мање од
 	Less than or equal	Мање или једнако
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra је сада подразумевана апликација за Word документе.
 	Letter headings	Наслови по словима
 	Letter template	Шаблон писма
 	Letters	Писма
 	Level {n}	Ниво {n}
 	Levels:	Нивои:
+	Liechtenstein	Лихтенштајн
 	Light Variations	Светле варијанте
 	Light with Outline	Светло са контуром
 	Limit and\nLog	Лимес и\nлогаритам
@@ -985,6 +1054,7 @@
 	List entries	Ставке листе
 	Lit from Bottom	Осветљен одоздо
 	Lit from Top	Осветљен одозго
+	Lithuanian	литвански
 	Load System Installed Fonts…	Учитај инсталиране системске фонтове…
 	Loaded {count} system fonts.	Учитано системских фонтова: {count}.
 	Local font access is not supported by your browser.	Ваш прегледач не подржава приступ локалним фонтовима.
@@ -994,6 +1064,9 @@
 	Lock Fields	Закључај поља
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: јер праве речи још седе у кафићу.
 	Lum:	Осветљеност:
+	Luxembourg	Луксембург
+	Macao SAR	Макао САР
+	Macedonian	македонски
 	Macros	Макрои
 	Made from the author and year when empty	Ако је празно, прави се од аутора и године
 	Magazine or newspaper article	Чланак у магазину или новинама
@@ -1002,6 +1075,7 @@
 	Main entry:	Главна ставка:
 	Make Letra the default for Word documents…	Постави Letra као подразумевану апликацију за Word документе…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Повећава или смањује траку, меније и дијалоге. Аутоматски прати скалирање екрана у систему; 100% је један пиксел екрана по тачки. Зумирање документа је засебно.
+	Malaysia	Малезија
 	Manage Sources	Управљај изворима
 	Manage Styles	Управљање стиловима
 	Manage Styles…	Управљање стиловима…
@@ -1035,6 +1109,7 @@
 	Merge Formatting	Споји форматирање
 	Merge Record #	Број записа спајања
 	Mesosphere	Мезосфера
+	Mexico	Мексико
 	Mirror indents	Пресликај увлачења
 	Mirror margins	Пресликане маргине
 	Mirrored	Зрцаљено
@@ -1046,6 +1121,8 @@
 	Modify Table Style…	Измени стил табеле…
 	Modify…	Измени…
 	Mon	Пон
+	Monaco	Монако
+	Montenegro	Црна Гора
 	Month	Месец
 	More >>	Више >>
 	More Colors…	Још боја…
@@ -1057,6 +1134,7 @@
 	More tabs	Још картица
 	More templates →	Још шаблона →
 	More Underlines…	Још подвлачења…
+	Morocco	Мароко
 	Move in Equation	Кретање у формули
 	Move or Resize	Помери или промени величину
 	Move Paragraph Down	Помери пасус надоле
@@ -1072,6 +1150,7 @@
 	Moved to	Премештено овде
 	Moved to:	Премештено овде:
 	Moves	Премештања
+	Mozambique	Мозамбик
 	Multilevel List	Вишенивоска листа
 	Multilevel List Library	Библиотека вишенивоских листа
 	Multiple Pages	Више страна
@@ -1082,16 +1161,18 @@
 	Narrow  {size} all	Уске  {size} свуда
 	Nature	Природа
 	Navigation Pane	Окно за навигацију
+	Netherlands	Холандија
+	New blank documents are written in this language	Нови празни документи пишу се на овом језику
 	New Comment	Нови коментар
 	New comments and tracked changes are recorded under this name and these initials.	Нови коментари и праћене измене бележе се под овим именом и иницијалима.
 	New Documents Based on This Template	Нови документи засновани на овом шаблону
 	New documents based on this template	Нови документи засновани на овом шаблону
+	New documents will use Letra's built-in formatting.	Нови документи ће користити уграђено обликовање програма Letra.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Нови документи ће користити уграђено обликовање програма Letra. Сачувана подразумевана подешавања не могу да се поврате. Вратити?
 	New documents will use this font.	Нови документи ће користити овај фонт.
 	New documents will use this page setup.	Нови документи ће користити ово подешавање стране.
 	New documents will use this paragraph formatting.	Нови документи ће користити ово обликовање пасуса.
 	New documents will use this style.	Нови документи ће користити овај стил.
-	New documents will use Letra's built-in formatting.	Нови документи ће користити уграђено обликовање програма Letra.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Нови документи ће користити уграђено обликовање програма Letra. Сачувана подразумевана подешавања не могу да се поврате. Вратити?
 	New Drawing Canvas	Ново платно за цртање
 	New Entry	Нова ставка
 	New Label	Нова ознака
@@ -1102,6 +1183,7 @@
 	New Table Style	Нови стил табеле
 	New Table Style…	Нови стил табеле…
 	New word	Нова реч
+	New Zealand	Нови Зеланд
 	New\nComment	Нови\nкоментар
 	New\nWindow	Нови\nпрозор
 	Next Comment	Следећи коментар
@@ -1113,6 +1195,7 @@
 	Next sentence	Следећа реченица
 	Nib floats over the window with tips and the occasional remark.	Ниб лебди изнад прозора са саветима и понеком примедбом.
 	Nib, your assistant. Drag to move; right-click for options.	Ниб, ваш асистент. Превуците да бисте га померили; десни клик за опције.
+	Nicaragua	Никарагва
 	No accessibility issues found.	Није пронађен ниједан проблем приступачности.
 	No Border	Без ивице
 	No changes (read only)	Без измена (само за читање)
@@ -1127,8 +1210,11 @@
 	No grid	Без мреже
 	No header row	Без реда заглавља
 	No icons match your search.	Ниједна иконица не одговара претрази.
+	No language matches your search.	Ниједан језик не одговара вашој претрази.
+	No languages to show yet.	Још нема језика за приказ.
 	No Markup	Без измена
 	No model credits were built into this copy.	Ова верзија не садржи заслуге за AI моделе.
+	No other Letra windows are open.	Нема других отворених Letra прозора.
 	No Outline	Без контуре
 	No Paragraph Space	Без размака пасуса
 	No printers found. Configure a system printer or export a PDF.	Нису пронађени штампачи. Подесите системски штампач или извезите PDF.
@@ -1139,6 +1225,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Правописни речник за {language} није инсталиран, па се текст не проверава. Letra тражи Hunspell речник {name} у фасцикли WORDCRAFT_DICTIONARIES и на уобичајеним системским локацијама.
 	No templates match your search.	Ниједан шаблон не одговара претрази.
 	No Transform	Без трансформације
+	No watermark	Без воденог жига
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Још нема речи. Додај у речник на погрешно написаној речи ставља је овде.
 	No-Width Non Break	Недељиви знак нулте ширине
 	No-Width Optional Break	Опциони прелом нулте ширине
@@ -1150,8 +1237,10 @@
 	Normal Word Document	Обичан Word документ
 	North	Север
 	Norwegian (Bokmål)	Норвешки (букмол)
+	Norwegian (Nynorsk)	норвешки (њунорск)
 	Not	Није
 	Not available right now	Тренутно недоступно
+	Not available yet	Још није доступно
 	not editing an equation	не уређује се ниједна једначина
 	Not equal to	Није једнако
 	Not linked: click a text box	Није повезано: кликните поље за текст
@@ -1197,8 +1286,8 @@
 	Offset: Top Left	Помак: горе лево
 	Offset: Top Right	Помак: горе десно
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Стари тастери менија: Alt, {keys}. Наставите да куцате или притисните Esc да откажете.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Укључено: курсор клизи на ново место док куцате или користите стрелице, а његово трептање се постепено гаси. Искључено: скаче и трепће нагло.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Укључено: Letra се отвара на Фајл › Почетак, са празним документом, шаблонима и недавним документима. Искључено: отвара празан документ.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Укључено: курсор клизи на ново место док куцате или користите стрелице, а његово трептање се постепено гаси. Искључено: скаче и трепће нагло.
 	One	Једна
 	One label per recipient	Једна налепница по примаоцу
 	One line per item. Enter adds an item.	Један ред по ставци. Enter додаје ставку.
@@ -1271,6 +1360,7 @@
 	Page\nNumber	Број\nстране
 	Pages like 1-3, 5	Странице попут 1-3, 5
 	Pages of bookmark:	Странице обележивача:
+	Panama	Панама
 	Paper size:	Величина папира:
 	Paragraph Character	Симбол пасуса
 	Paragraph Details	Детаљи пасуса
@@ -1283,6 +1373,7 @@
 	Paragraph Up	Пасус нагоре
 	Paragraphs	Пасуси
 	Paragraph…	Пасус…
+	Paraguay	Парагвај
 	Password:	Лозинка:
 	Paste (⌘V)	Налепи (⌘V)
 	Paste All	Налепи све
@@ -1300,9 +1391,12 @@
 	Pens	Пера
 	People	Људи
 	Periodical	Периодика
+	Persian	персијски
 	Personal	Лични
 	Personal Templates	Лични шаблони
 	Personalize	Персонализација
+	Peru	Перу
+	Philippines	Филипини
 	Phonetic Guide	Фонетски водич
 	pi	pi
 	Pick a custom group (New Group makes one)	Изаберите прилагођену групу (Нова група прави једну)
@@ -1312,6 +1406,7 @@
 	Picture Content Control	Контрола садржаја за слику
 	Picture Format	Формат слике
 	Picture Styles	Стилови слике
+	Picture watermark	Водени жиг са сликом
 	Pictures	Слике
 	Pie	Кружни
 	Place in This Document	Место у овом документу
@@ -1321,8 +1416,10 @@
 	Play/Pause	Пусти/паузирај
 	Points and above	пт и више
 	Polish	Пољски
+	Portugal	Португалија
 	Portuguese (Brazil)	Португалски (Бразил)
 	Portuguese (Portugal)	Португалски (Португалија)
+	Possible spelling mistake	Могућа правописна грешка
 	Postal Code	Поштански број
 	Preferred width:	Жељена ширина:
 	Preserve formatting during updates	Сачувај обликовање при ажурирању
@@ -1365,8 +1462,10 @@
 	Protect Document	Заштити документ
 	pt	пт
 	Publisher	Издавач
+	Puerto Rico	Порторико
 	Put the caret in a content control first.	Прво поставите курсор у контролу садржаја.
 	Put the default commands back on the Quick Access Toolbar?	Вратити подразумеване команде на траку са алаткама за брзи приступ?
+	Qatar	Катар
 	Quick Access Toolbar	Трака за брзи приступ
 	Quick Parts	Брзи делови
 	Quick Tables	Брзе табеле
@@ -1433,14 +1532,6 @@
 	Remove Table of Contents	Уклони садржај
 	Remove the control once edited	Уклони контролу после уређивања
 	Remove Watermark	Уклони водени жиг
-	No watermark	Без воденог жига
-	Picture watermark	Водени жиг са сликом
-	Text watermark	Текстуални водени жиг
-	Select Picture…	Изабери слику…
-	Washout	Избледело
-	Semitransparent	Полутранспарентно
-	Transparency:	Транспарентност:
-	Select a picture first.	Прво изаберите слику.
 	Rename Document	Преименуј документ
 	Reopen	Поново отвори
 	Repeat as header row on each page	Понови као ред заглавља на свакој страници
@@ -1511,6 +1602,7 @@
 	Ruby text:	Руби текст:
 	Rules	Правила
 	Run-in	У низу
+	Russia	Русија
 	Résumé	Радна биографија
 	Sat:	Засићеност:
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	Сачувај копију у другом формату. Штампање иде преко PDF-а који можете одштампати из било ког прегледача.
@@ -1535,6 +1627,7 @@
 	Search for templates	Претражи шаблоне
 	Search icons	Претражи иконице
 	Search Options	Опције претраге
+	Search:	Тражи:
 	Section 1.01	Одељак 1.01
 	Section Break	Прекид одељка
 	Section Breaks	Прекиди одељака
@@ -1546,14 +1639,17 @@
 	See	Види
 	select a chart first	прво изаберите графикон
 	select a connector first	прво изаберите линију за повезивање
+	select a diagram first	прво изаберите дијаграм
 	select a drawing canvas first	прво изаберите платно за цртање
 	select a floating picture or shape first	прво изаберите плутајућу слику или облик
 	select a group first	прво изаберите групу
 	select a picture first	прво изаберите слику
+	Select a picture first.	Прво изаберите слику.
 	select a picture or shape first	прво изаберите слику или облик
 	Select a picture, shape, chart or table to describe it.	Изаберите слику, облик, графикон или табелу да бисте их описали.
 	Select a printer	Изаберите штампач
 	select a shape first	прво изаберите облик
+	select a shape or decorative text first	прво изаберите облик или украсни текст
 	Select a shape, text box or drawing canvas to format its fill.	Изаберите облик, оквир за текст или платно за цртање да бисте форматирали попуну.
 	select a SmartArt graphic first	прво изаберите SmartArt графику
 	select a text box first	прво изаберите оквир за текст
@@ -1563,6 +1659,7 @@
 	Select Heading and Content	Изабери наслов и садржај
 	Select Line	Изабери ред
 	Select Paragraph	Изабери пасус
+	Select Picture…	Изабери слику…
 	Select Range	Изабери опсег
 	Select Recipients	Изабери примаоце
 	select recipients first	прво изаберите примаоце
@@ -1582,6 +1679,7 @@
 	Selected Fields	Изабрана поља
 	Selected text	Изабрани текст
 	Selection Pane	Окно избора
+	Semitransparent	Полутранспарентно
 	Send the document straight to the system print dialog, or save a copy in another format below.	Шаље документ директно на системски дијалог за штампу, или сачувајте копију у другом формату испод.
 	Sentence	Реченица
 	Sentence case.	Велико слово на почетку реченице.
@@ -1593,9 +1691,11 @@
 	Series name	Назив серије
 	Series {n}	Серија {n}
 	Set As Default	Постави као подразумевано
+	Set as default	Постави као подразумевано
 	Set As Default (Font)	Постави као подразумевано (Фонт)
 	Set As Default (Page Setup)	Постави као подразумевано (Подешавање стране)
 	Set As Default (Paragraph)	Постави као подразумевано (Пасус)
+	Set as Default Language	Постави као подразумевани језик
 	Set Caret	Постави курсор
 	Set Character Formatting	Постави форматирање знакова
 	Set Date	Постави датум
@@ -1610,7 +1710,6 @@
 	Shape Format	Формат облика
 	Shape Outline	Контура облика
 	Shape Styles	Стилови облика
-	{key} starts a new line without starting a new paragraph.	{key} почиње нови ред без започињања новог пасуса.
 	Shift+Tab	Shift+Tab
 	Shipping labels	Налепнице за пошиљке
 	Shortcut key:	Пречица на тастатури:
@@ -1670,6 +1769,7 @@
 	Side to Side	Једно поред другог
 	Side\nto Side	Једно\nпоред другог
 	Signature Line	Ред за потпис
+	Singapore	Сингапур
 	Single	Једноструко
 	Single Closing Quote	Затворени једноструки наводник
 	Single label	Једна налепница
@@ -1685,6 +1785,8 @@
 	Skip Record If…	Прескочи запис ако…
 	Slant Down	Нагиб надоле
 	Slant Up	Нагиб нагоре
+	Slovak	словачки
+	Slovenian	словеначки
 	Small caps	капителке
 	Smart quotes instead of straight quotes	Типографски наводници уместо правих
 	SmartArt	SmartArt
@@ -1705,6 +1807,7 @@
 	Source type:	Врста извора:
 	Sources in this document:	Извори у овом документу:
 	South	Југ
+	South Africa	Јужноафричка Република
 	Space	Размак
 	Space after	Размак после
 	Space after: {pt} pt	Размак после: {pt} пт
@@ -1712,6 +1815,7 @@
 	Space before/after:	Размак пре/после:
 	Space before: {pt} pt	Размак пре: {pt} пт
 	Spacing (pt):	Размак (пт):
+	Spain	Шпанија
 	Spanish (Mexico)	Шпански (Мексико)
 	Spanish (Spain)	Шпански (Шпанија)
 	Special Characters	Специјални знакови
@@ -1758,11 +1862,18 @@
 	Suggested	Предлози
 	Sum	Збир
 	Suppress line numbers	Без бројева редова
+	Swahili	свахили
 	Swap footnotes and endnotes	Замени фусноте и ендноте
 	Swedish	Шведски
 	Switch Modes	Промени режим
+	Switch Windows	Промени прозор
 	Switch\nModes	Промени\nрежим
+	Switch\nWindows	Промени\nпрозор
+	Switzerland	Швајцарска
+	Synchronous Scrolling	Синхроно померање
 	Synonyms	Синоними
+	Syria	Сирија
+	System dictionary	Системски речник
 	Tab Character	Знак табулатора
 	Tab character	Знак табулатора
 	Tab characters	Знакови табулатора
@@ -1787,8 +1898,10 @@
 	Tabs…	Табулатори…
 	Tabular List	Табеларна листа
 	Tag	Ознака
+	Taiwan	Тајван
 	Take the last match on the page	Узми последње подударање на страници
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Полако. Страница не иде никуд. Не идем ни ја. Никад.
+	Tamil	тамилски
 	TC entry fields	Поља ставки TC
 	Technology	Технологија
 	Templates and Add-ins	Шаблони и додаци
@@ -1809,9 +1922,11 @@
 	Text size	Величина текста
 	Text snaps to characters	Текст се поравнава са знаковима
 	Text to display:	Текст за приказ:
+	Text watermark	Текстуални водени жиг
 	Text Wrapping	Преламање текста
 	Text\nBox	Оквир\nза текст
 	Text\nDirection	Смер\nтекста
+	Thai	тајски
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Тај формат не чува све, па је документ и даље отворен. Сачувајте га као Word документ (.docx) да бисте наставили.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Лозинка није исправна. Проверите је (лозинке разликују велика и мала слова) и покушајте поново.
 	The clipboard is empty.	Остава је празна.
@@ -1853,6 +1968,8 @@
 	These settings will be used for new documents.	Ова подешавања ће се користити за нове документе.
 	Thick	Дебело
 	this chart was made in another program: Letra shows it but can't edit it	овај графикон је направљен у другом програму: Letra га приказује, али не може да га уређује
+	this diagram can't be edited	овај дијаграм не може да се уређује
+	this diagram was made in another program: Letra shows it but can't edit it	овај дијаграм је направљен у другом програму: Letra га приказује, али не може да га уређује
 	This document	Овај документ
 	This document only?	Само овај документ?
 	This field has no options.	Ово поље нема опција.
@@ -1895,6 +2012,7 @@
 	Tracked changes	Праћене измене
 	Trademark	Жиг
 	Trademark Sign	Знак жига
+	Transparency:	Транспарентност:
 	Transport	Превоз
 	Triangle Down	Троугао надоле
 	Triangle Up	Троугао нагоре
@@ -1919,6 +2037,8 @@
 	Type the password to stop the protection.	Унесите лозинку да бисте зауставили заштиту.
 	Type the recipients, or load them from a file.	Унесите примаоце или их учитајте из фајла.
 	Typing replaces selected text	Откуцано замењује изабрани текст
+	U.A.E.	Уједињени Арапски Емирати
+	Ukraine	Украјина
 	Ukrainian	Украјински
 	Unchecked symbol	Симбол за непотврђено
 	Underline Color	Боја подвлачења
@@ -1930,6 +2050,9 @@
 	Undo {n} Actions	Опозови радње: {n}
 	Undo, undo, undo… we're time travelling now.	Опозови, опозови, опозови… сада путујемо кроз време.
 	Unformatted Text	Неформатирани текст
+	United Kingdom	Уједињено Краљевство
+	United States	Сједињене Америчке Државе
+@msg	unknown decorative text style `{id}`	непознат стил украсног текста `{id}`
 	Unlink Fields	Раскини везу поља
 	Unlink\nCitations	Уклони везу\nса цитатима
 	Unlock Fields	Откључај поља
@@ -1944,6 +2067,7 @@
 	Update to Match	Ажурирај да одговара
 	Update to Match Selection	Ажурирај према избору
 	URL	URL
+	Uruguay	Уругвај
 	Use an Existing List…	Користи постојећу листу…
 	Use system setting	Према подешавању система
 	Use the browser's full screen (F11)	Користите приказ преко целог екрана у прегледачу (F11)
@@ -1954,11 +2078,14 @@
 	User Name	Корисничко име
 	User name:	Корисничко име:
 	User templates:	Кориснички шаблони:
+	Venezuela	Венецуела
 	Version History	Историја верзија
 	Version {version} ({build})	Верзија {version} ({build})
 	Vertical alignment:	Вертикално поравнање:
+	Vietnamese	вијетнамски
 	View Alt Text…	Прикажи алтернативни текст…
 	View Gridlines	Прикажи линије мреже
+	View Side by Side	Прикажи упоредо
 	View State	Стање приказа
 	View › Focus hides everything but your words. I'll wait outside.	Приказ › Фокус скрива све осим ваших речи. Чекаћу напољу.
 	Views	Прикази
@@ -1968,11 +2095,13 @@
 	Waiting for Zotero…	Чека се Zotero…
 	Warm Gradient with Outline	Топли градијент са контуром
 	Warnings ({n})	Упозорења ({n})
+	Washout	Избледело
 	Weather	Време
 	Web Layout	Веб распоред
 	Web page (*.html)	Веб страна (*.html)
 	Web\nLayout	Веб\nраспоред
 	Wed	Сре
+	Welsh	велшки
 	West	Запад
 	When this document was first created	Датум када је документ направљен
 	When this document was most recently printed	Датум када је документ последњи пут одштампан
@@ -1999,8 +2128,6 @@
 	Word XML Document (*.xml)	Word XML документ (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt стилови
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra је сада подразумевана апликација за Word документе.
 	Words only	Само речи
 	Wrap Text	Преломи текст
 	Wrap Text Sides	Стране прелома текста
@@ -2012,6 +2139,8 @@
 	You haven't saved in a while, and AutoSave is off. Save now?	Дуго нисте сачували, а аутоматско чување је искључено. Сачувати сада?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Започели сте листу. Притисните Enter двапут да је завршите или Backspace на почетку ставке да је поново претворите у текст.
 	Your document is now the most saved document in history.	Ваш документ је сада најсачуванији документ у историји.
+	Your languages	Ваши језици
+	Your own dictionary	Ваш сопствени речник
 	Your system doesn't report an animation setting, so animation effects stay on.	Систем не пријављује подешавање анимације, па ефекти анимације остају укључени.
 	Your system has animation effects turned off.	У систему су ефекти анимације искључени.
 	Your system has animation effects turned on.	У систему су ефекти анимације укључени.
@@ -2026,12 +2155,20 @@
 	{count} of {total} pages will print	Штампаће се {count} од {total} страница
 	{count} of {total} recipients will be merged.	Прималаца за спајање: {count} од {total}.
 	{group} settings	Подешавања за {group}
+	{key} checks the spelling and grammar of the whole document.	{key} проверава правопис и граматику целог документа.
+	{key} counts your words, characters and paragraphs.	{key} броји ваше речи, знакове и пасусе.
+	{key} finds and replaces text, formatting and special characters.	{key} проналази и замењује текст, обликовање и специјалне знакове.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} понавља последњу радњу. Форматирање десет наслова одједном постаје један клик и девет притисака.
+	{key} starts a new line without starting a new paragraph.	{key} почиње нови ред без започињања новог пасуса.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} почиње нову страницу. Много уредније него притискати Enter док се не деси.
+	{key} turns the selected text into a link.	{key} претвара изабрани текст у везу.
 	{key}+Click to follow link	{key}+клик за отварање везе
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (подразумевано)
 	{language} (no dictionary)	{language} (нема речника)
 	{language} is now the document's default language.	{language} је сада подразумевани језик документа.
-	{language}: no dictionary found	{language}: речник није пронађен
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra још не проверава правопис ни граматику на овом језику.
+	{language}: no dictionary found	{language}: речник није пронађен
 	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} и још {n}
 	{name}   {height} × {width} in	{name}   {height} × {width} инча
@@ -2051,142 +2188,3 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	Речи: {words}! Бацио бих конфете, али онда бих морао да их почистим.
 	{words} words. That's {words} more than I've written today.	Речи: {words}. То је {words} више него што сам ја данас написао.
 	“{text}” ({row}, {series}) isn't a number.	„{text}” ({row}, {series}) није број.
-	Add a language…	Додај језик…
-	Add a language	Додај језик
-	Your languages	Ваши језици
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Енглески, језици овог документа и сваки инсталирани језички пакет. Језички пакети додају речнике за правопис и дељење речи.
-	Set as default	Постави као подразумевано
-	New blank documents are written in this language	Нови празни документи пишу се на овом језику
-	{language} (default)	{language} (подразумевано)
-	Built in	Уграђено
-	Your own dictionary	Ваш сопствени речник
-	System dictionary	Системски речник
-	Not available yet	Још није доступно
-	Grammar built in	Граматика је уграђена
-	Install spelling ({size})	Инсталирај правопис ({size})
-	Its dictionary couldn't be read: {reason}	Његов речник није могао да се прочита: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Преузимање је искључено. Клик на „Додај језик…“ или „Инсталирај“ укључује га: тада Letra преузима језичке пакете и фонтове са GitHub-а.
-	Search:	Тражи:
-	Dutch, Nederlands or nl	Холандски, Nederlands или nl
-	No languages to show yet.	Још нема језика за приказ.
-	No language matches your search.	Ниједан језик не одговара вашој претрази.
-	An installed Language pack is used after this folder.	Инсталирани језички пакет користи се после овог фолдера.
-	Dictionary files	Датотеке речника
-	Possible spelling mistake	Могућа правописна грешка
-	Gets the list of Language packs, then this language's pack if there is one.	Преузима списак језичких пакета, затим пакет овог језика ако постоји.
-	Afrikaans	африканс
-	Belarusian	белоруски
-	Bulgarian	бугарски
-	Bosnian	босански
-	Catalan	каталонски
-	Catalan (Valencian)	каталонски (валенсијски)
-	Welsh	велшки
-	Esperanto	есперанто
-	Persian	персијски
-	Irish	ирски
-	Galician	галицијски
-	Hungarian	мађарски
-	Armenian	јерменски
-	Icelandic	исландски
-	Georgian	грузијски
-	Lithuanian	литвански
-	Latvian	летонски
-	Macedonian	македонски
-	Norwegian (Nynorsk)	норвешки (њунорск)
-	Slovak	словачки
-	Slovenian	словеначки
-	Albanian	албански
-	Swahili	свахили
-	Tamil	тамилски
-	Thai	тајски
-	Vietnamese	вијетнамски
-	Set as Default Language	Постави као подразумевани језик
-	U.A.E.	Уједињени Арапски Емирати
-	Angola	Ангола
-	Argentina	Аргентина
-	Austria	Аустрија
-	Australia	Аустралија
-	Bosnia and Herzegovina	Босна и Херцеговина
-	Belgium	Белгија
-	Bolivia	Боливија
-	Brazil	Бразил
-	Belarus	Белорусија
-	Canada	Канада
-	Switzerland	Швајцарска
-	Chile	Чиле
-	China	Кина
-	Colombia	Колумбија
-	Costa Rica	Костарика
-	Cuba	Куба
-	Cabo Verde	Зеленортска Острва
-	Cyprus	Кипар
-	Germany	Немачка
-	Dominican Republic	Доминиканска Република
-	Ecuador	Еквадор
-	Egypt	Египат
-	Spain	Шпанија
-	Finland	Финска
-	France	Француска
-	United Kingdom	Уједињено Краљевство
-	Equatorial Guinea	Екваторијална Гвинеја
-	Guatemala	Гватемала
-	Hong Kong SAR	Хонгконг САР
-	Honduras	Хондурас
-	Ireland	Ирска
-	India	Индија
-	Iraq	Ирак
-	Italy	Италија
-	Jamaica	Јамајка
-	Jordan	Јордан
-	Kuwait	Кувајт
-	Kazakhstan	Казахстан
-	Lebanon	Либан
-	Liechtenstein	Лихтенштајн
-	Luxembourg	Луксембург
-	Morocco	Мароко
-	Monaco	Монако
-	Montenegro	Црна Гора
-	Macao SAR	Макао САР
-	Mexico	Мексико
-	Malaysia	Малезија
-	Mozambique	Мозамбик
-	Nicaragua	Никарагва
-	Netherlands	Холандија
-	New Zealand	Нови Зеланд
-	Panama	Панама
-	Peru	Перу
-	Philippines	Филипини
-	Puerto Rico	Порторико
-	Portugal	Португалија
-	Paraguay	Парагвај
-	Qatar	Катар
-	Russia	Русија
-	Singapore	Сингапур
-	El Salvador	Салвадор
-	Syria	Сирија
-	Taiwan	Тајван
-	Ukraine	Украјина
-	United States	Сједињене Америчке Државе
-	Uruguay	Уругвај
-	Venezuela	Венецуела
-	South Africa	Јужноафричка Република
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Дијаграм
-	Insert Diagram	Уметни дијаграм
-	Diagram Design	Дизајн дијаграма
-	Diagram Styles	Стилови дијаграма
-	Decorative Text	Украсни текст
-	Decorative Text Styles	Стилови украсног текста
-	select a diagram first	прво изаберите дијаграм
-	this diagram was made in another program: Letra shows it but can't edit it	овај дијаграм је направљен у другом програму: Letra га приказује, али не може да га уређује
-	this diagram can't be edited	овај дијаграм не може да се уређује
-@msg	a diagram holds at most {MAX_ITEMS} items	дијаграм може да садржи највише {MAX_ITEMS} ставки
-@msg	unknown decorative text style `{id}`	непознат стил украсног текста `{id}`
-	select a shape or decorative text first	прво изаберите облик или украсни текст
-	Arrange All	Распореди све
-	No other Letra windows are open.	Нема других отворених Letra прозора.
-	Switch Windows	Промени прозор
-	Switch\nWindows	Промени\nпрозор
-	Synchronous Scrolling	Синхроно померање
-	View Side by Side	Прикажи упоредо

@@ -55,6 +55,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	책갈피를 자기 자신 안으로 이동할 수 없음
 	A button	단추
+template	A calm two-column page about you	당신에 대한 차분한 2단 페이지
+template	A clean letterhead and a page to write on	깔끔한 레터헤드와 글을 쓸 페이지
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	클린룸 방식으로 개발된 Rust 기반 오픈 소스 PDF 응용 프로그램입니다. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	이 페이지의 색 하나를 계산할 수 없어 대체 색으로 표시합니다.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	열이 너무 좁습니다: 영역을 더 넓게 하거나, 열에 더 많은 너비를 주거나, 열 수 또는 열 간격을 줄이세요
@@ -66,6 +68,7 @@
 	a field named {name} already exists	{name}(이)라는 필드가 이미 있습니다
 	A font isn't embedded	글꼴이 포함되어 있지 않습니다
 	A form field has additional actions	양식 필드에 추가 동작이 있습니다
+template	A landscape page to recognise an achievement	성취를 기리는 가로 페이지
 	A link	링크
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	제목 표시줄이 있을 자리인 탭 왼쪽에 로고나 이름을 표시합니다. Papel 기본 로고나 회사 로고를 쓸 수 있습니다.
@@ -83,6 +86,7 @@
 	a table has 1 to {max} columns	표의 열 수는 1~{max}개입니다
 	a table has 1 to {max} rows	표의 행 수는 1~{max}개입니다
 	A table that runs across pages stays together; the pages follow one another down the sheet.	여러 페이지에 걸친 표는 하나로 유지되며, 페이지가 시트 아래로 이어집니다.
+template	A week of hours, day by day	하루씩 보는 한 주의 시간
 	A {} action isn't allowed	{} 동작은 허용되지 않습니다
 	A {} annotation has additional actions	{} 주석에 추가 동작이 있습니다
 	A {} annotation has no appearance stream	{} 주석에 모양 스트림이 없습니다
@@ -265,6 +269,7 @@
 	An embedded file has no AFRelationship	포함된 파일에 AFRelationship이 없습니다
 	An image asks to be interpolated	이미지가 보간을 요청합니다
 	An image has alternates or OPI information	이미지에 대체 항목 또는 OPI 정보가 있습니다
+template	An offer with terms and a place to accept it	조건과 수락란이 있는 제안서
 	An open-source PDF workbench — local, private, and scriptable.	오픈소스 PDF 워크벤치 — 로컬에서 작동하고, 프라이버시를 지키며, 스크립트를 지원합니다.
 	and {n} more	외 {n}개
 	Animation effects	애니메이션 효과
@@ -319,6 +324,7 @@ calendar date	April	4월
 	Attachments	첨부 파일
 	Attachments panel	첨부 파일 패널
 	Attachments Panel and Page	첨부 파일 패널 및 페이지
+template	Attendees, decisions and who does what by when	참석자, 결정 사항, 누가 언제까지 무엇을 하는지
 	Audit space usage	공간 사용량 감사
 	Audit space usage…	공간 사용량 감사…
 	August	8월
@@ -388,6 +394,7 @@ certificate	Basic constraints	기본 제약 조건
 	Bring your own model (off by default)	자체 모델 사용(기본적으로 꺼져 있음)
 	Browser's print dialog	브라우저 인쇄 대화 상자
 	Bulleted list	Bulleted list
+template	Business	비즈니스
 	Butt	직선 끝
 	Button	단추
 	Button is checked by default	단추가 기본으로 선택됨
@@ -399,6 +406,7 @@ certificate	Basic constraints	기본 제약 조건
 	Calculation order	Calculation order
 	Calibrate from two points	두 점으로 보정
 	Callout	설명선
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	바로 채울 수 있는 차분한 완성 페이지입니다. 각 페이지는 실제 양식 필드가 있는 일반 PDF입니다.
 	Can't be read: {e}	읽을 수 없음: {e}
 	Can't save as {level}; nothing was changed:	{level}(으)로 저장할 수 없습니다. 아무것도 변경되지 않았습니다:
 	Cancel drawing	그리기 취소
@@ -420,6 +428,7 @@ certificate	Basic constraints	기본 제약 조건
 	Centre point	중심점
 	Centre points	중심점
 	Certificate	인증서
+template	Certificate	증서
 	Certificate authority	인증 기관
 	Certificate encryption will be applied when you save	저장할 때 인증서 암호화가 적용됩니다
 	Certificate Signing	인증서 서명
@@ -489,6 +498,7 @@ certificate	Basic constraints	기본 제약 조건
 	Checking pages…	페이지 확인 중…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	구조 검사 중… 지금까지 개체 {n}개
+template	Checklist	체크리스트
 	Checkmark	확인 표시
 	Choose a digital ID file	디지털 ID 파일 선택
 	Choose a digital ID.	디지털 ID를 선택하세요.
@@ -615,6 +625,7 @@ certificate	Basic constraints	기본 제약 조건
 	Connected lines	연결선
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	콘솔
+template	Contact details, choices and a signature	연락처, 선택 사항, 서명
 	Content copying	콘텐츠 복사
 	Content copying for accessibility	접근성을 위한 콘텐츠 복사
 	Content Streams	콘텐츠 스트림
@@ -741,6 +752,7 @@ certificate	Basic constraints	기본 제약 조건
 	Crop scanner borders to the paper edge	스캔 테두리를 용지 가장자리까지 자르기
 	Cross	X 표시
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	키워드, 노트, 요약의 세 영역
 	Currency symbol:	통화 기호:
 	Current page ({n})	현재 페이지({n})
 	Current page only	현재 페이지만
@@ -876,6 +888,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	문서 구조가 논리적 읽기 순서를 제공합니다
 	Document timestamp	문서 타임스탬프
 	Document title is showing in title bar	문서 제목이 제목 표시줄에 표시됩니다
+	Document: {name}	문서: {name}
 	Documents and view	문서 및 보기
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20페이지가 넘는 문서에는 탐색용 책갈피가 필요합니다. 주요 섹션에 책갈피를 추가하세요.
 	Domain	도메인
@@ -1023,6 +1036,7 @@ key	Esc	Esc
 	Expand tag	태그 펼치기
 	Expand top-level bookmarks	최상위 책갈피 확장
 	Expand {folder}	{folder} 펼치기
+template	Expense report	경비 보고서
 	Expires {date}	만료일 {date}
 	Explain	설명
 	Export & Convert	내보내기 및 변환
@@ -1210,6 +1224,7 @@ calendar date	February	2월
 	Format text	텍스트 서식
 	Format:	형식:
 	Forms	양식
+template	Forms	양식
 	Forms & Signatures	양식 및 서명
 	Forms and signing	양식 및 서명
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	수식 등 텍스트가 아닌 요소에는 대체 텍스트가 필요합니다. 해당 요소에 대체 텍스트를 추가하세요.
@@ -1268,8 +1283,8 @@ calendar weekday	Fr	금
 	Hide layer	레이어 숨기기
 	Hide menu bar	메뉴 모음 숨기기
 	Hide Others	기타 가리기
-	Hide password	암호 숨기기
 	Hide Papel	Papel 가리기
+	Hide password	암호 숨기기
 	Hide template {name}	템플릿 {name} 숨기기
 	Hide toolbars	도구 모음 숨기기
 	Hide window controls	창 컨트롤 숨기기
@@ -1364,6 +1379,7 @@ certificate	Intended usage	사용 목적
 	Inverted page background	반전된 페이지 배경
 	Inverted text	반전된 텍스트
 	Invisible Rectangle	보이지 않는 사각형
+template	Invoice	청구서
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	불규칙한 표는 셀 탐색을 어렵게 합니다. 모든 행에 같은 수의 셀이 있도록 하세요(병합 포함).
 	is available	사용할 수 있습니다
 	is not available yet	아직 사용할 수 없습니다
@@ -1381,6 +1397,8 @@ certificate	Issuer	발급자
 	it was still in the document afterwards, so the change was undone	제거 후에도 문서에 남아 있어 변경을 취소했습니다
 	Item List	항목 목록
 	Item:	항목:
+template	Itemised expenses with a total to approve	승인할 합계가 있는 항목별 경비
+template	Itemised, with totals and payment notes	항목별로, 합계와 결제 메모 포함
 	Items marked Ready work today.	“준비됨”으로 표시된 항목은 오늘 바로 사용할 수 있습니다.
 	its alternate text is inside another element's and will never be read	대체 텍스트가 다른 요소의 대체 텍스트 안에 있어 읽히지 않습니다
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.
@@ -1390,8 +1408,8 @@ calendar date	January	1월
 	JavaScript	JavaScript 스크립트
 	JavaScript Console	JavaScript 콘솔
 	JavaScript console…	JavaScript 콘솔…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript가 꺼져 있습니다(기본 설정 > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript가 꺼져 있습니다(기본 설정 → JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript가 꺼져 있습니다(기본 설정 > JavaScript).
 	JavaScript is turned off by your administrator.	관리자가 JavaScript를 껐습니다.
 	JavaScript, e.g. getField("total").value	JavaScript, 예: getField("total").value
 	JBIG2 (lossless)	JBIG2(무손실)
@@ -1448,6 +1466,7 @@ certificate	Key usage	키 용도
 	Left out: {names}	제외: {names}
 	Less	Less
 	less than a minute left	1분 미만 남음
+template	Letter	편지
 	LI must be a child of L	LI는 L의 하위 요소여야 합니다
 	Light blue	연한 파란색
 	Light ink	밝은 잉크
@@ -1551,6 +1570,7 @@ calendar date	May	5월
 	Measurement snapping	측정 스냅
 	Measuring tool	측정 도구
 	Medium	중간
+template	Meeting minutes	회의록
 	Menu	메뉴
 	Merge all windows	모든 창 병합
 	Merge data files into spreadsheet…	데이터 파일을 스프레드시트로 병합…
@@ -1937,6 +1957,18 @@ animation effects	On	켜기
 	Pan & zoom	팬 및 확대/축소
 	Panel layout could not be restored: {error}	패널 레이아웃을 복원할 수 없습니다: {error}
 	Panel move was not applied: {error}	패널 이동이 적용되지 않았습니다: {error}
+	Papel can't check this signature yet: {}.	Papel에서 아직 이 서명을 확인할 수 없습니다: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel가 정상적으로 종료되지 않았습니다. 다음 문서의 변경 내용이 자동 저장되었습니다:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel가 그래픽 프로세서 없이 그리고 있어 느릴 수 있습니다. 그래픽 드라이버를 업데이트하면 도움이 될 수 있습니다.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel가 하던 작업을 보관하고 있습니다. 파일 선택기가 작동하면 다시 시도를 선택하세요.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel는 장치 제조사가 설치하는 라이브러리를 찾습니다. 장치를 찾지 못한 경우에만 하나를 선택하세요.
+	Papel on GitHub	GitHub의 Papel
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel가 공급자 페이지를 열면 CPF, PIN 번호, 일회용 코드로 로그인합니다.
+	Papel web page	Papel 웹 페이지
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel는 오프라인으로 작동합니다. 직접 공급자를 추가하지 않는 한 텔레메트리, 계정, 클라우드 처리가 없습니다.
+	Papel {c} is up to date.	Papel {c}은(는) 최신 버전입니다.
+	Papel {v} is available.	Papel {v}을(를) 사용할 수 있습니다.
+	Papel's own	Papel 기본값
 	Paper:	용지:
 	Paragraph spacing	Paragraph spacing
 	Part of	소속
@@ -1965,22 +1997,11 @@ animation effects	On	켜기
 	PDF, images, text and Office documents	PDF, 이미지, 텍스트 및 Office 문서
 	PDF/A…	PDF/A 형식…
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel에서 아직 이 서명을 확인할 수 없습니다: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel가 정상적으로 종료되지 않았습니다. 다음 문서의 변경 내용이 자동 저장되었습니다:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel가 그래픽 프로세서 없이 그리고 있어 느릴 수 있습니다. 그래픽 드라이버를 업데이트하면 도움이 될 수 있습니다.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel가 하던 작업을 보관하고 있습니다. 파일 선택기가 작동하면 다시 시도를 선택하세요.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel는 장치 제조사가 설치하는 라이브러리를 찾습니다. 장치를 찾지 못한 경우에만 하나를 선택하세요.
-	Papel on GitHub	GitHub의 Papel
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel가 공급자 페이지를 열면 CPF, PIN 번호, 일회용 코드로 로그인합니다.
-	Papel web page	Papel 웹 페이지
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel는 오프라인으로 작동합니다. 직접 공급자를 추가하지 않는 한 텔레메트리, 계정, 클라우드 처리가 없습니다.
-	Papel {c} is up to date.	Papel {c}은(는) 최신 버전입니다.
-	Papel {v} is available.	Papel {v}을(를) 사용할 수 있습니다.
-	Papel's own	Papel 기본값
 	People may need more time to respond. Check that nothing has a time limit.	응답에 더 많은 시간이 필요할 수 있습니다. 시간 제한이 있는 요소가 없는지 확인하세요.
 	Percentage	백분율
 	Permissions password	권한 암호
 	Permitted actions after certifying	문서 인증 후 허용되는 변경 사항
+template	Personal	개인
 	Phone Number	전화번호
 	Phone Numbers	전화번호
 	Photometric	Photometric
@@ -2076,6 +2097,7 @@ animation effects	On	켜기
 	Private data of other applications	다른 응용 프로그램의 개인 데이터
 	Producer	변환 프로그램
 	product (x)	곱(x)
+template	Proof of payment, with the way it was paid	결제 방법이 포함된 결제 증빙
 	Properties…	속성…
 	Protect & Standardize	보호 및 표준화
 	Protect a PDF	PDF 보호
@@ -2094,6 +2116,7 @@ certificate	Public key	공개 키
 	Query the printer first to see what it supports.	먼저 프린터에 문의하여 지원하는 기능을 확인하세요.
 	Quit Papel	Papel 종료
 	Quit {app}	{app} 종료
+template	Quote	견적서
 	Radio	라디오 단추
 	Radio button	라디오 단추
 	Radio Button Properties	라디오 단추 속성
@@ -2113,6 +2136,7 @@ certificate	Public key	공개 키
 	Reason: 	사유: 
 	Reasons: {reasons}	사유: {reasons}
 	Reassign	다시 지정
+template	Receipt	영수증
 	Recent colours	최근 사용한 색상
 	Recent files to keep	Recent files to keep
 	Recipients	수신자
@@ -2155,6 +2179,7 @@ certificate	Public key	공개 키
 	Reflowable	리플로우 가능
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	등록 양식
 	Registration marks	등록 표시
 	Regularity	규칙성
 	Rejected	거부됨
@@ -2325,6 +2350,7 @@ certificate	Public key	공개 키
 	Run form script	양식 스크립트 실행
 	Run JavaScript	JavaScript 실행
 	Running action… file {d} of {t}	작업 실행 중… 파일 {d}/{t}
+template	Résumé	이력서
 calendar weekday	Sa	토
 	Safety margin (pt)	안전 여백(pt)
 	Same as interface	인터페이스와 동일
@@ -2526,6 +2552,7 @@ certificate	Serial number	일련 번호
 	Set to current page ({n})	현재 페이지({n})로 설정
 	Set to zero	0으로 설정
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	7일과 중요한 일을 위한 공간
 	SHA-1 digest	SHA-1 다이제스트
 certificate	SHA-1 digest	SHA-1 다이제스트
 	SHA-256 digest	SHA-256 다이제스트
@@ -2675,6 +2702,7 @@ key	Space	스페이스
 	Start	시작
 action wizard	Start	시작
 	Start Checking	검사 시작
+template	Start from a template	템플릿으로 시작
 	Start page number	시작 페이지 번호
 	Steps	단계
 	Sticky note	스티커 메모
@@ -2693,6 +2721,7 @@ action wizard	Start	시작
 	Stroke colour	선 색상
 	Strong	강함
 	Structure Info	구조 정보
+template	Study notes	학습 노트
 calendar weekday	Su	일
 	Subject	주체
 certificate	Subject	주체
@@ -3043,6 +3072,7 @@ calendar weekday	Th	목
 	This document is trying to open a local file:	이 문서가 로컬 파일을 열려고 합니다:
 	This document isn't in a folder yet: save it first	이 문서는 아직 폴더에 없습니다: 먼저 저장하세요
 	This document isn't password-protected	이 문서는 암호로 보호되어 있지 않습니다
+	This document's script is asking	이 문서의 스크립트가 묻고 있습니다
 	This drawing exceeds the snapping limit; only the first paths are used.	이 도면은 스냅 한도를 초과하여 처음 경로만 사용됩니다.
 	This field is locked. Unlock it to change its properties.	이 필드는 잠겨 있습니다. 속성을 변경하려면 잠금을 해제하세요.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	이 필드의 글꼴은 “{c}”({code})를 그릴 수 없어 Papel가 그 자리에 ?를 표시합니다. 값은 저장되며 다른 PDF 뷰어에서 이를 기준으로 필드를 다시 그립니다.
@@ -3081,6 +3111,7 @@ calendar weekday	Th	목
 	This printer only prints in black and white.	이 프린터는 흑백으로만 인쇄합니다.
 	This printer only prints one-sided.	이 프린터는 단면 인쇄만 지원합니다.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	이 프린터의 드라이버는 다른 프로그램의 양면 인쇄 설정을 받지 않으므로 자체 설정이 적용됩니다. 변경하려면 속성…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	이 요청은 Papel가 아니라 문서에서 온 것입니다. 이 문서를 신뢰하는 경우에만 암호를 입력하세요.
 	this signature can't be removed on its own	이 서명은 단독으로 제거할 수 없습니다
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	이 서명은 더 이상 디지털 서명에 권장되지 않는 기존 160비트 해시 알고리즘 RIPEMD-160을 사용합니다. 유효성 검사를 통과하더라도 이 서명을 신뢰해서는 안 됩니다.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	이 서명은 충돌이 입증된 취약한 해시 알고리즘 SHA-1을 사용합니다. 오래전에 서명된 많은 문서에서도 사용되므로 유효성 검사를 통과할 수 있지만, 이 서명을 신뢰해서는 안 됩니다.
@@ -3090,8 +3121,10 @@ calendar weekday	Th	목
 	Threshold	Threshold
 	Thumbnail size	Thumbnail size
 	Thumbnails	축소판
+template	Tick things off, with room for notes	항목을 체크하고 메모할 공간도 있음
 	Tile scale:	타일 배율:
 	Timed responses	시간 제한 응답
+template	Timesheet	근무 시간표
 	Timestamp	타임스탬프
 	Timestamp server	타임스탬프 서버
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	타임스탬프와 해지 정보에는 데스크톱 앱이 필요합니다. 여기에서 서명하려면 환경설정 > 서명에서 끄세요.
@@ -3265,6 +3298,7 @@ certificate	Version	버전
 	watermark	워터마크
 calendar weekday	We	수
 	Weak	약함
+template	Weekly planner	주간 플래너
 	Welcome to Papel	Papel에 오신 것을 환영합니다
 	What takes up the space in this file, by kind of content.	이 파일의 공간을 어떤 종류의 콘텐츠가 차지하는지 보여 줍니다.
 	What word or phrase would you like to search for?	어떤 단어나 구문을 검색하시겠습니까?
@@ -3432,37 +3466,3 @@ calendar weekday	We	수
 	… and {n} more	… 외 {n}개
 	− Page {p}	− {p} 페이지
 	−LOC	−코드 줄
-	This document's script is asking	이 문서의 스크립트가 묻고 있습니다
-	Document: {name}	문서: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	이 요청은 Papel가 아니라 문서에서 온 것입니다. 이 문서를 신뢰하는 경우에만 암호를 입력하세요.
-template	Start from a template	템플릿으로 시작
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	바로 채울 수 있는 차분한 완성 페이지입니다. 각 페이지는 실제 양식 필드가 있는 일반 PDF입니다.
-template	Business	비즈니스
-template	Forms	양식
-template	Personal	개인
-template	Invoice	청구서
-template	Itemised, with totals and payment notes	항목별로, 합계와 결제 메모 포함
-template	Quote	견적서
-template	An offer with terms and a place to accept it	조건과 수락란이 있는 제안서
-template	Receipt	영수증
-template	Proof of payment, with the way it was paid	결제 방법이 포함된 결제 증빙
-template	Letter	편지
-template	A clean letterhead and a page to write on	깔끔한 레터헤드와 글을 쓸 페이지
-template	Meeting minutes	회의록
-template	Attendees, decisions and who does what by when	참석자, 결정 사항, 누가 언제까지 무엇을 하는지
-template	Registration form	등록 양식
-template	Contact details, choices and a signature	연락처, 선택 사항, 서명
-template	Timesheet	근무 시간표
-template	A week of hours, day by day	하루씩 보는 한 주의 시간
-template	Expense report	경비 보고서
-template	Itemised expenses with a total to approve	승인할 합계가 있는 항목별 경비
-template	Résumé	이력서
-template	A calm two-column page about you	당신에 대한 차분한 2단 페이지
-template	Weekly planner	주간 플래너
-template	Seven days and a space for what matters	7일과 중요한 일을 위한 공간
-template	Checklist	체크리스트
-template	Tick things off, with room for notes	항목을 체크하고 메모할 공간도 있음
-template	Study notes	학습 노트
-template	Cues, notes and a summary, in three zones	키워드, 노트, 요약의 세 영역
-template	Certificate	증서
-template	A landscape page to recognise an achievement	성취를 기리는 가로 페이지

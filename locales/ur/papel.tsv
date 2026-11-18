@@ -46,6 +46,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	بُک مارک کو اپنے اندر منتقل نہیں کیا جا سکتا
 	A button	ایک بٹن
+template	A calm two-column page about you	آپ کے بارے میں دو کالموں والا ایک پرسکون صفحہ
+template	A clean letterhead and a page to write on	صاف لیٹر ہیڈ اور لکھنے کے لیے ایک صفحہ
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust میں لکھی گئی آزادانہ تیار کردہ، اوپن سورس PDF ایپ۔ MIT OR Apache-2.0۔
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	ایک کالم بہت تنگ ہے: علاقہ چوڑا کریں، کالم کو اس کا زیادہ حصہ دیں، یا کم کالم یا کالموں کا کم فاصلہ استعمال کریں
 	A diagonal CONFIDENTIAL watermark on every page.	ہر صفحے پر ترچھا CONFIDENTIAL واٹرمارک۔
@@ -54,6 +56,7 @@
 	a field named {name} already exists	{name} نام کا خانہ پہلے سے موجود ہے
 	A font isn't embedded	ایک فونٹ شامل نہیں کیا گیا
 	A form field has additional actions	فارم کے ایک خانے میں اضافی اعمال ہیں
+template	A landscape page to recognise an achievement	کسی کامیابی کے اعتراف کے لیے ایک افقی صفحہ
 	A link	ایک لنک
 	A picture covers page {pages} (a scan?), so the background won't show there.	صفحہ {pages} ایک تصویر سے ڈھکا ہے (اسکین؟)، اس لیے وہاں پس منظر نظر نہیں آئے گا۔
 	A script	ایک اسکرپٹ
@@ -63,6 +66,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	خلاصہ جدول کا مقصد اور ترتیب بتاتا ہے۔ ہر جدول میں Summary خصوصیت شامل کریں۔
 	a table has 1 to {max} columns	جدول میں 1 سے {max} کالم ہوتے ہیں
 	a table has 1 to {max} rows	جدول میں 1 سے {max} قطاریں ہوتی ہیں
+template	A week of hours, day by day	ایک ہفتے کے گھنٹے، دن بہ دن
 	A {} action isn't allowed	{} کارروائی کی اجازت نہیں
 	A {} annotation has additional actions	ایک {} تبصرے میں اضافی کارروائیاں ہیں
 	A {} annotation has no appearance stream	ایک {} تبصرے کی کوئی ظاہری اسٹریم نہیں
@@ -231,6 +235,7 @@
 	An embedded file has no AFRelationship	شامل شدہ فائل میں AFRelationship نہیں
 	An image asks to be interpolated	ایک تصویر انٹرپولیشن چاہتی ہے
 	An image has alternates or OPI information	ایک تصویر میں متبادل یا OPI معلومات ہیں
+template	An offer with terms and a place to accept it	شرائط اور منظوری کی جگہ کے ساتھ ایک پیشکش
 	An open-source PDF workbench — local, private, and scriptable.	ایک اوپن سورس PDF کام کی جگہ — مقامی، نجی اور اسکرپٹ کے قابل۔
 	and {n} more	اور مزید {n}
 	Angle	زاویہ
@@ -281,6 +286,7 @@ calendar date	April	اپریل
 	Attachment	منسلکہ
 	Attachments	منسلکات
 	Attachments Panel and Page	منسلکات پینل اور صفحہ
+template	Attendees, decisions and who does what by when	حاضرین، فیصلے اور کون کیا کب تک کرے گا
 	Audit space usage	جگہ کے استعمال کی جانچ کریں
 	Audit space usage…	جگہ کے استعمال کی جانچ کریں…
 	August	اگست
@@ -340,6 +346,7 @@ certificate	Basic constraints	بنیادی پابندیاں
 	Browser's print dialog	براؤزر کا پرنٹ ڈائیلاگ
 	Browse…	براؤز کریں…
 	Bulleted list	بلٹ والی فہرست
+template	Business	کاروبار
 	Butt	چپٹا سرا
 	Button	بٹن
 	Button is checked by default	بٹن پہلے سے منتخب ہے
@@ -351,6 +358,7 @@ certificate	Basic constraints	بنیادی پابندیاں
 	Calculation order	حساب کی ترتیب
 	Calibrate from two points	دو نقطوں سے پیمانہ درست کریں
 	Callout	کال آؤٹ
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	پرسکون، تیار صفحات جنہیں آپ فوراً بھر سکتے ہیں۔ ہر ایک اصل فارم فیلڈز والی عام PDF ہے۔
 	Can't be read: {e}	پڑھا نہیں جا سکتا: {e}
 	Cancel	منسوخ کریں
 	Cancelled	منسوخ
@@ -365,6 +373,7 @@ certificate	Basic constraints	بنیادی پابندیاں
 	Center vertically	عمودی درمیان میں رکھیں
 	Center window on screen	ونڈو اسکرین کے درمیان رکھیں
 	Centre	درمیان
+template	Certificate	سرٹیفکیٹ
 	Certificate authority	سرٹیفکیٹ اتھارٹی
 	Certificate Signing	سرٹیفکیٹ دستخط
 	Certificate Viewer	سرٹیفکیٹ ناظر
@@ -418,6 +427,7 @@ certificate	Basic constraints	بنیادی پابندیاں
 	Checked	منتخب
 	Checking Options ({on} of 32 in all categories)	جانچ کے اختیارات (تمام زمروں میں 32 میں سے {on})
 	Checking pages…	صفحات کی جانچ ہو رہی ہے…
+template	Checklist	چیک لسٹ
 	Checkmark	درست کا نشان
 	Choose a digital ID.	ڈیجیٹل شناخت منتخب کریں۔
 	Choose a file…	ایک فائل منتخب کریں…
@@ -529,6 +539,7 @@ certificate	Basic constraints	بنیادی پابندیاں
 	Conformance level:	مطابقت کی سطح:
 	Connected lines	جڑی ہوئی لکیریں
 	Console	کنسول
+template	Contact details, choices and a signature	رابطے کی تفصیلات، انتخابات اور دستخط
 	Content copying	مواد نقل کرنا
 	Content copying for accessibility	رسائی پذیری کے لیے مواد نقل کرنا
 	Content Streams	مواد کی اسٹریمز
@@ -628,6 +639,7 @@ certificate	Basic constraints	بنیادی پابندیاں
 	Crop pages	صفحات تراشیں
 	Cross	کراس
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	کلیدی الفاظ، نوٹس اور خلاصہ، تین حصوں میں
 	Currency symbol:	کرنسی کی علامت:
 	Current page	موجودہ صفحہ
 	Current page ({n})	موجودہ صفحہ ({n})
@@ -768,6 +780,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	دستاویز کی ساخت پڑھنے کی منطقی ترتیب فراہم کرتی ہے
 	Document Title	دستاویز کا عنوان
 	Document title is showing in title bar	عنوان کی پٹی میں دستاویز کا عنوان دکھ رہا ہے
+	Document: {name}	دستاویز: {name}
 	Documents and view	دستاویزات اور منظر
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 سے زیادہ صفحات کی دستاویزات میں آمدورفت کے لیے بُک مارکس ضروری ہیں۔ اہم حصوں کے بُک مارکس شامل کریں۔
 	Don't save	محفوظ نہ کریں
@@ -903,6 +916,7 @@ key	Esc	Esc
 	Expand all tools	تمام اوزار پھیلائیں
 	Expand tag	ٹیگ پھیلائیں
 	Expand top-level bookmarks	اعلیٰ سطح کے بُک مارکس پھیلائیں
+template	Expense report	اخراجات کی رپورٹ
 	Explain	وضاحت کریں
 	Export	برآمد کریں
 	Export a PDF	PDF برآمد کریں
@@ -1085,6 +1099,7 @@ calendar date	February	فروری
 	Format text	متن کی وضع بدلیں
 	Format:	وضع:
 	Forms	فارم
+template	Forms	فارم
 	Forms & Signatures	فارم اور دستخط
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	فارمولوں اور ایسے غیر متنی اجزا کو متبادل متن درکار ہے۔ ان میں متبادل متن شامل کریں۔
 	Found {n} untagged content problems.	بغیر ٹیگ مواد کے {n} مسائل ملے۔
@@ -1222,6 +1237,7 @@ certificate	Intended usage	مطلوبہ استعمال
 	Invert	الٹیں
 	Invert middle-button drag	درمیانی بٹن سے کھینچنے کی سمت الٹیں
 	Invisible Rectangle	غیر مرئی مستطیل
+template	Invoice	انوائس
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	بے قاعدہ جدول میں خانوں کے درمیان آمدورفت الجھاتی ہے۔ پھیلاؤ گن کر ہر قطار میں یکساں تعداد کے خانے رکھیں۔
 	is available	دستیاب ہے
 	is not available yet	ابھی دستیاب نہیں
@@ -1236,6 +1252,8 @@ certificate	Issuer	جاری کنندہ
 	italic	ترچھا
 	Item List	آئٹم کی فہرست
 	Item:	آئٹم:
+template	Itemised expenses with a total to approve	منظوری کے لیے کل رقم کے ساتھ مدوار اخراجات
+template	Itemised, with totals and payment notes	مدوار، کل رقم اور ادائیگی کے نوٹس کے ساتھ
 	Items marked Ready work today.	تیار نشان زد خصوصیات ابھی کام کرتی ہیں۔
 	its alternate text is inside another element's and will never be read	اس کا متبادل متن کسی دوسرے عنصر کے متبادل متن کے اندر ہے اور کبھی پڑھا نہیں جائے گا
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	اس کی اسکرپٹ ایسے خانے بھی پڑھتی ہے جن کے نام وہ چلتے وقت بناتی ہے، اس لیے ان کی جانچ نہیں ہو سکتی۔
@@ -1297,6 +1315,7 @@ certificate	Key usage	کلید کا استعمال
 	Left out: {names}	شامل نہیں: {names}
 	Left:	بائیں:
 	Less	کم
+template	Letter	خط
 	Level {n}	سطح {n}
 	LI must be a child of L	LI کو L کا ذیلی جزو ہونا چاہیے
 	Light	ہلکا
@@ -1390,6 +1409,7 @@ calendar date	May	مئی
 	Measurement snapping	پیمائش کی سنیپنگ
 	Measuring tool	پیمائش کا اوزار
 	Medium	درمیانہ
+template	Meeting minutes	اجلاس کی کارروائی
 	Menu	مینو
 	Merge data files into spreadsheet…	ڈیٹا فائلیں اسپریڈشیٹ میں یکجا کریں…
 	Merge image fragments	تصویر کے ٹکڑے یکجا کریں
@@ -1729,6 +1749,13 @@ animation effects	On	چالو
 	Panel move was not applied: {error}	پینل کی منتقلی لاگو نہیں ہوئی: {error}
 	Panels	پینلز
 	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	درمیانی (پہیے والے) بٹن سے کھسکانے یا خودکار اسکرول کرنے پر صفحہ الٹی سمت جاتا ہے۔
+	Papel can't check this signature yet: {}.	Papel ابھی یہ دستخط جانچ نہیں سکتا: {}۔
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel معمول کے مطابق بند نہیں ہوا۔ ان دستاویزات کی تبدیلیاں خودکار محفوظ ہوئی تھیں:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel گرافکس پروسیسر کے بغیر ڈرائنگ کر رہا ہے، اس لیے سست ہو سکتا ہے۔ گرافکس ڈرائیور تازہ کرنے سے مدد مل سکتی ہے۔
+	Papel on GitHub	GitHub پر Papel
+	Papel web page	Papel ویب صفحہ
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel آف لائن کام کرتا ہے۔ جب تک آپ کوئی فراہم کنندہ شامل نہ کریں، نہ ٹیلی میٹری ہوتی ہے، نہ اکاؤنٹ درکار ہے، نہ کلاؤڈ پر عمل کاری ہوتی ہے۔
+	Papel {v} is available.	Papel {v} دستیاب ہے۔
 	Paper:	کاغذ:
 	Paragraph spacing	پیراگراف کا فاصلہ
 	Part of	اس کا حصہ
@@ -1754,18 +1781,12 @@ animation effects	On	چالو
 	PDF version	PDF نسخہ
 	PDF, images and text	PDF، تصاویر اور متن
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel ابھی یہ دستخط جانچ نہیں سکتا: {}۔
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel معمول کے مطابق بند نہیں ہوا۔ ان دستاویزات کی تبدیلیاں خودکار محفوظ ہوئی تھیں:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel گرافکس پروسیسر کے بغیر ڈرائنگ کر رہا ہے، اس لیے سست ہو سکتا ہے۔ گرافکس ڈرائیور تازہ کرنے سے مدد مل سکتی ہے۔
-	Papel on GitHub	GitHub پر Papel
-	Papel web page	Papel ویب صفحہ
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel آف لائن کام کرتا ہے۔ جب تک آپ کوئی فراہم کنندہ شامل نہ کریں، نہ ٹیلی میٹری ہوتی ہے، نہ اکاؤنٹ درکار ہے، نہ کلاؤڈ پر عمل کاری ہوتی ہے۔
-	Papel {v} is available.	Papel {v} دستیاب ہے۔
 	People may need more time to respond. Check that nothing has a time limit.	لوگوں کو جواب کے لیے زیادہ وقت درکار ہو سکتا ہے۔ جانچیں کہ کسی چیز پر وقت کی حد نہ ہو۔
 	Percentage	فی صد
 	Perimeter	محیط
 	Permissions password	اجازتوں کا پاس ورڈ
 	Permitted actions after certifying	تصدیق کے بعد مجاز اعمال
+template	Personal	ذاتی
 	Phone Number	فون نمبر
 	Phone Numbers	فون نمبر
 	Photo	تصویر
@@ -1852,6 +1873,7 @@ animation effects	On	چالو
 	Private data of other applications	دیگر ایپس کی نجی معلومات
 	Producer	پیدا کار
 	product (x)	حاصلِ ضرب (x)
+template	Proof of payment, with the way it was paid	ادائیگی کے طریقے کے ساتھ ادائیگی کا ثبوت
 	Properties…	خصوصیات…
 	Protect	تحفظ دیں
 	Protect & Standardize	تحفظ اور معیار بندی
@@ -1866,6 +1888,7 @@ certificate	Public key	عوامی کلید
 	Purple	بنفشی
 	PushButton	دبانے کا بٹن
 	Quality	معیار
+template	Quote	کوٹیشن
 	Radio	ریڈیو بٹن
 	Radio button	ریڈیو بٹن
 	Radio Button Properties	ریڈیو بٹن کی خصوصیات
@@ -1882,6 +1905,7 @@ certificate	Public key	عوامی کلید
 	Real name	اصل نام
 	Reason	وجہ
 	Reason: 	وجہ: 
+template	Receipt	رسید
 	Recent	حالیہ
 	Recent colours	حالیہ رنگ
 	Recent files to keep	رکھی جانے والی حالیہ فائلیں
@@ -1919,6 +1943,7 @@ certificate	Public key	عوامی کلید
 	Reduce file size	فائل کا سائز گھٹائیں
 	Reduce file size…	فائل کا سائز گھٹائیں…
 	Refresh	تازہ کریں
+template	Registration form	رجسٹریشن فارم
 	Regularity	باقاعدگی
 	Rejected	مسترد
 	Reliable character encoding is provided	قابلِ اعتماد حروف کی انکوڈنگ موجود ہے
@@ -2064,6 +2089,7 @@ certificate	Public key	عوامی کلید
 	Run form script	فارم اسکرپٹ چلائیں
 	Run JavaScript	JavaScript چلائیں
 	Running action… file {d} of {t}	عمل جاری ہے… {t} میں سے فائل {d}
+template	Résumé	سی وی
 calendar weekday	Sa	ہف
 	Same as interface ({language})	انٹرفیس جیسا ({language})
 	Sanitize	نجی معلومات ہٹائیں
@@ -2207,6 +2233,7 @@ certificate	Serial number	سیریل نمبر
 	Set to current page ({n})	موجودہ صفحہ ({n}) پر مقرر کریں
 	Set to zero	صفر پر مقرر کریں
 	Settings	ترتیبات
+template	Seven days and a space for what matters	سات دن اور اہم باتوں کے لیے جگہ
 	SHA-1 digest	SHA-1 خلاصہ
 certificate	SHA-1 digest	SHA-1 ڈائجسٹ
 	SHA-256 digest	SHA-256 خلاصہ
@@ -2321,6 +2348,7 @@ key	Space	اسپیس
 	Start	ابتدا
 action wizard	Start	شروع کریں
 	Start Checking	جانچ شروع کریں
+template	Start from a template	ٹیمپلیٹ سے شروع کریں
 	Start page number	ابتدائی صفحہ نمبر
 	Status	حالت
 	Steps	مراحل
@@ -2332,6 +2360,7 @@ action wizard	Start	شروع کریں
 	Strikethrough text	متن پر کاٹنے کی لکیر لگائیں
 	Strong	مضبوط
 	Structure Info	ساخت کی معلومات
+template	Study notes	مطالعے کے نوٹس
 	Style	انداز
 calendar weekday	Su	ات
 	Subject	موضوع
@@ -2581,6 +2610,7 @@ calendar weekday	Th	جر
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	یہ دستاویز دستخط شدہ ہے: دوبارہ لکھنے سے دستخط غلط ہو جائیں گے (اس کے بجائے اضافی تبدیلیاں محفوظ کریں)
 	This document is trying to open a local file:	یہ دستاویز ایک مقامی فائل کھولنے کی کوشش کر رہی ہے:
 	This document isn't password-protected	یہ دستاویز پاس ورڈ سے محفوظ نہیں
+	This document's script is asking	اس دستاویز کا اسکرپٹ پوچھ رہا ہے
 	This drawing exceeds the snapping limit; only the first paths are used.	یہ خاکہ سنیپنگ کی حد سے بڑا ہے؛ صرف ابتدائی راستے استعمال ہوں گے۔
 	This field is locked. Unlock it to change its properties.	یہ خانہ مقفل ہے۔ خصوصیات بدلنے کے لیے اسے کھولیں۔
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	اس خانے کا فونٹ “{c}” ({code}) نہیں بنا سکتا، اس لیے Papel اس کی جگہ ? دکھاتا ہے۔ قدر محفوظ ہو جاتی ہے، اور دوسرے PDF ویوئر اسی سے خانہ دوبارہ بناتے ہیں۔
@@ -2599,6 +2629,7 @@ calendar weekday	Th	جر
 	This PDF uses the unsupported {s} action.	یہ PDF غیر معاون {s} کارروائی استعمال کرتی ہے۔
 	This printer offers no settings of its own.	یہ پرنٹر اپنی کوئی ترتیبات فراہم نہیں کرتا۔
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	اس پرنٹر کا ڈرائیور دوسرے پروگراموں سے دو طرفہ ترتیبات قبول نہیں کرتا، اس لیے اس کی اپنی ترتیب لاگو ہوتی ہے۔ اسے یہاں تبدیل کریں: خصوصیات…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	یہ درخواست دستاویز کی طرف سے ہے، Papel کی طرف سے نہیں۔ پاس ورڈ صرف تب درج کریں جب آپ کو اس دستاویز پر بھروسہ ہو۔
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	یہ دستخط 2048 بٹ سے چھوٹی RSA کلید استعمال کرتا ہے، جو اب دستخطوں کے لیے کافی مضبوط نہیں سمجھی جاتی۔ یہ اب بھی درست قرار پاتا ہے، لیکن اس پر بھروسا نہیں کرنا چاہیے۔
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	یہ دستخط RIPEMD-160 استعمال کرتا ہے، جو 160 بٹ کا ایک پرانا ہیش الگورتھم ہے اور اب دستخطوں کے لیے تجویز نہیں کیا جاتا۔ یہ اب بھی درست قرار پاتا ہے، لیکن اس پر بھروسا نہیں کرنا چاہیے۔
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	یہ دستخط SHA-1 استعمال کرتا ہے، جو ایک کمزور ہیش الگورتھم ہے: اس میں ٹکراؤ پیدا کر کے دکھایا جا چکا ہے۔ یہ اب بھی درست قرار پاتا ہے کیونکہ برسوں پہلے دستخط شدہ بہت سی دستاویزات اسے استعمال کرتی ہیں، لیکن اس پر بھروسا نہیں کرنا چاہیے۔
@@ -2606,9 +2637,11 @@ calendar weekday	Th	جر
 	This web address uses letters from another alphabet, which can look like familiar ones.	اس ویب پتے میں دوسرے رسم الخط کے حروف ہیں جو مانوس حروف جیسے دکھ سکتے ہیں۔
 	Thumbnail size	تھمب نیل کا سائز
 	Thumbnails	تھمب نیل
+template	Tick things off, with room for notes	کاموں پر نشان لگائیں، نوٹس کے لیے جگہ کے ساتھ
 	Tile scale:	ٹائل کا پیمانہ:
 	Time	وقت
 	Timed responses	مقررہ وقت میں جوابات
+template	Timesheet	ٹائم شیٹ
 	Timestamp	وقت کی مہر
 	Title	عنوان
 	to	تک
@@ -2755,6 +2788,7 @@ certificate	Version	نسخہ
 	watermark	واٹرمارک
 calendar weekday	We	بد
 	Weak	کمزور
+template	Weekly planner	ہفتہ وار منصوبہ ساز
 	Welcome to Papel	Papel میں خوش آمدید
 	What takes up the space in this file, by kind of content.	اس فائل میں جگہ کس چیز نے گھیری ہے، مواد کی قسم کے لحاظ سے۔
 	What word or phrase would you like to search for?	آپ کون سا لفظ یا فقرہ تلاش کرنا چاہتے ہیں؟
@@ -2909,37 +2943,3 @@ calendar weekday	We	بد
 	… and {n} more	… اور {n} مزید
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	اس دستاویز کا اسکرپٹ پوچھ رہا ہے
-	Document: {name}	دستاویز: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	یہ درخواست دستاویز کی طرف سے ہے، Papel کی طرف سے نہیں۔ پاس ورڈ صرف تب درج کریں جب آپ کو اس دستاویز پر بھروسہ ہو۔
-template	Start from a template	ٹیمپلیٹ سے شروع کریں
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	پرسکون، تیار صفحات جنہیں آپ فوراً بھر سکتے ہیں۔ ہر ایک اصل فارم فیلڈز والی عام PDF ہے۔
-template	Business	کاروبار
-template	Forms	فارم
-template	Personal	ذاتی
-template	Invoice	انوائس
-template	Itemised, with totals and payment notes	مدوار، کل رقم اور ادائیگی کے نوٹس کے ساتھ
-template	Quote	کوٹیشن
-template	An offer with terms and a place to accept it	شرائط اور منظوری کی جگہ کے ساتھ ایک پیشکش
-template	Receipt	رسید
-template	Proof of payment, with the way it was paid	ادائیگی کے طریقے کے ساتھ ادائیگی کا ثبوت
-template	Letter	خط
-template	A clean letterhead and a page to write on	صاف لیٹر ہیڈ اور لکھنے کے لیے ایک صفحہ
-template	Meeting minutes	اجلاس کی کارروائی
-template	Attendees, decisions and who does what by when	حاضرین، فیصلے اور کون کیا کب تک کرے گا
-template	Registration form	رجسٹریشن فارم
-template	Contact details, choices and a signature	رابطے کی تفصیلات، انتخابات اور دستخط
-template	Timesheet	ٹائم شیٹ
-template	A week of hours, day by day	ایک ہفتے کے گھنٹے، دن بہ دن
-template	Expense report	اخراجات کی رپورٹ
-template	Itemised expenses with a total to approve	منظوری کے لیے کل رقم کے ساتھ مدوار اخراجات
-template	Résumé	سی وی
-template	A calm two-column page about you	آپ کے بارے میں دو کالموں والا ایک پرسکون صفحہ
-template	Weekly planner	ہفتہ وار منصوبہ ساز
-template	Seven days and a space for what matters	سات دن اور اہم باتوں کے لیے جگہ
-template	Checklist	چیک لسٹ
-template	Tick things off, with room for notes	کاموں پر نشان لگائیں، نوٹس کے لیے جگہ کے ساتھ
-template	Study notes	مطالعے کے نوٹس
-template	Cues, notes and a summary, in three zones	کلیدی الفاظ، نوٹس اور خلاصہ، تین حصوں میں
-template	Certificate	سرٹیفکیٹ
-template	A landscape page to recognise an achievement	کسی کامیابی کے اعتراف کے لیے ایک افقی صفحہ

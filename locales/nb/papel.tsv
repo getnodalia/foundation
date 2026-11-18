@@ -46,6 +46,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	et bokmerke kan ikke flyttes inn i seg selv
 	A button	En knapp
+template	A calm two-column page about you	En rolig side i to spalter om deg
+template	A clean letterhead and a page to write on	Et rent brevhode og en side å skrive på
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Et uavhengig utviklet PDF-program med åpen kildekode, skrevet i Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	En farge på denne siden kunne ikke beregnes og vises i en reservefarge.
 	A cover on the scanner is open.	A cover on the scanner is open.
@@ -55,6 +57,7 @@
 	A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own.	Et dokumenttidsstempel dekker hele filen og er ingens signatur, så det kan ikke fjernes alene.
 	A font isn't embedded	En skrift er ikke innebygd
 	A form field has additional actions	Et skjemafelt har tilleggshandlinger
+template	A landscape page to recognise an achievement	En liggende side for å anerkjenne en prestasjon
 	A link	En lenke
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	En logo eller et navn til venstre for fanene, der en tittellinje ville vist det: PdfCrafts egen eller bedriftens.
@@ -68,6 +71,7 @@
 	A stream refers to an external file	En strøm viser til en ekstern fil
 	A stream uses LZW compression	En strøm bruker LZW-komprimering
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Et sammendrag beskriver tabellens formål og oppsett. Legg til et Summary-attributt på hver tabell.
+template	A week of hours, day by day	En uke med timer, dag for dag
 	A {} action isn't allowed	En {}-handling er ikke tillatt
 	A {} annotation has additional actions	En {}-merknad har tilleggshandlinger
 	A {} annotation has no appearance stream	En {}-merknad mangler utseendestrøm
@@ -232,6 +236,7 @@
 	An embedded file has no AFRelationship	En innebygd fil mangler AFRelationship
 	An image asks to be interpolated	Et bilde ber om å bli interpolert
 	An image has alternates or OPI information	Et bilde har alternativer eller OPI-informasjon
+template	An offer with terms and a place to accept it	Et tilbud med vilkår og plass til å godta det
 	An open-source PDF workbench — local, private, and scriptable.	En PDF-arbeidsbenk med åpen kildekode – lokal, privat og skriptbar.
 	and {n} more	og {n} til
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Animasjon som blinker, kan utløse anfall. Sjekk skript og medier for flimring.
@@ -275,6 +280,7 @@ calendar date	April	april
 	Attachments	Vedlegg
 	Attachments panel	Vedleggspanel
 	Attachments Panel and Page	Vedleggspanel og side
+template	Attendees, decisions and who does what by when	Deltakere, beslutninger og hvem som gjør hva når
 	Audit space usage	Analyser plassbruk
 	Audit space usage…	Revider plassbruk…
 	August	august
@@ -333,6 +339,7 @@ certificate	Basic constraints	Grunnleggende begrensninger
 	Bring to front	Helt fremst
 	Bring your own model (off by default)	Bruk din egen modell (av som standard)
 	Browser's print dialog	Nettleserens utskriftsdialog
+template	Business	Bedrift
 	Butt	Flat
 	Button	Knapp
 	Button is checked by default	Knappen er avkrysset som standard
@@ -342,6 +349,7 @@ certificate	Basic constraints	Grunnleggende begrensninger
 	Bytes	Byte
 	Calibrate from two points	Kalibrer fra to punkter
 	Callout	Bildeforklaring
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Rolige, ferdige sider du kan fylle ut med en gang. Hver er en vanlig PDF med ekte skjemafelt.
 	Can't be read: {e}	Kan ikke leses: {e}
 	Cancel drawing	Avbryt tegning
 	Cancel reverse sides	Cancel reverse sides
@@ -358,6 +366,7 @@ certificate	Basic constraints	Grunnleggende begrensninger
 	Centre	Midten
 	Centre point	Sentrumspunkt
 	Centre points	Sentrumspunkter
+template	Certificate	Sertifikat
 	Certificate authority	Sertifikatutsteder
 	Certificate Signing	Sertifikatsignering
 	Certificate Viewer	Sertifikatvisning
@@ -423,6 +432,7 @@ certificate	Basic constraints	Grunnleggende begrensninger
 	Checking Options ({on} of 32 in all categories)	Kontrollalternativer ({on} av 32 i alle kategorier)
 	Checking pages…	Kontrollerer sidene…
 	Checking the scanner…	Checking the scanner…
+template	Checklist	Sjekkliste
 	Checkmark	Hake
 	Choose a digital ID.	Velg en digital ID.
 	Choose a file…	Velg en fil…
@@ -540,6 +550,7 @@ certificate	Basic constraints	Grunnleggende begrensninger
 	Connected lines	Sammenkoblede linjer
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	Konsoll
+template	Contact details, choices and a signature	Kontaktinformasjon, valg og underskrift
 	Content copying	Kopiering av innhold
 	Content copying for accessibility	Kopiering av innhold for tilgjengelighet
 	Content Streams	Innholdsstrømmer
@@ -652,6 +663,7 @@ certificate	Basic constraints	Grunnleggende begrensninger
 	Crop page	Beskjær side
 	Crop pages	Beskjær sider
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Stikkord, notater og sammendrag i tre soner
 	Currency symbol:	Valutasymbol:
 	Current page ({n})	Gjeldende side ({n})
 	Current page only	Bare gjeldende side
@@ -780,6 +792,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Dokumentstrukturen gir en logisk leserekkefølge
 	Document timestamp	Dokumenttidsstempel
 	Document title is showing in title bar	Dokumenttittelen vises i tittellinjen
+	Document: {name}	Dokument: {name}
 	Documents and view	Dokumenter og visning
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Dokumenter på mer enn 20 sider trenger bokmerker for navigering. Legg til bokmerker for hovedavsnittene.
 	Domain	Domene
@@ -909,6 +922,7 @@ key	Esc	Esc
 	Expand tag	Utvid tagg
 	Expand top-level bookmarks	Utvid bokmerker på øverste nivå
 	Expand {folder}	Utvid {folder}
+template	Expense report	Utgiftsrapport
 	Explain	Forklar
 	Export & Convert	Eksporter og konverter
 	Export a PDF	Eksporter en PDF
@@ -1076,6 +1090,7 @@ calendar date	February	februar
 	Form fill-in and digital signatures	Skjemautfylling og digitale signaturer
 	Format text	Formater tekst
 	Forms	Skjemaer
+template	Forms	Skjemaer
 	Forms & Signatures	Skjemaer og signaturer
 	Forms and signing	Skjemaer og signering
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formler og lignende elementer som ikke er tekst, trenger alternativ tekst. Legg til alternativ tekst på dem.
@@ -1129,8 +1144,8 @@ calendar weekday	Fr	fr
 	Hide hover previews for highlights without comment text	Skjul forhåndsvisning ved peking for uthevinger uten kommentartekst
 	Hide layer	Skjul lag
 	Hide menu bar	Skjul menylinjen
-	Hide password	Skjul passord
 	Hide Papel	Skjul Papel
+	Hide password	Skjul passord
 	Hide template {name}	Skjul malen {name}
 	Hide toolbars	Skjul verktøylinjer
 	Hide window controls	Skjul vinduskontroller
@@ -1219,6 +1234,7 @@ certificate	Intended usage	Tiltenkt bruk
 	Inverted page background	Bakgrunn på invertert side
 	Inverted text	Invertert tekst
 	Invisible Rectangle	Usynlig rektangel
+template	Invoice	Faktura
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Uregelmessige tabeller forvirrer cellenavigering. Gi hver rad like mange celler (medregnet spenn).
 	is available	er tilgjengelig
 	is not available yet	er ikke tilgjengelig ennå
@@ -1235,6 +1251,8 @@ certificate	Issuer	Utsteder
 	it was still in the document afterwards, so the change was undone	den var fortsatt i dokumentet etterpå, så endringen ble angret
 	Item List	Elementliste
 	Item:	Element:
+template	Itemised expenses with a total to approve	Spesifiserte utgifter med en sum til godkjenning
+template	Itemised, with totals and payment notes	Med poster, summer og betalingsnotater
 	Items marked Ready work today.	Elementer merket Klar fungerer i dag.
 	its alternate text is inside another element's and will never be read	den alternative teksten ligger inni et annet elements og vil aldri bli lest
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.
@@ -1244,8 +1262,8 @@ calendar date	January	januar
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript-konsoll
 	JavaScript console…	JavaScript-konsoll…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript er slått av (Innstillinger > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript er slått av (Innstillinger > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript er slått av (Innstillinger > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript er slått av av administratoren din.
 	JavaScript, e.g. getField("total").value	JavaScript, f.eks. getField("total").value
 	JBIG2 (lossless)	JBIG2 (tapsfri)
@@ -1297,6 +1315,7 @@ certificate	Key usage	Nøkkelbruk
 	Left out: {names}	Utelatt: {names}
 	Less	Less
 	less than a minute left	mindre enn ett minutt igjen
+template	Letter	Brev
 	LI must be a child of L	LI må være et barn av L
 	Light	Lyst
 	Light blue	Lyseblå
@@ -1391,6 +1410,7 @@ calendar date	May	mai
 	Measurement information	Målingsinformasjon
 	Measurement snapping	Målingsfesting
 	Measuring tool	Måleverktøy
+template	Meeting minutes	Møtereferat
 	Menu	Meny
 	Merge all windows	Slå sammen alle vinduer
 	Merge data files into spreadsheet…	Slå sammen datafiler til regneark…
@@ -1726,6 +1746,17 @@ animation effects	On	På
 	Pan & zoom	Panorer og zoom
 	Panel layout could not be restored: {error}	Paneloppsettet kunne ikke gjenopprettes: {error}
 	Panel move was not applied: {error}	Panelflyttingen ble ikke utført: {error}
+	Papel can't check this signature yet: {}.	Papel kan ikke kontrollere denne signaturen ennå: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel ble ikke avsluttet normalt. Disse dokumentene hadde endringer som ble autolagret:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel tegner uten grafikkprosessor, så det kan gå tregt. Det kan hjelpe å oppdatere grafikkdriveren.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ser etter bibliotekene som enhetsprodusentene installerer. Velg et bare hvis enheten din ikke blir funnet.
+	Papel on GitHub	Papel på GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel åpner leverandørens side, der du logger på med CPF, PIN og engangskode.
+	Papel web page	Papel-nettside
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel fungerer uten nett. Ingen telemetri, ingen konto og ingen skybehandling med mindre du legger til en leverandør.
+	Papel {c} is up to date.	Papel {c} er oppdatert.
+	Papel {v} is available.	Papel {v} er tilgjengelig.
+	Papel's own	PdfCrafts egen
 	Paper:	Papir:
 	Part of	Del av
 	Part of this page isn't shown: its content goes past the most Papel draws for one page.	En del av denne siden vises ikke: innholdet går ut over det meste Papel tegner for én side.
@@ -1749,20 +1780,10 @@ animation effects	On	På
 	PDF, images and text	PDF, bilder og tekst
 	PDF, images, text and Office documents	PDF, bilder, tekst og Office-dokumenter
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel kan ikke kontrollere denne signaturen ennå: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel ble ikke avsluttet normalt. Disse dokumentene hadde endringer som ble autolagret:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel tegner uten grafikkprosessor, så det kan gå tregt. Det kan hjelpe å oppdatere grafikkdriveren.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ser etter bibliotekene som enhetsprodusentene installerer. Velg et bare hvis enheten din ikke blir funnet.
-	Papel on GitHub	Papel på GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel åpner leverandørens side, der du logger på med CPF, PIN og engangskode.
-	Papel web page	Papel-nettside
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel fungerer uten nett. Ingen telemetri, ingen konto og ingen skybehandling med mindre du legger til en leverandør.
-	Papel {c} is up to date.	Papel {c} er oppdatert.
-	Papel {v} is available.	Papel {v} er tilgjengelig.
-	Papel's own	PdfCrafts egen
 	People may need more time to respond. Check that nothing has a time limit.	Noen kan trenge mer tid på å svare. Kontroller at ingenting har en tidsgrense.
 	Permissions password	Tillatelsespassord
 	Permitted actions after certifying	Tillatte handlinger etter sertifisering
+template	Personal	Personlig
 	Phone Number	Telefonnummer
 	Phone Numbers	Telefonnumre
 	Photometric	Photometric
@@ -1844,6 +1865,7 @@ animation effects	On	På
 	Private data of other applications	Private data fra andre programmer
 	Producer	Produsent
 	product (x)	produkt (x)
+template	Proof of payment, with the way it was paid	Bevis på betaling, med betalingsmåte
 	Properties…	Egenskaper…
 	Protect & Standardize	Beskytt og standardiser
 	Protect a PDF	Beskytt en PDF
@@ -1857,6 +1879,7 @@ certificate	Public key	Offentlig nøkkel
 	PushButton	Trykknapp
 	Quit Papel	Avslutt Papel
 	Quit {app}	Avslutt {app}
+template	Quote	Tilbud
 	Radio	Alternativknapp
 	Radio button	Alternativknapp
 	Radio Button Properties	Egenskaper for alternativknapp
@@ -1872,6 +1895,7 @@ certificate	Public key	Offentlig nøkkel
 	Reason	Årsak
 	Reason: 	Årsak: 
 	Reassign	Tilordne på nytt
+template	Receipt	Kvittering
 	Recent	Nylige
 	Recent colours	Nylige farger
 	Recent files to keep	Recent files to keep
@@ -1909,6 +1933,7 @@ certificate	Public key	Offentlig nøkkel
 	Reference point: {point} (Tab: next)	Referansepunkt: {point} (Tab: neste)
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	Påmeldingsskjema
 	Regularity	Regelmessighet
 	Rejected	Avvist
 	Reliable character encoding is provided	Pålitelig tegnkoding er angitt
@@ -2062,6 +2087,7 @@ certificate	Public key	Offentlig nøkkel
 	Run form script	Kjør skjemaskript
 	Run JavaScript	Kjør JavaScript
 	Running action… file {d} of {t}	Kjører handling… fil {d} av {t}
+template	Résumé	CV
 calendar weekday	Sa	lø
 	Same as interface	Samme som grensesnittet
 	Same as interface ({language})	Samme som grensesnittet ({language})
@@ -2240,6 +2266,7 @@ certificate	Serial number	Serienummer
 	Set to current page ({n})	Sett til gjeldende side ({n})
 	Set to zero	Sett til null
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	Sju dager og plass til det viktige
 	SHA-1 digest	SHA-1-sammendrag
 certificate	SHA-1 digest	SHA-1-sammendrag
 	SHA-256 digest	SHA-256-sammendrag
@@ -2371,6 +2398,7 @@ key	Space	Mellomrom
 	Start	Start
 action wizard	Start	Start
 	Start Checking	Start kontroll
+template	Start from a template	Start med en mal
 	Start page number	Første sidetall
 	Steps	Trinn
 	Sticky note	Notatlapp
@@ -2386,6 +2414,7 @@ action wizard	Start	Start
 	Stroke colour	Strekfarge
 	Strong	Sterk
 	Structure Info	Strukturinformasjon
+template	Study notes	Studienotater
 calendar weekday	Su	sø
 certificate	Subject	Emne
 	Submit a form	Send inn et skjema
@@ -2691,6 +2720,7 @@ calendar weekday	Th	to
 	This document is trying to open a local file:	Dette dokumentet prøver å åpne en lokal fil:
 	This document isn't in a folder yet: save it first	Dette dokumentet ligger ikke i en mappe ennå: lagre det først
 	This document isn't password-protected	Dette dokumentet er ikke passordbeskyttet
+	This document's script is asking	Skriptet i dette dokumentet spør
 	This drawing exceeds the snapping limit; only the first paths are used.	Denne tegningen overskrider festegrensen; bare de første banene brukes.
 	This field is locked. Unlock it to change its properties.	Dette feltet er låst. Lås det opp for å endre egenskapene.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Skriften i dette feltet kan ikke tegne “{c}” ({code}), så Papel viser ? i stedet. Verdien lagres, og andre PDF-lesere tegner feltet på nytt ut fra den.
@@ -2722,6 +2752,7 @@ calendar weekday	Th	to
 	This PDF uses the unsupported {s} action.	Denne PDF-en bruker handlingen {s}, som ikke støttes.
 	This printer offers no settings of its own.	Denne skriveren har ingen egne innstillinger.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Driveren til denne skriveren tar ikke imot tosidig-innstillinger fra andre programmer, så dens egen innstilling gjelder. Endre den under Egenskaper…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Denne forespørselen kommer fra dokumentet, ikke fra Papel. Skriv bare inn et passord hvis du stoler på dette dokumentet.
 	this signature can't be removed on its own	denne signaturen kan ikke fjernes alene
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Denne signaturen bruker RIPEMD-160, en eldre 160-bits hashalgoritme som ikke lenger anbefales for signaturer. Den validerer fortsatt, men bør ikke stoles på.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	Denne signaturen bruker SHA-1, en svak hashalgoritme: kollisjoner i den er påvist. Den validerer fortsatt fordi mange dokumenter signert for flere år siden bruker den, men bør ikke stoles på.
@@ -2729,8 +2760,10 @@ calendar weekday	Th	to
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Denne nettadressen blander bokstaver fra ulike alfabeter, en vanlig måte å etterligne et annet nettsteds navn på.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Denne nettadressen bruker bokstaver fra et annet alfabet, som kan ligne på kjente bokstaver.
 	Threshold	Threshold
+template	Tick things off, with room for notes	Kryss av oppgaver, med plass til notater
 	Tile scale:	Flisskala:
 	Timed responses	Tidsbegrensede svar
+template	Timesheet	Timeliste
 	Timestamp	Tidsstempel
 	to	til
 	To change locked fields, also set Locked to No.	For å endre låste felt må du også sette Låst til Nei.
@@ -2888,6 +2921,7 @@ certificate	Version	Versjon
 	watermark	vannmerke
 calendar weekday	We	on
 	Weak	Svak
+template	Weekly planner	Ukeplanlegger
 	Welcome to Papel	Velkommen til Papel
 	What takes up the space in this file, by kind of content.	Hva som tar plass i denne filen, etter innholdstype.
 	What word or phrase would you like to search for?	Hvilket ord eller hvilken frase vil du søke etter?
@@ -3040,37 +3074,3 @@ calendar weekday	We	on
 	… and {n} more	… og {n} til
 	− Page {p}	− Side {p}
 	−LOC	−LOC
-	This document's script is asking	Skriptet i dette dokumentet spør
-	Document: {name}	Dokument: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Denne forespørselen kommer fra dokumentet, ikke fra Papel. Skriv bare inn et passord hvis du stoler på dette dokumentet.
-template	Start from a template	Start med en mal
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Rolige, ferdige sider du kan fylle ut med en gang. Hver er en vanlig PDF med ekte skjemafelt.
-template	Business	Bedrift
-template	Forms	Skjemaer
-template	Personal	Personlig
-template	Invoice	Faktura
-template	Itemised, with totals and payment notes	Med poster, summer og betalingsnotater
-template	Quote	Tilbud
-template	An offer with terms and a place to accept it	Et tilbud med vilkår og plass til å godta det
-template	Receipt	Kvittering
-template	Proof of payment, with the way it was paid	Bevis på betaling, med betalingsmåte
-template	Letter	Brev
-template	A clean letterhead and a page to write on	Et rent brevhode og en side å skrive på
-template	Meeting minutes	Møtereferat
-template	Attendees, decisions and who does what by when	Deltakere, beslutninger og hvem som gjør hva når
-template	Registration form	Påmeldingsskjema
-template	Contact details, choices and a signature	Kontaktinformasjon, valg og underskrift
-template	Timesheet	Timeliste
-template	A week of hours, day by day	En uke med timer, dag for dag
-template	Expense report	Utgiftsrapport
-template	Itemised expenses with a total to approve	Spesifiserte utgifter med en sum til godkjenning
-template	Résumé	CV
-template	A calm two-column page about you	En rolig side i to spalter om deg
-template	Weekly planner	Ukeplanlegger
-template	Seven days and a space for what matters	Sju dager og plass til det viktige
-template	Checklist	Sjekkliste
-template	Tick things off, with room for notes	Kryss av oppgaver, med plass til notater
-template	Study notes	Studienotater
-template	Cues, notes and a summary, in three zones	Stikkord, notater og sammendrag i tre soner
-template	Certificate	Sertifikat
-template	A landscape page to recognise an achievement	En liggende side for å anerkjenne en prestasjon

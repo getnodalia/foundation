@@ -58,6 +58,8 @@
 	A 3×3 median filter against scan speckle	Медианный фильтр 3×3 против пятен скана
 	a bookmark cannot be moved inside itself	закладку нельзя переместить внутрь самой себя
 	A button	Кнопка
+template	A calm two-column page about you	Спокойная страница в две колонки о вас
+template	A clean letterhead and a page to write on	Чистый бланк и страница для письма
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Открытое PDF-приложение с чистой комнатой, написанное на Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Цвет на этой странице не удалось вычислить, поэтому он показан запасным цветом.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	столбец слишком узкий: расширьте область, отдайте столбцу больше ширины, уменьшите число столбцов или интервал между ними
@@ -70,6 +72,7 @@
 	A folder is asked for when a multiple-file run starts	Папка запрашивается при запуске обработки нескольких файлов
 	A font isn't embedded	Шрифт не встроен
 	A form field has additional actions	У поля формы есть дополнительные действия
+template	A landscape page to recognise an achievement	Альбомная страница для признания достижения
 	A link	Ссылка
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Локальная модель — не передовая облачная: она может ошибаться, и длинный ответ на процессоре занимает время. Проверяйте всё важное и соотносите размер модели с этой машиной до загрузки.
@@ -89,6 +92,7 @@
 	a table has 1 to {max} columns	в таблице от 1 до {max} столбцов
 	a table has 1 to {max} rows	в таблице от 1 до {max} строк
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Таблица, идущая через несколько страниц, остаётся целой; страницы следуют одна за другой вниз по листу.
+template	A week of hours, day by day	Неделя часов, день за днём
 	A {} action isn't allowed	Действие {} не допускается
 	A {} annotation has additional actions	У аннотации {} есть дополнительные действия
 	A {} annotation has no appearance stream	У аннотации {} нет потока внешнего вида
@@ -288,6 +292,7 @@
 	An embedded file has no AFRelationship	У встроенного файла нет AFRelationship
 	An image asks to be interpolated	Изображение просит интерполяции
 	An image has alternates or OPI information	У изображения есть альтернативы или информация OPI
+template	An offer with terms and a place to accept it	Предложение с условиями и местом для согласия
 	An open-source PDF workbench — local, private, and scriptable.	Открытый PDF-редактор — локальный, приватный и программируемый.
 	and {n} more	и ещё {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Анимация, которая мигает, может вызвать припадки. Проверьте скрипты и медиа на мерцание.
@@ -352,6 +357,7 @@ calendar date	April	Апрель
 	Attachments	Вложения
 	Attachments panel	Панель вложений
 	Attachments Panel and Page	Панель вложений и страница
+template	Attendees, decisions and who does what by when	Участники, решения и кто что делает к какому сроку
 	Audit space usage	Анализ использования места
 	Audit space usage…	Анализ использования места…
 	August	Август
@@ -434,6 +440,7 @@ certificate	Basic constraints	Основные ограничения
 	Bring your own model (off by default)	Использовать свою модель (по умолчанию выключено)
 	Browser's print dialog	Диалог печати браузера
 	Bulleted list	Маркированный список
+template	Business	Бизнес
 	Butt	Торец
 	Button	Кнопка
 	Button is checked by default	Кнопка отмечена по умолчанию
@@ -449,6 +456,7 @@ certificate	Basic constraints	Основные ограничения
 	Calibrate screen	Калибровка экрана
 	Calibrate…	Калибровать…
 	Callout	Выноска
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Спокойные готовые страницы, которые можно заполнить сразу. Каждая — обычный PDF с настоящими полями формы.
 	Can't be read: {e}	Нельзя прочитать: {e}
 	Can't save as {level}; nothing was changed:	Не удаётся сохранить как {level}; ничего не изменено:
 	Cancel caption placement	Отменить размещение подписи
@@ -471,6 +479,7 @@ certificate	Basic constraints	Основные ограничения
 	Centre point	Центр
 	Centre points	Центры
 	Certificate	Сертификат
+template	Certificate	Сертификат
 	Certificate authority	Центр сертификации
 	Certificate encryption will be applied when you save	Шифрование сертификатом будет применено при сохранении
 	Certificate Signing	Подписание сертификатов
@@ -546,6 +555,7 @@ certificate	Basic constraints	Основные ограничения
 	Checking pages…	Проверка страниц…
 	Checking the scanner…	Проверка сканера…
 	Checking the structure… {n} objects so far	Проверка структуры… пока {n} объектов
+template	Checklist	Чек-лист
 	Checkmark	Галочка
 	Choose a control point inside the viewport.	Выберите контрольную точку внутри области просмотра.
 	Choose a digital ID file	Выберите файл цифрового идентификатора
@@ -576,8 +586,8 @@ certificate	Basic constraints	Основные ограничения
 	Choose image…	Выбрать изображение…
 	Choose individual tools	Выбрать отдельные инструменты
 	Choose new keys for {command}	Выберите новые клавиши для {command}
-	Choose paper by PDF page size	Выбирать бумагу по размеру страницы PDF
 	Choose Papel for .pdf files in Windows Settings.	Выберите Papel для файлов .pdf в параметрах Windows.
+	Choose paper by PDF page size	Выбирать бумагу по размеру страницы PDF
 	Choose photo…	Выбрать фото…
 	Choose raw file…	Выбрать исходный файл…
 	Choose reference…	Выбрать эталон…
@@ -700,6 +710,7 @@ certificate	Basic constraints	Основные ограничения
 	Connected lines	Соединённые линии
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Подключено по сети (веб-службы). Параметры берутся у этого драйвера, не у USB.
 	Console	Консоль
+template	Contact details, choices and a signature	Контактные данные, выбор и подпись
 	Content copying	Копирование содержимого
 	Content copying for accessibility	Копирование содержимого для доступности
 	Content Streams	Потоки содержимого
@@ -850,6 +861,7 @@ certificate	Basic constraints	Основные ограничения
 	Crop pages	Обрезать страницы
 	Crop scanner borders to the paper edge	Обрезать поля скана до края бумаги
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Ключевые слова, заметки и резюме в трёх зонах
 	Currency symbol:	Символ валюты:
 	Current document	Текущий документ
 	Current page ({n})	Текущая страница ({n})
@@ -1016,6 +1028,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Структура документа обеспечивает логический порядок чтения
 	Document timestamp	Метка времени документа
 	Document title is showing in title bar	Название документа отображается в заголовке окна
+	Document: {name}	Документ: {name}
 	Documents and view	Документы и вид
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Документам более 20 страниц нужны закладки для навигации. Добавьте закладки для основных разделов.
 	Does not match what was signed	Не соответствует подписанному
@@ -1195,6 +1208,7 @@ key	Esc	Esc
 	Expand tag	Развернуть тег
 	Expand top-level bookmarks	Развернуть закладки верхнего уровня
 	Expand {folder}	Развернуть {folder}
+template	Expense report	Отчёт о расходах
 	Expires {date}	Действует до {date}
 	Explain	Объяснить
 	Explorer selection exceeds the {size} MiB memory limit.	Выбор в Проводнике превышает ограничение памяти в {size} МиБ.
@@ -1408,6 +1422,7 @@ calendar date	February	Февраль
 	Format Studio…	Студия форматирования…
 	Format text	Форматировать текст
 	Forms	Формы
+template	Forms	Формы
 	Forms & Signatures	Формы и подписи
 	Forms and signing	Формы и подпись
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Формулы и подобные нетекстовые элементы нуждаются в альтернативном тексте. Добавьте им альтернативный текст.
@@ -1473,8 +1488,8 @@ calendar weekday	Fr	Пт
 	Hide hover previews for highlights without comment text	Скрывать всплывающий просмотр для выделений без текста комментария
 	Hide layer	Скрыть слой
 	Hide menu bar	Скрыть строку меню
-	Hide password	Скрыть пароль
 	Hide Papel	Скрыть Papel
+	Hide password	Скрыть пароль
 	Hide template {name}	Скрыть шаблон {name}
 	Hide toolbars	Скрыть панели инструментов
 	Hide window controls	Скрыть элементы управления окном
@@ -1587,6 +1602,7 @@ certificate	Intended usage	Назначение
 	Inverted page background	Фон инвертированной страницы
 	Inverted text	Инвертированный текст
 	Invisible Rectangle	Невидимый прямоугольник
+template	Invoice	Счёт
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Нерегулярные таблицы запутывают навигацию по ячейкам. Дайте каждой строке одинаковое число ячеек (с учётом диапазонов).
 	is available	доступно
 	is not available yet	пока недоступно
@@ -1603,6 +1619,8 @@ certificate	Issuer	Издатель
 	it was still in the document afterwards, so the change was undone	после удаления она осталась в документе, поэтому изменение отменено
 	Item List	Список пунктов
 	Item:	Пункт:
+template	Itemised expenses with a total to approve	Подробные расходы с итогом на утверждение
+template	Itemised, with totals and payment notes	Постатейно, с итогами и заметками об оплате
 	Items marked Ready work today.	Пункты с пометкой «Готово» работают сегодня.
 	its alternate text is inside another element's and will never be read	его альтернативный текст находится внутри альтернативного текста другого элемента и никогда не будет прочитан
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Его скрипт также читает поля, имена которых составляет во время выполнения, поэтому эти чтения нельзя проверить.
@@ -1612,8 +1630,8 @@ calendar date	January	Январь
 	JavaScript	JavaScript
 	JavaScript Console	Консоль JavaScript
 	JavaScript console…	Консоль JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript выключен (Настройки > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript выключен (Настройки > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript выключен (Настройки > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript отключён вашим администратором.
 	JavaScript, e.g. getField("total").value	JavaScript, например getField("total").value
 	JBIG2 (lossless)	JBIG2 (без потерь)
@@ -1676,6 +1694,7 @@ certificate	Key usage	Назначение ключа
 	Legacy text encoding	Устаревшая кодировка текста
 	Less	Less
 	less than a minute left	осталось меньше минуты
+template	Letter	Письмо
 	LI must be a child of L	LI должен быть потомком L
 	Light	Светлое
 	Light blue	Голубой
@@ -1809,6 +1828,7 @@ calendar date	May	Май
 	Measurement snapping	Привязка измерений
 	Measuring tool	Инструмент измерения
 	MEDIUM (70-89%)	СРЕДНЯЯ (70-89%)
+template	Meeting minutes	Протокол встречи
 	Menu	Меню
 	Merge all windows	Объединить все окна
 	Merge data files into spreadsheet…	Объединить файлы данных в электронную таблицу…
@@ -2258,6 +2278,17 @@ animation effects	On	Вкл
 	Pan & zoom	Панорамирование и масштабирование
 	Panel layout could not be restored: {error}	Не удалось восстановить расположение панелей: {error}
 	Panel move was not applied: {error}	Перемещение панели не применено: {error}
+	Papel can't check this signature yet: {}.	Papel пока не может проверить эту подпись: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel завершился некорректно. В этих документах были изменения, сохранённые автоматически:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel рисует без графического процессора, поэтому может работать медленно. Может помочь обновление графического драйвера.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel сохраняет то, над чем вы работали. Когда выбор файлов заработает, выберите «Повторить».
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ищет библиотеки, которые устанавливают производители устройств. Выберите библиотеку, только если устройство не найдено.
+	Papel on GitHub	Papel на GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel открывает страницу поставщика, где вы входите с CPF, PIN-кодом и одноразовым кодом.
+	Papel web page	Веб-страница Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel работает офлайн. Без телеметрии, аккаунтов и облачной обработки, если вы не добавите провайдера.
+	Papel {v} is available.	Доступна Papel {v}.
+	Papel's own	Papel
 	Paper & Ink	Бумага и чернила
 	Paper size	Размер бумаги
 	Paper:	Бумага:
@@ -2298,21 +2329,11 @@ animation effects	On	Вкл
 	PDF/A and standards advice	Советы по PDF/A и стандартам
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel пока не может проверить эту подпись: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel завершился некорректно. В этих документах были изменения, сохранённые автоматически:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel рисует без графического процессора, поэтому может работать медленно. Может помочь обновление графического драйвера.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel сохраняет то, над чем вы работали. Когда выбор файлов заработает, выберите «Повторить».
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ищет библиотеки, которые устанавливают производители устройств. Выберите библиотеку, только если устройство не найдено.
-	Papel on GitHub	Papel на GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel открывает страницу поставщика, где вы входите с CPF, PIN-кодом и одноразовым кодом.
-	Papel web page	Веб-страница Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel работает офлайн. Без телеметрии, аккаунтов и облачной обработки, если вы не добавите провайдера.
-	Papel {v} is available.	Доступна Papel {v}.
-	Papel's own	Papel
 	People may need more time to respond. Check that nothing has a time limit.	Людям может понадобиться больше времени для ответа. Проверьте, что ничего не имеет ограничения времени.
 	Permissions password	Пароль разрешений
 	Permitted actions after certifying	Разрешённые действия после сертификации
 	Perpendicular	Перпендикуляр
+template	Personal	Личное
 	Phone Number	Номер телефона
 	Phone Numbers	Номера телефонов
 	Photometric	Фотометрия
@@ -2419,6 +2440,7 @@ animation effects	On	Вкл
 	product (x)	произведение (x)
 	Projected	Проекционная
 	Projected coordinate matrix	Матрица проекционных координат
+template	Proof of payment, with the way it was paid	Подтверждение оплаты со способом платежа
 	Properties…	Свойства…
 	Protect	Защитить
 	Protect & Standardize	Защита и стандартизация
@@ -2442,6 +2464,7 @@ certificate	Public key	Открытый ключ
 	Quit	Выйти
 	Quit Papel	Завершить Papel
 	Quit {app}	Завершить {app}
+template	Quote	Коммерческое предложение
 	Radio	Переключатель
 	Radio button	Переключатель
 	Radio Button Properties	Свойства переключателя
@@ -2483,6 +2506,7 @@ certificate	Public key	Открытый ключ
 	Reason: 	Причина: 
 	Reasons: {reasons}	Причины: {reasons}
 	Reassign	Переназначить
+template	Receipt	Квитанция
 	Recent	Недавние
 	Recent colours	Недавние цвета
 	Recent files to keep	Recent files to keep
@@ -2537,6 +2561,7 @@ certificate	Public key	Открытый ключ
 	Refresh lists scanners. It does not feed paper.	Обновить заново перечисляет сканеры. Бумагу не подаёт.
 	Refresh plugins	Обновить плагины
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Область в дюймах. Оставьте ширину или высоту нулём, чтобы сканировать всё.
+template	Registration form	Регистрационная форма
 	Registration marks	Приводные метки
 	Registration residual	Остаточная ошибка привязки
 	Regularity	Регулярность
@@ -2733,6 +2758,7 @@ certificate	Public key	Открытый ключ
 	Run OCR	Запустить OCR
 	Running action… file {d} of {t}	Выполняется действие… файл {d} из {t}
 	Runtime	Среда
+template	Résumé	Резюме
 calendar weekday	Sa	Сб
 	Safety margin (pt)	Защитное поле (пт)
 	Same as interface	Как в интерфейсе
@@ -2972,6 +2998,7 @@ certificate	Serial number	Серийный номер
 	Set to current page ({n})	Установить текущей страницей ({n})
 	Set to zero	Установить в ноль
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Параметры этого источника. Не трогайте элемент, чтобы оставить значение драйвера.
+template	Seven days and a space for what matters	Семь дней и место для самого важного
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	У нескольких файлов одинаковое имя, и их результаты перезаписали бы друг друга; ничего не записано: {list}
 	SHA-1 digest	Хэш SHA-1
 certificate	SHA-1 digest	Хэш SHA-1
@@ -3159,6 +3186,7 @@ document scrollbar width	Standard	Стандартная
 	Start	Начало
 action wizard	Start	Начать
 	Start Checking	Начать проверку
+template	Start from a template	Начать с шаблона
 	Start page number	Начальный номер страницы
 	Status	Статус
 	Steps	Шаги
@@ -3184,6 +3212,7 @@ action wizard	Start	Начать
 	Stroke colour	Цвет обводки
 	Strong	Высокая
 	Structure Info	Информация о структуре
+template	Study notes	Конспект
 calendar weekday	Su	Вс
 certificate	Subject	Субъект
 	Submit a form	Отправить форму
@@ -3602,6 +3631,7 @@ calendar weekday	Th	Чт
 	This document is trying to open a local file:	Этот документ пытается открыть локальный файл:
 	This document isn't in a folder yet: save it first	Этот документ ещё не находится в папке: сначала сохраните его
 	This document isn't password-protected	Этот документ не защищён паролем
+	This document's script is asking	Скрипт этого документа спрашивает
 	This drawing exceeds the snapping limit; only the first paths are used.	Этот чертеж превышает предел привязки; используются только первые контуры.
 	This field is locked. Unlock it to change its properties.	Это поле заблокировано. Разблокируйте его, чтобы изменить свойства.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Шрифт этого поля не может отобразить «{c}» ({code}), поэтому Papel показывает на его месте ?. Значение сохранено, и другие программы просмотра PDF перерисуют поле по нему.
@@ -3647,6 +3677,7 @@ calendar weekday	Th	Чт
 	This printer only prints in black and white.	Этот принтер печатает только в чёрно-белом режиме.
 	This printer only prints one-sided.	Этот принтер печатает только на одной стороне.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Драйвер этого принтера не принимает настройки двусторонней печати от других программ, поэтому действует его собственная настройка. Измените её в окне Свойства…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Этот запрос исходит от документа, а не от Papel. Вводите пароль, только если доверяете этому документу.
 	this signature can't be removed on its own	эту подпись нельзя удалить отдельно
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Эта подпись использует ключ RSA короче 2048 бит, который больше не считается достаточно стойким для подписей. Проверку она проходит, но полагаться на неё не стоит.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Эта подпись использует RIPEMD-160, устаревший 160-битный алгоритм хэширования, который больше не рекомендуется для подписей. Проверку она проходит, но полагаться на неё не стоит.
@@ -3659,8 +3690,10 @@ calendar weekday	Th	Чт
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Этот веб-адрес смешивает буквы из разных алфавитов, распространённый способ имитировать имя другого сайта.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Этот веб-адрес использует буквы из другого алфавита, которые могут выглядеть как знакомые.
 	Thumbnail size	Размер миниатюр
+template	Tick things off, with room for notes	Отмечайте задачи, есть место для заметок
 	Tile scale:	Масштаб плитки:
 	Timed responses	Ответы с ограничением времени
+template	Timesheet	Табель учёта времени
 	Timestamp	Метка времени
 	Timestamp server	Сервер меток времени
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Для меток времени и сведений об отзыве нужно настольное приложение. Отключите их в разделе Настройки > Подписи, чтобы подписать здесь.
@@ -3871,6 +3904,7 @@ certificate	Version	Версия
 	watermark	водяной знак
 calendar weekday	We	Ср
 	Weak	Низкая
+template	Weekly planner	Планировщик недели
 	Welcome to Papel	Добро пожаловать в Papel
 	What must go, and what the document is	Что должно исчезнуть и что за документ
 	What takes up the space in this file, by kind of content.	Что занимает место в этом файле, по типу содержимого.
@@ -4061,37 +4095,3 @@ document scrollbar width	Wide	Широкая
 	…or paste the raw text here; # headings, - bullets	…или вставьте сюда исходный текст; # заголовки, - списки
 	− Page {p}	− Стр. {p}
 	−LOC	−строк
-	This document's script is asking	Скрипт этого документа спрашивает
-	Document: {name}	Документ: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Этот запрос исходит от документа, а не от Papel. Вводите пароль, только если доверяете этому документу.
-template	Start from a template	Начать с шаблона
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Спокойные готовые страницы, которые можно заполнить сразу. Каждая — обычный PDF с настоящими полями формы.
-template	Business	Бизнес
-template	Forms	Формы
-template	Personal	Личное
-template	Invoice	Счёт
-template	Itemised, with totals and payment notes	Постатейно, с итогами и заметками об оплате
-template	Quote	Коммерческое предложение
-template	An offer with terms and a place to accept it	Предложение с условиями и местом для согласия
-template	Receipt	Квитанция
-template	Proof of payment, with the way it was paid	Подтверждение оплаты со способом платежа
-template	Letter	Письмо
-template	A clean letterhead and a page to write on	Чистый бланк и страница для письма
-template	Meeting minutes	Протокол встречи
-template	Attendees, decisions and who does what by when	Участники, решения и кто что делает к какому сроку
-template	Registration form	Регистрационная форма
-template	Contact details, choices and a signature	Контактные данные, выбор и подпись
-template	Timesheet	Табель учёта времени
-template	A week of hours, day by day	Неделя часов, день за днём
-template	Expense report	Отчёт о расходах
-template	Itemised expenses with a total to approve	Подробные расходы с итогом на утверждение
-template	Résumé	Резюме
-template	A calm two-column page about you	Спокойная страница в две колонки о вас
-template	Weekly planner	Планировщик недели
-template	Seven days and a space for what matters	Семь дней и место для самого важного
-template	Checklist	Чек-лист
-template	Tick things off, with room for notes	Отмечайте задачи, есть место для заметок
-template	Study notes	Конспект
-template	Cues, notes and a summary, in three zones	Ключевые слова, заметки и резюме в трёх зонах
-template	Certificate	Сертификат
-template	A landscape page to recognise an achievement	Альбомная страница для признания достижения

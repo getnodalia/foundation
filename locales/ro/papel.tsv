@@ -53,6 +53,8 @@
 	A bitmap image is drawn at {} ppi	O imagine bitmap este desenată la {} ppi
 	a bookmark cannot be moved inside itself	un semn de carte nu poate fi mutat în interiorul său
 	A button	Un buton
+template	A calm two-column page about you	O pagină calmă, pe două coloane, despre tine
+template	A clean letterhead and a page to write on	Un antet curat și o pagină pe care să scrii
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	O aplicație PDF open-source, clean-room, scrisă în Rust. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	O imagine color este desenată la {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.	O culoare de pe această pagină nu a putut fi calculată și este afișată într-o culoare de rezervă.
@@ -79,6 +81,7 @@
 	A gray image is drawn at {} ppi	O imagine în tonuri de gri este desenată la {} ppi
 	a header cell with no Scope, in a table that doesn't use Headers	o celulă de antet fără Scope, într-un tabel care nu folosește Headers
 	A JPEG picture in CMYK can't be converted yet	O imagine JPEG în CMYK nu poate fi convertită încă
+template	A landscape page to recognise an achievement	O pagină pe orizontală pentru a recunoaște o realizare
 	A line has width 0, the thinnest the printer can draw	O linie are lățimea 0, cea mai subțire pe care o poate desena imprimanta
 	A line is {} pt wide	O linie are lățimea de {} pt
 	A link	Un link
@@ -112,6 +115,7 @@
 	a table has 1 to {max} columns	un tabel are între 1 și {max} coloane
 	a table has 1 to {max} rows	un tabel are între 1 și {max} rânduri
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Un tabel care se întinde pe mai multe pagini rămâne întreg; paginile se succed pe foaie, una sub alta.
+template	A week of hours, day by day	O săptămână de ore, zi cu zi
 	A {} action isn't allowed	O acțiune {} nu este permisă
 	A {} annotation has additional actions	O adnotare {} are acțiuni suplimentare
 	A {} annotation has no appearance stream	O adnotare {} nu are flux de aspect
@@ -315,6 +319,7 @@
 	An indexed colour space's table is too short to convert	Tabelul unui spațiu de culoare indexat este prea scurt pentru a fi convertit
 	An inline image uses {} colour	O imagine inline folosește culoare {}
 	An object has additional actions (/AA)	Un obiect are acțiuni suplimentare (/AA)
+template	An offer with terms and a place to accept it	O ofertă cu condiții și un loc pentru acceptare
 	An open-source PDF workbench — local, private, and scriptable.	Un spațiu de lucru PDF open-source: local, privat și scriptabil.
 	An optional content configuration has an AS entry	O configurație de conținut opțional are o intrare AS
 	and {n} more	și încă {n}
@@ -377,6 +382,7 @@ calendar date	April	aprilie
 	Attachments	Atașamente
 	Attachments panel	Panou atașamente
 	Attachments Panel and Page	Panoul Atașamente și pagina
+template	Attendees, decisions and who does what by when	Participanți, decizii și cine ce face până când
 	Audit space usage	Analiză utilizare spațiu
 	Audit space usage…	Analiză utilizare spațiu…
 	August	August
@@ -456,6 +462,7 @@ certificate	Basic constraints	Constrângeri de bază
 	Browser's print dialog	Dialogul de imprimare al browserului
 	Browse…	Răsfoire…
 	Bulleted list	Bulleted list
+template	Business	Afaceri
 	Butt	Plat
 	Button	Buton
 	Button is checked by default	Butonul este bifat implicit
@@ -468,6 +475,7 @@ certificate	Basic constraints	Constrângeri de bază
 	Calculation order	Calculation order
 	Calibrate from two points	Calibrare din două puncte
 	Callout	Casetă explicativă
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Pagini calme, gata de completat pe loc. Fiecare este un PDF obișnuit, cu câmpuri de formular reale.
 	Can't be read: {e}	Nu poate fi citit: {e}
 	Can't save as {level}; nothing was changed:	Nu se poate salva ca {level}; nu s-a modificat nimic:
 	Cancel	Anulare
@@ -491,6 +499,7 @@ certificate	Basic constraints	Constrângeri de bază
 	Centre point	Punct central
 	Centre points	Puncte centrale
 	Certificate	Certificat
+template	Certificate	Certificat
 	Certificate authority	Autoritate de certificare
 	Certificate encryption will be applied when you save	Criptarea cu certificat se va aplica la salvare
 	Certificate Signing	Semnare certificate
@@ -562,6 +571,7 @@ certificate	Basic constraints	Constrângeri de bază
 	Checking pages…	Se verifică paginile…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	Se verifică structura… {n} obiecte până acum
+template	Checklist	Listă de verificare
 	Checkmark	Bifă
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Verifică un fișier pentru imprimarea CMYK: fonturi, culoare, rezoluția imaginilor, linii foarte subțiri, transparență, casetele paginii, criptare, JavaScript, adnotări, Trapped și versiunea PDF
 	Checks not run	Verificări nerulate
@@ -714,6 +724,7 @@ certificate	Basic constraints	Constrângeri de bază
 	Connected lines	Linii conectate
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	Consolă
+template	Contact details, choices and a signature	Date de contact, opțiuni și semnătură
 	Content copying	Copierea conținutului
 	Content copying for accessibility	Copierea conținutului pentru accesibilitate
 	Content not read to the end on pages: {pages}	Conținut necitit până la capăt pe paginile: {pages}
@@ -854,6 +865,7 @@ certificate	Basic constraints	Constrângeri de bază
 	Crop scanner borders to the paper edge	Decupare margini scaner până la marginea hârtiei
 	Cross	Cruce
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Cuvinte-cheie, notițe și rezumat, în trei zone
 	Currency symbol:	Simbol monedă:
 	Current page	Pagina curentă
 	Current page ({n})	Pagina curentă ({n})
@@ -1182,6 +1194,7 @@ key	Esc	Esc
 	Expand tag	Extindere etichetă
 	Expand top-level bookmarks	Extindere semne de carte de nivel superior
 	Expand {folder}	Extinde {folder}
+template	Expense report	Decont de cheltuieli
 	Expires {date}	Expiră la {date}
 	Explain	Explicație
 	Export	Exportare
@@ -1428,6 +1441,7 @@ calendar date	February	februarie
 	Format text	Formatare text
 	Format:	Format:
 	Forms	Formulare
+template	Forms	Formulare
 	Forms & Signatures	Formulare și semnături
 	Forms and signing	Formulare și semnare
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formulele și alte elemente non-text similare au nevoie de text alternativ. Adăugați-le text alternativ.
@@ -1501,8 +1515,8 @@ calendar weekday	Fr	Vi
 	Hide layer	Ascundere strat
 	Hide menu bar	Ascundere bară de meniu
 	Hide Others	Ascunde celelalte
-	Hide password	Ascundere parolă
 	Hide Papel	Ascundere Papel
+	Hide password	Ascundere parolă
 	Hide template {name}	Ascundere șablon {name}
 	Hide toolbars	Ascundere bare de instrumente
 	Hide window controls	Ascundere controale fereastră
@@ -1611,6 +1625,7 @@ certificate	Intended usage	Utilizare prevăzută
 	Inverted page background	Fundalul paginii inversate
 	Inverted text	Text inversat
 	Invisible Rectangle	Dreptunghi invizibil
+template	Invoice	Factură
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Tabelele neregulate încurcă navigarea între celule. Dați fiecărui rând același număr de celule (inclusiv celulele îmbinate).
 	is available	este disponibil
 	is not available yet	nu este disponibil încă
@@ -1628,6 +1643,8 @@ certificate	Issuer	Emitent
 	Italic	Cursiv
 	Item List	Listă elemente
 	Item:	Element:
+template	Itemised expenses with a total to approve	Cheltuieli detaliate, cu un total de aprobat
+template	Itemised, with totals and payment notes	Detaliată, cu totaluri și note de plată
 	Items marked Ready work today.	Elementele marcate Gata funcționează deja.
 	its alternate text is inside another element's and will never be read	textul său alternativ se află în interiorul altui element și nu va fi citit niciodată
 	its alternate text, actual text or expansion has no language (Lang)	textul său alternativ, textul real sau expansiunea nu are limbă (Lang)
@@ -1641,8 +1658,8 @@ calendar date	January	ianuarie
 	JavaScript and actions	JavaScript și acțiuni
 	JavaScript Console	Consolă JavaScript
 	JavaScript console…	Consolă JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript este dezactivat (Preferințe > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript este dezactivat (Preferințe > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript este dezactivat (Preferințe > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript a fost dezactivat de administratorul dvs.
 	JavaScript, e.g. getField("total").value	JavaScript, de ex. getField("total").value
 	JBIG2 (lossless)	JBIG2 (fără pierderi)
@@ -1714,6 +1731,7 @@ certificate	Key usage	Utilizare cheie
 	Left:	Stânga:
 	Less	Less
 	less than a minute left	a mai rămas mai puțin de un minut
+template	Letter	Scrisoare
 	LI must be a child of L	LI trebuie să fie copil al L
 	Light	Luminoasă
 	Light blue	Albastru deschis
@@ -1836,6 +1854,7 @@ calendar date	May	mai
 	Measurement snapping	Aliniere la măsurare
 	Measuring tool	Instrument de măsurare
 	Medium	Mediu
+template	Meeting minutes	Proces-verbal de ședință
 	Menu	Meniu
 	Merge all windows	Combinare toate ferestrele
 	Merge data files into spreadsheet…	Unificare fișiere de date în foaie de calcul…
@@ -2290,6 +2309,18 @@ animation effects	On	Activate
 	Panel layout could not be restored: {error}	Aranjarea panourilor nu a putut fi restabilită: {error}
 	Panel move was not applied: {error}	Mutarea panoului nu a fost aplicată: {error}
 	Panels	Panouri
+	Papel can't check this signature yet: {}.	Papel nu poate verifica încă această semnătură: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel nu s-a închis normal. Aceste documente aveau modificări salvate automat:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel desenează fără procesor grafic, așa că poate fi lent. Actualizarea driverului plăcii video poate ajuta.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel păstrează ce făceați. După ce selectorul de fișiere funcționează, alegeți Reîncercați.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel caută bibliotecile instalate de producătorii dispozitivelor. Alegeți una doar dacă dispozitivul nu este găsit.
+	Papel on GitHub	Papel pe GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel deschide pagina furnizorului, unde vă conectați cu CPF, PIN și un cod de unică folosință.
+	Papel web page	Pagina web Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funcționează offline. Fără telemetrie, fără cont și fără procesare în cloud, cu excepția cazului în care adăugați un furnizor.
+	Papel {c} is up to date.	Papel {c} este la zi.
+	Papel {v} is available.	Este disponibil Papel {v}.
+	Papel's own	Al Papel
 	Paper:	Hârtie:
 	Paragraph spacing	Paragraph spacing
 	Part of	Parte din
@@ -2323,23 +2354,12 @@ animation effects	On	Activate
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 încorporează profilul ICC al condiției de imprimare: alegeți un fișier de profil
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel nu poate verifica încă această semnătură: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel nu s-a închis normal. Aceste documente aveau modificări salvate automat:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel desenează fără procesor grafic, așa că poate fi lent. Actualizarea driverului plăcii video poate ajuta.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel păstrează ce făceați. După ce selectorul de fișiere funcționează, alegeți Reîncercați.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel caută bibliotecile instalate de producătorii dispozitivelor. Alegeți una doar dacă dispozitivul nu este găsit.
-	Papel on GitHub	Papel pe GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel deschide pagina furnizorului, unde vă conectați cu CPF, PIN și un cod de unică folosință.
-	Papel web page	Pagina web Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funcționează offline. Fără telemetrie, fără cont și fără procesare în cloud, cu excepția cazului în care adăugați un furnizor.
-	Papel {c} is up to date.	Papel {c} este la zi.
-	Papel {v} is available.	Este disponibil Papel {v}.
-	Papel's own	Al Papel
 	People may need more time to respond. Check that nothing has a time limit.	Unele persoane pot avea nevoie de mai mult timp pentru a răspunde. Verificați ca nimic să nu aibă o limită de timp.
 	Percentage	Procent
 	Perimeter	Perimetru
 	Permissions password	Parolă de permisiuni
 	Permitted actions after certifying	Acțiuni permise după certificare
+template	Personal	Personal
 	Phone Number	Număr de telefon
 	Phone Numbers	Numere de telefon
 	Photo	Fotografie
@@ -2453,6 +2473,7 @@ animation effects	On	Activate
 	Producer	Producător
 	product (x)	produs (x)
 	Profile: {profile}	Profil: {profile}
+template	Proof of payment, with the way it was paid	Dovada plății, cu modalitatea de plată
 	Properties…	Proprietăți…
 	Protect	Protejare
 	Protect & Standardize	Protejare și standardizare
@@ -2474,6 +2495,7 @@ certificate	Public key	Cheie publică
 	Query the printer first to see what it supports.	Interoghează mai întâi imprimanta pentru a vedea ce acceptă.
 	Quit Papel	Ieșire din Papel
 	Quit {app}	Ieșire din {app}
+template	Quote	Ofertă
 	Radio	Radio
 	Radio button	Buton radio
 	Radio Button Properties	Proprietăți buton radio
@@ -2495,6 +2517,7 @@ certificate	Public key	Cheie publică
 	Reason: 	Motiv: 
 	Reasons: {reasons}	Motive: {reasons}
 	Reassign	Reatribuie
+template	Receipt	Chitanță
 	Recent	Recente
 	Recent colours	Culori recente
 	Recent files to keep	Recent files to keep
@@ -2541,6 +2564,7 @@ certificate	Public key	Cheie publică
 	Refresh	Reîmprospătare
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	Formular de înscriere
 	Registration marks	Semne de registru
 	Regularity	Regularitate
 	Rejected	Respins
@@ -2741,6 +2765,7 @@ review-suggestion	Replacement text	Text de înlocuire
 	Run JavaScript	Rulare JavaScript
 	Running action… file {d} of {t}	Se rulează acțiunea… fișierul {d} din {t}
 	Runs the Accessibility Checker's rules	Rulează regulile verificatorului de accesibilitate
+template	Résumé	CV
 calendar weekday	Sa	Sâ
 	Safety margin (pt)	Margine de siguranță (pt)
 	Same as interface	La fel ca interfața
@@ -2961,6 +2986,7 @@ certificate	Serial number	Număr de serie
 	Set Trapped to True	Setare Trapped la True
 	Settings	Setări
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	Șapte zile și un spațiu pentru ce contează
 	SHA-1 digest	Rezumat SHA-1
 certificate	SHA-1 digest	Rezumat SHA-1
 	SHA-256 digest	Rezumat SHA-256
@@ -3121,6 +3147,7 @@ key	Space	Spațiu
 	Start	Start
 action wizard	Start	Pornire
 	Start Checking	Pornire verificare
+template	Start from a template	Începe de la un șablon
 	Start page number	Număr pagină de început
 	Status	Stare
 	Steps	Pași
@@ -3142,6 +3169,7 @@ action wizard	Start	Pornire
 	Strong	Puternic
 	Structure Info	Informații structură
 	Structure type {} doesn't map to a standard type	Tipul de structură {} nu corespunde unui tip standard
+template	Study notes	Notițe de studiu
 	Style	Stil
 calendar weekday	Su	Du
 	Subject	Subiect
@@ -3581,6 +3609,7 @@ calendar weekday	Th	Jo
 	This document is trying to open a local file:	Acest document încearcă să deschidă un fișier local:
 	This document isn't in a folder yet: save it first	Acest document nu este încă într-un folder: salvați-l mai întâi
 	This document isn't password-protected	Acest document nu este protejat cu parolă
+	This document's script is asking	Scriptul acestui document întreabă
 	This drawing exceeds the snapping limit; only the first paths are used.	Acest desen depășește limita de aliniere; se folosesc doar primele trasee.
 	This field is locked. Unlock it to change its properties.	Acest câmp este blocat. Deblocați-l pentru a-i modifica proprietățile.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Fontul acestui câmp nu poate desena „{c}” ({code}), așa că Papel afișează ? în locul lui. Valoarea se salvează, iar alte vizualizatoare PDF redesenează câmpul pe baza ei.
@@ -3619,6 +3648,7 @@ calendar weekday	Th	Jo
 	This printer only prints in black and white.	Această imprimantă tipărește doar alb-negru.
 	This printer only prints one-sided.	Această imprimantă tipărește doar pe o singură față.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Driverul acestei imprimante nu preia setările față-verso de la alte programe, așa că se aplică setarea proprie. Schimbați-o în Proprietăți…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Această solicitare vine de la document, nu de la Papel. Introduceți o parolă doar dacă aveți încredere în acest document.
 	this signature can't be removed on its own	această semnătură nu poate fi eliminată separat
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Această semnătură folosește RIPEMD-160, un algoritm hash vechi de 160 de biți, care nu mai este recomandat pentru semnături. Se validează în continuare, dar nu ar trebui să vă bazați pe ea.
@@ -3629,9 +3659,11 @@ calendar weekday	Th	Jo
 	Threshold	Threshold
 	Thumbnail size	Thumbnail size
 	Thumbnails	Miniaturi
+template	Tick things off, with room for notes	Bifează sarcinile, cu loc pentru note
 	Tile scale:	Scară placare:
 	Time	Oră
 	Timed responses	Răspunsuri temporizate
+template	Timesheet	Foaie de pontaj
 	Timestamp	Marcaj temporal
 	Timestamp server	Server de marcare temporală
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Marcajele temporale și informațiile de revocare necesită aplicația desktop. Dezactivează-le în Preferințe > Semnături pentru a semna aici.
@@ -3834,6 +3866,7 @@ certificate	Version	Versiune
 	watermark	filigran
 calendar weekday	We	Mi
 	Weak	Slab
+template	Weekly planner	Planificator săptămânal
 	Welcome to Papel	Bun venit în Papel
 	What takes up the space in this file, by kind of content.	Ce ocupă spațiul în acest fișier, pe tipuri de conținut.
 	What word or phrase would you like to search for?	Ce cuvânt sau expresie doriți să căutați?
@@ -4045,36 +4078,3 @@ calendar weekday	We	Mi
 	− Page {p}	− Pagina {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	Scriptul acestui document întreabă
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Această solicitare vine de la document, nu de la Papel. Introduceți o parolă doar dacă aveți încredere în acest document.
-template	Start from a template	Începe de la un șablon
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Pagini calme, gata de completat pe loc. Fiecare este un PDF obișnuit, cu câmpuri de formular reale.
-template	Business	Afaceri
-template	Forms	Formulare
-template	Personal	Personal
-template	Invoice	Factură
-template	Itemised, with totals and payment notes	Detaliată, cu totaluri și note de plată
-template	Quote	Ofertă
-template	An offer with terms and a place to accept it	O ofertă cu condiții și un loc pentru acceptare
-template	Receipt	Chitanță
-template	Proof of payment, with the way it was paid	Dovada plății, cu modalitatea de plată
-template	Letter	Scrisoare
-template	A clean letterhead and a page to write on	Un antet curat și o pagină pe care să scrii
-template	Meeting minutes	Proces-verbal de ședință
-template	Attendees, decisions and who does what by when	Participanți, decizii și cine ce face până când
-template	Registration form	Formular de înscriere
-template	Contact details, choices and a signature	Date de contact, opțiuni și semnătură
-template	Timesheet	Foaie de pontaj
-template	A week of hours, day by day	O săptămână de ore, zi cu zi
-template	Expense report	Decont de cheltuieli
-template	Itemised expenses with a total to approve	Cheltuieli detaliate, cu un total de aprobat
-template	Résumé	CV
-template	A calm two-column page about you	O pagină calmă, pe două coloane, despre tine
-template	Weekly planner	Planificator săptămânal
-template	Seven days and a space for what matters	Șapte zile și un spațiu pentru ce contează
-template	Checklist	Listă de verificare
-template	Tick things off, with room for notes	Bifează sarcinile, cu loc pentru note
-template	Study notes	Notițe de studiu
-template	Cues, notes and a summary, in three zones	Cuvinte-cheie, notițe și rezumat, în trei zone
-template	Certificate	Certificat
-template	A landscape page to recognise an achievement	O pagină pe orizontală pentru a recunoaște o realizare

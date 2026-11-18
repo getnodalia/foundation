@@ -54,6 +54,8 @@
 	`{command}` {when}	`{command}` కమాండ్ {when}
 	A 3×3 median filter against scan speckle	స్కాన్ మచ్చలను తొలగించే 3×3 మీడియన్ ఫిల్టర్
 	a bookmark cannot be moved inside itself	బుక్‌మార్క్‌ను దాని లోపలికే తరలించడం సాధ్యం కాదు
+template	A calm two-column page about you	మీ గురించి రెండు నిలువు వరుసలతో ప్రశాంతమైన పేజీ
+template	A clean letterhead and a page to write on	శుభ్రమైన లెటర్‌హెడ్ మరియు రాయడానికి ఒక పేజీ
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rustలో రాసిన క్లీన్-రూమ్, ఓపెన్-సోర్స్ PDF అప్లికేషన్. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	ఈ పేజీలోని ఒక రంగును లెక్కించలేకపోయాము, కాబట్టి అది ప్రత్యామ్నాయ రంగులో చూపబడింది.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	ఒక నిలువు వరుస చాలా ఇరుకుగా ఉంది: ప్రాంతాన్ని వెడల్పు చేయండి, ఆ నిలువు వరుసకు ఎక్కువ వెడల్పు ఇవ్వండి, లేదా తక్కువ నిలువు వరుసలు లేదా తక్కువ దూరం వాడండి
@@ -65,6 +67,7 @@
 	a field named {name} already exists	{name} అనే ఫీల్డ్ ఇప్పటికే ఉంది
 	A folder is asked for when a multiple-file run starts	అనేక ఫైళ్ల ప్రాసెసింగ్ మొదలైనప్పుడు ఫోల్డర్ అడుగుతుంది
 	A form field has additional actions	ఒక ఫారం ఫీల్డ్‌కు అదనపు చర్యలు ఉన్నాయి
+template	A landscape page to recognise an achievement	ఒక విజయాన్ని గుర్తించడానికి అడ్డంగా ఉండే పేజీ
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	స్థానిక మోడల్ అగ్రస్థాన క్లౌడ్ మోడల్ కాదు: అది తప్పు చేయగలదు, సుదీర్ఘ సమాధానానికి CPUపై సమయం పడుతుంది. కీలకమైనవి సరిచూసుకోండి, డౌన్‌లోడ్ చేసే ముందు మోడల్ పరిమాణాన్ని ఈ మిషన్‌తో పోల్చుకోండి.
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	ట్యాబ్‌లకు ఎడమవైపు, టైటిల్ బార్ చూపించే చోట, ఒక లోగో లేదా పేరు: Papel యొక్కది లేదా మీ సంస్థది.
@@ -80,6 +83,7 @@
 	A stream uses LZW compression	ఒక స్ట్రీమ్ LZW కుదింపును ఉపయోగిస్తోంది
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	సారాంశం పట్టిక ఉద్దేశాన్ని, లేఅవుట్‌ను వివరిస్తుంది. ప్రతి పట్టికకు Summary ఆట్రిబ్యూట్‌ను జోడించండి.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	పేజీల మీదుగా సాగే పట్టిక కలిసే ఉంటుంది; పేజీలు షీట్‌లో ఒకదాని తర్వాత ఒకటి కిందికి వస్తాయి.
+template	A week of hours, day by day	ఒక వారం గంటలు, రోజు రోజుకు
 	About Papel	Papel గురించి
 	About {app}	{app} గురించి
 	about {h} h {m} min left	సుమారు {h} గం {m} నిమి మిగిలి ఉంది
@@ -261,6 +265,7 @@
 	An embedded file has no AFRelationship	ఒక పొందుపరిచిన ఫైల్‌కు AFRelationship లేదు
 	An image asks to be interpolated	ఒక చిత్రం ఇంటర్‌పోలేట్ చేయమని కోరుతోంది
 	An image has alternates or OPI information	ఒక చిత్రానికి ప్రత్యామ్నాయ చిత్రాలు లేదా OPI సమాచారం ఉంది
+template	An offer with terms and a place to accept it	షరతులతో మరియు అంగీకరించడానికి చోటుతో ఒక ప్రతిపాదన
 	An open-source PDF workbench — local, private, and scriptable.	ఓపెన్-సోర్స్ PDF వర్క్‌బెంచ్ — మీ కంప్యూటర్‌లోనే నడుస్తుంది, గోప్యంగా ఉంటుంది, స్క్రిప్ట్‌లతో ఆటోమేట్ చేయవచ్చు.
 	and {n} more	మరియు మరో {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	ఫ్లాష్ అయ్యే యానిమేషన్ మూర్ఛలకు కారణం కావచ్చు. స్క్రిప్ట్‌లు, మీడియాలో ఫ్లికర్ ఉందేమో తనిఖీ చేయండి.
@@ -322,6 +327,7 @@
 	Attachments	జోడింపులు
 	Attachments panel	జోడింపుల ప్యానెల్
 	Attachments Panel and Page	జోడింపుల ప్యానెల్, పేజీ
+template	Attendees, decisions and who does what by when	హాజరైనవారు, నిర్ణయాలు మరియు ఎవరు ఏమి ఎప్పటికి చేస్తారు
 	Audit space usage	స్థల వినియోగాన్ని విశ్లేషించు
 	Audit space usage…	స్థల వినియోగాన్ని పరిశీలించు…
 	August	ఆగస్టు
@@ -396,6 +402,7 @@
 	Bring your own model (off by default)	మీ సొంత మోడల్ (డిఫాల్ట్‌గా ఆఫ్)
 	Browser's print dialog	బ్రౌజర్ ముద్రణ డైలాగ్
 	Bulleted list	బుల్లెట్ జాబితా
+template	Business	వ్యాపారం
 	Butt	మొండి చివర
 	Button	బటన్
 	Button is checked by default	బటన్ డిఫాల్ట్‌గా ఎంచుకోబడి ఉంటుంది
@@ -409,6 +416,7 @@
 	Calculation order	గణన క్రమం
 	Calibrate from two points	రెండు బిందువుల నుండి క్యాలిబ్రేట్ చేయి
 	Callout	కాల్‌అవుట్
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	ప్రశాంతమైన, సిద్ధంగా ఉన్న పేజీలు; వెంటనే పూరించవచ్చు. ప్రతి ఒక్కటి నిజమైన ఫారమ్ ఫీల్డ్‌లతో కూడిన సాధారణ PDF.
 	Can't be read: {e}	చదవడం సాధ్యం కాదు: {e}
 	Can't save as {level}; nothing was changed:	{level}గా సేవ్ చేయడం సాధ్యం కాదు; ఏదీ మార్చబడలేదు:
 	Cancel drawing	గీయడం రద్దు చేయి
@@ -428,6 +436,7 @@
 	Centre point	కేంద్రం
 	Centre points	కేంద్ర బిందువులు
 	Certificate	సర్టిఫికెట్
+template	Certificate	సర్టిఫికేట్
 	Certificate encryption will be applied when you save	మీరు సేవ్ చేసినప్పుడు సర్టిఫికెట్ ఎన్‌క్రిప్షన్ వర్తింపజేయబడుతుంది
 	Certificate Viewer	సర్టిఫికెట్ వీక్షణ
 	Certificates	సర్టిఫికెట్‌లు
@@ -493,6 +502,7 @@
 	Checking pages…	పేజీలను తనిఖీ చేస్తోంది…
 	Checking the scanner…	స్కానర్‌ను తనిఖీ చేస్తోంది…
 	Checking the structure… {n} objects so far	నిర్మాణాన్ని తనిఖీ చేస్తోంది… ఇప్పటివరకు {n} ఆబ్జెక్ట్‌లు
+template	Checklist	చెక్‌లిస్ట్
 	Checkmark	టిక్ గుర్తు
 	Choose a digital ID file	డిజిటల్ ఐడీ ఫైల్‌ను ఎంచుకోండి
 	Choose a folder for the exported files	ఎగుమతి చేసిన ఫైల్‌ల కోసం ఒక ఫోల్డర్‌ను ఎంచుకోండి
@@ -514,8 +524,8 @@
 	Choose image…	చిత్రాన్ని ఎంచుకోండి…
 	Choose individual tools	టూల్స్‌ను ఒక్కొక్కటిగా ఎంచుకోండి
 	Choose new keys for {command}	{command} కోసం కొత్త కీలను ఎంచుకోండి
-	Choose paper by PDF page size	PDF పేజీ పరిమాణం ప్రకారం కాగితం ఎంచుకోండి
 	Choose Papel for .pdf files in Windows Settings.	Windows సెట్టింగ్‌లలో .pdf ఫైళ్ల కోసం Papelను ఎంచుకోండి.
+	Choose paper by PDF page size	PDF పేజీ పరిమాణం ప్రకారం కాగితం ఎంచుకోండి
 	Choose photo…	ఫోటో ఎంచుకోండి…
 	Choose raw file…	ముడి ఫైల్‌ను ఎంచుకోండి…
 	Choose reference…	సూచనను ఎంచుకోండి…
@@ -629,6 +639,7 @@
 	Connected lines	కలిపిన గీతలు
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	కన్సోల్
+template	Contact details, choices and a signature	సంప్రదింపు వివరాలు, ఎంపికలు మరియు సంతకం
 	Content copying	కంటెంట్ కాపీ చేయడం
 	Content copying for accessibility	యాక్సెసిబిలిటీ కోసం కంటెంట్ కాపీ చేయడం
 	Content Streams	కంటెంట్ స్ట్రీమ్‌లు
@@ -766,6 +777,7 @@
 	Crop pages	పేజీలను క్రాప్ చేయి
 	Crop scanner borders to the paper edge	స్కాన్ అంచులను కాగితం అంచు వరకు కత్తిరించు
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	కీవర్డ్‌లు, గమనికలు మరియు సారాంశం, మూడు జోన్‌లలో
 	Currency symbol:	కరెన్సీ చిహ్నం:
 	Current document	ప్రస్తుత పత్రం
 	Current page ({n})	ప్రస్తుత పేజీ ({n})
@@ -905,6 +917,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	పత్రం నిర్మాణం తార్కిక చదివే క్రమాన్ని అందిస్తుంది
 	Document timestamp	పత్రం టైమ్‌స్టాంప్
 	Document title is showing in title bar	టైటిల్ బార్‌లో పత్రం శీర్షిక కనిపిస్తోంది
+	Document: {name}	పత్రం: {name}
 	Documents	పత్రాలు
 	Documents and view	పత్రాలు, వీక్షణ
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 కంటే ఎక్కువ పేజీలు ఉన్న పత్రాలలో నావిగేషన్ కోసం బుక్‌మార్క్‌లు అవసరం. ప్రధాన విభాగాలకు బుక్‌మార్క్‌లను జోడించండి.
@@ -1060,6 +1073,7 @@ key	Esc	Esc
 	Expand all tools	అన్ని సాధనాలను విస్తరించు
 	Expand tag	ట్యాగ్‌ను విస్తరించు
 	Expand top-level bookmarks	పై స్థాయి బుక్‌మార్క్‌లను విస్తరించు
+template	Expense report	ఖర్చుల నివేదిక
 	Expires {date}	గడువు {date}
 	Explain	వివరించు
 	Explorer selection exceeds the {size} MiB memory limit.	ఫైల్ ఎక్స్‌ప్లోరర్‌లో ఎంచుకున్న ఫైల్‌లు {size} MiB మెమరీ పరిమితిని మించాయి.
@@ -1247,6 +1261,7 @@ scroll speed	Fast	వేగంగా
 	Format Studio…	ఫార్మాట్ స్టూడియో…
 	Format text	టెక్స్ట్ ఫార్మాటింగ్
 	Forms	ఫారాలు
+template	Forms	ఫారమ్‌లు
 	Forms & Signatures	ఫారమ్‌లు & సంతకాలు
 	Forms and signing	ఫారమ్‌లు & సంతకం
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	సూత్రాలు, అలాంటి ఇతర టెక్స్ట్ కాని ఎలిమెంట్‌లకు ప్రత్యామ్నాయ టెక్స్ట్ అవసరం. వాటికి ప్రత్యామ్నాయ టెక్స్ట్‌ను జోడించండి.
@@ -1311,8 +1326,8 @@ scroll speed	Fast	వేగంగా
 	Hide layer	లేయర్‌ను దాచు
 	Hide menu bar	మెనూ బార్‌ను దాచు
 	Hide Others	ఇతరాలను దాచు
-	Hide password	పాస్‌వర్డ్‌ను దాచు
 	Hide Papel	Papelను దాచు
+	Hide password	పాస్‌వర్డ్‌ను దాచు
 	Hide template {name}	టెంప్లేట్ {name}ను దాచు
 	Hide toolbars	టూల్‌బార్‌లను దాచు
 	Hide window controls	విండో నియంత్రణలను దాచు
@@ -1410,6 +1425,7 @@ key	Home	Home
 	Inverted page background	విలోమ పేజీ నేపథ్యం
 	Inverted text	విలోమ వచనం
 	Invisible Rectangle	కనిపించని దీర్ఘచతురస్రం
+template	Invoice	ఇన్‌వాయిస్
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	క్రమరహిత పట్టికలు గడుల మధ్య నావిగేషన్‌ను గందరగోళపరుస్తాయి. ప్రతి వరుసలో ఒకే సంఖ్యలో గడులు ఉండేలా చూడండి (విలీనం చేసిన గడుల వ్యాప్తిని కూడా లెక్కించి).
 	is available	అందుబాటులో ఉంది
 	is not available yet	ఇంకా అందుబాటులో లేదు
@@ -1423,6 +1439,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	తొలగించిన తర్వాత కూడా అది పత్రంలోనే ఉంది, కాబట్టి మార్పును రద్దు చేశాం
 	Item List	అంశాల జాబితా
 	Item:	అంశం:
+template	Itemised expenses with a total to approve	ఆమోదం కోసం మొత్తంతో వివరమైన ఖర్చులు
+template	Itemised, with totals and payment notes	అంశాల వారీగా, మొత్తాలు మరియు చెల్లింపు గమనికలతో
 	Items marked Ready work today.	సిద్ధం అని గుర్తించిన అంశాలు ఇప్పటికే పని చేస్తాయి.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	దీని స్క్రిప్ట్ నడుస్తున్నప్పుడు పేర్లను కూర్చే ఫీల్డ్‌లను కూడా చదువుతుంది, కాబట్టి ఆ చదువులను తనిఖీ చేయలేము.
 	Its security settings don't allow copying pages	దీని భద్రతా సెట్టింగ్‌లు పేజీలను కాపీ చేయడాన్ని అనుమతించవు
@@ -1430,8 +1448,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript కన్సోల్
 	JavaScript console…	JavaScript కన్సోల్…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ఆఫ్ చేయబడింది (ప్రాధాన్యతలు > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript ఆఫ్ చేయబడింది (ప్రాధాన్యతలు > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ఆఫ్ చేయబడింది (ప్రాధాన్యతలు > JavaScript).
 	JavaScript is turned off by your administrator.	మీ నిర్వాహకుడు JavaScriptను ఆఫ్ చేశారు.
 	JavaScript, e.g. getField("total").value	JavaScript, ఉదా. getField("total").value
 	JBIG2 (lossless)	JBIG2 (నష్టరహితం)
@@ -1488,6 +1506,7 @@ key	Home	Home
 	Less	తక్కువ
 	less than a minute left	ఒక నిమిషం కంటే తక్కువ మిగిలి ఉంది
 	Letter	లెటర్
+template	Letter	లేఖ
 	LI must be a child of L	LI తప్పనిసరిగా L లోపల నేరుగా ఉండాలి
 	Light blue	లేత నీలం
 	Light ink	లేత సిరా
@@ -1589,6 +1608,7 @@ key	Home	Home
 	Measurement snapping	కొలత స్నాపింగ్
 	Measuring tool	కొలత సాధనం
 	MEDIUM (70-89%)	మధ్యస్థం (70-89%)
+template	Meeting minutes	సమావేశ వివరాలు
 	Menu	మెనూ
 	Merge all windows	అన్ని విండోలను విలీనం చేయి
 	Merge data files into spreadsheet…	డేటా ఫైల్‌లను స్ప్రెడ్‌షీట్‌లోకి విలీనం చేయి…
@@ -1975,6 +1995,14 @@ animation effects	On	ఆన్
 	Pages:	పేజీలు:
 	Pages: {k} of {n}	పేజీలు: {n}లో {k}
 	Pan & zoom	ప్యాన్ మరియు జూమ్
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel సక్రమంగా మూసివేయబడలేదు. ఈ పత్రాలలో ఆటోసేవ్ అయిన మార్పులు ఉన్నాయి:
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	పరికర తయారీదారులు ఇన్‌స్టాల్ చేసే లైబ్రరీల కోసం Papel వెతుకుతుంది. మీ పరికరం దొరకకపోతే మాత్రమే ఒకటి ఎంచుకోండి.
+	Papel on GitHub	GitHubలో Papel
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel ప్రొవైడర్ పేజీని తెరుస్తుంది, అక్కడ మీ CPF, PIN, వన్-టైమ్ కోడ్‌తో సైన్ ఇన్ అవ్వండి.
+	Papel web page	Papel వెబ్ పేజీ
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel ఆఫ్‌లైన్‌లో పనిచేస్తుంది. టెలిమెట్రీ లేదు, ఖాతా అవసరం లేదు, మీరు ప్రొవైడర్‌ను జోడిస్తే తప్ప క్లౌడ్ ప్రాసెసింగ్ ఉండదు.
+	Papel {v} is available.	Papel {v} అందుబాటులో ఉంది.
+	Papel's own	Papel యొక్కది
 	Paper & Ink	కాగితం మరియు సిరా
 	Paper size	కాగితం పరిమాణం
 	Paper:	కాగితం:
@@ -2013,17 +2041,10 @@ animation effects	On	ఆన్
 	PDF/A and standards advice	PDF/A మరియు ప్రమాణాలపై సలహా
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel సక్రమంగా మూసివేయబడలేదు. ఈ పత్రాలలో ఆటోసేవ్ అయిన మార్పులు ఉన్నాయి:
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	పరికర తయారీదారులు ఇన్‌స్టాల్ చేసే లైబ్రరీల కోసం Papel వెతుకుతుంది. మీ పరికరం దొరకకపోతే మాత్రమే ఒకటి ఎంచుకోండి.
-	Papel on GitHub	GitHubలో Papel
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel ప్రొవైడర్ పేజీని తెరుస్తుంది, అక్కడ మీ CPF, PIN, వన్-టైమ్ కోడ్‌తో సైన్ ఇన్ అవ్వండి.
-	Papel web page	Papel వెబ్ పేజీ
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel ఆఫ్‌లైన్‌లో పనిచేస్తుంది. టెలిమెట్రీ లేదు, ఖాతా అవసరం లేదు, మీరు ప్రొవైడర్‌ను జోడిస్తే తప్ప క్లౌడ్ ప్రాసెసింగ్ ఉండదు.
-	Papel {v} is available.	Papel {v} అందుబాటులో ఉంది.
-	Papel's own	Papel యొక్కది
 	People may need more time to respond. Check that nothing has a time limit.	ప్రతిస్పందించడానికి కొంతమందికి ఎక్కువ సమయం పట్టవచ్చు. దేనికీ సమయ పరిమితి లేదని తనిఖీ చేయండి.
 	Permissions password	అనుమతుల పాస్‌వర్డ్
 	Permitted actions after certifying	సర్టిఫై చేసిన తర్వాత అనుమతించే చర్యలు
+template	Personal	వ్యక్తిగతం
 	Phone Number	ఫోన్ నంబర్
 	Phone Numbers	ఫోన్ నంబర్‌లు
 	Photometric	Photometric
@@ -2111,6 +2132,7 @@ animation effects	On	ఆన్
 	Privacy	గోప్యత
 	Private data of other applications	ఇతర అప్లికేషన్‌ల ప్రైవేట్ డేటా
 	product (x)	గుణకారం (x)
+template	Proof of payment, with the way it was paid	చెల్లింపు విధానంతో చెల్లింపుకు రుజువు
 	Properties…	లక్షణాలు…
 	Protect & Standardize	రక్షించు & ప్రామాణీకరించు
 	Protect a PDF	PDFను రక్షించు
@@ -2130,6 +2152,7 @@ animation effects	On	ఆన్
 	Quit	నిష్క్రమించు
 	Quit Papel	Papel నుండి నిష్క్రమించు
 	Quit {app}	{app} నుండి నిష్క్రమించు
+template	Quote	కొటేషన్
 	Radio	రేడియో బటన్
 	Radio button	రేడియో బటన్
 	Radio Button Properties	రేడియో బటన్ లక్షణాలు
@@ -2169,6 +2192,7 @@ animation effects	On	ఆన్
 	Reason: 	కారణం: 
 	Reasons: {reasons}	కారణాలు: {reasons}
 	Reassign	మళ్లీ కేటాయించు
+template	Receipt	రసీదు
 	Recent colours	ఇటీవలి రంగులు
 	Recent files to keep	Recent files to keep
 	Recipients	గ్రహీతలు
@@ -2215,6 +2239,7 @@ animation effects	On	ఆన్
 	Refresh	రిఫ్రెష్
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	నమోదు ఫారమ్
 	Registration marks	రిజిస్ట్రేషన్ గుర్తులు
 	Regularity	క్రమబద్ధత
 	Reject	తిరస్కరించు
@@ -2389,6 +2414,7 @@ animation effects	On	ఆన్
 	Run OCR	OCR అమలు చేయి
 	Running action… file {d} of {t}	చర్య అమలవుతోంది… {t}లో {d}వ ఫైల్
 	Runtime	రన్‌టైమ్
+template	Résumé	రెజ్యూమె
 	Safety margin (pt)	భద్రతా అంచు (pt)
 	Same as interface	ఇంటర్‌ఫేస్ భాషే
 	Same as interface ({language})	ఇంటర్‌ఫేస్ లాగానే ({language})
@@ -2602,6 +2628,7 @@ animation effects	On	ఆన్
 	Set to current page ({n})	ప్రస్తుత పేజీకి సెట్ చేయి ({n})
 	Set to zero	సున్నాకు సెట్ చేయి
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	ఏడు రోజులు మరియు ముఖ్యమైనవాటికి చోటు
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	అనేక ఫైళ్లకు ఒకే పేరు ఉంది, కాబట్టి వాటి ఫలితాలు ఒకదానిపై ఒకటి రాయబడతాయి; ఏమీ రాయబడలేదు: {list}
 	Shadings	షేడింగ్‌లు
 	Shared Field Properties	ఉమ్మడి ఫీల్డ్ లక్షణాలు
@@ -2758,6 +2785,7 @@ document scrollbar width	Standard	సాధారణం
 	Start	ప్రారంభం
 action wizard	Start	ప్రారంభించు
 	Start Checking	తనిఖీ ప్రారంభించు
+template	Start from a template	టెంప్లేట్‌తో ప్రారంభించండి
 	Start page number	ప్రారంభ పేజీ సంఖ్య
 	Steps	దశలు
 	Sticky note	స్టిక్కీ నోట్
@@ -2779,6 +2807,7 @@ action wizard	Start	ప్రారంభించు
 	Stroke colour	గీత రంగు
 	Strong	బలమైనది
 	Structure Info	నిర్మాణ సమాచారం
+template	Study notes	అధ్యయన గమనికలు
 	Submit a form	ఫారాన్ని సమర్పించు
 	Submit a form with GET	ఫారాన్ని సమర్పించు (GET)
 	Submit FDF data	FDF డేటాను పంపు
@@ -3086,6 +3115,7 @@ action wizard	Start	ప్రారంభించు
 	This document is trying to open a local file:	ఈ పత్రం ఒక స్థానిక ఫైల్‌ను తెరవడానికి ప్రయత్నిస్తోంది:
 	This document isn't in a folder yet: save it first	ఈ పత్రం ఇంకా ఏ ఫోల్డర్‌లోనూ లేదు: ముందుగా దీన్ని సేవ్ చేయండి
 	This document isn't password-protected	ఈ పత్రం పాస్‌వర్డ్‌తో రక్షించబడలేదు
+	This document's script is asking	ఈ పత్రం యొక్క స్క్రిప్ట్ అడుగుతోంది
 	This drawing exceeds the snapping limit; only the first paths are used.	ఈ డ్రాయింగ్ స్నాపింగ్ పరిమితిని మించిపోయింది; మొదటి పాత్‌లు మాత్రమే ఉపయోగించబడతాయి.
 	This field is locked. Unlock it to change its properties.	ఈ ఫీల్డ్ లాక్ చేయబడింది. దీని లక్షణాలను మార్చడానికి దీన్ని అన్‌లాక్ చేయండి.
 	This file can't be used as the logo: it's larger than {max} MB.	ఈ ఫైల్‌ను లోగోగా ఉపయోగించలేము: ఇది {max} MB కంటే పెద్దది.
@@ -3124,6 +3154,7 @@ action wizard	Start	ప్రారంభించు
 	This printer offers no settings of its own.	ఈ ప్రింటర్‌కు దాని స్వంత సెట్టింగ్‌లు లేవు.
 	This printer only prints in black and white.	ఈ ప్రింటర్ నలుపు-తెలుపులో మాత్రమే ప్రింట్ చేస్తుంది.
 	This printer only prints one-sided.	ఈ ప్రింటర్ ఒకవైపు మాత్రమే ప్రింట్ చేస్తుంది.
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	ఈ అభ్యర్థన Papel నుండి కాదు, పత్రం నుండి వస్తోంది. ఈ పత్రాన్ని మీరు నమ్మితేనే పాస్‌వర్డ్ నమోదు చేయండి.
 	this signature can't be removed on its own	ఈ సంతకాన్ని ఒక్కదాన్నే తొలగించలేము
 	This tab is already first	ఈ ట్యాబ్ ఇప్పటికే మొదటిది
 	This tab is already last	ఈ ట్యాబ్ ఇప్పటికే చివరిది
@@ -3131,8 +3162,10 @@ action wizard	Start	ప్రారంభించు
 	This web address uses letters from another alphabet, which can look like familiar ones.	ఈ వెబ్ చిరునామాలో వేరే లిపి అక్షరాలు ఉన్నాయి. అవి మీకు తెలిసిన అక్షరాల్లాగే కనిపించవచ్చు.
 	Threshold	Threshold
 	Thumbnail size	థంబ్‌నెయిల్ పరిమాణం
+template	Tick things off, with room for notes	పనులను టిక్ చేయండి, గమనికలకు చోటుతో
 	Tile scale:	టైల్ స్కేల్:
 	Timed responses	సమయ పరిమితి ఉన్న ప్రతిస్పందనలు
+template	Timesheet	టైమ్‌షీట్
 	Timestamp	టైమ్‌స్టాంప్
 	Timestamp server	టైమ్‌స్టాంప్ సర్వర్
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	టైమ్‌స్టాంప్‌లు, రద్దు సమాచారానికి డెస్క్‌టాప్ యాప్ అవసరం. ఇక్కడ సంతకం చేయడానికి వాటిని అభిరుచులు > సంతకాలు లో ఆపివేయండి.
@@ -3310,6 +3343,7 @@ signature pad	Type	టైప్ చేయి
 	Waiting in the printer's queue	ప్రింటర్ క్యూలో వేచి ఉంది
 	watermark	వాటర్‌మార్క్
 	Weak	బలహీనమైనది
+template	Weekly planner	వారపు ప్లానర్
 	Welcome to Papel	Papelకు స్వాగతం
 	What must go, and what the document is	ఏమి తప్పనిసరిగా తొలగించాలి, పత్రం ఏమిటి
 	What takes up the space in this file, by kind of content.	ఈ ఫైల్‌లో స్థలాన్ని ఏవి ఆక్రమిస్తున్నాయి, కంటెంట్ రకం వారీగా.
@@ -3475,37 +3509,3 @@ document scrollbar width	Wide	వెడల్పు
 	…or paste the raw text here; # headings, - bullets	…లేదా ముడి పాఠాన్ని ఇక్కడ అతికించండి; # శీర్షికలు, - జాబితాలు
 	− Page {p}	− పేజీ {p}
 	−LOC	−పంక్తులు
-	This document's script is asking	ఈ పత్రం యొక్క స్క్రిప్ట్ అడుగుతోంది
-	Document: {name}	పత్రం: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	ఈ అభ్యర్థన Papel నుండి కాదు, పత్రం నుండి వస్తోంది. ఈ పత్రాన్ని మీరు నమ్మితేనే పాస్‌వర్డ్ నమోదు చేయండి.
-template	Start from a template	టెంప్లేట్‌తో ప్రారంభించండి
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	ప్రశాంతమైన, సిద్ధంగా ఉన్న పేజీలు; వెంటనే పూరించవచ్చు. ప్రతి ఒక్కటి నిజమైన ఫారమ్ ఫీల్డ్‌లతో కూడిన సాధారణ PDF.
-template	Business	వ్యాపారం
-template	Forms	ఫారమ్‌లు
-template	Personal	వ్యక్తిగతం
-template	Invoice	ఇన్‌వాయిస్
-template	Itemised, with totals and payment notes	అంశాల వారీగా, మొత్తాలు మరియు చెల్లింపు గమనికలతో
-template	Quote	కొటేషన్
-template	An offer with terms and a place to accept it	షరతులతో మరియు అంగీకరించడానికి చోటుతో ఒక ప్రతిపాదన
-template	Receipt	రసీదు
-template	Proof of payment, with the way it was paid	చెల్లింపు విధానంతో చెల్లింపుకు రుజువు
-template	Letter	లేఖ
-template	A clean letterhead and a page to write on	శుభ్రమైన లెటర్‌హెడ్ మరియు రాయడానికి ఒక పేజీ
-template	Meeting minutes	సమావేశ వివరాలు
-template	Attendees, decisions and who does what by when	హాజరైనవారు, నిర్ణయాలు మరియు ఎవరు ఏమి ఎప్పటికి చేస్తారు
-template	Registration form	నమోదు ఫారమ్
-template	Contact details, choices and a signature	సంప్రదింపు వివరాలు, ఎంపికలు మరియు సంతకం
-template	Timesheet	టైమ్‌షీట్
-template	A week of hours, day by day	ఒక వారం గంటలు, రోజు రోజుకు
-template	Expense report	ఖర్చుల నివేదిక
-template	Itemised expenses with a total to approve	ఆమోదం కోసం మొత్తంతో వివరమైన ఖర్చులు
-template	Résumé	రెజ్యూమె
-template	A calm two-column page about you	మీ గురించి రెండు నిలువు వరుసలతో ప్రశాంతమైన పేజీ
-template	Weekly planner	వారపు ప్లానర్
-template	Seven days and a space for what matters	ఏడు రోజులు మరియు ముఖ్యమైనవాటికి చోటు
-template	Checklist	చెక్‌లిస్ట్
-template	Tick things off, with room for notes	పనులను టిక్ చేయండి, గమనికలకు చోటుతో
-template	Study notes	అధ్యయన గమనికలు
-template	Cues, notes and a summary, in three zones	కీవర్డ్‌లు, గమనికలు మరియు సారాంశం, మూడు జోన్‌లలో
-template	Certificate	సర్టిఫికేట్
-template	A landscape page to recognise an achievement	ఒక విజయాన్ని గుర్తించడానికి అడ్డంగా ఉండే పేజీ

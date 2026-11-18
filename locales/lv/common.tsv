@@ -11,7 +11,6 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-@id	language.name	Latviešu
 	% of all commits	% no visiem iesūtījumiem
 	(Custom)	(Pielāgots)
 	(none)	(nav)
@@ -294,7 +293,7 @@ theme	Appearance	Izskats
 	Dark Theme	Tumšais motīvs
 	Darken	Aptumšot
 	Darkness	Tumšums
-	Dashed	Svītrots
+	Dashed	Raustīts
 	Data	Dati
 	Data Sets	Datu kopas
 	Date	Datums
@@ -619,6 +618,7 @@ theme	Appearance	Izskats
 	Landscape	Ainava
 	Language	Valoda
 	Language Options	Valodas opcijas
+@id	language.name	Latviešu
 	Language:	Valoda:
 	Large	Liels
 	Lasso	Laso

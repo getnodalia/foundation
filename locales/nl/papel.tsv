@@ -44,6 +44,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	een bladwijzer kan niet in zichzelf worden verplaatst
 	A button	Een knop
+template	A calm two-column page about you	Een rustige pagina met twee kolommen over u
+template	A clean letterhead and a page to write on	Een strak briefhoofd en een pagina om op te schrijven
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Een clean-room, open-source PDF-toepassing, geschreven in Rust. MIT OR Apache-2.0.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	een kolom is te smal: maak het gebied breder, geef de kolom meer ervan, of gebruik minder kolommen of minder kolomafstand
 	A diagonal CONFIDENTIAL watermark on every page.	Een diagonaal watermerk VERTROUWELIJK op elke pagina.
@@ -52,6 +54,7 @@
 	a field named {name} already exists	er bestaat al een veld met de naam {name}
 	A font isn't embedded	Een lettertype is niet ingesloten
 	A form field has additional actions	Een formulierveld heeft extra acties
+template	A landscape page to recognise an achievement	Een liggende pagina om een prestatie te erkennen
 	A link	Een koppeling
 	A picture covers page {pages} (a scan?), so the background won't show there.	Een afbeelding bedekt pagina {pages} (een scan?), dus de achtergrond is daar niet zichtbaar.
 	A script	Een script
@@ -61,6 +64,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Een overzicht beschrijft het doel en de indeling van de tabel. Voeg aan elke tabel een Summary-attribuut toe.
 	a table has 1 to {max} columns	een tabel heeft 1 tot {max} kolommen
 	a table has 1 to {max} rows	een tabel heeft 1 tot {max} rijen
+template	A week of hours, day by day	Een week aan uren, dag voor dag
 	A {} action isn't allowed	Een {}-actie is niet toegestaan
 	A {} annotation has additional actions	Een {}-annotatie heeft extra acties
 	A {} annotation has no appearance stream	Een {}-annotatie heeft geen weergavestroom
@@ -215,6 +219,7 @@
 	An embedded file has no AFRelationship	Een ingesloten bestand heeft geen AFRelationship
 	An image asks to be interpolated	Een afbeelding vraagt om interpolatie
 	An image has alternates or OPI information	Een afbeelding heeft alternatieven of OPI-informatie
+template	An offer with terms and a place to accept it	Een aanbod met voorwaarden en een plek om het te accepteren
 	An open-source PDF workbench — local, private, and scriptable.	Een open-source PDF-werkbank — lokaal, privé en via scripts te bedienen.
 	and {n} more	en nog {n}
 	Animation effects	Animatie-effecten
@@ -260,6 +265,7 @@ calendar date	April	april
 	Attachment	Bijlage
 	Attachments	Bijlagen
 	Attachments Panel and Page	Deelvenster Bijlagen en pagina
+template	Attendees, decisions and who does what by when	Aanwezigen, besluiten en wie wat wanneer doet
 	Audit space usage	Ruimtegebruik controleren
 	Audit space usage…	Ruimtegebruik controleren…
 	August	augustus
@@ -306,6 +312,7 @@ certificate	Basic constraints	Basisbeperkingen
 	Bring your own model (off by default)	Eigen model meenemen (standaard uit)
 	Browser's print dialog	Afdrukvenster van de browser
 	Bulleted list	Lijst met opsommingstekens
+template	Business	Zakelijk
 	Butt	Stomp
 	Button	Knop
 	Button is checked by default	Knop is standaard geselecteerd
@@ -317,6 +324,7 @@ certificate	Basic constraints	Basisbeperkingen
 	Calculation order	Berekeningsvolgorde
 	Calibrate from two points	Kalibreren vanaf twee punten
 	Callout	Bijschrift
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Rustige, kant-en-klare pagina’s die u meteen kunt invullen. Elke pagina is een gewone pdf met echte formuliervelden.
 	Can't be read: {e}	Kan niet worden gelezen: {e}
 	Cancelled	Geannuleerd
 	Cancelling…	Annuleren…
@@ -329,6 +337,7 @@ certificate	Basic constraints	Basisbeperkingen
 	Center vertically	Verticaal centreren
 	Center window on screen	Venster centreren op het scherm
 	Centre	Midden
+template	Certificate	Certificaat
 	Certificate authority	Certificaatautoriteit
 	Certificate Signing	Certificaten ondertekenen
 	Certificate Viewer	Certificaatweergave
@@ -384,6 +393,7 @@ certificate	Basic constraints	Basisbeperkingen
 	Checking for a newer version…	Er wordt gecontroleerd op een nieuwere versie…
 	Checking Options ({on} of 32 in all categories)	Controleopties ({on} van 32 in alle categorieën)
 	Checking pages…	Pagina's controleren…
+template	Checklist	Checklist
 	Checkmark	Vinkje
 	Choose a digital ID.	Kies een digitale id.
 	Choose a file…	Kies een bestand…
@@ -477,6 +487,7 @@ certificate	Basic constraints	Basisbeperkingen
 	Conformance level:	Conformiteitsniveau:
 	Connected lines	Verbonden lijnen
 	Console	Console
+template	Contact details, choices and a signature	Contactgegevens, keuzes en een handtekening
 	Content copying	Inhoud kopiëren
 	Content copying for accessibility	Inhoud kopiëren voor toegankelijkheid
 	Content Streams	Inhoudsstromen
@@ -570,6 +581,7 @@ certificate	Basic constraints	Basisbeperkingen
 	Crop page	Pagina bijsnijden
 	Crop pages	Pagina's bijsnijden
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Trefwoorden, notities en samenvatting in drie vlakken
 	Currency symbol:	Valutasymbool:
 	Current page	Huidige pagina
 	Current page ({n})	Huidige pagina ({n})
@@ -689,6 +701,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	De documentstructuur geeft een logische leesvolgorde
 	Document Title	Documenttitel
 	Document title is showing in title bar	De documenttitel staat in de titelbalk
+	Document: {name}	Document: {name}
 	Documents and view	Documenten en weergave
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Documenten van meer dan 20 pagina's hebben bladwijzers nodig om te navigeren. Voeg bladwijzers toe voor de hoofdonderdelen.
 	Don't save	Niet opslaan
@@ -814,6 +827,7 @@ key	Esc	Esc
 	Expand all tools	Alle gereedschappen uitvouwen
 	Expand tag	Tag uitvouwen
 	Expand top-level bookmarks	Bladwijzers op het hoogste niveau uitvouwen
+template	Expense report	Onkostendeclaratie
 	Explain	Uitleggen
 	Export a PDF	Een PDF exporteren
 	Export all comments to data file…	Alle opmerkingen exporteren naar een gegevensbestand…
@@ -979,6 +993,7 @@ calendar date	February	februari
 	Format text	Tekst opmaken
 	Format:	Opmaak:
 	Forms	Formulieren
+template	Forms	Formulieren
 	Forms & Signatures	Formulieren en handtekeningen
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formules en vergelijkbare elementen zonder tekst hebben alternatieve tekst nodig. Voeg er alternatieve tekst aan toe.
 	Found {n} untagged content problems.	{n} problemen met inhoud zonder tag gevonden.
@@ -1089,6 +1104,7 @@ certificate	Intended usage	Bedoeld gebruik
 	Intersection	Snijpunt
 	Intersections	Snijpunten
 	Invisible Rectangle	Onzichtbare rechthoek
+template	Invoice	Factuur
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Onregelmatige tabellen maken celnavigatie verwarrend. Geef elke rij hetzelfde aantal cellen (inclusief overspanningen).
 	is available	is beschikbaar
 	is not available yet	is nog niet beschikbaar
@@ -1101,6 +1117,8 @@ certificate	Issued to	Verleend aan
 certificate	Issuer	Uitgever
 	Item List	Itemlijst
 	Item:	Item:
+template	Itemised expenses with a total to approve	Gespecificeerde uitgaven met een totaal ter goedkeuring
+template	Itemised, with totals and payment notes	Gespecificeerd, met totalen en betalingsnotities
 	Items marked Ready work today.	Onderdelen die als Gereed zijn gemarkeerd, werken vandaag.
 	its alternate text is inside another element's and will never be read	de alternatieve tekst staat in die van een ander element en wordt nooit voorgelezen
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Het script leest ook velden waarvan het de namen tijdens het uitvoeren opbouwt, dus die leesacties kunnen niet worden gecontroleerd.
@@ -1150,6 +1168,7 @@ certificate	Key usage	Sleutelgebruik
 	Left Footer Text	Linker voettekst
 	Left Header Text	Linker koptekst
 	Left out: {names}	Weggelaten: {names}
+template	Letter	Brief
 	LI must be a child of L	LI moet een kind van L zijn
 	Light blue	Lichtblauw
 	Light theme	Licht thema
@@ -1228,6 +1247,7 @@ calendar date	May	mei
 	Measurement information	Meetgegevens
 	Measurement snapping	Vastklikken bij meten
 	Measuring tool	Meetgereedschap
+template	Meeting minutes	Vergaderverslag
 	Menu	Menu
 	Merge data files into spreadsheet…	Gegevensbestanden samenvoegen in een rekenblad…
 	Merge image fragments	Afbeeldingsfragmenten samenvoegen
@@ -1524,6 +1544,14 @@ animation effects	On	Aan
 	Panel layout could not be restored: {error}	De paneelindeling kon niet worden hersteld: {error}
 	Panel move was not applied: {error}	De paneelverplaatsing is niet toegepast: {error}
 	Panels	Deelvensters
+	Papel can't check this signature yet: {}.	Papel kan deze handtekening nog niet controleren: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel is niet normaal afgesloten. Deze documenten hadden wijzigingen die automatisch zijn opgeslagen:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel tekent zonder grafische processor en kan daardoor traag zijn. Het bijwerken van het grafische stuurprogramma kan helpen.
+	Papel on GitHub	Papel op GitHub
+	Papel web page	Papel-webpagina
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel werkt offline. Geen telemetrie, geen account en geen verwerking in de cloud, tenzij je zelf een provider toevoegt.
+	Papel {c} is up to date.	Papel {c} is actueel.
+	Papel {v} is available.	Papel {v} is beschikbaar.
 	Paper:	Papier:
 	Paragraph spacing	Alinea-afstand
 	Part of	Deel van
@@ -1544,17 +1572,10 @@ animation effects	On	Aan
 	PDF version	PDF-versie
 	PDF, images and text	PDF, afbeeldingen en tekst
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel kan deze handtekening nog niet controleren: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel is niet normaal afgesloten. Deze documenten hadden wijzigingen die automatisch zijn opgeslagen:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel tekent zonder grafische processor en kan daardoor traag zijn. Het bijwerken van het grafische stuurprogramma kan helpen.
-	Papel on GitHub	Papel op GitHub
-	Papel web page	Papel-webpagina
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel werkt offline. Geen telemetrie, geen account en geen verwerking in de cloud, tenzij je zelf een provider toevoegt.
-	Papel {c} is up to date.	Papel {c} is actueel.
-	Papel {v} is available.	Papel {v} is beschikbaar.
 	People may need more time to respond. Check that nothing has a time limit.	Mensen hebben soms meer tijd nodig om te reageren. Controleer of niets een tijdslimiet heeft.
 	Permissions password	Machtigingswachtwoord
 	Permitted actions after certifying	Toegestane acties na het certificeren
+template	Personal	Persoonlijk
 	Phone Number	Telefoonnummer
 	Phone Numbers	Telefoonnummers
 	Pick a tool in the quick bar, or type above.	Kies een gereedschap in de snelkoppelingsbalk, of typ hierboven.
@@ -1628,6 +1649,7 @@ animation effects	On	Aan
 	Private data of other applications	Privégegevens van andere toepassingen
 	Producer	Vervaardiger
 	product (x)	het product (x)
+template	Proof of payment, with the way it was paid	Bewijs van betaling, met de manier van betalen
 	Properties…	Eigenschappen…
 	Protect	Beveiligen
 	Protect & Standardize	Beveiligen en standaardiseren
@@ -1639,6 +1661,7 @@ animation effects	On	Aan
 	Public key	Openbare sleutel
 certificate	Public key	Openbare sleutel
 	PushButton	Drukknop
+template	Quote	Offerte
 	Radio	Keuzerondje
 	Radio button	Keuzerondje
 	Radio Button Properties	Eigenschappen van het keuzerondje
@@ -1654,6 +1677,7 @@ certificate	Public key	Openbare sleutel
 	Ready	Gereed
 	Reason	Reden
 	Reason: 	Reden: 
+template	Receipt	Kwitantie
 	Recent colours	Recente kleuren
 	Recent files to keep	Recente bestanden om te bewaren
 	Recognize Text	Tekst herkennen
@@ -1686,6 +1710,7 @@ certificate	Public key	Openbare sleutel
 	Redo {action}	{action} opnieuw uitvoeren
 	Reduce file size	Bestand verkleinen
 	Reduce file size…	Bestand verkleinen…
+template	Registration form	Inschrijfformulier
 	Regularity	Regelmaat
 	Rejected	Afgewezen
 	Reliable character encoding is provided	Er is een betrouwbare tekencodering
@@ -1821,6 +1846,7 @@ certificate	Public key	Openbare sleutel
 	Run form script	Formulierscript uitvoeren
 	Run JavaScript	JavaScript uitvoeren
 	Running action… file {d} of {t}	Actie uitvoeren… bestand {d} van {t}
+template	Résumé	Cv
 calendar weekday	Sa	Za
 	Same as interface ({language})	Zelfde als de interface ({language})
 	Sanitize	Opschonen
@@ -1950,6 +1976,7 @@ certificate	Serial number	Serienummer
 	Set the image of {name}	De afbeelding van {name} instellen
 	Set to current page ({n})	Instellen op de huidige pagina ({n})
 	Set to zero	Op nul zetten
+template	Seven days and a space for what matters	Zeven dagen en ruimte voor wat telt
 	SHA-1 digest	SHA-1-hash
 certificate	SHA-1 digest	SHA-1-hash
 	SHA-256 digest	SHA-256-hash
@@ -2054,6 +2081,7 @@ key	Space	Spatiebalk
 	Start	Starten
 action wizard	Start	Starten
 	Start Checking	Controle starten
+template	Start from a template	Begin met een sjabloon
 	Start page number	Eerste paginanummer
 	Steps	Stappen
 	Sticky note	Notitie
@@ -2062,6 +2090,7 @@ action wizard	Start	Starten
 	Strikethrough text	Tekst doorhalen
 	Strong	Sterk
 	Structure Info	Structuurinformatie
+template	Study notes	Studienotities
 calendar weekday	Su	Zo
 certificate	Subject	Houder
 	Submit a form	Een formulier verzenden
@@ -2302,6 +2331,7 @@ calendar weekday	Th	Do
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	dit document is ondertekend: het herschrijven zou de handtekeningen ongeldig maken (sla het in plaats daarvan incrementeel op)
 	This document is trying to open a local file:	Dit document probeert een lokaal bestand te openen:
 	This document isn't password-protected	Dit document is niet met een wachtwoord beveiligd
+	This document's script is asking	Het script van dit document vraagt
 	This drawing exceeds the snapping limit; only the first paths are used.	Deze tekening overschrijdt de limiet voor vastklikken; alleen de eerste paden worden gebruikt.
 	This field is locked. Unlock it to change its properties.	Dit veld is vergrendeld. Ontgrendel het om de eigenschappen te wijzigen.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Het lettertype van dit veld kan “{c}” ({code}) niet tekenen, dus Papel toont daar een ?. De waarde wordt opgeslagen en andere PDF-viewers tekenen het veld daaruit opnieuw.
@@ -2320,6 +2350,7 @@ calendar weekday	Th	Do
 	This PDF uses the unsupported {s} action.	Deze PDF gebruikt de niet-ondersteunde actie {s}.
 	This printer offers no settings of its own.	Deze printer heeft geen eigen instellingen.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Het stuurprogramma van deze printer neemt dubbelzijdige instellingen niet over van andere programma's, dus de eigen instelling geldt. Wijzig die in Eigenschappen…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Dit verzoek komt van het document, niet van Papel. Voer alleen een wachtwoord in als u dit document vertrouwt.
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Deze handtekening gebruikt een RSA-sleutel korter dan 2048 bits, die niet meer sterk genoeg wordt geacht voor handtekeningen. Hij valideert nog wel, maar je moet er niet op vertrouwen.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Deze handtekening gebruikt RIPEMD-160, een verouderd hash-algoritme van 160 bits dat niet meer wordt aanbevolen voor handtekeningen. Hij valideert nog wel, maar je moet er niet op vertrouwen.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	Deze handtekening gebruikt SHA-1, een zwak hash-algoritme: er zijn botsingen in aangetoond. Hij valideert nog wel, omdat veel documenten die jaren geleden zijn ondertekend hem gebruiken, maar je moet er niet op vertrouwen.
@@ -2327,8 +2358,10 @@ calendar weekday	Th	Do
 	This web address uses letters from another alphabet, which can look like familiar ones.	Dit webadres gebruikt letters uit een ander alfabet, die op bekende letters kunnen lijken.
 	Thumbnail size	Miniatuurgrootte
 	Thumbnails	Miniaturen
+template	Tick things off, with room for notes	Vink taken af, met ruimte voor notities
 	Tile scale:	Tegelschaal:
 	Timed responses	Reacties met een tijdslimiet
+template	Timesheet	Urenstaat
 	Timestamp	Tijdstempel
 	Title	Titel
 	to	tot
@@ -2453,6 +2486,7 @@ certificate	Version	Versie
 	watermark	watermerk
 calendar weekday	We	Wo
 	Weak	Zwak
+template	Weekly planner	Weekplanner
 	Welcome to Papel	Welkom bij Papel
 	What takes up the space in this file, by kind of content.	Wat de ruimte in dit bestand inneemt, per soort inhoud.
 	What word or phrase would you like to search for?	Naar welk woord of welke zin wil je zoeken?
@@ -2598,37 +2632,3 @@ calendar weekday	We	Wo
 	… and {n} more	… en nog {n}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	Het script van dit document vraagt
-	Document: {name}	Document: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Dit verzoek komt van het document, niet van Papel. Voer alleen een wachtwoord in als u dit document vertrouwt.
-template	Start from a template	Begin met een sjabloon
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Rustige, kant-en-klare pagina’s die u meteen kunt invullen. Elke pagina is een gewone pdf met echte formuliervelden.
-template	Business	Zakelijk
-template	Forms	Formulieren
-template	Personal	Persoonlijk
-template	Invoice	Factuur
-template	Itemised, with totals and payment notes	Gespecificeerd, met totalen en betalingsnotities
-template	Quote	Offerte
-template	An offer with terms and a place to accept it	Een aanbod met voorwaarden en een plek om het te accepteren
-template	Receipt	Kwitantie
-template	Proof of payment, with the way it was paid	Bewijs van betaling, met de manier van betalen
-template	Letter	Brief
-template	A clean letterhead and a page to write on	Een strak briefhoofd en een pagina om op te schrijven
-template	Meeting minutes	Vergaderverslag
-template	Attendees, decisions and who does what by when	Aanwezigen, besluiten en wie wat wanneer doet
-template	Registration form	Inschrijfformulier
-template	Contact details, choices and a signature	Contactgegevens, keuzes en een handtekening
-template	Timesheet	Urenstaat
-template	A week of hours, day by day	Een week aan uren, dag voor dag
-template	Expense report	Onkostendeclaratie
-template	Itemised expenses with a total to approve	Gespecificeerde uitgaven met een totaal ter goedkeuring
-template	Résumé	Cv
-template	A calm two-column page about you	Een rustige pagina met twee kolommen over u
-template	Weekly planner	Weekplanner
-template	Seven days and a space for what matters	Zeven dagen en ruimte voor wat telt
-template	Checklist	Checklist
-template	Tick things off, with room for notes	Vink taken af, met ruimte voor notities
-template	Study notes	Studienotities
-template	Cues, notes and a summary, in three zones	Trefwoorden, notities en samenvatting in drie vlakken
-template	Certificate	Certificaat
-template	A landscape page to recognise an achievement	Een liggende pagina om een prestatie te erkennen

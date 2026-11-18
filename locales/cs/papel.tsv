@@ -58,6 +58,8 @@
 	A bitmap image is drawn at {} ppi	Bitmapový obrázek se kreslí v {} ppi
 	a bookmark cannot be moved inside itself	záložku nelze přesunout do ní samé
 	A button	Tlačítko
+template	A calm two-column page about you	Klidná dvousloupcová stránka o vás
+template	A clean letterhead and a page to write on	Čistá hlavička a stránka k psaní
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Open-source aplikace pro PDF napsaná v Rustu metodou clean-room. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	Barevný obrázek se kreslí v {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Barvu na této stránce nebylo možné vypočítat, a proto je zobrazena náhradní barvou.
@@ -86,6 +88,7 @@
 	A gray image is drawn at {} ppi	Šedý obrázek se kreslí v {} ppi
 	a header cell with no Scope, in a table that doesn't use Headers	buňka záhlaví bez Scope v tabulce, která nepoužívá Headers
 	A JPEG picture in CMYK can't be converted yet	Obrázek JPEG v CMYK zatím nelze převést
+template	A landscape page to recognise an achievement	Stránka na šířku k ocenění úspěchu
 	A line has width 0, the thinnest the printer can draw	Čára má šířku 0, nejtenčí, jakou tiskárna dokáže nakreslit
 	A line is {} pt wide	Čára je široká {} pt
 	A link	Odkaz
@@ -119,6 +122,7 @@
 	A stream uses LZW compression	Proud používá kompresi LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Souhrn popisuje účel a uspořádání tabulky. Přidejte ke každé tabulce atribut Summary.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Tabulka, která pokračuje přes více stránek, zůstane pohromadě; stránky následují jedna za druhou dolů po listu.
+template	A week of hours, day by day	Týden hodin, den po dni
 	A {} action isn't allowed	Akce {} není povolena
 	A {} annotation has additional actions	Anotace {} má další akce
 	A {} annotation has no appearance stream	Anotace {} nemá datový proud vzhledu
@@ -320,6 +324,7 @@
 	An indexed colour space's table is too short to convert	Tabulka indexovaného barevného prostoru je na převod příliš krátká
 	An inline image uses {} colour	Vložený obrázek používá barvu {}
 	An object has additional actions (/AA)	Objekt má další akce (/AA)
+template	An offer with terms and a place to accept it	Nabídka s podmínkami a místem pro její přijetí
 	An open-source PDF workbench — local, private, and scriptable.	Open-source dílna pro PDF — lokální, soukromá a skriptovatelná.
 	An optional content configuration has an AS entry	Konfigurace volitelného obsahu má položku AS
 	and {n} more	a dalších {n}
@@ -388,6 +393,7 @@ calendar date	April	dubna
 	Attachments	Přílohy
 	Attachments panel	Panel příloh
 	Attachments Panel and Page	Panel příloh a stránka
+template	Attendees, decisions and who does what by when	Účastníci, rozhodnutí a kdo co do kdy udělá
 	Audit space usage	Analyzovat využití místa
 	Audit space usage…	Analyzovat využití místa…
 	August	Srpen
@@ -467,6 +473,7 @@ certificate	Basic constraints	Základní omezení
 	Bring your own model (off by default)	Vlastní model (ve výchozím stavu vypnuto)
 	Browser's print dialog	Dialog tisku prohlížeče
 	Bulleted list	Odrážkový seznam
+template	Business	Firma
 	Butt	Tupý konec
 	Button	Tlačítko
 	Button is checked by default	Přepínač je ve výchozím stavu vybraný
@@ -482,6 +489,7 @@ certificate	Basic constraints	Základní omezení
 	Calibrate screen	Kalibrovat obrazovku
 	Calibrate…	Kalibrovat…
 	Callout	Popisek se šipkou
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Klidné, hotové stránky, které můžete hned vyplnit. Každá je běžné PDF se skutečnými poli formuláře.
 	Can't be read: {e}	Nelze přečíst: {e}
 	Can't save as {level}; nothing was changed:	Nelze uložit jako {level}; nic nebylo změněno:
 	Cancel drawing	Zrušit kreslení
@@ -504,6 +512,7 @@ certificate	Basic constraints	Základní omezení
 	Centre point	Střed
 	Centre points	Středy
 	Certificate	Certifikát
+template	Certificate	Certifikát
 	Certificate authority	Certifikační autorita
 	Certificate encryption will be applied when you save	Šifrování certifikátem se použije při uložení
 	Certificate Signing	Podepisování certifikátů
@@ -577,6 +586,7 @@ certificate	Basic constraints	Základní omezení
 	Checking pages…	Kontrola stránek…
 	Checking the scanner…	Kontrola skeneru…
 	Checking the structure… {n} objects so far	Kontrola struktury… zatím {n} objektů
+template	Checklist	Kontrolní seznam
 	Checkmark	Zaškrtnutí
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Kontroluje soubor pro tisk CMYK: písma, barvy, rozlišení obrázků, vlasové čáry, průhlednost, rámečky stránky, šifrování, JavaScript, anotace, Trapped a verzi PDF
 	Checks not run	Nespuštěné kontroly
@@ -605,8 +615,8 @@ certificate	Basic constraints	Základní omezení
 	Choose image…	Vybrat obrázek…
 	Choose individual tools	Vybrat jednotlivé nástroje
 	Choose new keys for {command}	Zvolte nové klávesy pro {command}
-	Choose paper by PDF page size	Vybrat papír podle velikosti stránky PDF
 	Choose Papel for .pdf files in Windows Settings.	V nastavení Windows vyberte Papel pro soubory .pdf.
+	Choose paper by PDF page size	Vybrat papír podle velikosti stránky PDF
 	Choose photo…	Vybrat fotografii…
 	Choose raw file…	Vybrat zdrojový soubor…
 	Choose reference…	Vybrat předlohu…
@@ -730,6 +740,7 @@ certificate	Basic constraints	Základní omezení
 	Connected lines	Lomená čára
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Připojeno po síti (webové služby). Možnosti pocházejí z tohoto ovladače, ne z USB.
 	Console	Konzole
+template	Contact details, choices and a signature	Kontaktní údaje, volby a podpis
 	Content copying	Kopírování obsahu
 	Content copying for accessibility	Kopírování obsahu kvůli přístupnosti
 	Content not read to the end on pages: {pages}	Obsah nepřečtený do konce na stránkách: {pages}
@@ -882,6 +893,7 @@ certificate	Basic constraints	Základní omezení
 	Crop scanner borders to the paper edge	Oříznout okraje skenu k hraně papíru
 	Cross	Křížek
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Klíčová slova, poznámky a shrnutí ve třech zónách
 	Currency symbol:	Symbol měny:
 	Current document	Aktuální dokument
 	Current page ({n})	Aktuální stránka ({n})
@@ -1217,6 +1229,7 @@ key	Esc	Esc
 	Expand tag	Rozbalit tag
 	Expand top-level bookmarks	Rozbalit záložky nejvyšší úrovně
 	Expand {folder}	Rozbalit {folder}
+template	Expense report	Vyúčtování výdajů
 	Expires {date}	Platnost do {date}
 	Explain	Vysvětlit
 	Explorer selection exceeds the {size} MiB memory limit.	Výběr v Průzkumníku překračuje limit paměti {size} MiB.
@@ -1457,6 +1470,7 @@ calendar date	February	února
 	Format Studio…	Studio formátování…
 	Format text	Formát textu
 	Forms	Formuláře
+template	Forms	Formuláře
 	Forms & Signatures	Formuláře a podpisy
 	Forms and signing	Formuláře a podpisy
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Vzorce a podobné netextové prvky potřebují alternativní text. Přidejte jim alternativní text.
@@ -1524,8 +1538,8 @@ calendar weekday	Fr	Pá
 	Hide hover previews for highlights without comment text	Skrýt náhledy při najetí u zvýraznění bez textu komentáře
 	Hide layer	Skrýt vrstvu
 	Hide menu bar	Skrýt řádek nabídek
-	Hide password	Skrýt heslo
 	Hide Papel	Skrýt Papel
+	Hide password	Skrýt heslo
 	Hide template {name}	Skrýt šablonu {name}
 	Hide toolbars	Skrýt panely nástrojů
 	Hide window controls	Skrýt ovládací prvky okna
@@ -1641,6 +1655,7 @@ certificate	Intended usage	Zamýšlené použití
 	Inverted page background	Pozadí invertované stránky
 	Inverted text	Invertovaný text
 	Invisible Rectangle	Neviditelný obdélník
+template	Invoice	Faktura
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Nepravidelné tabulky matou při pohybu po buňkách. Dejte každému řádku stejný počet buněk (včetně sloučených).
 	is available	je k dispozici
 	is not available yet	zatím není k dispozici
@@ -1657,6 +1672,8 @@ certificate	Issuer	Vydavatel
 	it was still in the document afterwards, so the change was undone	po odstranění byl v dokumentu stále, proto byla změna vrácena
 	Item List	Seznam položek
 	Item:	Položka:
+template	Itemised expenses with a total to approve	Položkové výdaje s celkovou částkou ke schválení
+template	Itemised, with totals and payment notes	Po položkách, se součty a poznámkami k platbě
 	Items marked Ready work today.	Položky označené Připraveno fungují už dnes.
 	its alternate text is inside another element's and will never be read	jeho alternativní text je uvnitř alternativního textu jiného prvku a nikdy nebude přečten
 	its alternate text, actual text or expansion has no language (Lang)	jeho alternativní text, skutečný text nebo rozvinutí nemá jazyk (Lang)
@@ -1670,8 +1687,8 @@ calendar date	January	ledna
 	JavaScript and actions	JavaScript a akce
 	JavaScript Console	Konzole JavaScriptu
 	JavaScript console…	Konzole JavaScriptu…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript je vypnutý („Předvolby > JavaScript“).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript je vypnutý („Předvolby > JavaScript“).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript je vypnutý („Předvolby > JavaScript“).
 	JavaScript is turned off by your administrator.	JavaScript vypnul váš správce.
 	JavaScript, e.g. getField("total").value	JavaScript, např. getField("total").value
 	JBIG2 (lossless)	JBIG2 (bezeztrátová)
@@ -1735,6 +1752,7 @@ certificate	Key usage	Použití klíče
 	Legacy text encoding	Starší kódování textu
 	Less	Less
 	less than a minute left	zbývá méně než minuta
+template	Letter	Dopis
 	LI must be a child of L	LI musí být potomkem L
 	Light blue	Světle modrá
 	Light gray	Světle šedý
@@ -1857,6 +1875,7 @@ calendar date	May	května
 	Measurement snapping	Přichytávání při měření
 	Measuring tool	Nástroj pro měření
 	MEDIUM (70-89%)	STŘEDNÍ (70-89 %)
+template	Meeting minutes	Zápis z jednání
 	Menu	Nabídka
 	Merge all windows	Sloučit všechna okna
 	Merge data files into spreadsheet…	Sloučit datové soubory do tabulky…
@@ -2319,6 +2338,17 @@ animation effects	On	Zapnuto
 	Pan & zoom	Posunout a zvětšit
 	Panel layout could not be restored: {error}	Rozložení panelů nelze obnovit: {error}
 	Panel move was not applied: {error}	Přesun panelu se neprovedl: {error}
+	Papel can't check this signature yet: {}.	Papel zatím nedokáže tento podpis ověřit: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel nebyl řádně ukončen. V těchto dokumentech byly změny, které se automaticky uložily:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel vykresluje bez grafického procesoru, takže může být pomalý. Pomoci může aktualizace grafického ovladače.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel uchovává rozpracovanou práci. Až bude výběr souborů fungovat, zvolte Zkusit znovu.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel hledá knihovny, které instalují výrobci zařízení. Vyberte knihovnu jen tehdy, když se vaše zařízení nenajde.
+	Papel on GitHub	Papel na GitHubu
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel otevře stránku poskytovatele, kde se přihlásíte pomocí CPF, kódu PIN a jednorázového kódu.
+	Papel web page	Webová stránka Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funguje offline. Žádná telemetrie, žádný účet a žádné zpracování v cloudu, pokud nepřidáte poskytovatele.
+	Papel {v} is available.	Je k dispozici Papel {v}.
+	Papel's own	Vlastní Papel
 	Paper & Ink	Papír a inkoust
 	Paper size	Velikost papíru
 	Paper:	Papír:
@@ -2361,20 +2391,10 @@ animation effects	On	Zapnuto
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 vkládá profil ICC tiskové podmínky: vyberte soubor profilu
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel zatím nedokáže tento podpis ověřit: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel nebyl řádně ukončen. V těchto dokumentech byly změny, které se automaticky uložily:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel vykresluje bez grafického procesoru, takže může být pomalý. Pomoci může aktualizace grafického ovladače.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel uchovává rozpracovanou práci. Až bude výběr souborů fungovat, zvolte Zkusit znovu.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel hledá knihovny, které instalují výrobci zařízení. Vyberte knihovnu jen tehdy, když se vaše zařízení nenajde.
-	Papel on GitHub	Papel na GitHubu
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel otevře stránku poskytovatele, kde se přihlásíte pomocí CPF, kódu PIN a jednorázového kódu.
-	Papel web page	Webová stránka Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funguje offline. Žádná telemetrie, žádný účet a žádné zpracování v cloudu, pokud nepřidáte poskytovatele.
-	Papel {v} is available.	Je k dispozici Papel {v}.
-	Papel's own	Vlastní Papel
 	People may need more time to respond. Check that nothing has a time limit.	Lidé mohou na odpověď potřebovat více času. Zkontrolujte, že nic nemá časový limit.
 	Permissions password	Heslo oprávnění
 	Permitted actions after certifying	Povolené akce po certifikaci
+template	Personal	Osobní
 	Phone Number	Telefonní číslo (USA)
 	Phone Numbers	Telefonní čísla
 	Photometric	Fotometrie
@@ -2482,6 +2502,7 @@ animation effects	On	Zapnuto
 	Producer	Producent PDF
 	product (x)	součin (x)
 	Profile: {profile}	Profil: {profile}
+template	Proof of payment, with the way it was paid	Doklad o platbě se způsobem úhrady
 	Properties…	Vlastnosti…
 	Protect & Standardize	Ochrana a standardizace
 	Protect a PDF	Zabezpečit PDF
@@ -2502,6 +2523,7 @@ certificate	Public key	Veřejný klíč
 	Quit	Ukončit
 	Quit Papel	Ukončit Papel
 	Quit {app}	Ukončit {app}
+template	Quote	Nabídka
 	Radio	Přepínač
 	Radio button	Přepínač
 	Radio Button Properties	Vlastnosti přepínače
@@ -2541,6 +2563,7 @@ certificate	Public key	Veřejný klíč
 	Reason: 	Důvod: 
 	Reasons: {reasons}	Důvody: {reasons}
 	Reassign	Přeřadit
+template	Receipt	Příjmový doklad
 	Recent colours	Nedávné barvy
 	Recent files to keep	Recent files to keep
 	Recipients	Příjemci
@@ -2589,6 +2612,7 @@ certificate	Public key	Veřejný klíč
 	Refresh lists scanners. It does not feed paper.	Obnovit znovu načte skenery. Nepodává papír.
 	Refresh plugins	Obnovit pluginy
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Oblast v palcích. Nechte šířku nebo výšku na nule pro celou plochu.
+template	Registration form	Přihlašovací formulář
 	Registration marks	Soutiskové značky
 	Regularity	Pravidelnost
 	Reject	Zamítnout
@@ -2780,6 +2804,7 @@ certificate	Public key	Veřejný klíč
 	Running action… file {d} of {t}	Probíhá akce… soubor {d} z {t}
 	Runs the Accessibility Checker's rules	Spustí pravidla kontroly přístupnosti
 	Runtime	Prostředí
+template	Résumé	Životopis
 calendar weekday	Sa	So
 	Safety margin (pt)	Ochranný okraj (b.)
 	Same as interface	Stejný jako rozhraní
@@ -3014,6 +3039,7 @@ certificate	Serial number	Sériové číslo
 	Set Trapped to False	Nastavit Trapped na False
 	Set Trapped to True	Nastavit Trapped na True
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Nastavení, která tento zdroj nabízí. Nechejte ovládací prvek, aby zůstal hodnotou ovladače.
+template	Seven days and a space for what matters	Sedm dní a místo pro to důležité
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Několik souborů má stejný název, takže by se jejich výsledky navzájem přepsaly; nic nebylo zapsáno: {list}
 	SHA-1 digest	Otisk SHA-1
 certificate	SHA-1 digest	Otisk SHA-1
@@ -3197,6 +3223,7 @@ document scrollbar width	Standard	Standardní
 	Start	Začít od
 action wizard	Start	Spustit
 	Start Checking	Spustit kontrolu
+template	Start from a template	Začněte šablonou
 	Start page number	Počáteční číslo stránky
 	Steps	Kroky
 	Sticky note	Rychlá poznámka
@@ -3222,6 +3249,7 @@ action wizard	Start	Spustit
 	Strong	Silné
 	Structure Info	Informace o struktuře
 	Structure type {} doesn't map to a standard type	Typ struktury {} se nemapuje na standardní typ
+template	Study notes	Studijní poznámky
 calendar weekday	Su	Ne
 certificate	Subject	Subjekt
 	Submit a form	Odeslat formulář
@@ -3704,6 +3732,7 @@ calendar weekday	Th	Čt
 	This document is trying to open a local file:	Tento dokument se pokouší otevřít místní soubor:
 	This document isn't in a folder yet: save it first	Tento dokument zatím není v žádné složce: nejprve ho uložte
 	This document isn't password-protected	Tento dokument není chráněný heslem
+	This document's script is asking	Skript tohoto dokumentu se ptá
 	This drawing exceeds the snapping limit; only the first paths are used.	Tato kresba překračuje limit přichytávání; použijí se jen první cesty.
 	This field is locked. Unlock it to change its properties.	Toto pole je zamčené. Chcete-li změnit jeho vlastnosti, odemkněte ho.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Písmo tohoto pole neumí zobrazit „{c}“ ({code}), proto Papel místo něj ukazuje ?. Hodnota se uloží a jiné prohlížeče PDF pole podle ní překreslí.
@@ -3749,6 +3778,7 @@ calendar weekday	Th	Čt
 	This printer only prints in black and white.	Tato tiskárna tiskne pouze černobíle.
 	This printer only prints one-sided.	Tato tiskárna tiskne pouze jednostranně.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Ovladač této tiskárny nepřijímá nastavení oboustranného tisku z jiných programů, proto platí jeho vlastní nastavení. Změňte ho ve Vlastnosti…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Tento požadavek pochází z dokumentu, ne z PdfCraftu. Heslo zadejte, jen pokud tomuto dokumentu důvěřujete.
 	this signature can't be removed on its own	tento podpis nelze odstranit samostatně
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Tento podpis používá klíč RSA kratší než 2048 bitů, který už se pro podpisy nepovažuje za dostatečně silný. Ověření stále projde, ale nelze se na něj spoléhat.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Tento podpis používá RIPEMD-160, zastaralý 160bitový hashovací algoritmus, který se už pro podpisy nedoporučuje. Podpis se stále ověří, ale nelze na něj spoléhat.
@@ -3761,8 +3791,10 @@ calendar weekday	Th	Čt
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Tato webová adresa míchá písmena z různých abeced, což je běžný způsob napodobení názvu jiného webu.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Tato webová adresa používá písmena z jiné abecedy, která mohou vypadat jako známá písmena.
 	Thumbnail size	Velikost miniatur
+template	Tick things off, with room for notes	Odškrtávejte úkoly, s místem na poznámky
 	Tile scale:	Měřítko dlaždic:
 	Timed responses	Časově omezené odpovědi
+template	Timesheet	Výkaz hodin
 	Timestamp	Časové razítko
 	Timestamp server	Server časových razítek
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Časová razítka a informace o odvolání vyžadují desktopovou aplikaci. Chcete-li podepsat zde, vypněte je v Předvolby > Podpisy.
@@ -3959,6 +3991,7 @@ certificate	Version	Verze
 	watermark	vodoznak
 calendar weekday	We	St
 	Weak	Slabé
+template	Weekly planner	Týdenní plánovač
 	Welcome to Papel	Vítá vás Papel
 	What must go, and what the document is	Co musí zmizet a o jaký jde dokument
 	What takes up the space in this file, by kind of content.	Co zabírá místo v tomto souboru, podle druhu obsahu.
@@ -4172,36 +4205,3 @@ document scrollbar width	Wide	Široký
 	…or paste the raw text here; # headings, - bullets	…nebo sem vložte zdrojový text; # nadpisy, - odrážky
 	− Page {p}	− Stránka {p}
 	−LOC	−LOC
-	This document's script is asking	Skript tohoto dokumentu se ptá
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Tento požadavek pochází z dokumentu, ne z PdfCraftu. Heslo zadejte, jen pokud tomuto dokumentu důvěřujete.
-template	Start from a template	Začněte šablonou
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Klidné, hotové stránky, které můžete hned vyplnit. Každá je běžné PDF se skutečnými poli formuláře.
-template	Business	Firma
-template	Forms	Formuláře
-template	Personal	Osobní
-template	Invoice	Faktura
-template	Itemised, with totals and payment notes	Po položkách, se součty a poznámkami k platbě
-template	Quote	Nabídka
-template	An offer with terms and a place to accept it	Nabídka s podmínkami a místem pro její přijetí
-template	Receipt	Příjmový doklad
-template	Proof of payment, with the way it was paid	Doklad o platbě se způsobem úhrady
-template	Letter	Dopis
-template	A clean letterhead and a page to write on	Čistá hlavička a stránka k psaní
-template	Meeting minutes	Zápis z jednání
-template	Attendees, decisions and who does what by when	Účastníci, rozhodnutí a kdo co do kdy udělá
-template	Registration form	Přihlašovací formulář
-template	Contact details, choices and a signature	Kontaktní údaje, volby a podpis
-template	Timesheet	Výkaz hodin
-template	A week of hours, day by day	Týden hodin, den po dni
-template	Expense report	Vyúčtování výdajů
-template	Itemised expenses with a total to approve	Položkové výdaje s celkovou částkou ke schválení
-template	Résumé	Životopis
-template	A calm two-column page about you	Klidná dvousloupcová stránka o vás
-template	Weekly planner	Týdenní plánovač
-template	Seven days and a space for what matters	Sedm dní a místo pro to důležité
-template	Checklist	Kontrolní seznam
-template	Tick things off, with room for notes	Odškrtávejte úkoly, s místem na poznámky
-template	Study notes	Studijní poznámky
-template	Cues, notes and a summary, in three zones	Klíčová slova, poznámky a shrnutí ve třech zónách
-template	Certificate	Certifikát
-template	A landscape page to recognise an achievement	Stránka na šířku k ocenění úspěchu

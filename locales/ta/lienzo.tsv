@@ -75,6 +75,7 @@
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PRகள், {commits} கமிட்கள், +{added} / −{deleted} வரிகள் (Δ {delta}), +{binAdded} / −{binDeleted} பைனரி சொத்துகள், {first} – {last}
 	A brush preset with this name already exists	இந்தப் பெயரில் ஒரு தூரிகை முன்னமைவு ஏற்கனவே உள்ளது
+	A newer report format is retained. Its details cannot be displayed.	புதிய அறிக்கை வடிவம் தக்கவைக்கப்பட்டுள்ளது. அதன் விவரங்களைக் காட்ட முடியாது.
 	A save to {name} is still running; try again when it finishes	{name} க்கான சேமிப்பு இன்னும் நடைபெறுகிறது; முடிந்ததும் மீண்டும் முயலவும்
 	About	பற்றி
 	About Lienzo	போட்டோகிராப்ட் பற்றி
@@ -187,6 +188,8 @@
 	Allow Continue	தொடர அனுமதி
 	Allow scripts to connect	ஸ்கிரிப்டுகள் இணைய அனுமதி
 	Alpha	ஆல்பா
+	Alpha Percentile	ஆல்பா சதமானம்
+	Alpha Weighted	ஆல்பா எடையிடப்பட்டது
 	Alt	Alt
 	Alt-click to define a source point to clone from	நகலெடுக்கும் மூலப் புள்ளியை வரையறுக்க Alt-கிளிக் செய்யவும்
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-கிளிக் டெஸ்க்டாப்புக்குச் சென்றது; அது Alt-இழுப்பால் சாளரங்களை நகர்த்துகிறது. அதன் சாளர நகர்த்தும் விசையை Super ஆக அமைக்கவும், அல்லது சாளரம் › மாற்றி விசைகளில் Alt ஐப் பூட்டவும்.
@@ -725,6 +728,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Color Noise Reduction	நிற இரைச்சல் குறைப்பு
 	Color Overlay	நிற மேலடுக்கு
 	Color Overlay…	நிற மேலடுக்கு…
+	Color Percentile	நிறச் சதமானம்
 	Color Picker	நிறத் தேர்வி
 	Color picker	நிறத் தேர்வி
 	Color Picker (Background Color)	நிறத் தேர்வி (பின்னணி நிறம்)
@@ -794,6 +798,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Confirm	உறுதிசெய்
 	Confirm or cancel the open action step dialog first	முதலில் திறந்துள்ள செயல் படி உரையாடலை உறுதிசெய்யவும் அல்லது ரத்துசெய்யவும்
 	Conform	இணங்கு
+	Connectivity	இணைப்புத்தன்மை
 	Consolidate All to Tabs	அனைத்தையும் தாவல்களாக ஒருங்கிணை
 	Constant	மாறிலி
 	Constrain proportions	விகிதங்களைக் கட்டுப்படுத்து
@@ -824,6 +829,7 @@ cameraRaw	Color Grading	நிற தரப்படுத்தல்
 	Control port	கட்டுப்பாட்டு முனையம்
 	Control:	கட்டுப்பாடு:
 	Conté Crayon	கோன்டே க்ரேயான்
+	Conversion not implemented	மாற்றம் செயல்படுத்தப்படவில்லை
 	Convert for Smart Filters	திறன்மிகு வடிகட்டிகளுக்கு மாற்று
 	Convert Frames > Video Layers	சட்டங்களை > வீடியோ அடுக்குகளாக மாற்று
 	Convert Point Tool	புள்ளி மாற்றும் கருவி
@@ -1170,6 +1176,7 @@ cameraData	Date Taken	எடுத்த தேதி
 	Disable Smart Filters	திறன்மிகு வடிகட்டிகளை முடக்கு
 	Disable Symmetry Path	சமச்சீர்ப் பாதையை முடக்கு
 	Disabled	முடக்கப்பட்டது
+	Disc	வட்ட அண்டைச்சூழல்
 	Discard Changes	மாற்றங்களை நிராகரி
 	Discard Layers and Save a Copy	அடுக்குகளை நிராகரித்து நகலைச் சேமி
 	Discard the embedded profile (don't color manage)	உட்பொதிந்த சுயவிவரத்தை நிராகரி (நிற மேலாண்மை வேண்டாம்)
@@ -1281,6 +1288,7 @@ cameraData	Date Taken	எடுத்த தேதி
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	இயங்குநிலை நிற நழுவிகள்
 	Dynamics	இயக்கவியல்
+	Each	ஒவ்வொன்றும்
 	East asian	கிழக்கு ஆசிய
 	East Asian Features	கிழக்கு ஆசிய அம்சங்கள்
 	Edge	விளிம்பு
@@ -1895,6 +1903,7 @@ cameraRaw	Hue	சாயல்
 	Import brushes (.abr)	தூரிகைகளை இறக்குமதி செய் (.abr)
 	Import Brushes…	தூரிகைகளை இறக்குமதி செய்…
 	Import Brushes… (.abr or image)	தூரிகைகளை இறக்குமதி செய்… (.abr அல்லது படம்)
+	Import Conversion Report	இறக்குமதி மாற்ற அறிக்கை
 	Import Image	படத்தை இறக்குமதி செய்
 	Import keyboard shortcuts?	விசைப்பலகை குறுக்குவழிகளை இறக்குமதி செய்யவா?
 	Import Options	இறக்குமதி விருப்பங்கள்
@@ -1902,6 +1911,7 @@ cameraRaw	Hue	சாயல்
 	Import Settings	அமைப்புகளை இறக்குமதி செய்
 	Import Shortcuts…	குறுக்குவழிகளை இறக்குமதி செய்…
 	Import Swatches…	நிற மாதிரிகளை இறக்குமதி செய்…
+	Import-time outcomes. Editing uses native Lienzo rules.	இறக்குமதி நேர விளைவுகள். திருத்தம் Lienzo-இன் உள்ளமைந்த விதிகளைப் பயன்படுத்துகிறது.
 	Imported	இறக்குமதி செய்யப்பட்டது
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{file} இலிருந்து {n} தூரிகை இறக்குமதி செய்யப்பட்டது|{file} இலிருந்து {n} தூரிகைகள் இறக்குமதி செய்யப்பட்டன
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group} இலிருந்து {n} தூரிகை இறக்குமதி செய்யப்பட்டது|{group} இலிருந்து {n} தூரிகைகள் இறக்குமதி செய்யப்பட்டன
@@ -1985,6 +1995,7 @@ cameraRaw	Hue	சாயல்
 	Interval	கால இடைவெளி
 	Invalid delete command	தவறான நீக்கு கட்டளை
 	Invalid guide layout	தவறான அளவுகோட்டு வரி அமைப்பு
+	Invalid optional data	தவறான விருப்பத் தரவு
 	Invalid panel layout; restored the default dock	தவறான பலக அமைப்பு; இயல்புநிலை டாக் மீட்டமைக்கப்பட்டது
 	Invalid {mode} profile	தவறான {mode} சுயவிவரம்
 	Inverse	தலைகீழ்
@@ -2076,6 +2087,7 @@ fontWeight	Italic	சாய்வு
 	Layer from Background…	பின்னணியிலிருந்து அடுக்கு…
 	Layer Knocks Out Drop Shadow	அடுக்கு விழும் நிழலை நீக்குகிறது
 	Layer Mask	அடுக்கு மறைப்பு
+	Layer mask	அடுக்கு முகமூடி
 	layer mask	அடுக்கு மறைப்பு
 	Layer Mask Display Options…	அடுக்கு மறைப்பு காட்சி விருப்பங்கள்…
 	Layer Mask Hides Effects	அடுக்கு மறைப்பு விளைவுகளை மறைக்கிறது
@@ -2130,6 +2142,18 @@ cameraData	Lens	லென்ஸ்
 	Levels…	நிலைகள்…
 	Libraries	நூலகங்கள்
 	Library	நூலகம்
+	Lienzo	போட்டோகிராப்ட்
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	இந்த அமர்வில் போட்டோகிராப்டால் கணினி கிளிப்போர்டை அணுக முடியவில்லை. Wayland-இல், Flatpak சாண்ட்பாக்ஸ் மற்ற பயன்பாடுகளிலிருந்து படங்களைப் படிக்கும் நெறிமுறையை மறைக்கிறது.
+	Lienzo Defaults	போட்டோகிராப்ட் இயல்புநிலைகள்
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	இந்தக் கணினியில் மற்றொரு பட எடிட்டரிலிருந்து உங்கள் விசைப்பலகை குறுக்குவழித் தொகுப்பு {set} ஐ போட்டோகிராப்ட் கண்டறிந்தது: அதன் {n} குறுக்குவழிகள் போட்டோகிராப்டின் குறுக்குவழிகளிலிருந்து வேறுபடுகின்றன. இறக்குமதி செய்யவா?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	போட்டோகிராப்ட் CPU பட இணைப்பியைப் பயன்படுத்துகிறது. சாளரம் இன்னும் உங்கள் வரைகலை அடாப்டரைப் பயன்படுத்தலாம்.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	போட்டோகிராப்ட் தொடர்ந்து முயல்கிறது; சேமிப்பு வெற்றிபெறும் வரை, மூடும்போது விருப்பத்தேர்வு மாற்றங்கள் இழக்கப்படும்.
+	Lienzo Manages Colors	போட்டோகிராப்ட் நிறங்களை நிர்வகிக்கிறது
+	Lienzo on GitHub	கிட்ஹப்பில் போட்டோகிராப்ட்
+	Lienzo Website	போட்டோகிராப்ட் இணையதளம்
+	Lienzo website	போட்டோகிராப்ட் இணையதளம்
+	Lienzo — an open-source, native image editor written in Rust.	போட்டோகிராப்ட் — ரஸ்டில் எழுதப்பட்ட திறந்த மூல, சொந்த பட எடிட்டர்.
+	Lienzo — Screen Color Picker	போட்டோகிராப்ட் — திரை நிறத் தேர்வி
 	Ligature	இணைப்பெழுத்து
 	Light	வெளிர்
 cameraRaw	Light	ஒளி
@@ -2456,9 +2480,15 @@ cameraData	Model	மாதிரி
 	name	பெயர்
 	Name (A–Z)	பெயர் (A–Z)
 	Name:	பெயர்:
+	Native approximation	உள்ளமைந்த தோராயம்
+	Native capability limit	உள்ளமைந்த திறன் வரம்பு
+	Native equivalent	உள்ளமைந்த சமமானது
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland-இல் சொந்த கோப்பு இழுத்துவிடுதல் இன்னும் ஆதரிக்கப்படவில்லை. கோப்பு › திற என்பதைப் பயன்படுத்தவும், அல்லது கோப்பு மேலாளரில் படத்தை நகலெடுத்து {paste} மூலம் ஒட்டவும்.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Wayland-இல் சொந்த கோப்பு இழுத்துவிடுதல் இன்னும் ஆதரிக்கப்படவில்லை. கோப்பு › திற என்பதைப் பயன்படுத்தவும், அல்லது `WAYLAND_DISPLAY= photocraft` உடன் போட்டோகிராப்டை XWayland-இல் இயக்கவும்.
 	Native file drag-and-drop is unavailable	சொந்த கோப்பு இழுத்துவிடுதல் கிடைக்கவில்லை
+	Native layer {id} (removed; historical reference)	உள்ளமைந்த அடுக்கு {id} (அகற்றப்பட்டது; வரலாற்றுக் குறிப்பு)
+	Native layer: {name}	உள்ளமைந்த அடுக்கு: {name}
+	Native rules	உள்ளமைந்த விதிகள்
 	Navigator	வழிகாட்டி
 	Nearest Neighbor	அருகிலுள்ள அண்டை
 	Nearest neighbor	அருகிலுள்ள அண்டை
@@ -2543,11 +2573,13 @@ cameraData	Model	மாதிரி
 layerLabel	No Color	நிறம் இல்லை
 	No Color Management	நிற மேலாண்மை இல்லை
 	No contributor data was built into this copy.	இந்த நகலில் பங்களிப்பாளர் தரவு சேர்க்கப்படவில்லை.
+	No conversion report was recorded.	மாற்ற அறிக்கை எதுவும் பதிவு செய்யப்படவில்லை.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	தனிப்பயன் வடிவம் "{name}" இல்லை: விருப்பப் பட்டையில் அல்லது சாளரம் › வடிவங்களில் ஒன்றைத் தேர்ந்தெடுக்கவும்
 	No Dither	நிறக் கலப்பு இல்லை
 	No Document	ஆவணம் இல்லை
 	No document	ஆவணம் இல்லை
 	No document open	திறந்த ஆவணம் இல்லை
+	No entries on this page.	இந்தப் பக்கத்தில் பதிவுகள் இல்லை.
 	No Image	படம் இல்லை
 	No Layer Comps	அடுக்கு அமைப்புகள் இல்லை
 	No Layers	அடுக்குகள் இல்லை
@@ -2579,6 +2611,7 @@ layerLabel	No Color	நிறம் இல்லை
 	Noise Luminance Detail	இரைச்சல் ஒளிர்வுத்திறன் விவரம்
 	Noise Reduction	இரைச்சல் குறைப்பு
 	None	எதுவுமில்லை
+	Nonessential data skipped	அத்தியாவசியமற்ற தரவு தவிர்க்கப்பட்டது
 	Nonlinear History	நேர்கோட்டற்ற வரலாறு
 	Normal	இயல்பு
 	Normal tip	இயல்பான முனை
@@ -2805,18 +2838,6 @@ cameraRaw	Orange	ஆரஞ்சு
 	Photo Filter	புகைப்பட வடிகட்டி
 	Photo Filter…	புகைப்பட வடிகட்டி…
 	Photocopy	ஒளிநகல்
-	Lienzo	போட்டோகிராப்ட்
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	இந்த அமர்வில் போட்டோகிராப்டால் கணினி கிளிப்போர்டை அணுக முடியவில்லை. Wayland-இல், Flatpak சாண்ட்பாக்ஸ் மற்ற பயன்பாடுகளிலிருந்து படங்களைப் படிக்கும் நெறிமுறையை மறைக்கிறது.
-	Lienzo Defaults	போட்டோகிராப்ட் இயல்புநிலைகள்
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	இந்தக் கணினியில் மற்றொரு பட எடிட்டரிலிருந்து உங்கள் விசைப்பலகை குறுக்குவழித் தொகுப்பு {set} ஐ போட்டோகிராப்ட் கண்டறிந்தது: அதன் {n} குறுக்குவழிகள் போட்டோகிராப்டின் குறுக்குவழிகளிலிருந்து வேறுபடுகின்றன. இறக்குமதி செய்யவா?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	போட்டோகிராப்ட் CPU பட இணைப்பியைப் பயன்படுத்துகிறது. சாளரம் இன்னும் உங்கள் வரைகலை அடாப்டரைப் பயன்படுத்தலாம்.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	போட்டோகிராப்ட் தொடர்ந்து முயல்கிறது; சேமிப்பு வெற்றிபெறும் வரை, மூடும்போது விருப்பத்தேர்வு மாற்றங்கள் இழக்கப்படும்.
-	Lienzo Manages Colors	போட்டோகிராப்ட் நிறங்களை நிர்வகிக்கிறது
-	Lienzo on GitHub	கிட்ஹப்பில் போட்டோகிராப்ட்
-	Lienzo Website	போட்டோகிராப்ட் இணையதளம்
-	Lienzo website	போட்டோகிராப்ட் இணையதளம்
-	Lienzo — an open-source, native image editor written in Rust.	போட்டோகிராப்ட் — ரஸ்டில் எழுதப்பட்ட திறந்த மூல, சொந்த பட எடிட்டர்.
-	Lienzo — Screen Color Picker	போட்டோகிராப்ட் — திரை நிறத் தேர்வி
 	Photography	புகைப்படக்கலை
 	Photomerge	புகைப்பட ஒருங்கிணைப்பு
 	Photomerge…	புகைப்பட ஒருங்கிணைப்பு…
@@ -2895,6 +2916,7 @@ cameraRaw	Orange	ஆரஞ்சு
 	Posterize…	போஸ்டரைஸ்…
 	PostScript (72 points/inch)	PostScript (72 புள்ளிகள்/அங்குலம்)
 	Precise	துல்லியமான
+	Precision conversion	துல்லிய மாற்றம்
 	Preferences	விருப்பத்தேர்வுகள்
 	Preferences can't be saved	விருப்பத்தேர்வுகளைச் சேமிக்க முடியவில்லை
 	Preferences saved	விருப்பத்தேர்வுகள் சேமிக்கப்பட்டன
@@ -3190,6 +3212,7 @@ fontWeight	Regular	வழக்கமான
 	Resolution: {dpi} pixels/inch	தெளிவுத்திறன்: {dpi} பிக்சல்/அங்குலம்
 	Resolve Missing Fonts	காணாமல்போன எழுத்துருக்களைத் தீர்
 	Resolve Missing Fonts…	காணாமல்போன எழுத்துருக்களைத் தீர்…
+	Resource unavailable	வளம் கிடைக்கவில்லை
 	Response curve	பதில் வளைவு
 	Restart	மறுதொடக்கம்
 	Restart Required	மறுதொடக்கம் தேவை
@@ -3204,6 +3227,8 @@ fontWeight	Regular	வழக்கமான
 	Restrictive (Web)	கட்டுப்பாடான (வலை)
 	Result	முடிவு
 	Resume	மீண்டும் தொடங்கு
+	Retained, not applied	தக்கவைக்கப்பட்டது, பயன்படுத்தப்படவில்லை
+	Retention limit	தக்கவைப்பு வரம்பு
 	Reticulation	வலைப்பின்னல்
 	Retry	மீண்டும் முயல்
 	Retry GPU	GPU ஐ மீண்டும் முயல்
@@ -3656,6 +3681,7 @@ curves	Smooth	மென்மையாக்கு
 	Sort By Name	பெயரால் வரிசைப்படுத்து
 	Source	மூலம்
 	Source Files	மூலக் கோப்புகள்
+	Source item	மூல உருப்படி
 	Source Layer	மூல அடுக்கு
 	Source: not set ({key}-click with Clone Stamp)	மூலம்: அமைக்கப்படவில்லை (நகலெடுப்பு முத்திரையுடன் {key}-கிளிக்)
 	Source: set	மூலம்: அமை
@@ -4026,6 +4052,8 @@ cameraRaw	Tint	சாயம்
 	Unix	Unix
 	Unknown	தெரியாதது
 	unknown	தெரியாதது
+	Unknown outcome	தெரியாத விளைவு
+	Unknown reason	தெரியாத காரணம்
 	unknown type	தெரியாத வகை
 	Unlink	இணைப்பை நீக்கு
 	Unlink Layer Mask	அடுக்கு மறைப்பு இணைப்பை நீக்கு
@@ -4082,6 +4110,7 @@ cameraRaw	Tint	சாயம்
 	Username	பயனர்பெயர்
 	Uses the foreground and background colors.	முன்புற மற்றும் பின்னணி நிறங்களைப் பயன்படுத்துகிறது.
 	Uses the foreground and background colours.	முன்புற மற்றும் பின்னணி நிறங்களைப் பயன்படுத்துகிறது.
+	Value	மதிப்பு
 	Vanishing Point	மறையும் புள்ளி
 	Vanishing Point is not active	மறையும் புள்ளி செயலில் இல்லை
 	Vanishing Point: click four corners to create a plane	மறையும் புள்ளி: தளத்தை உருவாக்க நான்கு மூலைகளைக் கிளிக் செய்யவும்
@@ -4241,6 +4270,7 @@ navigator	Zoom	பெரிதாக்கல்
 	Zoom with scroll wheel	உருள் சக்கரத்தால் பெரிதாக்கு
 	Zoom with trackpad pinch	டிராக்பேட் கிள்ளலால் பெரிதாக்கு
 	{added}, {removed} subtracted	{added}, {removed} கழிக்கப்பட்டது
+	{first}–{last} of {total}	மொத்தம் {total}-இல் {first}–{last}
 	{index} of {total}	{total} இல் {index}
 	{key} to subtract	கழிக்க {key}
 	{key}-click to set the source	மூலத்தை அமைக்க {key}-கிளிக் செய்யவும்

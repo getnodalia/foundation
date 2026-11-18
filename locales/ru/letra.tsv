@@ -42,9 +42,11 @@
 	3×3 Identity Matrix (sparse)	Единичная матрица 3×3 (разреженная)
 	<< Less	<< Меньше
 	<< Remove	<< Удалить
+@msg	a diagram holds at most {MAX_ITEMS} items	схема может содержать не более {MAX_ITEMS} элементов
 	a drawing canvas can't be ungrouped	полотно для рисования нельзя разгруппировать
 	a drawing canvas can't go inside a text box	полотно для рисования нельзя поместить в текстовое поле
 	A file dialog is already open.	Окно выбора файла уже открыто.
+	A free word processor, written in Rust.	Свободный текстовый редактор, написанный на Rust.
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Бесплатный текстовый процессор с открытым исходным кодом, написанный с нуля на Rust.\nВходит в Crafting Apps от команды ArtCraft.
 	a group holding Word ink can't be ungrouped yet	группу с рукописным вводом Word пока нельзя разгруппировать
 	A mail merge field	Поле слияния
@@ -74,6 +76,8 @@
 	Account	Учётная запись
 	Acute	Ударение
 	Add >>	Добавить >>
+	Add a language	Добавить язык
+	Add a language…	Добавить язык…
 	Add a Table	Добавить таблицу
 	Add at least one field.	Добавьте хотя бы одно поле.
 	Add Chart Element	Добавить элемент диаграммы
@@ -113,11 +117,13 @@
 	Address\nBlock	Блок\nадреса
 	Advanced Find	Расширенный поиск
 	Advanced Find…	Расширенный поиск…
+	Afrikaans	Африкаанс
 	After:	После:
 	Agents	Агенты
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Агенты, подключённые к Letra, могут показывать вам сообщения через помощника. Если сообщения отключены, агенты узнают, что вы не хотите их получать.
 	Ah, Latin. The language of deadlines.	А, латынь. Мёртвый язык — родной язык дедлайнов.
 	Ah, the editing phase. My favourite. Very decisive.	А, этап правки. Мой любимый. Очень решительный.
+	Albanian	Албанский
 	Align Bottom Center	По нижнему краю, по центру
 	Align Bottom Left	По нижнему левому краю
 	Align Bottom Right	По нижнему правому краю
@@ -151,10 +157,12 @@
 	Alt:	Замещающий текст:
 	Alt\nText	Замещающий\nтекст
 	an agent	агент
+	An installed Language pack is used after this folder.	Установленный языковой пакет используется после этой папки.
 	And	И
 	Angle Brackets	Угловые скобки
 	Angle Brackets with Separator	Угловые скобки с разделителем
 	Angle Brackets with Two Separators	Угловые скобки с двумя разделителями
+	Angola	Ангола
 	Animate the caret (it glides and fades)	Анимировать курсор (плавно перемещается и угасает)
 	Animation effects:	Эффекты анимации:
 	Annotation Reference	Знак примечания
@@ -178,6 +186,9 @@
 	Arch Down	Арка вниз
 	Arch Up	Арка вверх
 	Area	С областями
+	Argentina	Аргентина
+	Armenian	Армянский
+	Arrange All	Упорядочить все
 	Arrange\nAll	Упорядочить\nвсе
 	Article I.	Статья I.
 	Artistic Effects	Художественные эффекты
@@ -194,6 +205,8 @@
 	Atmosphere	Атмосфера
 	Attach Template	Присоединить шаблон
 	Attach…	Присоединить…
+	Australia	Австралия
+	Austria	Австрия
 	AutoCorrect	Автозамена
 	AutoCorrect Options	Параметры автозамены
 	AutoFit	Автоподбор
@@ -222,6 +235,7 @@
 	AutoSave saves every change to the file (needs a saved document)	Автосохранение записывает каждое изменение в файл (документ должен быть уже сохранён)
 	AutoSave writes your changes to the file a moment after you stop typing.	Автосохранение записывает изменения в файл вскоре после того, как вы перестанете печатать.
 	AutoText	Автотекст
+	Back	Назад
 	Balloons	Выноски
 	Banded Columns	Чередующиеся столбцы
 	Banded Rows	Чередующиеся строки
@@ -240,6 +254,9 @@
 	Before:	Перед:
 	Beginning of Word	Начало слова
 	Behind Text	За текстом
+	Belarus	Беларусь
+	Belarusian	Белорусский
+	Belgium	Бельгия
 	Below text	Под текстом
 	Below the item	Под объектом
 	Between	Между абзацами
@@ -258,6 +275,7 @@
 	Body Text	Основной текст
 	Body text in a short paragraph to show spacing.	Основной текст в коротком абзаце, чтобы показать интервалы.
 	Bold choice. Ctrl+Z is right there if you need it.	Смелый выбор. Ctrl+Z рядом, если что.
+	Bolivia	Боливия
 	Book	Книга
 	Book Title	Название книги
 	Book title	Название книги
@@ -268,6 +286,8 @@
 	Border\nPainter	Кисть\nграниц
 	Borders and Shading	Границы и заливка
 	Borders and Shading…	Границы и заливка…
+	Bosnia and Herzegovina	Босния и Герцеговина
+	Bosnian	Боснийский
 	Both Sides	С обеих сторон
 	Bottom Border	Нижняя граница
 	Bottom Left Cell	Левая нижняя ячейка
@@ -283,20 +303,25 @@
 	Bracket	Скобка
 	Brackets	Квадратные скобки
 	Brackets with Separators	Скобки с разделителями
+	Brazil	Бразилия
 	Breaks	Разрывы
 	Breve	Бреве
 	Browse in Letra…	Обзор в Letra…
 	Building Block Gallery Content Control	Элемент управления содержимым: коллекция стандартных блоков
+	Built in	Встроенный
 	Built-In	Встроенные
 	Built-in style	Встроенный стиль
 	Built-in styles can't be deleted.	Встроенные стили нельзя удалить.
+	Bulgarian	Болгарский
 	Bullet Library	Библиотека маркеров
 	Bullets	Маркеры
 	By author	По автору
+	Cabo Verde	Кабо-Верде
 	Calendar	Календарь
 	Can't be deleted	Нельзя удалять
 	Can't find a command? Press {key} and type what you want to do.	Не можете найти команду? Нажмите {key} и напишите, что хотите сделать.
 	can't split at the first row	нельзя разделить таблицу по первой строке
+	Canada	Канада
 	Canvas Member	Элемент полотна
 	Capitalize Each Word	Каждое Слово С Прописной
 	Capitalize first letter of sentences	Делать первые буквы предложений прописными
@@ -313,6 +338,8 @@
 	Cases (Three Conditions)	Система (три условия)
 	Cases (Two Conditions)	Система (два условия)
 	Cases and Stacks	Системы и столбцы
+	Catalan	Каталанский
+	Catalan (Valencian)	Каталанский (валенсийский)
 	Categories	Категории
 	Categories:	Категории:
 	Category {n}	Категория {n}
@@ -375,6 +402,7 @@
 	Check Box Content Control	Элемент управления содержимым: флажок
 	Check Compatibility	Проверить совместимость
 	Check for Errors	Проверить на ошибки
+	Check for updates…	Проверить обновления…
 	Check Spelling as You Type	Проверять орфографию при вводе
 	Check spelling as you type	Проверять орфографию при вводе
 	Check\nAccessibility	Проверить\nдоступность
@@ -382,6 +410,8 @@
 	Checked symbol	Символ установленного флажка
 	Chevron Down	Шеврон вниз
 	Chevron Up	Шеврон вверх
+	Chile	Чили
+	China	Китай
 	Chinese (Simplified)	Китайский (упрощённый)
 	Chinese (Traditional)	Китайский (традиционный)
 	Choose a command	Выберите команду
@@ -419,6 +449,7 @@
 	Collapse Selection	Свернуть выделение
 	Collate copies	Разобрать по копиям
 	Collect entries from:	Собирать записи из:
+	Colombia	Колумбия
 	Colon Equal	Двоеточие-равно
 	Color model:	Цветовая модель:
 	Color only	Только цвет
@@ -497,6 +528,7 @@
 	Cosecant Function	Косеканс
 	Cosine 2x	Косинус 2x
 	Cosine Function	Косинус
+	Costa Rica	Коста-Рика
 	Cotangent Function	Котангенс
 	Couldn't download {name}: {error}	Не удалось загрузить {name}: {error}
 	Couldn't make Letra the default: {error}	Не удалось сделать Letra приложением по умолчанию: {error}
@@ -515,10 +547,7 @@
 	Croatian	Хорватский
 	Cross-reference	Перекрёстная ссылка
 	Cross-reference:	Перекрёстная ссылка:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} начинает новую страницу. Гораздо аккуратнее, чем жать Enter, пока она не появится.
-	{key} finds and replaces text, formatting and special characters.	{key} находит и заменяет текст, форматирование и специальные знаки.
-	{key} turns the selected text into a link.	{key} превращает выделенный текст в ссылку.
-	{key} counts your words, characters and paragraphs.	{key} считает слова, знаки и абзацы.
+	Cuba	Куба
 	Cube Root	Кубический корень
 	Current - Linear	Текущее — линейный вид
 	Current - Professional	Текущее — профессиональный вид
@@ -542,6 +571,7 @@
 	Customize Ribbon	Настройка ленты
 	Customize the Ribbon…	Настроить ленту…
 	Cycle	Цикл
+	Cyprus	Кипр
 	Czech	Чешский
 	Danish	Датский
 	Dark Mode	Тёмный режим
@@ -556,6 +586,8 @@
 	Day	День
 	Decimal	По разделителю
 	Decorative objects only add visual interest: screen readers skip them.	Декоративные объекты лишь украшают документ: программы чтения с экрана их пропускают.
+	Decorative Text	Декоративный текст
+	Decorative Text Styles	Стили декоративного текста
 	Decrease Indent	Уменьшить отступ
 	Deep	Глубокий
 	Default formatting	Форматирование по умолчанию
@@ -598,9 +630,13 @@
 	development build	сборка для разработки
 	Diagonal	Диагональ
 	Diagonal Dots	Диагональное многоточие
+	Diagram	Схема
+	Diagram Design	Оформление схемы
+	Diagram Styles	Стили схемы
 	Dictate	Диктовка
 	Dictionaries	Словари
 	Dictionaries folder:	Папка словарей:
+	Dictionary files	Файлы словарей
 	Different First Page	Особая первая страница
 	Different Odd & Even Pages	Разные для чётных и нечётных страниц
 	Differential	Дифференциал
@@ -625,6 +661,7 @@
 	DO NOT COPY	НЕ КОПИРОВАТЬ
 	Do Not Show in TOC	Не показывать в оглавлении
 	Do you want to save changes to {name}?	Сохранить изменения в {name}?
+	Document background	Фон документа
 	Document End	Конец документа
 	Document Formatting	Форматирование документа
 	Document Grid	Сетка документа
@@ -639,6 +676,7 @@
 	Documents you open will show up here.	Здесь появятся документы, которые вы открываете.
 	Does not contain	Не содержит
 	DOI	DOI
+	Dominican Republic	Доминиканская Республика
 	Don't add space between paragraphs of the same style	Не добавлять интервал между абзацами одного стиля
 	Don't capitalize after:	Не делать прописной после:
 	Don't hyphenate	Без переносов
@@ -671,6 +709,7 @@
 	Double Underline	Двойное подчёркивание
 	Double Vertical Bars	Двойные вертикальные черты
 	Doughnut	Кольцевая
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Загрузка отключена. Щелчок по «Добавить язык…» или «Установить» включает её: тогда Letra скачивает языковые пакеты и шрифты с GitHub.
 	DRAFT	ЧЕРНОВИК
 	Draft	Черновик
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Нарисуйте прямоугольник, чтобы создать таблицу, или линию поперёк ячеек, чтобы разделить их. Esc — завершить.
@@ -687,7 +726,9 @@
 	Drop-Down List Content Control	Элемент управления содержимым: раскрывающийся список
 	Dropped	В тексте
 	Drops all formatting and pastes plain text.	Убирает всё форматирование и вставляет обычный текст.
+	Dutch, Nederlands or nl	Нидерландский, Nederlands или nl
 	E-mail Messages	Сообщения электронной почты
+	Ecuador	Эквадор
 	Edit Comment	Изменить комментарий
 	Edit Data	Изменить данные
 	Edit Document	Редактировать документ
@@ -710,6 +751,8 @@
 	Editing — edit the document directly	Редактирование — правка документа напрямую
 	Edition	Издание
 	Editor	Редактор
+	Egypt	Египет
+	El Salvador	Сальвадор
 	Elbow Arrow Connector	Уголковая линия со стрелкой
 	Elbow Connector	Уголковая соединительная линия
 	Em Space	Длинный пробел
@@ -736,6 +779,7 @@
 	English (South Africa)	Английский (Южная Африка)
 	English (United Kingdom)	Английский (Великобритания)
 	English (United States)	Английский (США)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Английский, языки этого документа и каждый установленный языковой пакет. Языковые пакеты добавляют орфографические словари и переносы.
 	Engrave	Утопленный
 	Enlarge symbol	Увеличить символ
 	Enter a number.	Введите число.
@@ -759,8 +803,10 @@
 	Equation Info	Сведения об уравнении
 	Equation Number	Номер уравнения
 	Equation Options	Параметры уравнений
+	Equatorial Guinea	Экваториальная Гвинея
 	Erase Ink	Стереть рукописный ввод
 	Errors ({n})	Ошибки ({n})
+	Esperanto	Эсперанто
 	Estonian	Эстонский
 	Euler's identity	Тождество Эйлера
 	Even Banded Columns	Чётные чередующиеся столбцы
@@ -785,8 +831,6 @@
 	Extend Selection	Расширить выделение
 	Extend Selection by Units	Расширить выделение по единицам
 	Extra space	Лишний пробел
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} повторяет последнее действие. Оформить десять заголовков — теперь один щелчок и девять нажатий.
-	{key} checks the spelling and grammar of the whole document.	{key} проверяет орфографию и грамматику во всём документе.
 	Faster: {command} is {key} on the keyboard.	Быстрее: {command} — это {key} на клавиатуре.
 	Field code:	Код поля:
 	Field Codes	Коды полей
@@ -818,6 +862,7 @@
 	Finish & Merge	Завершить и объединить
 	Finish &\nMerge	Завершить\nи объединить
 	Finished	Завершено
+	Finland	Финляндия
 	Finnish	Финский
 	First Column	Первый столбец
 	First line	Первая строка
@@ -862,6 +907,7 @@
 	Forward	Вперёд
 	Fraction	Дробь
 	Fractions (1/2) as fraction characters (½)	Дроби (1/2) как символы дробей (½)
+	France	Франция
 	French (France)	Французский (Франция)
 	From Bottom Left Corner	Из угла слева снизу
 	From Bottom Right Corner	Из угла справа снизу
@@ -877,9 +923,13 @@
 	Full\nScreen	Во весь\nэкран
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Забавный факт: чистая страница — это просто черновик, которому ещё не рассказали, о чём он.
 	Function	Функция
+	Galician	Галисийский
 	Gallery	Галерея
+	Georgian	Грузинский
 	German (Germany)	Немецкий (Германия)
+	Germany	Германия
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Получает список языковых пакетов, затем пакет этого языка, если он есть.
 	Glow Colors	Цвета свечения
 	Go Back	Вернуться
 	Go To	Перейти
@@ -897,6 +947,7 @@
 	Grab bag	Разное
 	Gradient fill	Градиентная заливка
 	Gradient stops	Точки градиента
+	Grammar built in	Грамматика встроена
 	Grave	Обратное ударение
 	Greater than	Больше
 	Greater than or equal	Больше или равно
@@ -915,6 +966,7 @@
 	Grouping Character Above	Группирующий знак сверху
 	Grouping Character Below	Группирующий знак снизу
 	Grow Font 1 Point	Увеличить шрифт на 1 пт
+	Guatemala	Гватемала
 	H:	В:
 	Hanging Indent	Выступ
 	Hat	Крышка
@@ -948,12 +1000,15 @@
 	Highlight\nMerge Fields	Выделить\nполя слияния
 	Highlighter	Маркер
 	Home folder	Домашняя папка
+	Honduras	Гондурас
+	Hong Kong SAR	САР Гонконг
 	Horizontal Line	Горизонтальная линия
 	How many pages the whole document has	Сколько страниц во всём документе
 	How many pages this section has	Сколько страниц в этом разделе
 	How many words the document holds	Сколько слов в документе
 	HTML Format	Формат HTML
 	Hue:	Оттенок:
+	Hungarian	Венгерский
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Файлы Hunspell .aff и .dic из этой папки (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) используются раньше системных.
 	Hyperbolic Cosecant Function	Гиперболический косеканс
 	Hyperbolic Cosine Function	Гиперболический косинус
@@ -973,6 +1028,7 @@
 	I'd write something myself, but I'm all nib and no ink.	Я бы и сам что-нибудь написал, но я перо без чернил. Сплошной нажим, ноль результата.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	Исландский
 	Icon Color	Цвет значка
 	Icons	Значки
 	Identity Matrices	Единичные матрицы
@@ -1006,6 +1062,7 @@
 	Index and Tables	Указатели и таблицы
 	Index Heading	Заголовок указателя
 	Index {n}	Указатель {n}
+	India	Индия
 	Indonesian	Индонезийский
 	Info	Сведения
 	Initial column width:	Исходная ширина столбцов:
@@ -1028,6 +1085,7 @@
 	Insert Columns to the Left	Вставить столбцы слева
 	Insert Columns to the Right	Вставить столбцы справа
 	Insert Date Field	Вставить поле даты
+	Insert Diagram	Вставить схему
 	Insert Endnote	Вставить концевую сноску
 	Insert Footnote	Вставить сноску
 	Insert Hyperlink	Вставить гиперссылку
@@ -1064,6 +1122,7 @@
 	Inside Vertical Border	Внутренняя вертикальная граница
 	Inside:	Внутри:
 	Inspect Styles at Selection	Стили выделенного фрагмента
+	Install spelling ({size})	Установить орфографию ({size})
 	Institution	Учреждение
 	Integral	Интеграл
 	Integral of e^(−x²)	Интеграл от e^(−x²)
@@ -1096,19 +1155,27 @@
 	Inverse Sine Function	Арксинус
 	Inverse Tangent Function	Арктангенс
 	Ionosphere	Ионосфера
+	Iraq	Ирак
+	Ireland	Ирландия
+	Irish	Ирландский
 	Is blank	Пусто
 	Is not blank	Не пусто
 	ISO 690 (author-date)	ISO 690 (автор, дата)
 	ISO 690 (numerical)	ISO 690 (числовой)
 	Issue	Выпуск
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Похоже, вы пишете письмо. Подготовить для него конверт или начать с шаблона письма?
+	Italy	Италия
+	Its dictionary couldn't be read: {reason}	Не удалось прочитать его словарь: {reason}
+	Jamaica	Ямайка
 	Join the ArtCraft community on Discord	Присоединяйтесь к сообществу ArtCraft в Discord
 	Join us on Discord: discord.gg/artcraft	Присоединяйтесь к нам в Discord: discord.gg/artcraft
+	Jordan	Иордания
 	Journal	Журнал
 	Journal article	Статья в журнале
 	Justification	Выравнивание
 	Justification of a display equation	Выравнивание отдельного уравнения
 	Justified	По ширине
+	Kazakhstan	Казахстан
 	Keep Lines Together	Не разрывать абзац
 	Keep lines together	Не разрывать абзац
 	Keep me around	Оставайся
@@ -1118,8 +1185,10 @@
 	Keep with next	Не отрывать от следующего
 	Keeps the fonts and formatting of the copied text.	Сохраняет шрифты и форматирование скопированного текста.
 	Kerning for fonts:	Кернинг шрифтов:
+	Keyboard shortcuts	Сочетания клавиш
 	Keyboard shortcuts:	Сочетания клавиш:
 	Keys for this command:	Клавиши для этой команды:
+	Kuwait	Кувейт
 	Label changes with:	Подписывать изменения:
 	Label:	Подпись:
 	Language Preferences…	Языковые параметры…
@@ -1131,6 +1200,7 @@
 	Last Record	Последняя запись
 	Last, First; Last, First	Фамилия, Имя; Фамилия, Имя
 	Latin text font:	Шрифт латинского текста:
+	Latvian	Латышский
 	Layout Summary	Сводка по макету
 	Layouts	Макеты
 	Leader	Заполнитель
@@ -1140,6 +1210,7 @@
 	Leave the equation (Esc)	Выйти из уравнения (Esc)
 	leave the equation first	сначала выйдите из уравнения
 	Leave the label out of the caption	Не включать подпись в название
+	Lebanon	Ливан
 	Left Arrow with Text Above	Стрелка влево с текстом сверху
 	Left Arrow with Text Below	Стрелка влево с текстом снизу
 	Left Border	Левая граница
@@ -1160,6 +1231,8 @@
 	Legend	Легенда
 	Less than	Меньше
 	Less than or equal	Меньше или равно
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra теперь приложение по умолчанию для документов Word.
 	Letter	Письмо
 	Letter headings	Заголовки с буквами
 	Letter template	Шаблон письма
@@ -1172,6 +1245,8 @@
 	Level 9	Уровень 9
 	Level {n}	Уровень {n}
 	Levels:	Уровни:
+	Licences	Лицензии
+	Liechtenstein	Лихтенштейн
 	Light Variations	Светлые варианты
 	Light with Outline	Светлый с контуром
 	Limit	Предел
@@ -1224,6 +1299,7 @@
 	List Table 3 – Purple	Таблица-список 3 — фиолетовая
 	Lit from Bottom	Освещение снизу
 	Lit from Top	Освещение сверху
+	Lithuanian	Литовский
 	Load System Installed Fonts…	Загрузить установленные системные шрифты…
 	Loaded {count} system fonts.	Загружено системных шрифтов: {count}.
 	Local font access is not supported by your browser.	Ваш браузер не поддерживает доступ к локальным шрифтам.
@@ -1240,14 +1316,19 @@
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: потому что настоящие слова ещё сидят в кафе.
 	lowercase	все строчные
 	Lum:	Яркость:
+	Luxembourg	Люксембург
+	Macao SAR	САР Макао
+	Macedonian	Македонский
 	Macros	Макросы
 	Made from the author and year when empty	Если пусто, составляется из автора и года
 	Magazine or newspaper article	Статья в журнале или газете
 	Mail Merge	Слияние
 	Mailings	Рассылки
 	Main entry:	Основная запись:
+	Main menu	Главное меню
 	Make Letra the default for Word documents…	Сделать Letra приложением по умолчанию для документов Word…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Увеличивает или уменьшает ленту, меню и диалоговые окна. «Авто» следует системному масштабированию экрана; 100% — один пиксель экрана на точку. Масштаб документа настраивается отдельно.
+	Malaysia	Малайзия
 	Manage Sources	Управление источниками
 	Manage Styles	Управление стилями
 	Manage Styles…	Управление стилями…
@@ -1284,12 +1365,14 @@
 	Merge Formatting	Объединить форматирование
 	Merge Record #	Номер записи слияния
 	Mesosphere	Мезосфера
+	Mexico	Мексика
 	Midline Dots	Многоточие по средней линии
 	Minus Equal	Минус-равно
 	Mirror indents	Зеркальные отступы
 	Mirror margins	Зеркальные поля
 	Mirrored	Зеркальные
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team и участники проекта Letra.
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Включает открытые работы других авторов; см. NOTICE.
 	mm	мм
 	Moderate	Средние
 	Modify Style	Изменить стиль
@@ -1297,6 +1380,8 @@
 	Modify Table Style…	Изменить стиль таблицы…
 	Modify…	Изменить…
 	Mon	Пн
+	Monaco	Монако
+	Montenegro	Черногория
 	Month	Месяц
 	More >>	Больше >>
 	More Colors…	Другие цвета…
@@ -1308,6 +1393,7 @@
 	More tabs	Другие вкладки
 	More templates →	Другие шаблоны →
 	More Underlines…	Другие подчёркивания…
+	Morocco	Марокко
 	Move in Equation	Перемещение в уравнении
 	Move or Resize	Переместить или изменить размер
 	Move Paragraph Down	Переместить абзац вниз
@@ -1323,6 +1409,7 @@
 	Moved to	Перемещено в
 	Moved to:	Перемещено в:
 	Moves	Перемещения
+	Mozambique	Мозамбик
 	Multilevel List	Многоуровневый список
 	Multilevel List Library	Библиотека многоуровневых списков
 	Multiple Pages	Несколько страниц
@@ -1335,16 +1422,18 @@
 	Nature	Природа
 	Navigation Pane	Область навигации
 	Negated Relations	Отрицания отношений
+	Netherlands	Нидерланды
+	New blank documents are written in this language	Новые пустые документы пишутся на этом языке
 	New Comment	Новый комментарий
 	New comments and tracked changes are recorded under this name and these initials.	Новые примечания и исправления записываются под этим именем и инициалами.
 	New Documents Based on This Template	В новых документах на основе этого шаблона
 	New documents based on this template	В новых документах на основе этого шаблона
+	New documents will use Letra's built-in formatting.	Новые документы будут использовать встроенное форматирование Letra.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Новые документы будут использовать встроенное форматирование Letra. Сохранённые параметры по умолчанию нельзя будет восстановить. Сбросить?
 	New documents will use this font.	Новые документы будут использовать этот шрифт.
 	New documents will use this page setup.	Новые документы будут использовать эти параметры страницы.
 	New documents will use this paragraph formatting.	Новые документы будут использовать это форматирование абзаца.
 	New documents will use this style.	Новые документы будут использовать этот стиль.
-	New documents will use Letra's built-in formatting.	Новые документы будут использовать встроенное форматирование Letra.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Новые документы будут использовать встроенное форматирование Letra. Сохранённые параметры по умолчанию нельзя будет восстановить. Сбросить?
 	New Drawing Canvas	Новое полотно для рисования
 	New Entry	Новая запись
 	New Group	Создать группу
@@ -1356,6 +1445,7 @@
 	New Table Style	Новый стиль таблицы
 	New Table Style…	Новый стиль таблицы…
 	New word	Новое слово
+	New Zealand	Новая Зеландия
 	New\nComment	Новый\nкомментарий
 	New\nWindow	Новое\nокно
 	Next Comment	Следующий комментарий
@@ -1367,6 +1457,7 @@
 	Next sentence	Следующее предложение
 	Nib floats over the window with tips and the occasional remark.	Ниб парит над окном с советами и редкими замечаниями.
 	Nib, your assistant. Drag to move; right-click for options.	Ниб, ваш помощник. Перетащите, чтобы переместить; щёлкните правой кнопкой для настроек.
+	Nicaragua	Никарагуа
 	No accessibility issues found.	Проблем со специальными возможностями не найдено.
 	No Border	Без границы
 	No changes (read only)	Без изменений (только чтение)
@@ -1382,8 +1473,11 @@
 	No header row	Без строки заголовка
 	No icons match your search.	Нет значков, соответствующих поиску.
 	No items to show.	Нет элементов для показа.
+	No language matches your search.	Ни один язык не соответствует запросу.
+	No languages to show yet.	Пока нет языков для показа.
 	No Markup	Без исправлений
 	No model credits were built into this copy.	В эту сборку не включены сведения о моделях.
+	No other Letra windows are open.	Других открытых окон Letra нет.
 	No Outline	Нет контура
 	No Paragraph Space	Без интервала между абзацами
 	No printers found. Configure a system printer or export a PDF.	Принтеры не найдены. Настройте системный принтер или экспортируйте PDF.
@@ -1395,6 +1489,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Орфографический словарь для языка «{language}» не установлен, поэтому текст не проверяется. Letra ищет словарь Hunspell {name} в папке WORDCRAFT_DICTIONARIES и в обычных системных расположениях.
 	No templates match your search.	Нет шаблонов, подходящих под запрос.
 	No Transform	Без трансформации
+	No watermark	Без подложки
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Слов пока нет. Команда «Добавить в словарь» для слова с ошибкой помещает его сюда.
 	No-Width Non Break	Неразрывный знак нулевой ширины
 	No-Width Optional Break	Необязательный разрыв нулевой ширины
@@ -1409,8 +1504,10 @@
 	Normal Word Document	Обычный документ Word
 	North	Север
 	Norwegian (Bokmål)	Норвежский (букмол)
+	Norwegian (Nynorsk)	Норвежский (нюнорск)
 	Not	Не
 	Not available right now	Сейчас недоступно
+	Not available yet	Пока недоступен
 	not editing an equation	уравнение не редактируется
 	Not equal to	Не равно
 	Not linked: click a text box	Не связано: щёлкните надпись
@@ -1460,8 +1557,8 @@
 	Offset: Top Left	Смещение: вверх влево
 	Offset: Top Right	Смещение: вверх вправо
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Старые клавиши меню: Alt, {keys}. Продолжайте ввод или нажмите Esc для отмены.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Вкл.: при вводе текста и нажатии клавиш со стрелками курсор плавно перемещается на новое место, а его мигание плавно угасает. Выкл.: курсор перескакивает и резко мигает.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Вкл.: Letra открывается на странице Файл › Главная с пустым документом, шаблонами и недавними документами. Выкл.: открывается пустой документ.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Вкл.: при вводе текста и нажатии клавиш со стрелками курсор плавно перемещается на новое место, а его мигание плавно угасает. Выкл.: курсор перескакивает и резко мигает.
 	One	Одна
 	One half	Одна вторая
 	One label per recipient	Одна наклейка на получателя
@@ -1475,6 +1572,7 @@
 	only in Outline view	только в режиме структуры
 	Only in this document	Только в этом документе
 	Only the allowed styles can be applied.	Можно применять только разрешённые стили.
+	only the desktop app has several windows	несколько окон есть только в настольном приложении
 	Only web (http, https) and email (mailto) links can be followed	Переходить можно только по веб-ссылкам (http, https) и ссылкам на электронную почту (mailto)
 	Open a document first	Сначала откройте документ
 	Open a file with Letra's own browser when the system file dialog doesn't appear.	Открыть файл во встроенном обозревателе Letra, если системное диалоговое окно выбора файлов не появляется.
@@ -1543,6 +1641,7 @@
 	Page\nNumber	Номер\nстраницы
 	Pages like 1-3, 5	Страницы, например 1-3, 5
 	Pages of bookmark:	Страницы закладки:
+	Panama	Панама
 	Paper size:	Размер бумаги:
 	Paragraph Character	Знак абзаца
 	Paragraph Details	Сведения об абзаце
@@ -1555,8 +1654,10 @@
 	Paragraph Up	На абзац вверх
 	Paragraphs	Абзацы
 	Paragraph…	Абзац…
+	Paraguay	Парагвай
 	Parentheses	Круглые скобки
 	Parentheses with Separator	Круглые скобки с разделителем
+	Part of Nodalia	Часть Nodalia
 	Partial Differential	Частный дифференциал
 	Password:	Пароль:
 	Paste (⌘V)	Вставить (⌘V)
@@ -1575,9 +1676,12 @@
 	Pens	Перья
 	People	Люди
 	Periodical	Периодическое издание
+	Persian	Персидский
 	Personal	Личные
 	Personal Templates	Личные шаблоны
 	Personalize	Персонализация
+	Peru	Перу
+	Philippines	Филиппины
 	Phonetic Guide	Фонетическое руководство
 	pi	пик
 	Pi Over 2	Пи на 2
@@ -1588,6 +1692,7 @@
 	Picture Content Control	Элемент управления содержимым: рисунок
 	Picture Format	Формат рисунка
 	Picture Styles	Стили рисунков
+	Picture watermark	Подложка-рисунок
 	Pictures	Рисунки
 	Pie	Круговая
 	Place in This Document	Место в документе
@@ -1599,6 +1704,7 @@
 	Plus Equal	Плюс-равно
 	Points and above	пт и более
 	Polish	Польский
+	Portugal	Португалия
 	Portuguese (Brazil)	Португальский (Бразилия)
 	Portuguese (Portugal)	Португальский (Португалия)
 	Possible spelling mistake	Возможная орфографическая ошибка
@@ -1652,12 +1758,15 @@
 	Protect Document	Защитить документ
 	pt	пт
 	Publisher	Издатель
+	Puerto Rico	Пуэрто-Рико
 	Put the caret in a content control first.	Сначала поместите курсор в элемент управления содержимым.
 	Put the default commands back on the Quick Access Toolbar?	Вернуть команды по умолчанию на панель быстрого доступа?
+	Qatar	Катар
 	Quadratic Root	Корень квадратного уравнения
 	Quick Access Toolbar	Панель быстрого доступа
 	Quick Parts	Готовые блоки
 	Quick Tables	Готовые таблицы
+	Quit	Выход
 	Quote	Цитата
 	Radical	Радикал
 	Radical with Degree	Радикал со степенью
@@ -1725,14 +1834,6 @@
 	Remove the control once edited	Удалить элемент управления после редактирования
 	Remove the space before the punctuation	Удалить пробел перед знаком препинания
 	Remove Watermark	Удалить подложку
-	No watermark	Без подложки
-	Picture watermark	Подложка-рисунок
-	Text watermark	Текстовая подложка
-	Select Picture…	Выбрать рисунок…
-	Washout	Выцветший
-	Semitransparent	Полупрозрачный
-	Transparency:	Прозрачность:
-	Select a picture first.	Сначала выберите рисунок.
 	Rename Document	Переименовать документ
 	Reopen	Открыть снова
 	Repeat as header row on each page	Повторять как заголовок на каждой странице
@@ -1744,6 +1845,7 @@
 	Replace text as you type	Заменять текст при вводе
 	Replace with:	Заменить на:
 	Replay	Воспроизвести
+	Report a problem	Сообщить о проблеме
 	Research	Исследование
 	Researcher	Исследователь
 	Researcher needs an online service; Letra keeps your documents offline.	Исследователю нужен онлайн-сервис, а Letra работает с документами без подключения к интернету.
@@ -1810,6 +1912,7 @@
 	Ruby text:	Текст фуригана:
 	Rules	Правила
 	Run-in	В подбор
+	Russia	Россия
 	Résumé	Резюме
 	SAMPLE	ОБРАЗЕЦ
 	Sat:	Насыщенность:
@@ -1826,6 +1929,7 @@
 	Sayings:	Реплики:
 	Scale Drawing	Масштабировать рисунок
 	Scatter	Точечная
+	Screen paper color:	Цвет бумаги на экране:
 	Script	Индекс
 	Scripts	Индексы
 	Scroll ribbon left	Прокрутить ленту влево
@@ -1836,6 +1940,7 @@
 	Search for templates	Поиск шаблонов
 	Search icons	Поиск значков
 	Search Options	Параметры поиска
+	Search:	Поиск:
 	Secant Function	Секанс
 	Section 1.01	Раздел 1.01
 	Section Break	Разрыв раздела
@@ -1849,15 +1954,18 @@
 	Select	Выделить
 	select a chart first	сначала выделите диаграмму
 	select a connector first	сначала выделите соединительную линию
+	select a diagram first	сначала выберите схему
 	select a drawing canvas first	сначала выделите полотно для рисования
 	select a floating picture or shape first	сначала выделите плавающий рисунок или фигуру
 	select a group first	сначала выделите группу
 	select a picture first	сначала выделите рисунок
+	Select a picture first.	Сначала выберите рисунок.
 	select a picture or shape first	сначала выделите рисунок или фигуру
 	Select a picture, shape, chart or table to describe it.	Выберите рисунок, фигуру, диаграмму или таблицу, чтобы описать её.
 	Select a place in this document:	Выберите место в документе:
 	Select a printer	Выберите принтер
 	select a shape first	сначала выделите фигуру
+	select a shape or decorative text first	сначала выберите фигуру или декоративный текст
 	Select a shape, text box or drawing canvas to format its fill.	Выберите фигуру, надпись или полотно, чтобы настроить заливку.
 	select a SmartArt graphic first	сначала выделите рисунок SmartArt
 	select a text box first	сначала выделите текстовое поле
@@ -1868,6 +1976,7 @@
 	Select Line	Выделить строку текста
 	Select Objects	Выбор объектов
 	Select Paragraph	Выделить абзац
+	Select Picture…	Выбрать рисунок…
 	Select Range	Выделить диапазон
 	Select Recipients	Выбрать получателей
 	select recipients first	сначала выберите получателей
@@ -1887,6 +1996,7 @@
 	Selected Fields	Выделенные поля
 	Selected text	К выделенному тексту
 	Selection Pane	Область выделения
+	Semitransparent	Полупрозрачный
 	Send the document straight to the system print dialog, or save a copy in another format below.	Отправьте документ прямо в системное окно печати или сохраните копию в другом формате ниже.
 	Sentence	Предложение
 	Sentence case.	Как в предложениях.
@@ -1899,9 +2009,11 @@
 	Series {n}	Ряд {n}
 	Set As Default	Использовать по умолчанию
 	Set as Default	Использовать по умолчанию
+	Set as default	Сделать языком по умолчанию
 	Set As Default (Font)	Использовать по умолчанию (Шрифт)
 	Set As Default (Page Setup)	Использовать по умолчанию (Параметры страницы)
 	Set As Default (Paragraph)	Использовать по умолчанию (Абзац)
+	Set as Default Language	Сделать языком по умолчанию
 	Set Caret	Установить курсор
 	Set Character Formatting	Задать формат знаков
 	Set Date	Задать дату
@@ -1917,7 +2029,6 @@
 	Shape Format	Формат фигуры
 	Shape Outline	Контур фигуры
 	Shape Styles	Стили фигур
-	{key} starts a new line without starting a new paragraph.	{key} начинает новую строку, не начиная новый абзац.
 	Shift+Tab	Shift+Tab
 	Shipping labels	Транспортные наклейки
 	Shortcut key:	Сочетание клавиш:
@@ -1984,6 +2095,7 @@
 	Sine and cosine series of f(x)	Ряд Фурье для f(x)
 	Sine Function	Синус
 	Sine theta	Синус тета
+	Singapore	Сингапур
 	Single	Одинарный
 	Single Brackets	Одиночные скобки
 	Single Closing Quote	Закрывающая одинарная кавычка
@@ -2009,6 +2121,8 @@
 	Skip Record If…	Пропустить запись, если…
 	Slant Down	Наклон вниз
 	Slant Up	Наклон вверх
+	Slovak	Словацкий
+	Slovenian	Словенский
 	Small Caps	Малые прописные
 	Small caps	Малые прописные
 	Small change	Малое приращение
@@ -2019,17 +2133,21 @@
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	Плавная прокрутка и масштабирование, а также плавное появление меню и кнопок. Если выбрано «Выключено», все изменения отображаются сразу.
 	Soft Edges	Сглаживание
 	Soft Glow	Мягкое свечение
+	Soft gray	Мягкий серый
+	Soft green	Мягкий зелёный
 	Solid Accent	Сплошной акцент
 	Solid fill	Сплошная заливка
 	Sometimes	Иногда
 	Sort by:	Сортировать по:
 	Sort order:	Порядок сортировки:
 	Sort Recipients	Сортировка получателей
+	Source code	Исходный код
 	Source code: github.com/storytold/wordcraft	Исходный код: github.com/storytold/wordcraft
 	Source Manager	Диспетчер источников
 	Source type:	Тип источника:
 	Sources in this document:	Источники в этом документе:
 	South	Юг
+	South Africa	Южная Африка
 	Space	Пробел
 	Space after	Интервал после
 	Space after: {pt} pt	Интервал после: {pt} пт
@@ -2038,6 +2156,7 @@
 	Space before: {pt} pt	Интервал перед: {pt} пт
 	Spacing (pt):	Интервал (пт):
 	Spacing:	Промежуток:
+	Spain	Испания
 	Spanish (Mexico)	Испанский (Мексика)
 	Spanish (Spain)	Испанский (Испания)
 	Sparse Matrices	Разреженные матрицы
@@ -2068,6 +2187,7 @@
 	Start Mail\nMerge	Начать\nслияние
 	Start-up	Запуск
 	State	Регион
+	Status bar count:	Счётчик в строке состояния:
 	Still there? I can hear you thinking.	Вы ещё здесь? Я слышу, как вы думаете.
 	Stop Protection	Отключить защиту
 	Stop Reading	Остановить чтение
@@ -2113,11 +2233,18 @@
 	Surface Integral	Поверхностный интеграл
 	Surface Integral with Limits	Поверхностный интеграл с пределами
 	Surface Integral with Stacked Limits	Поверхностный интеграл с пределами сверху и снизу
+	Swahili	Суахили
 	Swap footnotes and endnotes	Поменять сноски и концевые сноски
 	Swedish	Шведский
 	Switch Modes	Сменить режим
+	Switch Windows	Перейти в другое окно
 	Switch\nModes	Сменить\nрежим
+	Switch\nWindows	Перейти в\nдругое окно
+	Switzerland	Швейцария
+	Synchronous Scrolling	Синхронная прокрутка
 	Synonyms	Синонимы
+	Syria	Сирия
+	System dictionary	Системный словарь
 	Tab	Tab
 	Tab Character	Знак табуляции
 	Tab character	Знак табуляции
@@ -2146,8 +2273,10 @@
 	Tabs…	Табуляция…
 	Tabular List	Табличный список
 	Tag	Тег
+	Taiwan	Тайвань
 	Take the last match on the page	Брать последнее совпадение на странице
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Не торопитесь. Страница никуда не денется. Как и я. Никогда.
+	Tamil	Тамильский
 	Tangent formula	Формула тангенса
 	Tangent Function	Тангенс
 	TC entry fields	Поля записей TC
@@ -2172,9 +2301,11 @@
 	Text size	Размер текста
 	Text snaps to characters	Текст привязывается к символам
 	Text to display:	Отображаемый текст:
+	Text watermark	Текстовая подложка
 	Text Wrapping	Обтекание текстом
 	Text\nBox	Текстовое\nполе
 	Text\nDirection	Направление\nтекста
+	Thai	Тайский
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Этот формат сохраняет не всё, поэтому документ остаётся открытым. Чтобы продолжить, сохраните его как документ Word (.docx).
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Неверный пароль. Проверьте его (регистр букв важен) и попробуйте снова.
 	The clipboard is empty.	Буфер обмена пуст.
@@ -2217,6 +2348,8 @@
 	These settings will be used for new documents.	Эти параметры будут использоваться для новых документов.
 	Thick	Толстый
 	this chart was made in another program: Letra shows it but can't edit it	эта диаграмма создана в другой программе: Letra показывает её, но не может изменить
+	this diagram can't be edited	эту схему нельзя редактировать
+	this diagram was made in another program: Letra shows it but can't edit it	эта схема создана в другой программе: Letra показывает её, но не может редактировать
 	This document	Этот документ
 	This document only?	Только этого документа?
 	This field has no options.	У этого поля нет параметров.
@@ -2270,6 +2403,7 @@ preview	Title	Пример
 	Trademark	Товарный знак
 	Trademark Sign	Знак товарного знака
 	Transform	Трансформация
+	Transparency:	Прозрачность:
 	Transport	Транспорт
 	Triangle Down	Треугольник вниз
 	Triangle Up	Треугольник вверх
@@ -2282,6 +2416,7 @@ preview	Title	Пример
 	Trust Center	Центр управления безопасностью
 	Tue	Вт
 	Turkish	Турецкий
+	turn on View Side by Side first	сначала включите «Рядом»
 	Two	Две
 	Two-sided printing	Двусторонняя печать
 	Two-sided: long edge	Двусторонняя: длинный край
@@ -2304,6 +2439,8 @@ preview	Title	Пример
 	Type the recipients, or load them from a file.	Введите получателей или загрузите их из файла.
 	Typing	Ввод
 	Typing replaces selected text	Ввод заменяет выделенный текст
+	U.A.E.	ОАЭ
+	Ukraine	Украина
 	Ukrainian	Украинский
 	Unchecked symbol	Символ снятого флажка
 	Underbar	Черта снизу
@@ -2323,6 +2460,9 @@ preview	Title	Пример
 	Union with Plus	Объединение с плюсом
 	Union with Subscript-Superscript Limits	Объединение с пределами в индексах
 	Unions and Intersections	Объединения и пересечения
+	United Kingdom	Великобритания
+	United States	Соединённые Штаты
+@msg	unknown decorative text style `{id}`	неизвестный стиль декоративного текста `{id}`
 	Unlink Fields	Разорвать связь с полями
 	Unlink\nCitations	Отвязать\nссылки
 	Unlock Fields	Разблокировать поля
@@ -2340,6 +2480,7 @@ preview	Title	Пример
 	UPPERCASE	ВСЕ ПРОПИСНЫЕ
 	URGENT	СРОЧНО!
 	URL	URL
+	Uruguay	Уругвай
 	Use "a" before a consonant sound	Перед согласным звуком используйте "a"
 	Use "an" before a vowel sound	Перед гласным звуком используйте "an"
 	Use an Existing List…	Использовать существующий список…
@@ -2354,13 +2495,16 @@ preview	Title	Пример
 	User templates:	Шаблоны пользователя:
 	Vector A	Вектор A
 	Vector AB	Вектор AB
+	Venezuela	Венесуэла
 	Version History	Журнал версий
 	Version {version} ({build})	Версия {version} ({build})
 	Vertical alignment:	Вертикальное выравнивание:
 	Vertical Bars	Вертикальные черты
 	Vertical Dots	Вертикальное многоточие
+	Vietnamese	Вьетнамский
 	View Alt Text…	Показать замещающий текст…
 	View Gridlines	Показать сетку
+	View Side by Side	Рядом
 	View State	Состояние вида
 	View › Focus hides everything but your words. I'll wait outside.	Вид › Фокус скрывает всё, кроме ваших слов. Я подожду снаружи.
 	Views	Режимы просмотра
@@ -2372,14 +2516,17 @@ preview	Title	Пример
 	Wait for the print job to finish submitting before closing.	Дождитесь окончания отправки задания на печать, прежде чем закрывать.
 	Waiting for the save to finish…	Ожидание завершения сохранения…
 	Waiting for Zotero…	Ожидание Zotero…
+	Warm cream	Тёплый кремовый
 	Warm Gradient with Outline	Тёплый градиент с контуром
 	Warnings ({n})	Предупреждения ({n})
+	Washout	Выцветший
 	Wave	Волнистый
 	Weather	Погода
 	Web Layout	Веб-документ
 	Web page (*.html)	Веб-страница (*.html)
 	Web\nLayout	Веб-\nдокумент
 	Wed	Ср
+	Welsh	Валлийский
 	West	Запад
 	When this document was first created	Когда документ был создан
 	When this document was most recently printed	Когда документ последний раз печатался
@@ -2395,6 +2542,7 @@ preview	Title	Пример
 	Widow/Orphan Control	Запрет висячих строк
 	Widow/Orphan control	Запрет висячих строк
 	Width and spacing	Ширина и промежуток
+	Window controls:	Кнопки окна:
 	With:	На:
 	Word 2003 XML Document (*.xml)	Документ Word 2003 XML (*.xml)
 	Word Count	Число слов
@@ -2406,8 +2554,6 @@ preview	Title	Пример
 	Word XML Document (*.xml)	Документ Word XML (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Стили WordArt
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra теперь приложение по умолчанию для документов Word.
 	Words only	Только слова
 	Wrap Text	Обтекание текстом
 	Wrap Text Sides	Стороны обтекания
@@ -2418,10 +2564,13 @@ preview	Title	Пример
 	x bar	x с чертой
 	Year	Год
 	Yields	Выход
+	You can also right-click the count in the status bar to change it.	Также можно щёлкнуть правой кнопкой по счётчику в строке состояния, чтобы изменить его.
 	You haven't saved in a while, and AutoSave is off. Save now?	Вы давно не сохранялись, а автосохранение выключено. Сохранить сейчас?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Вы начали список. Нажмите Enter дважды, чтобы его завершить, или Backspace в начале пункта, чтобы снова сделать его обычным текстом.
 	Your changes will be lost if you don't save them.	Если не сохранить изменения, они будут потеряны.
 	Your document is now the most saved document in history.	Ваш документ теперь самый сохранённый документ в истории.
+	Your languages	Ваши языки
+	Your own dictionary	Ваш собственный словарь
 	Your system doesn't report an animation setting, so animation effects stay on.	Система не сообщает о настройке анимации, поэтому эффекты анимации остаются включёнными.
 	Your system has animation effects turned off.	В системе эффекты анимации выключены.
 	Your system has animation effects turned on.	В системе эффекты анимации включены.
@@ -2436,12 +2585,20 @@ preview	Title	Пример
 	{count} of {total} pages will print	Будет напечатано страниц: {count} из {total}
 	{count} of {total} recipients will be merged.	Получателей для слияния: {count} из {total}.
 	{group} settings	Параметры: {group}
+	{key} checks the spelling and grammar of the whole document.	{key} проверяет орфографию и грамматику во всём документе.
+	{key} counts your words, characters and paragraphs.	{key} считает слова, знаки и абзацы.
+	{key} finds and replaces text, formatting and special characters.	{key} находит и заменяет текст, форматирование и специальные знаки.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} повторяет последнее действие. Оформить десять заголовков — теперь один щелчок и девять нажатий.
+	{key} starts a new line without starting a new paragraph.	{key} начинает новую строку, не начиная новый абзац.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} начинает новую страницу. Гораздо аккуратнее, чем жать Enter, пока она не появится.
+	{key} turns the selected text into a link.	{key} превращает выделенный текст в ссылку.
 	{key}+Click to follow link	{key}+щелчок — перейти по ссылке
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (по умолчанию)
 	{language} (no dictionary)	{language} (нет словаря)
 	{language} is now the document's default language.	{language} теперь язык документа по умолчанию.
-	{language}: no dictionary found	{language}: словарь не найден
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra пока не проверяет орфографию и грамматику на этом языке.
+	{language}: no dictionary found	{language}: словарь не найден
 	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} и ещё {n}
 	{name}   {height} × {width} in	{name}   {height} × {width} дюйма
@@ -2462,164 +2619,5 @@ preview	Title	Пример
 	{words} words! I'd throw confetti but I'd have to clean it up.	Слов: {words}! Я бы осыпал вас конфетти, но потом самому убирать.
 	{words} words. That's {words} more than I've written today.	Слов: {words}. Это на {words} больше, чем я написал сегодня.
 	“{text}” ({row}, {series}) isn't a number.	«{text}» ({row}, {series}) — не число.
-	✓ None	✓ Нет
-	Add a language…	Добавить язык…
-	Add a language	Добавить язык
-	Your languages	Ваши языки
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Английский, языки этого документа и каждый установленный языковой пакет. Языковые пакеты добавляют орфографические словари и переносы.
-	Set as default	Сделать языком по умолчанию
-	New blank documents are written in this language	Новые пустые документы пишутся на этом языке
-	{language} (default)	{language} (по умолчанию)
-	Built in	Встроенный
-	Your own dictionary	Ваш собственный словарь
-	System dictionary	Системный словарь
-	Not available yet	Пока недоступен
-	Grammar built in	Грамматика встроена
-	Install spelling ({size})	Установить орфографию ({size})
-	Its dictionary couldn't be read: {reason}	Не удалось прочитать его словарь: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Загрузка отключена. Щелчок по «Добавить язык…» или «Установить» включает её: тогда Letra скачивает языковые пакеты и шрифты с GitHub.
-	Search:	Поиск:
-	Dutch, Nederlands or nl	Нидерландский, Nederlands или nl
-	No languages to show yet.	Пока нет языков для показа.
-	No language matches your search.	Ни один язык не соответствует запросу.
-	An installed Language pack is used after this folder.	Установленный языковой пакет используется после этой папки.
-	Dictionary files	Файлы словарей
-	Gets the list of Language packs, then this language's pack if there is one.	Получает список языковых пакетов, затем пакет этого языка, если он есть.
-	Afrikaans	Африкаанс
-	Belarusian	Белорусский
-	Bulgarian	Болгарский
-	Bosnian	Боснийский
-	Catalan	Каталанский
-	Catalan (Valencian)	Каталанский (валенсийский)
-	Welsh	Валлийский
-	Esperanto	Эсперанто
-	Persian	Персидский
-	Irish	Ирландский
-	Galician	Галисийский
-	Hungarian	Венгерский
-	Armenian	Армянский
-	Icelandic	Исландский
-	Georgian	Грузинский
-	Lithuanian	Литовский
-	Latvian	Латышский
-	Macedonian	Македонский
-	Norwegian (Nynorsk)	Норвежский (нюнорск)
-	Slovak	Словацкий
-	Slovenian	Словенский
-	Albanian	Албанский
-	Swahili	Суахили
-	Tamil	Тамильский
-	Thai	Тайский
-	Vietnamese	Вьетнамский
-	Set as Default Language	Сделать языком по умолчанию
-	U.A.E.	ОАЭ
-	Angola	Ангола
-	Argentina	Аргентина
-	Austria	Австрия
-	Australia	Австралия
-	Bosnia and Herzegovina	Босния и Герцеговина
-	Belgium	Бельгия
-	Bolivia	Боливия
-	Brazil	Бразилия
-	Belarus	Беларусь
-	Canada	Канада
-	Switzerland	Швейцария
-	Chile	Чили
-	China	Китай
-	Colombia	Колумбия
-	Costa Rica	Коста-Рика
-	Cuba	Куба
-	Cabo Verde	Кабо-Верде
-	Cyprus	Кипр
-	Germany	Германия
-	Dominican Republic	Доминиканская Республика
-	Ecuador	Эквадор
-	Egypt	Египет
-	Spain	Испания
-	Finland	Финляндия
-	France	Франция
-	United Kingdom	Великобритания
-	Equatorial Guinea	Экваториальная Гвинея
-	Guatemala	Гватемала
-	Hong Kong SAR	САР Гонконг
-	Honduras	Гондурас
-	Ireland	Ирландия
-	India	Индия
-	Iraq	Ирак
-	Italy	Италия
-	Jamaica	Ямайка
-	Jordan	Иордания
-	Kuwait	Кувейт
-	Kazakhstan	Казахстан
-	Lebanon	Ливан
-	Liechtenstein	Лихтенштейн
-	Luxembourg	Люксембург
-	Morocco	Марокко
-	Monaco	Монако
-	Montenegro	Черногория
-	Macao SAR	САР Макао
-	Mexico	Мексика
-	Malaysia	Малайзия
-	Mozambique	Мозамбик
-	Nicaragua	Никарагуа
-	Netherlands	Нидерланды
-	New Zealand	Новая Зеландия
-	Panama	Панама
-	Peru	Перу
-	Philippines	Филиппины
-	Puerto Rico	Пуэрто-Рико
-	Portugal	Португалия
-	Paraguay	Парагвай
-	Qatar	Катар
-	Russia	Россия
-	Singapore	Сингапур
-	El Salvador	Сальвадор
-	Syria	Сирия
-	Taiwan	Тайвань
-	Ukraine	Украина
-	United States	Соединённые Штаты
-	Uruguay	Уругвай
-	Venezuela	Венесуэла
-	South Africa	Южная Африка
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Схема
-	Insert Diagram	Вставить схему
-	Diagram Design	Оформление схемы
-	Diagram Styles	Стили схемы
-	Decorative Text	Декоративный текст
-	Decorative Text Styles	Стили декоративного текста
-	select a diagram first	сначала выберите схему
-	this diagram was made in another program: Letra shows it but can't edit it	эта схема создана в другой программе: Letra показывает её, но не может редактировать
-	this diagram can't be edited	эту схему нельзя редактировать
-@msg	a diagram holds at most {MAX_ITEMS} items	схема может содержать не более {MAX_ITEMS} элементов
-@msg	unknown decorative text style `{id}`	неизвестный стиль декоративного текста `{id}`
-	select a shape or decorative text first	сначала выберите фигуру или декоративный текст
-	Arrange All	Упорядочить все
-	No other Letra windows are open.	Других открытых окон Letra нет.
-	only the desktop app has several windows	несколько окон есть только в настольном приложении
-	Switch Windows	Перейти в другое окно
-	Switch\nWindows	Перейти в\nдругое окно
-	Synchronous Scrolling	Синхронная прокрутка
-	turn on View Side by Side first	сначала включите «Рядом»
-	View Side by Side	Рядом
-	A free word processor, written in Rust.	Свободный текстовый редактор, написанный на Rust.
-	Back	Назад
-	Licences	Лицензии
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Включает открытые работы других авторов; см. NOTICE.
-	Part of Nodalia	Часть Nodalia
-	Report a problem	Сообщить о проблеме
-	Source code	Исходный код
-	Window controls:	Кнопки окна:
 	‹ About Letra	‹ О программе Letra
-	Keyboard shortcuts	Сочетания клавиш
-	Check for updates…	Проверить обновления…
-	Quit	Выход
-	Main menu	Главное меню
-	Screen paper color:	Цвет бумаги на экране:
-	Document background	Фон документа
-	Soft green	Мягкий зелёный
-	Warm cream	Тёплый кремовый
-	Soft gray	Мягкий серый
-	Status bar count:	Счётчик в строке состояния:
-	You can also right-click the count in the status bar to change it.	Также можно щёлкнуть правой кнопкой по счётчику в строке состояния, чтобы изменить его.
+	✓ None	✓ Нет

@@ -20,6 +20,7 @@
 	(normal text)	(ჩვეულებრივი ტექსტი)
 	(not matched)	(შესაბამისობა არ არის)
 	(picture or object)	(სურათი ან ობიექტი)
+	*Bold* and _italic_ as real formatting	*მუქი* და _დახრილი_ ნამდვილი ფორმატირებით
 	0 or More Characters	0 ან მეტი სიმბოლო
 	1. Formatting restrictions	1. ფორმატირების შეზღუდვები
 	1.5 Line Spacing	სტრიქონთა დაშორება 1,5
@@ -83,6 +84,9 @@
 	Add	დამატება
 	Add >>	დამატება >>
 	Add a comment	კომენტარის დამატება
+	Add a language	ენის დამატება
+	Add a language…	ენის დამატება…
+	Add a period with double-space	წერტილის დასმა ორმაგი შორისით
 	Add a Table	ცხრილის დამატება
 	Add at least one field.	დაამატეთ მინიმუმ ერთი ველი.
 	Add Chart Element	დიაგრამის ელემენტის დამატება
@@ -103,6 +107,7 @@
 	Add tab stop at:	ტაბულაციის გაჩერების დამატება პოზიციაზე:
 	Add Text	ტექსტის დამატება
 	Add the chapter number	თავის ნომრის დამატება
+	Add to AutoCorrect	ავტოშესწორებაში დამატება
 	Add to Dictionary	ლექსიკონში დამატება
 	Add to Document	დოკუმენტში დამატება
 	Add to Quick Access Toolbar	სწრაფი წვდომის პანელზე დამატება
@@ -126,11 +131,13 @@
 	Advanced Find	გაფართოებული ძებნა
 	Advanced Find…	გაფართოებული ძებნა…
 	Advanced Properties…	დამატებითი თვისებები…
+	Afrikaans	აფრიკაანსი
 	After:	შემდეგ:
 	Agents	აგენტები
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Letra-თან დაკავშირებულ აგენტებს ასისტენტის მეშვეობით შეუძლიათ შეტყობინებების ჩვენება. დადუმებისას მათ ეცნობებათ, რომ ეს არ გსურთ.
 	Ah, Latin. The language of deadlines.	აჰ, ლათინური. მკვდარი ენა — როგორც ჩაშლილი ვადები.
 	Ah, the editing phase. My favourite. Very decisive.	აჰ, რედაქტირების ეტაპი. ჩემი საყვარელი. ძალიან გადამწყვეტი.
+	Albanian	ალბანური
 	Align	სწორება
 	Align Bottom Center	ქვემოთ ცენტრში სწორება
 	Align Bottom Left	ქვემოთ მარცხნივ სწორება
@@ -174,11 +181,13 @@
 	Alt:	ალტ.:
 	Alt\nText	ალტერნატიული\nტექსტი
 	an agent	აგენტი
+	An installed Language pack is used after this folder.	დაინსტალირებული ენის პაკეტი გამოიყენება ამ საქაღალდის შემდეგ.
 	And	და
 	Angle	კუთხე
 	Angle Brackets	კუთხოვანი ფრჩხილები
 	Angle Brackets with Separator	კუთხოვანი ფრჩხილები გამყოფით
 	Angle Brackets with Two Separators	კუთხოვანი ფრჩხილები ორი გამყოფით
+	Angola	ანგოლა
 	Animate the caret (it glides and fades)	კურსორის ანიმაცია (სრიალებს და ქრება)
 	Animation	ანიმაცია
 	Animation effects:	ანიმაციის ეფექტები:
@@ -207,6 +216,8 @@ numerals	Arabic	არაბული
 	Arch Down	თაღი ქვემოთ
 	Arch Up	თაღი ზემოთ
 	Area	ფართობითი
+	Argentina	არგენტინა
+	Armenian	სომხური
 	Arrange	დალაგება
 	Arrange\nAll	ყველას\nდალაგება
 	Arrow	ისარი
@@ -228,12 +239,15 @@ numerals	Arabic	არაბული
 	Atmosphere	ატმოსფერო
 	Attach Template	შაბლონის მიმაგრება
 	Attach…	მიმაგრება…
+	Australia	ავსტრალია
+	Austria	ავსტრია
 	Author	ავტორი
 	Auto	ავტომატური
 	Auto ({percent}%)	ავტომატური ({percent}%)
 	Auto orientation	ავტომატური ორიენტაცია
 	AutoCorrect	ავტოშესწორება
 	AutoCorrect Options	ავტოშესწორების პარამეტრები
+	AutoCorrect Options…	ავტოშესწორების პარამეტრები…
 	AutoFit	ავტომორგება
 	AutoFit behavior	ავტომორგების რეჟიმი
 	AutoFit Column by Double-Clicking	სვეტის ავტომორგება ორმაგი დაწკაპუნებით
@@ -285,6 +299,9 @@ numerals	Arabic	არაბული
 	Before:	წინ:
 	Beginning of Word	სიტყვის დასაწყისი
 	Behind Text	ტექსტის უკან
+	Belarus	ბელარუსი
+	Belarusian	ბელარუსული
+	Belgium	ბელგია
 	Below text	ტექსტის ქვემოთ
 	Below the item	ელემენტის ქვემოთ
 	Between	შორის
@@ -295,16 +312,19 @@ numerals	Arabic	არაბული
 	Binomial Coefficient (angle)	ბინომური კოეფიციენტი (კუთხოვანი)
 	Binomial Coefficient with Angle Brackets	ბინომური კოეფიციენტი კუთხოვანი ფრჩხილებით
 	Binomial expansion of (x+a)ⁿ	(x+a)ⁿ-ის ბინომური გაშლა
+	Black	შავი
 	Blank	ცარიელი
 	Blank (Three Columns)	ცარიელი (სამი სვეტი)
 	Blank document	ცარიელი დოკუმენტი
 	Blank Page	ცარიელი გვერდი
 	Block\nAuthors	ავტორების\nდაბლოკვა
+	Blue	ლურჯი
 	Blue:	ლურჯი:
 	Body Text	ძირითადი ტექსტი
 	Body text in a short paragraph to show spacing.	მოკლე აბზაცის ძირითადი ტექსტი ინტერვალის საჩვენებლად.
 	Bold	მუქი
 	Bold choice. Ctrl+Z is right there if you need it.	თამამი არჩევანია. Ctrl+Z სულ ახლოსაა, თუ დაგჭირდებათ.
+	Bolivia	ბოლივია
 	Book	წიგნი
 	Book Title	წიგნის სათაური
 	Book title	წიგნის სათაური
@@ -319,6 +339,8 @@ numerals	Arabic	არაბული
 	Borders	ჩარჩოები
 	Borders and Shading	ჩარჩოები და ფონი
 	Borders and Shading…	ჩარჩოები და ფონი…
+	Bosnia and Herzegovina	ბოსნია და ჰერცეგოვინა
+	Bosnian	ბოსნიური
 	Both Sides	ორივე მხარე
 	Bottom	ქვემოთ
 	Bottom Border	ქვედა ჩარჩო
@@ -336,26 +358,33 @@ numerals	Arabic	არაბული
 	Bracket	ფრჩხილი
 	Brackets	კვადრატული ფრჩხილები
 	Brackets with Separators	კვადრატული ფრჩხილები გამყოფებით
+	Brazil	ბრაზილია
 	Break Link	ბმულის გაწყვეტა
 	Breaks	გამყოფები
 	Breve	ბრევისი
+	Bright Green	კაშკაშა მწვანე
 	Brighter +20%	უფრო ნათელი +20%
 	Brightness, contrast and sharpness	სიკაშკაშე, კონტრასტი და სიმკვეთრე
 	Bring Forward	წინ გადმოტანა
 	Browse in Letra…	Letra-ში დათვალიერება…
 	Browse…	არჩევა…
 	Building Block Gallery Content Control	სამშენებლო ბლოკების გალერეის შიგთავსის მართვის ელემენტი
+	Built in	ჩაშენებული
 	Built-In	ჩაშენებული
+	Built-in Heading styles	ჩაშენებული სათაურის სტილები
 	Built-in style	ჩაშენებული სტილი
 	Built-in styles can't be deleted.	ჩაშენებული სტილების წაშლა შეუძლებელია.
+	Bulgarian	ბულგარული
 	Bullet	ბურთულა
 	Bullet Library	ბურთულების ნაკრები
 	Bullets	ბურთულები
 	By author	ავტორის მიხედვით
+	Cabo Verde	კაბო-ვერდე
 	Calendar	კალენდარი
 	Can't be deleted	წაშლა შეუძლებელია
 	Can't find a command? Press {key} and type what you want to do.	ბრძანებას ვერ პოულობთ? დააჭირეთ {key}-ს და აკრიფეთ, რისი გაკეთებაც გსურთ.
 	can't split at the first row	პირველ სტრიქონზე დაყოფა შეუძლებელია
+	Canada	კანადა
 	Cancel	გაუქმება
 	Canvas Member	ტილოს ელემენტი
 	Capitalize Each Word	ყოველი სიტყვა მთავრულით
@@ -374,6 +403,8 @@ numerals	Arabic	არაბული
 	Cases (Three Conditions)	შემთხვევები (სამი პირობა)
 	Cases (Two Conditions)	შემთხვევები (ორი პირობა)
 	Cases and Stacks	შემთხვევები და დასტები
+	Catalan	კატალანური
+	Catalan (Valencian)	კატალანური (ვალენსიური)
 	Categories	კატეგორიები
 	Categories:	კატეგორიები:
 	Category	კატეგორია
@@ -411,10 +442,12 @@ numerals	Arabic	არაბული
 	Change to Level 7	დონე 7-ზე გადატანა
 	Change to Level 8	დონე 8-ზე გადატანა
 	Change to Level 9	დონე 9-ზე გადატანა
+	Change to:	ჩანაცვლება:
 	Change\nChart Type	დიაგრამის ტიპის\nშეცვლა
 	Change\nColors	ფერების\nშეცვლა
 	Changed lines:	შეცვლილი სტრიქონები:
 	Changes	ცვლილებები
+	Change…	ჩანაცვლება…
 	Chapter 1	თავი 1
 	Chapter in a book	თავი წიგნში
 	Chapters begin at:	თავები იწყება:
@@ -454,6 +487,8 @@ numerals	Arabic	არაბული
 	Chevron Down	შევრონი ქვემოთ
 	Chevron Up	შევრონი ზემოთ
 	Chicago	Chicago
+	Chile	ჩილე
+	China	ჩინეთი
 	Chinese (Simplified)	ჩინური (გამარტივებული)
 	Chinese (Traditional)	ჩინური (ტრადიციული)
 	Choose a command	აირჩიეთ ბრძანება
@@ -499,6 +534,7 @@ numerals	Arabic	არაბული
 	Collapse Selection	მონიშვნის მოხსნა
 	Collate copies	ასლების დაკომპლექტება
 	Collect entries from:	ჩანაწერების შეგროვება:
+	Colombia	კოლუმბია
 	Colon Equal	ორწერტილი-ტოლობა
 	Color	ფერი
 	Color model:	ფერის მოდელი:
@@ -591,17 +627,23 @@ numerals	Context	კონტექსტური
 	Copy to	კოპირება სხვა ადგილას
 	Copyright	საავტორო უფლება
 	Copyright Sign	საავტორო უფლების ნიშანი
+	Corporate Author	კორპორაციული ავტორი
 	Correct accidental usage of cAPS LOCK key	შემთხვევით ჩართული CAPS LOCK-ის შესწორება
 	Correct TWo INitial CApitals	ორი დიდი ასოს შესწორება სიტყვის დასაწყისში
 	Corrections	შესწორებები
 	Cosecant Function	კოსეკანსის ფუნქცია
 	Cosine 2x	კოსინუსი 2x
 	Cosine Function	კოსინუსის ფუნქცია
+	Costa Rica	კოსტა-რიკა
 	Cotangent Function	კოტანგენსის ფუნქცია
 	Couldn't download {name}: {error}	{name} ვერ ჩამოიტვირთა: {error}
+	Couldn't get the list of languages: {error}	ენების სიის მიღება ვერ მოხერხდა: {error}
+	Couldn't install: {error}	დაინსტალირება ვერ მოხერხდა: {error}
 	Couldn't make Letra the default: {error}	Letra ნაგულისხმევ პროგრამად ვერ დაყენდა: {error}
 	Couldn't open {path}: {error}	{path} ვერ გაიხსნა: {error}
+	Couldn't remove: {error}	წაშლა ვერ მოხერხდა: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name} ვერ შეინახა, ამიტომ ის ისევ ღიაა და არაფერი დაკარგულა: {error}
+	Couldn't turn on downloading: {error}	ჩამოტვირთვის ჩართვა ვერ მოხერხდა: {error}
 	Count by:	დანომვრის ბიჯი:
 	Count words in text boxes and notes	სიტყვების დათვლა ტექსტურ ბლოკებსა და სქოლიოებში
 	Country	ქვეყანა
@@ -620,10 +662,7 @@ numerals	Context	კონტექსტური
 	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	გვერდზე ჩამოჭრა მხოლოდ შემოუბრუნებელ სურათებზე მუშაობს: ჯერ შემობრუნება 0°-ზე დააყენეთ ან ჩამოჭრის ველები გამოიყენეთ
 	Cross-reference	ჯვარედინი ბმული
 	Cross-reference:	ჯვარედინი ბმული:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} ახალ გვერდს იწყებს. ბევრად უფრო მოწესრიგებულია, ვიდრე Enter-ის მანამდე დაჭერა, სანამ ახალი გვერდი თავად არ დაიწყება.
-	{key} finds and replaces text, formatting and special characters.	{key} პოულობს და ანაცვლებს ტექსტს, ფორმატირებას და სპეციალურ სიმბოლოებს.
-	{key} turns the selected text into a link.	{key} მონიშნულ ტექსტს ბმულად აქცევს.
-	{key} counts your words, characters and paragraphs.	{key} ითვლის თქვენს სიტყვებს, სიმბოლოებს და აბზაცებს.
+	Cuba	კუბა
 	Cube Root	კუბური ფესვი
 	Current	მიმდინარე
 	Current - Linear	მიმდინარე - წრფივი
@@ -637,6 +676,7 @@ numerals	Context	კონტექსტური
 	Curved Connector	მრუდი შემაერთებელი
 	Custom	მორგებული
 	Custom dictionary	მომხმარებლის ლექსიკონი
+	Custom Document Properties	დოკუმენტის მორგებული თვისებები
 	Custom Margins…	საკუთარი ველები…
 	Custom mark:	მორგებული ნიშანი:
 	Custom range	მორგებული დიაპაზონი
@@ -653,13 +693,17 @@ numerals	Context	კონტექსტური
 	Customize…	მორგება…
 	Cut	ამოჭრა
 	Cycle	ციკლი
+	Cyprus	კვიპროსი
 	Czech	ჩეხური
 	Danish	დანიური
 	Dark	ბნელი
+	Dark Blue	მუქი ლურჯი
 	Dark Mode	ბნელი რეჟიმი
 	Dark page (white text on black)	მუქი გვერდი (თეთრი ტექსტი შავზე)
+	Dark Red	მუქი წითელი
 	Dark Variations	მუქი ვარიაციები
 	Dark with Shadow	მუქი, ჩრდილით
+	Dark Yellow	მუქი ყვითელი
 	Darker −20%	უფრო მუქი −20%
 	Darkroom	ბნელი ოთახი
 	Dashed	ტირეებიანი
@@ -726,6 +770,7 @@ numerals	Context	კონტექსტური
 	Dictate	კარნახი
 	Dictionaries	ლექსიკონები
 	Dictionaries folder:	ლექსიკონების საქაღალდე:
+	Dictionary files	ლექსიკონის ფაილები
 	Different First Page	განსხვავებული პირველი გვერდი
 	Different Odd & Even Pages	განსხვავებული ლუწი და კენტი გვერდები
 	Differential	დიფერენციალი
@@ -777,6 +822,7 @@ numerals	Context	კონტექსტური
 	Documents you open will show up here.	აქ გამოჩნდება თქვენ მიერ გახსნილი დოკუმენტები.
 	Does not contain	არ შეიცავს
 	DOI	DOI
+	Dominican Republic	დომინიკის რესპუბლიკა
 	Don't add space between paragraphs of the same style	ერთი სტილის აბზაცებს შორის ინტერვალი არ დაემატოს
 	Don't capitalize after:	დიდი ასო არ დაიწეროს შემდეგის შემდეგ:
 	Don't hyphenate	სიტყვების გადატანის გარეშე
@@ -812,6 +858,7 @@ numerals	Context	კონტექსტური
 	Double Vertical Bars	ორმაგი ვერტიკალური ხაზები
 	Doughnut	რგოლოვანი
 	Down	ქვემოთ
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	ჩამოტვირთვა გამორთულია. „ენის დამატება…“ ან „დაინსტალირება“ დაწკაპუნებით ის ირთვება: მაშინ Letra GitHub-იდან ჩამოტვირთავს ენის პაკეტებსა და შრიფტებს.
 	DRAFT	მონახაზი
 	Draft	მონახაზი
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	ცხრილის დასახატად გაავლეთ მართკუთხედი, უჯრების დასაყოფად კი — ხაზი მათზე. Esc — შეწყვეტა.
@@ -830,7 +877,10 @@ numerals	Context	კონტექსტური
 	Dropped	ტექსტში
 	Drops all formatting and pastes plain text.	აშორებს მთელ ფორმატირებას და სვამს უბრალო ტექსტს.
 	Dutch	ნიდერლანდური
+	Dutch, Nederlands or nl	ნიდერლანდური, Nederlands ან nl
 	E-mail Messages	ელფოსტის შეტყობინებები
+	East	აღმოსავლეთი
+	Ecuador	ეკვადორი
 	Edit Comment	კომენტარის რედაქტირება
 	Edit Data	მონაცემების რედაქტირება
 	Edit Document	დოკუმენტის რედაქტირება
@@ -856,6 +906,8 @@ numerals	Context	კონტექსტური
 	Editor	რედაქტორი
 	Edit…	რედაქტირება…
 	Effects	ეფექტები
+	Egypt	ეგვიპტე
+	El Salvador	სალვადორი
 	Elbow Arrow Connector	მუხლისებრი ისრიანი შემაერთებელი
 	Elbow Connector	მუხლისებრი შემაერთებელი
 	Ellipsis	მრავალწერტილი
@@ -885,6 +937,7 @@ numerals	Context	კონტექსტური
 	English (South Africa)	ინგლისური (სამხრეთ აფრიკა)
 	English (United Kingdom)	ინგლისური (გაერთიანებული სამეფო)
 	English (United States)	ინგლისური (აშშ)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ინგლისური, ამ დოკუმენტის ენები და ყველა დაინსტალირებული ენის პაკეტი. ენის პაკეტები ამატებს მართლწერის ლექსიკონებს და დამარცვლას.
 	Engrave	გრავირება
 	Enlarge symbol	ნიშნის გადიდება
 	Enter a number.	შეიყვანეთ რიცხვი.
@@ -912,9 +965,11 @@ numerals	Context	კონტექსტური
 	Equation Info	განტოლების ინფორმაცია
 	Equation Number	განტოლების ნომერი
 	Equation Options	განტოლების პარამეტრები
+	Equatorial Guinea	ეკვატორული გვინეა
 	Erase Ink	მელნის წაშლა
 	Eraser	საშლელი
 	Errors ({n})	შეცდომები ({n})
+	Esperanto	ესპერანტო
 	Estonian	ესტონური
 	Euler's identity	ეილერის იგივეობა
 	Even Banded Columns	ლუწი ზოლიანი სვეტები
@@ -945,8 +1000,6 @@ numerals	Context	კონტექსტური
 	Extend Selection	მონიშვნის გაფართოება
 	Extend Selection by Units	მონიშვნის გაფართოება ერთეულებით
 	Extra space	ზედმეტი სივრცე
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} ბოლო მოქმედებას იმეორებს. ათი სათაურის დაფორმატება უცებ ერთ დაწკაპებად და ცხრა დაჭერად იქცევა.
-	{key} checks the spelling and grammar of the whole document.	{key} მთელი დოკუმენტის მართლწერასა და გრამატიკას ამოწმებს.
 	Faster: {command} is {key} on the keyboard.	უფრო სწრაფად: {command} — კლავიატურაზე {key}.
 	Field	ველი
 	Field code:	ველის კოდი:
@@ -965,6 +1018,7 @@ numerals	Context	კონტექსტური
 	File	ფაილი
 	File locations	ფაილების მდებარეობა
 	File name:	ფაილის სახელი:
+	File type	ფაილის ტიპი
 	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	ფაილი › ახალი აქ არსებულ .dotx და .dotm შაბლონებს „პირადში“ აჩვენებს; „Word-ის შაბლონად შენახვა“ აქედან იწყება.
 	Fill	შევსება
 	Fill color:	შევსების ფერი:
@@ -989,6 +1043,7 @@ numerals	Context	კონტექსტური
 	Finish & Merge	დასრულება და შერწყმა
 	Finish &\nMerge	დასრულება და\nშერწყმა
 	Finished	დასრულდა
+	Finland	ფინეთი
 	Finnish	ფინური
 	First	პირველი
 	First Column	პირველი სვეტი
@@ -1006,6 +1061,7 @@ numerals	Context	კონტექსტური
 	Float	მცურავი
 	Floor	ქვედა მთელი ნაწილი
 	Focus	ფოკუსი
+	Folder path	საქაღალდის მისამართი
 	Follow number with:	ნომრის შემდეგ:
 	Font	შრიფტი
 	Font Color	შრიფტის ფერი
@@ -1047,6 +1103,7 @@ numerals	Context	კონტექსტური
 	Fraction	წილადი
 	Fractions (1/2) as fraction characters (½)	წილადები (1/2) წილადის სიმბოლოებად (½)
 	Frames and effects	ჩარჩოები და ეფექტები
+	France	საფრანგეთი
 	French (France)	ფრანგული (საფრანგეთი)
 	From Bottom Left Corner	ქვედა მარცხენა კუთხიდან
 	From Bottom Right Corner	ქვედა მარჯვენა კუთხიდან
@@ -1065,12 +1122,18 @@ numerals	Context	კონტექსტური
 	Fun fact: a blank page is just a draft that hasn't been told yet.	საინტერესო ფაქტი: ცარიელი გვერდი უბრალოდ მონახაზია, რომელსაც ჯერ არ უთხრეს, რაზეა.
 	Function	ფუნქცია
 	Functions	ფუნქციები
+	Galician	გალისიური
 	Gallery	გალერეა
 	GB/T 7714	GB/T 7714
 	General	ზოგადი
 	Geometry	გეომეტრია
+	Georgian	ქართული
 	German (Germany)	გერმანული (გერმანია)
+	Germany	გერმანია
+	Get the list of languages again	ენების სიის ხელახლა მიღება
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	იღებს ენის პაკეტების სიას, შემდეგ კი ამ ენის პაკეტს, თუ არსებობს.
+	Getting the list of languages…	ენების სიის მიღება…
 	Glow	ნათება
 	Glow Colors	ნათების ფერები
 	Go Back	უკან
@@ -1090,14 +1153,18 @@ numerals	Context	კონტექსტური
 	Gradient	გრადიენტი
 	Gradient fill	გრადიენტული შევსება
 	Gradient stops	გრადიენტის გადასვლის წერტილები
+	Grammar built in	გრამატიკა ჩაშენებულია
 	Graphic	გრაფიკა
 	Grave	გრავისი
 	Gray 0%	ნაცრისფერი 0%
+	Gray-25%	ნაცრისფერი 25%
+	Gray-50%	ნაცრისფერი 50%
 	Grayscale	ნაცრისფერი ტონები
 	Greater than	მეტია
 	Greater than or equal	მეტია ან ტოლი
 	Greek	ბერძნული
 	Greek Letters	ბერძნული ასოები
+	Green	მწვანე
 	Green:	მწვანე:
 	Greeting Line	მისალმების სტრიქონი
 	Greeting\nLine	მისალმების\nსტრიქონი
@@ -1111,6 +1178,7 @@ numerals	Context	კონტექსტური
 	Grouping Character Above	დამაჯგუფებელი სიმბოლო ზემოთ
 	Grouping Character Below	დამაჯგუფებელი სიმბოლო ქვემოთ
 	Grow Font 1 Point	შრიფტის 1 პუნქტით გაზრდა
+	Guatemala	გვატემალა
 	H:	სიმ.:
 	Hanging Indent	გამოწეული სტრიქონი
 	Harvard (Anglia)	Harvard (Anglia)
@@ -1155,6 +1223,8 @@ numerals	Hindi	ჰინდი
 	Hollow	ღრუ
 	Home	მთავარი
 	Home folder	საწყისი საქაღალდე
+	Honduras	ჰონდურასი
+	Hong Kong SAR	ჰონკონგის სპეციალური ადმინისტრაციული რაიონი
 	Horizontal	ჰორიზონტალური
 	Horizontal Line	ჰორიზონტალური ხაზი
 	How many pages the whole document has	დოკუმენტის გვერდების რაოდენობა
@@ -1162,6 +1232,7 @@ numerals	Hindi	ჰინდი
 	How many words the document holds	დოკუმენტის სიტყვების რაოდენობა
 	HTML Format	HTML ფორმატი
 	Hue:	ფერის ტონი:
+	Hungarian	უნგრული
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	ამ საქაღალდის Hunspell-ის .aff და .dic ფაილები (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) სისტემის ლექსიკონებზე ადრე გამოიყენება.
 	Hyperbolic Cosecant Function	ჰიპერბოლური კოსეკანსის ფუნქცია
 	Hyperbolic Cosine Function	ჰიპერბოლური კოსინუსის ფუნქცია
@@ -1182,6 +1253,7 @@ numerals	Hindi	ჰინდი
 	I'd write something myself, but I'm all nib and no ink.	თვითონაც დავწერდი რამეს, მაგრამ მხოლოდ კალმის წვერი ვარ — მელანი არ მაქვს.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	ისლანდიური
 	Icon Color	ხატულის ფერი
 	Icons	ხატულები
 	Identity Matrices	ერთეულოვანი მატრიცები
@@ -1189,6 +1261,7 @@ numerals	Hindi	ჰინდი
 	If…Then…Else	თუ…მაშინ…სხვა შემთხვევაში
 	If…Then…Else…	თუ…მაშინ…სხვა შემთხვევაში…
 	Ignore All	ყველას გამოტოვება
+	Ignore Once	ერთხელ გამოტოვება
 	Ignore punctuation characters	პუნქტუაციის ნიშნების გამოტოვება
 	Ignore web and file addresses	ვებ- და ფაილის მისამართების გამოტოვება
 	Ignore white-space characters	ცარიელი სივრცის სიმბოლოების გამოტოვება
@@ -1223,6 +1296,7 @@ numerals	Hindi	ჰინდი
 	Index and Tables	ინდექსები და ცხრილები
 	Index Heading	ინდექსის სათაური
 	Index {n}	ინდექსი {n}
+	India	ინდოეთი
 	Indonesian	ინდონეზიური
 	Inflate	გაბერვა
 	Info	ინფორმაცია
@@ -1284,6 +1358,13 @@ numerals	Hindi	ჰინდი
 	Inside:	შიგნით:
 	Inspect Document	დოკუმენტის შემოწმება
 	Inspect Styles at Selection	მონიშნულის სტილების დათვალიერება
+	Install	დაინსტალირება
+	Install ({size})	დაინსტალირება ({size})
+	Install Language Pack	ენის პაკეტის დაინსტალირება
+	Install spelling ({size})	მართლწერის დაინსტალირება ({size})
+	Installed	დაინსტალირებულია
+	Installing turns on downloading of fonts and Language packs from GitHub.	დაინსტალირება ჩართავს შრიფტებისა და ენის პაკეტების ჩამოტვირთვას GitHub-იდან.
+	Installing… {percent}%	დაინსტალირება… {percent}%
 	Institution	დაწესებულება
 	Integral	ინტეგრალი
 	Integral of e^(−x²)	e^(−x²)-ის ინტეგრალი
@@ -1320,6 +1401,9 @@ numerals	Hindi	ჰინდი
 	Inverse Sine Function	შებრუნებული სინუსის ფუნქცია
 	Inverse Tangent Function	შებრუნებული ტანგენსის ფუნქცია
 	Ionosphere	იონოსფერო
+	Iraq	ერაყი
+	Ireland	ირლანდია
+	Irish	ირლანდიური
 	Is blank	ცარიელია
 	Is not blank	ცარიელი არ არის
 	ISO 690 (author-date)	ISO 690 (ავტორი-თარიღი)
@@ -1328,15 +1412,20 @@ numerals	Hindi	ჰინდი
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	როგორც ჩანს, წერილს წერთ. მოვამზადო კონვერტი, თუ წერილის შაბლონიდან დაიწყებთ?
 	Italian	იტალიური
 	Italic	დახრილი
+	Italy	იტალია
+	Its dictionary couldn't be read: {reason}	მისი ლექსიკონის წაკითხვა ვერ მოხერხდა: {reason}
+	Jamaica	იამაიკა
 	Japanese	იაპონური
 	Join the ArtCraft community on Discord	შემოუერთდით ArtCraft-ის საზოგადოებას Discord-ზე
 	Join us on Discord: discord.gg/artcraft	შემოგვიერთდით Discord-ზე: discord.gg/artcraft
+	Jordan	იორდანია
 	Journal	ჟურნალი
 	Journal article	ჟურნალის სტატია
 	Justification	სწორება
 	Justification of a display equation	ცალკე სტრიქონზე მდგომი განტოლების სწორება
 	Justified	ორმხრივი სწორება
 	Justify	ორმხრივი სწორება
+	Kazakhstan	ყაზახეთი
 	Keep Lines Together	სტრიქონების ერთად დატოვება
 	Keep lines together	სტრიქონების ერთად დატოვება
 	Keep me around	დარჩი
@@ -1350,11 +1439,19 @@ numerals	Hindi	ჰინდი
 	Keys for this command:	ამ ბრძანების კლავიშები:
 	Keywords	საკვანძო სიტყვები
 	Korean	კორეული
+	Kuwait	ქუვეითი
 	Label changes with:	ცვლილებების აღნიშვნა სახელით:
 	Label:	იარლიყი:
 	Labels	იარლიყები
 	Landscape	ჰორიზონტალური
 	Language	ენა
+	Language data	ენობრივი მონაცემები
+	Language Packs	ენის პაკეტები
+	Language packs	ენის პაკეტები
+	Language packs aren't available in the browser	ბრაუზერში ენის პაკეტები მიუწვდომელია
+	Language packs aren't available in the browser.	ბრაუზერში ენის პაკეტები მიუწვდომელია.
+	Language packs come from a test source: {source}	ენის პაკეტები სატესტო წყაროდან მოდის: {source}
+	Language packs need the font store folder, and there is none on this computer.	ენის პაკეტებს შრიფტების საცავის საქაღალდე სჭირდება, ამ კომპიუტერზე კი ის არ არის.
 	Language Preferences…	ენის პარამეტრები…
 	Large	დიდი
 	Large\nOperator	დიდი\nოპერატორი
@@ -1368,6 +1465,7 @@ numerals	Hindi	ჰინდი
 	Last Record	ბოლო ჩანაწერი
 	Last, First; Last, First	გვარი, სახელი; გვარი, სახელი
 	Latin text font:	ლათინური ტექსტის შრიფტი:
+	Latvian	ლატვიური
 	Layout	განლაგება
 	Layout Summary	განლაგების მიმოხილვა
 	Layouts	განლაგებები
@@ -1378,6 +1476,7 @@ numerals	Hindi	ჰინდი
 	Leave the equation (Esc)	განტოლებიდან გასვლა (Esc)
 	leave the equation first	ჯერ გამოდით განტოლებიდან
 	Leave the label out of the caption	იარლიყის გარეშე წარწერა
+	Lebanon	ლიბანი
 	Left	მარცხნივ
 	Left Arrow with Text Above	ისარი მარცხნივ, ტექსტი ზემოთ
 	Left Arrow with Text Below	ისარი მარცხნივ, ტექსტი ქვემოთ
@@ -1402,6 +1501,8 @@ numerals	Hindi	ჰინდი
 	Less Contrast −20%	ნაკლები კონტრასტი −20%
 	Less than	ნაკლებია
 	Less than or equal	ნაკლებია ან ტოლი
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra ახლა Word დოკუმენტების ნაგულისხმევი პროგრამაა.
 	Letter	წერილი
 template	Letter	წერილი
 	Letter   8.50" × 11.00"	Letter   8,50" × 11,00"
@@ -1420,6 +1521,8 @@ template	Letter	წერილი
 	Level 9	დონე 9
 	Level {n}	დონე {n}
 	Levels:	დონეები:
+	Licence: {licence}. Source: {source}	ლიცენზია: {licence}. წყარო: {source}
+	Liechtenstein	ლიხტენშტაინი
 	Light	ღია
 	Light Variations	ღია ვარიაციები
 	Light with Outline	ღია, კონტურით
@@ -1482,6 +1585,7 @@ template	Letter	წერილი
 	List Table 3 – Purple	სიის ცხრილი 3 – იისფერი
 	Lit from Bottom	ქვემოდან განათებული
 	Lit from Top	ზემოდან განათებული
+	Lithuanian	ლიტვური
 	Load System Installed Fonts…	სისტემაში დაყენებული შრიფტების ჩატვირთვა…
 	Loaded {count} system fonts.	ჩაიტვირთა სისტემის შრიფტი: {count}.
 	Local font access is not supported by your browser.	თქვენი ბრაუზერი ლოკალურ შრიფტებზე წვდომას მხარს არ უჭერს.
@@ -1501,6 +1605,10 @@ template	Letter	წერილი
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: რადგან ნამდვილი სიტყვები ჯერ ისევ კაფეში სხედან.
 	lowercase	პატარა ასოები
 	Lum:	სიკაშკ.:
+	Luxembourg	ლუქსემბურგი
+	Macao SAR	მაკაოს სპეციალური ადმინისტრაციული რაიონი
+	Macedonian	მაკედონიური
+	Macro name:	მაკროსის სახელი:
 	Macros	მაკროსები
 	Made from the author and year when empty	ცარიელისას — ავტორი და წელი
 	Magazine or newspaper article	ჟურნალის ან გაზეთის სტატია
@@ -1509,6 +1617,7 @@ template	Letter	წერილი
 	Main entry:	ძირითადი ჩანაწერი:
 	Make Letra the default for Word documents…	Letra-ის დაყენება Word დოკუმენტების ნაგულისხმევ პროგრამად…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	ზრდის ან ამცირებს ლენტს, მენიუებსა და ფანჯრებს. „ავტომატური“ მიჰყვება სისტემის ეკრანის მასშტაბირებას; 100% ნიშნავს ეკრანის ერთ პიქსელს ერთ პუნქტზე. დოკუმენტის მასშტაბი ცალკე იცვლება.
+	Malaysia	მალაიზია
 	Manage Sources	წყაროების მართვა
 	Manage Styles	სტილების მართვა
 	Manage Styles…	სტილების მართვა…
@@ -1551,6 +1660,7 @@ template	Letter	წერილი
 	Merge Record #	შერწყმის ჩანაწერის №
 	Merged PRs	გაერთიანებული PR-ები
 	Mesosphere	მეზოსფერო
+	Mexico	მექსიკა
 	Middle	შუა
 	Midline Dots	შუა ხაზის წერტილები
 	Millimeters	მილიმეტრი
@@ -1570,6 +1680,8 @@ template	Letter	წერილი
 	Modify Table Style…	ცხრილის სტილის შეცვლა…
 	Modify…	შეცვლა…
 	Mon	ორშ
+	Monaco	მონაკო
+	Montenegro	მონტენეგრო
 	Month	თვე
 	More >>	მეტი >>
 	More Colors…	სხვა ფერები…
@@ -1577,11 +1689,13 @@ template	Letter	წერილი
 	More Commands…	სხვა ბრძანებები…
 	More Contrast +20%	მეტი კონტრასტი +20%
 	More Gradients…	სხვა გრადიენტები…
+	More options	მეტი პარამეტრი
 	More Paper Sizes…	ფურცლის სხვა ზომები…
 	More Symbols…	სხვა სიმბოლოები…
 	More tabs	სხვა ჩანართები
 	More templates →	მეტი შაბლონი →
 	More Underlines…	ხაზგასმის სხვა სახეები…
+	Morocco	მაროკო
 	Move Down	ჩამოწევა
 	Move in Equation	გადაადგილება განტოლებაში
 	Move or Resize	გადაადგილება ან ზომის შეცვლა
@@ -1600,6 +1714,7 @@ template	Letter	წერილი
 	Moved to	გადატანილია აქ
 	Moved to:	გადატანილია აქ:
 	Moves	გადატანები
+	Mozambique	მოზამბიკი
 	Multilevel List	მრავალდონიანი სია
 	Multilevel List Library	მრავალდონიანი სიების ნაკრები
 	Multiple Pages	რამდენიმე გვერდი
@@ -1617,19 +1732,21 @@ template	Letter	წერილი
 	Navigation	ნავიგაცია
 	Navigation Pane	ნავიგაციის პანელი
 	Negated Relations	უარყოფილი მიმართებები
+	Netherlands	ნიდერლანდები
 	New	ახალი
+	New blank documents are written in this language	ახალი ცარიელი დოკუმენტები ამ ენაზე იწერება
 	New Comment	ახალი კომენტარი
 	New comments and tracked changes are recorded under this name and these initials.	ახალი კომენტარები და ჩაწერილი ცვლილებები ამ სახელითა და ინიციალებით აღირიცხება.
 	New Document	ახალი დოკუმენტი
 	New document	ახალი დოკუმენტი
 	New Documents Based on This Template	ამ შაბლონზე დაფუძნებული ახალი დოკუმენტები
 	New documents based on this template	ამ შაბლონზე დაფუძნებული ახალი დოკუმენტები
+	New documents will use Letra's built-in formatting.	ახალი დოკუმენტები Letra-ის ჩაშენებულ ფორმატირებას გამოიყენებს.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	ახალი დოკუმენტები Letra-ის ჩაშენებულ ფორმატირებას გამოიყენებს. შენახული ნაგულისხმევი პარამეტრების აღდგენა შეუძლებელი იქნება. ჩამოვყაროთ?
 	New documents will use this font.	ახალი დოკუმენტები ამ შრიფტს გამოიყენებს.
 	New documents will use this page setup.	ახალი დოკუმენტები გვერდის ამ პარამეტრებს გამოიყენებს.
 	New documents will use this paragraph formatting.	ახალი დოკუმენტები აბზაცის ამ ფორმატირებას გამოიყენებს.
 	New documents will use this style.	ახალი დოკუმენტები ამ სტილს გამოიყენებს.
-	New documents will use Letra's built-in formatting.	ახალი დოკუმენტები Letra-ის ჩაშენებულ ფორმატირებას გამოიყენებს.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	ახალი დოკუმენტები Letra-ის ჩაშენებულ ფორმატირებას გამოიყენებს. შენახული ნაგულისხმევი პარამეტრების აღდგენა შეუძლებელი იქნება. ჩამოვყაროთ?
 	New Drawing Canvas	ახალი სახატავი ტილო
 	New Entry	ახალი ჩანაწერი
 	New from Template	შაბლონიდან შექმნა
@@ -1644,6 +1761,7 @@ template	Letter	წერილი
 	New Table Style…	ცხრილის ახალი სტილი…
 	New Window	ახალი ფანჯარა
 	New word	ახალი სიტყვა
+	New Zealand	ახალი ზელანდია
 	New\nComment	ახალი\nკომენტარი
 	New\nWindow	ახალი\nფანჯარა
 	New…	ახალი…
@@ -1659,6 +1777,7 @@ template	Letter	წერილი
 	Next sentence	შემდეგი წინადადება
 	Nib floats over the window with tips and the occasional remark.	ნიბი ფანჯრის თავზე დაფრინავს რჩევებითა და დროდადრო შენიშვნებით.
 	Nib, your assistant. Drag to move; right-click for options.	ნიბი, თქვენი ასისტენტი. გადასატანად გადაათრიეთ; პარამეტრებისთვის მარჯვენა ღილაკით დაწკაპეთ.
+	Nicaragua	ნიკარაგუა
 	No	არა
 	No accessibility issues found.	ხელმისაწვდომობის პრობლემები არ მოიძებნა.
 	No Border	ჩარჩოს გარეშე
@@ -1676,8 +1795,11 @@ template	Letter	წერილი
 	No header row	სათაურის სტრიქონის გარეშე
 	No icons match your search.	ძიების შესაბამისი ხატულა არ მოიძებნა.
 	No items to show.	საჩვენებელი არაფერია.
+	No language matches your search.	თქვენს ძიებას არც ერთი ენა არ ემთხვევა.
+	No languages to show yet.	ჩვენებისთვის ენები ჯერ არ არის.
 	No limit	ლიმიტის გარეშე
 	No Markup	მარკირების გარეშე
+	No matching commands	შესაბამისი ბრძანება ვერ მოიძებნა
 	No model credits were built into this copy.	ამ ასლში მოდელების მონაცემები არ არის ჩაშენებული.
 	No new sources in that file	იმ ფაილში ახალი წყაროები არ არის
 	No Outline	კონტურის გარეშე
@@ -1693,6 +1815,7 @@ template	Letter	წერილი
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	მართლწერის ლექსიკონი ({language}) დაყენებული არ არის, ამიტომ ტექსტი არ მოწმდება. Letra Hunspell-ის ლექსიკონს {name} ეძებს WORDCRAFT_DICTIONARIES საქაღალდეში და სისტემის ჩვეულებრივ მდებარეობებში.
 	No templates match your search.	ძიების შესაბამისი შაბლონი არ მოიძებნა.
 	No Transform	გარდაქმნის გარეშე
+	No watermark	ჭვირნიშანი არ არის
 	No words yet. Add to Dictionary on a misspelled word puts it here.	სიტყვები ჯერ არ არის. შეცდომით დაწერილ სიტყვაზე „ლექსიკონში დამატება“ მას აქ დაამატებს.
 	No-Width Non Break	ნულოვანი სიგანის განუყოფელი
 	No-Width Optional Break	ნულოვანი სიგანის არჩევითი გადატანა
@@ -1710,10 +1833,13 @@ template	Letter	წერილი
 	Normal Word Document	ჩვეულებრივი Word დოკუმენტი
 	North	ჩრდილოეთი
 	Norwegian (Bokmål)	ნორვეგიული (ბუკმოლი)
+	Norwegian (Nynorsk)	ნორვეგიული (ნინორსკი)
 	Not	არა
 	Not available right now	ახლა მიუწვდომელია
+	Not available yet	ჯერ არ არის ხელმისაწვდომი
 	not editing an equation	განტოლების რედაქტირება არ მიმდინარეობს
 	Not equal to	არ არის ტოლი
+	Not in Dictionary	ლექსიკონში არ არის
 	Not linked: click a text box	არ არის დაკავშირებული: დაწკაპეთ ტექსტურ ბლოკზე
 	Not now	ახლა არა
 	Not saved	არ არის შენახული
@@ -1768,8 +1894,8 @@ template	Letter	წერილი
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	ძველი მენიუს კლავიშები: Alt, {keys}. განაგრძეთ აკრეფა ან გასაუქმებლად დააჭირეთ Esc-ს.
 	Omit	გამოტოვება
 	On	ჩართული
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	ჩართული: აკრეფისას ან ისრიანი კლავიშებით მოძრაობისას კურსორი ახალ ადგილას გადასრიალდება, მისი ციმციმი კი რბილად ქრება და ჩნდება. გამორთული: კურსორი გადახტება და ციმციმებს.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	ჩართული: Letra იხსნება ფაილი › მთავარი გვერდზე, ცარიელი დოკუმენტით, შაბლონებითა და ბოლოს გახსნილი დოკუმენტებით. გამორთული: იხსნება ცარიელი დოკუმენტი.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	ჩართული: აკრეფისას ან ისრიანი კლავიშებით მოძრაობისას კურსორი ახალ ადგილას გადასრიალდება, მისი ციმციმი კი რბილად ქრება და ჩნდება. გამორთული: კურსორი გადახტება და ციმციმებს.
 	One	ერთი
 	One half	ერთი მეორედი
 	One label per recipient	თითო იარლიყი თითო მიმღებზე
@@ -1781,11 +1907,14 @@ template	Letter	წერილი
 	Only for the selected text	მხოლოდ მონიშნული ტექსტისთვის
 	Only form fields can be filled in.	შესაძლებელია მხოლოდ ფორმის ველების შევსება.
 	only in Outline view	მხოლოდ სტრუქტურის ხედში
-	Only label and number	მხოლოდ იარლიყი და ნომერი
 	Only in this document	მხოლოდ ამ დოკუმენტში
+	Only label and number	მხოლოდ იარლიყი და ნომერი
+	Only text properties can be changed.	მხოლოდ ტექსტური თვისებების შეცვლა შეიძლება.
 	Only the allowed styles can be applied.	შესაძლებელია მხოლოდ დაშვებული სტილების გამოყენება.
 	Only web (http, https) and email (mailto) links can be followed	გადასვლა შესაძლებელია მხოლოდ ვებ (http, https) და ელფოსტის (mailto) ბმულებზე
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	ჩამოტვირთვის ჩართვა მხოლოდ თქვენ შეგიძლიათ: ღილაკს თავად დაწკაპეთ. ჩართვის შემდეგ აგენტებსაც შეეძლებათ დაინსტალირება.
 	Open	გახსნა
+spacing	Open	ფართო
 	Open a document first	ჯერ გახსენით დოკუმენტი
 	Open a file with Letra's own browser when the system file dialog doesn't appear.	ფაილის გახსნა Letra-ის საკუთარი ბრაუზერით, როცა სისტემის ფაილის ფანჯარა არ ჩნდება.
 	OpenDocument Text (*.odt)	OpenDocument ტექსტი (*.odt)
@@ -1861,8 +1990,10 @@ template	Letter	წერილი
 	Page\nColor	გვერდის\nფერი
 	Page\nNumber	გვერდის\nნომერი
 	Pages	გვერდები
+	Pages in the range	დიაპაზონის გვერდები
 	Pages like 1-3, 5	გვერდები, მაგ. 1-3, 5
 	Pages of bookmark:	სანიშნის გვერდები:
+	Panama	პანამა
 	Pane Options	პანელის პარამეტრები
 	Paper	ქაღალდი
 	Paper size:	ფურცლის ზომა:
@@ -1878,6 +2009,7 @@ template	Letter	წერილი
 	Paragraph Up	აბზაცით ზემოთ
 	Paragraphs	აბზაცები
 	Paragraph…	აბზაცი…
+	Paraguay	პარაგვაი
 	Parentheses	მრგვალი ფრჩხილები
 	Parentheses with Separator	მრგვალი ფრჩხილები გამყოფით
 	Partial Differential	კერძო დიფერენციალი
@@ -1904,9 +2036,12 @@ template	Letter	წერილი
 	Pens	კალმები
 	People	ადამიანები
 	Periodical	პერიოდული გამოცემა
+	Persian	სპარსული
 	Personal	პირადი
 	Personal Templates	პირადი შაბლონები
 	Personalize	პერსონალიზაცია
+	Peru	პერუ
+	Philippines	ფილიპინები
 	Phonetic Guide	ფონეტიკური გზამკვლევი
 	pi	პკ
 	Pi Over 2	პი გაყოფილი 2-ზე
@@ -1920,8 +2055,10 @@ template	Letter	წერილი
 	Picture Format	სურათის ფორმატი
 	Picture Styles	სურათის სტილები
 	Picture transparency	სურათის გამჭვირვალობა
+	Picture watermark	სურათის ჭვირნიშანი
 	Pictures	სურათები
 	Pie	წრიული
+	Pink	ვარდისფერი
 	Place in This Document	ადგილი ამ დოკუმენტში
 	Placeholder text	ჩანაცვლების ტექსტი
 	Plain Table 1	უბრალო ცხრილი 1
@@ -1934,6 +2071,7 @@ template	Letter	წერილი
 	Points and above	პუნქტი და მეტი
 	Polish	პოლონური
 	Portrait	ვერტიკალური
+	Portugal	პორტუგალია
 	Portuguese (Brazil)	პორტუგალიური (ბრაზილია)
 	Portuguese (Portugal)	პორტუგალიური (პორტუგალია)
 	Position	პოზიცია
@@ -1994,14 +2132,18 @@ template	Letter	წერილი
 	Proofing Issues	კორექტურის შენიშვნები
 	Proofing language	კორექტურის ენა
 	Properties	თვისებები
+	Property names are 1–{max} characters.	თვისების სახელი 1–{max} სიმბოლოსგან უნდა შედგებოდეს.
+	Property values are at most {max} bytes.	თვისების მნიშვნელობა {max} ბაიტს არ უნდა აღემატებოდეს.
 	Protect	დაცვა
 	Protect Document	დოკუმენტის დაცვა
 	PRs	PR-ები
 	pt	პტ
 	Publisher	გამომცემელი
+	Puerto Rico	პუერტო-რიკო
 	Put the caret in a content control first.	ჯერ კურსორი შიგთავსის მართვის ელემენტში მოათავსეთ.
 	Put the default commands back on the Quick Access Toolbar?	დაბრუნდეს ნაგულისხმევი ბრძანებები სწრაფი წვდომის პანელზე?
 	Pyramid	პირამიდა
+	Qatar	კატარი
 	Quadratic Root	კვადრატული განტოლების ფესვი
 	Quick Access Toolbar	სწრაფი წვდომის პანელი
 	Quick Parts	სწრაფი ფრაგმენტები
@@ -2039,6 +2181,7 @@ template	Letter	წერილი
 	Recolor a one-color picture, such as an icon	ერთფეროვანი სურათის, მაგალითად ხატულის, გადაფერადება
 	Recolor Selected Ink	მონიშნული მელნის გადაფერადება
 	Record Macro	მაკროსის ჩაწერა
+	Record…	ჩაწერა…
 	Recover	აღდგენა
 	Recover documents	დოკუმენტების აღდგენა
 	Recover Unsaved Documents	შეუნახავი დოკუმენტების აღდგენა
@@ -2046,6 +2189,7 @@ template	Letter	წერილი
 	Recovery is disabled while this document has a password.	სანამ ამ დოკუმენტს პაროლი აქვს, აღდგენა გამორთულია.
 	Rectangle	მართკუთხედი
 	Rectangular	მართკუთხა
+	Red	წითელი
 	Red:	წითელი:
 	Redo	ხელახლა შესრულება
 	Reduce Hanging Indent	გამოწეული სტრიქონის შემცირება
@@ -2079,6 +2223,7 @@ template	Letter	წერილი
 	Remove gradient stop	გრადიენტის გადასვლის წერტილის წაშლა
 	Remove Header	ზედა კოლონტიტულის წაშლა
 	Remove Hyperlink	ბმულის მოხსნა
+	Remove Language Pack	ენის პაკეტის წაშლა
 	Remove my name from comments, changes and file properties when saving	შენახვისას ჩემი სახელის წაშლა კომენტარებიდან, ცვლილებებიდან და ფაილის თვისებებიდან
 	Remove Password	პაროლის მოხსნა
 	Remove Pen	კალმის წაშლა
@@ -2189,7 +2334,9 @@ template	Letter	წერილი
 	Ruby text:	ფურიგანას ტექსტი:
 	Ruler	სახაზავი
 	Rules	წესები
+	Run	გაშვება
 	Run-in	ერთ აბზაცში
+	Russia	რუსეთი
 	Russian	რუსული
 	Résumé	რეზიუმე
 	SAMPLE	ნიმუში
@@ -2226,6 +2373,7 @@ template	Letter	წერილი
 	Search for templates	შაბლონების ძიება
 	Search icons	ხატულების ძიება
 	Search Options	ძებნის პარამეტრები
+	Search:	ძიება:
 	Secant Function	სეკანსის ფუნქცია
 	Section 1.01	განყოფილება 1.01
 	Section Break	სექციის გამყოფი
@@ -2243,10 +2391,12 @@ template	Letter	წერილი
 	select a floating picture or shape first	ჯერ მონიშნეთ თავისუფლად განთავსებული სურათი ან ფიგურა
 	select a group first	ჯერ მონიშნეთ ჯგუფი
 	select a picture first	ჯერ მონიშნეთ სურათი
+	Select a picture first.	ჯერ აირჩიეთ სურათი.
 	select a picture or shape first	ჯერ მონიშნეთ სურათი ან ფიგურა
 	Select a picture, shape, chart or table to describe it.	აღსაწერად მონიშნეთ სურათი, ფიგურა, დიაგრამა ან ცხრილი.
 	Select a place in this document:	აირჩიეთ ადგილი ამ დოკუმენტში:
 	Select a printer	აირჩიეთ პრინტერი
+	Select a property to change.	აირჩიეთ შესაცვლელი თვისება.
 	select a shape first	ჯერ მონიშნეთ ფიგურა
 	Select a shape, text box or drawing canvas to format its fill.	შევსების ფორმატირებისთვის მონიშნეთ ფიგურა, ტექსტური ბლოკი ან სახატავი ტილო.
 	select a SmartArt graphic first	ჯერ მონიშნეთ SmartArt გრაფიკა
@@ -2259,6 +2409,7 @@ template	Letter	წერილი
 	Select Line	სტრიქონის მონიშვნა
 	Select Objects	ობიექტების მონიშვნა
 	Select Paragraph	აბზაცის მონიშვნა
+	Select Picture…	სურათის არჩევა…
 	Select Range	დიაპაზონის მონიშვნა
 	Select Recipients	მიმღებთა არჩევა
 	select recipients first	ჯერ აირჩიეთ მიმღებები
@@ -2280,6 +2431,7 @@ template	Letter	წერილი
 	Selected text	მონიშნული ტექსტი
 	Selection	მონიშნული
 	Selection Pane	მონიშვნის პანელი
+	Semitransparent	ნახევრად გამჭვირვალე
 	Send Backward	უკან გადატანა
 	Send the document straight to the system print dialog, or save a copy in another format below.	გაუგზავნეთ დოკუმენტი პირდაპირ სისტემის ბეჭდვის ფანჯარას, ან ქვემოთ შეინახეთ ასლი სხვა ფორმატში.
 	Sentence	წინადადება
@@ -2296,13 +2448,16 @@ template	Letter	წერილი
 	Set	დაყენება
 	Set As Default	ნაგულისხმევად დაყენება
 	Set as Default	ნაგულისხმევად დაყენება
+	Set as default	ნაგულისხმევად დაყენება
 	Set As Default (Font)	ნაგულისხმევად დაყენება (შრიფტი)
 	Set As Default (Page Setup)	ნაგულისხმევად დაყენება (გვერდის პარამეტრები)
 	Set As Default (Paragraph)	ნაგულისხმევად დაყენება (აბზაცი)
+	Set as Default Language	ნაგულისხმევ ენად დაყენება
 	Set Caret	კურსორის დაყენება
 	Set Character Formatting	სიმბოლოს ფორმატირების დაყენება
 	Set Date	თარიღის დაყენება
 	Set Equation	განტოლების დაყენება
+	Set left- and first-indent with tabs and backspaces	მარცხენა და პირველი სტრიქონის შეწევის დაყენება Tab-ითა და Backspace-ით
 	Set Numbering Value	ნუმერაციის მნიშვნელობის დაყენება
 	Set Paragraph Formatting	აბზაცის ფორმატირების დაყენება
 	Set Proofing Language…	კორექტურის ენის არჩევა…
@@ -2319,7 +2474,6 @@ template	Letter	წერილი
 	Shapes	ფიგურები
 	Share	გაზიარება
 	Sharpen	გამკვეთრება
-	{key} starts a new line without starting a new paragraph.	{key} ახალ სტრიქონს იწყებს ახალი აბზაცის დაწყების გარეშე.
 	Shift+Tab	Shift+Tab
 	Shipping labels	გზავნილის იარლიყები
 	Shortcut key:	კლავიშების კომბინაცია:
@@ -2388,6 +2542,7 @@ template	Letter	წერილი
 	Sine and cosine series of f(x)	f(x)-ის სინუსებისა და კოსინუსების მწკრივი
 	Sine Function	სინუსის ფუნქცია
 	Sine theta	სინუს თეტა
+	Singapore	სინგაპური
 	Single	ერთმაგი
 	Single Brackets	ცალი ფრჩხილები
 	Single Closing Quote	ერთმაგი დამხურავი ბრჭყალი
@@ -2416,6 +2571,8 @@ template	Letter	წერილი
 	Skip Record If…	ჩანაწერის გამოტოვება, თუ…
 	Slant Down	დახრა ქვემოთ
 	Slant Up	დახრა ზემოთ
+	Slovak	სლოვაკური
+	Slovenian	სლოვენური
 	Small Caps	პატარა მთავრული
 	Small caps	პატარა მთავრული
 	Small change	მცირე ცვლილება
@@ -2442,6 +2599,7 @@ template	Letter	წერილი
 	Source type:	წყაროს ტიპი:
 	Sources in this document:	ამ დოკუმენტის წყაროები:
 	South	სამხრეთი
+	South Africa	სამხრეთ აფრიკა
 	Space	სივრცე
 	Space after	ინტერვალი შემდეგ
 	Space after: {pt} pt	ინტერვალი შემდეგ: {pt} პტ
@@ -2452,6 +2610,7 @@ template	Letter	წერილი
 	Spacing	ინტერვალი
 	Spacing (pt):	ინტერვალი (პტ):
 	Spacing:	ინტერვალი:
+	Spain	ესპანეთი
 	Spanish (Latin America)	ესპანური (ლათინური ამერიკა)
 	Spanish (Mexico)	ესპანური (მექსიკა)
 	Spanish (Spain)	ესპანური (ესპანეთი)
@@ -2467,6 +2626,7 @@ template	Letter	წერილი
 	Spelling &\nGrammar	მართლწერა და\nგრამატიკა
 	Spelling and grammar are checked in English (United States).	მართლწერისა და გრამატიკის შემოწმების ენა: ინგლისური (აშშ).
 	Spelling and grammar are checked in {language}.	მართლწერისა და გრამატიკის შემოწმების ენა: {language}.
+	Spelling dictionaries and hyphenation for more languages. English is built in.	მართლწერის ლექსიკონები და დამარცვლა სხვა ენებისთვის. ინგლისური ჩაშენებულია.
 	Spelling Suggestions	მართლწერის შეთავაზებები
 	Spike	კრებულში ამოჭრა
 	Split	დაყოფა
@@ -2500,6 +2660,7 @@ template	Letter	წერილი
 	Stop	შეწყვეტა
 	Stop Protection	დაცვის გამორთვა
 	Stop Reading	კითხვის შეწყვეტა
+	Stop Recording	ჩაწერის შეწყვეტა
 	Stopped	შეწყდა
 	Straight Arrow Connector	სწორი ისრიანი შემაერთებელი
 	Straight Connector	სწორი შემაერთებელი
@@ -2535,6 +2696,7 @@ template	Letter	წერილი
 	Subtle Emphasis	მსუბუქი აქცენტირება
 	Subtle Reference	მსუბუქი მითითება
 	Suggested	შემოთავაზებული
+	Suggestions	შეთავაზებები
 	Sum	ჯამი
 	Sum of cosines	კოსინუსების ჯამი
 	Sum or difference of sines	სინუსების ჯამი ან სხვაობა
@@ -2551,17 +2713,21 @@ template	Letter	წერილი
 	Surface Integral	ზედაპირული ინტეგრალი
 	Surface Integral with Limits	ზედაპირული ინტეგრალი ზღვრებით
 	Surface Integral with Stacked Limits	ზედაპირული ინტეგრალი დაწყობილი ზღვრებით
+	Swahili	სუაჰილი
 	Swap footnotes and endnotes	სქოლიოებისა და დოკუმენტის სქოლიოების ურთიერთშენაცვლება
 	Swedish	შვედური
 	Switch Modes	რეჟიმის გადართვა
 	Switch Windows	ფანჯრების გადართვა
 	Switch\nModes	რეჟიმის\nგადართვა
 	Switch\nWindows	ფანჯრების\nგადართვა
+	Switzerland	შვეიცარია
 	Symbol	სიმბოლო
 	Symbols	სიმბოლოები
 	Synonyms	სინონიმები
+	Syria	სირია
 	System	სისტემა
 numerals	System	სისტემა
+	System dictionary	სისტემის ლექსიკონი
 	Tab	ტაბულაცია
 	Tab Character	ტაბულაციის სიმბოლო
 	Tab character	ტაბულაციის სიმბოლო
@@ -2594,11 +2760,14 @@ numerals	System	სისტემა
 	Tabs…	ტაბულაცია…
 	Tabular List	ცხრილური სია
 	Tag	ტეგი
+	Taiwan	ტაივანი
 	Take the last match on the page	გვერდზე ბოლო დამთხვევის აღება
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	ნუ იჩქარებთ. გვერდი არსად წავა. არც მე. არასდროს.
+	Tamil	ტამილური
 	Tangent formula	ტანგენსის ფორმულა
 	Tangent Function	ტანგენსის ფუნქცია
 	TC entry fields	TC ჩანაწერის ველები
+	Teal	ზღვისფერი
 	Technology	ტექნოლოგია
 	Templates	შაბლონები
 	Templates and Add-ins	შაბლონები და დანამატები
@@ -2619,13 +2788,17 @@ numerals	System	სისტემა
 	Text over Colon Equal	ტექსტი ორწერტილი-ტოლობის ზემოთ
 	Text over Equal	ტექსტი ტოლობის ზემოთ
 	Text Pane	ტექსტის პანელი
+	Text properties only: Word's number, date and yes-no types aren't offered.	მხოლოდ ტექსტური თვისებები: Word-ის რიცხვის, თარიღისა და „დიახ/არა“ ტიპები არ არის შეთავაზებული.
+	Text Size	ტექსტის ზომა
 	Text size	ტექსტის ზომა
 	Text snaps to characters	ტექსტის მიბმა სიმბოლოებზე
 	Text to display:	საჩვენებელი ტექსტი:
+	Text watermark	ტექსტის ჭვირნიშანი
 	Text Wrapping	ტექსტით გარშემოვლება
 	Text:	ტექსტი:
 	Text\nBox	ტექსტური\nბლოკი
 	Text\nDirection	ტექსტის\nმიმართულება
+	Thai	ტაილანდური
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	ეს ფორმატი ყველაფერს ვერ ინახავს, ამიტომ დოკუმენტი ისევ ღიაა. გასაგრძელებლად შეინახეთ Word დოკუმენტად (.docx).
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	პაროლი არასწორია. შეამოწმეთ (პაროლში დიდი და პატარა ასოები განსხვავდება) და სცადეთ ხელახლა.
 	The clipboard is empty.	გაცვლის ბუფერი ცარიელია.
@@ -2635,13 +2808,14 @@ numerals	System	სისტემა
 	The document has no bookmarks yet.	დოკუმენტში ჯერ სანიშნეები არ არის.
 	the document is protected	დოკუმენტი დაცულია
 	The document is read only, except for regions marked editable.	დოკუმენტი მხოლოდ წასაკითხია, გარდა რედაქტირებადად მონიშნული არეებისა.
+	The document or selection changed. Check again to continue.	დოკუმენტი ან მონიშნული შეიცვალა. გასაგრძელებლად ხელახლა შეამოწმეთ.
 	The document will be saved with a password. Save it to protect it.	დოკუმენტი პაროლით შეინახება. შეინახეთ, რომ დაიცვათ.
 	The document you are editing keeps the names and dates; only the saved file leaves them out.	რედაქტირებად დოკუმენტში სახელები და თარიღები რჩება; მათ მხოლოდ შენახული ფაილი არ შეიცავს.
 	The margins don't fit on a page this size; make the margins smaller first.	ველები ამ ზომის გვერდზე არ ეტევა; ჯერ ველები შეამცირეთ.
 	The measurement must be between {min} and {max}.	ზომა უნდა იყოს {min}–{max} შუალედში.
 	The new style takes the formatting of the current paragraph.	ახალი სტილი მიმდინარე აბზაცის ფორმატირებას იღებს.
-	The number must be a divisor of {max}.	რიცხვი უნდა იყოს {max}-ის გამყოფი.
 	The Normal template couldn't be read, so this document uses Letra's built-in formatting.	„ძირითადი“ შაბლონის წაკითხვა ვერ მოხერხდა, ამიტომ ეს დოკუმენტი Letra-ის ჩაშენებულ ფორმატირებას იყენებს.
+	The number must be a divisor of {max}.	რიცხვი უნდა იყოს {max}-ის გამყოფი.
 	The number must be between 1 and {max}.	რიცხვი უნდა იყოს 1–{max} შუალედში.
 	the paragraph is empty	აბზაცი ცარიელია
 	the paragraph starts with a space	აბზაცი ჰარით იწყება
@@ -2651,6 +2825,7 @@ numerals	System	სისტემა
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	პრინტერი, ორმხრივი ბეჭდვა და ფურცელზე გვერდების რაოდენობა იმ ფანჯარაში აირჩევა.
 	The recipient-list field that fills each part of an address block and greeting line.	მიმღებთა სიის ველი, რომელიც ავსებს მისამართის ბლოკისა და მისალმების სტრიქონის თითოეულ ნაწილს.
 	The spelling and grammar check is complete.	მართლწერისა და გრამატიკის შემოწმება დასრულდა.
+	The spelling and hyphenation data Letra uses, and their licences.	მართლწერისა და დამარცვლის მონაცემები, რომლებსაც Letra იყენებს, და მათი ლიცენზიები.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	მართლწერის ლექსიკონი ({language}) ვერ იკითხება, ამიტომ ტექსტი არ მოწმდება. ფაილი: {file}. მიზეზი: {reason}
 	the Spike is empty	კრებული ცარიელია
 	The system file dialog isn't available, so Letra shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	სისტემის ფაილის ფანჯარა მიუწვდომელია, ამიტომ Letra საკუთარს აჩვენებს. სისტემის ფანჯრისთვის დააინსტალირეთ ფაილის არჩევის პორტალი (მაგალითად, xdg-desktop-portal-gtk) ან zenity.
@@ -2662,6 +2837,7 @@ numerals	System	სისტემა
 	Themes	თემები
 	Then by	შემდეგ:
 	Then insert:	მაშინ ჩაისვას:
+	There are no macros yet. Record one to add it here.	მაკროსები ჯერ არ არის. ჩაწერეთ მაკროსი და ის აქ დაემატება.
 	there is no ink to replay	დასაკრავი მელანი არ არის
 	there is nothing to undo	დასაბრუნებელი არაფერია
 	there's no citation after the caret	კურსორის შემდეგ ციტატა არ არის
@@ -2677,6 +2853,7 @@ numerals	System	სისტემა
 	this chart was made in another program: Letra shows it but can't edit it	ეს დიაგრამა სხვა პროგრამაშია შექმნილი: Letra მას აჩვენებს, მაგრამ ვერ არედაქტირებს
 	This document	ეს დოკუმენტი
 	This document has no bookmarks.	ამ დოკუმენტს სანიშნეები არ აქვს.
+	This document has no custom properties.	ამ დოკუმენტს მორგებული თვისებები არ აქვს.
 	This document only?	მხოლოდ ეს დოკუმენტი?
 	This field has no options.	ამ ველს პარამეტრები არ აქვს.
 	This folder can't be read: {error}	ამ საქაღალდის წაკითხვა ვერ მოხერხდა: {error}
@@ -2736,6 +2913,7 @@ preview	Title	სათაური
 	Transform	გარდაქმნა
 	Translate	თარგმნა
 	Transparency	გამჭვირვალობა
+	Transparency:	გამჭვირვალობა:
 	Transport	ტრანსპორტი
 	Triangle	სამკუთხედი
 	Triangle Down	სამკუთხედი ქვემოთ
@@ -2750,6 +2928,7 @@ preview	Title	სათაური
 	Tue	სამ
 	Turabian	Turabian
 	Turkish	თურქული
+	Turquoise	ფირუზისფერი
 	Two	ორი
 	Two-sided printing	ორმხრივი ბეჭდვა
 	Two-sided: long edge	ორმხრივი: გრძელი კიდე
@@ -2774,6 +2953,8 @@ preview	Title	სათაური
 	Type:	ტიპი:
 	Typing	აკრეფა
 	Typing replaces selected text	აკრეფილი ტექსტი მონიშნულს ანაცვლებს
+	U.A.E.	არაბთა გაერთიანებული საემიროები
+	Ukraine	უკრაინა
 	Ukrainian	უკრაინული
 	Unchecked symbol	მოუნიშნავის სიმბოლო
 	Underbar	ქვედა ხაზი
@@ -2798,12 +2979,15 @@ preview	Title	სათაური
 	Union with Plus	გაერთიანება პლუსით
 	Union with Subscript-Superscript Limits	გაერთიანება ინდექსური ზღვრებით
 	Unions and Intersections	გაერთიანებები და გადაკვეთები
+	United Kingdom	გაერთიანებული სამეფო
+	United States	ამერიკის შეერთებული შტატები
 	Unlink Fields	ველების გათიშვა
 	Unlink\nCitations	ციტატების\nგათიშვა
 	Unlock Fields	ველების განბლოკვა
 	Up	ზემოთ
 	Up Diagonal Dots	ზემოთ დიაგონალური წერტილები
 	Up one level	ერთი დონით ზემოთ
+	Update check is not supported in the web browser.	განახლებების შემოწმება ვებბრაუზერში მხარდაჭერილი არ არის.
 	Update Field	ველის განახლება
 	Update fields before printing	ველების განახლება ბეჭდვამდე
 	Update Index	ინდექსის განახლება
@@ -2816,6 +3000,7 @@ preview	Title	სათაური
 	UPPERCASE	მთავრული
 	URGENT	სასწრაფო
 	URL	URL
+	Uruguay	ურუგვაი
 	Use "a" before a consonant sound	თანხმოვანი ბგერის წინ გამოიყენეთ „a“
 	Use "an" before a vowel sound	ხმოვანი ბგერის წინ გამოიყენეთ „an“
 	Use an Existing List…	არსებული სიის გამოყენება…
@@ -2832,6 +3017,7 @@ preview	Title	სათაური
 	Value	მნიშვნელობა
 	Vector A	ვექტორი A
 	Vector AB	ვექტორი AB
+	Venezuela	ვენესუელა
 	Version	ვერსია
 	Version History	ვერსიების ისტორია
 	Version {version} ({build})	ვერსია {version} ({build})
@@ -2840,6 +3026,7 @@ preview	Title	სათაური
 	Vertical alignment:	ვერტიკალური სწორება:
 	Vertical Bars	ვერტიკალური ხაზები
 	Vertical Dots	ვერტიკალური წერტილები
+	Vietnamese	ვიეტნამური
 	View	ხედი
 	View Alt Text…	ალტერნატიული ტექსტის ნახვა…
 	View and edit the document's custom properties.	დოკუმენტის მორგებული თვისებების ნახვა და რედაქტირება.
@@ -2847,6 +3034,7 @@ preview	Title	სათაური
 	View State	ხედის მდგომარეობა
 	View › Focus hides everything but your words. I'll wait outside.	ხედი › ფოკუსი ყველაფერს მალავს თქვენი სიტყვების გარდა. გარეთ დაგელოდებით.
 	Views	ხედები
+	Violet	იისფერი
 	Visual effects	ვიზუალური ეფექტები
 	Vivid 200%	ცოცხალი 200%
 	Voice	ხმა
@@ -2862,13 +3050,6 @@ preview	Title	სათაური
 	Warnings ({n})	გაფრთხილებები ({n})
 	Washout	გაუფერულება
 	Watermark	ჭვირნიშანი
-	No watermark	ჭვირნიშანი არ არის
-	Picture watermark	სურათის ჭვირნიშანი
-	Text watermark	ტექსტის ჭვირნიშანი
-	Select Picture…	სურათის არჩევა…
-	Semitransparent	ნახევრად გამჭვირვალე
-	Transparency:	გამჭვირვალობა:
-	Select a picture first.	ჯერ აირჩიეთ სურათი.
 	Wave	ტალღა
 	Weather	ამინდი
 	Web Layout	ვებ-განლაგება
@@ -2877,10 +3058,12 @@ preview	Title	სათაური
 	Website	ვებსაიტი
 	Wed	ოთხ
 	Weight	სისქე
+	Welsh	უელსური
 	West	დასავლეთი
 	When this document was first created	დოკუმენტის შექმნის დრო
 	When this document was most recently printed	დოკუმენტის ბოლო ბეჭდვის დრო
 	When this document was most recently saved	დოკუმენტის ბოლო შენახვის დრო
+	White	თეთრი
 	White Space	ცარიელი სივრცე
 	White space	ცარიელი სივრცე
 	Who the document properties name as author	დოკუმენტის თვისებებში მითითებული ავტორი
@@ -2907,8 +3090,6 @@ preview	Title	სათაური
 	Word XML Document (*.xml)	Word XML დოკუმენტი (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt სტილები
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra ახლა Word დოკუმენტების ნაგულისხმევი პროგრამაა.
 	Words	სიტყვები
 	Words only	მხოლოდ სიტყვები
 	Wrap Text	ტექსტით გარშემოვლება
@@ -2919,12 +3100,15 @@ preview	Title	სათაური
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	შემოქმედებითი კრიზისი? მე კურსორისთვის ყურება მეხმარება. წლებია, ჩემკენ ციმციმებს.
 	x bar	x ზედა ხაზით
 	Year	წელი
+	Yellow	ყვითელი
 	Yes	დიახ
 	Yields	იძლევა
 	You haven't saved in a while, and AutoSave is off. Save now?	დიდი ხანია არ შეგინახავთ, ავტოშენახვა კი გამორთულია. შევინახო ახლა?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	სია დაიწყეთ. მის დასასრულებლად ორჯერ დააჭირეთ Enter-ს, ან პუნქტის დასაწყისში დააჭირეთ Backspace-ს, რომ ისევ ჩვეულებრივ ტექსტად აქციოთ.
 	Your changes will be lost if you don't save them.	თუ ცვლილებებს არ შეინახავთ, ისინი დაიკარგება.
 	Your document is now the most saved document in history.	თქვენი დოკუმენტი ახლა ისტორიაში ყველაზე მეტჯერ შენახული დოკუმენტია.
+	Your languages	თქვენი ენები
+	Your own dictionary	თქვენი საკუთარი ლექსიკონი
 	Your system doesn't report an animation setting, so animation effects stay on.	თქვენი სისტემა ანიმაციის პარამეტრს არ გვატყობინებს, ამიტომ ანიმაციის ეფექტები ჩართული რჩება.
 	Your system has animation effects turned off.	თქვენს სისტემაში ანიმაციის ეფექტები გამორთულია.
 	Your system has animation effects turned on.	თქვენს სისტემაში ანიმაციის ეფექტები ჩართულია.
@@ -2941,14 +3125,25 @@ preview	Title	სათაური
 	{count} items highlighted	გამოკვეთილი ელემენტები: {count}
 	{count} of {total} pages will print	დაიბეჭდება გვერდი: {count} / {total}
 	{count} of {total} recipients will be merged.	შეირწყმება მიმღები: {count} / {total}.
+	{field}, record {n}	{field}, ჩანაწერი {n}
 	{group} settings	{group}: პარამეტრები
+	{key} checks the spelling and grammar of the whole document.	{key} მთელი დოკუმენტის მართლწერასა და გრამატიკას ამოწმებს.
+	{key} counts your words, characters and paragraphs.	{key} ითვლის თქვენს სიტყვებს, სიმბოლოებს და აბზაცებს.
+	{key} finds and replaces text, formatting and special characters.	{key} პოულობს და ანაცვლებს ტექსტს, ფორმატირებას და სპეციალურ სიმბოლოებს.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} ბოლო მოქმედებას იმეორებს. ათი სათაურის დაფორმატება უცებ ერთ დაწკაპებად და ცხრა დაჭერად იქცევა.
+	{key} starts a new line without starting a new paragraph.	{key} ახალ სტრიქონს იწყებს ახალი აბზაცის დაწყების გარეშე.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} ახალ გვერდს იწყებს. ბევრად უფრო მოწესრიგებულია, ვიდრე Enter-ის მანამდე დაჭერა, სანამ ახალი გვერდი თავად არ დაიწყება.
+	{key} turns the selected text into a link.	{key} მონიშნულ ტექსტს ბმულად აქცევს.
 	{key}+Click to follow link	{key}+დაწკაპუნება ბმულზე გადასასვლელად
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (ნაგულისხმევი)
 	{language} (dictionary unreadable)	{language} (ლექსიკონი ვერ იკითხება)
 	{language} (no dictionary)	{language} (ლექსიკონის გარეშე)
+	{language} ({region})	{language} ({region})
 	{language} is now the document's default language.	{language} ახლა დოკუმენტის ნაგულისხმევი ენაა.
-	{language}: no dictionary found	{language}: ლექსიკონი ვერ მოიძებნა
+	{language} proofing isn't installed.	კორექტურა ({language}) დაინსტალირებული არ არის.
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra ამ ენაზე მართლწერასა და გრამატიკას ჯერ არ ამოწმებს.
+	{language}: no dictionary found	{language}: ლექსიკონი ვერ მოიძებნა
 	{language}: {file}	{language}: {file}
 	{language}: {file} (unreadable: {reason})	{language}: {file} (ვერ იკითხება: {reason})
 	{names} and {n} more	{names} და კიდევ {n}
@@ -2959,7 +3154,9 @@ preview	Title	სათაური
 	{name} options	{name}: პარამეტრები
 	{name} wasn't found.	{name} ვერ მოიძებნა.
 	{n} entries marked.	მარკირებული ჩანაწერი: {n}.
+	{n} KB	{n} KB
 	{n} lines	სტრიქონი: {n}
+	{n} MB	{n} MB
 	{n} pt	{n} პტ
 	{paper}   {width} × {height}	{paper}   {width} × {height}
 	{selected} of {words} words	სიტყვა: {words}; მონიშნული: {selected}
@@ -2974,200 +3171,3 @@ preview	Title	სათაური
 	✓ None	✓ არცერთი
 	➕ New comment	➕ ახალი კომენტარი
 	📂  Browse…	📂  არჩევა…
-	Add a language…	ენის დამატება…
-	Add a language	ენის დამატება
-	Your languages	თქვენი ენები
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ინგლისური, ამ დოკუმენტის ენები და ყველა დაინსტალირებული ენის პაკეტი. ენის პაკეტები ამატებს მართლწერის ლექსიკონებს და დამარცვლას.
-	Set as default	ნაგულისხმევად დაყენება
-	New blank documents are written in this language	ახალი ცარიელი დოკუმენტები ამ ენაზე იწერება
-	{language} (default)	{language} (ნაგულისხმევი)
-	Built in	ჩაშენებული
-	Your own dictionary	თქვენი საკუთარი ლექსიკონი
-	System dictionary	სისტემური ლექსიკონი
-	Not available yet	ჯერ არ არის ხელმისაწვდომი
-	Grammar built in	გრამატიკა ჩაშენებულია
-	Install spelling ({size})	მართლწერის დაინსტალირება ({size})
-	Its dictionary couldn't be read: {reason}	მისი ლექსიკონის წაკითხვა ვერ მოხერხდა: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	ჩამოტვირთვა გამორთულია. „ენის დამატება…“ ან „დაინსტალირება“ დაწკაპუნებით ის ირთვება: მაშინ Letra GitHub-იდან ჩამოტვირთავს ენის პაკეტებსა და შრიფტებს.
-	Search:	ძიება:
-	Dutch, Nederlands or nl	ნიდერლანდური, Nederlands ან nl
-	No languages to show yet.	ჩვენებისთვის ენები ჯერ არ არის.
-	No language matches your search.	თქვენს ძიებას არც ერთი ენა არ ემთხვევა.
-	An installed Language pack is used after this folder.	დაინსტალირებული ენის პაკეტი გამოიყენება ამ საქაღალდის შემდეგ.
-	Dictionary files	ლექსიკონის ფაილები
-	Gets the list of Language packs, then this language's pack if there is one.	იღებს ენის პაკეტების სიას, შემდეგ კი ამ ენის პაკეტს, თუ არსებობს.
-	Afrikaans	აფრიკაანსი
-	Belarusian	ბელარუსული
-	Bulgarian	ბულგარული
-	Bosnian	ბოსნიური
-	Catalan	კატალანური
-	Catalan (Valencian)	კატალანური (ვალენსიური)
-	Welsh	უელსური
-	Esperanto	ესპერანტო
-	Persian	სპარსული
-	Irish	ირლანდიური
-	Galician	გალისიური
-	Hungarian	უნგრული
-	Armenian	სომხური
-	Icelandic	ისლანდიური
-	Georgian	ქართული
-	Lithuanian	ლიტვური
-	Latvian	ლატვიური
-	Macedonian	მაკედონიური
-	Norwegian (Nynorsk)	ნორვეგიული (ნინორსკი)
-	Slovak	სლოვაკური
-	Slovenian	სლოვენური
-	Albanian	ალბანური
-	Swahili	სუაჰილი
-	Tamil	ტამილური
-	Thai	ტაილანდური
-	Vietnamese	ვიეტნამური
-	Set as Default Language	ნაგულისხმევ ენად დაყენება
-	U.A.E.	არაბთა გაერთიანებული საემიროები
-	Angola	ანგოლა
-	Argentina	არგენტინა
-	Austria	ავსტრია
-	Australia	ავსტრალია
-	Bosnia and Herzegovina	ბოსნია და ჰერცეგოვინა
-	Belgium	ბელგია
-	Bolivia	ბოლივია
-	Brazil	ბრაზილია
-	Belarus	ბელარუსი
-	Canada	კანადა
-	Switzerland	შვეიცარია
-	Chile	ჩილე
-	China	ჩინეთი
-	Colombia	კოლუმბია
-	Costa Rica	კოსტა-რიკა
-	Cuba	კუბა
-	Cabo Verde	კაბო-ვერდე
-	Cyprus	კვიპროსი
-	Germany	გერმანია
-	Dominican Republic	დომინიკის რესპუბლიკა
-	Ecuador	ეკვადორი
-	Egypt	ეგვიპტე
-	Spain	ესპანეთი
-	Finland	ფინეთი
-	France	საფრანგეთი
-	United Kingdom	გაერთიანებული სამეფო
-	Equatorial Guinea	ეკვატორული გვინეა
-	Guatemala	გვატემალა
-	Hong Kong SAR	ჰონკონგის სპეციალური ადმინისტრაციული რაიონი
-	Honduras	ჰონდურასი
-	Ireland	ირლანდია
-	India	ინდოეთი
-	Iraq	ერაყი
-	Italy	იტალია
-	Jamaica	იამაიკა
-	Jordan	იორდანია
-	Kuwait	ქუვეითი
-	Kazakhstan	ყაზახეთი
-	Lebanon	ლიბანი
-	Liechtenstein	ლიხტენშტაინი
-	Luxembourg	ლუქსემბურგი
-	Morocco	მაროკო
-	Monaco	მონაკო
-	Montenegro	მონტენეგრო
-	Macao SAR	მაკაოს სპეციალური ადმინისტრაციული რაიონი
-	Mexico	მექსიკა
-	Malaysia	მალაიზია
-	Mozambique	მოზამბიკი
-	Nicaragua	ნიკარაგუა
-	Netherlands	ნიდერლანდები
-	New Zealand	ახალი ზელანდია
-	Panama	პანამა
-	Peru	პერუ
-	Philippines	ფილიპინები
-	Puerto Rico	პუერტო-რიკო
-	Portugal	პორტუგალია
-	Paraguay	პარაგვაი
-	Qatar	კატარი
-	Russia	რუსეთი
-	Singapore	სინგაპური
-	El Salvador	სალვადორი
-	Syria	სირია
-	Taiwan	ტაივანი
-	Ukraine	უკრაინა
-	United States	ამერიკის შეერთებული შტატები
-	Uruguay	ურუგვაი
-	Venezuela	ვენესუელა
-	South Africa	სამხრეთ აფრიკა
-	Corporate Author	კორპორაციული ავტორი
-	*Bold* and _italic_ as real formatting	*მუქი* და _დახრილი_ ნამდვილი ფორმატირებით
-	Add a period with double-space	წერტილის დასმა ორმაგი შორისით
-	Built-in Heading styles	ჩაშენებული სათაურის სტილები
-	Custom Document Properties	დოკუმენტის მორგებული თვისებები
-	File type	ფაილის ტიპი
-	Folder path	საქაღალდის მისამართი
-	Install Language Pack	ენის პაკეტის დაინსტალირება
-	Language data	ენობრივი მონაცემები
-	Language Packs	ენის პაკეტები
-	Language packs	ენის პაკეტები
-	Macro name:	მაკროსის სახელი:
-	No matching commands	შესაბამისი ბრძანება ვერ მოიძებნა
-	Only text properties can be changed.	მხოლოდ ტექსტური თვისებების შეცვლა შეიძლება.
-spacing	Open	ფართო
-	Pages in the range	დიაპაზონის გვერდები
-	Property names are 1–{max} characters.	თვისების სახელი 1–{max} სიმბოლოსგან უნდა შედგებოდეს.
-	Property values are at most {max} bytes.	თვისების მნიშვნელობა {max} ბაიტს არ უნდა აღემატებოდეს.
-	Record…	ჩაწერა…
-	Remove Language Pack	ენის პაკეტის წაშლა
-	Run	გაშვება
-	Select a property to change.	აირჩიეთ შესაცვლელი თვისება.
-	Set left- and first-indent with tabs and backspaces	მარცხენა და პირველი სტრიქონის შეწევის დაყენება Tab-ითა და Backspace-ით
-	Stop Recording	ჩაწერის შეწყვეტა
-	Text properties only: Word's number, date and yes-no types aren't offered.	მხოლოდ ტექსტური თვისებები: Word-ის რიცხვის, თარიღისა და „დიახ/არა“ ტიპები არ არის შეთავაზებული.
-	Text Size	ტექსტის ზომა
-	There are no macros yet. Record one to add it here.	მაკროსები ჯერ არ არის. ჩაწერეთ მაკროსი და ის აქ დაემატება.
-	This document has no custom properties.	ამ დოკუმენტს მორგებული თვისებები არ აქვს.
-	Update check is not supported in the web browser.	განახლებების შემოწმება ვებბრაუზერში მხარდაჭერილი არ არის.
-	{field}, record {n}	{field}, ჩანაწერი {n}
-	East	აღმოსავლეთი
-	Black	შავი
-	Blue	ლურჯი
-	Turquoise	ფირუზისფერი
-	Bright Green	კაშკაშა მწვანე
-	Pink	ვარდისფერი
-	Red	წითელი
-	Yellow	ყვითელი
-	White	თეთრი
-	Dark Blue	მუქი ლურჯი
-	Teal	ზღვისფერი
-	Green	მწვანე
-	Violet	იისფერი
-	Dark Red	მუქი წითელი
-	Dark Yellow	მუქი ყვითელი
-	Gray-50%	ნაცრისფერი 50%
-	Gray-25%	ნაცრისფერი 25%
-	{n} MB	{n} MB
-	{n} KB	{n} KB
-	Couldn't get the list of languages: {error}	ენების სიის მიღება ვერ მოხერხდა: {error}
-	Couldn't install: {error}	დაინსტალირება ვერ მოხერხდა: {error}
-	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	ჩამოტვირთვის ჩართვა მხოლოდ თქვენ შეგიძლიათ: ღილაკს თავად დაწკაპეთ. ჩართვის შემდეგ აგენტებსაც შეეძლებათ დაინსტალირება.
-	Couldn't turn on downloading: {error}	ჩამოტვირთვის ჩართვა ვერ მოხერხდა: {error}
-	Couldn't remove: {error}	წაშლა ვერ მოხერხდა: {error}
-	{language} proofing isn't installed.	კორექტურა ({language}) დაინსტალირებული არ არის.
-	Installing… {percent}%	დაინსტალირება… {percent}%
-	Install ({size})	დაინსტალირება ({size})
-	Licence: {licence}. Source: {source}	ლიცენზია: {licence}. წყარო: {source}
-	Installing turns on downloading of fonts and Language packs from GitHub.	დაინსტალირება ჩართავს შრიფტებისა და ენის პაკეტების ჩამოტვირთვას GitHub-იდან.
-	Language packs come from a test source: {source}	ენის პაკეტები სატესტო წყაროდან მოდის: {source}
-	Language packs aren't available in the browser.	ბრაუზერში ენის პაკეტები მიუწვდომელია.
-	Language packs aren't available in the browser	ბრაუზერში ენის პაკეტები მიუწვდომელია
-	Language packs need the font store folder, and there is none on this computer.	ენის პაკეტებს შრიფტების საცავის საქაღალდე სჭირდება, ამ კომპიუტერზე კი ის არ არის.
-	Getting the list of languages…	ენების სიის მიღება…
-	Get the list of languages again	ენების სიის ხელახლა მიღება
-	Installed	დაინსტალირებულია
-	Install	დაინსტალირება
-	The spelling and hyphenation data Letra uses, and their licences.	მართლწერისა და დამარცვლის მონაცემები, რომლებსაც Letra იყენებს, და მათი ლიცენზიები.
-	Spelling dictionaries and hyphenation for more languages. English is built in.	მართლწერის ლექსიკონები და დამარცვლა სხვა ენებისთვის. ინგლისური ჩაშენებულია.
-	The document or selection changed. Check again to continue.	დოკუმენტი ან მონიშნული შეიცვალა. გასაგრძელებლად ხელახლა შეამოწმეთ.
-	Not in Dictionary	ლექსიკონში არ არის
-	Suggestions	შეთავაზებები
-	Change…	ჩანაცვლება…
-	Add to AutoCorrect	ავტოშესწორებაში დამატება
-	AutoCorrect Options…	ავტოშესწორების პარამეტრები…
-	More options	მეტი პარამეტრი
-	Change to:	ჩანაცვლება:
-	Ignore Once	ერთხელ გამოტოვება
-	{language} ({region})	{language} ({region})

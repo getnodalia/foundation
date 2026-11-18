@@ -69,6 +69,7 @@
 	A brush preset with this name already exists	已有相同名稱的筆刷預設集
 	A frame supports affine transforms; select its image for perspective transforms	框架支援仿射變形；若要進行透視變形，請選取框架中的影像
 	A frame supports affine transforms; select its image to warp it	框架支援仿射變形；若要進行彎曲變形，請選取框架中的影像
+	A newer report format is retained. Its details cannot be displayed.	已保留較新格式的報告，無法顯示其詳細資訊。
 	A picked document is no longer a grayscale document of the same size.	所選的一個文件已不再是相同大小的灰階文件。
 	A picked document is no longer open.	所選的一個文件已不再開啟。
 	A save to {name} is still running; try again when it finishes	仍在儲存到 {name}；請在完成後再試一次
@@ -141,6 +142,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	允許繼續
 	Allow Non-Linear History	允許非線性步驟記錄
 	Allow scripts to connect	允許指令碼連線
+	Alpha Percentile	Alpha 百分位數
+	Alpha Weighted	依 Alpha 加權
 	Alt-click a plane to set the clone source	按住 Alt 鍵按一下平面以設定仿製來源
 	Alt-click to define a source point to clone from	按 Alt 鍵並按一下以定義仿製來源點
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt 按一下被桌面環境攔截了，它用 Alt 拖曳來移動視窗。請把桌面的視窗移動鍵改為 Super，或在 視窗 › 輔助鍵 中鎖定 Alt。
@@ -461,6 +464,7 @@ fontWeight	Bold	粗體
 	Color Mixer	色彩混合器
 	Color Overlay	顏色覆蓋
 	Color Overlay…	顏色覆蓋…
+	Color Percentile	色彩百分位數
 	Color Picker	檢色器
 	Color picker	檢色器
 	Color Picker (Crop Shield Color)	檢色器（裁切遮蔽顏色）
@@ -498,6 +502,7 @@ fontWeight	Bold	粗體
 	Cone - Inverted	錐形 - 反轉
 	Confirm or cancel the open action step dialog first	請先確認或取消開啟中的動作步驟對話框
 	Conform	符合
+	Connectivity	連通性
 	Consolidate All to Here	將所有視窗合併至此處
 	Consolidate All to Tabs	全部合併至標籤頁
 	Constant	常數
@@ -523,6 +528,7 @@ fontWeight	Bold	粗體
 	Contributors: {contributors} · Commits: {commits}	貢獻者：{contributors} · 提交：{commits}
 	Control port	控制連接埠
 	Control:	控制：
+	Conversion not implemented	尚未實作轉換
 	Convert for Smart Filters	轉換成智慧型濾鏡
 	Convert Point Tool	轉換錨點工具
 	Convert to Embedded	轉換為嵌入
@@ -663,6 +669,7 @@ cameraRaw	Darks	暗調
 	Data Sets as Files…	資料組轉檔案…
 	Data Sets…	資料組…
 cameraData	Date Taken	拍攝日期
+	DDS Import	DDS 匯入
 	DDS Options	DDS 選項
 	De-Interlace…	去除交錯…
 	Decontaminate	淨化
@@ -739,6 +746,7 @@ cameraData	Date Taken	拍攝日期
 	Disable Filter Mask	停用濾鏡遮色片
 	Disable Layer Mask	停用圖層遮色片
 	Disable Smart Filters	停用智慧型濾鏡
+	Disc	圓形鄰域
 	Discard Layers and Save a Copy	放棄圖層並儲存拷貝
 	Discard the embedded profile (don't color manage)	捨棄嵌入的描述檔 (不進行色彩管理)
 	Discontiguous	不連續
@@ -812,6 +820,7 @@ cameraData	Date Taken	拍攝日期
 	Dust & Scratches…	污點和刮痕…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	動態色彩滑桿
+	Each	各色版
 	East asian	東亞
 	East Asian Features	東亞功能
 	Edge Detection	邊緣偵測
@@ -965,6 +974,7 @@ cameraData	F-Stop	光圈值
 	Flatten Image	影像平面化
 	Flip Canvas Horizontal	水平翻轉版面
 	Flip Canvas Vertical	垂直翻轉版面
+	Flip vertically	垂直翻轉
 	Flip X	翻轉 X
 	Flip X Jitter	翻轉 X 快速變換
 	Flip Y	翻轉 Y
@@ -1152,12 +1162,14 @@ cameraData	Focal Length (35 mm)	焦距（35 公釐等效）
 	Import brushes (.abr)	匯入筆刷 (.abr)
 	Import Brushes…	匯入筆刷…
 	Import Brushes… (.abr or image)	匯入筆刷… (.abr 或影像)
+	Import Conversion Report	匯入轉換報告
 	Import Image…	讀入影像…
 	Import keyboard shortcuts?	匯入鍵盤快速鍵？
 	Import Presets	匯入預設集
 	Import Shortcuts…	匯入快速鍵…
 	Import Styles…	匯入樣式…
 	Import Swatches…	匯入色票…
+	Import-time outcomes. Editing uses native Lienzo rules.	匯入時的處理結果。編輯使用 Lienzo 自身的規則。
 	Imported	已匯入
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	已從 {group} 匯入 {n} 個筆刷
 	Imported {n} shortcuts from {file}. Click OK to keep them.	已從 {file} 匯入 {n} 個快速鍵。按一下「確定」即可保留。
@@ -1208,6 +1220,7 @@ cameraData	Focal Length (35 mm)	焦距（35 公釐等效）
 	Invalid guide layout	參考線版面配置無效
 	Invalid nested file drop	無效的巢狀檔案拖放
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	數值輸入無效。需要介於 {min}% 和 {max}% 之間的整數。已插入先前的值。
+	Invalid optional data	選用資料無效
 	Invalid {mode} profile	無效的 {mode} 描述檔
 	Inverse	反轉
 	Invert	負片效果
@@ -1263,6 +1276,7 @@ fontWeight	Italic	斜體
 	Layer from Background…	從背景建立圖層…
 	Layer Knocks Out Drop Shadow	圖層挖空陰影
 	Layer Mask	圖層遮色片
+	Layer mask	圖層遮色片
 	Layer Mask Display Options…	圖層遮色片顯示選項…
 	Layer Style	圖層樣式
 	Layer Via Copy	拷貝的圖層
@@ -1286,6 +1300,17 @@ cameraData	Lens	鏡頭
 	Lens Correction…	鏡頭校正…
 	Lens Flare…	反光效果…
 	Levels	色階
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo 在此工作階段中無法存取系統剪貼簿。在 Wayland 上，Flatpak 沙盒會隱藏讀取其他應用程式影像所用的協定。
+	Lienzo Defaults	Lienzo 預設值
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo 在這台電腦上找到你在其他影像編輯器中的鍵盤快速鍵集 {set}：其中 {n} 個快速鍵與 Lienzo 不同。要匯入嗎？
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo 正使用 CPU 合成影像。視窗仍可能使用您的顯示卡。
+	Lienzo Manages Colors	Lienzo 管理色彩
+	Lienzo on GitHub	GitHub 上的 Lienzo
+	Lienzo Website	Lienzo 網站
+	Lienzo website	Lienzo 網站
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — 以 Rust 撰寫的開放原始碼原生影像編輯器。
+	Lienzo — Screen Color Picker	Lienzo — 螢幕取色器
 cameraRaw	Light	光線
 fontWeight	Light	細體
 	Light Intensity	Light Intensity
@@ -1329,6 +1354,7 @@ cameraRaw	Lights	亮調
 	Load settings from a Camera Raw .xmp file	從 Camera Raw .xmp 檔案載入設定
 	Load Settings…	載入設定…
 	Load the brush after each stroke	每次描邊後載入筆刷
+	Load transparency as alpha channel	將透明度載入為 Alpha 通道
 	Loaded contours from {file}	已從 {file} 載入等高線
 	Loaded RAW Develop settings from {file}	已從 {file} 載入 RAW 顯影 設定
 	Loaded RAW Develop settings from {file} ({n} not supported)	已從 {file} 載入 RAW 顯影 設定（{n} 項不支援）
@@ -1439,6 +1465,7 @@ fontWeight	Medium	中等
 	Minimum Diameter	最小直徑
 	Minimum Roundness	最小圓度
 	Minimum…	最小…
+	Mipmaps as separate layers	Mipmap 作為單獨圖層
 	Mirror	鏡像
 	Missing delete command	缺少刪除指令
 	Missing glyph protection	缺少字符保護
@@ -1474,8 +1501,14 @@ cameraData	Model	型號
 	My Brushes	我的筆刷
 	name	名稱
 	Name (A–Z)	名稱 (A–Z)
+	Native approximation	原生近似表示
+	Native capability limit	原生功能限制
+	Native equivalent	原生等效表示
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland 尚未支援原生檔案拖放。請使用「檔案 › 開啟」，或在檔案管理員中複製影像後使用 {paste} 貼上。
 	Native file drag-and-drop is unavailable	Wayland 不支援原生檔案拖放
+	Native layer {id} (removed; historical reference)	原生圖層 {id}（已刪除；歷史參照）
+	Native layer: {name}	原生圖層：{name}
+	Native rules	原生規則
 	Nearest Neighbor	鄰近
 	Nearest neighbor	最接近像素
 	Nearest Neighbor (hard edges)	鄰近 (硬邊緣)
@@ -1527,7 +1560,9 @@ cameraData	Model	型號
 	No character style	無字元樣式
 	No Color Management	不進行色彩管理
 	No contributor data was built into this copy.	此副本未內建貢獻者資料。
+	No conversion report was recorded.	未記錄轉換報告。
 	No document open	未開啟任何文件
+	No entries on this page.	此頁沒有項目。
 	No favorite fonts yet: click the star beside a font to add it.	尚無我的最愛字體：按一下字體旁的星號即可加入。
 	No fonts match these filters.	沒有符合這些篩選條件的字體。
 	No matching settings	沒有符合的設定
@@ -1549,6 +1584,7 @@ cameraData	Model	型號
 	No Thumbnails	無縮圖
 	No tool presets.	沒有工具預設集。
 	Noise Reduction	減少雜訊
+	Nonessential data skipped	已略過非必要資料
 	Normal tip	一般筆尖
 	Not a web color: click for the nearest web color	不是網頁顏色：按一下以使用最接近的網頁顏色
 	Not enough grayscale documents for this mode.	灰階文件不足，無法使用此模式。
@@ -1584,10 +1620,12 @@ cameraData	Model	型號
 	Open a document to use the timeline.	請開啟文件以使用時間軸。
 	Open as smart object	以智慧型物件開啟
 	Open As…	開啟為…
+	Open cancelled	已取消開啟
 	Open color-less EXR as ACEScg	將無色彩空間資訊的 EXR 以 ACEScg 開啟
 	Open documents as tabs	以索引標籤開啟文件
 	Open Document…	開啟…
 	Open EXR Parts…	開啟 EXR 分段…
+	Open failed: {error}	開啟失敗：{error}
 	Open paths use centered strokes	開放路徑使用置中筆畫
 	open source	開源
 	Open the release page to choose an installer for your system.	開啟發佈頁，選擇適合您系統的安裝程式。
@@ -1668,17 +1706,6 @@ cameraData	Model	型號
 	Perspective Warp: draw planes along the image's perspective, then switch to Warp	透視彎曲：沿影像透視繪製平面，然後切換到彎曲
 	Photo Filter	相片濾鏡
 	Photo Filter…	相片濾鏡…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo 在此工作階段中無法存取系統剪貼簿。在 Wayland 上，Flatpak 沙盒會隱藏讀取其他應用程式影像所用的協定。
-	Lienzo Defaults	Lienzo 預設值
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo 在這台電腦上找到你在其他影像編輯器中的鍵盤快速鍵集 {set}：其中 {n} 個快速鍵與 Lienzo 不同。要匯入嗎？
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo 正使用 CPU 合成影像。視窗仍可能使用您的顯示卡。
-	Lienzo Manages Colors	Lienzo 管理色彩
-	Lienzo on GitHub	GitHub 上的 Lienzo
-	Lienzo Website	Lienzo 網站
-	Lienzo website	Lienzo 網站
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — 以 Rust 撰寫的開放原始碼原生影像編輯器。
-	Lienzo — Screen Color Picker	Lienzo — 螢幕取色器
 	Photography	攝影
 	Photomerge…	Photomerge…
 	Pick a different document for each channel.	請為每個色版選擇不同的文件。
@@ -1724,6 +1751,7 @@ cameraData	Model	型號
 	Posterize…	色調分離…
 	PostScript (72 points/inch)	PostScript (72 點/英吋)
 	Precise	精確
+	Precision conversion	精度轉換
 	Presentation	呈現
 	Preserve Details	保留細節
 	Preserve details	保留細節
@@ -1906,6 +1934,7 @@ fontWeight	Regular	常規
 	Resize Windows to Fit	調整視窗大小以符合
 	Resolution: {dpi} pixels/inch	解析度：{dpi} 像素/英吋
 	Resolve Missing Fonts…	解決遺失字體…
+	Resource unavailable	資源無法使用
 	Response curve	回應曲線
 	Restore	向下還原
 	Restore All	全部還原
@@ -1915,6 +1944,8 @@ fontWeight	Regular	常規
 	Restore Original Edge	恢復原始邊緣
 	Restore original size	還原原始大小
 	Restrictive (Web)	限制 (網頁)
+	Retained, not applied	已保留，未套用
+	Retention limit	保留容量限制
 	Retry GPU	重試 GPU
 	Retry GPU requires a restart. Save your work first.	重試 GPU 需要重新啟動。請先儲存您的工作。
 	Retry GPU tries the graphics processor again now.	重試 GPU 會立即再次嘗試使用圖形處理器。
@@ -2212,6 +2243,7 @@ curves	Smooth	平滑
 	Some settings could not be saved; the raws stay open	部分設定無法儲存；Raw 保持開啟
 	Sort By Name	依名稱排序
 	Source Files	來源檔案
+	Source item	來源項目
 	Source: not set ({key}-click with Clone Stamp)	來源：未設定 (使用仿製印章時 {key}+按一下)
 	Source: set	來源：已設定
 	Source: {name}	來源：{name}
@@ -2416,6 +2448,8 @@ cameraRaw	Tint	色偏
 	Unite Shapes at Overlap	交集形狀區域
 	Units & Rulers	單位和尺標
 	Units & Rulers…	單位和尺標…
+	Unknown outcome	未知結果
+	Unknown reason	未知原因
 	Unlink Layer Mask	取消連結圖層遮色片
 	Unlink the mask from the layer	取消遮色片與圖層的連結
 	Unlock: picking a preset replaces these settings	解除鎖定：選擇預設集會取代這些設定
@@ -2510,6 +2544,7 @@ cameraRaw	Whites	白色色階
 	Working…	處理中…
 	Workspace…	工作區…
 	World ready	全球通用
+	Wrap	環繞
 	Write xmp sidecars	寫入 XMP 附屬檔案
 	X	X
 	X11	X11
@@ -2526,12 +2561,14 @@ cameraRaw	Whites	白色色階
 	Zoom with trackpad pinch	以觸控板捏合縮放
 	{added}, {removed} subtracted	{added}，減去 {removed}
 	{file} is not a style library (.asl)	{file} 不是樣式庫 (.asl)
+	{first}–{last} of {total}	第 {first}–{last} 項，共 {total} 項
 	{key} to subtract	按 {key} 以減去
 	{key}-click to set the source	{key}+按一下以設定來源
 	{label} is writing the file and can no longer be canceled	{label} 正在寫入檔案，已無法取消
 	{message} ({note})	{message}（{note}）
 	{mode} Color · {bits} bit	{mode} 色彩 · {bits} 位元
 	{name} (Photoshop)	{name}（Photoshop）
+	{name} ({width} × {height})	{name}（{width} × {height}）
 	{name} can't keep everything in this document	{name} 無法保留此文件中的所有內容
 	{name} options	{name} 選項
 	{name} Properties	{name} 內容
@@ -2542,6 +2579,7 @@ cameraRaw	Whites	白色色階
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} 個檔案無法載入：{errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	此構圖記錄的 {n} 個圖層已刪除。請更新構圖，或清除警告。
 @plural	{n} layer|{n} layers	{n} 個圖層
+@plural	{n} mip level|{n} mip levels	{n} 個 Mip 層級
 	{n} of {max} sample points	{max} 個取樣點中的 {n} 個
 @plural	{n} plane|{n} planes	{n} 個平面
 @plural	{n} preset|{n} presets	{n} 個預設集

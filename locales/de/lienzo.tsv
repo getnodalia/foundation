@@ -69,6 +69,7 @@
 	A brush preset with this name already exists	Eine Pinselvorgabe mit diesem Namen ist bereits vorhanden
 	A frame supports affine transforms; select its image for perspective transforms	Ein Rahmen unterstützt affine Transformationen; für perspektivische Transformationen sein Bild auswählen
 	A frame supports affine transforms; select its image to warp it	Ein Rahmen unterstützt affine Transformationen; zum Verformen sein Bild auswählen
+	A newer report format is retained. Its details cannot be displayed.	Ein Bericht in einem neueren Format wurde aufbewahrt. Seine Details können nicht angezeigt werden.
 	A picked document is no longer a grayscale document of the same size.	Ein ausgewähltes Dokument ist kein Graustufen-Dokument derselben Größe mehr.
 	A picked document is no longer open.	Ein ausgewähltes Dokument ist nicht mehr geöffnet.
 	A save to {name} is still running; try again when it finishes	{name} wird noch gespeichert; versuchen Sie es erneut, wenn der Vorgang abgeschlossen ist
@@ -146,6 +147,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Fortsetzen erlauben
 	Allow Non-Linear History	Nicht-lineare Protokolle zulassen
 	Allow scripts to connect	Skriptverbindungen erlauben
+	Alpha Percentile	Alpha-Perzentil
+	Alpha Weighted	Alpha-gewichtet
 	Alt-click a plane to set the clone source	Alt-Klick auf eine Ebene legt die Kopierquelle fest
 	Alt-click to define a source point to clone from	Alt-Klick legt einen Quellpunkt zum Klonen fest
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Der Alt-Klick ging an die Arbeitsumgebung, die Fenster mit Alt-Ziehen verschiebt. Stelle dort die Taste zum Verschieben von Fenstern auf Super oder raste Alt unter Fenster › Modifikatortasten ein.
@@ -512,6 +515,7 @@ smartSvg	Choose the application used to edit this SVG:	Wählen Sie die Anwendung
 	Color Mixer	Farbmischer
 	Color Overlay	Farbüberlagerung
 	Color Overlay…	Farbüberlagerung…
+	Color Percentile	Farbperzentil
 	Color picker	Farbwähler
 	Color Picker (Crop Shield Color)	Farbwähler (Farbe des Freistellungsschutzes)
 	Color Picker (Fill Color)	Farbwähler (Füllfarbe)
@@ -550,6 +554,7 @@ smartSvg	Choose the application used to edit this SVG:	Wählen Sie die Anwendung
 	Cone - Inverted	Kegel - umgekehrt
 	Confirm or cancel the open action step dialog first	Bestätige oder brich zuerst den offenen Dialog des Aktionsschritts ab
 	Conform	Anpassen
+	Connectivity	Nachbarschaft
 	Consolidate All to Here	Alle hier zusammenfassen
 	Consolidate All to Tabs	Alle in Registerkarten zusammenfassen
 	Constant	Konstant
@@ -577,6 +582,7 @@ smartSvg	Choose the application used to edit this SVG:	Wählen Sie die Anwendung
 	Control port	Steuerungsport
 	Control:	Steuerung:
 	Conté Crayon	Conté-Kreide
+	Conversion not implemented	Konvertierung nicht implementiert
 	Convert for Smart Filters	Für Smart-Filter konvertieren
 	Convert Point Tool	Punkt-umwandeln-Werkzeug
 	Convert to Embedded	In eingebettetes Smart-Objekt konvertieren
@@ -729,6 +735,7 @@ smartSvg	Choose the application used to edit this SVG:	Wählen Sie die Anwendung
 	Data Sets…	Datensätze…
 cameraData	Date Taken	Aufnahmedatum
 	Day For Night	Tag für Nacht
+	DDS Import	DDS-Import
 	DDS Options	DDS-Optionen
 	De-Interlace…	De-Interlace…
 	Decontaminate	Dekontaminieren
@@ -812,6 +819,7 @@ cameraData	Date Taken	Aufnahmedatum
 	Disable Filter Mask	Filtermaske deaktivieren
 	Disable Layer Mask	Ebenenmaske deaktivieren
 	Disable Smart Filters	Smart-Filter deaktivieren
+	Disc	Kreisförmige Nachbarschaft
 	Discard Layers and Save a Copy	Ebenen verwerfen und Kopie speichern
 	Discard the embedded profile (don't color manage)	Eingebettetes Profil verwerfen (keine Farbverwaltung)
 	Discontiguous	Nicht benachbart
@@ -889,6 +897,7 @@ cameraData	Date Taken	Aufnahmedatum
 	Dust & Scratches…	Staub und Kratzer…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dynamische Farbregler
+	Each	Jeder Kanal
 	East asian	Ostasiatisch
 	East Asian Features	Ostasiatische Funktionen
 	Edge Detection	Kantenerkennung
@@ -1067,6 +1076,7 @@ cameraData	F-Stop	Blende
 	Flatten Image	Bild auf eine Ebene reduzieren
 	Flip Canvas Horizontal	Zeichenfläche horizontal spiegeln
 	Flip Canvas Vertical	Zeichenfläche vertikal spiegeln
+	Flip vertically	Vertikal spiegeln
 	Flip X	X spiegeln
 	Flip X Jitter	X-Spiegel-Schwankung
 	Flip Y	Y spiegeln
@@ -1282,12 +1292,14 @@ cameraData	Focal Length (35 mm)	Brennweite (35 mm)
 	Import brushes (.abr)	Pinsel (.abr) importieren
 	Import Brushes…	Pinsel importieren…
 	Import Brushes… (.abr or image)	Pinsel importieren… (.abr oder Bild)
+	Import Conversion Report	Import-Konvertierungsbericht
 	Import Image…	Bild importieren…
 	Import keyboard shortcuts?	Tastaturbefehle importieren?
 	Import Presets	Vorgaben importieren
 	Import Shortcuts…	Tastaturbefehle importieren…
 	Import Styles…	Stile importieren…
 	Import Swatches…	Farbfelder importieren…
+	Import-time outcomes. Editing uses native Lienzo rules.	Ergebnisse zum Importzeitpunkt. Die Bearbeitung folgt den nativen Regeln von Lienzo.
 	Imported	Importiert
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{n} Pinsel aus {group} importiert|{n} Pinsel aus {group} importiert
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{n} Tastaturbefehle aus {file} importiert. Mit OK übernehmen.
@@ -1346,6 +1358,7 @@ cameraData	Focal Length (35 mm)	Brennweite (35 mm)
 	Invalid guide layout	Ungültiges Hilfslinien-Layout
 	Invalid nested file drop	Ungültiges verschachteltes Ablegen einer Datei
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Ungültige Zahleneingabe. Es ist eine ganze Zahl zwischen {min}% und {max}% erforderlich. Der vorherige Wert wurde eingesetzt.
+	Invalid optional data	Ungültige optionale Daten
 	Invalid {mode} profile	Ungültiges {mode}-Profil
 	Inverse	Umkehren
 	Invert All	Alle invertieren
@@ -1405,6 +1418,7 @@ fontWeight	Italic	Kursiv
 	Layer from Background…	Ebene aus Hintergrund…
 	Layer Knocks Out Drop Shadow	Ebene stanzt den Schlagschatten aus
 	Layer Mask	Ebenenmaske
+	Layer mask	Ebenenmaske
 	Layer Mask Display Options…	Anzeigeoptionen für Ebenenmasken…
 	Layer Mask Hides Effects	Ebenenmaske blendet Effekte aus
 	Layer Style	Ebenenstil
@@ -1434,6 +1448,18 @@ cameraData	Lens	Objektiv
 	Lens Flare…	Objektivreflex…
 	Level Based	Stufenbasiert
 	Levels	Tonwertkorrektur
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (interner Editor)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo kann in dieser Sitzung nicht auf die Systemzwischenablage zugreifen. Unter Wayland verbirgt eine Flatpak-Sandbox das Protokoll, über das Bilder aus anderen Apps gelesen werden.
+	Lienzo Defaults	Lienzo-Standard
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo hat auf diesem Computer deinen Tastaturbefehlssatz {set} aus einem anderen Bildbearbeitungsprogramm gefunden: {n} seiner Tastaturbefehle weichen von denen in Lienzo ab. Importieren?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo nutzt den CPU-Bildkompositor. Das Fenster kann weiterhin deinen Grafikadapter verwenden.
+	Lienzo Manages Colors	Lienzo verwaltet die Farben
+	Lienzo on GitHub	Lienzo auf GitHub
+	Lienzo Website	Lienzo-Website
+	Lienzo website	Lienzo-Website
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — ein nativer Open-Source-Bildeditor, geschrieben in Rust.
+	Lienzo — Screen Color Picker	Lienzo — Bildschirmfarbenauswahl
 cameraRaw	Light	Licht
 fontWeight	Light	Leicht
 	Light Intensity	Light Intensity
@@ -1482,6 +1508,7 @@ fontWeight	Light	Leicht
 	Load settings from a Camera Raw .xmp file	Einstellungen aus einer Camera-Raw-.xmp-Datei laden
 	Load Settings…	Einstellungen laden…
 	Load the brush after each stroke	Pinsel nach jedem Strich laden
+	Load transparency as alpha channel	Transparenz als Alphakanal laden
 	Loaded contours from {file}	Konturen aus {file} geladen
 	Loaded RAW Develop settings from {file}	RAW-Entwicklung-Einstellungen aus {file} geladen
 	Loaded RAW Develop settings from {file} ({n} not supported)	RAW-Entwicklung-Einstellungen aus {file} geladen ({n} nicht unterstützt)
@@ -1603,6 +1630,7 @@ fontWeight	Medium	Medium
 	Minimum Diameter	Minimaler Durchmesser
 	Minimum Roundness	Minimale Rundung
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmaps als eigene Ebenen
 	Missing delete command	Löschbefehl fehlt
 	Missing glyph protection	Schutz vor fehlenden Glyphen
 	Miter	Gehrung
@@ -1647,8 +1675,14 @@ cameraData	Model	Modell
 	Multiple Flames Various Length	Mehrere Flammen, unterschiedliche Längen
 	My Brushes	Meine Pinsel
 	name	Name
+	Native approximation	Native Annäherung
+	Native capability limit	Grenze der nativen Funktionen
+	Native equivalent	Natives Äquivalent
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Natives Ziehen und Ablegen von Dateien wird unter Wayland noch nicht unterstützt. Nutze Datei › Öffnen oder kopiere das Bild im Dateimanager und füge es mit {paste} ein.
 	Native file drag-and-drop is unavailable	Natives Ziehen und Ablegen von Dateien ist nicht verfügbar
+	Native layer {id} (removed; historical reference)	Native Ebene {id} (entfernt; historischer Verweis)
+	Native layer: {name}	Native Ebene: {name}
+	Native rules	Native Regeln
 	Nearest	Nächster Nachbar
 	Nearest Neighbor	Nächster Nachbar
 	Nearest neighbor	Nächster Nachbar
@@ -1705,6 +1739,8 @@ cameraData	Model	Modell
 layerLabel	No Color	Keine Farbe
 	No Color Management	Keine Farbverwaltung
 	No contributor data was built into this copy.	In diese Kopie wurden keine Mitwirkendendaten eingebaut.
+	No conversion report was recorded.	Es wurde kein Konvertierungsbericht aufgezeichnet.
+	No entries on this page.	Keine Einträge auf dieser Seite.
 	No favorite fonts yet: click the star beside a font to add it.	Noch keine favorisierten Schriften: Klicken Sie auf den Stern neben einer Schrift, um sie hinzuzufügen.
 	No fonts match these filters.	Keine Schriften entsprechen diesen Filtern.
 	No matching settings	Keine passenden Einstellungen
@@ -1727,6 +1763,7 @@ layerLabel	No Color	Keine Farbe
 	No tool presets.	Keine Werkzeugvorgaben.
 	Noise Reduction	Rauschreduzierung
 	None	Ohne
+	Nonessential data skipped	Nicht notwendige Daten übersprungen
 	Normal tip	Normale Spitze
 	Not a web color: click for the nearest web color	Keine Webfarbe: Klicken für die nächstliegende Webfarbe
 	Not enough grayscale documents for this mode.	Nicht genug Graustufen-Dokumente für diesen Modus.
@@ -1765,10 +1802,12 @@ layerLabel	No Color	Keine Farbe
 	Open a document to use the timeline.	Öffne ein Dokument, um die Zeitleiste zu nutzen.
 	Open as smart object	Als Smart-Objekt öffnen
 	Open As…	Öffnen als…
+	Open cancelled	Öffnen abgebrochen
 	Open color-less EXR as ACEScg	Farbangabenloses EXR als ACEScg öffnen
 	Open documents as tabs	Dokumente als Registerkarten öffnen
 	Open Document…	Öffnen…
 	Open EXR Parts…	EXR-Teile öffnen…
+	Open failed: {error}	Öffnen fehlgeschlagen: {error}
 	Open paths use centered strokes	Offene Pfade verwenden zentrierte Konturen
 	open source	Open Source
 	Open the release page to choose an installer for your system.	Öffnen Sie die Versionsseite und wählen Sie ein Installationspaket für Ihr System.
@@ -1859,18 +1898,6 @@ smartSvg	Other application	Andere Anwendung
 	Perspective Warp: draw planes along the image's perspective, then switch to Warp	Perspektivische Verkrümmung: zeichne Flächen entlang der Bildperspektive, wechsle dann zu Verkrümmen
 	Photo Filter	Foto-Filter
 	Photo Filter…	Foto-Filter…
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (interner Editor)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo kann in dieser Sitzung nicht auf die Systemzwischenablage zugreifen. Unter Wayland verbirgt eine Flatpak-Sandbox das Protokoll, über das Bilder aus anderen Apps gelesen werden.
-	Lienzo Defaults	Lienzo-Standard
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo hat auf diesem Computer deinen Tastaturbefehlssatz {set} aus einem anderen Bildbearbeitungsprogramm gefunden: {n} seiner Tastaturbefehle weichen von denen in Lienzo ab. Importieren?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo nutzt den CPU-Bildkompositor. Das Fenster kann weiterhin deinen Grafikadapter verwenden.
-	Lienzo Manages Colors	Lienzo verwaltet die Farben
-	Lienzo on GitHub	Lienzo auf GitHub
-	Lienzo Website	Lienzo-Website
-	Lienzo website	Lienzo-Website
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — ein nativer Open-Source-Bildeditor, geschrieben in Rust.
-	Lienzo — Screen Color Picker	Lienzo — Bildschirmfarbenauswahl
 	Photography	Fotografie
 	Photomerge…	Photomerge…
 	Pick a different document for each channel.	Wählen Sie für jeden Kanal ein anderes Dokument.
@@ -1920,6 +1947,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (interner Editor)
 	Posterize…	Posterisieren…
 	PostScript (72 points/inch)	PostScript (72 Punkte/Zoll)
 	Precise	Präzise
+	Precision conversion	Präzisionskonvertierung
 	Presentation	Präsentation
 	Preserve Details	Details erhalten
 	Preserve details	Details erhalten
@@ -2121,6 +2149,7 @@ fontWeight	Regular	Normal
 	Resize Windows to Fit	Fenstergröße anpassen
 	Resolution: {dpi} pixels/inch	Auflösung: {dpi} Pixel/Zoll
 	Resolve Missing Fonts…	Fehlende Schriften beheben…
+	Resource unavailable	Ressource nicht verfügbar
 	Response curve	Reaktionskurve
 	Restore All	Alle wiederherstellen
 	Restore All Frames	Alle Frames wiederherstellen
@@ -2129,6 +2158,8 @@ fontWeight	Regular	Normal
 	Restore Original Edge	Ursprüngliche Kante wiederherstellen
 	Restore original size	Originalgröße wiederherstellen
 	Restrictive (Web)	Restriktiv (Web)
+	Retained, not applied	Aufbewahrt, nicht angewendet
+	Retention limit	Aufbewahrungsgrenze
 	Reticulation	Netzbildung
 	Retry GPU	GPU erneut versuchen
 	Retry GPU requires a restart. Save your work first.	GPU erneut versuchen erfordert einen Neustart. Speichere zuerst deine Arbeit.
@@ -2457,6 +2488,7 @@ curves	Smooth	Glätten
 	Source Channel	Quellkanal
 	Source Files	Quelldateien
 	Source Invert	Quelle invertieren
+	Source item	Quellelement
 	Source1 Channel	Kanal der Quelle 1
 	Source1 Invert	Quelle 1 invertieren
 	Source2 Channel	Kanal der Quelle 2
@@ -2701,6 +2733,8 @@ fontWeight	Thin	Haarfein
 	Unite Shapes at Overlap	Schnittmenge der Formen
 	Units & Rulers	Einheiten & Lineale
 	Units & Rulers…	Einheiten & Lineale…
+	Unknown outcome	Unbekanntes Ergebnis
+	Unknown reason	Unbekannter Grund
 	Unlink Layer Mask	Verknüpfung der Ebenenmaske aufheben
 	Unlink the mask from the layer	Maskenverknüpfung mit der Ebene lösen
 	Unlock: picking a preset replaces these settings	Entsperren: das Wählen einer Vorgabe ersetzt diese Einstellungen
@@ -2840,6 +2874,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Akt
 	Zoom with trackpad pinch	Zoomen mit Trackpad-Aufziehen
 	{added}, {removed} subtracted	{added}, {removed} abgezogen
 	{file} is not a style library (.asl)	{file} ist keine Stilbibliothek (.asl)
+	{first}–{last} of {total}	{first}–{last} von {total}
 	{index} of {total}	{index} von {total}
 	{key} to subtract	{key} zum Abziehen
 	{key}-click to set the source	{key}-Klick setzt die Quelle
@@ -2847,6 +2882,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Akt
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	{mode}-Farbe · {bits} Bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} kann nicht alles in diesem Dokument erhalten
 	{name} options	{name} Optionen
 	{name} Properties	{name}-Eigenschaften
@@ -2857,6 +2893,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Akt
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} Datei konnte nicht geladen werden: {errors}|{n} Dateien konnten nicht geladen werden: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} von dieser Komposition erfasste Ebene wurde gelöscht. Aktualisiere die Komposition oder lösche die Warnung.|{n} von dieser Komposition erfasste Ebenen wurden gelöscht. Aktualisiere die Komposition oder lösche die Warnung.
 @plural	{n} layer|{n} layers	{n} Ebene|{n} Ebenen
+@plural	{n} mip level|{n} mip levels	{n} Mip-Level|{n} Mip-Levels
 	{n} of {max} sample points	{n} von {max} Messpunkten
 @plural	{n} plane|{n} planes	{n} Fläche|{n} Flächen
 @plural	{n} preset|{n} presets	{n} Vorgabe|{n} Vorgaben

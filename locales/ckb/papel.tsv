@@ -49,6 +49,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	ناکرێت دڵخوازێک بگوازرێتەوە بۆ ناو خۆی
 	A button	دوگمە
+template	A calm two-column page about you	پەڕەیەکی ئارام بە دوو ستوون دەربارەی تۆ
+template	A clean letterhead and a page to write on	سەرنامەیەکی پاک و پەڕەیەک بۆ نووسین
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	بەرنامەیەکی PDF ی سەرچاوە-کراوە کە بە Rust نووسراوە و بە شێوازی ژووری پاک دروستکراوە. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	ڕەنگێک لەم پەڕەیەدا نەتوانرا هەژمار بکرێت و بە ڕەنگێکی جێگرەوە نیشان دەدرێت.
 	A cover on the scanner is open.	A cover on the scanner is open.
@@ -57,6 +59,7 @@
 	A document needs at least one page: copy instead	بەڵگەنامە لانیکەم پێویستی بە یەک پەڕەیە: لە جیاتی ئەوە کۆپی بکە
 	A font isn't embedded	فۆنتێک تێکەڵ نەکراوە
 	A form field has additional actions	خانەیەکی فۆڕم کرداری زیادەی هەیە
+template	A landscape page to recognise an achievement	پەڕەیەکی ئاسۆیی بۆ ناسینەوەی دەستکەوتێک
 	A link	بەستەر
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	لۆگۆ یان ناوێک لە لای چەپی بازدەرەکان، لەو شوێنەی شریتی ناونیشان پیشانی دەدا: هی Papel یان هی کۆمپانیاکەت.
@@ -69,6 +72,7 @@
 	A stream refers to an external file	لێشاوێک ئاماژە بە فایلێکی دەرەکی دەکات
 	A stream uses LZW compression	لێشاوێک پەستاندنی LZW بەکاردەهێنێت
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	کورتەکە ئامانج و شێوازی خشتەکە وەسف دەکات. بۆ هەر خشتەیەک تایبەتمەندییەکی Summary زیاد بکە.
+template	A week of hours, day by day	هەفتەیەک کاتژمێر، ڕۆژ بە ڕۆژ
 	A {} action isn't allowed	کرداری {} ڕێگەپێنەدراوە
 	A {} annotation has additional actions	تێبینیی {} کرداری زیاتری هەیە
 	A {} annotation has no appearance stream	تێبینیی {} لێشاوی دەرکەوتنی نییە
@@ -246,6 +250,7 @@
 	An embedded file has no AFRelationship	فایلێکی تێخراو هیچ AFRelationshipی نییە
 	An image asks to be interpolated	وێنەیەک داوای نێوانپڕکردن دەکات
 	An image has alternates or OPI information	وێنەیەک بدیل یان زانیاری OPI هەیە
+template	An offer with terms and a place to accept it	پێشنیارێک لەگەڵ مەرج و شوێنێک بۆ قبوڵکردنی
 	An open-source PDF workbench — local, private, and scriptable.	مێزێکی کاری سەرچاوەکراوە بۆ PDF — ناوخۆیی، تایبەت و بەرنامەڕێژکراو.
 	and {n} more	و {n}ی تر
 	Angle	گۆشە
@@ -296,6 +301,7 @@ calendar date	April	نیسان
 	Attachments	پێوەکراوەکان
 	Attachments panel	پانێڵی پێوەکراوەکان
 	Attachments Panel and Page	پانێڵی پێوەکراوەکان و پەڕە
+template	Attendees, decisions and who does what by when	ئامادەبووان، بڕیارەکان و کێ چی دەکات و کەی
 	Audit space usage	وردبینیکردنی بەکارهێنانی بۆشایی
 	Audit space usage…	پشکنینی بەکارهێنانی بۆشایی…
 	August	ئاب
@@ -368,6 +374,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Bring your own model (off by default)	مۆدێلی خۆت بهێنە (بە بنەڕەت کوژاوەتەوە)
 	Browser's print dialog	دیالۆگی چاپکردنی وێبگەڕ
 	Browse…	گەڕان…
+template	Business	بازرگانی
 	Butt	تەخت
 	Button	دوگمە
 	Button is checked by default	دوگمەکە بە بنەڕەت هەڵبژێردراوە
@@ -378,6 +385,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Calculate	ژمێرکاریکردن
 	Calibrate from two points	کالیبرەکردن لە دوو خاڵەوە
 	Callout	بالۆن
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	پەڕە ئامادەکراو و ئارامەکان کە دەتوانیت یەکسەر پڕیان بکەیتەوە. هەریەکەیان PDFـێکی ئاسایییە لەگەڵ خانەی فۆرمی ڕاستەقینە.
 	Can't be read: {e}	ناخوێنرێتەوە: {e}
 	Cancel	هەڵوەشاندنەوە
 	Cancel drawing	هەڵوەشاندنەوەی وێنەکێشان
@@ -396,6 +404,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Centre	ناوەڕاست
 	Centre point	خاڵی ناوەند
 	Centre points	خاڵەکانی ناوەند
+template	Certificate	بڕوانامە
 	Certificate authority	دەسەڵاتی بڕوانامە
 	Certificate Signing	واژووکردنی بڕوانامە
 	Certificate Viewer	بینەری بڕوانامە
@@ -462,6 +471,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Checking Options ({on} of 32 in all categories)	هەڵبژاردەکانی پشکنین ({on} لە 32 لە هەموو پۆلەکاندا)
 	Checking pages…	پشکنینی پەڕەکان…
 	Checking the scanner…	Checking the scanner…
+template	Checklist	لیستی پشکنین
 	Checkmark	نیشانەی ڕاست
 	Choose a digital ID.	ناسنامەیەکی دیجیتاڵی هەڵبژێرە.
 	Choose a file…	هەڵبژاردنی فایلێک…
@@ -591,6 +601,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Connected lines	هێڵی بەیەکەوەبەستراو
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	کۆنسۆڵ
+template	Contact details, choices and a signature	زانیاری پەیوەندی، هەڵبژاردنەکان و واژۆ
 	Content copying	کۆپیکردنی ناوەڕۆک
 	Content copying for accessibility	کۆپیکردنی ناوەڕۆک بۆ دەستڕاگەیشتن
 	Content Streams	لێشاوەکانی ناوەڕۆک
@@ -711,6 +722,7 @@ certificate	Basic constraints	سنووردارکردنە بنەڕەتییەکا�
 	Crop pages	بڕینەوەی پەڕەکان
 	Cross	نیشانەی هەڵە
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	وشەی سەرەکی، تێبینی و پوختە لە سێ ناوچەدا
 	Currency symbol:	هێمای دراو:
 	Current page	پەڕەی ئێستا
 	Current page ({n})	پەڕەی ئێستا ({n})
@@ -860,6 +872,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	پێکهاتەی بەڵگەنامەکە ڕیزبەندییەکی لۆژیکیی خوێندنەوە دابین دەکات
 	Document Title	ناونیشانی بەڵگەنامە
 	Document title is showing in title bar	ناونیشانی بەڵگەنامەکە لە شریتی ناونیشاندا پیشان دەدرێت
+	Document: {name}	بەڵگەنامە: {name}
 	Documents	بەڵگەنامەکان
 	Documents and view	بەڵگەنامەکان و بینین
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	ئەو بەڵگەنامانەی زیاتر لە 20 پەڕەیان هەیە پێویستیان بە دڵخوازە بۆ ڕێنیشاندان. بۆ بەشە سەرەکییەکان دڵخواز زیاد بکە.
@@ -1008,6 +1021,7 @@ key	Esc	Esc
 	Expand tag	فراوانکردنی تاگ
 	Expand top-level bookmarks	فراوانکردنی دڵخوازەکانی ئاستی سەرەوە
 	Expand {folder}	کردنەوەی {folder}
+template	Expense report	ڕاپۆرتی خەرجی
 	Explain	ڕوونکردنەوە
 	Export	هەناردەکردن
 	Export & Convert	هەناردەکردن و گۆڕین
@@ -1196,6 +1210,7 @@ calendar date	February	شوبات
 	Format text	فۆرماتکردنی دەق
 	Format:	فۆرمات:
 	Forms	فۆڕمەکان
+template	Forms	فۆرمەکان
 	Forms & Signatures	فۆڕمەکان و واژووەکان
 	Forms and signing	فۆڕمەکان و واژۆکردن
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	فۆرمولەکان و توخمە نادەقییە هاوشێوەکان پێویستیان بە دەقی جێگرەوە هەیە. دەقی جێگرەوەیان بۆ زیاد بکە.
@@ -1264,8 +1279,8 @@ calendar weekday	Fr	هەینی
 	Hide layer	شاردنەوەی چین
 	Hide menu bar	شاردنەوەی شریتی پێڕست
 	Hide Others	شاردنەوەی ئەوانی تر
-	Hide password	شاردنەوەی وشەی نهێنی
 	Hide Papel	شاردنەوەی Papel
+	Hide password	شاردنەوەی وشەی نهێنی
 	Hide template {name}	شاردنەوەی قاڵبی {name}
 	Hide toolbars	شاردنەوەی شریتەکانی ئامراز
 	Hide window controls	شاردنەوەی کۆنترۆڵەکانی پەنجەرە
@@ -1366,6 +1381,7 @@ certificate	Intended usage	بەکارهێنانی مەبەستدار
 	Inverted page background	پاشخانی لاپەڕەی پێچەوانەکراو
 	Inverted text	دەقی پێچەوانەکراو
 	Invisible Rectangle	لاکێشەی نادیار
+template	Invoice	پسولە
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	خشتە ناڕێکەکان ڕێنیشاندانی خانەکان شێواو دەکەن. بە هەر ڕیزێک هەمان ژمارەی خانە بدە (بە ژماردنی درێژبوونەوەکان).
 	is available	بەردەستە
 	is not available yet	هێشتا بەردەست نییە
@@ -1382,6 +1398,8 @@ certificate	Issuer	دەرکەر
 	Italic	لار
 	Item List	پێڕستی بابەتەکان
 	Item:	بابەت:
+template	Itemised expenses with a total to approve	خەرجی ورد لەگەڵ کۆی گشتی بۆ پەسەندکردن
+template	Itemised, with totals and payment notes	بە ورد، لەگەڵ کۆی گشتی و تێبینی پارەدان
 	Items marked Ready work today.	بابەتە نیشانەکراوەکانی «ئامادە» ئەمڕۆ کاردەکەن
 	its alternate text is inside another element's and will never be read	دەقی جێگرەوەکەی لەناو دەقی توخمێکی ترە و هەرگیز ناخوێنرێتەوە
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.
@@ -1391,8 +1409,8 @@ calendar date	January	کانوونی دووەم
 	JavaScript	JavaScript
 	JavaScript Console	کۆنسۆڵی JavaScript
 	JavaScript console…	کۆنسۆڵی JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript کوژاوەتەوە (هەڵبژاردەکان > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript کوژاوەتەوە (هەڵبژاردەکان → JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript کوژاوەتەوە (هەڵبژاردەکان > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript لەلایەن بەڕێوەبەرەکەتەوە کوژاوەتەوە.
 	JavaScript, e.g. getField("total").value	JavaScript، بۆ نموونە getField("total").value
 	JBIG2 (lossless)	JBIG2 (بێ لەدەستدان)
@@ -1454,6 +1472,7 @@ certificate	Key usage	بەکارهێنانی کلیل
 	Left out: {names}	دەرکرا: {names}
 	Left:	چەپ:
 	less than a minute left	کەمتر لە خولەکێک ماوە
+template	Letter	نامە
 	LI must be a child of L	LI دەبێت منداڵی L بێت
 	Light	ڕووناک
 	Light blue	شینی کاڵ
@@ -1564,6 +1583,7 @@ calendar date	May	ئایار
 	Measurement snapping	لکاندنی پێوانە
 	Measuring tool	ئامرازی پێوانەکردن
 	Medium	مامناوەند
+template	Meeting minutes	کۆتایی کۆبوونەوە
 	Menu	پێڕست
 	Merge all windows	یەکخستنی هەموو پەنجەرەکان
 	Merge data files into spreadsheet…	یەکخستنی فایلەکانی داتا لە خشتەی داتا…
@@ -1930,6 +1950,17 @@ animation effects	On	چالاک
 	Panel layout could not be restored: {error}	شێوازی پانێڵەکان نەگەڕێنرایەوە: {error}
 	Panel move was not applied: {error}	گواستنەوەی پانێڵ جێبەجێ نەکرا: {error}
 	Panels	پانێڵەکان
+	Papel can't check this signature yet: {}.	Papel هێشتا ناتوانێت ئەم واژووە پشکنی بکات: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel بە شێوەی ئاسایی دانەخرا. ئەم بەڵگەنامانە گۆڕانکارییان هەبوو کە بە شێوەی خۆکار پاشەکەوت کرابوون:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel بەبێ پڕۆسێسەری گرافیک وێنە دەکێشێت، بۆیە لەوانەیە هێواش بێت. نوێکردنەوەی درایڤەری گرافیک لەوانەیە یارمەتیدەر بێت.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel بەدوای ئەو کتێبخانانەدا دەگەڕێت کە دروستکەرانی ئامێر دایدەمەزرێنن. تەنها ئەگەر ئامێرەکەت نەدۆزرایەوە یەکێک هەڵبژێرە.
+	Papel on GitHub	Papel لە GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel پەڕەی دابینکەر دەکاتەوە، لەوێ بە CPF و PIN و کۆدی یەکجاری دەچیتە ژوورەوە.
+	Papel web page	لاپەڕەی وێبی Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel بەبێ ئینتەرنێت کار دەکات. نە پێوانەی دوورەوە، نە هەژمار و نە پێواژۆی هەور هەیە مەگەر دابینکەرێک زیاد بکەیت.
+	Papel {c} is up to date.	Papel {c} نوێکراوەتەوە.
+	Papel {v} is available.	Papel {v} بەردەستە.
+	Papel's own	هی Papel
 	Paper:	کاغەز:
 	Part of	بەشێک لە
 	Part of this page isn't shown: its content goes past the most Papel draws for one page.	بەشێک لەم پەڕەیە نیشان نادرێت: ناوەڕۆکەکەی لە زۆرترین ئەوەی Papel بۆ یەک پەڕە دەیکێشێت تێدەپەڕێت.
@@ -1958,22 +1989,12 @@ animation effects	On	چالاک
 	PDF, images and text	PDF و وێنە و دەق
 	PDF, images, text and Office documents	PDF، وێنە، دەق و بەڵگەنامەکانی Office
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel هێشتا ناتوانێت ئەم واژووە پشکنی بکات: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel بە شێوەی ئاسایی دانەخرا. ئەم بەڵگەنامانە گۆڕانکارییان هەبوو کە بە شێوەی خۆکار پاشەکەوت کرابوون:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel بەبێ پڕۆسێسەری گرافیک وێنە دەکێشێت، بۆیە لەوانەیە هێواش بێت. نوێکردنەوەی درایڤەری گرافیک لەوانەیە یارمەتیدەر بێت.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel بەدوای ئەو کتێبخانانەدا دەگەڕێت کە دروستکەرانی ئامێر دایدەمەزرێنن. تەنها ئەگەر ئامێرەکەت نەدۆزرایەوە یەکێک هەڵبژێرە.
-	Papel on GitHub	Papel لە GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel پەڕەی دابینکەر دەکاتەوە، لەوێ بە CPF و PIN و کۆدی یەکجاری دەچیتە ژوورەوە.
-	Papel web page	لاپەڕەی وێبی Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel بەبێ ئینتەرنێت کار دەکات. نە پێوانەی دوورەوە، نە هەژمار و نە پێواژۆی هەور هەیە مەگەر دابینکەرێک زیاد بکەیت.
-	Papel {c} is up to date.	Papel {c} نوێکراوەتەوە.
-	Papel {v} is available.	Papel {v} بەردەستە.
-	Papel's own	هی Papel
 	People may need more time to respond. Check that nothing has a time limit.	لەوانەیە خەڵک پێویستیان بە کاتی زیاتر بێت بۆ وەڵامدانەوە. دڵنیابە هیچ شتێک سنووری کاتی نییە.
 	Percentage	ڕێژەی سەدی
 	Perimeter	چێوە
 	Permissions password	وشەی نهێنیی مۆڵەتەکان
 	Permitted actions after certifying	کردارە ڕێگەپێدراوەکان دوای بڕوانامەدان
+template	Personal	کەسی
 	Phone Number	ژمارەی تەلەفۆن
 	Phone Numbers	ژمارەکانی تەلەفۆن
 	Photo	وێنە
@@ -2069,6 +2090,7 @@ animation effects	On	چالاک
 	Private data of other applications	داتای تایبەتی بەرنامەکانی تر
 	Producer	بەرهەمهێنەر
 	product (x)	ئەنجامی لێکدان (x)
+template	Proof of payment, with the way it was paid	بەڵگەی پارەدان لەگەڵ شێوازی پارەدان
 	Properties…	تایبەتمەندییەکان…
 	Protect	پاراستن
 	Protect & Standardize	پاراستن و ستانداردکردن
@@ -2086,6 +2108,7 @@ certificate	Public key	کلیلی گشتی
 	Quality	کوالیتی
 	Quit Papel	دەرچوون لە Papel
 	Quit {app}	دەرچوون لە {app}
+template	Quote	نرخاندن
 	Radio	دوگمەی هەڵبژاردن
 	Radio button	دوگمەی هەڵبژاردن
 	Radio Button Properties	تایبەتمەندییەکانی دوگمەی هەڵبژاردن
@@ -2102,6 +2125,7 @@ certificate	Public key	کلیلی گشتی
 	Reason	هۆکار
 	Reason: 	هۆکار: 
 	Reassign	دووبارە دیاریکردن
+template	Receipt	وەسڵ
 	Recent	دواییەکان
 	Recent colours	ڕەنگە دواییەکان
 	Recent files to keep	Recent files to keep
@@ -2144,6 +2168,7 @@ certificate	Public key	کلیلی گشتی
 	Refresh	نوێکردنەوە
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	فۆرمی تۆمارکردن
 	Regularity	ڕێکی
 	Rejected	ڕەتکراوە
 	Reliable character encoding is provided	کۆدکردنی پیتی جێی متمانە دابین کراوە
@@ -2302,6 +2327,7 @@ certificate	Public key	کلیلی گشتی
 	Run form script	جێبەجێکردنی سکریپتی فۆڕم
 	Run JavaScript	جێبەجێکردنی JavaScript
 	Running action… file {d} of {t}	لە جێبەجێکردنی کرداردایە… فایلی {d} لە {t}
+template	Résumé	سیڤی
 calendar weekday	Sa	شەممە
 	Same as interface	وەک ڕووکار
 	Same as interface ({language})	وەک ڕووکارەکە ({language})
@@ -2489,6 +2515,7 @@ certificate	Serial number	ژمارەی زنجیرەیی
 	Set to zero	دانان بە سفر
 	Settings	ڕێکخستنەکان
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	حەوت ڕۆژ و شوێنێک بۆ ئەوەی گرنگە
 	SHA-1 digest	هاشی SHA-1
 certificate	SHA-1 digest	هاشی SHA-1
 	SHA-256 digest	هاشی SHA-256
@@ -2625,6 +2652,7 @@ key	Space	بۆشایی
 	Start	دەستپێک
 action wizard	Start	دەستپێکردن
 	Start Checking	دەستپێکردنی پشکنین
+template	Start from a template	لە قاڵبێکەوە دەست پێبکە
 	Start page number	ژمارەی پەڕەی دەستپێک
 	Status	دۆخ
 	Steps	هەنگاوەکان
@@ -2642,6 +2670,7 @@ action wizard	Start	دەستپێکردن
 	Stroke colour	ڕەنگی هێڵ
 	Strong	بەهێز
 	Structure Info	زانیاری پێکهاتە
+template	Study notes	تێبینی خوێندن
 	Style	شێواز
 calendar weekday	Su	یەکشەممە
 	Subject	بابەت
@@ -2938,6 +2967,7 @@ calendar weekday	Th	پێنجشەممە
 	This document is trying to open a local file:	ئەم بەڵگەنامەیە هەوڵی کردنەوەی فایلێکی ناوخۆیی دەدات:
 	This document isn't in a folder yet: save it first	ئەم بەڵگەنامەیە هێشتا لە هیچ فۆڵدەرێکدا نییە: سەرەتا پاشەکەوتی بکە
 	This document isn't password-protected	ئەم بەڵگەنامەیە بە وشەی نهێنی پارێزراو نییە
+	This document's script is asking	سکریپتی ئەم بەڵگەنامەیە دەپرسێت
 	This drawing exceeds the snapping limit; only the first paths are used.	ئەم وێنەکێشانە لە سنووری لکاندن تێدەپەڕێت؛ تەنها ڕێڕەوە سەرەتاییەکان بەکاردەهێنرێن.
 	This field is locked. Unlock it to change its properties.	ئەم خانەیە قفڵ کراوە. بیکەرەوە بۆ گۆڕینی تایبەتمەندییەکانی.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	فۆنتی ئەم خانەیە ناتوانێت «{c}» بکێشێت ({code})، بۆیە Papel لە جێگاکەیدا ? پیشان دەدات. بەهاکە پاشەکەوتکراوە، و بینەرەکانی تری PDF خانەکە لەسەر ئەو دووبارە دەکێشنەوە.
@@ -2966,15 +2996,18 @@ calendar weekday	Th	پێنجشەممە
 	This PDF uses the unsupported {s} action.	ئەم PDFە کرداری {s}ی پشتگیرینەکراو بەکار دەهێنێت.
 	This printer offers no settings of its own.	ئەم چاپکەرە هیچ ڕێکخستنێکی تایبەتی خۆی نییە.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	درایڤەری ئەم چاپکەرە ڕێکخستنە دوولایەکان لە بەرنامەکانی ترەوە وەرناگرێت، بۆیە ڕێکخستنی خۆی جێبەجێ دەکرێت. لە «تایبەتمەندییەکان» بیگۆڕە…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	ئەم داواکارییە لە بەڵگەنامەکەوە هاتووە، نەک لە Papel. تەنها ئەگەر متمانەت بەم بەڵگەنامەیە هەیە وشەی نهێنی بنووسە.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	ئەم واژووە RIPEMD-160 بەکاردەهێنێت، ئەلگۆریتمێکی هاشی کۆنی 160-بیتی کە چیتر بۆ واژووەکان پێشنیار ناکرێت. هێشتا پشتڕاست دەکرێتەوە، بەڵام نابێت پشتی پێ ببەستریت.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	ئەم واژووە SHA-1 بەکاردەهێنێت، ئەلگۆریتمێکی هاشی لاواز: بەریەککەوتن تێیدا سەلمێنراوە. هێشتا پشتڕاست دەکرێتەوە چونکە بەڵگەنامەی زۆر کە ساڵانێک پێش ئێستا واژوو کراون بەکاری دەهێنن، بەڵام نابێت پشتی پێ ببەستریت.
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	ئەم ناونیشانە وێبییە پیت لە ئەلفوبێی جیاواز تێکەڵ دەکات، کە ڕێگایەکی باوە بۆ لاساییکردنەوەی ناوی ماڵپەڕێکی تر.
 	This web address uses letters from another alphabet, which can look like familiar ones.	ئەم ناونیشانە وێبییە پیت لە ئەلفوبێیەکی ترەوە بەکاردەهێنێت، کە لەوانەیە لە پیتە ناسراوەکان بچن.
 	Threshold	Threshold
 	Thumbnails	وێنۆچکەکان
+template	Tick things off, with room for notes	ئەرکەکان نیشان بکە، لەگەڵ شوێن بۆ تێبینی
 	Tile scale:	پێوەری کاشی:
 	Time	کات
 	Timed responses	وەڵامە کاتدارەکان
+template	Timesheet	خشتەی کاتژمێرەکان
 	Timestamp	مۆری کات
 	Title	ناونیشان
 	to	بۆ
@@ -3150,6 +3183,7 @@ certificate	Version	وەشان
 	watermark	نیشانەی ئاوی
 calendar weekday	We	چوارشەممە
 	Weak	لاواز
+template	Weekly planner	پلاندانەری هەفتانە
 	Welcome to Papel	بەخێربێیت بۆ Papel
 	What takes up the space in this file, by kind of content.	چی بۆشایی ئەم فایلە داگیر دەکات، بەپێی جۆری ناوەڕۆک.
 	What word or phrase would you like to search for?	دەتەوێت بەدوای چ وشە یان دەستەواژەیەکدا بگەڕێیت؟
@@ -3309,37 +3343,3 @@ calendar weekday	We	چوارشەممە
 	− Page {p}	− پەڕەی {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	سکریپتی ئەم بەڵگەنامەیە دەپرسێت
-	Document: {name}	بەڵگەنامە: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	ئەم داواکارییە لە بەڵگەنامەکەوە هاتووە، نەک لە Papel. تەنها ئەگەر متمانەت بەم بەڵگەنامەیە هەیە وشەی نهێنی بنووسە.
-template	Start from a template	لە قاڵبێکەوە دەست پێبکە
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	پەڕە ئامادەکراو و ئارامەکان کە دەتوانیت یەکسەر پڕیان بکەیتەوە. هەریەکەیان PDFـێکی ئاسایییە لەگەڵ خانەی فۆرمی ڕاستەقینە.
-template	Business	بازرگانی
-template	Forms	فۆرمەکان
-template	Personal	کەسی
-template	Invoice	پسولە
-template	Itemised, with totals and payment notes	بە ورد، لەگەڵ کۆی گشتی و تێبینی پارەدان
-template	Quote	نرخاندن
-template	An offer with terms and a place to accept it	پێشنیارێک لەگەڵ مەرج و شوێنێک بۆ قبوڵکردنی
-template	Receipt	وەسڵ
-template	Proof of payment, with the way it was paid	بەڵگەی پارەدان لەگەڵ شێوازی پارەدان
-template	Letter	نامە
-template	A clean letterhead and a page to write on	سەرنامەیەکی پاک و پەڕەیەک بۆ نووسین
-template	Meeting minutes	کۆتایی کۆبوونەوە
-template	Attendees, decisions and who does what by when	ئامادەبووان، بڕیارەکان و کێ چی دەکات و کەی
-template	Registration form	فۆرمی تۆمارکردن
-template	Contact details, choices and a signature	زانیاری پەیوەندی، هەڵبژاردنەکان و واژۆ
-template	Timesheet	خشتەی کاتژمێرەکان
-template	A week of hours, day by day	هەفتەیەک کاتژمێر، ڕۆژ بە ڕۆژ
-template	Expense report	ڕاپۆرتی خەرجی
-template	Itemised expenses with a total to approve	خەرجی ورد لەگەڵ کۆی گشتی بۆ پەسەندکردن
-template	Résumé	سیڤی
-template	A calm two-column page about you	پەڕەیەکی ئارام بە دوو ستوون دەربارەی تۆ
-template	Weekly planner	پلاندانەری هەفتانە
-template	Seven days and a space for what matters	حەوت ڕۆژ و شوێنێک بۆ ئەوەی گرنگە
-template	Checklist	لیستی پشکنین
-template	Tick things off, with room for notes	ئەرکەکان نیشان بکە، لەگەڵ شوێن بۆ تێبینی
-template	Study notes	تێبینی خوێندن
-template	Cues, notes and a summary, in three zones	وشەی سەرەکی، تێبینی و پوختە لە سێ ناوچەدا
-template	Certificate	بڕوانامە
-template	A landscape page to recognise an achievement	پەڕەیەکی ئاسۆیی بۆ ناسینەوەی دەستکەوتێک

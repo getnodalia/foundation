@@ -54,6 +54,8 @@
 	A 3×3 median filter against scan speckle	3×3-as mediánszűrő a beolvasási foltok ellen
 	a bookmark cannot be moved inside itself	egy könyvjelzőt nem lehet saját magába helyezni
 	A button	Egy gomb
+template	A calm two-column page about you	Nyugodt, kétoszlopos oldal Önről
+template	A clean letterhead and a page to write on	Letisztult fejléc és egy oldal az íráshoz
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Tiszta szobás, nyílt forráskódú PDF-alkalmazás, Rustban írva. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Az oldal egyik színét nem sikerült kiszámítani, ezért helyettesítő színnel jelenik meg.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	egy oszlop túl keskeny: szélesítsd a területet, adj több helyet az oszlopnak, vagy használj kevesebb oszlopot vagy kisebb oszlopközt
@@ -65,6 +67,7 @@
 	a field named {name} already exists	már van {name} nevű mező
 	A folder is asked for when a multiple-file run starts	A mappát több fájl feldolgozásának indításakor kérdezi meg
 	A form field has additional actions	Egy űrlapmezőnek további műveletei vannak
+template	A landscape page to recognise an achievement	Fekvő oldal egy teljesítmény elismerésére
 	A link	Egy hivatkozás
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	A helyi modell nem élvonalbeli felhőmodell: tévedhet, és egy hosszú válasz a processzoron időbe telik. Minden kritikus dolgot ellenőrizzen, és a letöltés előtt mérlegelje a modell méretét e géphez képest.
@@ -82,6 +85,7 @@
 	A stream uses LZW compression	Egy adatfolyam LZW-tömörítést használ
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Az összefoglaló leírja a táblázat célját és elrendezését. Adj minden táblázathoz Summary attribútumot.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	A több oldalon átnyúló táblázat egyben marad; az oldalak egymás alatt következnek a munkalapon.
+template	A week of hours, day by day	Egy hét óra, napról napra
 	About Papel	A PdfCraftról
 	About {app}	A(z) {app} névjegye
 	about {h} h {m} min left	kb. {h} óra {m} perc van hátra
@@ -268,6 +272,7 @@
 	An embedded file has no AFRelationship	Egy beágyazott fájlnak nincs AFRelationship értéke
 	An image asks to be interpolated	Egy kép interpolálást kér
 	An image has alternates or OPI information	Egy képnek vannak alternatívái vagy OPI-adatai
+template	An offer with terms and a place to accept it	Ajánlat feltételekkel és hellyel az elfogadásához
 	An open-source PDF workbench — local, private, and scriptable.	Nyílt forráskódú PDF-munkapad — helyi, privát és parancsfájlokkal vezérelhető.
 	and {n} more	és még {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	A villogó animáció rohamot okozhat. Ellenőrizd a szkripteket és a médiát villogás szempontjából.
@@ -331,6 +336,7 @@
 	Attachments	Mellékletek
 	Attachments panel	Mellékletek panel
 	Attachments Panel and Page	Mellékletek panel és oldal
+template	Attendees, decisions and who does what by when	Résztvevők, döntések, és hogy ki mit csinál mikorra
 	Audit space usage	Helyfoglalás vizsgálata
 	Audit space usage…	Helyfoglalás vizsgálata…
 	August	augusztus
@@ -406,6 +412,7 @@
 	Bring your own model (off by default)	Saját modell használata (alapból ki van kapcsolva)
 	Browser's print dialog	A böngésző nyomtatási párbeszédablaka
 	Bulleted list	Felsorolás
+template	Business	Üzleti
 	Butt	Tompa
 	Button	Gomb
 	Button is checked by default	A gomb alapból be van jelölve
@@ -421,6 +428,7 @@
 	Calibrate screen	Képernyő kalibrálása
 	Calibrate…	Kalibrálás…
 	Callout	Szövegbuborék
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Nyugodt, kész oldalak, amelyeket azonnal kitölthet. Mindegyik közönséges PDF valódi űrlapmezőkkel.
 	Can't be read: {e}	Nem olvasható: {e}
 	Can't save as {level}; nothing was changed:	Nem menthető {level} formátumban; semmi sem változott:
 	Cancel drawing	Rajzolás megszakítása
@@ -443,6 +451,7 @@
 	Centre point	Középpont
 	Centre points	Középpontok
 	Certificate	Tanúsítvány
+template	Certificate	Oklevél
 	Certificate encryption will be applied when you save	A tanúsítványos titkosítás mentéskor lép életbe
 	Certificate Viewer	Tanúsítványmegjelenítő
 	Certificates	Tanúsítványok
@@ -511,6 +520,7 @@
 	Checking pages…	Oldalak ellenőrzése…
 	Checking the scanner…	A szkenner ellenőrzése…
 	Checking the structure… {n} objects so far	A szerkezet ellenőrzése… eddig {n} objektum
+template	Checklist	Ellenőrzőlista
 	Checkmark	Pipa
 	Choose a digital ID file	Válassz digitálisazonosító-fájlt
 	Choose a folder for the exported files	Válassz mappát az exportált fájloknak
@@ -533,8 +543,8 @@
 	Choose image…	Kép kiválasztása…
 	Choose individual tools	Egyes eszközök kiválasztása
 	Choose new keys for {command}	Válasszon új billentyűket ehhez: {command}
-	Choose paper by PDF page size	Papír kiválasztása a PDF-oldal mérete szerint
 	Choose Papel for .pdf files in Windows Settings.	Válassza a Papel alkalmazást a .pdf fájlokhoz a Windows Gépházban.
+	Choose paper by PDF page size	Papír kiválasztása a PDF-oldal mérete szerint
 	Choose photo…	Fénykép kiválasztása…
 	Choose raw file…	Nyers fájl választása…
 	Choose reference…	Referencia választása…
@@ -652,6 +662,7 @@
 	Connected lines	Összekötött vonalak
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Hálózaton (webservices) csatlakozik. A beállítások ettől a meghajtótól jönnek, nem az USB-től.
 	Console	Konzol
+template	Contact details, choices and a signature	Elérhetőségek, választások és aláírás
 	Content copying	Tartalom másolása
 	Content copying for accessibility	Tartalom másolása akadálymentességhez
 	Content Streams	Tartalomfolyamok
@@ -794,6 +805,7 @@
 	Crop pages	Oldalak levágása
 	Crop scanner borders to the paper edge	Beolvasási szegélyek levágása a papír széléig
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Kulcsszavak, jegyzetek és összefoglaló, három zónában
 	Currency symbol:	Pénznem jele:
 	Current document	Aktuális dokumentum
 	Current page ({n})	Aktuális oldal ({n})
@@ -939,6 +951,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	A dokumentumszerkezet logikai olvasási sorrendet ad
 	Document timestamp	Dokumentum-időbélyeg
 	Document title is showing in title bar	A dokumentum címe látszik a címsorban
+	Document: {name}	Dokumentum: {name}
 	Documents and view	Dokumentumok és nézet
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	A 20 oldalnál hosszabb dokumentumokhoz könyvjelző kell a navigációhoz. Adj könyvjelzőt a főbb részekhez.
 	Does not match what was signed	Nem egyezik az aláírttal
@@ -1102,6 +1115,7 @@ key	Esc	Esc
 	Expand tag	Címke kibontása
 	Expand top-level bookmarks	A legfelső szintű könyvjelzők kibontása
 	Expand {folder}	{folder} kibontása
+template	Expense report	Költségelszámolás
 	Expires {date}	Lejár: {date}
 	Explain	Magyarázat
 	Explorer selection exceeds the {size} MiB memory limit.	Az Intézőben kijelölt fájlok túllépik a(z) {size} MiB memóriakorlátot.
@@ -1296,6 +1310,7 @@ scroll speed	Fast	Gyors
 	Format Studio…	Formátumstúdió…
 	Format text	Szöveg formázása
 	Forms	Űrlapok
+template	Forms	Űrlapok
 	Forms & Signatures	Űrlapok és aláírások
 	Forms and signing	Űrlapok és aláírás
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	A képleteknek és a hasonló nem szöveges elemeknek helyettesítő szöveg kell. Adj nekik helyettesítő szöveget.
@@ -1360,8 +1375,8 @@ scroll speed	Fast	Gyors
 	Hide layer	Réteg elrejtése
 	Hide menu bar	Menüsor elrejtése
 	Hide Others	A többi elrejtése
-	Hide password	Jelszó elrejtése
 	Hide Papel	Papel elrejtése
+	Hide password	Jelszó elrejtése
 	Hide template {name}	A(z) {name} sablon elrejtése
 	Hide toolbars	Eszköztárak elrejtése
 	Hide window controls	Ablakvezérlők elrejtése
@@ -1470,6 +1485,7 @@ key	Home	Home
 	Inverted page background	Megfordított oldal háttere
 	Inverted text	Megfordított szöveg
 	Invisible Rectangle	Láthatatlan téglalap
+template	Invoice	Számla
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	A szabálytalan táblázatok megzavarják a cellák közötti navigációt. Adj minden sornak ugyanannyi cellát (az összevonásokat is beleszámítva).
 	is available	elérhető
 	is not available yet	még nem elérhető
@@ -1483,6 +1499,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	az eltávolítás után is a dokumentumban maradt, ezért a módosítás visszavonva
 	Item List	Elemlista
 	Item:	Elem:
+template	Itemised expenses with a total to approve	Tételes költségek, jóváhagyandó összesítéssel
+template	Itemised, with totals and payment notes	Tételesen, összesítéssel és fizetési megjegyzésekkel
 	Items marked Ready work today.	A Kész jelölésű elemek már működnek.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	A szkriptje olyan mezőket is olvas, amelyek nevét futás közben állítja össze, így ezek az olvasások nem ellenőrizhetők.
 	Its security settings don't allow copying pages	A biztonsági beállításai nem engedik az oldalak másolását
@@ -1490,8 +1508,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript-konzol
 	JavaScript console…	JavaScript-konzol…
-	JavaScript is turned off (Preferences ▸ JavaScript).	A JavaScript ki van kapcsolva (Beállítások > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	A JavaScript ki van kapcsolva (Beállítások > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	A JavaScript ki van kapcsolva (Beállítások > JavaScript).
 	JavaScript is turned off by your administrator.	A JavaScriptet a rendszergazda kikapcsolta.
 	JavaScript, e.g. getField("total").value	JavaScript, pl. getField("total").value
 	JBIG2 (lossless)	JBIG2 (veszteségmentes)
@@ -1547,6 +1565,7 @@ key	Home	Home
 	Legacy text encoding	Régi szövegkódolás
 	Less	Less
 	less than a minute left	kevesebb mint egy perc van hátra
+template	Letter	Levél
 	LI must be a child of L	Az LI az L gyermeke kell legyen
 	Light blue	Világoskék
 	Light ink	Világos tinta
@@ -1663,6 +1682,7 @@ key	Home	Home
 	Measurement snapping	Illesztés méréskor
 	Measuring tool	Mérőeszköz
 	MEDIUM (70-89%)	KÖZEPES (70–89%)
+template	Meeting minutes	Jegyzőkönyv
 	Menu	Menü
 	Merge all windows	Összes ablak egyesítése
 	Merge data files into spreadsheet…	Adatfájlok egyesítése táblázatba…
@@ -2066,6 +2086,16 @@ animation effects	On	Be
 	Pages:	Oldalak:
 	Pages: {k} of {n}	Oldalak: {k} / {n}
 	Pan & zoom	Pásztázás és nagyítás
+	Papel didn't shut down normally. These documents had changes that were autosaved:	A Papel nem szabályosan állt le. Ezekben a dokumentumokban automatikusan mentett módosítások voltak:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	A Papel grafikus processzor nélkül rajzol, ezért lassú lehet. A grafikus illesztőprogram frissítése segíthet.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	A Papel megőrzi, amin éppen dolgozott. Ha a fájlválasztó már működik, válassza az Újrapróbálás lehetőséget.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	A Papel megkeresi az eszközgyártók által telepített könyvtárakat. Csak akkor válasszon egyet, ha az eszköze nem található.
+	Papel on GitHub	Papel a GitHubon
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	A Papel megnyitja a szolgáltató oldalát, ahol CPF-fel, PIN-kóddal és egyszer használatos kóddal jelentkezik be.
+	Papel web page	A Papel weblapja
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	A Papel offline működik. Nincs telemetria, nincs fiók, és nincs felhőfeldolgozás, amíg nem adsz hozzá szolgáltatót.
+	Papel {v} is available.	Elérhető a Papel {v}.
+	Papel's own	A Papel sajátja
 	Paper & Ink	Papír és tinta
 	Paper size	Papírméret
 	Paper:	Papír:
@@ -2106,19 +2136,10 @@ animation effects	On	Be
 	PDF/A and standards advice	PDF/A- és szabványtanácsok
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	A Papel nem szabályosan állt le. Ezekben a dokumentumokban automatikusan mentett módosítások voltak:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	A Papel grafikus processzor nélkül rajzol, ezért lassú lehet. A grafikus illesztőprogram frissítése segíthet.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	A Papel megőrzi, amin éppen dolgozott. Ha a fájlválasztó már működik, válassza az Újrapróbálás lehetőséget.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	A Papel megkeresi az eszközgyártók által telepített könyvtárakat. Csak akkor válasszon egyet, ha az eszköze nem található.
-	Papel on GitHub	Papel a GitHubon
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	A Papel megnyitja a szolgáltató oldalát, ahol CPF-fel, PIN-kóddal és egyszer használatos kóddal jelentkezik be.
-	Papel web page	A Papel weblapja
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	A Papel offline működik. Nincs telemetria, nincs fiók, és nincs felhőfeldolgozás, amíg nem adsz hozzá szolgáltatót.
-	Papel {v} is available.	Elérhető a Papel {v}.
-	Papel's own	A Papel sajátja
 	People may need more time to respond. Check that nothing has a time limit.	Egyeseknek több idő kell a válaszhoz. Ellenőrizd, hogy semminek nincs időkorlátja.
 	Permissions password	Jogosultsági jelszó
 	Permitted actions after certifying	Engedélyezett műveletek hitelesítés után
+template	Personal	Személyes
 	Phone Number	Telefonszám
 	Phone Numbers	Telefonszámok
 	Photo	Fénykép
@@ -2220,6 +2241,7 @@ animation effects	On	Be
 	Privacy	Adatvédelem
 	Private data of other applications	Más alkalmazások privát adatai
 	product (x)	szorzat (×)
+template	Proof of payment, with the way it was paid	Fizetési igazolás a fizetés módjával
 	Properties…	Tulajdonságok…
 	Protect & Standardize	Védelem és szabványosítás
 	Protect a PDF	PDF védelme
@@ -2239,6 +2261,7 @@ animation effects	On	Be
 	Quit	Kilépés
 	Quit Papel	Kilépés a PdfCraftból
 	Quit {app}	Kilépés a következőből: {app}
+template	Quote	Árajánlat
 	Radio	Választógomb
 	Radio button	Választógomb
 	Radio Button Properties	Választógomb tulajdonságai
@@ -2278,6 +2301,7 @@ animation effects	On	Be
 	Reason: 	Indok: 
 	Reasons: {reasons}	Okok: {reasons}
 	Reassign	Átrendelés
+template	Receipt	Nyugta
 	Recent colours	Legutóbbi színek
 	Recent files to keep	Recent files to keep
 	Recipients	Címzettek
@@ -2327,6 +2351,7 @@ animation effects	On	Be
 	Refresh lists scanners. It does not feed paper.	A frissítés újra listázza a szkennereket. Nem húz be papírt.
 	Refresh plugins	Bővítmények frissítése
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Terület hüvelykben. Hagyja a szélességet vagy magasságot nullán a teljes területhez.
+template	Registration form	Jelentkezési lap
 	Registration marks	Illesztőjelek
 	Regularity	Szabályosság
 	Reject	Elvetés
@@ -2506,6 +2531,7 @@ animation effects	On	Be
 	Run OCR	OCR futtatása
 	Running action… file {d} of {t}	Művelet fut… {d}. fájl / {t}
 	Runtime	Futtató
+template	Résumé	Önéletrajz
 	Safety margin (pt)	Biztonsági margó (pt)
 	Same as interface	A felülettel azonos
 	Same as interface ({language})	Mint a felület ({language})
@@ -2726,6 +2752,7 @@ animation effects	On	Be
 	Set to current page ({n})	Beállítás az aktuális oldalra ({n})
 	Set to zero	Nullázás
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Az ehhez a forráshoz tartozó beállítások. Hagyjon egy vezérlőt, ha a meghajtó értékét akarja.
+template	Seven days and a space for what matters	Hét nap és hely a fontos dolgoknak
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Több fájlnak ugyanaz a neve, így az eredményeik felülírnák egymást; semmi sem íródott ki: {list}
 	SHA-1 digest	SHA-1 kivonat
 	SHA-256 digest	SHA-256 kivonat
@@ -2906,6 +2933,7 @@ document scrollbar width	Standard	Normál
 	Start	Kezdés
 action wizard	Start	Indítás
 	Start Checking	Ellenőrzés indítása
+template	Start from a template	Kezdés sablonból
 	Start page number	Kezdő oldalszám
 	Steps	Lépések
 	Sticky note	Cetli
@@ -2929,6 +2957,7 @@ action wizard	Start	Indítás
 	Stroke colour	Körvonalszín
 	Strong	Erős
 	Structure Info	Szerkezetadatok
+template	Study notes	Tanulási jegyzetek
 	Submit a form	Űrlap elküldése
 	Submit a form with GET	Űrlap elküldése (GET)
 	Submit FDF data	FDF-adatok küldése
@@ -3266,6 +3295,7 @@ action wizard	Start	Indítás
 	This document is trying to open a local file:	Ez a dokumentum egy helyi fájlt próbál megnyitni:
 	This document isn't in a folder yet: save it first	Ez a dokumentum még nincs mappában: előbb mentse el
 	This document isn't password-protected	Ez a dokumentum nincs jelszóval védve
+	This document's script is asking	A dokumentum szkriptje kérdez
 	This drawing exceeds the snapping limit; only the first paths are used.	Ez a rajz túllépi az illesztési korlátot; csak az első útvonalak vannak használatban.
 	This field is locked. Unlock it to change its properties.	Ez a mező zárolva van. Oldd fel a tulajdonságai módosításához.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	A mező betűtípusa nem tudja megjeleníteni ezt: „{c}” ({code}), ezért a Papel ? jelet mutat a helyén. Az érték mentve van, és a többi PDF-megjelenítő ebből rajzolja újra a mezőt.
@@ -3310,6 +3340,7 @@ action wizard	Start	Indítás
 	This printer only prints in black and white.	Ez a nyomtató csak fekete-fehérben nyomtat.
 	This printer only prints one-sided.	Ez a nyomtató csak egyoldalas nyomtatásra képes.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	A nyomtató illesztőprogramja nem fogadja el más programoktól a kétoldalas nyomtatás beállítását, ezért a saját beállítása érvényes. Módosítás: Tulajdonságok…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ez a kérés a dokumentumtól származik, nem a PdfCrafttól. Csak akkor adjon meg jelszót, ha megbízik ebben a dokumentumban.
 	this signature can't be removed on its own	ez az aláírás nem távolítható el önmagában
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	ez az aláírási szolgáltatás nem használható: böngészőben történő OAuth-bejelentkezést igényel, amelyet a Papel még nem támogat
 	This tab is already first	Ez a lap már az első
@@ -3320,8 +3351,10 @@ action wizard	Start	Indítás
 	This web address uses letters from another alphabet, which can look like familiar ones.	Ez a webcím egy másik ábécé betűit használja, amelyek ismerős betűkre hasonlíthatnak.
 	Threshold	Küszöb
 	Thumbnail size	Bélyegképek mérete
+template	Tick things off, with room for notes	Pipálja ki a feladatokat, hellyel a jegyzeteknek
 	Tile scale:	Csempe méretaránya:
 	Timed responses	Időzített válaszok
+template	Timesheet	Munkaidő-nyilvántartó
 	Timestamp	Időbélyeg
 	Timestamp server	Időbélyeg-kiszolgáló
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Az időbélyegekhez és a visszavonási adatokhoz az asztali alkalmazás szükséges. Az itteni aláíráshoz kapcsolja ki őket a Beállítások > Aláírások részben.
@@ -3507,6 +3540,7 @@ signature pad	Type	Gépelés
 	Warning	Warning
 	watermark	vízjel
 	Weak	Gyenge
+template	Weekly planner	Heti tervező
 	Welcome to Papel	Üdvözöljük a PdfCraftban
 	What must go, and what the document is	Mi tűnjön el, és mi a dokumentum
 	What takes up the space in this file, by kind of content.	Mi foglalja a helyet ebben a fájlban, tartalomtípusonként.
@@ -3678,37 +3712,3 @@ document scrollbar width	Wide	Széles
 	…or paste the raw text here; # headings, - bullets	…vagy illessze be ide a nyers szöveget; # címsorok, - felsorolások
 	− Page {p}	− {p}. oldal
 	−LOC	−LOC
-	This document's script is asking	A dokumentum szkriptje kérdez
-	Document: {name}	Dokumentum: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ez a kérés a dokumentumtól származik, nem a PdfCrafttól. Csak akkor adjon meg jelszót, ha megbízik ebben a dokumentumban.
-template	Start from a template	Kezdés sablonból
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Nyugodt, kész oldalak, amelyeket azonnal kitölthet. Mindegyik közönséges PDF valódi űrlapmezőkkel.
-template	Business	Üzleti
-template	Forms	Űrlapok
-template	Personal	Személyes
-template	Invoice	Számla
-template	Itemised, with totals and payment notes	Tételesen, összesítéssel és fizetési megjegyzésekkel
-template	Quote	Árajánlat
-template	An offer with terms and a place to accept it	Ajánlat feltételekkel és hellyel az elfogadásához
-template	Receipt	Nyugta
-template	Proof of payment, with the way it was paid	Fizetési igazolás a fizetés módjával
-template	Letter	Levél
-template	A clean letterhead and a page to write on	Letisztult fejléc és egy oldal az íráshoz
-template	Meeting minutes	Jegyzőkönyv
-template	Attendees, decisions and who does what by when	Résztvevők, döntések, és hogy ki mit csinál mikorra
-template	Registration form	Jelentkezési lap
-template	Contact details, choices and a signature	Elérhetőségek, választások és aláírás
-template	Timesheet	Munkaidő-nyilvántartó
-template	A week of hours, day by day	Egy hét óra, napról napra
-template	Expense report	Költségelszámolás
-template	Itemised expenses with a total to approve	Tételes költségek, jóváhagyandó összesítéssel
-template	Résumé	Önéletrajz
-template	A calm two-column page about you	Nyugodt, kétoszlopos oldal Önről
-template	Weekly planner	Heti tervező
-template	Seven days and a space for what matters	Hét nap és hely a fontos dolgoknak
-template	Checklist	Ellenőrzőlista
-template	Tick things off, with room for notes	Pipálja ki a feladatokat, hellyel a jegyzeteknek
-template	Study notes	Tanulási jegyzetek
-template	Cues, notes and a summary, in three zones	Kulcsszavak, jegyzetek és összefoglaló, három zónában
-template	Certificate	Oklevél
-template	A landscape page to recognise an achievement	Fekvő oldal egy teljesítmény elismerésére

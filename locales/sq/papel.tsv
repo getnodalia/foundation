@@ -50,6 +50,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	një libërshënues nuk mund të zhvendoset brenda vetes
 	A button	Një buton
+template	A calm two-column page about you	Një faqe e qetë me dy kolona për ju
+template	A clean letterhead and a page to write on	Një kokë e pastër letre dhe një faqe për të shkruar
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Një aplikacion PDF me kod të hapur, i zhvilluar në mënyrë clean-room dhe i shkruar në Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Një ngjyrë në këtë faqe nuk mund të llogaritej dhe shfaqet me një ngjyrë zëvendësuese.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	një kolonë është shumë e ngushtë: bëni zonën më të gjerë, jepini kolonës më shumë prej saj ose përdorni më pak kolona ose më pak hapësirë mes kolonave
@@ -60,6 +62,7 @@
 	A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own.	Një vulë kohore e dokumentit mbulon gjithë skedarin dhe nuk është nënshkrimi i askujt, prandaj nuk mund të hiqet më vete.
 	a field named {name} already exists	ekziston tashmë një fushë me emrin {name}
 	A form field has additional actions	Një fushë formulari ka veprime shtesë
+template	A landscape page to recognise an achievement	Një faqe horizontale për të njohur një arritje
 	A link	Një lidhje
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Një logo ose emër në të majtë të skedave, aty ku një shirit titulli do ta shfaqte: ai i Papel ose ai i kompanisë suaj.
@@ -77,6 +80,7 @@
 	a table has 1 to {max} columns	një tabelë ka nga 1 deri në {max} kolona
 	a table has 1 to {max} rows	një tabelë ka nga 1 deri në {max} rreshta
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Një tabelë që shtrihet nëpër faqe mbetet e bashkuar; faqet vijojnë njëra pas tjetrës poshtë fletës.
+template	A week of hours, day by day	Një javë orësh, ditë pas dite
 	About	Rreth
 	About Papel	Rreth Papel
 	About {app}	Rreth {app}
@@ -262,6 +266,7 @@
 	An embedded file has no AFRelationship	Një skedar i ngulitur nuk ka AFRelationship
 	An image asks to be interpolated	Një imazh kërkon të interpolohet
 	An image has alternates or OPI information	Një imazh ka alternativa ose informacion OPI
+template	An offer with terms and a place to accept it	Një ofertë me kushte dhe vend për ta pranuar
 	An open-source PDF workbench — local, private, and scriptable.	Një hapësirë pune PDF me kod të hapur — lokale, private dhe e programueshme me skripte.
 	and {n} more	dhe {n} të tjerë
 	Angle	Këndi
@@ -319,6 +324,7 @@
 	Attachments	Bashkëngjitjet
 	Attachments panel	Paneli i bashkëngjitjeve
 	Attachments Panel and Page	Paneli i bashkëngjitjeve dhe faqja
+template	Attendees, decisions and who does what by when	Të pranishmit, vendimet dhe kush çfarë bën deri kur
 	Audit space usage	Audito përdorimin e hapësirës
 	Audit space usage…	Audito përdorimin e hapësirës…
 	August	Gusht
@@ -393,6 +399,7 @@
 	Browser's print dialog	Dialogu i printimit të shfletuesit
 	Browse…	Shfleto…
 	Bulleted list	Bulleted list
+template	Business	Biznes
 	Butt	Skaj i sheshtë
 	Button	Buton
 	Button is checked by default	Butoni është i zgjedhur si parazgjedhje
@@ -405,6 +412,7 @@
 	Calculation order	Calculation order
 	Calibrate from two points	Kalibro nga dy pika
 	Callout	Përmendje
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Faqe të qeta e të gatshme që mund t’i plotësoni menjëherë. Secila është një PDF e zakonshme me fusha formulari të vërteta.
 	Can't be read: {e}	Nuk mund të lexohet: {e}
 	Can't save as {level}; nothing was changed:	Nuk mund të ruhet si {level}; nuk u ndryshua asgjë:
 	Cancel	Anulo
@@ -428,6 +436,7 @@
 	Centre point	Pika qendrore
 	Centre points	Pikat qendrore
 	Certificate	Certifikata
+template	Certificate	Çertifikatë
 	Certificate encryption will be applied when you save	Enkriptimi me certifikatë do të zbatohet kur të ruani
 	Certificate Viewer	Shikuesi i certifikatave
 	Certificates	Certifikatat
@@ -493,6 +502,7 @@
 	Checking pages…	Po kontrollohen faqet…
 	Checking the scanner…	Checking the scanner…
 	Checking the structure… {n} objects so far	Po kontrollohet struktura… {n} objekte deri tani
+template	Checklist	Listë kontrolli
 	Checkmark	Shenjë vlefshmërie
 	Choose a digital ID file	Zgjidhni një skedar ID-je dixhitale
 	Choose a folder for the exported files	Zgjidhni një dosje për skedarët e eksportuar
@@ -630,6 +640,7 @@
 	Connected lines	Vija të lidhura
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Connected over the network (Web Services). Options come from that driver, not the USB one.
 	Console	Konsola
+template	Contact details, choices and a signature	Të dhëna kontakti, zgjedhje dhe firmë
 	Content copying	Kopjimi i përmbajtjes
 	Content copying for accessibility	Kopjimi i përmbajtjes për qasshmëri
 	Content Streams	Rrjedhat e përmbajtjes
@@ -757,6 +768,7 @@
 	Crop scanner borders to the paper edge	Prit kufijtë e skanimit deri te buza e letrës
 	Cross	Kryq
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Fjalë kyçe, shënime dhe përmbledhje, në tri zona
 	Currency symbol:	Simboli i monedhës:
 	Current page	Faqja aktuale
 	Current page ({n})	Faqja aktuale ({n})
@@ -901,6 +913,7 @@ key	Delete	Fshi
 	Document timestamp	Vulë kohore e dokumentit
 	Document Title	Titulli i dokumentit
 	Document title is showing in title bar	Titulli i dokumentit shfaqet në shiritin e titullit
+	Document: {name}	Dokumenti: {name}
 	Documents	Dokumente
 	Documents and view	Dokumentet dhe pamja
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Dokumentet me më shumë se 20 faqe kanë nevojë për libërshënues për lundrim. Shto libërshënues për seksionet kryesore.
@@ -1056,6 +1069,7 @@ key	Esc	Esc
 	Expand tag	Zgjero etiketën
 	Expand top-level bookmarks	Zgjero libërshënuesit e nivelit të parë
 	Expand {folder}	Shpalos {folder}
+template	Expense report	Raport shpenzimesh
 	Expires {date}	Skadon më {date}
 	Explain	Shpjego
 	Export	Eksporto
@@ -1250,6 +1264,7 @@ scroll speed	Fast	Shpejt
 	Format text	Formato tekstin
 	Format:	Formati:
 	Forms	Formularët
+template	Forms	Formularë
 	Forms & Signatures	Formularë dhe nënshkrime
 	Forms and signing	Formularë dhe nënshkrim
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formulat dhe elementët e ngjashëm jo tekst kanë nevojë për tekst alternativ. Shtoju tekst alternativ.
@@ -1319,8 +1334,8 @@ scroll speed	Fast	Shpejt
 	Hide layer	Fshih shtresën
 	Hide menu bar	Fshih shiritin e menysë
 	Hide Others	Fshih të tjerët
-	Hide password	Fshih fjalëkalimin
 	Hide Papel	Fshih Papel
+	Hide password	Fshih fjalëkalimin
 	Hide template {name}	Fshih shabllonin {name}
 	Hide toolbars	Fshih shiritat e mjeteve
 	Hide window controls	Fshih kontrollet e dritares
@@ -1424,6 +1439,7 @@ key	Home	Home
 	Inverted page background	Sfondi i faqes së anasjellë
 	Inverted text	Teksti i anasjellë
 	Invisible Rectangle	Drejtkëndësh i padukshëm
+template	Invoice	Faturë
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Tabelat e parregullta ngatërrojnë lëvizjen nëpër qeliza. Jepi çdo rreshti të njëjtin numër qelizash (duke numëruar edhe bashkimet).
 	is available	është i disponueshëm
 	is not available yet	nuk është ende i disponueshëm
@@ -1438,6 +1454,8 @@ key	Home	Home
 	Italic	Zhdrejtë
 	Item List	Lista e artikujve
 	Item:	Artikulli:
+template	Itemised expenses with a total to approve	Shpenzime të detajuara me një total për miratim
+template	Itemised, with totals and payment notes	Me zëra, me totale dhe shënime pagese
 	Items marked Ready work today.	Artikujt e shënuar Gati funksionojnë sot.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.
 	Its security settings don't allow copying pages	Cilësimet e tij të sigurisë nuk lejojnë kopjimin e faqeve
@@ -1445,8 +1463,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	Konsola JavaScript
 	JavaScript console…	Konsola JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript është çaktivizuar (Preferencat > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript është çaktivizuar (Preferencat > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript është çaktivizuar (Preferencat > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript është çaktivizuar nga administratori juaj.
 	JavaScript, e.g. getField("total").value	JavaScript, p.sh. getField("total").value
 	JBIG2 (lossless)	JBIG2 (pa humbje)
@@ -1509,6 +1527,7 @@ key	Home	Home
 	Left:	Majtas:
 	Less	Less
 	less than a minute left	ka mbetur më pak se një minutë
+template	Letter	Letër
 	LI must be a child of L	LI duhet të jetë fëmijë i L
 	Light	E çelët
 	Light blue	Blu e çelët
@@ -1623,6 +1642,7 @@ key	Home	Home
 	Measurement snapping	Kapja e matjes
 	Measuring tool	Mjeti i matjes
 	Medium	Mesatar
+template	Meeting minutes	Procesverbal mbledhjeje
 	Menu	Menyja
 	Merge all windows	Bashko të gjitha dritaret
 	Merge data files into spreadsheet…	Bashko skedarët e të dhënave në fletëllogaritëse…
@@ -2012,6 +2032,17 @@ animation effects	On	Aktiv
 	Pages: {k} of {n}	Faqet: {k} nga {n}
 	Pan & zoom	Lëviz dhe zmadho
 	Panels	Panelet
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel nuk u mbyll normalisht. Këta dokumente kishin ndryshime të ruajtura automatikisht:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel po vizaton pa procesor grafik, ndaj mund të jetë i ngadaltë. Përditësimi i drajverit grafik mund të ndihmojë.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel po ruan atë që po bëje. Sapo zgjedhësi i skedarëve të funksionojë, zgjidh Provo përsëri.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel kërkon bibliotekat që instalojnë prodhuesit e pajisjeve. Zgjidhni një vetëm nëse pajisja juaj nuk gjendet.
+	Papel on GitHub	Papel në GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel hap faqen e ofruesit, ku hyni me CPF-në, PIN-in dhe një kod njëpërdorimësh.
+	Papel web page	Faqja ueb e Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funksionon pa internet. Pa telemetri, pa llogari dhe pa përpunim në re, përveçse nëse shton një ofrues.
+	Papel {c} is up to date.	Papel {c} është i përditësuar.
+	Papel {v} is available.	Papel {v} është i disponueshëm.
+	Papel's own	Ai i Papel
 	Paper:	Letra:
 	Paragraph spacing	Paragraph spacing
 	Part of	Pjesë e
@@ -2043,22 +2074,12 @@ animation effects	On	Aktiv
 	PDF, images, text and Office documents	PDF, imazhe, tekst dhe dokumente Office
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel nuk u mbyll normalisht. Këta dokumente kishin ndryshime të ruajtura automatikisht:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel po vizaton pa procesor grafik, ndaj mund të jetë i ngadaltë. Përditësimi i drajverit grafik mund të ndihmojë.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel po ruan atë që po bëje. Sapo zgjedhësi i skedarëve të funksionojë, zgjidh Provo përsëri.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel kërkon bibliotekat që instalojnë prodhuesit e pajisjeve. Zgjidhni një vetëm nëse pajisja juaj nuk gjendet.
-	Papel on GitHub	Papel në GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel hap faqen e ofruesit, ku hyni me CPF-në, PIN-in dhe një kod njëpërdorimësh.
-	Papel web page	Faqja ueb e Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funksionon pa internet. Pa telemetri, pa llogari dhe pa përpunim në re, përveçse nëse shton një ofrues.
-	Papel {c} is up to date.	Papel {c} është i përditësuar.
-	Papel {v} is available.	Papel {v} është i disponueshëm.
-	Papel's own	Ai i Papel
 	People may need more time to respond. Check that nothing has a time limit.	Njerëzit mund të kenë nevojë për më shumë kohë për të përgjigjur. Kontrollo që asgjë të mos ketë kufi kohe.
 	Percentage	Përqindja
 	Perimeter	Perimetri
 	Permissions password	Fjalëkalimi i lejeve
 	Permitted actions after certifying	Veprimet e lejuara pas certifikimit
+template	Personal	Personal
 	Phone Number	Numri i telefonit
 	Phone Numbers	Numrat e telefonit
 	Photo	Foto
@@ -2165,6 +2186,7 @@ animation effects	On	Aktiv
 	Privacy	Privatësia
 	Private data of other applications	Të dhënat private të aplikacioneve të tjera
 	product (x)	prodhimi (x)
+template	Proof of payment, with the way it was paid	Provë pagese, me mënyrën e pagesës
 	Properties…	Vetitë…
 	Protect	Mbro
 	Protect & Standardize	Mbro dhe standardizo
@@ -2185,6 +2207,7 @@ animation effects	On	Aktiv
 	Query the printer first to see what it supports.	Pyet fillimisht printerin për të parë çfarë mbështet.
 	Quit Papel	Dil nga Papel
 	Quit {app}	Dil nga {app}
+template	Quote	Ofertë
 	Radio	Radio
 	Radio button	Butoni radio
 	Radio Button Properties	Vetitë e butonit radio
@@ -2206,6 +2229,7 @@ animation effects	On	Aktiv
 	Reason: 	Arsyeja: 
 	Reasons: {reasons}	Arsyet: {reasons}
 	Reassign	Ricakto
+template	Receipt	Faturë pagese
 	Recent	Të fundit
 	Recent colours	Ngjyrat e fundit
 	Recent files to keep	Recent files to keep
@@ -2252,6 +2276,7 @@ animation effects	On	Aktiv
 	Refresh	Rifresko
 	Refresh lists scanners. It does not feed paper.	Refresh lists scanners. It does not feed paper.
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Region in inches. Leave the width or the height at zero to scan the whole area.
+template	Registration form	Formular regjistrimi
 	Registration marks	Shenjat e regjistrimit
 	Regularity	Rregullsia
 	Rejected	Refuzuar
@@ -2435,6 +2460,7 @@ animation effects	On	Aktiv
 	Run form script	Ekzekuto skriptin e formularit
 	Run JavaScript	Ekzekuto JavaScript
 	Running action… file {d} of {t}	Duke ekzekutuar veprimin… skedari {d} nga {t}
+template	Résumé	CV
 	Safety margin (pt)	Hapësirë sigurie (pt)
 	Same as interface	Njësoj si ndërfaqja
 	Same as interface ({language})	Njësoj si ndërfaqja ({language})
@@ -2637,6 +2663,7 @@ animation effects	On	Aktiv
 	Set to zero	Cakto në zero
 	Settings	Cilësimet
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Settings this source offers. Leave a control alone to keep the driver’s value.
+template	Seven days and a space for what matters	Shtatë ditë dhe hapësirë për atë që ka rëndësi
 	SHA-1 digest	Përmbledhja SHA-1
 	SHA-256 digest	Përmbledhja SHA-256
 	Shadings	Hijëzimet
@@ -2787,6 +2814,7 @@ key	Space	Hapësirë
 	Start	Fillo
 action wizard	Start	Fillo
 	Start Checking	Fillo kontrollin
+template	Start from a template	Filloni nga një shabllon
 	Start page number	Numri i faqes fillestare
 	Status	Statusi
 	Steps	Hapat
@@ -2806,6 +2834,7 @@ action wizard	Start	Fillo
 	Stroke colour	Ngjyra e vijës
 	Strong	E fortë
 	Structure Info	Info e strukturës
+template	Study notes	Shënime studimi
 	Style	Stili
 	Subject	Subjekti
 certificate	Subject	Subjekti
@@ -3094,6 +3123,7 @@ certificate	Subject	Subjekti
 	This document is trying to open a local file:	Ky dokument po përpiqet të hapë një skedar lokal:
 	This document isn't in a folder yet: save it first	Ky dokument nuk është ende në një dosje: ruajeni më parë
 	This document isn't password-protected	Ky dokument nuk është i mbrojtur me fjalëkalim
+	This document's script is asking	Skripti i këtij dokumenti po pyet
 	This drawing exceeds the snapping limit; only the first paths are used.	Ky vizatim e tejkalon kufirin e ngjitjes; përdoren vetëm shtigjet e para.
 	This field is locked. Unlock it to change its properties.	Kjo fushë është e kyçur. Shkyçeni për të ndryshuar veçoritë e saj.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Fonti i kësaj fushe nuk mund të vizatojë “{c}” ({code}), ndaj Papel shfaq ? në vend të tij. Vlera ruhet dhe shfaqësit e tjerë PDF e vizatojnë fushën nga ajo.
@@ -3130,6 +3160,7 @@ certificate	Subject	Subjekti
 	This printer only prints in black and white.	Ky printer printon vetëm bardhezi.
 	This printer only prints one-sided.	Ky printer printon vetëm njëanshëm.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Drajveri i këtij printeri nuk i merr cilësimet dyanshe nga programet e tjera, ndaj zbatohet cilësimi i tij. Ndryshojeni te Vetitë…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Kjo kërkesë vjen nga dokumenti, jo nga Papel. Futni një fjalëkalim vetëm nëse i besoni këtij dokumenti.
 	this signature can't be removed on its own	ky nënshkrim nuk mund të hiqet më vete
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	ky shërbim nënshkrimi nuk mund të përdoret: kërkon hyrje me OAuth në një shfletues, të cilën Papel ende nuk e mbështet
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Kjo adresë web përzien shkronja nga alfabete të ndryshme, një mënyrë e zakonshme për të imituar emrin e një faqeje tjetër.
@@ -3137,9 +3168,11 @@ certificate	Subject	Subjekti
 	Threshold	Threshold
 	Thumbnail size	Thumbnail size
 	Thumbnails	Miniaturat
+template	Tick things off, with room for notes	Shënoni detyrat, me vend për shënime
 	Tile scale:	Shkalla e pllakave:
 	Time	Ora
 	Timed responses	Përgjigje të kohëzuara
+template	Timesheet	Fletë orësh
 	Timestamp	Vula kohore
 	Timestamp server	Shërbyesi i vulave kohore
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Vulat kohore dhe informacioni i revokimit kërkojnë aplikacionin për desktop. Çaktivizojini te Preferencat > Nënshkrimet për të nënshkruar këtu.
@@ -3325,6 +3358,7 @@ signature pad	Type	Shkruaj
 	Watermark	Filigran
 	watermark	filigrami
 	Weak	E dobët
+template	Weekly planner	Planifikues javor
 	Welcome to Papel	Mirë se vini në Papel
 	What takes up the space in this file, by kind of content.	What takes up the space in this file, by kind of content.
 	What word or phrase would you like to search for?	Çfarë fjale ose fraze do të kërkoni?
@@ -3491,37 +3525,3 @@ signature pad	Type	Shkruaj
 	− Page {p}	− Faqja {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	Skripti i këtij dokumenti po pyet
-	Document: {name}	Dokumenti: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Kjo kërkesë vjen nga dokumenti, jo nga Papel. Futni një fjalëkalim vetëm nëse i besoni këtij dokumenti.
-template	Start from a template	Filloni nga një shabllon
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Faqe të qeta e të gatshme që mund t’i plotësoni menjëherë. Secila është një PDF e zakonshme me fusha formulari të vërteta.
-template	Business	Biznes
-template	Forms	Formularë
-template	Personal	Personal
-template	Invoice	Faturë
-template	Itemised, with totals and payment notes	Me zëra, me totale dhe shënime pagese
-template	Quote	Ofertë
-template	An offer with terms and a place to accept it	Një ofertë me kushte dhe vend për ta pranuar
-template	Receipt	Faturë pagese
-template	Proof of payment, with the way it was paid	Provë pagese, me mënyrën e pagesës
-template	Letter	Letër
-template	A clean letterhead and a page to write on	Një kokë e pastër letre dhe një faqe për të shkruar
-template	Meeting minutes	Procesverbal mbledhjeje
-template	Attendees, decisions and who does what by when	Të pranishmit, vendimet dhe kush çfarë bën deri kur
-template	Registration form	Formular regjistrimi
-template	Contact details, choices and a signature	Të dhëna kontakti, zgjedhje dhe firmë
-template	Timesheet	Fletë orësh
-template	A week of hours, day by day	Një javë orësh, ditë pas dite
-template	Expense report	Raport shpenzimesh
-template	Itemised expenses with a total to approve	Shpenzime të detajuara me një total për miratim
-template	Résumé	CV
-template	A calm two-column page about you	Një faqe e qetë me dy kolona për ju
-template	Weekly planner	Planifikues javor
-template	Seven days and a space for what matters	Shtatë ditë dhe hapësirë për atë që ka rëndësi
-template	Checklist	Listë kontrolli
-template	Tick things off, with room for notes	Shënoni detyrat, me vend për shënime
-template	Study notes	Shënime studimi
-template	Cues, notes and a summary, in three zones	Fjalë kyçe, shënime dhe përmbledhje, në tri zona
-template	Certificate	Çertifikatë
-template	A landscape page to recognise an achievement	Një faqe horizontale për të njohur një arritje

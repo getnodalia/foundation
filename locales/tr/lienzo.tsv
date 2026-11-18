@@ -77,6 +77,7 @@
 	A brush preset with this name already exists	Bu adda bir fırça ön ayarı zaten var
 	A frame supports affine transforms; select its image for perspective transforms	Çerçeve afin dönüşümleri destekler; perspektif dönüşümleri için içindeki görüntüyü seçin
 	A frame supports affine transforms; select its image to warp it	Çerçeve afin dönüşümleri destekler; çarpıtmak için içindeki görüntüyü seçin
+	A newer report format is retained. Its details cannot be displayed.	Daha yeni biçimde bir rapor saklanıyor. Ayrıntıları görüntülenemiyor.
 	A picked document is no longer a grayscale document of the same size.	Seçilen belgelerden biri artık aynı boyutta gri tonlamalı bir belge değil.
 	A picked document is no longer open.	Seçilen belgelerden biri artık açık değil.
 	A save to {name} is still running; try again when it finishes	{name} konumuna kaydetme işlemi hâlâ devam ediyor; bittiğinde tekrar dene
@@ -174,6 +175,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Devam Etmeye İzin Ver
 	Allow Non-Linear History	Doğrusal Olmayan Geçmişe İzin Ver
 	Allow scripts to connect	Komut dosyalarının bağlanmasına izin ver
+	Alpha Percentile	Alfa yüzdelik dilimi
+	Alpha Weighted	Alfa ağırlıklı
 	Alt	Alt
 	Alt-click a plane to set the clone source	Klon kaynağını ayarlamak için bir düzleme Alt+tıklayın
 	Alt-click to define a source point to clone from	Kopyalanacak kaynak noktayı tanımlamak için Alt tuşuna basarak tıklayın
@@ -611,6 +614,7 @@ cameraRaw	Color Grading	Renk Derecelendirme
 	Color Noise Reduction	Renk Gürültüsü Azaltma
 	Color Overlay	Renk Kaplaması
 	Color Overlay…	Renk Kaplama…
+	Color Percentile	Renk yüzdelik dilimi
 	Color picker	Renk seçici
 	Color Picker (Crop Shield Color)	Renk Seçici (Kırpma Kalkanı Rengi)
 	Color Picker (Fill Color)	Renk Seçici (Dolgu Rengi)
@@ -658,6 +662,7 @@ cameraRaw	Color Grading	Renk Derecelendirme
 	Confirm	Onayla
 	Confirm or cancel the open action step dialog first	Önce açık eylem adımı iletişim kutusunu onaylayın veya iptal edin
 	Conform	Uyarla
+	Connectivity	Bağlantılılık
 	Consolidate All to Here	Tümünü Buraya Birleştir
 	Consolidate All to Tabs	Tümünü Sekmelerde Birleştir
 	Constant	Sabit
@@ -687,6 +692,7 @@ cameraRaw	Color Grading	Renk Derecelendirme
 	Control port	Kontrol portu
 	Control:	Kontrol:
 	Conté Crayon	Conte Crayon
+	Conversion not implemented	Dönüştürme uygulanmamış
 	Convert	Convert
 	Convert for Smart Filters	Akıllı Filtreler için Dönüştür
 	Convert Frames > Video Layers	Kareleri Dönüştür > Video Katmanları
@@ -869,6 +875,7 @@ cameraRaw	Darks	Koyu Tonlar
 cameraData	Date Taken	Çekim Tarihi
 	DateTime Original	Orijinal Tarih/Saat
 	Day For Night	Gündüz Gece
+	DDS Import	DDS İçe Aktar
 	DDS Options	DDS Seçenekleri
 	De-Interlace…	Taramasızlaştırma…
 	Decontaminate	Dekontaminasyon
@@ -975,6 +982,7 @@ cameraData	Date Taken	Çekim Tarihi
 	Disable Mask	Maskeyi Devre Dışı Bırak
 	Disable Smart Filters	Akıllı Filtreleri Devre Dışı Bırak
 	Disabled	Devre dışı
+	Disc	Dairesel komşuluk
 	Discard Changes	Değişiklikleri At
 	Discard Layers and Save a Copy	Katmanları At ve Kopyasını Kaydet
 	Discard the embedded profile (don't color manage)	Gömülü profili atın (renk yönetimi yapmayın)
@@ -1064,6 +1072,7 @@ cameraData	Date Taken	Çekim Tarihi
 	Dust & Scratches…	Toz ve Çizikler…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dinamik renk kaydırıcıları
+	Each	Her kanal
 	East asian	Doğu Asya
 	East Asian Features	Doğu Asya Özellikleri
 	Edge Detection	Kenar Algılama
@@ -1284,6 +1293,7 @@ cameraData	F-Stop	Diyafram
 	Flatten Image	Görüntüyü Düzleştir
 	Flip Canvas Horizontal	Tuvali Yatay Çevir
 	Flip Canvas Vertical	Tuvali Dikey Çevir
+	Flip vertically	Dikey çevir
 	Flip X	X'i Çevir
 	Flip X Jitter	X Çevirme Titreşimi
 	Flip Y	Y'yi Çevir
@@ -1561,6 +1571,7 @@ cameraRaw	Hue	Ton
 	Import brushes (.abr)	Fırçaları içe aktar (.abr)
 	Import Brushes…	Fırçaları İçe Aktar…
 	Import Brushes… (.abr)	Fırçaları İçe Aktar… (.abr)
+	Import Conversion Report	İçe Aktarma Dönüştürme Raporu
 	Import Image	Görüntüyü İçe Aktar
 	Import Image…	Görüntü İçe Aktar…
 	Import keyboard shortcuts?	Klavye kısayolları içe aktarılsın mı?
@@ -1570,6 +1581,7 @@ cameraRaw	Hue	Ton
 	Import Shortcuts…	Kısayolları İçe Aktar…
 	Import Styles…	Stilleri İçe Aktar…
 	Import Swatches…	Renk Örneklerini İçe Aktar…
+	Import-time outcomes. Editing uses native Lienzo rules.	İçe aktarma sırasındaki sonuçlar. Düzenleme, Lienzo’ın yerel kurallarını kullanır.
 	Imported	İçe Aktarıldı
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group} grubundan {n} fırça içe aktarıldı|{group} grubundan {n} fırça içe aktarıldı
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{n} kısayol {file} dosyasından içe aktarıldı. Saklamak için Tamam'a tıklayın.
@@ -1639,6 +1651,7 @@ cameraRaw	Hue	Ton
 	Invalid guide layout	Geçersiz kılavuz düzeni
 	Invalid nested file drop	Geçersiz iç içe dosya bırakma
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Geçersiz sayısal giriş. {min}% ile {max}% arasında bir tam sayı gerekiyor. Önceki değer eklendi.
+	Invalid optional data	Geçersiz isteğe bağlı veriler
 	Invalid {mode} profile	Geçersiz {mode} profili
 	Inverse	Ters Çevir
 	Invert All	Tümünü Ters Çevir
@@ -1711,6 +1724,7 @@ fontWeight	Italic	İtalik
 	Layer from Background…	Arka Plandan Katman…
 	Layer Knocks Out Drop Shadow	Katman Alt Gölgeyi Gizler
 	Layer Mask	Katman Maskesi
+	Layer mask	Katman maskesi
 	Layer Mask Display Options…	Katman Maskesi Görüntüleme Seçenekleri…
 	Layer Properties	Katman Özellikleri
 	Layer Style	Katman Stili
@@ -1753,6 +1767,18 @@ cameraData	Lens	Lens
 	Level	Düzey
 	Level Based	Düzeye Dayalı
 	Levels	Düzeyler
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (dahili düzenleyici)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo bu oturumda sistem panosuna erişemiyor. Wayland'de Flatpak korumalı alanı, diğer uygulamalardaki görüntülerin okunduğu protokolü gizler.
+	Lienzo Defaults	Lienzo Varsayılanları
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo, bu bilgisayardaki başka bir görüntü düzenleyicide {set} klavye kısayol setinizi buldu: {n} kısayol Lienzo'tan farklı. İçe aktarılsın mı?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo, CPU görüntü birleştiricisini kullanıyor. Pencere yine de grafik bağdaştırıcınızı kullanıyor olabilir.
+	Lienzo Manages Colors	Lienzo Renkleri Yönetir
+	Lienzo on GitHub	GitHub'da Lienzo
+	Lienzo Website	Lienzo Web Sitesi
+	Lienzo website	Lienzo web sitesi
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust'ta yazılmış açık kaynaklı, yerel bir görüntü düzenleyici.
+	Lienzo — Screen Color Picker	Lienzo — Ekran Rengi Seçici
 	Ligature	Bitişik Harf
 	Light	Hafif
 cameraRaw	Light	Açık Tonlar
@@ -1818,6 +1844,7 @@ cameraRaw	Lights	Açık Tonlar
 	Load settings from a Camera Raw .xmp file	Ayarları bir Camera Raw .xmp dosyasından yükle
 	Load Settings…	Ayarları Yükle…
 	Load the brush after each stroke	Her vuruştan sonra fırçayı yükle
+	Load transparency as alpha channel	Saydamlığı alfa kanalı olarak yükle
 	Loaded contours from {file}	Konturlar {file} dosyasından yüklendi
 	Loaded RAW Develop settings from {file}	RAW Geliştirme ayarları {file} dosyasından yüklendi
 	Loaded RAW Develop settings from {file} ({n} not supported)	RAW Geliştirme ayarları {file} dosyasından yüklendi ({n} desteklenmiyor)
@@ -1964,6 +1991,7 @@ fontWeight	Medium	Orta
 	Minimum Diameter	Minimum Çap
 	Minimum Roundness	Minimum Yuvarlaklık
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmap'leri ayrı katmanlar olarak
 	Missing delete command	Silme komutu eksik
 	Missing glyph protection	Eksik glif koruması
 	Missing Profiles: Ask When Opening	Eksik Profiller: Açarken Sor
@@ -2012,9 +2040,15 @@ cameraData	Model	Model
 	Multiple Flames Various Length	Çoklu Alevler Çeşitli Uzunluklar
 	My Brushes	Fırçalarım
 	name	ad
+	Native approximation	Yerel yaklaştırma
+	Native capability limit	Yerel özellik sınırı
+	Native equivalent	Yerel eşdeğer
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Yerel dosya sürükle ve bırak özelliği henüz Wayland'de desteklenmiyor. Dosya › Aç'ı kullanın veya görüntüyü dosya yöneticinizde kopyalayıp {paste} ile yapıştırın.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Yerel dosya sürükle ve bırak özelliği henüz Wayland'de desteklenmiyor. Dosya › Aç'ı kullanın veya Lienzo'ı XWayland altında `WAYLAND_DISPLAY= photocraft` ile çalıştırın.
 	Native file drag-and-drop is unavailable	Yerel dosya sürükle ve bırak özelliği kullanılamıyor
+	Native layer {id} (removed; historical reference)	Yerel katman {id} (silindi; geçmiş başvurusu)
+	Native layer: {name}	Yerel katman: {name}
+	Native rules	Yerel kurallar
 	Nearest Neighbor	En Yakın Komşu
 	Nearest neighbor	En yakın komşu
 	Nearest Neighbor (hard edges)	En Yakın Komşu (sert kenarlar)
@@ -2084,6 +2118,8 @@ cameraData	Model	Model
 layerLabel	No Color	Renk Yok
 	No Color Management	Renk Yönetimi Yok
 	No contributor data was built into this copy.	Bu kopyaya hiçbir katkıda bulunan verisi eklenmedi.
+	No conversion report was recorded.	Dönüştürme raporu kaydedilmedi.
+	No entries on this page.	Bu sayfada kayıt yok.
 	No favorite fonts yet: click the star beside a font to add it.	Henüz favori yazı tipi yok: eklemek için bir yazı tipinin yanındaki yıldıza tıklayın.
 	No fonts match these filters.	Bu filtrelerle eşleşen yazı tipi yok.
 	No Image	Görüntü Yok
@@ -2115,6 +2151,7 @@ layerLabel	No Color	Renk Yok
 	Noise Luminance	Gürültü Lüminansı
 	Noise Luminance Detail	Gürültü Lüminansı Ayrıntısı
 	Noise Reduction	Gürültü Azaltma
+	Nonessential data skipped	Gerekli olmayan veriler atlandı
 	Nonlinear History	Doğrusal Olmayan Geçmiş
 	Normal tip	Normal uç
 	Not a web color: click for the nearest web color	Web rengi değil: en yakın web rengi için tıklayın
@@ -2164,10 +2201,12 @@ layerLabel	No Color	Renk Yok
 	Open As	Farklı Aç
 	Open as smart object	Akıllı nesne olarak aç
 	Open As…	Farklı Aç…
+	Open cancelled	Açma iptal edildi
 	Open color-less EXR as ACEScg	Renk bilgisi olmayan EXR'yi ACEScg olarak aç
 	Open documents as tabs	Belgeleri sekmeler halinde aç
 	Open Document…	Aç…
 	Open EXR Parts…	EXR Parçalarını Aç…
+	Open failed: {error}	Açma başarısız: {error}
 	Open File	Dosyayı Aç
 	Open Folder	Klasörü Aç
 	Open Image	Görüntüyü Aç
@@ -2289,18 +2328,6 @@ smartSvg	Other application	Diğer uygulama
 	Photo (8 × 10 in)	Fotoğraf (8 × 10 inç)
 	Photo Filter	Fotoğraf Filtresi
 	Photo Filter…	Fotoğraf Filtresi…
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (dahili düzenleyici)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo bu oturumda sistem panosuna erişemiyor. Wayland'de Flatpak korumalı alanı, diğer uygulamalardaki görüntülerin okunduğu protokolü gizler.
-	Lienzo Defaults	Lienzo Varsayılanları
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo, bu bilgisayardaki başka bir görüntü düzenleyicide {set} klavye kısayol setinizi buldu: {n} kısayol Lienzo'tan farklı. İçe aktarılsın mı?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo, CPU görüntü birleştiricisini kullanıyor. Pencere yine de grafik bağdaştırıcınızı kullanıyor olabilir.
-	Lienzo Manages Colors	Lienzo Renkleri Yönetir
-	Lienzo on GitHub	GitHub'da Lienzo
-	Lienzo Website	Lienzo Web Sitesi
-	Lienzo website	Lienzo web sitesi
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust'ta yazılmış açık kaynaklı, yerel bir görüntü düzenleyici.
-	Lienzo — Screen Color Picker	Lienzo — Ekran Rengi Seçici
 	Photography	Fotoğrafçılık
 	Photomerge	Fotoğraf Birleştir
 	Photomerge…	Fotoğraf Birleştir…
@@ -2369,6 +2396,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (dahili düzenleyici)
 	Posterize…	Posterleştir…
 	PostScript (72 points/inch)	PostScript (72 punto/inç)
 	Precise	Hassas
+	Precision conversion	Hassasiyet dönüştürme
 	Presentation	Sunum
 	Preserve Details	Ayrıntıları Koru
 	Preserve details	Ayrıntıları koru
@@ -2605,6 +2633,7 @@ fontWeight	Regular	Normal
 	Resolution: {dpi} pixels/inch	Çözünürlük: {dpi} piksel/inç
 	Resolve Missing Fonts	Eksik Yazı Tiplerini Çöz
 	Resolve Missing Fonts…	Eksik Yazı Tiplerini Çöz…
+	Resource unavailable	Kaynak kullanılamıyor
 	Response curve	Yanıt eğrisi
 	Restart	Yeniden başlat
 	Restart Required	Yeniden Başlatma Gerekli
@@ -2617,6 +2646,8 @@ fontWeight	Regular	Normal
 	Restore original size	Orijinal boyutu geri yükle
 	Restrictive (Web)	Kısıtlayıcı (Web)
 	Resume	Sürdür
+	Retained, not applied	Saklandı, uygulanmadı
+	Retention limit	Saklama sınırı
 	Reticulation	Retikülasyon
 	Retry	Yeniden dene
 	Retry GPU	GPU'yu yeniden dene
@@ -3000,6 +3031,7 @@ fontWeight	SemiBold	Yarı Kalın
 	Some settings could not be saved; the raws stay open	Bazı ayarlar kaydedilemedi; raw dosyaları açık kalıyor
 	Sort By Name	Ada Göre Sırala
 	Source Files	Kaynak Dosyalar
+	Source item	Kaynak öğe
 	Source Layer	Kaynak Katmanı
 	Source: not set ({key}-click with Clone Stamp)	Kaynak: ayarlanmadı (Klonlama Damgası ile {key} tuşuna basarak tıklayın)
 	Source: set	Kaynak: ayarlandı
@@ -3284,6 +3316,8 @@ cameraRaw	Tint	Renk Tonu
 	Units & Rulers	Birimler ve Cetveller
 	Units & Rulers…	Birimler ve Cetveller…
 	Unix	Unix
+	Unknown outcome	Bilinmeyen sonuç
+	Unknown reason	Bilinmeyen neden
 	Unlink Layer Mask	Katman Maskesinin Bağlantısını Kaldır
 	Unlink the mask from the layer	Maskenin katmanla bağlantısını kaldırın
 	Unlock	Kilidi Aç
@@ -3455,12 +3489,14 @@ cameraRaw	Yellow	Sarı
 	Zoom with trackpad pinch	Dokunmatik yüzeyde sıkıştırarak yakınlaştır
 	{added}, {removed} subtracted	{added}, {removed} çıkarıldı
 	{file} is not a style library (.asl)	{file} bir stil kitaplığı değil (.asl)
+	{first}–{last} of {total}	{total} kayıttan {first}–{last}
 	{key} to subtract	{key} çıkarmak için
 	{key}-click to set the source	Kaynağı ayarlamak için {key} tuşuna basarak tıklayın
 	{label} is writing the file and can no longer be canceled	{label} dosyayı yazıyor ve artık iptal edilemez
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	{mode} Renk · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} bu belgedeki her şeyi koruyamaz
 	{name} options	{name} seçenekleri
 	{name} Properties	{name} Özellikleri
@@ -3471,6 +3507,7 @@ cameraRaw	Yellow	Sarı
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} dosya yüklenemedi: {errors}|{n} dosya yüklenemedi: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	Bu kompozisyonun kaydettiği {n} katman silindi. Kompozisyonu güncelleyin veya uyarıyı temizleyin.|Bu kompozisyonun kaydettiği {n} katman silindi. Kompozisyonu güncelleyin veya uyarıyı temizleyin.
 @plural	{n} layer|{n} layers	{n} katman|{n} katman
+@plural	{n} mip level|{n} mip levels	{n} mip seviyesi|{n} mip seviyesi
 	{n} of {max} sample points	{n} / {max} örnek nokta
 @plural	{n} plane|{n} planes	{n} düzlem|{n} düzlem
 @plural	{n} preset|{n} presets	{n} ön ayar|{n} ön ayar

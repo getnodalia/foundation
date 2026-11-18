@@ -54,6 +54,8 @@
 	A 3×3 median filter against scan speckle	Медіанний фільтр 3×3 проти плям скану
 	a bookmark cannot be moved inside itself	закладку неможливо перемістити всередину себе
 	A button	Кнопка
+template	A calm two-column page about you	Спокійна сторінка у дві колонки про вас
+template	A clean letterhead and a page to write on	Чистий бланк і сторінка для листа
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Відкритий застосунок для PDF, написаний на Rust за принципом незалежної розробки. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Колір на цій сторінці не вдалося обчислити, тому його показано запасним кольором.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	стовпець занадто вузький: розширте область, дайте стовпцю більше ширини, зменште кількість стовпців або інтервал між ними
@@ -65,6 +67,7 @@
 	a field named {name} already exists	поле з іменем {name} уже існує
 	A folder is asked for when a multiple-file run starts	Теку запитують під час запуску обробки кількох файлів
 	A form field has additional actions	Поле форми має додаткові дії
+template	A landscape page to recognise an achievement	Альбомна сторінка для визнання досягнення
 	A link	Посилання
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Локальна модель — не передова хмарна: вона може помилятися, і довга відповідь на процесорі займає час. Перевіряйте все важливе й співвідносьте розмір моделі з цією машиною до завантаження.
@@ -82,6 +85,7 @@
 	A stream uses LZW compression	Потік використовує стиснення LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Зведення описує призначення й будову таблиці. Додайте атрибут Summary до кожної таблиці.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Таблиця, що йде через кілька сторінок, лишається цілою; сторінки йдуть одна за одною вниз аркушем.
+template	A week of hours, day by day	Тиждень годин, день за днем
 	About Papel	Про Papel
 	About {app}	Про {app}
 	about {h} h {m} min left	лишилося близько {h} год {m} хв
@@ -269,6 +273,7 @@
 	An embedded file has no AFRelationship	Вбудований файл не має AFRelationship
 	An image asks to be interpolated	Зображення потребує інтерполяції
 	An image has alternates or OPI information	Зображення має альтернативи або відомості OPI
+template	An offer with terms and a place to accept it	Пропозиція з умовами та місцем для погодження
 	An open-source PDF workbench — local, private, and scriptable.	Відкритий інструментарій для PDF — локальний, приватний і з підтримкою сценаріїв.
 	and {n} more	і ще {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Мерехтлива анімація може спричиняти напади. Перевірте сценарії та медіа на мерехтіння.
@@ -334,6 +339,7 @@ calendar date	April	квітня
 	Attachments	Вкладення
 	Attachments panel	Панель вкладень
 	Attachments Panel and Page	Панель вкладень і сторінка
+template	Attendees, decisions and who does what by when	Учасники, рішення та хто що робить до якого терміну
 	Audit space usage	Аналіз використання місця
 	Audit space usage…	Аналіз використання місця…
 	August	Серпень
@@ -410,6 +416,7 @@ calendar date	August	серпня
 	Bring your own model (off by default)	Додайте власну модель (типово вимкнено)
 	Browser's print dialog	Діалог друку браузера
 	Bulleted list	Маркований список
+template	Business	Бізнес
 	Butt	Торець
 	Button	Кнопка
 	Button is checked by default	Кнопку типово вибрано
@@ -425,6 +432,7 @@ calendar date	August	серпня
 	Calibrate screen	Калібрування екрана
 	Calibrate…	Калібрувати…
 	Callout	Виноска
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Спокійні готові сторінки, які можна заповнити одразу. Кожна — звичайний PDF зі справжніми полями форми.
 	Can't be read: {e}	Не вдалося прочитати: {e}
 	Can't save as {level}; nothing was changed:	Не вдається зберегти як {level}; нічого не змінено:
 	Cancel drawing	Скасувати малювання
@@ -446,6 +454,7 @@ calendar date	August	серпня
 	Centre point	Центр
 	Centre points	Центри
 	Certificate	Сертифікат
+template	Certificate	Сертифікат
 	Certificate authority	Центр сертифікації
 	Certificate encryption will be applied when you save	Шифрування сертифікатом буде застосовано під час збереження
 	Certificate Viewer	Перегляд сертифіката
@@ -514,6 +523,7 @@ calendar date	August	серпня
 	Checking pages…	Перевірка сторінок…
 	Checking the scanner…	Перевірка сканера…
 	Checking the structure… {n} objects so far	Перевірка структури… поки що {n} об’єктів
+template	Checklist	Контрольний список
 	Checkmark	Позначка
 	Choose a digital ID file	Виберіть файл цифрового посвідчення
 	Choose a folder for the exported files	Виберіть теку для експортованих файлів
@@ -536,8 +546,8 @@ calendar date	August	серпня
 	Choose image…	Вибрати зображення…
 	Choose individual tools	Вибрати окремі інструменти
 	Choose new keys for {command}	Виберіть нові клавіші для {command}
-	Choose paper by PDF page size	Вибирати папір за розміром сторінки PDF
 	Choose Papel for .pdf files in Windows Settings.	Виберіть Papel для файлів .pdf у параметрах Windows.
+	Choose paper by PDF page size	Вибирати папір за розміром сторінки PDF
 	Choose photo…	Вибрати фото…
 	Choose raw file…	Вибрати вхідний файл…
 	Choose reference…	Вибрати зразок…
@@ -653,6 +663,7 @@ calendar date	August	серпня
 	Connected lines	Ламана лінія
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Підключено мережею (вебслужби). Параметри з цього драйвера, не з USB.
 	Console	Консоль
+template	Contact details, choices and a signature	Контактні дані, вибір і підпис
 	Content copying	Копіювання вмісту
 	Content copying for accessibility	Копіювання вмісту для доступності
 	Content Streams	Потоки вмісту
@@ -792,6 +803,7 @@ calendar date	August	серпня
 	Crop scanner borders to the paper edge	Обрізати поля скану до краю паперу
 	Cross	Хрестик
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Ключові слова, нотатки та підсумок у трьох зонах
 	Currency symbol:	Символ валюти:
 	Current document	Поточний документ
 	Current page ({n})	Поточна сторінка ({n})
@@ -943,6 +955,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Структура документа забезпечує логічний порядок читання
 	Document timestamp	Позначка часу документа
 	Document title is showing in title bar	Заголовок документа показано в заголовку вікна
+	Document: {name}	Документ: {name}
 	Documents and view	Документи й перегляд
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Документи з понад 20 сторінками потребують закладок для навігації. Додайте закладки до основних розділів.
 	Does not match what was signed	Не відповідає підписаному
@@ -1105,6 +1118,7 @@ key	Esc	Esc
 	Expand tag	Розгорнути тег
 	Expand top-level bookmarks	Розгорнути закладки верхнього рівня
 	Expand {folder}	Розгорнути {folder}
+template	Expense report	Звіт про витрати
 	Expires {date}	Дійсний до {date}
 	Explain	Пояснити
 	Explorer selection exceeds the {size} MiB memory limit.	Вибір у Провіднику перевищує обмеження пам’яті в {size} МіБ.
@@ -1302,6 +1316,7 @@ calendar date	February	лютого
 	Format Studio…	Студія форматування…
 	Format text	Форматувати текст
 	Forms	Форми
+template	Forms	Форми
 	Forms & Signatures	Форми й підписи
 	Forms and signing	Форми й підпис
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Формули та подібні нетекстові елементи потребують альтернативного тексту. Додайте його до них.
@@ -1362,8 +1377,8 @@ calendar date	February	лютого
 	Hide layer	Приховати шар
 	Hide menu bar	Приховати рядок меню
 	Hide Others	Сховати інші
-	Hide password	Приховати пароль
 	Hide Papel	Сховати Papel
+	Hide password	Приховати пароль
 	Hide template {name}	Приховати шаблон {name}
 	Hide toolbars	Приховати панелі інструментів
 	Hide window controls	Приховати елементи керування вікном
@@ -1470,6 +1485,7 @@ key	Home	Home
 	Inverted page background	Тло інвертованої сторінки
 	Inverted text	Інвертований текст
 	Invisible Rectangle	Невидимий прямокутник
+template	Invoice	Рахунок
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Нерегулярні таблиці ускладнюють навігацію комірками. Надайте кожному рядку однакову кількість комірок (з урахуванням об’єднання).
 	is available	доступна
 	is not available yet	ще недоступна
@@ -1483,6 +1499,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	після вилучення він залишився в документі, тому зміну скасовано
 	Item List	Список елементів
 	Item:	Елемент:
+template	Itemised expenses with a total to approve	Докладні витрати із сумою на затвердження
+template	Itemised, with totals and payment notes	Постатейно, з підсумками та примітками про оплату
 	Items marked Ready work today.	Елементи з позначкою «Готово» вже працюють.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Його сценарій також читає поля, імена яких складає під час виконання, тому ці читання неможливо перевірити.
 	Its security settings don't allow copying pages	Налаштування захисту не дозволяють копіювати сторінки
@@ -1491,8 +1509,8 @@ calendar date	January	січня
 	JavaScript	JavaScript
 	JavaScript Console	Консоль JavaScript
 	JavaScript console…	Консоль JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript вимкнено («Налаштування > JavaScript»).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript вимкнено («Налаштування > JavaScript»).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript вимкнено («Налаштування > JavaScript»).
 	JavaScript is turned off by your administrator.	JavaScript вимкнено вашим адміністратором.
 	JavaScript, e.g. getField("total").value	JavaScript, наприклад getField("total").value
 	JBIG2 (lossless)	JBIG2 (без втрат)
@@ -1551,6 +1569,7 @@ calendar date	June	червня
 	Less	Less
 	less than a minute left	лишилося менше хвилини
 	Letter	Letter (США)
+template	Letter	Лист
 	LI must be a child of L	LI має бути дочірнім елементом L
 	Light blue	Блакитний
 	Light gray	Світло-сіра
@@ -1670,6 +1689,7 @@ calendar date	May	травня
 	Measurement snapping	Прив’язування вимірювань
 	Measuring tool	Інструмент вимірювання
 	MEDIUM (70-89%)	СЕРЕДНЯ (70-89%)
+template	Meeting minutes	Протокол зустрічі
 	Menu	Меню
 	Merge all windows	Об’єднати всі вікна
 	Merge data files into spreadsheet…	Об’єднати файли даних в електронну таблицю…
@@ -2078,6 +2098,16 @@ animation effects	On	Увімкнено
 	Pages:	Сторінки:
 	Pages: {k} of {n}	Сторінки: {k} із {n}
 	Pan & zoom	Панорамування та масштабування
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel завершив роботу некоректно. Зміни цих документів було автоматично збережено:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel малює без графічного процесора, тому може працювати повільно. Оновлення графічного драйвера може допомогти.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel зберігає те, над чим ви працювали. Коли вибір файлів запрацює, виберіть «Спробувати ще раз».
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel шукає бібліотеки, які встановлюють виробники пристроїв. Вибирайте бібліотеку, лише якщо ваш пристрій не знайдено.
+	Papel on GitHub	Papel на GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel відкриває сторінку постачальника, де ви входите за допомогою CPF, PIN-коду та одноразового коду.
+	Papel web page	Вебсторінка Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel працює офлайн. Без телеметрії, облікового запису та хмарної обробки, якщо ви не додасте постачальника.
+	Papel {v} is available.	Доступна версія Papel {v}.
+	Papel's own	Papel
 	Paper & Ink	Папір і чорнило
 	Paper size	Розмір паперу
 	Paper:	Папір:
@@ -2118,19 +2148,10 @@ animation effects	On	Увімкнено
 	PDF/A and standards advice	Поради щодо PDF/A і стандартів
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel завершив роботу некоректно. Зміни цих документів було автоматично збережено:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel малює без графічного процесора, тому може працювати повільно. Оновлення графічного драйвера може допомогти.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel зберігає те, над чим ви працювали. Коли вибір файлів запрацює, виберіть «Спробувати ще раз».
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel шукає бібліотеки, які встановлюють виробники пристроїв. Вибирайте бібліотеку, лише якщо ваш пристрій не знайдено.
-	Papel on GitHub	Papel на GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel відкриває сторінку постачальника, де ви входите за допомогою CPF, PIN-коду та одноразового коду.
-	Papel web page	Вебсторінка Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel працює офлайн. Без телеметрії, облікового запису та хмарної обробки, якщо ви не додасте постачальника.
-	Papel {v} is available.	Доступна версія Papel {v}.
-	Papel's own	Papel
 	People may need more time to respond. Check that nothing has a time limit.	Людям може знадобитися більше часу для відповіді. Перевірте відсутність часових обмежень.
 	Permissions password	Пароль дозволів
 	Permitted actions after certifying	Дозволені дії після засвідчення
+template	Personal	Особисте
 	Phone Number	Номер телефону
 	Phone Numbers	Номери телефонів
 	Photometric	Фотометрія
@@ -2230,6 +2251,7 @@ animation effects	On	Увімкнено
 	Privacy	Приватність
 	Private data of other applications	Приватні дані інших застосунків
 	product (x)	добуток (x)
+template	Proof of payment, with the way it was paid	Підтвердження оплати зі способом платежу
 	Properties…	Властивості…
 	Protect & Standardize	Захист і стандартизація
 	Protect a PDF	Захистити PDF
@@ -2249,6 +2271,7 @@ animation effects	On	Увімкнено
 	Quit	Вийти
 	Quit Papel	Вийти з Papel
 	Quit {app}	Завершити {app}
+template	Quote	Комерційна пропозиція
 	Radio	Перемикач
 	Radio button	Перемикач
 	Radio Button Properties	Властивості перемикача
@@ -2288,6 +2311,7 @@ animation effects	On	Увімкнено
 	Reason: 	Причина: 
 	Reasons: {reasons}	Причини: {reasons}
 	Reassign	Перепризначити
+template	Receipt	Квитанція
 	Recent colours	Нещодавні кольори
 	Recent files to keep	Recent files to keep
 	Recipients	Одержувачі
@@ -2336,6 +2360,7 @@ animation effects	On	Увімкнено
 	Refresh lists scanners. It does not feed paper.	Оновити знову перелічує сканери. Папір не подає.
 	Refresh plugins	Оновити плагіни
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Область у дюймах. Залиште ширину або висоту нулем, щоб сканувати все.
+template	Registration form	Реєстраційна форма
 	Registration marks	Приводні позначки
 	Regularity	Регулярність
 	Reject	Відхилити
@@ -2516,6 +2541,7 @@ animation effects	On	Увімкнено
 	Run OCR	Запустити OCR
 	Running action… file {d} of {t}	Виконання дії… файл {d} із {t}
 	Runtime	Середовище
+template	Résumé	Резюме
 	Safety margin (pt)	Захисне поле (пт)
 	Same as interface	Як в інтерфейсі
 	Same as interface ({language})	Як в інтерфейсі ({language})
@@ -2736,6 +2762,7 @@ calendar date	September	вересня
 	Set to current page ({n})	Задати поточну сторінку ({n})
 	Set to zero	Установити нуль
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Параметри цього джерела. Не чіпайте елемент, щоб лишити значення драйвера.
+template	Seven days and a space for what matters	Сім днів і місце для найважливішого
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Кілька файлів мають однакову назву, тож їхні результати перезаписали б одне одного; нічого не записано: {list}
 	SHA-1 digest	Відбиток SHA-1
 	SHA-256 digest	Відбиток SHA-256
@@ -2913,6 +2940,7 @@ document scrollbar width	Standard	Стандартна
 	Start	Початок
 action wizard	Start	Почати
 	Start Checking	Почати перевірку
+template	Start from a template	Почати з шаблону
 	Start page number	Початковий номер сторінки
 	Status	Статус
 	Steps	Кроки
@@ -2936,6 +2964,7 @@ action wizard	Start	Почати
 	Stroke colour	Колір обведення
 	Strong	Надійний
 	Structure Info	Відомості про структуру
+template	Study notes	Конспект
 certificate	Subject	Власник сертифіката
 	Submit a form	Надіслати форму
 	Submit a form with GET	Надіслати форму (GET)
@@ -3272,6 +3301,7 @@ certificate	Subject	Власник сертифіката
 	This document is trying to open a local file:	Цей документ намагається відкрити локальний файл:
 	This document isn't in a folder yet: save it first	Цей документ ще не в теці: спершу збережіть його
 	This document isn't password-protected	Цей документ не захищено паролем
+	This document's script is asking	Скрипт цього документа запитує
 	This drawing exceeds the snapping limit; only the first paths are used.	Це креслення перевищує межу прив’язування; використовуються лише перші контури.
 	This field is locked. Unlock it to change its properties.	Це поле заблоковано. Розблокуйте його, щоб змінити властивості.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Шрифт цього поля не може відобразити «{c}» ({code}), тому Papel показує на його місці ?. Значення збережено, і інші програми перегляду PDF перемалюють поле за ним.
@@ -3316,6 +3346,7 @@ certificate	Subject	Власник сертифіката
 	This printer only prints in black and white.	Цей принтер друкує лише чорно-білим.
 	This printer only prints one-sided.	Цей принтер друкує лише з одного боку.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Драйвер цього принтера не приймає налаштування двобічного друку від інших програм, тому діє його власне налаштування. Змініть його у вікні Властивості…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Цей запит надходить від документа, а не від Papel. Вводьте пароль, лише якщо довіряєте цьому документу.
 	this signature can't be removed on its own	цей підпис не можна вилучити окремо
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	цю службу підписування не можна використати: вона потребує входу через OAuth у браузері, якого Papel поки не підтримує
 	This tab is already first	Ця вкладка вже перша
@@ -3325,8 +3356,10 @@ certificate	Subject	Власник сертифіката
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Ця вебадреса поєднує літери різних абеток — поширений спосіб імітувати назву іншого сайту.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Ця вебадреса використовує літери іншої абетки, які можуть виглядати як знайомі.
 	Thumbnail size	Розмір мініатюр
+template	Tick things off, with room for notes	Позначайте завдання, є місце для нотаток
 	Tile scale:	Масштаб фрагментів:
 	Timed responses	Відповіді з обмеженням часу
+template	Timesheet	Табель обліку часу
 	Timestamp	Позначка часу
 	Timestamp server	Сервер позначок часу
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Для позначок часу й відомостей про відкликання потрібен настільний застосунок. Вимкніть їх у Налаштування > Підписи, щоб підписати тут.
@@ -3510,6 +3543,7 @@ signature pad	Type	Ввести
 	Waiting in the printer's queue	Очікує в черзі принтера
 	watermark	водяний знак
 	Weak	Слабкий
+template	Weekly planner	Тижневий планувальник
 	Welcome to Papel	Вітаємо в Papel
 	What must go, and what the document is	Що має зникнути і що це за документ
 	What takes up the space in this file, by kind of content.	Що займає місце в цьому файлі, за типом вмісту.
@@ -3680,37 +3714,3 @@ document scrollbar width	Wide	Широка
 	…or paste the raw text here; # headings, - bullets	…або вставте сюди вхідний текст; # заголовки, - списки
 	− Page {p}	− Сторінка {p}
 	−LOC	−LOC
-	This document's script is asking	Скрипт цього документа запитує
-	Document: {name}	Документ: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Цей запит надходить від документа, а не від Papel. Вводьте пароль, лише якщо довіряєте цьому документу.
-template	Start from a template	Почати з шаблону
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Спокійні готові сторінки, які можна заповнити одразу. Кожна — звичайний PDF зі справжніми полями форми.
-template	Business	Бізнес
-template	Forms	Форми
-template	Personal	Особисте
-template	Invoice	Рахунок
-template	Itemised, with totals and payment notes	Постатейно, з підсумками та примітками про оплату
-template	Quote	Комерційна пропозиція
-template	An offer with terms and a place to accept it	Пропозиція з умовами та місцем для погодження
-template	Receipt	Квитанція
-template	Proof of payment, with the way it was paid	Підтвердження оплати зі способом платежу
-template	Letter	Лист
-template	A clean letterhead and a page to write on	Чистий бланк і сторінка для листа
-template	Meeting minutes	Протокол зустрічі
-template	Attendees, decisions and who does what by when	Учасники, рішення та хто що робить до якого терміну
-template	Registration form	Реєстраційна форма
-template	Contact details, choices and a signature	Контактні дані, вибір і підпис
-template	Timesheet	Табель обліку часу
-template	A week of hours, day by day	Тиждень годин, день за днем
-template	Expense report	Звіт про витрати
-template	Itemised expenses with a total to approve	Докладні витрати із сумою на затвердження
-template	Résumé	Резюме
-template	A calm two-column page about you	Спокійна сторінка у дві колонки про вас
-template	Weekly planner	Тижневий планувальник
-template	Seven days and a space for what matters	Сім днів і місце для найважливішого
-template	Checklist	Контрольний список
-template	Tick things off, with room for notes	Позначайте завдання, є місце для нотаток
-template	Study notes	Конспект
-template	Cues, notes and a summary, in three zones	Ключові слова, нотатки та підсумок у трьох зонах
-template	Certificate	Сертифікат
-template	A landscape page to recognise an achievement	Альбомна сторінка для визнання досягнення

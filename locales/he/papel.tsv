@@ -44,6 +44,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	אי אפשר להעביר סימנייה לתוך עצמה
 	A button	כפתור
+template	A calm two-column page about you	דף רגוע בשני טורים עליכם
+template	A clean letterhead and a page to write on	כותרת נקייה ודף לכתיבה
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	יישום PDF בקוד פתוח, שנכתב בשפת Rust מאפס בהתאם למפרט. MIT OR Apache-2.0.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	עמודה צרה מדי: הרחב את האזור, תן לעמודה רוחב גדול יותר או השתמש בפחות עמודות או במרווח עמודות קטן יותר
 	A diagonal CONFIDENTIAL watermark on every page.	הוספת סימן מים אלכסוני „סודי” לכל עמוד.
@@ -52,6 +54,7 @@
 	a field named {name} already exists	כבר קיים שדה בשם {name}
 	A font isn't embedded	גופן אינו מוטמע
 	A form field has additional actions	לשדה טופס יש פעולות נוספות
+template	A landscape page to recognise an achievement	דף לרוחב להכרה בהישג
 	A link	קישור
 	A picture covers page {pages} (a scan?), so the background won't show there.	תמונה מכסה את עמוד {pages} (סריקה?), ולכן הרקע לא יוצג בו.
 	A script	סקריפט
@@ -61,6 +64,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	הסיכום מתאר את מטרת הטבלה ואת המבנה שלה. יש להוסיף מאפיין Summary לכל טבלה.
 	a table has 1 to {max} columns	בטבלה חייבות להיות בין עמודה אחת ל־{max} עמודות
 	a table has 1 to {max} rows	בטבלה יש בין שורה אחת ל־{max} שורות
+template	A week of hours, day by day	שבוע של שעות, יום אחר יום
 	A {} action isn't allowed	פעולה מסוג {} אינה מותרת
 	A {} annotation has additional actions	להערה מסוג {} יש פעולות נוספות
 	A {} annotation has no appearance stream	להערה מסוג {} אין זרם מראה
@@ -219,6 +223,7 @@
 	An embedded file has no AFRelationship	לקובץ מוטמע אין ערך AFRelationship
 	An image asks to be interpolated	תמונה מבקשת לבצע אינטרפולציה
 	An image has alternates or OPI information	לתמונה יש חלופות או מידע OPI
+template	An offer with terms and a place to accept it	הצעה עם תנאים ומקום לאישורה
 	An open-source PDF workbench — local, private, and scriptable.	סביבת עבודה בקוד פתוח לקובצי PDF — מקומית, פרטית וניתנת לתכנות.
 	and {n} more	ועוד {n}
 	Angle	זווית
@@ -266,6 +271,7 @@ calendar date	April	אפריל
 	Attachment	קובץ מצורף
 	Attachments	קבצים מצורפים
 	Attachments Panel and Page	חלונית קבצים מצורפים ועמוד
+template	Attendees, decisions and who does what by when	משתתפים, החלטות ומי עושה מה ועד מתי
 	Audit space usage	בדיקת השימוש במקום
 	Audit space usage…	בדיקת שימוש במקום…
 	August	אוגוסט
@@ -317,6 +323,7 @@ certificate	Basic constraints	אילוצים בסיסיים
 	Bring your own model (off by default)	שימוש במודל משלך (כבוי כברירת מחדל)
 	Browser's print dialog	חלון ההדפסה של הדפדפן
 	Bulleted list	רשימת תבליטים
+template	Business	עסקים
 	Butt	קצה שטוח
 	Button	כפתור
 	Button is checked by default	הכפתור מסומן כברירת מחדל
@@ -328,6 +335,7 @@ certificate	Basic constraints	אילוצים בסיסיים
 	Calculation order	סדר החישוב
 	Calibrate from two points	כיול באמצעות שתי נקודות
 	Callout	בועת הסבר
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	דפים רגועים ומוכנים שאפשר למלא מיד. כל אחד הוא PDF רגיל עם שדות טופס אמיתיים.
 	Can't be read: {e}	לא ניתן לקרוא: {e}
 	Cancelled	בוטל
 	Cancelling…	מבטל…
@@ -340,6 +348,7 @@ certificate	Basic constraints	אילוצים בסיסיים
 	Center vertically	מרכוז אנכי
 	Center window on screen	מרכוז החלון במסך
 	Centre	מרכוז
+template	Certificate	תעודה
 	Certificate authority	רשות אישורים
 	Certificate Signing	חתימת אישור
 	Certificate Viewer	מציג האישורים
@@ -394,6 +403,7 @@ certificate	Basic constraints	אילוצים בסיסיים
 	Checking for a newer version…	בודק אם קיימת גרסה חדשה יותר…
 	Checking Options ({on} of 32 in all categories)	אפשרויות בדיקה ({on} מתוך 32 בכל הקטגוריות)
 	Checking pages…	בדיקת עמודים…
+template	Checklist	רשימת בדיקה
 	Checkmark	סימן וי
 	Choose a digital ID.	יש לבחור מזהה דיגיטלי.
 	Choose a file…	בחירת קובץ…
@@ -492,6 +502,7 @@ certificate	Basic constraints	אילוצים בסיסיים
 	Conformance level:	רמת תאימות:
 	Connected lines	קווים מחוברים
 	Console	מסוף
+template	Contact details, choices and a signature	פרטי קשר, בחירות וחתימה
 	Content copying	העתקת תוכן
 	Content copying for accessibility	העתקת תוכן לצורכי נגישות
 	Content Streams	זרמי תוכן
@@ -587,6 +598,7 @@ certificate	Basic constraints	אילוצים בסיסיים
 	Crop pages	חיתוך עמודים
 	Cross	צלב
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	מילות מפתח, הערות וסיכום בשלושה אזורים
 	Currency symbol:	סמל מטבע:
 	Current page ({n})	העמוד הנוכחי ({n})
 	Current page only	העמוד הנוכחי בלבד
@@ -712,6 +724,7 @@ key	Delete	Delete
 	document structure	מבנה המסמך
 	Document structure provides a logical reading order	מבנה המסמך מספק סדר קריאה לוגי
 	Document title is showing in title bar	כותרת המסמך מוצגת בשורת הכותרת
+	Document: {name}	מסמך: {name}
 	Documents and view	מסמכים ותצוגה
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	מסמכים שכוללים יותר מ־20 עמודים זקוקים לסימניות לניווט. יש להוסיף סימניות לחלקים העיקריים.
 	Don't save	לא לשמור
@@ -839,6 +852,7 @@ key	Esc	Esc
 	Expand all tools	הרחבת כל הכלים
 	Expand tag	הרחבת תגית
 	Expand top-level bookmarks	הרחבת סימניות ברמה העליונה
+template	Expense report	דוח הוצאות
 	Explain	הסבר
 	Export a PDF	ייצוא PDF
 	Export all comments to data file…	ייצוא כל ההערות לקובץ נתונים…
@@ -1008,6 +1022,7 @@ calendar date	February	פברואר
 	Format text	עיצוב טקסט
 	Format:	תבנית:
 	Forms	טפסים
+template	Forms	טפסים
 	Forms & Signatures	טפסים וחתימות
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	נוסחאות ורכיבים דומים שאינם טקסט זקוקים לטקסט חלופי. יש להוסיף להם טקסט חלופי.
 	Found {n} untagged content problems.	נמצאו {n} בעיות של תוכן שאינו מתויג.
@@ -1134,6 +1149,7 @@ certificate	Intended usage	שימוש מיועד
 	Intersections	נקודות חיתוך
 	Invert	היפוך צבעים
 	Invisible Rectangle	מלבן בלתי נראה
+template	Invoice	חשבונית
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	טבלאות לא אחידות מקשות על ניווט בין התאים. יש להגדיר לכל שורה אותו מספר תאים, כולל תאים ממוזגים.
 	is available	זמין
 	is not available yet	עדיין לא זמין
@@ -1147,6 +1163,8 @@ certificate	Issuer	מנפיק
 	italic	נטוי
 	Item List	רשימת פריטים
 	Item:	פריט:
+template	Itemised expenses with a total to approve	הוצאות מפורטות עם סכום כולל לאישור
+template	Itemised, with totals and payment notes	מפורטת, עם סכומים והערות תשלום
 	Items marked Ready work today.	הפריטים המסומנים „מוכן” כבר פועלים.
 	its alternate text is inside another element's and will never be read	הטקסט החלופי שלו נמצא בתוך הטקסט החלופי של רכיב אחר ולעולם לא ייקרא
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	הסקריפט שלו קורא גם שדות ששמותיהם נוצרים במהלך ההרצה, ולכן אי אפשר לבדוק את הקריאות האלה.
@@ -1199,6 +1217,7 @@ certificate	Key usage	שימוש במפתח
 	Left Header Text	טקסט הכותרת העליונה השמאלית
 	Left out: {names}	הושמטו: {names}
 	Less	פחות
+template	Letter	מכתב
 	Level {n}	רמה {n}
 	LI must be a child of L	LI חייב להיות רכיב בן של L
 	Light blue	תכלת
@@ -1280,6 +1299,7 @@ calendar date	May	מאי
 	Measurement snapping	הצמדה במדידה
 	Measuring tool	כלי מדידה
 	Medium	בינונית
+template	Meeting minutes	פרוטוקול ישיבה
 	Menu	תפריט
 	Merge data files into spreadsheet…	מיזוג קובצי נתונים לגיליון אלקטרוני…
 	Merge image fragments	מיזוג חלקי תמונה
@@ -1598,6 +1618,14 @@ animation effects	On	מופעל
 	Panel layout could not be restored: {error}	לא ניתן לשחזר את פריסת החלוניות: {error}
 	Panel move was not applied: {error}	העברת החלונית לא בוצעה: {error}
 	Panels	חלוניות
+	Papel can't check this signature yet: {}.	Papel עדיין אינו יכול לבדוק חתימה זו: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel לא נסגר כראוי. השינויים במסמכים הבאים נשמרו אוטומטית:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel מצייר ללא מעבד גרפי ולכן ייתכן שיהיה איטי. עדכון מנהל ההתקן הגרפי עשוי לעזור.
+	Papel on GitHub	Papel ב־GitHub
+	Papel web page	אתר Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel פועל גם ללא חיבור לרשת. אין איסוף נתוני שימוש, אין צורך בחשבון ואין עיבוד בענן, אלא אם מוסיפים ספק שירות.
+	Papel {c} is up to date.	Papel {c} מעודכן.
+	Papel {v} is available.	גרסת Papel {v} זמינה.
 	Paper:	נייר:
 	Paragraph spacing	מרווח בין פסקאות
 	Part of	חלק מ־
@@ -1621,19 +1649,12 @@ animation effects	On	מופעל
 	PDF version	גרסת PDF
 	PDF, images and text	PDF, תמונות וטקסט
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel עדיין אינו יכול לבדוק חתימה זו: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel לא נסגר כראוי. השינויים במסמכים הבאים נשמרו אוטומטית:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel מצייר ללא מעבד גרפי ולכן ייתכן שיהיה איטי. עדכון מנהל ההתקן הגרפי עשוי לעזור.
-	Papel on GitHub	Papel ב־GitHub
-	Papel web page	אתר Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel פועל גם ללא חיבור לרשת. אין איסוף נתוני שימוש, אין צורך בחשבון ואין עיבוד בענן, אלא אם מוסיפים ספק שירות.
-	Papel {c} is up to date.	Papel {c} מעודכן.
-	Papel {v} is available.	גרסת Papel {v} זמינה.
 	People may need more time to respond. Check that nothing has a time limit.	ייתכן שמשתמשים זקוקים לזמן נוסף כדי להגיב. יש לוודא שאין מגבלת זמן.
 	Percentage	אחוז
 	Perimeter	היקף
 	Permissions password	סיסמת הרשאות
 	Permitted actions after certifying	פעולות מותרות לאחר האישור
+template	Personal	אישי
 	Phone Number	מספר טלפון
 	Phone Numbers	מספרי טלפון
 	Photo	תמונה
@@ -1714,6 +1735,7 @@ animation effects	On	מופעל
 	Private data of other applications	נתונים פרטיים של יישומים אחרים
 	Producer	מפיק
 	product (x)	מכפלה (x)
+template	Proof of payment, with the way it was paid	אישור תשלום עם אופן התשלום
 	Properties…	מאפיינים…
 	Protect & Standardize	הגנה ותקנון
 	Protect a PDF	הגנה על PDF
@@ -1727,6 +1749,7 @@ certificate	Public key	מפתח ציבורי
 	Purple	סגול
 	PushButton	כפתור
 	Quality	איכות
+template	Quote	הצעת מחיר
 	Radio	כפתור בחירה
 	Radio button	כפתור בחירה
 	Radio Button Properties	מאפייני כפתור בחירה
@@ -1742,6 +1765,7 @@ certificate	Public key	מפתח ציבורי
 	Ready	מוכן
 	Reason	סיבה
 	Reason: 	סיבה: 
+template	Receipt	קבלה
 	Recent colours	צבעים אחרונים
 	Recent files to keep	מספר הקבצים האחרונים לשמירה
 	Recognize Text	זיהוי טקסט
@@ -1775,6 +1799,7 @@ certificate	Public key	מפתח ציבורי
 	Redo {action}	ביצוע חוזר של {action}
 	Reduce file size	הקטנת גודל הקובץ
 	Reduce file size…	הקטנת גודל הקובץ…
+template	Registration form	טופס הרשמה
 	Regularity	אחידות
 	Rejected	נדחה
 	Reliable character encoding is provided	קידוד תווים אמין מוגדר
@@ -1910,6 +1935,7 @@ certificate	Public key	מפתח ציבורי
 	Run form script	הרצת סקריפט טופס
 	Run JavaScript	הרצת JavaScript
 	Running action… file {d} of {t}	מריץ פעולה… קובץ {d} מתוך {t}
+template	Résumé	קורות חיים
 calendar weekday	Sa	ש׳
 	Same as interface ({language})	כמו שפת הממשק ({language})
 	Sanitize	ניקוי
@@ -2048,6 +2074,7 @@ certificate	Serial number	מספר סידורי
 	Set to current page ({n})	הגדרה לעמוד הנוכחי ({n})
 	Set to zero	איפוס
 	Settings	הגדרות
+template	Seven days and a space for what matters	שבעה ימים ומקום למה שחשוב
 	SHA-1 digest	תקציר SHA-1
 certificate	SHA-1 digest	תקציר SHA-1
 	SHA-256 digest	תקציר SHA-256
@@ -2155,6 +2182,7 @@ key	Space	רווח
 	Start	התחלה
 action wizard	Start	התחלה
 	Start Checking	התחלת הבדיקה
+template	Start from a template	התחלה מתבנית
 	Start page number	מספר העמוד ההתחלתי
 	Status	מצב
 	Steps	שלבים
@@ -2165,6 +2193,7 @@ action wizard	Start	התחלה
 	Strikethrough text	הוספת קו חוצה לטקסט
 	Strong	חזקה
 	Structure Info	מידע על המבנה
+template	Study notes	הערות לימוד
 calendar weekday	Su	א׳
 certificate	Subject	נושא
 	Submit a form	שליחת טופס
@@ -2405,6 +2434,7 @@ calendar weekday	Th	ה׳
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	המסמך חתום: כתיבה מחדש תבטל את החתימות שלו (יש לשמור באופן מצטבר במקום זאת)
 	This document is trying to open a local file:	מסמך זה מנסה לפתוח קובץ מקומי:
 	This document isn't password-protected	מסמך זה אינו מוגן בסיסמה
+	This document's script is asking	הסקריפט של מסמך זה שואל
 	This drawing exceeds the snapping limit; only the first paths are used.	השרטוט חורג ממגבלת ההצמדה; נעשה שימוש בנתיבים הראשונים בלבד.
 	This field is locked. Unlock it to change its properties.	השדה נעול. יש לבטל את הנעילה כדי לשנות את מאפייניו.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	הגופן של שדה זה אינו יכול להציג את „{c}” ({code}), ולכן Papel מציג במקומו ?. הערך נשמר ותוכנות PDF אחרות מציירות מחדש את השדה ממנו.
@@ -2423,6 +2453,7 @@ calendar weekday	Th	ה׳
 	This PDF uses the unsupported {s} action.	קובץ PDF זה משתמש בפעולה {s}, שאינה נתמכת.
 	This printer offers no settings of its own.	למדפסת זו אין הגדרות משלה.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	מנהל ההתקן של מדפסת זו אינו מקבל הגדרות דו־צדדיות מתוכנות אחרות, ולכן חלה ההגדרה שלו. ניתן לשנות אותה במאפיינים…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	בקשה זו מגיעה מהמסמך, לא מ-Papel. הזינו סיסמה רק אם אתם סומכים על מסמך זה.
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	חתימה זו משתמשת במפתח RSA קצר מ־2048 סיביות, שאינו נחשב עוד חזק דיו לחתימות. היא עדיין עוברת אימות, אך אין להסתמך עליה.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	חתימה זו משתמשת ב־RIPEMD-160, אלגוריתם תקציר ישן באורך 160 סיביות שכבר אינו מומלץ לחתימות. היא עדיין עוברת אימות, אך אין להסתמך עליה.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	חתימה זו משתמשת ב־SHA-1, אלגוריתם תקציר חלש שכבר הודגמו בו התנגשויות. היא עדיין עוברת אימות משום שמסמכים רבים שנחתמו לפני שנים משתמשים בו, אך אין להסתמך עליו.
@@ -2430,9 +2461,11 @@ calendar weekday	Th	ה׳
 	This web address uses letters from another alphabet, which can look like familiar ones.	כתובת האינטרנט הזו משתמשת באותיות מאלפבית אחר, שעשויות להיראות מוכרות.
 	Thumbnail size	גודל תמונה ממוזערת
 	Thumbnails	תמונות ממוזערות
+template	Tick things off, with room for notes	סמנו משימות, עם מקום להערות
 	Tile scale:	קנה מידה לריצוף:
 	Time	שעה
 	Timed responses	תגובות מוגבלות בזמן
+template	Timesheet	דוח שעות
 	Timestamp	חותמת זמן
 	to	עד
 	To change locked fields, also set Locked to No.	כדי לשנות שדות נעולים, יש להגדיר גם „נעול” ל„לא”.
@@ -2566,6 +2599,7 @@ certificate	Version	גרסה
 	watermark	סימן מים
 calendar weekday	We	ד׳
 	Weak	חלשה
+template	Weekly planner	מתכנן שבועי
 	Welcome to Papel	ברוכים הבאים ל־Papel
 	What takes up the space in this file, by kind of content.	החלוקה של נפח הקובץ לפי סוג התוכן.
 	What word or phrase would you like to search for?	איזו מילה או איזו סדרת מילים לחפש?
@@ -2718,37 +2752,3 @@ calendar weekday	We	ד׳
 	… and {n} more	… ועוד {n}
 	−Bin	−סל
 	−LOC	−שורות קוד
-	This document's script is asking	הסקריפט של מסמך זה שואל
-	Document: {name}	מסמך: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	בקשה זו מגיעה מהמסמך, לא מ-Papel. הזינו סיסמה רק אם אתם סומכים על מסמך זה.
-template	Start from a template	התחלה מתבנית
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	דפים רגועים ומוכנים שאפשר למלא מיד. כל אחד הוא PDF רגיל עם שדות טופס אמיתיים.
-template	Business	עסקים
-template	Forms	טפסים
-template	Personal	אישי
-template	Invoice	חשבונית
-template	Itemised, with totals and payment notes	מפורטת, עם סכומים והערות תשלום
-template	Quote	הצעת מחיר
-template	An offer with terms and a place to accept it	הצעה עם תנאים ומקום לאישורה
-template	Receipt	קבלה
-template	Proof of payment, with the way it was paid	אישור תשלום עם אופן התשלום
-template	Letter	מכתב
-template	A clean letterhead and a page to write on	כותרת נקייה ודף לכתיבה
-template	Meeting minutes	פרוטוקול ישיבה
-template	Attendees, decisions and who does what by when	משתתפים, החלטות ומי עושה מה ועד מתי
-template	Registration form	טופס הרשמה
-template	Contact details, choices and a signature	פרטי קשר, בחירות וחתימה
-template	Timesheet	דוח שעות
-template	A week of hours, day by day	שבוע של שעות, יום אחר יום
-template	Expense report	דוח הוצאות
-template	Itemised expenses with a total to approve	הוצאות מפורטות עם סכום כולל לאישור
-template	Résumé	קורות חיים
-template	A calm two-column page about you	דף רגוע בשני טורים עליכם
-template	Weekly planner	מתכנן שבועי
-template	Seven days and a space for what matters	שבעה ימים ומקום למה שחשוב
-template	Checklist	רשימת בדיקה
-template	Tick things off, with room for notes	סמנו משימות, עם מקום להערות
-template	Study notes	הערות לימוד
-template	Cues, notes and a summary, in three zones	מילות מפתח, הערות וסיכום בשלושה אזורים
-template	Certificate	תעודה
-template	A landscape page to recognise an achievement	דף לרוחב להכרה בהישג

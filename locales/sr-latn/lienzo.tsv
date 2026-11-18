@@ -77,6 +77,7 @@
 	A brush preset with this name already exists	Šablon četkice sa ovim imenom već postoji
 	A frame supports affine transforms; select its image for perspective transforms	Оквир подржава афине трансформације; за перспективне трансформације изаберите његову слику
 	A frame supports affine transforms; select its image to warp it	Оквир подржава афине трансформације; за изобличавање изаберите његову слику
+	A newer report format is retained. Its details cannot be displayed.	Sačuvan je izveštaj u novijem formatu. Njegovi detalji ne mogu da se prikažu.
 	A picked document is no longer a grayscale document of the same size.	Jedan izabrani dokument više nije dokument u nijansama sive iste veličine.
 	A picked document is no longer open.	Jedan izabrani dokument više nije otvoren.
 	A save to {name} is still running; try again when it finishes	Čuvanje u {name} je još u toku; pokušajte ponovo kada se završi
@@ -179,6 +180,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Dozvoli nastavak
 	Allow Non-Linear History	Dozvoli nelinearnu istoriju
 	Allow scripts to connect	Dozvoli skriptama da se povežu
+	Alpha Percentile	Alfa percentil
+	Alpha Weighted	Ponderisano alfom
 	Alt-click a plane to set the clone source	Alt-kliknite ravan da postavite izvor kloniranja
 	Alt-click to define a source point to clone from	Alt-klik da odredite izvornu tačku za kloniranje
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-klik je preuzelo radno okruženje, koje pomera prozore Alt-prevlačenjem. Postavite taster za pomeranje prozora u njemu na Super ili zaključajte Alt u Prozor › Modifikatorski tasteri.
@@ -625,6 +628,7 @@ cameraRaw	Color Mixer	Mešač boja
 	Color Noise Reduction	Smanjenje šuma boje
 	Color Overlay	Prekrivanje bojom
 	Color Overlay…	Prekrivanje bojom…
+	Color Percentile	Percentil boje
 	Color picker	Birač boja
 	Color Picker (Background Color)	Birač boja (boja pozadine)
 	Color Picker (Crop Shield Color)	Birač boja (boja zaštitnog sloja opsecanja)
@@ -679,6 +683,7 @@ cameraRaw	Color Mixer	Mešač boja
 	Confirm	Potvrdi
 	Confirm or cancel the open action step dialog first	Prvo potvrdite ili otkažite otvoreni dijalog koraka radnje
 	Conform	Usaglašeno
+	Connectivity	Povezanost
 	Consolidate All to Here	Objedini sve ovde
 	Consolidate All to Tabs	Objedini sve u kartice
 	Constant	Konstantno
@@ -709,6 +714,7 @@ cameraRaw	Contrast	Kontrast
 	Control port	Kontrolni port
 	Control:	Kontrola:
 	Conté Crayon	Konte krejon
+	Conversion not implemented	Konverzija nije realizovana
 	Convert for Smart Filters	Pretvori za pametne filtere
 	Convert Frames > Video Layers	Pretvori kadrove > video slojevi
 	Convert Point Tool	Alatka za pretvaranje tačke
@@ -898,6 +904,7 @@ cameraRaw	Darks	Tamni tonovi
 cameraData	Date Taken	Datum snimanja
 	DateTime Original	Izvorni datum i vreme
 	Day For Night	Dan za noć
+	DDS Import	Uvoz DDS
 	DDS Options	DDS opcije
 	De-Interlace…	Uklanjanje preplitanja…
 	Decontaminate	Očisti boje
@@ -1007,6 +1014,7 @@ cameraRaw	Detail	Detalji
 	Disable Smart Filters	Onemogući pametne filtere
 	Disable Symmetry Path	Onemogući putanju simetrije
 	Disabled	Onemogućeno
+	Disc	Kružno susedstvo
 	Discard Changes	Odbaci izmene
 	Discard Layers and Save a Copy	Odbaci slojeve i sačuvaj kopiju
 	Discard the embedded profile (don't color manage)	Odbaci ugrađeni profil (bez upravljanja bojama)
@@ -1098,6 +1106,7 @@ cameraRaw	Detail	Detalji
 	Dust & Scratches…	Prašina i ogrebotine…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Dinamički klizači boja
+	Each	Svaki kanal
 	East asian	Istočnoazijsko
 	East Asian Features	Funkcije za istočnoazijska pisma
 	Edge Detection	Detekcija ivice
@@ -1328,6 +1337,7 @@ layers	Fill:	Popuna:
 	Flatten Image	Spljošti sliku
 	Flip Canvas Horizontal	Okreni platno horizontalno
 	Flip Canvas Vertical	Okreni platno vertikalno
+	Flip vertically	Obrni vertikalno
 	Flip X	Okreni po X
 	Flip X Jitter	Kolebanje okretanja po X
 	Flip Y	Okreni po Y
@@ -1603,6 +1613,7 @@ cameraRaw	Hue	Nijansa
 	Import brushes (.abr)	Uvezi četkice (.abr)
 	Import Brushes…	Uvezi četkice…
 	Import Brushes… (.abr)	Uvezi četkice… (.abr)
+	Import Conversion Report	Izveštaj o konverziji pri uvozu
 	Import Image	Uvezi sliku
 	Import Image…	Увези слику…
 	Import keyboard shortcuts?	Uvesti prečice na tastaturi?
@@ -1613,6 +1624,7 @@ cameraRaw	Hue	Nijansa
 	Import Shortcuts…	Uvezi prečice…
 	Import Styles…	Uvezi stilove…
 	Import Swatches…	Uvezi uzorke boja…
+	Import-time outcomes. Editing uses native Lienzo rules.	Rezultati u trenutku uvoza. Uređivanje prati izvorna pravila programa Lienzo.
 	Imported	Uvezeno
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	Uvezena je {n} četkica iz {file}|Uvezene su {n} četkice iz {file}|Uvezeno je {n} četkica iz {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Uvezena je {n} četkica iz {group}|Uvezene su {n} četkice iz {group}|Uvezeno je {n} četkica iz {group}
@@ -1685,6 +1697,7 @@ cameraRaw	Hue	Nijansa
 	Invalid guide layout	Neispravan raspored vodilja
 	Invalid nested file drop	Неважеће угнежђено испуштање датотеке
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Neispravan numerički unos. Potreban je ceo broj između {min}% i {max}%. Umetnuta je prethodna vrednost.
+	Invalid optional data	Neispravni opcioni podaci
 	Invalid panel layout; restored the default dock	Neispravan raspored panela; vraćen je podrazumevani raspored
 	Invalid {mode} profile	Neispravan {mode} profil
 	Inverse	Inverzno
@@ -1763,6 +1776,7 @@ fontWeight	Italic	Kurziv
 	Layer from Background…	Sloj od pozadine…
 	Layer Knocks Out Drop Shadow	Sloj izbija bačenu senku
 	Layer Mask	Maska sloja
+	Layer mask	Maska sloja
 	layer mask	masku sloja
 	Layer Mask Display Options…	Opcije prikaza maske sloja…
 	Layer Mask Hides Effects	Maska sloja skriva efekte
@@ -1803,6 +1817,19 @@ cameraData	Lens	Objektiv
 	Lens Info	Podaci o objektivu
 	Letter Spacing	Razmak između slova
 	Level Based	Prema nivoima
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (interni uređivač)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo u ovoj sesiji ne može da pristupi sistemskoj ostavi. Na Wayland-u, Flatpak sandbox skriva protokol preko kog se čitaju slike iz drugih aplikacija.
+	Lienzo Defaults	Podrazumevano za Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo je na ovom računaru pronašao vaš skup prečica {set} iz drugog uređivača slika: {n} prečica se razlikuje od Lienzo-ovih. Uvesti ga?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo koristi CPU kompozitor slike. Prozor i dalje može da koristi vaš grafički adapter.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo nastavlja da pokušava; dok čuvanje ne uspe, izmene podešavanja se gube pri zatvaranju.
+	Lienzo Manages Colors	Lienzo upravlja bojama
+	Lienzo on GitHub	Lienzo na GitHub-u
+	Lienzo Website	Veb-sajt Lienzo-a
+	Lienzo website	Veb-sajt Lienzo-a
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — izvorni uređivač slika otvorenog koda, napisan u Rust-u.
+	Lienzo — Screen Color Picker	Lienzo — birač boja sa ekrana
 	Ligature	Ligatura
 	Light	Svetlo
 cameraRaw	Light	Svetlo
@@ -1865,6 +1892,7 @@ cameraRaw	Lights	Svetli tonovi
 	Load settings from a Camera Raw .xmp file	Učitaj podešavanja iz Camera Raw .xmp datoteke
 	Load Settings…	Učitaj podešavanja…
 	Load the brush after each stroke	Napuni četkicu posle svakog poteza
+	Load transparency as alpha channel	Učitaj providnost kao alfa kanal
 	Loaded contours from {file}	Konture učitane iz {file}
 	Loaded RAW Develop settings from {file}	RAW obrada podešavanja su učitana iz {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	RAW obrada podešavanja su učitana iz {file} (nije podržano: {n})
@@ -2016,6 +2044,7 @@ cameraRaw	Midtones	Srednji tonovi
 	Minimum Diameter	Minimalni prečnik
 	Minimum Roundness	Minimalna zaobljenost
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmape kao zasebni slojevi
 	Missing delete command	Nedostaje komanda za brisanje
 	Missing glyph protection	Zaštita od glifova koji nedostaju
 	Missing Profiles: Ask When Opening	Profili koji nedostaju: pitaj pri otvaranju
@@ -2071,9 +2100,15 @@ cameraData	Model	Model
 	name	ime
 	Name (A–Z)	Ime (A–Z)
 	Name:	Ime:
+	Native approximation	Izvorna aproksimacija
+	Native capability limit	Ograničenje izvornih mogućnosti
+	Native equivalent	Izvorni ekvivalent
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Izvorno prevlačenje i otpuštanje datoteka još nije podržano na Wayland-u. Koristite Datoteka › Otvori ili kopirajte sliku u menadžeru datoteka i nalepite je pomoću {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Izvorno prevlačenje i otpuštanje datoteka još nije podržano na Wayland-u. Koristite Datoteka › Otvori ili pokrenite Lienzo pod XWayland-om pomoću `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Izvorno prevlačenje i otpuštanje datoteka nije dostupno
+	Native layer {id} (removed; historical reference)	Izvorni sloj {id} (uklonjen; istorijska referenca)
+	Native layer: {name}	Izvorni sloj: {name}
+	Native rules	Izvorna pravila
 	Nearest Neighbor	Najbliži sused
 	Nearest neighbor	Najbliži sused
 	Nearest Neighbor (hard edges)	Najbliži sused (oštre ivice)
@@ -2142,7 +2177,9 @@ cameraData	Model	Model
 layerLabel	No Color	Bez boje
 	No Color Management	Bez upravljanja bojama
 	No contributor data was built into this copy.	U ovu kopiju nisu ugrađeni podaci o saradnicima.
+	No conversion report was recorded.	Nije zabeležen izveštaj o konverziji.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Nema prilagođenog oblika „{name}“: izaberite jedan na traci opcija ili u Prozor › Oblici
+	No entries on this page.	Na ovoj stranici nema stavki.
 	No favorite fonts yet: click the star beside a font to add it.	Још нема омиљених фонтова: кликните на звездицу поред фонта да бисте га додали.
 	No fonts match these filters.	Ниједан фонт не одговара овим филтерима.
 	No Image	Nema slike
@@ -2175,6 +2212,7 @@ layerLabel	No Color	Bez boje
 	Noise Reduction	Smanjenje šuma
 	None	Ništa
 	none	nijedna
+	Nonessential data skipped	Nebitni podaci su preskočeni
 	Nonlinear History	Nelinearna istorija
 	Normal tip	Normalan vrh
 	Not a web color: click for the nearest web color	Nije veb boja: kliknite za najbližu veb boju
@@ -2227,10 +2265,12 @@ layerLabel	No Color	Bez boje
 	Open As	Otvori kao
 	Open as smart object	Otvori kao pametni objekat
 	Open As…	Otvori kao…
+	Open cancelled	Otvaranje otkazano
 	Open color-less EXR as ACEScg	Otvori EXR bez podatka o bojama kao ACEScg
 	Open documents as tabs	Otvaraj dokumente kao kartice
 	Open Document…	Otvori…
 	Open EXR Parts…	Otvori EXR delove…
+	Open failed: {error}	Otvaranje nije uspelo: {error}
 	Open File	Otvori datoteku
 	Open Folder	Otvori fasciklu
 	Open Image	Otvori sliku
@@ -2356,19 +2396,6 @@ smartSvg	Other application	Druga aplikacija
 	Photo (8 × 10 in)	Fotografija (8 × 10 in)
 	Photo Filter	Foto-filter
 	Photo Filter…	Foto-filter…
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (interni uređivač)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo u ovoj sesiji ne može da pristupi sistemskoj ostavi. Na Wayland-u, Flatpak sandbox skriva protokol preko kog se čitaju slike iz drugih aplikacija.
-	Lienzo Defaults	Podrazumevano za Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo je na ovom računaru pronašao vaš skup prečica {set} iz drugog uređivača slika: {n} prečica se razlikuje od Lienzo-ovih. Uvesti ga?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo koristi CPU kompozitor slike. Prozor i dalje može da koristi vaš grafički adapter.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo nastavlja da pokušava; dok čuvanje ne uspe, izmene podešavanja se gube pri zatvaranju.
-	Lienzo Manages Colors	Lienzo upravlja bojama
-	Lienzo on GitHub	Lienzo na GitHub-u
-	Lienzo Website	Veb-sajt Lienzo-a
-	Lienzo website	Veb-sajt Lienzo-a
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — izvorni uređivač slika otvorenog koda, napisan u Rust-u.
-	Lienzo — Screen Color Picker	Lienzo — birač boja sa ekrana
 	Photography	Fotografija
 	Photomerge	Spajanje fotografija
 	Photomerge…	Spajanje fotografija…
@@ -2438,6 +2465,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (interni uređivač)
 	Posterize…	Posterizuj…
 	PostScript (72 points/inch)	PostScript (72 tačke/inč)
 	Precise	Precizno
+	Precision conversion	Konverzija preciznosti
 	Preferences can't be saved	Podešavanja ne mogu da se sačuvaju
 	Preferences saved	Podešavanja su sačuvana
 	Preferences were reset: {error}	Podešavanja su resetovana: {error}
@@ -2680,6 +2708,7 @@ fontWeight	Regular	Obično
 	Resolution: {dpi} pixels/inch	Rezolucija: {dpi} piksela/inč
 	Resolve Missing Fonts	Razreši fontove koji nedostaju
 	Resolve Missing Fonts…	Razreši fontove koji nedostaju…
+	Resource unavailable	Resurs nije dostupan
 	Response curve	Kriva odziva
 	Restart	Ponovo pokreni
 	Restart Required	Potrebno je ponovno pokretanje
@@ -2691,6 +2720,8 @@ fontWeight	Regular	Obično
 	Restore Original Edge	Vrati originalnu ivicu
 	Restore original size	Vrati originalnu veličinu
 	Restrictive (Web)	Restriktivno (veb)
+	Retained, not applied	Sačuvano, nije primenjeno
+	Retention limit	Ograničenje čuvanja
 	Reticulation	Retikulacija
 	Retry	Pokušaj ponovo
 	Retry GPU	Ponovo pokušaj sa GPU-om
@@ -3088,6 +3119,7 @@ curves	Smooth	Izgladi
 	Some settings could not be saved; the raws stay open	Neka podešavanja nije moguće sačuvati; raw snimci ostaju otvoreni
 	Sort By Name	Poređaj po imenu
 	Source Files	Izvorne datoteke
+	Source item	Izvorna stavka
 	Source Layer	Izvorni sloj
 	Source: not set ({key}-click with Clone Stamp)	Izvor: nije postavljen ({key}-klik pečatom za kloniranje)
 	Source: set	Izvor: postavljen
@@ -3383,6 +3415,8 @@ cameraRaw	Tint	Preliv
 	Units & Rulers…	Jedinice i lenjiri…
 	Unix	Unix
 	unknown	nepoznato
+	Unknown outcome	Nepoznat rezultat
+	Unknown reason	Nepoznat razlog
 	unknown type	nepoznata vrsta
 	Unlink	Razveži
 	Unlink Layer Mask	Razveži masku sloja
@@ -3559,6 +3593,7 @@ navigator	Zoom	Uvećanje
 	Zoom with trackpad pinch	Zumiraj štipanjem na dodirnoj tabli
 	{added}, {removed} subtracted	{added}, oduzeto: {removed}
 	{file} is not a style library (.asl)	{file} nije biblioteka stilova (.asl)
+	{first}–{last} of {total}	{first}–{last} od {total}
 	{index} of {total}	{index} od {total}
 	{key} to subtract	{key} za oduzimanje
 	{key}-click to set the source	{key}-klik da postavite izvor
@@ -3568,6 +3603,7 @@ navigator	Zoom	Uvećanje
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	{mode} boje · {bits} bita
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} ne može da sačuva sve iz ovog dokumenta
 	{name} options	Opcije: {name}
 	{name} Properties	Svojstva: {name}
@@ -3578,6 +3614,7 @@ navigator	Zoom	Uvećanje
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	Nije moguće učitati {n} datoteku: {errors}|Nije moguće učitati {n} datoteke: {errors}|Nije moguće učitati {n} datoteka: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} sloj zabeležen u ovoj kompoziciji je obrisan. Ažurirajte kompoziciju ili uklonite upozorenje.|{n} sloja zabeležena u ovoj kompoziciji su obrisana. Ažurirajte kompoziciju ili uklonite upozorenje.|{n} slojeva zabeleženih u ovoj kompoziciji je obrisano. Ažurirajte kompoziciju ili uklonite upozorenje.
 @plural	{n} layer|{n} layers	{n} sloj|{n} sloja|{n} slojeva
+@plural	{n} mip level|{n} mip levels	{n} mip nivo|{n} mip nivoa|{n} mip nivoa
 	{n} of {max} sample points	{n} od {max} tačaka uzorkovanja
 @plural	{n} plane|{n} planes	{n} ravan|{n} ravni|{n} ravni
 @plural	{n} preset|{n} presets	{n} šablon|{n} šablona|{n} šablona

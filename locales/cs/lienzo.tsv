@@ -73,6 +73,7 @@
 	A brush preset with this name already exists	Předvolba štětce s tímto názvem již existuje
 	A frame supports affine transforms; select its image for perspective transforms	Rámeček podporuje afinní transformace; pro perspektivní transformace vyberte jeho obrázek
 	A frame supports affine transforms; select its image to warp it	Rámeček podporuje afinní transformace; pro pokřivení vyberte jeho obrázek
+	A newer report format is retained. Its details cannot be displayed.	Byla zachována zpráva v novějším formátu. Její podrobnosti nelze zobrazit.
 	A picked document is no longer a grayscale document of the same size.	Jeden z vybraných dokumentů už není dokument ve stupních šedi stejné velikosti.
 	A picked document is no longer open.	Jeden z vybraných dokumentů už není otevřený.
 	A save to {name} is still running; try again when it finishes	Ukládání do {name} stále probíhá; zkuste to znovu, až skončí
@@ -162,6 +163,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Povolit pokračování
 	Allow Non-Linear History	Povolit nelineární historii
 	Allow scripts to connect	Povolit připojení skriptů
+	Alpha Percentile	Percentil alfa
+	Alpha Weighted	Vážené alfou
 	Alt-click a plane to set the clone source	Klepnutím s Alt na rovinu nastavte zdroj klonování
 	Alt-click to define a source point to clone from	Kliknutím s klávesou Alt určete zdrojový bod pro klonování
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt+klik převzalo pracovní prostředí, které pomocí Alt+tažení přesouvá okna. Nastavte jeho klávesu pro přesun oken na Super, nebo zamkněte Alt v nabídce Okno › Modifikační klávesy.
@@ -584,6 +587,7 @@ cameraRaw	Color Grading	Barevné ladění
 	Color Mixer	Mixér barev
 	Color Overlay	Překrytí barvou
 	Color Overlay…	Překrytí barvou…
+	Color Percentile	Barevný percentil
 	Color picker	Výběr barvy
 	Color Picker (Background Color)	Výběr barvy (barva pozadí)
 	Color Picker (Crop Shield Color)	Výběr barvy (barva stínění oříznutí)
@@ -630,6 +634,7 @@ cameraRaw	Color Grading	Barevné ladění
 	Confirm	Potvrdit
 	Confirm or cancel the open action step dialog first	Nejprve potvrďte nebo zrušte otevřený dialog kroku akce
 	Conform	Roztáhnout
+	Connectivity	Sousednost
 	Consolidate All to Here	Sloučit vše sem
 	Consolidate All to Tabs	Sloučit vše do záložek
 	Constant	Konstantní
@@ -659,6 +664,7 @@ cameraRaw	Color Grading	Barevné ladění
 	Control port	Řídicí port
 	Control:	Řízení:
 	Conté Crayon	Křída Conté
+	Conversion not implemented	Převod není implementován
 	Convert for Smart Filters	Převést pro chytré filtry
 	Convert Point Tool	Nástroj převést bod
 	Convert to Alpha Channel	Převést na alfa kanál
@@ -842,6 +848,7 @@ cameraRaw	Darks	Tmavé tóny
 	Data Sets…	Datové sady…
 cameraData	Date Taken	Datum pořízení
 	Day For Night	Americká noc
+	DDS Import	Import DDS
 	DDS Options	Možnosti DDS
 	De-Interlace…	Odstranit prokládání…
 	Decontaminate	Dekontaminovat
@@ -944,6 +951,7 @@ cameraRaw	Dehaze	Odstranění oparu
 	Disable Smart Filters	Vypnout chytré filtry
 	Disable Symmetry Path	Vypnout cestu symetrie
 	Disabled	Vypnuto
+	Disc	Kruhové okolí
 	Discard Layers and Save a Copy	Zahodit vrstvy a uložit kopii
 	Discard the embedded profile (don't color manage)	Zahodit vložený profil (bez správy barev)
 	Discontiguous	Nesouvislé
@@ -1029,6 +1037,7 @@ cameraRaw	Dehaze	Odstranění oparu
 	Dust & Scratches…	Prach a škrábance…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dynamické barevné posuvníky
+	Each	Každý kanál
 	East asian	Východoasijský
 	East Asian Features	Funkce pro východoasijská písma
 	Edge Brightness	Jas okrajů
@@ -1245,6 +1254,7 @@ layers	Fill:	Krytí výplně:
 	Flip	Převrátit
 	Flip Canvas Horizontal	Převrátit plátno vodorovně
 	Flip Canvas Vertical	Převrátit plátno svisle
+	Flip vertically	Převrátit svisle
 	Flip X	Převrátit X
 	Flip X Jitter	Kolísání převrácení X
 	Flip Y	Převrátit Y
@@ -1506,12 +1516,14 @@ cameraRaw	Hue	Odstín
 	Import brushes (.abr)	Importovat štětce (.abr)
 	Import Brushes…	Importovat štětce…
 	Import Brushes… (.abr or image)	Importovat štětce… (.abr nebo obrázek)
+	Import Conversion Report	Zpráva o převodu při importu
 	Import Image…	Importovat obrázek…
 	Import keyboard shortcuts?	Importovat klávesové zkratky?
 	Import Presets	Importovat přednastavení
 	Import Shortcuts…	Importovat zkratky…
 	Import Styles…	Importovat styly…
 	Import Swatches…	Importovat vzorky…
+	Import-time outcomes. Editing uses native Lienzo rules.	Výsledky v okamžiku importu. Úpravy používají nativní pravidla Lienzo.
 	Imported	Importováno
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	Importován {n} štětec ze souboru {file}|Importovány {n} štětce ze souboru {file}|Importováno {n} štětců ze souboru {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Importován {n} štětec ze skupiny {group}|Importovány {n} štětce ze skupiny {group}|Importováno {n} štětců ze skupiny {group}
@@ -1580,6 +1592,7 @@ cameraRaw	Hue	Odstín
 	Invalid guide layout	Neplatné rozvržení vodítek
 	Invalid nested file drop	Neplatné vnořené přetažení souboru
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Neplatná číselná hodnota. Je vyžadováno celé číslo mezi {min}% a {max}%. Byla vložena předchozí hodnota.
+	Invalid optional data	Neplatná volitelná data
 	Invalid panel layout; restored the default dock	Neplatné rozložení panelů; obnoveno výchozí ukotvení
 	Invalid {mode} profile	Neplatný profil {mode}
 	Inverse	Invertovat výběr
@@ -1650,6 +1663,7 @@ fontWeight	Italic	Kurzíva
 	Layer from Background…	Vrstva z pozadí…
 	Layer Knocks Out Drop Shadow	Vrstva vykrojí vržený stín
 	Layer Mask	Maska vrstvy
+	Layer mask	Maska vrstvy
 	layer mask	maska vrstvy
 	Layer Mask Display Options…	Možnosti zobrazení masky vrstvy…
 	Layer Mask Hides Effects	Maska vrstvy skrývá efekty
@@ -1684,6 +1698,18 @@ cameraData	Lens	Objektiv
 	Lens Flare…	Odlesk objektivu…
 	Letter Spacing	Mezery mezi písmeny
 	Level Based	Podle úrovně
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo v této relaci nemá přístup k systémové schránce. Na Waylandu sandbox Flatpaku skrývá protokol, přes který se čtou obrázky z jiných aplikací.
+	Lienzo Defaults	Výchozí Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo na tomto počítači našel vaši sadu klávesových zkratek {set} z jiného editoru obrázků: {n} jejích zkratek se liší od zkratek PhotoCraftu. Importovat ji?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo skládá obraz pomocí CPU. Okno může nadále používat grafický adaptér.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo se nadále pokouší o uložení; dokud nebude úspěšné, změny předvoleb se při zavření ztratí.
+	Lienzo Manages Colors	Barvy spravuje Lienzo
+	Lienzo on GitHub	Lienzo na GitHubu
+	Lienzo Website	Web Lienzo
+	Lienzo website	Web Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — nativní editor obrázků s otevřeným zdrojovým kódem napsaný v jazyce Rust.
+	Lienzo — Screen Color Picker	Lienzo — Výběr barvy obrazovky
 	Ligature	Ligatura
 	Light	Světlé
 cameraRaw	Light	Světlo
@@ -1739,6 +1765,7 @@ cameraRaw	Lights	Světlé tóny
 	Load settings from a Camera Raw .xmp file	Načíst nastavení ze souboru Camera Raw .xmp
 	Load Settings…	Načíst nastavení…
 	Load the brush after each stroke	Naplnit štětec po každém tahu
+	Load transparency as alpha channel	Načíst průhlednost jako alfa kanál
 	Loaded contours from {file}	Obrysy načteny ze souboru {file}
 	Loaded RAW Develop settings from {file}	Nastavení Vyvolání RAW načteno ze souboru {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Nastavení Vyvolání RAW načteno ze souboru {file} (nepodporováno: {n})
@@ -1879,6 +1906,7 @@ fontWeight	Medium	Střední
 	Minimum Diameter	Minimální průměr
 	Minimum Roundness	Minimální kulatost
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmapy jako samostatné vrstvy
 	Missing delete command	Chybí příkaz ke smazání
 	Missing glyph protection	Ochrana proti chybějícím glyfům
 	Miter	Ostrý
@@ -1932,8 +1960,14 @@ cameraData	Model	Model
 	My Brushes	Moje štětce
 	Name	Název
 	name	název
+	Native approximation	Nativní aproximace
+	Native capability limit	Omezení nativních funkcí
+	Native equivalent	Nativní ekvivalent
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Nativní přetahování souborů ve Waylandu zatím není podporováno. Použijte Soubor › Otevřít, nebo obrázek zkopírujte ve správci souborů a vložte ho pomocí {paste}.
 	Native file drag-and-drop is unavailable	Nativní přetahování souborů ve Waylandu není dostupné
+	Native layer {id} (removed; historical reference)	Nativní vrstva {id} (odstraněna; historický odkaz)
+	Native layer: {name}	Nativní vrstva: {name}
+	Native rules	Nativní pravidla
 	Nearest	Nejbližší soused
 	Nearest Neighbor	Nejbližší soused
 	Nearest neighbor	Nejbližší soused
@@ -1995,8 +2029,10 @@ cameraData	Model	Model
 layerLabel	No Color	Žádná barva
 	No Color Management	Bez správy barev
 	No contributor data was built into this copy.	Tato kopie neobsahuje údaje o přispěvatelích.
+	No conversion report was recorded.	Nebyla zaznamenána žádná zpráva o převodu.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Vlastní tvar „{name}“ není k dispozici: vyberte ho v panelu možností nebo v nabídce Okno › Tvary
 	No Dither	Bez ditheringu
+	No entries on this page.	Na této stránce nejsou žádné položky.
 	No favorite fonts yet: click the star beside a font to add it.	Zatím žádná oblíbená písma: přidejte písmo kliknutím na hvězdičku vedle něj.
 	No fonts match these filters.	Filtrům neodpovídají žádná písma.
 	No Image	Žádný obraz
@@ -2023,6 +2059,7 @@ layerLabel	No Color	Žádná barva
 	Noise Luminance Detail	Detail jasového šumu
 	Noise Reduction	Redukce šumu
 	none	žádná
+	Nonessential data skipped	Nepodstatná data přeskočena
 	Normal tip	Normální hrot
 	Not a web color: click for the nearest web color	Není webová barva: klepnutím zvolíte nejbližší webovou barvu
 	Not enough grayscale documents for this mode.	Pro tento režim není dost dokumentů ve stupních šedi.
@@ -2071,10 +2108,12 @@ layerLabel	No Color	Žádná barva
 	Open As	Otevřít jako
 	Open as smart object	Otevřít jako chytrý objekt
 	Open As…	Otevřít jako…
+	Open cancelled	Otevření zrušeno
 	Open color-less EXR as ACEScg	Otevřít EXR bez údaje o barevném prostoru jako ACEScg
 	Open documents as tabs	Otevírat dokumenty jako záložky
 	Open Document…	Otevřít…
 	Open EXR Parts…	Otevřít části EXR…
+	Open failed: {error}	Otevření selhalo: {error}
 	Open File	Otevřít soubor
 	Open Folder	Otevřít složku
 	Open paths use centered strokes	Otevřené cesty používají vystředěné tahy
@@ -2185,18 +2224,6 @@ cameraRaw	Orange	Oranžové
 	Phone	Telefon
 	Photo Filter	Fotografický filtr
 	Photo Filter…	Fotografický filtr…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo v této relaci nemá přístup k systémové schránce. Na Waylandu sandbox Flatpaku skrývá protokol, přes který se čtou obrázky z jiných aplikací.
-	Lienzo Defaults	Výchozí Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo na tomto počítači našel vaši sadu klávesových zkratek {set} z jiného editoru obrázků: {n} jejích zkratek se liší od zkratek PhotoCraftu. Importovat ji?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo skládá obraz pomocí CPU. Okno může nadále používat grafický adaptér.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo se nadále pokouší o uložení; dokud nebude úspěšné, změny předvoleb se při zavření ztratí.
-	Lienzo Manages Colors	Barvy spravuje Lienzo
-	Lienzo on GitHub	Lienzo na GitHubu
-	Lienzo Website	Web Lienzo
-	Lienzo website	Web Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — nativní editor obrázků s otevřeným zdrojovým kódem napsaný v jazyce Rust.
-	Lienzo — Screen Color Picker	Lienzo — Výběr barvy obrazovky
 	Photography	Fotografie
 	Photomerge	Spojit fotografie
 	Photomerge…	Spojit fotografie…
@@ -2267,6 +2294,7 @@ cameraRaw	Orange	Oranžové
 	Posterize…	Posterizace…
 	PostScript (72 points/inch)	PostScript (72 bodů/palec)
 	Precise	Přesný
+	Precision conversion	Převod přesnosti
 	Preferences can't be saved	Předvolby nelze uložit
 	Preferences saved	Předvolby uloženy
 	Preferences were reset: {error}	Předvolby byly vráceny na výchozí hodnoty: {error}
@@ -2506,6 +2534,7 @@ fontWeight	Regular	Normální
 	Resolution: {dpi} pixels/inch	Rozlišení: {dpi} pixelů/palec
 	Resolve Missing Fonts	Vyřešit chybějící písma
 	Resolve Missing Fonts…	Vyřešit chybějící písma…
+	Resource unavailable	Prostředek není dostupný
 	Response curve	Křivka odezvy
 	Restart	Restartovat
 	Restore All	Obnovit vše
@@ -2515,6 +2544,8 @@ fontWeight	Regular	Normální
 	Restore Original Edge	Obnovit původní okraj
 	Restore original size	Obnovit původní velikost
 	Restrictive (Web)	Omezená (web)
+	Retained, not applied	Zachováno, nepoužito
+	Retention limit	Limit uchovávání
 	Reticulation	Retikulace
 	Retry	Zkusit znovu
 	Retry GPU	Zkusit GPU znovu
@@ -2894,6 +2925,7 @@ curves	Smooth	Vyhladit
 	Source Channel	Zdrojový kanál
 	Source Files	Zdrojové soubory
 	Source Invert	Invertovat zdroj
+	Source item	Zdrojová položka
 	Source Layer	Zdrojová vrstva
 	Source1 Channel	Kanál zdroje 1
 	Source1 Invert	Invertovat zdroj 1
@@ -3193,6 +3225,8 @@ cameraRaw	Tint	Nádech
 	Units & Rulers…	Jednotky a pravítka…
 	Unix	Unix
 	unknown	neznámý
+	Unknown outcome	Neznámý výsledek
+	Unknown reason	Neznámý důvod
 	unknown type	neznámý typ
 	Unlink	Rozpojit
 	Unlink Layer Mask	Zrušit propojení masky vrstvy
@@ -3363,6 +3397,7 @@ navigator	Zoom	Zvětšení
 	Zoom with trackpad pinch	Zvětšovat sevřením na trackpadu
 	{added}, {removed} subtracted	{added}, odebráno: {removed}
 	{file} is not a style library (.asl)	{file} není knihovna stylů (.asl)
+	{first}–{last} of {total}	{first}–{last} z {total}
 	{index} of {total}	{index} z {total}
 	{key} to subtract	{key} pro odebrání
 	{key}-click to set the source	{key}+kliknutím nastavíte zdroj
@@ -3372,6 +3407,7 @@ navigator	Zoom	Zvětšení
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Barva {mode} · {bits} bitů
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} nedokáže uchovat vše z tohoto dokumentu
 	{name} options	Možnosti – {name}
 	{name} Properties	Vlastnosti – {name}
@@ -3382,6 +3418,7 @@ navigator	Zoom	Zvětšení
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} soubor nelze načíst: {errors}|{n} soubory nelze načíst: {errors}|{n} souborů nelze načíst: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} vrstva zaznamenaná v této kompozici byla odstraněna. Aktualizujte kompozici nebo zrušte upozornění.|{n} vrstvy zaznamenané v této kompozici byly odstraněny. Aktualizujte kompozici nebo zrušte upozornění.|{n} vrstev zaznamenaných v této kompozici bylo odstraněno. Aktualizujte kompozici nebo zrušte upozornění.
 @plural	{n} layer|{n} layers	{n} vrstva|{n} vrstvy|{n} vrstev
+@plural	{n} mip level|{n} mip levels	{n} mip úroveň|{n} mip úrovně|{n} mip úrovní
 	{n} of {max} sample points	{n} z {max} bodů měření
 @plural	{n} plane|{n} planes	{n} rovina|{n} roviny|{n} rovin
 @plural	{n} preset|{n} presets	{n} přednastavení|{n} přednastavení|{n} přednastavení

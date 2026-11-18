@@ -81,6 +81,7 @@
 	A brush preset with this name already exists	ფუნჯის პრესეტი ამ სახელით უკვე არსებობს
 	A frame supports affine transforms; select its image for perspective transforms	ჩარჩო აფინურ გარდაქმნებს უჭერს მხარს; პერსპექტიული გარდაქმნისთვის მონიშნეთ მისი გამოსახულება
 	A frame supports affine transforms; select its image to warp it	ჩარჩო აფინურ გარდაქმნებს უჭერს მხარს; დეფორმაციისთვის მონიშნეთ მისი გამოსახულება
+	A newer report format is retained. Its details cannot be displayed.	შენახულია ანგარიშის უფრო ახალი ფორმატი. მისი დეტალების ჩვენება შეუძლებელია.
 	A picked document is no longer a grayscale document of the same size.	ერთ-ერთი არჩეული დოკუმენტი აღარ არის იმავე ზომის ნაცრისფერი ტონების დოკუმენტი.
 	A picked document is no longer open.	ერთ-ერთი არჩეული დოკუმენტი აღარ არის გახსნილი.
 	A save to {name} is still running; try again when it finishes	{name}-ში შენახვა ჯერ კიდევ მიმდინარეობს; სცადეთ მისი დასრულების შემდეგ
@@ -201,6 +202,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Non-Linear History	არაწრფივი ისტორიის დაშვება
 	Allow scripts to connect	სკრიპტების დაკავშირების დაშვება
 	Alpha	ალფა
+	Alpha Percentile	ალფას პერცენტილი
+	Alpha Weighted	ალფით შეწონილი
 	Alt	Alt
 	Alt-click a plane to set the clone source	სიბრტყეზე Alt-დაწკაპუნებით მიუთითეთ კლონირების წყარო
 	Alt-click to define a source point to clone from	Alt+დაწკაპუნებით მიუთითეთ კლონირების საწყისი წერტილი
@@ -783,6 +786,7 @@ cameraRaw	Color Mixer	ფერების მიქშერი
 	Color Noise Reduction	ფერის ხმაურის შემცირება
 	Color Overlay	ფერის გადაფარვა
 	Color Overlay…	ფერის გადაფარვა…
+	Color Percentile	ფერის პერცენტილი
 	Color Picker	ფერის ამრჩევი
 	Color picker	ფერის ამრჩევი
 	Color Picker (Background Color)	ფერის ამრჩევი (ფონის ფერი)
@@ -854,6 +858,7 @@ cameraRaw	Color Priority	ფერის პრიორიტეტი
 	Confirm	დადასტურება
 	Confirm or cancel the open action step dialog first	ჯერ დაადასტურეთ ან გააუქმეთ მოქმედების ნაბიჯის გახსნილი დიალოგი
 	Conform	მორგება
+	Connectivity	დაკავშირებადობა
 	Consolidate All to Here	ყველას აქ გაერთიანება
 	Consolidate All to Tabs	ყველას ჩანართებად გაერთიანება
 	Constant	მუდმივი
@@ -887,6 +892,7 @@ cameraRaw	Contrast	კონტრასტი
 	Control port	მართვის პორტი
 	Control:	მართვა:
 	Conté Crayon	კონტეს ფანქარი
+	Conversion not implemented	კონვერტაცია არ არის განხორციელებული
 	Convert	გარდაქმნა
 	Convert for Smart Filters	ჭკვიანი ფილტრებისთვის გარდაქმნა
 	Convert Frames > Video Layers	კადრების გარდაქმნა > ვიდეოშრეები
@@ -1265,6 +1271,7 @@ cameraRaw	Developing {name}	მუშავდება {name}
 	Disable Smart Filters	ჭკვიანი ფილტრების გამორთვა
 	Disable Symmetry Path	სიმეტრიის ტრაექტორიის გამორთვა
 	Disabled	გამორთული
+	Disc	წრიული სამეზობლო
 	Discard Changes	ცვლილებების უარყოფა
 	Discard Layers and Save a Copy	შრეების უგულებელყოფა და ასლის შენახვა
 	Discard the embedded profile (don't color manage)	ჩაშენებული პროფილის უგულებელყოფა (ფერების მართვის გარეშე)
@@ -1383,6 +1390,7 @@ cameraRaw	Developing {name}	მუშავდება {name}
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	ფერის დინამიკური სლაიდერები
 	Dynamics	დინამიკა
+	Each	თითოეული
 	East asian	აღმოსავლეთაზიური
 	East Asian Features	აღმოსავლეთაზიური შესაძლებლობები
 	Edge	კიდე
@@ -2052,6 +2060,7 @@ cameraRaw	Hue	ფერის ტონი
 	Import Brushes…	ფუნჯების იმპორტი…
 	Import Brushes… (.abr or image)	ფუნჯების იმპორტი… (.abr ან გამოსახულება)
 	Import Brushes… (.abr)	ფუნჯების იმპორტი… (.abr)
+	Import Conversion Report	იმპორტის კონვერტაციის ანგარიში
 	Import Image	გამოსახულების იმპორტი
 	Import Image…	გამოსახულების იმპორტი…
 	Import keyboard shortcuts?	მოხდეს კლავიატურის მალსახმობების იმპორტი?
@@ -2062,6 +2071,7 @@ cameraRaw	Hue	ფერის ტონი
 	Import Shortcuts…	მალსახმობების იმპორტი…
 	Import Styles…	სტილების იმპორტი…
 	Import Swatches…	ფერის ნიმუშების იმპორტი…
+	Import-time outcomes. Editing uses native Lienzo rules.	იმპორტის შედეგები. რედაქტირებისას გამოიყენება Lienzo-ის საკუთარი წესები.
 	Imported	იმპორტირებული
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{file}-დან იმპორტირებულია ფუნჯი: {n}|{file}-დან იმპორტირებულია ფუნჯი: {n}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group}-დან იმპორტირებულია ფუნჯი: {n}|{group}-დან იმპორტირებულია ფუნჯი: {n}
@@ -2151,6 +2161,7 @@ cameraRaw	Hue	ფერის ტონი
 	Invalid guide layout	დამხმარე ხაზების არასწორი განლაგება
 	Invalid nested file drop	ფაილის ჩაგდების არასწორი მოთხოვნა
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	არასწორი რიცხვითი მნიშვნელობა. საჭიროა მთელი რიცხვი {min}%-დან {max}%-მდე. ჩასმულია წინა მნიშვნელობა.
+	Invalid optional data	არასწორი არასავალდებულო მონაცემები
 	Invalid panel layout; restored the default dock	პანელების განლაგება არასწორია; აღდგა ნაგულისხმევი დოკი
 	Invalid {mode} profile	{mode} პროფილი არასწორია
 	Inverse	შებრუნება
@@ -2250,6 +2261,7 @@ fontWeight	Italic	დახრილი
 	Layer from Background…	შრე ფონიდან…
 	Layer Knocks Out Drop Shadow	შრე ჩრდილს ამოკვეთს
 	Layer Mask	შრის ნიღაბი
+	Layer mask	შრის ნიღაბი
 	layer mask	შრის ნიღაბი
 	Layer Mask Display Options…	შრის ნიღბის ჩვენების პარამეტრები…
 	Layer Mask Hides Effects	შრის ნიღაბი მალავს ეფექტებს
@@ -2309,6 +2321,19 @@ cameraData	Lens	ობიექტივი
 	Levels…	დონეები…
 	Libraries	ბიბლიოთეკები
 	Library	ბიბლიოთეკა
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (ჩაშენებული რედაქტორი)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo ამ სესიაში სისტემის გაცვლის ბუფერთან წვდომას ვერ ახერხებს. Wayland-ზე Flatpak-ის იზოლირებული გარემო მალავს პროტოკოლს, რომლითაც სხვა აპლიკაციების გამოსახულებები იკითხება.
+	Lienzo Defaults	Lienzo-ის ნაგულისხმევი
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo-მა ამ კომპიუტერზე იპოვა თქვენი კლავიატურის მალსახმობების ნაკრები {set} სხვა გამოსახულების რედაქტორიდან: Lienzo-ისგან განსხვავდება მისი მალსახმობი: {n}. მოხდეს იმპორტი?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo იყენებს CPU-ზე მომუშავე გამოსახულების კომპოზიტორს. ფანჯარამ შეიძლება მაინც გამოიყენოს თქვენი ვიდეოადაპტერი.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo კვლავ ცდილობს; სანამ შენახვა არ მოხერხდება, პარამეტრების ცვლილებები დახურვისას დაიკარგება.
+	Lienzo Manages Colors	ფერებს მართავს Lienzo
+	Lienzo on GitHub	Lienzo GitHub-ზე
+	Lienzo Website	Lienzo-ის ვებსაიტი
+	Lienzo website	Lienzo-ის ვებსაიტი
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — ღია კოდის ნატიური გამოსახულების რედაქტორი, დაწერილი Rust-ზე.
+	Lienzo — Screen Color Picker	Lienzo — ეკრანის ფერის ამრჩევი
 	Ligature	ლიგატურა
 	Light	ღია
 cameraRaw	Light	სინათლე
@@ -2659,9 +2684,15 @@ cameraData	Model	მოდელი
 	name	სახელი
 	Name (A–Z)	სახელი (ა–ჰ)
 	Name:	სახელი:
+	Native approximation	საკუთარი მიახლოება
+	Native capability limit	საკუთარი შესაძლებლობების ზღვარი
+	Native equivalent	საკუთარი ეკვივალენტი
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	ფაილების სისტემური გადათრევა Wayland-ზე ჯერ მხარდაჭერილი არ არის. გამოიყენეთ ფაილი › გახსნა, ან დააკოპირეთ სურათი ფაილების მენეჯერში და ჩასვით {paste}-ით.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	ფაილების ჩაშენებული გადათრევა-ჩაგდება Wayland-ზე ჯერ მხარდაჭერილი არ არის. გამოიყენეთ ფაილი › გახსნა, ან გაუშვით Lienzo XWayland-ში: `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	ფაილების სისტემური გადათრევა მიუწვდომელია
+	Native layer {id} (removed; historical reference)	საკუთარი შრე {id} (წაშლილია; ისტორიული მითითება)
+	Native layer: {name}	საკუთარი შრე: {name}
+	Native rules	საკუთარი წესები
 	Navigator	ნავიგატორი
 	Nearest	უახლოესი მეზობელი
 	Nearest Neighbor	უახლოესი მეზობელი
@@ -2751,11 +2782,13 @@ cameraData	Model	მოდელი
 layerLabel	No Color	ფერის გარეშე
 	No Color Management	ფერების მართვის გარეშე
 	No contributor data was built into this copy.	ამ ასლში მონაწილეების მონაცემები არ არის ჩაშენებული.
+	No conversion report was recorded.	კონვერტაციის ანგარიში არ ჩაწერილა.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	მორგებული ფიგურა „{name}“ არ არსებობს: აირჩიეთ პარამეტრების ზოლში ან ფანჯარა › ფიგურები
 	No Dither	დიზერინგის გარეშე
 	No Document	დოკუმენტი არ არის
 	No document	დოკუმენტი არ არის
 	No document open	დოკუმენტი გახსნილი არ არის
+	No entries on this page.	ამ გვერდზე ჩანაწერები არ არის.
 	No favorite fonts yet: click the star beside a font to add it.	რჩეული შრიფტები ჯერ არ არის: დასამატებლად დაწკაპეთ ვარსკვლავზე შრიფტის გვერდით.
 	No fonts match these filters.	ამ ფილტრებს არცერთი შრიფტი არ შეესაბამება.
 	No Image	გამოსახულება არ არის
@@ -2794,6 +2827,7 @@ layerLabel	No Color	ფერის გარეშე
 cameraRaw	Noise Reduction	ხმაურის შემცირება
 	None	არცერთი
 	none	არცერთი
+	Nonessential data skipped	არაარსებითი მონაცემები გამოტოვებულია
 	Nonlinear History	არაწრფივი ისტორია
 	Normal	ჩვეულებრივი
 	Normal tip	ჩვეულებრივი წვერი
@@ -3038,19 +3072,6 @@ cameraRaw	Paint Overlay	საღებავით გადაფარვა
 	Photo Filter	ფოტოფილტრი
 	Photo Filter…	ფოტოფილტრი…
 	Photocopy	ფოტოასლი
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (ჩაშენებული რედაქტორი)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo ამ სესიაში სისტემის გაცვლის ბუფერთან წვდომას ვერ ახერხებს. Wayland-ზე Flatpak-ის იზოლირებული გარემო მალავს პროტოკოლს, რომლითაც სხვა აპლიკაციების გამოსახულებები იკითხება.
-	Lienzo Defaults	Lienzo-ის ნაგულისხმევი
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo-მა ამ კომპიუტერზე იპოვა თქვენი კლავიატურის მალსახმობების ნაკრები {set} სხვა გამოსახულების რედაქტორიდან: Lienzo-ისგან განსხვავდება მისი მალსახმობი: {n}. მოხდეს იმპორტი?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo იყენებს CPU-ზე მომუშავე გამოსახულების კომპოზიტორს. ფანჯარამ შეიძლება მაინც გამოიყენოს თქვენი ვიდეოადაპტერი.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo კვლავ ცდილობს; სანამ შენახვა არ მოხერხდება, პარამეტრების ცვლილებები დახურვისას დაიკარგება.
-	Lienzo Manages Colors	ფერებს მართავს Lienzo
-	Lienzo on GitHub	Lienzo GitHub-ზე
-	Lienzo Website	Lienzo-ის ვებსაიტი
-	Lienzo website	Lienzo-ის ვებსაიტი
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — ღია კოდის ნატიური გამოსახულების რედაქტორი, დაწერილი Rust-ზე.
-	Lienzo — Screen Color Picker	Lienzo — ეკრანის ფერის ამრჩევი
 	Photography	ფოტოგრაფია
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -3139,6 +3160,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (ჩაშენებული რე�
 	Posterize…	პოსტერიზაცია…
 	PostScript (72 points/inch)	PostScript (72 პუნქტი/დუიმი)
 	Precise	ზუსტი
+	Precision conversion	სიზუსტის გარდაქმნა
 	Preferences	პარამეტრები
 	Preferences can't be saved	პარამეტრების შენახვა შეუძლებელია
 	Preferences saved	პარამეტრები შენახულია
@@ -3459,6 +3481,7 @@ fontWeight	Regular	ჩვეულებრივი
 	Resolution: {dpi} pixels/inch	გარჩევადობა: {dpi} პიქსელი/დუიმი
 	Resolve Missing Fonts	დაკარგული შრიფტების აღდგენა
 	Resolve Missing Fonts…	ნაკლული შრიფტების მოგვარება…
+	Resource unavailable	რესურსი მიუწვდომელია
 	Response curve	რეაქციის მრუდი
 	Restart	გადატვირთვა
 	Restart Required	საჭიროა გადატვირთვა
@@ -3473,6 +3496,8 @@ fontWeight	Regular	ჩვეულებრივი
 	Restrictive (Web)	შეზღუდული (ვები)
 	Result	შედეგი
 	Resume	განახლება
+	Retained, not applied	შენახულია, არ გამოყენებულა
+	Retention limit	შენახვის ზღვარი
 	Reticulation	რეტიკულაცია
 	Retry	ხელახლა ცდა
 	Retry GPU	GPU-ის ხელახლა ცდა
@@ -3973,6 +3998,7 @@ curves	Smooth	გაგლუვება
 	Source Channel	წყაროს არხი
 	Source Files	წყაროს ფაილები
 	Source Invert	წყაროს ინვერსია
+	Source item	წყაროს ელემენტი
 	Source Layer	წყარო შრე
 	Source1 Channel	წყარო 1-ის არხი
 	Source1 Invert	წყარო 1-ის ინვერსია
@@ -4374,6 +4400,8 @@ cameraRaw	Tone Histogram	ტონების ჰისტოგრამა
 	Unix	Unix
 	Unknown	უცნობი
 	unknown	უცნობი
+	Unknown outcome	უცნობი შედეგი
+	Unknown reason	უცნობი მიზეზი
 	unknown type	უცნობი ტიპი
 	Unlink	კავშირის გაწყვეტა
 	Unlink Layer Mask	შრის ნიღბის კავშირის გაწყვეტა
@@ -4431,6 +4459,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	გ
 	Username	მომხმარებლის სახელი
 	Uses the foreground and background colors.	იყენებს წინა პლანისა და ფონის ფერებს.
 	Uses the foreground and background colours.	იყენებს წინა პლანისა და ფონის ფერებს.
+	Value	მნიშვნელობა
 	Vanishing Point	გაქრობის წერტილი
 	Vanishing Point is not active	გაქრობის წერტილი არ არის აქტიური
 	Vanishing Point: click four corners to create a plane	გაქრობის წერტილი: სიბრტყის შესაქმნელად დაწკაპეთ ოთხ კუთხეზე
@@ -4611,6 +4640,7 @@ navigator	Zoom	მასშტაბი
 	Zoom with trackpad pinch	მასშტაბირება სენსორულ პანელზე თითების მოჭერით
 	{added}, {removed} subtracted	{added}, გამოკლებულია {removed}
 	{file} is not a style library (.asl)	{file} სტილების ბიბლიოთეკა არ არის (.asl)
+	{first}–{last} of {total}	{first}–{last}, სულ {total}
 	{index} of {total}	{index} / {total}
 	{key} to subtract	{key} — გამოსაკლებად
 	{key}-click to set the source	{key}+დაწკაპუნება წყაროს დასაყენებლად

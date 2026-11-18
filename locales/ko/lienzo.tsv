@@ -70,6 +70,7 @@
 	A brush preset with this name already exists	이 이름의 브러시 사전 설정이 이미 있습니다
 	A frame supports affine transforms; select its image for perspective transforms	프레임은 아핀 변환을 지원합니다. 원근 변환을 하려면 프레임의 이미지를 선택하세요
 	A frame supports affine transforms; select its image to warp it	프레임은 아핀 변환을 지원합니다. 뒤틀려면 프레임의 이미지를 선택하세요
+	A newer report format is retained. Its details cannot be displayed.	더 새로운 형식의 보고서가 보존되어 있습니다. 세부 정보는 표시할 수 없습니다.
 	A picked document is no longer a grayscale document of the same size.	선택한 문서 중 하나가 더 이상 같은 크기의 회색 음영 문서가 아닙니다.
 	A picked document is no longer open.	선택한 문서 중 하나가 더 이상 열려 있지 않습니다.
 	A save to {name} is still running; try again when it finishes	{name}에 저장하는 작업이 아직 진행 중입니다. 완료된 후 다시 시도하세요
@@ -157,6 +158,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	계속 허용
 	Allow Non-Linear History	비선형 작업 내역 허용
 	Allow scripts to connect	스크립트 연결 허용
+	Alpha Percentile	알파 백분위수
+	Alpha Weighted	알파 가중
 	Alt-click a plane to set the clone source	Alt 키를 누른 채 평면을 클릭하여 복제 소스를 설정하십시오
 	Alt-click to define a source point to clone from	Alt 키를 누른 채 클릭하여 복제 원본 지점 지정
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt 클릭이 데스크톱으로 전달되었습니다. 데스크톱이 Alt 드래그로 창을 이동합니다. 창 이동 키를 Super로 바꾸거나 창 › 보조 키에서 Alt를 고정하세요.
@@ -576,6 +579,7 @@ cameraRaw	Color Grading	색상 등급
 cameraRaw	Color Mixer	색상 혼합기
 	Color Overlay	색상 오버레이
 	Color Overlay…	색상 오버레이…
+	Color Percentile	색상 백분위수
 	Color Picker	색상 선택기
 	Color picker	색상 피커
 	Color Picker (Background Color)	색상 선택기(배경색)
@@ -621,6 +625,7 @@ cameraRaw	Color Mixer	색상 혼합기
 	Cone - Inverted	원뿔 - 반전
 	Confirm or cancel the open action step dialog first	먼저 열려 있는 액션 단계 대화 상자를 확인하거나 취소하세요
 	Conform	형태 유지
+	Connectivity	연결성
 	Consolidate All to Here	모두 여기로 통합
 	Consolidate All to Tabs	모두 탭으로 통합
 	Constant	상수
@@ -651,6 +656,7 @@ cameraRaw	Contrast	대비
 	Control port	제어 포트
 	Control:	제어:
 	Conté Crayon	콩테 크레용
+	Conversion not implemented	변환 미구현
 	Convert for Smart Filters	스마트 필터용으로 변환
 	Convert Point Tool	기준점 변환 도구
 	Convert to Alpha Channel	알파 채널로 변환
@@ -833,6 +839,7 @@ cameraRaw	Darks	어두운 영역
 	Data Sets…	데이터 세트…
 cameraData	Date Taken	촬영 날짜
 	Day For Night	주간을 야간으로
+	DDS Import	DDS 가져오기
 	DDS Options	DDS 옵션
 	De-Interlace	인터레이스 제거
 	De-Interlace…	인터레이스 제거…
@@ -936,6 +943,7 @@ cameraRaw	Detail	세부 정보
 	Disable Layer Mask	레이어 마스크 비활성화
 	Disable Smart Filters	스마트 필터 비활성화
 	Disable Symmetry Path	대칭 패스 비활성화
+	Disc	원형
 	Discard Layers and Save a Copy	레이어를 삭제하고 사본 저장
 	Discard the embedded profile (don't color manage)	포함된 프로파일 버리기(색상 관리 안 함)
 	Discontiguous	비인접
@@ -1018,6 +1026,7 @@ cameraRaw	Detail	세부 정보
 	Dust & Scratches…	더스트와 스크래치…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	동적 색상 슬라이더
+	Each	각각
 	East asian	동아시아
 	East Asian Features	동아시아 기능
 	Edge Detection	가장자리 감지
@@ -1234,6 +1243,7 @@ layers	Fill:	칠:
 	Flatten Image	이미지 병합
 	Flip Canvas Horizontal	캔버스 가로로 뒤집기
 	Flip Canvas Vertical	캔버스 세로로 뒤집기
+	Flip vertically	세로로 뒤집기
 	Flip X	X축 뒤집기
 	Flip X Jitter	X축 뒤집기 지터
 	Flip Y	Y축 뒤집기
@@ -1499,12 +1509,14 @@ cameraRaw	Hue	색조
 	Import brushes (.abr)	브러시 가져오기(.abr)
 	Import Brushes…	브러시 가져오기…
 	Import Brushes… (.abr or image)	브러시 가져오기… (.abr 또는 이미지)
+	Import Conversion Report	가져오기 변환 보고서
 	Import Image…	이미지 가져오기…
 	Import keyboard shortcuts?	키보드 단축키를 가져오시겠습니까?
 	Import Presets	사전 설정 가져오기
 	Import Shortcuts…	단축키 가져오기…
 	Import Styles…	스타일 가져오기…
 	Import Swatches…	색상 견본 가져오기…
+	Import-time outcomes. Editing uses native Lienzo rules.	가져올 때의 처리 결과입니다. 편집에는 Lienzo의 기본 규칙이 적용됩니다.
 	Imported	가져옴
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{file}에서 브러시 {n}개를 가져왔습니다.
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group}에서 브러시 {n}개를 가져왔습니다
@@ -1570,6 +1582,7 @@ cameraRaw	Hue	색조
 	Invalid guide layout	잘못된 안내선 레이아웃
 	Invalid nested file drop	잘못된 중첩 파일 드롭
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	잘못된 숫자 입력입니다. {min}%에서 {max}% 사이의 정수가 필요합니다. 이전 값이 입력되었습니다.
+	Invalid optional data	잘못된 선택적 데이터
 	Invalid panel layout; restored the default dock	패널 배치가 잘못되어 기본 도킹 배치로 복원했습니다.
 	Invalid {mode} profile	유효하지 않은 {mode} 프로파일
 	Inverse	반전
@@ -1642,6 +1655,7 @@ fontWeight	Italic	기울임
 	Layer from Background…	배경에서 레이어 만들기…
 	Layer Knocks Out Drop Shadow	레이어가 그림자 효과 가리기
 	Layer Mask	레이어 마스크
+	Layer mask	레이어 마스크
 	layer mask	레이어 마스크
 	Layer Mask Display Options…	레이어 마스크 표시 옵션…
 	Layer Mask Hides Effects	레이어 마스크로 효과 숨기기
@@ -1678,6 +1692,18 @@ cameraData	Lens	렌즈
 	Lens Correction…	렌즈 교정…
 	Lens Flare…	렌즈 플레어…
 	Level Based	레벨 기준
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	이 세션에서는 Lienzo가 시스템 클립보드에 접근할 수 없습니다. Wayland에서는 Flatpak 샌드박스가 다른 앱의 이미지를 읽는 데 쓰이는 프로토콜을 숨깁니다.
+	Lienzo Defaults	Lienzo 기본값
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo가 이 컴퓨터에서 다른 이미지 편집기의 키보드 단축키 세트 {set}을(를) 찾았습니다. 단축키 {n}개가 Lienzo와 다릅니다. 가져오시겠습니까?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo가 CPU로 이미지를 합성하고 있습니다. 창 표시에는 그래픽 어댑터를 계속 사용할 수 있습니다.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo가 계속 다시 시도합니다. 저장에 성공하기 전까지는 종료 시 환경 설정 변경 사항이 사라집니다.
+	Lienzo Manages Colors	Lienzo에서 색상 관리
+	Lienzo on GitHub	GitHub의 Lienzo
+	Lienzo Website	Lienzo 웹사이트
+	Lienzo website	Lienzo 웹사이트
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust로 작성된 오픈 소스 네이티브 이미지 편집기.
+	Lienzo — Screen Color Picker	Lienzo — 화면 색상 선택기
 	Light	가늘게
 cameraRaw	Light	밝게
 fontWeight	Light	가늘게
@@ -1735,6 +1761,7 @@ cameraRaw	Lights	밝은 중간 영역
 	Load settings from a Camera Raw .xmp file	Camera Raw .xmp 파일에서 설정 불러오기
 	Load Settings…	설정 불러오기…
 	Load the brush after each stroke	획마다 브러시 채우기
+	Load transparency as alpha channel	투명도를 알파 채널로 불러오기
 	Loaded contours from {file}	{file}에서 윤곽선을 불러왔습니다
 	Loaded RAW Develop settings from {file}	{file}에서 RAW 현상 설정을 불러왔습니다
 	Loaded RAW Develop settings from {file} ({n} not supported)	{file}에서 RAW 현상 설정을 불러왔습니다 (미지원 {n}개)
@@ -1879,6 +1906,7 @@ cameraRaw	Midtones	중간톤
 	Minimum Diameter	최소 직경
 	Minimum Roundness	최소 원형률
 	Minimum…	최소값…
+	Mipmaps as separate layers	밉맵을 개별 레이어로
 	Missing delete command	삭제 명령이 없습니다
 	Missing glyph protection	누락된 글리프 보호
 	Miter	마이터
@@ -1928,8 +1956,14 @@ cameraData	Model	모델
 	My Brushes	내 브러시
 	name	이름
 	Name (A–Z)	이름 (A–Z)
+	Native approximation	네이티브 근사 표현
+	Native capability limit	네이티브 기능 제한
+	Native equivalent	네이티브 동등 표현
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland에서는 아직 파일 드래그 앤 드롭을 지원하지 않습니다. 파일 › 열기를 사용하거나, 파일 관리자에서 이미지를 복사한 뒤 {paste}(으)로 붙여넣으세요.
 	Native file drag-and-drop is unavailable	파일 드래그 앤 드롭을 사용할 수 없습니다
+	Native layer {id} (removed; historical reference)	네이티브 레이어 {id} (삭제됨, 과거 참조)
+	Native layer: {name}	네이티브 레이어: {name}
+	Native rules	네이티브 규칙
 	Nearest Neighbor	최근접 이웃
 	Nearest neighbor	최근접 이웃
 	Nearest Neighbor (hard edges)	최근접 이웃(뚜렷한 가장자리)
@@ -1992,7 +2026,9 @@ cameraData	Model	모델
 layerLabel	No Color	색상 없음
 	No Color Management	색상 관리 안 함
 	No contributor data was built into this copy.	이 사본에는 기여자 데이터가 포함되어 있지 않습니다.
+	No conversion report was recorded.	기록된 변환 보고서가 없습니다.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	사용자 지정 도형 "{name}"이(가) 없습니다. 옵션 막대 또는 창 › 도형에서 선택하세요.
+	No entries on this page.	이 페이지에는 항목이 없습니다.
 	No favorite fonts yet: click the star beside a font to add it.	아직 즐겨찾는 글꼴이 없습니다. 글꼴 옆의 별을 클릭하여 추가하세요.
 	No fonts match these filters.	이 필터와 일치하는 글꼴이 없습니다.
 	No matching settings	일치하는 설정 없음
@@ -2019,6 +2055,7 @@ layerLabel	No Color	색상 없음
 	Noise Luminance Detail	광도 노이즈 세부 묘사
 	Noise Reduction	노이즈 감소
 	none	없음
+	Nonessential data skipped	필수가 아닌 데이터 생략
 	Normal tip	표준 브러시 끝
 	Not a web color: click for the nearest web color	웹 색상이 아님: 클릭하면 가장 가까운 웹 색상으로 바뀝니다
 	Not enough grayscale documents for this mode.	이 모드에 필요한 회색 음영 문서가 부족합니다.
@@ -2065,10 +2102,12 @@ layerLabel	No Color	색상 없음
 	Open As	형식을 지정하여 열기
 	Open as smart object	스마트 오브젝트로 열기
 	Open As…	형식을 지정하여 열기…
+	Open cancelled	열기 취소됨
 	Open color-less EXR as ACEScg	색 공간 정보 없는 EXR을 ACEScg로 열기
 	Open documents as tabs	문서를 탭으로 열기
 	Open Document…	열기…
 	Open EXR Parts…	EXR 파트 열기…
+	Open failed: {error}	열기 실패: {error}
 	Open paths use centered strokes	열린 패스는 가운데 획을 사용합니다
 	Open Recent	최근 파일 열기
 	Open Recent is unavailable on the web	웹에서는 최근 파일 열기를 사용할 수 없습니다.
@@ -2174,18 +2213,6 @@ document	Orientation	방향
 	Photo Filter	포토 필터
 	Photo Filter…	포토 필터…
 	Photocopy	복사
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	이 세션에서는 Lienzo가 시스템 클립보드에 접근할 수 없습니다. Wayland에서는 Flatpak 샌드박스가 다른 앱의 이미지를 읽는 데 쓰이는 프로토콜을 숨깁니다.
-	Lienzo Defaults	Lienzo 기본값
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo가 이 컴퓨터에서 다른 이미지 편집기의 키보드 단축키 세트 {set}을(를) 찾았습니다. 단축키 {n}개가 Lienzo와 다릅니다. 가져오시겠습니까?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo가 CPU로 이미지를 합성하고 있습니다. 창 표시에는 그래픽 어댑터를 계속 사용할 수 있습니다.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo가 계속 다시 시도합니다. 저장에 성공하기 전까지는 종료 시 환경 설정 변경 사항이 사라집니다.
-	Lienzo Manages Colors	Lienzo에서 색상 관리
-	Lienzo on GitHub	GitHub의 Lienzo
-	Lienzo Website	Lienzo 웹사이트
-	Lienzo website	Lienzo 웹사이트
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust로 작성된 오픈 소스 네이티브 이미지 편집기.
-	Lienzo — Screen Color Picker	Lienzo — 화면 색상 선택기
 	Photography	사진
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -2251,6 +2278,7 @@ document	Orientation	방향
 	Posterize…	포스터화…
 	PostScript (72 points/inch)	PostScript(72포인트/인치)
 	Precise	정밀하게
+	Precision conversion	정밀도 변환
 	Preferences can't be saved	환경 설정을 저장할 수 없습니다.
 	Preferences saved	환경 설정을 저장했습니다.
 	Preferences were reset: {error}	환경 설정을 초기화했습니다: {error}
@@ -2491,6 +2519,7 @@ fontWeight	Regular	보통
 	Resolution: {dpi} pixels/inch	해상도: {dpi}픽셀/인치
 	Resolve Missing Fonts	누락된 글꼴 해결
 	Resolve Missing Fonts…	누락된 글꼴 해결…
+	Resource unavailable	리소스를 사용할 수 없음
 	Response curve	응답 곡선
 	Restore	이전 크기로 복원
 	Restore All	모두 복원
@@ -2500,6 +2529,8 @@ fontWeight	Regular	보통
 	Restore Original Edge	원래 가장자리 복원
 	Restore original size	원래 크기 복원
 	Restrictive (Web)	제한됨(웹)
+	Retained, not applied	보존됨, 적용되지 않음
+	Retention limit	보존 용량 제한
 	Reticulation	그물화
 	Retry GPU	GPU 다시 사용
 	Retry GPU requires a restart. Save your work first.	GPU를 다시 사용하려면 다시 시작해야 합니다. 먼저 작업을 저장하세요.
@@ -2878,6 +2909,7 @@ curves	Smooth	매끄럽게
 	Sort By Name	이름순 정렬
 	Source	원본
 	Source Files	소스 파일
+	Source item	원본 항목
 	Source Layer	소스 레이어
 	Source: not set ({key}-click with Clone Stamp)	원본: 설정되지 않음(복제 도장으로 {key} 키를 누른 채 클릭)
 	Source: set	원본: 설정됨
@@ -3167,6 +3199,8 @@ cameraRaw	Tint	색조 보정
 	Units & Rulers…	단위 및 눈금자…
 	Unknown	알 수 없음
 	unknown	알 수 없음
+	Unknown outcome	알 수 없는 결과
+	Unknown reason	알 수 없는 이유
 	unknown type	알 수 없는 유형
 	Unlink	연결 해제
 	Unlink Layer Mask	레이어 마스크 연결 해제
@@ -3334,6 +3368,7 @@ navigator	Zoom	확대/축소
 	Zoom with trackpad pinch	트랙패드 핀치로 확대/축소
 	{added}, {removed} subtracted	{added}, {removed} 제외
 	{file} is not a style library (.asl)	{file}은(는) 스타일 라이브러리(.asl)가 아닙니다
+	{first}–{last} of {total}	전체 {total}개 중 {first}–{last}
 	{index} of {total}	{total}개 중 {index}번째
 	{key} to subtract	{key} 키로 빼기
 	{key}-click to set the source	{key} 키를 누른 채 클릭하여 원본 설정
@@ -3343,6 +3378,7 @@ navigator	Zoom	확대/축소
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	{mode} 색상 · {bits}비트
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name}({width} × {height})
 	{name} can't keep everything in this document	{name}에는 이 문서의 모든 내용을 저장할 수 없습니다
 	{name} options	{name} 옵션
 	{name} Properties	{name} 속성
@@ -3353,6 +3389,7 @@ navigator	Zoom	확대/축소
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	파일 {n}개를 불러오지 못했습니다: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	이 레이어 구성 요소에 기록된 레이어 {n}개가 삭제되었습니다. 레이어 구성 요소를 업데이트하거나 경고를 지우세요.
 @plural	{n} layer|{n} layers	레이어 {n}개
+@plural	{n} mip level|{n} mip levels	밉맵 레벨 {n}개
 	{n} of {max} sample points	{max}개 중 {n}개의 샘플 지점
 @plural	{n} plane|{n} planes	평면 {n}개
 @plural	{n} preset|{n} presets	사전 설정 {n}개

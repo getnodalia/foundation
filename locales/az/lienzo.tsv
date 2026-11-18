@@ -79,6 +79,7 @@
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PR, {commits} kommit, +{added} / −{deleted} sətir (Δ {delta}), +{binAdded} / −{binDeleted} ikili resurs, {first} – {last}
 	A brush preset with this name already exists	Bu adda bir fırça əvvəlcədən qurulmuşdur
+	A newer report format is retained. Its details cannot be displayed.	Daha yeni hesabat formatı saxlanılıb. Onun təfərrüatlarını göstərmək mümkün deyil.
 	A save to {name} is still running; try again when it finishes	{name} -də saxlama hələ də işləyir; bitdikdə yenidən cəhd edin
 	A:	A:
 	About	Haqqında
@@ -199,6 +200,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Non-Linear History	Qeyri-xətti tarixçəyə icazə verin
 	Allow scripts to connect	Skriptlərin qoşulmasına icazə verin
 	Alpha	Alfa
+	Alpha Percentile	Alfa persentili
+	Alpha Weighted	Alfa ilə çəkiləndirilmiş
 	Alt	Alt
 	Alt-click a plane to set the clone source	Klon mənbəyini təyin etmək üçün Alt-klikləyin
 	Alt-click to define a source point to clone from	Klonlamaq üçün mənbə nöqtəsini təyin etmək üçün Alt düyməsini sıxın
@@ -779,6 +782,7 @@ cameraRaw	Color Mixer	Rəng qarışdırıcı
 	Color Noise Reduction	Rəng səsinin azaldılması
 	Color Overlay	Rəng Üstü
 	Color Overlay…	Rəng örtüyü…
+	Color Percentile	Rəng persentili
 	Color Picker	Rəng Seçici
 	Color picker	Rəng seçici
 	Color Picker (Background Color)	Rəng Seçici (Arxa Fon Rəngi)
@@ -850,6 +854,7 @@ cameraRaw	Color Priority	Rəng prioriteti
 	Confirm	Təsdiq edin
 	Confirm or cancel the open action step dialog first	Əvvəlcə açıq fəaliyyət addımı dialoqunu təsdiq edin və ya ləğv edin
 	Conform	Uyğundur
+	Connectivity	Əlaqəlilik
 	Consolidate All to Tabs	Hamısını Nişanlara birləşdirin
 	Constant	Daimi
 	Constrain proportions	Məhdud nisbətləri
@@ -882,6 +887,7 @@ cameraRaw	Contrast	Kontrast
 	Control port	İdarəetmə portu
 	Control:	Nəzarət:
 	Conté Crayon	Conté Crayon
+	Conversion not implemented	Çevirmə həyata keçirilməyib
 	Convert	Çevir
 	Convert for Smart Filters	Ağıllı Filtrlər üçün çevirin
 	Convert Frames > Video Layers	Çərçivələri Çevir > Video Qatlarını
@@ -1255,6 +1261,7 @@ cameraRaw	Developing {name}	{name} hazırlanır
 	Disable Smart Filters	Ağıllı Filtrləri söndürün
 	Disable Symmetry Path	Simmetriya yolunu deaktiv edin
 	Disabled	Deaktivdir
+	Disc	Dairəvi qonşuluq
 	Discard Changes	Dəyişiklikləri ləğv edin
 	Discard Layers and Save a Copy	Qatları ləğv et və nüsxə saxla
 	Discard the embedded profile (don't color manage)	Daxil edilmiş profili atın (rəngi idarə etməyin)
@@ -1377,6 +1384,7 @@ cameraRaw	Developing {name}	{name} hazırlanır
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Dinamik rəng sürgüləri
 	Dynamics	Dinamikalar
+	Each	Hər biri
 	East asian	Şərqi Asiya
 	East Asian Features	Şərqi Asiya Xüsusiyyətləri
 	Edge	Kənar
@@ -2043,6 +2051,7 @@ cameraRaw	Hue	Rəng tonu
 	Import Brushes…	Fırçaları idxal edin…
 	Import Brushes… (.abr or image)	Fırçaları idxal edin... (.abr və ya şəkil)
 	Import Brushes… (.abr)	Fırçaları idxal edin... (.abr)
+	Import Conversion Report	İdxal çevirmə hesabatı
 	Import Image	Şəkil idxal edin
 	Import Image…	Şəkil idxal edin…
 	Import keyboard shortcuts?	Klaviatura qısa yolları idxal edilsin?
@@ -2053,6 +2062,7 @@ cameraRaw	Hue	Rəng tonu
 	Import Shortcuts…	İdxal Qısayolları…
 	Import Styles…	Üslubları idxal edin…
 	Import Swatches…	Nümunələri idxal edin…
+	Import-time outcomes. Editing uses native Lienzo rules.	İdxal zamanı nəticələr. Redaktə Lienzo-un daxili qaydalarına əsaslanır.
 	Imported	İdxal edilib
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{file} faylından {n} fırça idxal edildi|{file} faylından {n} fırça idxal edildi
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{group} qrupundan {n} fırça idxal edildi|{group} qrupundan {n} fırça idxal edildi
@@ -2140,6 +2150,7 @@ cameraRaw	Hue	Rəng tonu
 	Invalid delete command	Yanlış silmə əmri
 	Invalid guide layout	Yanlış bələdçi düzümü
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Yanlış rəqəmsal giriş. {min}% və {max}% arasında tam ədəd tələb olunur. Əvvəlki dəyər daxil edildi.
+	Invalid optional data	Yanlış əlavə məlumatlar
 	Invalid panel layout; restored the default dock	Yanlış panel düzümü; standart dok bərpa etdi
 	Invalid {mode} profile	Yanlış {mode} profili
 	Inverse	Tərs
@@ -2239,6 +2250,7 @@ fontWeight	Italic	Kursiv
 	Layer from Background…	Fondan qat…
 	Layer Knocks Out Drop Shadow	Layer Düşən Kölgədən Çıxarır
 	Layer Mask	Qat maskası
+	Layer mask	Qat maskası
 	layer mask	qat maskası
 	Layer Mask Display Options…	Layer Maska Ekran Seçimləri…
 	Layer Mask Hides Effects	Qat maskası effektləri gizlədir
@@ -2297,6 +2309,19 @@ cameraData	Lens	Obyektiv
 	Levels…	Səviyyələr…
 	Libraries	Kitabxanalar
 	Library	Kitabxana
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (daxili redaktor)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo bu sessiyada sistem buferinə daxil ola bilmir. Wayland-da Flatpak qum qutusu digər proqramlardakı şəkillərin oxunduğu protokolu gizlədir.
+	Lienzo Defaults	Lienzo Defoltlar
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo bu kompüterdəki başqa şəkil redaktorundan {set} klaviatura qısayol dəstinizi tapdı: {n} onun qısa yolları Lienzo -dən fərqlidir. Import edilsin?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo CPU şəkil tərtibatçısından istifadə edir. Pəncərə hələ də qrafik adapterinizdən istifadə edə bilər.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo yenidən cəhd etməyə davam edir; saxlama müvəffəqiyyətli olana qədər, bağlandıqda üstünlük dəyişiklikləri itirilir.
+	Lienzo Manages Colors	Lienzo Rəngləri idarə edir
+	Lienzo on GitHub	GitHub-da Lienzo
+	Lienzo Website	Lienzo Veb saytı
+	Lienzo website	Lienzo veb saytı
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust dilində yazılmış açıq mənbəli, yerli şəkil redaktoru.
+	Lienzo — Screen Color Picker	Lienzo — Ekran Rəngi Seçici
 	Ligature	Bağlama
 	Light	İşıq
 cameraRaw	Light	İşıq
@@ -2641,9 +2666,15 @@ cameraData	Model	Model
 	name	adı
 	Name (A–Z)	Ad (A–Z)
 	Name:	Adı:
+	Native approximation	Daxili təxmini uyğunluq
+	Native capability limit	Daxili imkanların həddi
+	Native equivalent	Daxili ekvivalent
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Doğma faylı sürükləyib buraxma hələ Wayland-da dəstəklənmir. Fayldan istifadə edin › Açın və ya şəkli fayl menecerinizdə kopyalayın və {paste} ilə yapışdırın.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Doğma faylı sürükləyib buraxma hələ Wayland-da dəstəklənmir. Fayldan istifadə edin › Açın və ya Lienzo -ni XWayland altında `WAYLAND_DISPLAY= photocraft` ilə işlədin.
 	Native file drag-and-drop is unavailable	Doğma faylı sürükləmə və buraxma funksiyası mövcud deyil
+	Native layer {id} (removed; historical reference)	Daxili qat {id} (silinib; tarixçədəki istinad)
+	Native layer: {name}	Daxili qat: {name}
+	Native rules	Daxili qaydalar
 	Navigator	Naviqator
 	Nearest	Ən yaxın
 	Nearest Neighbor	Ən yaxın qonşu
@@ -2730,11 +2761,13 @@ cameraData	Model	Model
 layerLabel	No Color	Rəngsiz
 	No Color Management	Rəng İdarəetmə Yoxdur
 	No contributor data was built into this copy.	Bu nüsxəyə heç bir töhfə verən məlumat daxil edilməyib.
+	No conversion report was recorded.	Çevirmə hesabatı qeydə alınmayıb.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	" {name} " fərdi forması yoxdur: seçimlər panelindən və ya Pəncərədən birini seçin › Formalar
 	No Dither	Dither yoxdur
 	No Document	Sənəd yoxdur
 	No document	Sənəd yoxdur
 	No document open	Açıq sənəd yoxdur
+	No entries on this page.	Bu səhifədə qeyd yoxdur.
 	No favorite fonts yet: click the star beside a font to add it.	Hələ sevimli şrift yoxdur: onu əlavə etmək üçün şriftin yanındakı ulduza klikləyin.
 	No fonts match these filters.	Bu filtrlərə uyğun şrift yoxdur.
 	No Image	Şəkil yoxdur
@@ -2772,6 +2805,7 @@ layerLabel	No Color	Rəngsiz
 cameraRaw	Noise Reduction	Səs-küyün azaldılması
 	None	Yoxdur
 	none	yoxdur
+	Nonessential data skipped	Vacib olmayan məlumatlar ötürülüb
 	Nonlinear History	Qeyri-xətti tarix
 	Normal	Normal
 	Normal tip	Adi uc
@@ -3012,19 +3046,6 @@ cameraRaw	Paint Overlay	Rəngli örtük
 	Photo Filter	Foto filtri
 	Photo Filter…	Foto Filtr…
 	Photocopy	Fotosurət
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (daxili redaktor)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo bu sessiyada sistem buferinə daxil ola bilmir. Wayland-da Flatpak qum qutusu digər proqramlardakı şəkillərin oxunduğu protokolu gizlədir.
-	Lienzo Defaults	Lienzo Defoltlar
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo bu kompüterdəki başqa şəkil redaktorundan {set} klaviatura qısayol dəstinizi tapdı: {n} onun qısa yolları Lienzo -dən fərqlidir. Import edilsin?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo CPU şəkil tərtibatçısından istifadə edir. Pəncərə hələ də qrafik adapterinizdən istifadə edə bilər.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo yenidən cəhd etməyə davam edir; saxlama müvəffəqiyyətli olana qədər, bağlandıqda üstünlük dəyişiklikləri itirilir.
-	Lienzo Manages Colors	Lienzo Rəngləri idarə edir
-	Lienzo on GitHub	GitHub-da Lienzo
-	Lienzo Website	Lienzo Veb saytı
-	Lienzo website	Lienzo veb saytı
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — Rust dilində yazılmış açıq mənbəli, yerli şəkil redaktoru.
-	Lienzo — Screen Color Picker	Lienzo — Ekran Rəngi Seçici
 	Photography	Fotoqrafiya
 	Photomerge	Foto birləşdirin
 	Photomerge…	Foto birləşdirin…
@@ -3108,6 +3129,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (daxili redaktor)
 	Posterize…	Posterləşdirin…
 	PostScript (72 points/inch)	PostScript (72 xal/düym)
 	Precise	Dəqiq
+	Precision conversion	Dəqiqlik çevirməsi
 	Preferences	Tərcihlər
 	Preferences can't be saved	Tərcihləri yadda saxlamaq mümkün deyil
 	Preferences saved	Tercihlər yadda saxlanıldı
@@ -3429,6 +3451,7 @@ fontWeight	Regular	Adi
 	Resolution: {dpi} pixels/inch	Qətnamə: {dpi} piksel/düym
 	Resolve Missing Fonts	Çatışmayan şriftləri həll edin
 	Resolve Missing Fonts…	Çatışmayan Şriftləri Həll Edin…
+	Resource unavailable	Resurs əlçatan deyil
 	Response curve	Cavab əyrisi
 	Restart	Yenidən başladın
 	Restart Required	Yenidən başlatma tələb olunur
@@ -3443,6 +3466,8 @@ fontWeight	Regular	Adi
 	Restrictive (Web)	Məhdudiyyətli (Veb)
 	Result	Nəticə
 	Resume	CV
+	Retained, not applied	Saxlanılıb, tətbiq edilməyib
+	Retention limit	Saxlama həddi
 	Reticulation	Retikulyasiya
 	Retry	Yenidən cəhd edin
 	Retry GPU	GPU-nu yenidən cəhd edin
@@ -3961,6 +3986,7 @@ curves	Smooth	Hamarlama
 	Source Channel	Mənbə Kanalı
 	Source Files	Mənbə Fayllar
 	Source Invert	Mənbə Çevir
+	Source item	Mənbə elementi
 	Source Layer	Mənbə qatı
 	Source1 Channel	Mənbə 1 Kanalı
 	Source1 Invert	Mənbə1 Tərs
@@ -4359,6 +4385,8 @@ cameraRaw	Tone Histogram	Ton histoqramı
 	Unix	Unix
 	Unknown	Naməlum
 	unknown	naməlum
+	Unknown outcome	Naməlum nəticə
+	Unknown reason	Naməlum səbəb
 	unknown type	naməlum növ
 	Unlink	Bağlantını kəsin
 	Unlink Layer Mask	Layer Maskasını ayırın
@@ -4416,6 +4444,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Yen
 	Username	İstifadəçi adı
 	Uses the foreground and background colors.	Ön və arxa fon rənglərindən istifadə edir.
 	Uses the foreground and background colours.	Ön və arxa fon rənglərindən istifadə edir.
+	Value	Dəyər
 	Vanishing Point	Ufuq nöqtəsi
 	Vanishing Point is not active	Vanishing Point aktiv deyil
 	Vanishing Point: click four corners to create a plane	Ufuq nöqtəsi: təyyarə yaratmaq üçün dörd küncə klikləyin
@@ -4595,6 +4624,7 @@ navigator	Zoom	Miqyas
 	Zoom with trackpad pinch	Trackpad çimdiklə böyüt
 	{added}, {removed} subtracted	{added} , {removed} çıxılır
 	{file} is not a style library (.asl)	{file} üslub kitabxanası deyil (.asl)
+	{first}–{last} of {total}	{first}–{last} / {total}
 	{index} of {total}	{index} və {total}
 	{key} to subtract	çıxmaq üçün {key}
 	{key}-click to set the source	{key} -mənbəni təyin etmək üçün klikləyin

@@ -76,6 +76,7 @@
 	A brush preset with this name already exists	Набір пензля з такою назвою вже існує
 	A frame supports affine transforms; select its image for perspective transforms	Рамка підтримує афінні перетворення; для перспективних перетворень виберіть її зображення
 	A frame supports affine transforms; select its image to warp it	Рамка підтримує афінні перетворення; для деформації виберіть її зображення
+	A newer report format is retained. Its details cannot be displayed.	Збережено звіт у новішому форматі. Його подробиці неможливо відобразити.
 	A picked document is no longer a grayscale document of the same size.	Один із вибраних документів більше не є документом у градаціях сірого того самого розміру.
 	A picked document is no longer open.	Один із вибраних документів більше не відкрито.
 	A save to {name} is still running; try again when it finishes	Збереження в {name} ще триває; спробуйте ще раз, коли воно завершиться
@@ -174,6 +175,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Дозволити продовження
 	Allow Non-Linear History	Дозволити нелінійну історію
 	Allow scripts to connect	Дозволити підключення скриптів
+	Alpha Percentile	Перцентиль альфа
+	Alpha Weighted	Зважено за альфою
 	Alt-click a plane to set the clone source	Клацніть площину з Alt, щоб задати джерело клонування
 	Alt-click to define a source point to clone from	Alt+клацання, щоб визначити точку джерела клонування
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-клік перехопило робоче середовище, яке переміщує вікна через Alt-перетягування. Призначте для переміщення вікон клавішу Super або зафіксуйте Alt у меню Вікно › Клавіші-модифікатори.
@@ -599,6 +602,7 @@ cameraRaw	Color Grading	Колірне тонування
 	Color Noise Reduction	Зменшення колірного шуму
 	Color Overlay	Накладання кольору
 	Color Overlay…	Накладання кольору…
+	Color Percentile	Перцентиль кольору
 	Color Picker	Вибір кольору
 	Color picker	Вибір кольору
 	Color Picker (Background Color)	Вибір кольору (колір тла)
@@ -651,6 +655,7 @@ cameraRaw	Color Grading	Колірне тонування
 	Cone - Inverted	Конус - інвертований
 	Confirm or cancel the open action step dialog first	Спочатку підтвердьте або скасуйте відкритий діалог кроку операції
 	Conform	Узгодити
+	Connectivity	Зв’язність
 	Consolidate All to Here	Об'єднати все тут
 	Consolidate All to Tabs	Об'єднати все у вкладки
 	Constant	Сталий
@@ -681,6 +686,7 @@ cameraRaw	Color Grading	Колірне тонування
 	Control port	Порт керування
 	Control:	Керування:
 	Conté Crayon	Олівець Конте
+	Conversion not implemented	Перетворення не реалізовано
 	Convert	Convert
 	Convert for Smart Filters	Перетворити для смартфільтрів
 	Convert Frames > Video Layers	Перетворити кадри > Відеошари
@@ -863,6 +869,7 @@ cameraRaw	Darks	Темні тони
 cameraData	Date Taken	Дата зйомки
 	DateTime Original	Дата й час знімання
 	Day For Night	День замість ночі
+	DDS Import	Імпорт DDS
 	DDS Options	Параметри DDS
 	De-Interlace	Усунути черезрядковість
 	De-Interlace…	Усунути черезрядковість…
@@ -966,6 +973,7 @@ cameraData	Date Taken	Дата зйомки
 	Disable Filter Mask	Вимкнути маску фільтра
 	Disable Layer Mask	Вимкнути маску шару
 	Disable Smart Filters	Вимкнути смартфільтри
+	Disc	Круговий окіл
 	Discard Layers and Save a Copy	Відкинути шари та зберегти копію
 	Discard the embedded profile (don't color manage)	Відкинути вбудований профіль (без керування кольором)
 	Discontiguous	Несуміжні
@@ -1057,6 +1065,7 @@ cameraData	Date Taken	Дата зйомки
 	Dust & Scratches…	Пил і подряпини…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Динамічні колірні повзунки
+	Each	Кожен канал
 	East asian	Східноазійський
 	East Asian Features	Східноазійські можливості
 	Edge Brightness	Яскравість країв
@@ -1269,6 +1278,7 @@ cameraData	F-Stop	Діафрагма
 	Flip	Віддзеркалення
 	Flip Canvas Horizontal	Віддзеркалити полотно горизонтально
 	Flip Canvas Vertical	Віддзеркалити полотно вертикально
+	Flip vertically	Відобразити вертикально
 	Flip X	Віддзеркалити X
 	Flip X Jitter	Випадкове віддзеркалення X
 	Flip Y	Віддзеркалити Y
@@ -1543,12 +1553,14 @@ cameraRaw	Hue	Тон
 	Import brushes (.abr)	Імпортувати пензлі (.abr)
 	Import Brushes…	Імпортувати пензлі…
 	Import Brushes… (.abr or image)	Імпортувати пензлі… (.abr або зображення)
+	Import Conversion Report	Звіт про перетворення під час імпорту
 	Import Image…	Імпортувати зображення…
 	Import keyboard shortcuts?	Імпортувати сполучення клавіш?
 	Import Presets	Імпортувати набори
 	Import Shortcuts…	Імпортувати сполучення клавіш…
 	Import Styles…	Імпортувати стилі…
 	Import Swatches…	Імпортувати зразки кольорів…
+	Import-time outcomes. Editing uses native Lienzo rules.	Результати на момент імпорту. Редагування використовує власні правила Lienzo.
 	Imported	Імпортовані
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Імпортовано {n} пензель з {group}|Імпортовано {n} пензлі з {group}|Імпортовано {n} пензлів з {group}
 	Imported {n} shortcuts from {file}. Click OK to keep them.	Імпортовано сполучень клавіш: {n} із {file}. Натисніть OK, щоб зберегти їх.
@@ -1617,6 +1629,7 @@ cameraRaw	Hue	Тон
 	Invalid guide layout	Неприпустимий макет напрямних
 	Invalid nested file drop	Неприпустиме вкладене перетягування файлу
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Неприпустиме числове значення. Потрібне ціле число від {min}% до {max}%. Вставлено попереднє значення.
+	Invalid optional data	Некоректні необов’язкові дані
 	Invalid {mode} profile	Недійсний профіль {mode}
 	Inverse	Інвертувати
 	Invert All	Інвертувати все
@@ -1688,6 +1701,7 @@ fontWeight	Italic	Курсивний
 	Layer from Background…	Шар із фону…
 	Layer Knocks Out Drop Shadow	Шар вибиває зовнішню тінь
 	Layer Mask	Маска шару
+	Layer mask	Маска шару
 	Layer Mask Display Options…	Параметри відображення маски шару…
 	Layer Style	Стиль шару
 	Layer Via Copy	Шар через копіювання
@@ -1725,6 +1739,17 @@ cameraData	Lens	Об'єктив
 	Lens Info	Інформація про об'єктив
 	Letter Spacing	Інтервал між літерами
 	Level Based	На основі рівнів
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	У цьому сеансі Lienzo не має доступу до системного буфера обміну. У Wayland пісочниця Flatpak приховує протокол, через який читаються зображення з інших застосунків.
+	Lienzo Defaults	Стандартні Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo знайшов на цьому комп'ютері ваш набір сполучень клавіш {set} з іншого графічного редактора: сполучень, що відрізняються від Lienzo: {n}. Імпортувати його?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo використовує компонувальник зображень CPU. Вікно може й далі використовувати ваш графічний адаптер.
+	Lienzo Manages Colors	Lienzo керує кольорами
+	Lienzo on GitHub	Lienzo на GitHub
+	Lienzo Website	Вебсайт Lienzo
+	Lienzo website	Вебсайт Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — нативний редактор зображень із відкритим кодом, написаний на Rust.
+	Lienzo — Screen Color Picker	Lienzo — Піпетка кольору екрана
 	Ligature	Лігатура
 	Light	Легкий
 cameraRaw	Light	Світло
@@ -1787,6 +1812,7 @@ cameraRaw	Lights	Світлі тони
 	Load settings from a Camera Raw .xmp file	Завантажити налаштування з файлу Camera Raw .xmp
 	Load Settings…	Завантажити налаштування…
 	Load the brush after each stroke	Завантажувати пензель після кожного штриха
+	Load transparency as alpha channel	Завантажити прозорість як альфа-канал
 	Loaded contours from {file}	Контури завантажено з {file}
 	Loaded RAW Develop settings from {file}	Налаштування Обробка RAW завантажено з {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Налаштування Обробка RAW завантажено з {file} (не підтримується: {n})
@@ -1930,6 +1956,7 @@ fontWeight	Medium	Середній
 	Minimum Diameter	Мінімальний діаметр
 	Minimum Roundness	Мінімальна округлість
 	Minimum…	Мінімум…
+	Mipmaps as separate layers	Міп-рівні окремими шарами
 	Mirror	Віддзеркалення
 	Missing delete command	Відсутня команда видалення
 	Missing glyph protection	Захист від відсутніх гліфів
@@ -1981,8 +2008,14 @@ cameraData	Model	Модель
 	Name	Назва
 	name	назва
 	Name (A–Z)	Ім'я (А–Я)
+	Native approximation	Наближене перетворення
+	Native capability limit	Обмеження власних можливостей
+	Native equivalent	Власний еквівалент
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Нативне перетягування файлів у Wayland ще не підтримується. Скористайтеся меню Файл › Відкрити або скопіюйте зображення у файловому менеджері та вставте його за допомогою {paste}.
 	Native file drag-and-drop is unavailable	Нативне перетягування файлів недоступне
+	Native layer {id} (removed; historical reference)	Власний шар {id} (видалено; історичне посилання)
+	Native layer: {name}	Власний шар: {name}
+	Native rules	Власні правила
 	Nearest Neighbor	Найближчий сусід
 	Nearest neighbor	Найближчий сусід
 	Nearest Neighbor (hard edges)	Найближчий сусід (чіткі краї)
@@ -2054,7 +2087,9 @@ cameraData	Model	Модель
 layerLabel	No Color	Без кольору
 	No Color Management	Без керування кольором
 	No contributor data was built into this copy.	У цю копію не вбудовано дані про учасників.
+	No conversion report was recorded.	Звіт про перетворення не було записано.
 	No document open	Документ не відкрито
+	No entries on this page.	На цій сторінці немає записів.
 	No favorite fonts yet: click the star beside a font to add it.	Вибраних шрифтів ще немає: натисніть зірочку біля шрифту, щоб додати його.
 	No fonts match these filters.	Жоден шрифт не відповідає цим фільтрам.
 	No Layer Comps	Немає композицій шарів
@@ -2081,6 +2116,7 @@ layerLabel	No Color	Без кольору
 	Noise Luminance	Шум яскравості
 	Noise Luminance Detail	Деталі шуму яскравості
 	Noise Reduction	Зменшення шуму
+	Nonessential data skipped	Необов’язкові дані пропущено
 	Nonlinear History	Нелінійна історія
 	Normal tip	Звичайний кінчик
 	Not a web color: click for the nearest web color	Колір поза вебпалітрою: клацніть, щоб вибрати найближчий колір із неї
@@ -2130,10 +2166,12 @@ layerLabel	No Color	Без кольору
 	Open As	Відкрити як
 	Open as smart object	Відкривати як смартоб'єкт
 	Open As…	Відкрити як…
+	Open cancelled	Відкриття скасовано
 	Open color-less EXR as ACEScg	Відкривати EXR без колірного профілю як ACEScg
 	Open documents as tabs	Відкривати документи у вкладках
 	Open Document…	Відкрити…
 	Open EXR Parts…	Відкрити частини EXR…
+	Open failed: {error}	Не вдалося відкрити: {error}
 	Open paths use centered strokes	Відкриті контури використовують обведення по центру
 	open source	відкритий код
 	Open the release page to choose an installer for your system.	Відкрийте сторінку випуску й виберіть інсталятор для своєї системи.
@@ -2247,17 +2285,6 @@ cameraRaw	Orange	Оранжевий
 	Photo (8 × 10 in)	Фото (8 × 10 дюймів)
 	Photo Filter	Фотофільтр
 	Photo Filter…	Фотофільтр…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	У цьому сеансі Lienzo не має доступу до системного буфера обміну. У Wayland пісочниця Flatpak приховує протокол, через який читаються зображення з інших застосунків.
-	Lienzo Defaults	Стандартні Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo знайшов на цьому комп'ютері ваш набір сполучень клавіш {set} з іншого графічного редактора: сполучень, що відрізняються від Lienzo: {n}. Імпортувати його?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo використовує компонувальник зображень CPU. Вікно може й далі використовувати ваш графічний адаптер.
-	Lienzo Manages Colors	Lienzo керує кольорами
-	Lienzo on GitHub	Lienzo на GitHub
-	Lienzo Website	Вебсайт Lienzo
-	Lienzo website	Вебсайт Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — нативний редактор зображень із відкритим кодом, написаний на Rust.
-	Lienzo — Screen Color Picker	Lienzo — Піпетка кольору екрана
 	Photography	Фотографія
 	Photomerge	Об'єднати фотографії
 	Photomerge…	Об'єднати фотографії…
@@ -2323,6 +2350,7 @@ cameraRaw	Orange	Оранжевий
 	Posterize…	Постеризація…
 	PostScript (72 points/inch)	PostScript (72 пункти/дюйм)
 	Precise	Точний
+	Precision conversion	Перетворення точності
 	Presentation	Представлення
 	Preserve Details	Зберігати деталі
 	Preserve details	Зберігати деталі
@@ -2546,6 +2574,7 @@ fontWeight	Regular	Звичайний
 	Resolution: {dpi} pixels/inch	Роздільність: {dpi} пікселів/дюйм
 	Resolve Missing Fonts	Усунути відсутні шрифти
 	Resolve Missing Fonts…	Усунути відсутні шрифти…
+	Resource unavailable	Ресурс недоступний
 	Response curve	Крива відгуку
 	Restore All	Відновити все
 	Restore All Frames	Відновити всі кадри
@@ -2555,6 +2584,8 @@ fontWeight	Regular	Звичайний
 	Restore Original Edge	Відновити початковий край
 	Restore original size	Відновити початковий розмір
 	Restrictive (Web)	Обмежена (веб)
+	Retained, not applied	Збережено, не застосовано
+	Retention limit	Ліміт зберігання
 	Reticulation	Сітчаста текстура
 	Retry GPU	Повторити спробу з GPU
 	Retry GPU requires a restart. Save your work first.	Повторна спроба використати GPU потребує перезапуску. Спочатку збережіть роботу.
@@ -2936,6 +2967,7 @@ curves	Smooth	Згладити
 	Sort	Сортування
 	Sort By Name	Сортувати за назвою
 	Source Files	Вихідні файли
+	Source item	Вихідний елемент
 	Source Layer	Шар джерела
 	Source: not set ({key}-click with Clone Stamp)	Джерело: не задано ({key}+клацання клонувальним штампом)
 	Source: set	Джерело: задано
@@ -3226,6 +3258,8 @@ cameraRaw	Tint	Відтінок
 	Units & Rulers	Одиниці та лінійки
 	Units & Rulers…	Одиниці та лінійки…
 	Unix	Unix
+	Unknown outcome	Невідомий результат
+	Unknown reason	Невідома причина
 	Unlink Layer Mask	Відв'язати маску шару
 	Unlink the mask from the layer	Відв'язати маску від шару
 	Unlock: picking a preset replaces these settings	Розблокувати: вибір набору замінює ці параметри
@@ -3386,12 +3420,14 @@ cameraRaw	Yellow	Жовтий
 	Zoom with trackpad pinch	Масштабувати щипком на трекпаді
 	{added}, {removed} subtracted	{added}, віднято {removed}
 	{file} is not a style library (.asl)	{file} не є бібліотекою стилів (.asl)
+	{first}–{last} of {total}	{first}–{last} із {total}
 	{key} to subtract	{key}, щоб відняти
 	{key}-click to set the source	{key}+клацання, щоб установити джерело
 	{label} is writing the file and can no longer be canceled	{label}: триває запис файлу, скасувати вже не можна
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Колір {mode} · {bits} біт
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} не може зберегти весь вміст цього документа
 	{name} options	Параметри: {name}
 	{name} Properties	Властивості: {name}
@@ -3403,6 +3439,7 @@ cameraRaw	Yellow	Жовтий
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	Видалено {n} шар, записаний у цій композиції. Оновіть композицію або скиньте попередження.|Видалено {n} шари, записані в цій композиції. Оновіть композицію або скиньте попередження.|Видалено {n} шарів, записаних у цій композиції. Оновіть композицію або скиньте попередження.
 @plural	{n} Layer|{n} Layers	{n} Шар|{n} Шари|{n} Шарів
 @plural	{n} layer|{n} layers	{n} шар|{n} шари|{n} шарів
+@plural	{n} mip level|{n} mip levels	{n} MIP-рівень|{n} MIP-рівня|{n} MIP-рівнів
 	{n} of {max} sample points	{n} з {max} точок вимірювання
 @plural	{n} plane|{n} planes	{n} площина|{n} площини|{n} площин
 @plural	{n} preset|{n} presets	{n} набір|{n} набори|{n} наборів

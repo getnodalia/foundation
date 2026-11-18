@@ -78,6 +78,7 @@
 	A brush preset with this name already exists	Már van ilyen nevű ecset-előbeállítás
 	A frame supports affine transforms; select its image for perspective transforms	A keret affin transzformációkat támogat; perspektivikus transzformációhoz válassza ki a képét
 	A frame supports affine transforms; select its image to warp it	A keret affin transzformációkat támogat; a hajlításhoz válassza ki a képét
+	A newer report format is retained. Its details cannot be displayed.	Egy újabb formátumú jelentés megőrzésre került. A részletei nem jeleníthetők meg.
 	A picked document is no longer a grayscale document of the same size.	Az egyik kiválasztott dokumentum már nem azonos méretű szürkeárnyalatos dokumentum.
 	A picked document is no longer open.	Az egyik kiválasztott dokumentum már nincs megnyitva.
 	A save to {name} is still running; try again when it finishes	Még tart egy mentés ide: {name}; próbáld újra, ha befejeződött
@@ -180,6 +181,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Folytatás engedélyezése
 	Allow Non-Linear History	Nem lineáris előzmények engedélyezése
 	Allow scripts to connect	Parancsfájlok csatlakozásának engedélyezése
+	Alpha Percentile	Alfa-percentilis
+	Alpha Weighted	Alfával súlyozott
 	Alt-click a plane to set the clone source	Alt-kattintás egy síkra a klónforrás beállításához
 	Alt-click to define a source point to clone from	Alt+kattintással add meg a klónozás forráspontját
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Az Alt+kattintást az asztali környezet kapta meg, mert nála az Alt+húzás ablakot mozgat. Állítsd az ablakmozgató billentyűt a Super billentyűre, vagy rögzítsd az Alt billentyűt itt: Ablak › Módosítóbillentyűk.
@@ -634,6 +637,7 @@ cameraRaw	Color Grading	Színtónusozás
 	Color Noise Reduction	Színzaj csökkentése
 	Color Overlay	Színfedés
 	Color Overlay…	Színfedés…
+	Color Percentile	Színpercentilis
 	Color picker	Színválasztó
 	Color Picker (Background Color)	Színválasztó (háttérszín)
 	Color Picker (Crop Shield Color)	Színválasztó (takarás színe)
@@ -685,6 +689,7 @@ cameraRaw	Color Grading	Színtónusozás
 	Confirm	Megerősít
 	Confirm or cancel the open action step dialog first	Előbb hagyd jóvá vagy vond vissza a művelet lépésének nyitott párbeszédablakát
 	Conform	Nyújtás
+	Connectivity	Szomszédság
 	Consolidate All to Here	Összes ide
 	Consolidate All to Tabs	Összes lapfülre
 	Constant	Állandó
@@ -714,6 +719,7 @@ cameraRaw	Color Grading	Színtónusozás
 	Control port	Vezérlőport
 	Control:	Vezérlés:
 	Conté Crayon	Conté-kréta
+	Conversion not implemented	Az átalakítás nincs megvalósítva
 	Convert for Smart Filters	Átalakítás intelligens szűrőkhöz
 	Convert Frames > Video Layers	Képkockák átalakítása > Videórétegek
 	Convert Point Tool	Pontátalakító
@@ -905,6 +911,7 @@ cameraRaw	Darks	Sötét tónusok
 cameraData	Date Taken	Készítés ideje
 	DateTime Original	Eredeti dátum és idő
 	Day For Night	Nappali éjszaka
+	DDS Import	DDS importálása
 	DDS Options	DDS-beállítások
 	De-Interlace	Váltott soros megjelenítés megszüntetése
 	De-Interlace…	Váltott soros megjelenítés megszüntetése…
@@ -1013,6 +1020,7 @@ cameraData	Date Taken	Készítés ideje
 	Disable Smart Filters	Intelligens szűrők letiltása
 	Disable Symmetry Path	Szimmetriaútvonal letiltása
 	Disabled	Kikapcsolva
+	Disc	Kör alakú környezet
 	Discard Changes	Módosítások elvetése
 	Discard Layers and Save a Copy	Rétegek elvetése és másolat mentése
 	Discard the embedded profile (don't color manage)	Beágyazott profil elvetése (nincs színkezelés)
@@ -1102,6 +1110,7 @@ cameraData	Date Taken	Készítés ideje
 	Dust & Scratches…	Por és karcolások…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dinamikus színcsúszkák
+	Each	Csatornánként
 	East asian	Kelet-ázsiai
 	East Asian Features	Kelet-ázsiai funkciók
 	Edge	Szél
@@ -1331,6 +1340,7 @@ cameraData	F-Stop	Rekesz
 	Flatten Image	Kép egybesimítása
 	Flip Canvas Horizontal	Vászon vízszintes tükrözése
 	Flip Canvas Vertical	Vászon függőleges tükrözése
+	Flip vertically	Függőleges tükrözés
 	Flip X	X-tükrözés
 	Flip X Jitter	X-tükrözés ingadozása
 	Flip Y	Y-tükrözés
@@ -1611,6 +1621,7 @@ cameraRaw	Hue	Színárnyalat
 	Import brushes (.abr)	Ecsetek importálása (.abr)
 	Import Brushes…	Ecsetek importálása…
 	Import Brushes… (.abr)	Ecsetek importálása… (.abr)
+	Import Conversion Report	Importálási átalakítási jelentés
 	Import Image	Kép importálása
 	Import Image…	Kép importálása…
 	Import keyboard shortcuts?	Importálod a billentyűparancsokat?
@@ -1620,6 +1631,7 @@ cameraRaw	Hue	Színárnyalat
 	Import Shortcuts…	Billentyűparancsok importálása…
 	Import Styles…	Stílusok importálása…
 	Import Swatches…	Színminták importálása…
+	Import-time outcomes. Editing uses native Lienzo rules.	Az importáláskor kapott eredmények. A szerkesztés a Lienzo natív szabályait követi.
 	Imported	Importált
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{n} ecset importálva. Forrás: {file}|{n} ecset importálva. Forrás: {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	{n} ecset importálva. Csoport: {group}|{n} ecset importálva. Csoport: {group}
@@ -1694,6 +1706,7 @@ cameraRaw	Hue	Színárnyalat
 	Invalid guide layout	Érvénytelen segédvonal-elrendezés
 	Invalid nested file drop	Érvénytelen beágyazott fájlejtés
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Érvénytelen számbevitel. {min}% és {max}% közötti egész szám szükséges. Az előző érték lett beillesztve.
+	Invalid optional data	Érvénytelen opcionális adatok
 	Invalid panel layout; restored the default dock	Érvénytelen panelelrendezés; az alapértelmezett dokkolás visszaállítva
 	Invalid {mode} profile	Érvénytelen profil ({mode})
 	Inverse	Megfordítás
@@ -1765,6 +1778,7 @@ fontWeight	Italic	Dőlt
 	Layer from Background…	Réteg a háttérből…
 	Layer Knocks Out Drop Shadow	A réteg kiüti a vetett árnyékot
 	Layer Mask	Rétegmaszk
+	Layer mask	Rétegmaszk
 	layer mask	rétegmaszk
 	Layer Mask Display Options…	Rétegmaszk megjelenítési beállításai…
 	Layer Mask Hides Effects	A rétegmaszk elrejti az effektusokat
@@ -1806,6 +1820,19 @@ cameraData	Lens	Objektív
 	Lens Info	Objektívadatok
 	Letter Spacing	Betűköz
 	Level Based	Szintalapú
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (belső szerkesztő)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	A Lienzo ebben a munkamenetben nem fér hozzá a rendszer vágólapjához. Waylanden a Flatpak homokozó elrejti azt a protokollt, amelyen keresztül más alkalmazások képei olvashatók.
+	Lienzo Defaults	Lienzo alapértelmezések
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	A Lienzo egy másik képszerkesztő billentyűparancs-készletét találta ezen a számítógépen: {set}. Ebben {n} billentyűparancs eltér a Lienzoétól. Importálod?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	A Lienzo a CPU-s képösszeállítót használja. Az ablak megjelenítése ettől még használhatja a grafikus adaptert.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	A Lienzo tovább próbálkozik; amíg a mentés nem sikerül, a beállítások módosításai bezáráskor elvesznek.
+	Lienzo Manages Colors	A Lienzo kezeli a színeket
+	Lienzo on GitHub	Lienzo a GitHubon
+	Lienzo Website	Lienzo-weboldal
+	Lienzo website	Lienzo-weboldal
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo – nyílt forráskódú, natív képszerkesztő Rust nyelven.
+	Lienzo — Screen Color Picker	Lienzo — Képernyő-színválasztó
 	Ligature	Ligatúra
 	Light	Vékony
 cameraRaw	Light	Fény
@@ -1864,6 +1891,7 @@ cameraRaw	Lights	Világos tónusok
 	Load settings from a Camera Raw .xmp file	Beállítások betöltése Camera Raw .xmp-fájlból
 	Load Settings…	Beállítások betöltése…
 	Load the brush after each stroke	Az ecset feltöltése minden ecsetvonás után
+	Load transparency as alpha channel	Átlátszóság betöltése alfacsatornaként
 	Loaded contours from {file}	Kontúrok betöltve: {file}
 	Loaded RAW Develop settings from {file}	RAW-előhívás-beállítások betöltve innen: {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	RAW-előhívás-beállítások betöltve innen: {file} ({n} nem támogatott)
@@ -2016,6 +2044,7 @@ fontWeight	Medium	Közepes
 	Minimum Diameter	Minimális átmérő
 	Minimum Roundness	Minimális kerekség
 	Minimum…	Minimum…
+	Mipmaps as separate layers	Mipmap-ek külön rétegekként
 	Mirror	Tükrözés
 	Missing delete command	Hiányzó törlési parancs
 	Missing glyph protection	Hiányzó glifák elleni védelem
@@ -2075,9 +2104,15 @@ cameraData	Model	Típus
 	Multiple Flames Various Length	Több láng eltérő hosszal
 	My Brushes	Saját ecsetek
 	name	név
+	Native approximation	Natív közelítés
+	Native capability limit	A natív képességek korlátja
+	Native equivalent	Natív megfelelő
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Wayland alatt a natív fájlbehúzás még nem támogatott. Használd a Fájl › Megnyitás… parancsot, vagy másold a képet a fájlkezelőben, és illeszd be ({paste}).
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	A fájlok natív behúzása Waylanden még nem támogatott. Használd a Fájl › Megnyitás parancsot, vagy futtasd a PhotoCraftot XWaylanden: `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	A natív fájlbehúzás nem érhető el
+	Native layer {id} (removed; historical reference)	Natív réteg {id} (eltávolítva; korábbi hivatkozás)
+	Native layer: {name}	Natív réteg: {name}
+	Native rules	Natív szabályok
 	Nearest Neighbor	Legközelebbi szomszéd
 	Nearest neighbor	Legközelebbi szomszéd
 	Nearest Neighbor (hard edges)	Legközelebbi szomszéd (éles szélek)
@@ -2148,7 +2183,9 @@ cameraData	Model	Típus
 layerLabel	No Color	Nincs szín
 	No Color Management	Nincs színkezelés
 	No contributor data was built into this copy.	Ez a példány nem tartalmaz közreműködői adatokat.
+	No conversion report was recorded.	Nem készült átalakítási jelentés.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Nincs ilyen egyéni alakzat: „{name}”; válassz egyet a beállítósávon vagy az Ablak › Alakzatok panelen
+	No entries on this page.	Ezen az oldalon nincsenek bejegyzések.
 	No favorite fonts yet: click the star beside a font to add it.	Még nincsenek kedvenc betűtípusok: kattintson a betűtípus melletti csillagra a hozzáadáshoz.
 	No fonts match these filters.	Egy betűtípus sem felel meg ezeknek a szűrőknek.
 	No Image	Nincs kép
@@ -2179,6 +2216,7 @@ layerLabel	No Color	Nincs szín
 	Noise Luminance	Zajcsökkentés: luminancia
 	Noise Luminance Detail	Zajcsökkentés: luminancia-részletesség
 	Noise Reduction	Zajcsökkentés
+	Nonessential data skipped	Nem alapvető adatok kihagyva
 	Nonlinear History	Nemlineáris előzmények
 	Normal tip	Normál hegy
 	Not a web color: click for the nearest web color	Nem webes szín: kattints a legközelebbi webes színért
@@ -2230,10 +2268,12 @@ layerLabel	No Color	Nincs szín
 	Open As	Megnyitás mint
 	Open as smart object	Megnyitás intelligens objektumként
 	Open As…	Megnyitás mint…
+	Open cancelled	Megnyitás megszakítva
 	Open color-less EXR as ACEScg	Színinformáció nélküli EXR megnyitása ACEScg-ként
 	Open documents as tabs	Dokumentumok megnyitása lapfülként
 	Open Document…	Megnyitás…
 	Open EXR Parts…	EXR-részek megnyitása…
+	Open failed: {error}	A megnyitás sikertelen: {error}
 	Open File	Fájl megnyitása
 	Open Folder	Mappa megnyitása
 	Open Image	Kép megnyitása
@@ -2360,19 +2400,6 @@ smartSvg	Other application	Másik alkalmazás
 	Photo (8 × 10 in)	Fotó (8 × 10 in)
 	Photo Filter	Fotószűrő
 	Photo Filter…	Fotószűrő…
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (belső szerkesztő)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	A Lienzo ebben a munkamenetben nem fér hozzá a rendszer vágólapjához. Waylanden a Flatpak homokozó elrejti azt a protokollt, amelyen keresztül más alkalmazások képei olvashatók.
-	Lienzo Defaults	Lienzo alapértelmezések
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	A Lienzo egy másik képszerkesztő billentyűparancs-készletét találta ezen a számítógépen: {set}. Ebben {n} billentyűparancs eltér a Lienzoétól. Importálod?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	A Lienzo a CPU-s képösszeállítót használja. Az ablak megjelenítése ettől még használhatja a grafikus adaptert.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	A Lienzo tovább próbálkozik; amíg a mentés nem sikerül, a beállítások módosításai bezáráskor elvesznek.
-	Lienzo Manages Colors	A Lienzo kezeli a színeket
-	Lienzo on GitHub	Lienzo a GitHubon
-	Lienzo Website	Lienzo-weboldal
-	Lienzo website	Lienzo-weboldal
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo – nyílt forráskódú, natív képszerkesztő Rust nyelven.
-	Lienzo — Screen Color Picker	Lienzo — Képernyő-színválasztó
 	Photography	Fotózás
 	Photomerge	Fotóegyesítés
 	Photomerge…	Fotóegyesítés…
@@ -2443,6 +2470,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (belső szerkesztő)
 	Posterize…	Poszterizálás…
 	PostScript (72 points/inch)	PostScript (72 pont/hüvelyk)
 	Precise	Pontos
+	Precision conversion	Pontosságátalakítás
 	Preferences can't be saved	A beállítások nem menthetők
 	Preferences saved	Beállítások mentve
 	Preferences were reset: {error}	A beállítások alaphelyzetbe álltak: {error}
@@ -2687,6 +2715,7 @@ fontWeight	Regular	Normál
 	Resolution: {dpi} pixels/inch	Felbontás: {dpi} pixel/hüvelyk
 	Resolve Missing Fonts	Hiányzó betűtípusok kezelése
 	Resolve Missing Fonts…	Hiányzó betűtípusok kezelése…
+	Resource unavailable	Az erőforrás nem érhető el
 	Response curve	Válaszgörbe
 	Restart	Újraindítás
 	Restart Required	Újraindítás szükséges
@@ -2698,6 +2727,8 @@ fontWeight	Regular	Normál
 	Restore Original Edge	Eredeti él visszaállítása
 	Restore original size	Eredeti méret visszaállítása
 	Restrictive (Web)	Korlátozott (web)
+	Retained, not applied	Megőrizve, nincs alkalmazva
+	Retention limit	Megőrzési korlát
 	Reticulation	Retikuláció
 	Retry	Újrapróbál
 	Retry GPU	GPU újrapróbálása
@@ -3097,6 +3128,7 @@ fontWeight	SemiBold	Középkövér
 	Some settings could not be saved; the raws stay open	Néhány beállítást nem sikerült menteni; a raw fájlok nyitva maradnak
 	Sort By Name	Rendezés név szerint
 	Source Files	Forrásfájlok
+	Source item	Forráselem
 	Source Layer	Forrásréteg
 	Source: not set ({key}-click with Clone Stamp)	Forrás: nincs beállítva ({key}+kattintás a klónozó bélyegzővel)
 	Source: set	Forrás: beállítva
@@ -3402,6 +3434,8 @@ cameraRaw	Tint	Színezet
 	Units & Rulers…	Mértékegységek és vonalzók…
 	Unix	Unix
 	unknown	ismeretlen
+	Unknown outcome	Ismeretlen eredmény
+	Unknown reason	Ismeretlen ok
 	unknown type	ismeretlen típus
 	Unlink	Szétkapcsolás
 	Unlink Layer Mask	Rétegmaszk szétkapcsolása
@@ -3575,6 +3609,7 @@ navigator	Zoom	Nagyítás mértéke
 	Zoom with trackpad pinch	Nagyítás csippentéssel az érintőpárnán
 	{added}, {removed} subtracted	{added}, {removed} kivonva
 	{file} is not a style library (.asl)	{file} nem stíluskönyvtár (.asl)
+	{first}–{last} of {total}	{first}–{last} / {total}
 	{index} of {total}	{index} / {total}
 	{key} to subtract	{key}: kivonás
 	{key}-click to set the source	{key}+kattintással állíthatod be a forrást
@@ -3584,6 +3619,7 @@ navigator	Zoom	Nagyítás mértéke
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Színmód: {mode} · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	Nem őrizhető meg minden a dokumentumból ebben a formátumban: {name}
 	{name} options	{name}: beállítások
 	{name} Properties	Tulajdonságok: {name}
@@ -3594,6 +3630,7 @@ navigator	Zoom	Nagyítás mértéke
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	{n} fájlt nem sikerült betölteni: {errors}|{n} fájlt nem sikerült betölteni: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	A rétegkompozícióban rögzített rétegek közül {n} törlődött. Frissítsd a rétegkompozíciót, vagy töröld a figyelmeztetést.|A rétegkompozícióban rögzített rétegek közül {n} törlődött. Frissítsd a rétegkompozíciót, vagy töröld a figyelmeztetést.
 @plural	{n} layer|{n} layers	{n} réteg|{n} réteg
+@plural	{n} mip level|{n} mip levels	{n} mip-szint|{n} mip-szint
 	{n} of {max} sample points	{n} / {max} mintavételi pont
 @plural	{n} plane|{n} planes	{n} sík|{n} sík
 @plural	{n} preset|{n} presets	{n} előbeállítás|{n} előbeállítás

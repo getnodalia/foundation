@@ -15,9 +15,11 @@
 	(All)	(Todos)
 	(no style)	(sin estilo)
 	(no suggestions)	(sin sugerencias)
+	(no title)	(sin título)
 	(normal text)	(texto normal)
 	(not matched)	(sin asignar)
 	(picture or object)	(imagen u objeto)
+	*Bold* and _italic_ as real formatting	*Negrita* y _cursiva_ como formato real
 	0 or More Characters	0 o más caracteres
 	1. Formatting restrictions	1. Restricciones de formato
 	1.5 Line Spacing	Interlineado 1,5
@@ -44,59 +46,20 @@
 	<< Less	<< Menos
 	<< Remove	<< Quitar
 	A cross-reference points at something that no longer exists	Una referencia cruzada apunta a algo que ya no existe
-	A heading has no text	Un título no tiene texto
-	A paragraph of {n} words	Un párrafo de {n} palabras
-	A source that is not cited does not appear in the bibliography	Una fuente que no se cita no aparece en la bibliografía
-	APA 7	APA 7
-	Academic	Académico
-	Academic Pane	Panel académico
-	Add the source with References > Manage Sources	Añade la fuente en Referencias > Administrar fuentes
-	Cambria text, Calibri headings in colour	Texto en Cambria, títulos en Calibri y en color
-	Check Document	Revisar el documento
-	Classic thesis	Trabajo clásico
-	Delete it and insert the cross-reference again	Bórrala y vuelve a insertar la referencia cruzada
-	Document check	Revisión del documento
-	Format &\nCheck	Formato y\nrevisión
-	Format Document	Dar formato al documento
-	Format document	Dar formato al documento
-	Format the whole document the way a style guide asks, in one step.	Da a todo el documento el formato que pide una guía de estilo, en un solo paso.
-	Heading {level} follows Heading {after}	El título {level} sigue al título {after}
-	IEEE paper	Artículo IEEE
-	Insert bibliography	Insertar bibliografía
-	Insert it with References > Bibliography	Insértala en Referencias > Bibliografía
-	Modern report	Informe moderno
-	Nothing to fix: citations, references and headings are in order.	Nada que corregir: las citas, las referencias y los títulos están en orden.
-	Number the headings (1, 1.1, 1.1.1)	Numerar los títulos (1, 1.1, 1.1.1)
-	Polish Typography	Pulir tipografía
-	Polish typography	Pulir la tipografía
-	Put the caret where it goes and use References > Table of Contents	Pon el cursor donde vaya y usa Referencias > Tabla de contenido
-	Quotation marks, dashes and spaces are in order.	Las comillas, los guiones y los espacios están en orden.
-	Refer to it with References > Cross-reference	Menciónalo en Referencias > Referencia cruzada
-	Replace it with your own text	Sustitúyelo por tu propio texto
-	Set it in File > Info	Defínelo en Archivo > Información
-	Split it where the idea changes	Divídelo donde cambie la idea
-	Style guide	Guía de estilo
-	Template text is still here: "{text}"	Aún queda texto de la plantilla: «{text}»
-	The citation "{tag}" has no source in the list	La cita «{tag}» no tiene fuente en la lista
-	The document has no author in its properties	El documento no tiene autor en sus propiedades
-	The document has no title in its properties	El documento no tiene título en sus propiedades
-	The heading "{text}" ends with a full stop	El título «{text}» termina en punto
-	The source "{text}" is never cited	La fuente «{text}» no se cita nunca
-	The text cites sources but has no bibliography	El texto cita fuentes pero no tiene bibliografía
-	Times 10, single spaced, narrow margins	Times 10, interlineado sencillo, márgenes estrechos
-	Times 12, 1.5 spacing, justified, 3 cm binding margin	Times 12, interlineado 1,5, justificado, margen de encuadernación de 3 cm
-	Times 12, double spaced, indented paragraphs, 1 in margins	Times 12, interlineado doble, párrafos con sangría, márgenes de 1 pulgada
-	Typography	Tipografía
-	Use the next level down, so the outline has no gap	Usa el nivel siguiente, para que el esquema no tenga saltos
-	Write the heading or give the paragraph the Normal style	Escribe el título o dale al párrafo el estilo Normal
+@msg	a diagram holds at most {MAX_ITEMS} items	un diagrama admite como máximo {MAX_ITEMS} elementos
 	a drawing canvas can't be ungrouped	un lienzo de dibujo no se puede desagrupar
 	a drawing canvas can't go inside a text box	un lienzo de dibujo no puede ir dentro de un cuadro de texto
 	A file dialog is already open.	Ya hay un cuadro de diálogo de archivo abierto.
+	A free word processor, written in Rust.	Un procesador de textos libre, escrito en Rust.
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Un procesador de textos gratuito y de código abierto, escrito desde cero en Rust.\nForma parte de las Crafting Apps del equipo de ArtCraft.
 	a group holding Word ink can't be ungrouped yet	un grupo con tinta de Word aún no se puede desagrupar
+	A heading has no text	Un título no tiene texto
 	A mail merge field	Un campo de combinación
 	A numbered sequence (figures, tables…)	Una secuencia numerada (figuras, tablas…)
+	A paragraph of {n} words	Un párrafo de {n} palabras
 	A password is required to open this document.	Se necesita una contraseña para abrir este documento.
+	a shape inside a drawing canvas is placed by the canvas	una forma dentro de un lienzo de dibujo la coloca el propio lienzo
+	A source that is not cited does not appear in the bibliography	Una fuente que no se cita no aparece en la bibliografía
 	A table of contents	Una tabla de contenido
 	A xor B	A xor B
 	A, B, C, …	A, B, C, …
@@ -107,6 +70,8 @@
 	Above Chart	Encima del gráfico
 	Above the item	Encima del elemento
 	Absolute value cases	Casos del valor absoluto
+	Academic	Académico
+	Academic Pane	Panel académico
 	Accent	Acento
 	Accent Gradient	Degradado de énfasis
 	Accent with Reflection	Énfasis con reflejo
@@ -114,14 +79,20 @@
 	Accents	Acentos
 	Accept	Aceptar
 	Accept All Changes	Aceptar todos los cambios
+	Accept All Changes and Stop Tracking	Aceptar todos los cambios y dejar de controlarlos
+	Accept and Move to Next	Aceptar y pasar al siguiente
 	Accept This Change	Aceptar este cambio
 	Accessed on	Consultado el
 	Accessibility Pane	Panel de accesibilidad
 	Account	Cuenta
 	Acute	Acento agudo
 	Add >>	Agregar >>
+	Add a language	Añadir un idioma
+	Add a language…	Añadir un idioma…
+	Add a period with double-space	Añadir punto con doble espacio
 	Add a Table	Añadir una tabla
 	Add at least one field.	Añade al menos un campo.
+	Add Blank Paragraphs Between	Añadir párrafos en blanco entre ellos
 	Add Chart Element	Agregar elemento de gráfico
 	Add Condition	Agregar condición
 	Add Field	Añadir campo
@@ -140,7 +111,10 @@
 	Add tab stop at:	Añadir tabulación en:
 	Add Text	Añadir texto
 	Add the chapter number	Agregar el número de capítulo
+	Add the source with References > Manage Sources	Añade la fuente en Referencias > Administrar fuentes
+	Add to AutoCorrect	Añadir a Autocorrección
 	Add to Document	Agregar al documento
+	Add to document	Añadir al documento
 	Add to Quick Access Toolbar	Agregar a la barra de herramientas de acceso rápido
 	Add to Style Gallery	Añadir a la galería de estilos
 	Add whether it is above or below	Añadir si está arriba o abajo
@@ -151,6 +125,7 @@
 	Add\nShape	Agregar\nforma
 	Added 1 font	1 fuente añadida
 	Added Fonts	Fuentes agregadas
+	Added to this document	Añadida a este documento
 	Added {n} fonts	{n} fuentes añadidas
 	Address	Dirección
 	Address Block	Bloque de dirección
@@ -159,11 +134,14 @@
 	Address\nBlock	Bloque de\ndirección
 	Advanced Find	Búsqueda avanzada
 	Advanced Find…	Búsqueda avanzada…
+	Advanced Properties…	Propiedades avanzadas…
+	Afrikaans	afrikáans
 	After:	Después:
 	Agents	Agentes
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Los agentes conectados a Letra pueden mostrarte mensajes a través del asistente. Si los silencias, se les avisa de que prefieres que no.
 	Ah, Latin. The language of deadlines.	Ah, el latín. La lengua oficial de las fechas de entrega.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, la fase de edición. Mi favorita. Muy decidida.
+	Albanian	albanés
 	Align Bottom Center	Alinear abajo al centro
 	Align Bottom Left	Alinear abajo a la izquierda
 	Align Bottom Right	Alinear abajo a la derecha
@@ -192,16 +170,19 @@
 	Allow line breaks	Permitir saltos de línea
 	Allow row to break across pages	Permitir dividir la fila entre páginas
 	Alphabetical	Alfabético
+	Already in My library	Ya está en Mi biblioteca
 	Alt Text	Texto alternativo
 	Alt text	Texto alternativo
 	Alt Text Pane	Panel de texto alternativo
 	Alt:	Alt.:
 	Alt\nText	Texto\nalternativo
 	an agent	un agente
+	An installed Language pack is used after this folder.	Un paquete de idioma instalado se usa después de esta carpeta.
 	And	Y
 	Angle Brackets	Corchetes angulares
 	Angle Brackets with Separator	Corchetes angulares con separador
 	Angle Brackets with Two Separators	Corchetes angulares con dos separadores
+	Angola	Angola
 	Animate the caret (it glides and fades)	Animar el cursor (se desliza y se desvanece)
 	Animation effects:	Efectos de animación:
 	Annotation Reference	Referencia de comentario
@@ -215,6 +196,8 @@
 	Any Letter	Cualquier letra
 	Anyone can open this document. Encrypt it with a password to keep it private.	Cualquiera puede abrir este documento. Cífralo con una contraseña para mantenerlo privado.
 	Anyone who opens the document will need this password.	Quien abra el documento necesitará esta contraseña.
+	APA 7	APA 7
+	Applies the next time Letra starts.	Se aplica la próxima vez que se inicie Letra.
 	Apply as you type	Aplicar mientras escribe
 	Apply Asian line-breaking rules (kinsoku)	Aplicar las reglas asiáticas de división de líneas (kinsoku)
 	Apply formatting to:	Aplicar formato a:
@@ -223,6 +206,9 @@
 	Arabic	Árabe
 	Arch Down	Arco hacia abajo
 	Arch Up	Arco hacia arriba
+	Argentina	Argentina
+	Armenian	armenio
+	Arrange All	Organizar todo
 	Arrange\nAll	Organizar\ntodo
 	Article I.	Artículo I.
 	Artistic Effects	Efectos artísticos
@@ -239,8 +225,12 @@
 	Atmosphere	Atmósfera
 	Attach Template	Adjuntar plantilla
 	Attach…	Adjuntar…
+	Australia	Australia
+	Austria	Austria
+	author	autor
 	AutoCorrect	Autocorrección
 	AutoCorrect Options	Opciones de autocorrección
+	AutoCorrect Options…	Opciones de autocorrección…
 	AutoFit	Ajustar automáticamente
 	AutoFit behavior	Autoajuste
 	AutoFit Column by Double-Clicking	Ajustar automáticamente la columna con doble clic
@@ -256,6 +246,8 @@
 	Automatic numbered lists	Listas numeradas automáticas
 	Automatic Table 1 (3 levels)	Tabla automática 1 (3 niveles)
 	Automatic Table 2 (2 levels)	Tabla automática 2 (2 niveles)
+	Automatically add words to list (First Letter)	Añadir palabras a la lista automáticamente (Primera letra)
+	Automatically add words to list (INitial CAps)	Añadir palabras a la lista automáticamente (DOs MAyúsculas)
 	Automatically hyphenate document	Separar palabras automáticamente en el documento
 	Automatically Update Document Styles	Actualizar automáticamente los estilos del documento
 	Automatically update document styles	Actualizar automáticamente los estilos del documento
@@ -267,6 +259,7 @@
 	AutoSave saves every change to the file (needs a saved document)	El autoguardado guarda cada cambio en el archivo (requiere un documento guardado)
 	AutoSave writes your changes to the file a moment after you stop typing.	El autoguardado escribe tus cambios en el archivo poco después de que dejes de escribir.
 	AutoText	Texto automático
+	Back	Atrás
 	Balloons	Globos
 	Banded Columns	Columnas con bandas
 	Banded Rows	Filas con bandas
@@ -285,10 +278,14 @@
 	Before:	Antes:
 	Beginning of Word	Principio de palabra
 	Behind Text	Detrás del texto
+	Belarus	Bielorrusia
+	Belarusian	bielorruso
+	Belgium	Bélgica
 	Below text	Debajo del texto
 	Below the item	Debajo del elemento
 	Between	Entre párrafos
 	Bibliography	Bibliografía
+	Bibliography entry	Entrada de la bibliografía
 	Binomial Coefficient	Coeficiente binomial
 	Binomial Coefficient (angle)	Coeficiente binomial (angular)
 	Binomial Coefficient with Angle Brackets	Coeficiente binomial con corchetes angulares
@@ -302,16 +299,21 @@
 	Body Text	Texto independiente
 	Body text in a short paragraph to show spacing.	Texto de cuerpo en un párrafo corto para mostrar el espaciado.
 	Bold choice. Ctrl+Z is right there if you need it.	Qué valiente. Ctrl+Z está ahí mismo, por si acaso.
+	Bolivia	Bolivia
 	Book	Libro
 	Book Title	Título de libro
 	Book title	Título del libro
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Folletos: impresión a doble cara por el borde corto. Se añaden páginas en blanco al final.
 	Bookmark	Marcador
 	Bookmark name:	Nombre del marcador:
+	Bookmarks	Marcadores
 	Border lines	Líneas de borde
 	Border Painter	Pincel de bordes
 	Border\nPainter	Pincel de\nbordes
 	Borders and Shading	Bordes y sombreado
 	Borders and Shading…	Bordes y sombreado…
+	Bosnia and Herzegovina	Bosnia y Herzegovina
+	Bosnian	bosnio
 	Both Sides	Ambos lados
 	Bottom Border	Borde inferior
 	Bottom Left Cell	Celda inferior izquierda
@@ -327,21 +329,31 @@
 	Bracket	Corchete
 	Brackets	Corchetes
 	Brackets with Separators	Corchetes con separadores
+	Brazil	Brasil
 	Breaks	Saltos
 	Breve	Breve
+	Bright Green	Verde fluorescente
 	Bring Forward	Traer hacia delante
 	Browse in Letra…	Examinar en Letra…
 	Building Block Gallery Content Control	Control de contenido de galería de bloques de creación
+	Built in	Integrado
 	Built-In	Integradas
+	Built-in Heading styles	Estilos de título integrados
 	Built-in style	Estilo integrado
 	Built-in styles can't be deleted.	Los estilos integrados no se pueden eliminar.
+	Bulgarian	búlgaro
 	Bullet Library	Biblioteca de viñetas
 	Bullets	Viñetas
 	By author	Por autor
+	Cabo Verde	Cabo Verde
 	Calendar	Calendario
+	Cambria text, Calibri headings in colour	Texto en Cambria, títulos en Calibri y en color
 	Can't be deleted	No se puede eliminar
 	Can't find a command? Press {key} and type what you want to do.	¿No encuentras un comando? Pulsa {key} y escribe lo que quieres hacer.
 	can't split at the first row	no se puede dividir la tabla en la primera fila
+	Canada	Canadá
+	Cancel printing	Cancelar impresión
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	No se pudo confirmar aquí la cancelación. Puede que el controlador de la impresora siga procesando el trabajo. Si aparece en la cola de impresión del sistema, cancélalo allí.
 	Canvas Member	Elemento del lienzo
 	Capitalize Each Word	Mayúscula inicial en cada palabra
 	Capitalize first letter of sentences	Poner en mayúscula la primera letra de las oraciones
@@ -358,6 +370,8 @@
 	Cases (Three Conditions)	Casos (tres condiciones)
 	Cases (Two Conditions)	Casos (dos condiciones)
 	Cases and Stacks	Casos y pilas
+	Catalan	catalán
+	Catalan (Valencian)	catalán (valenciano)
 	Categories	Categorías
 	Categories:	Categorías:
 	Category {n}	Categoría {n}
@@ -381,10 +395,17 @@
 	Change Structure	Cambiar estructura
 	Change to Display	Cambiar a presentación
 	Change to Inline	Cambiar a en línea
+	Change to Level 1	Cambiar al nivel 1
+	Change to Level 2	Cambiar al nivel 2
+	Change to Level 3	Cambiar al nivel 3
+	Change to Level 4	Cambiar al nivel 4
+	Change to Level 5	Cambiar al nivel 5
+	Change to:	Cambiar a:
 	Change\nChart Type	Cambiar tipo\nde gráfico
 	Change\nColors	Cambiar\ncolores
 	Changed lines:	Líneas cambiadas:
 	Changes	Cambios
+	Change…	Cambiar…
 	Chapter 1	Capítulo 1
 	Chapter in a book	Capítulo de libro
 	Chapters begin at:	Los capítulos empiezan en:
@@ -410,7 +431,10 @@
 	Check Accessibility	Comprobar accesibilidad
 	Check Box Content Control	Control de contenido de casilla
 	Check Compatibility	Comprobar compatibilidad
+	Check Document	Revisar el documento
 	Check for Errors	Buscar errores
+	Check for updates…	Buscar actualizaciones…
+	Check for\nUpdates…	Buscar\nactualizaciones…
 	Check Spelling as You Type	Revisar la ortografía mientras escribes
 	Check spelling as you type	Revisar la ortografía mientras escribes
 	Check\nAccessibility	Comprobar\naccesibilidad
@@ -418,6 +442,8 @@
 	Checked symbol	Símbolo marcado
 	Chevron Down	Chevrón hacia abajo
 	Chevron Up	Chevrón hacia arriba
+	Chile	Chile
+	China	China
 	Chinese (Simplified)	Chino (simplificado)
 	Chinese (Traditional)	Chino (tradicional)
 	Choose a command	Elija un comando
@@ -429,8 +455,11 @@
 	Circled Plus	Más en círculo
 	Circled Times	Multiplicación en círculo
 	Citation Style	Estilo de cita
+	Citation style	Estilo de citas
 	Citations	Citas
 	Citations & Bibliography	Citas y bibliografía
+	Classic thesis	Trabajo clásico
+	Clear all	Borrar todo
 	Clear All Formatting	Borrar todo el formato
 	Clear Character Formatting	Borrar formato de carácter
 	Clear Character Style	Borrar estilo de carácter
@@ -444,6 +473,7 @@
 	Clipboard Contents	Contenido del portapapeles
 	Clipboard Items	Elementos del portapapeles
 	Clipboard Pane	Panel del portapapeles
+	Close Document	Cerrar documento
 	Close Equation	Cerrar ecuación
 	Close Header and Footer	Cerrar encabezado y pie de página
 	Close Outline View	Cerrar vista Esquema
@@ -455,6 +485,7 @@
 	Collapse Selection	Contraer selección
 	Collate copies	Intercalar copias
 	Collect entries from:	Recoger entradas de:
+	Colombia	Colombia
 	Colon Equal	Dos puntos igual
 	Color model:	Modelo de color:
 	Color only	Solo color
@@ -462,6 +493,7 @@
 	Colorful	Multicolor
 	Column	Columna
 	Column Break	Salto de columna
+	Column Edge	Borde de columna
 	Column Selection	Selección de columna
 	Column {n}	Columna {n}
 	Column:	Columna:
@@ -501,6 +533,7 @@
 	Contents can't be edited	El contenido no se puede editar
 	Context	Contexto
 	Continue from previous section	Continuar desde la sección anterior
+	Continue without restoring	Continuar sin restaurar
 	Continuous	Continuo
 	Continuous numbering	Numeración continua
 	Contour Integral	Integral de contorno
@@ -510,7 +543,10 @@
 	Controls	Controles
 	Conversions	Conversiones
 	Convert between built-up and linear form	Convertir entre el formato profesional y el lineal
+	Convert Indents to Spaces	Convertir sangrías en espacios
+	Convert Line Breaks to Paragraphs	Convertir saltos de línea en párrafos
 	Convert Notes	Convertir notas
+	Convert Spaces to Indentation	Convertir espacios en sangría
 	Convert Text to Table	Convertir texto en tabla
 	Convert Text to Table…	Convertir texto en tabla…
 	Convert to Shapes	Convertir en formas
@@ -525,19 +561,29 @@
 	Copy Styles	Copiar estilos
 	Copy to	Copiar en
 	Copyright Sign	Signo de copyright
+	Corollary	Corolario
+	Corporate Author	Autor corporativo
 	Correct accidental usage of cAPS LOCK key	Corregir el uso accidental de bLOQ mAYÚS
 	Correct TWo INitial CApitals	Corregir DOs MAyúsculas SEguidas
 	Corrections	Correcciones
 	Cosecant Function	Función cosecante
 	Cosine 2x	Coseno de 2x
 	Cosine Function	Función coseno
+	Costa Rica	Costa Rica
 	Cotangent Function	Función cotangente
+	Could not save the preferences: {error}	No se pudieron guardar las preferencias: {error}
 	Couldn't download {name}: {error}	No se pudo descargar {name}: {error}
+	Couldn't get the list of languages: {error}	No se pudo obtener la lista de idiomas: {error}
+	Couldn't install: {error}	No se pudo instalar: {error}
 	Couldn't make Letra the default: {error}	No se pudo hacer de Letra la aplicación predeterminada: {error}
 	Couldn't open {path}: {error}	No se pudo abrir {path}: {error}
+	Couldn't remove: {error}	No se pudo quitar: {error}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	No se pudo guardar {name}, así que sigue abierto y no se ha perdido nada: {error}
+	Couldn't turn on downloading: {error}	No se pudo activar la descarga: {error}
 	Count by:	Intervalo:
 	Count words in text boxes and notes	Contar las palabras de los cuadros de texto y las notas
 	Courtesy Title	Tratamiento
+	Cover letter	Carta de presentación
 	Cover Page	Portada
 	Craft	Artesanal
 	Create a Style	Crear un estilo
@@ -547,15 +593,14 @@
 	Create New Style	Crear nuevo estilo
 	Create Source	Crear fuente
 	Croatian	Croata
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Recortar en la página funciona con imágenes sin girar: pon antes Rotación a 0° o usa los cuadros de recorte
 	Cross-reference	Referencia cruzada
 	Cross-reference:	Referencia cruzada:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} empieza una página nueva. Mucho más limpio que pulsar Intro hasta que pase.
-	{key} finds and replaces text, formatting and special characters.	{key} busca y reemplaza texto, formato y caracteres especiales.
-	{key} turns the selected text into a link.	{key} convierte el texto seleccionado en un vínculo.
-	{key} counts your words, characters and paragraphs.	{key} cuenta tus palabras, caracteres y párrafos.
+	Cuba	Cuba
 	Cube Root	Raíz cúbica
 	Current - Linear	Actual - Lineal
 	Current - Professional	Actual - Profesional
+	Current Document	Documento actual
 	Current Position	Posición actual
 	Current record	Registro actual
 	Current style: {style}	Estilo actual: {style}
@@ -576,12 +621,16 @@
 	Customize Ribbon	Personalizar cinta de opciones
 	Customize the Ribbon…	Personalizar la cinta de opciones…
 	Cycle	Ciclo
+	Cyprus	Chipre
 	Czech	Checo
 	Danish	Danés
+	Dark Blue	Azul oscuro
 	Dark Mode	Modo oscuro
 	Dark page (white text on black)	Página oscura (texto blanco sobre negro)
+	Dark Red	Rojo oscuro
 	Dark Variations	Variaciones oscuras
 	Dark with Shadow	Oscuro con sombra
+	Dark Yellow	Amarillo oscuro
 	Darkroom	Cuarto oscuro
 	Data Labels	Etiquetas de datos
 	Date & Time	Fecha y hora
@@ -590,26 +639,34 @@
 	Day	Día
 	Decimal	Decimal
 	Decorative objects only add visual interest: screen readers skip them.	Los objetos decorativos solo aportan interés visual: los lectores de pantalla los omiten.
+	Decorative Text	Texto decorativo
+	Decorative Text Styles	Estilos de texto decorativo
 	Decrease Indent	Reducir sangría
 	Deep	Profundo
 	Default formatting	Formato predeterminado
 	Default Paragraph Font	Fuente de párrafo predeterminada
 	Default tab stops:	Tabulaciones predeterminadas:
 	Define New Bullet	Definir nueva viñeta
+	Define New Bullet…	Definir nueva viñeta…
 	Define New Multilevel List	Definir nueva lista multinivel
 	Define New Multilevel List…	Definir nueva lista multinivel…
 	Define New Number Format	Definir nuevo formato de número
+	Definition	Definición
 	Deflate	Desinflar
 	Delete Around Caret in Equation	Eliminar alrededor del cursor en la ecuación
 	Delete Back in Equation	Eliminar hacia atrás en la ecuación
+	Delete Blank Paragraphs	Eliminar párrafos en blanco
+	Delete Blank Paragraphs in the Whole Document	Eliminar los párrafos en blanco de todo el documento
 	Delete Bookmark	Eliminar marcador
 	Delete Cells	Eliminar celdas
 	Delete Clipboard Item	Eliminar elemento del portapapeles
 	Delete Columns	Eliminar columnas
 	Delete Comment	Eliminar comentario
 	Delete in Equation	Eliminar en la ecuación
+	Delete it and insert the cross-reference again	Bórrala y vuelve a insertar la referencia cruzada
 	Delete Label	Eliminar rótulo
 	Delete Next Word	Eliminar la palabra siguiente
+	Delete Previous Sentence	Eliminar la oración anterior
 	Delete Previous Word	Eliminar la palabra anterior
 	Delete Rows	Eliminar filas
 	Delete Selected Ink	Eliminar la tinta seleccionada
@@ -631,9 +688,13 @@
 	Developer	Programador
 	development build	compilación de desarrollo
 	Diagonal Dots	Puntos suspensivos diagonales
+	Diagram	Diagrama
+	Diagram Design	Diseño de diagrama
+	Diagram Styles	Estilos de diagrama
 	Dictate	Dictar
 	Dictionaries	Diccionarios
 	Dictionaries folder:	Carpeta de diccionarios:
+	Dictionary files	Archivos de diccionario
 	Different First Page	Primera página diferente
 	Different Odd & Even Pages	Páginas pares e impares diferentes
 	Differential	Diferencial
@@ -643,9 +704,12 @@
 	Differentials	Diferenciales
 	Direct formatting	Formato directo
 	Directory	Directorio
+	Discard the recovery copy of {name}?	¿Descartar la copia de recuperación de {name}?
+	Discard…	Descartar…
 	Discord community	Comunidad de Discord
 	Display	Mostrar
 	Display for Review	Mostrar para revisión
+	Display server:	Servidor de pantalla:
 	Display text	Texto mostrado
 	Distance from text	Distancia del texto
 	Distance from text:	Distancia del texto:
@@ -659,7 +723,15 @@
 	DO NOT COPY	NO COPIAR
 	Do Not Show in TOC	No mostrar en la tabla de contenido
 	Do you want to save changes to {name}?	¿Quieres guardar los cambios en {name}?
+	Dock Left	Acoplar a la izquierda
+	Dock Right	Acoplar a la derecha
+	Document background	Fondo del documento
+	Document check	Revisión del documento
 	Document End	Fin del documento
+@msg	Document fitted to 1 page (font: -{d} pt, spacing: {a}%).	Documento ajustado a 1 página (fuente: -{d} pt, espaciado: {a} %).
+@msg	Document fitted to 1 page (spacing: {a}%).	Documento ajustado a 1 página (espaciado: {a} %).
+@msg	Document fitted to {n} pages (font: -{d} pt, spacing: {a}%).	Documento ajustado a {n} páginas (fuente: -{d} pt, espaciado: {a} %).
+@msg	Document fitted to {n} pages (spacing: {a}%).	Documento ajustado a {n} páginas (espaciado: {a} %).
 	Document Formatting	Formato del documento
 	Document Grid	Cuadrícula del documento
 	Document Information	Información del documento
@@ -673,11 +745,13 @@
 	Documents you open will show up here.	Los documentos que abras aparecerán aquí.
 	Does not contain	No contiene
 	DOI	DOI
+	Dominican Republic	República Dominicana
 	Don't add space between paragraphs of the same style	No añadir espacio entre párrafos del mismo estilo
 	Don't capitalize after:	No poner mayúscula después de:
 	Don't hyphenate	No separar con guiones
 	Don't read Zotero, Mendeley or EndNote citations and bibliographies	No leer las citas ni las bibliografías de Zotero, Mendeley o EndNote
 	Don't show me this tip again	No volver a mostrar este consejo
+	Don't show this again	No volver a mostrar esto
 	Dot dash	Punto y raya
 	Dot-dash	Punto y raya
 	Dot-dot-dash	Punto, punto y raya
@@ -705,6 +779,9 @@
 	Double Underline	Subrayado doble
 	Double Vertical Bars	Barras verticales dobles
 	Doughnut	Anillo
+	Download from {publisher}	Descargar de {publisher}
+	Download the font. If it comes as a .zip file, unpack it.	Descarga la fuente. Si viene en un archivo .zip, descomprímelo.
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	La descarga está desactivada. Al hacer clic en «Añadir un idioma…» o «Instalar» se activa: Letra descargará entonces paquetes de idioma y fuentes desde GitHub.
 	DRAFT	BORRADOR
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Arrastra un rectángulo para dibujar una tabla, o una línea sobre las celdas para dividirlas. Esc termina.
 	Draw Ink	Dibujar tinta
@@ -720,7 +797,9 @@
 	Drop-Down List Content Control	Control de contenido de lista desplegable
 	Dropped	En texto
 	Drops all formatting and pastes plain text.	Quita todo el formato y pega texto sin formato.
+	Dutch, Nederlands or nl	Neerlandés, Nederlands o nl
 	E-mail Messages	Mensajes de correo electrónico
+	Ecuador	Ecuador
 	Edit Comment	Editar comentario
 	Edit Data	Editar datos
 	Edit Document	Editar documento
@@ -743,9 +822,12 @@
 	Editing — edit the document directly	Edición — edita el documento directamente
 	Edition	Edición
 	Editor	Editor
+	Egypt	Egipto
+	El Salvador	El Salvador
 	Elbow Arrow Connector	Conector angular de flecha
 	Elbow Connector	Conector angular
 	Emphasis	Énfasis
+	Emphasis Mark	Marca de énfasis
 	Empty Matrices	Matrices vacías
 	En Dash	Guion medio
 	Enclose Characters	Encerrar caracteres
@@ -767,9 +849,11 @@
 	English (South Africa)	Inglés (Sudáfrica)
 	English (United Kingdom)	Inglés (Reino Unido)
 	English (United States)	Inglés (Estados Unidos)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Inglés, los idiomas de este documento y cada paquete de idioma instalado. Los paquetes de idioma añaden diccionarios ortográficos y separación silábica.
 	Engrave	Grabado
 	Enlarge symbol	Agrandar símbolo
 	Enter a number.	Introduce un número.
+	Enter bookmark name:	Escribe el nombre del marcador:
 	Enter formatting for number:	Formato del número:
 	Enter in Equation	Intro en la ecuación
 	Enter page number:	Introduce el número de página:
@@ -789,19 +873,26 @@
 	Equation Info	Información de la ecuación
 	Equation Number	Número de ecuación
 	Equation Options	Opciones de ecuación
+	Equations	Ecuaciones
+	Equatorial Guinea	Guinea Ecuatorial
 	Erase Ink	Borrar tinta
 	Errors ({n})	Errores ({n})
+	Esperanto	esperanto
+	Essay	Ensayo
 	Estonian	Estonio
 	Euler's identity	Identidad de Euler
 	Even Banded Columns	Columnas pares con bandas
 	Even Banded Rows	Filas pares con bandas
 	Even Page	Página par
+	Event flyer	Folleto de evento
 	Every change is recorded as a tracked change.	Cada cambio se registra como cambio con seguimiento.
+	Every command is available to scripts and AI agents: run `letra-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Todos los comandos están disponibles para scripts y agentes de IA: ejecuta `letra-cli mcp` para un servidor MCP, o inicia la aplicación con `--control <port>` para el canal de control JSON.
 	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Todos los comandos están disponibles para scripts y agentes de IA: ejecuta `wordcraft-cli mcp` para un servidor MCP, o inicia la aplicación con `--control <puerto>` para el canal de control JSON.
 	Every field needs a name.	Cada campo necesita un nombre.
 	Everyone	Todos
 	Exactly	Exactamente
 	Exactly {n}	Exactamente {n}
+	Example	Ejemplo
 	Exceptions (optional)	Excepciones (opcional)
 	Exceptions…	Excepciones…
 	Existing File or Web Page	Archivo o página web existente
@@ -810,11 +901,11 @@
 	Exponential series	Serie exponencial
 	Export a copy to share (PDF, Word document)	Exporta una copia para compartir (PDF, documento de Word)
 	Export Page as PNG	Exportar página como PNG
+	Export Sources	Exportar fuentes
+	Exported {n} sources	Se exportaron {n} fuentes
 	Exported {path}	Exportado: {path}
 	Extend Selection	Ampliar selección
 	Extend Selection by Units	Ampliar selección por unidades
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} repite tu última acción. Dar formato a diez títulos pasa a ser un clic y nueve toques.
-	{key} checks the spelling and grammar of the whole document.	{key} revisa la ortografía y la gramática de todo el documento.
 	Faster: {command} is {key} on the keyboard.	Más rápido: {command} es {key} en el teclado.
 	Field code:	Código de campo:
 	Field Codes	Códigos de campo
@@ -828,6 +919,7 @@
 	Figure	Figura
 	File locations	Ubicación de archivos
 	File name:	Nombre de archivo:
+	File type	Tipo de archivo
 	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	Archivo › Nuevo muestra aquí las plantillas .dotx y .dotm en Personal; Guardar como plantilla de Word empieza aquí.
 	Fill	Relleno de color
 	Fill color:	Color de relleno:
@@ -842,10 +934,12 @@
 	Find What Expression	Expresión buscada
 	Find What Text	Texto buscado
 	Find what:	Buscar:
+	Find “{text}” in the document	Buscar «{text}» en el documento
 	Finding printers…	Buscando impresoras…
 	Finish & Merge	Finalizar y combinar
 	Finish &\nMerge	Finalizar y\ncombinar
 	Finished	Terminado
+	Finland	Finlandia
 	Finnish	Finés
 	First Column	Primera columna
 	First line	Primera línea
@@ -853,16 +947,22 @@
 	First Name	Nombre
 	First Record	Primer registro
 	First row of data contains column headers	La primera fila de datos contiene encabezados de columna
+	Fit One Page	Ajustar a una página
+	Fit\nOne Page	Ajustar a\nuna página
 	Fix Position on Page	Fijar posición en la página
 	Fixed Column Width	Ancho de columna fijo
+	Flat OpenDocument Text (*.fodt)	Texto OpenDocument plano (*.fodt)
+	Float	Flotante
 	Floor	Suelo
 	Focus	Modo concentración
+	Folder path	Ruta de la carpeta
 	Follow number with:	Después del número:
 	Font Color	Color de fuente
 	Font color	Color de fuente
 	Font color:	Color de fuente:
 	Font Dialog	Cuadro de diálogo Fuente
 	Font: {font}	Fuente: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Las fuentes tienen sus propios términos de licencia. Lee los términos del editor en la página de descarga: cumplirlos es responsabilidad tuya.
 	Font…	Fuente…
 	Footer	Pie de página
 	Footnote and Endnote	Nota al pie y nota final
@@ -871,12 +971,17 @@
 	Footnotes	Notas al pie
 	Footnotes and endnotes	Notas al pie y notas al final
 	Footnotes to endnotes	Notas al pie a notas finales
+	For which item:	Para qué elemento:
+	Format &\nCheck	Formato y\nrevisión
+	Format Document	Dar formato al documento
+	Format document	Dar formato al documento
 	Format Page Numbers	Formato de números de página
 	Format Page Numbers…	Formato de números de página…
 	Format Painter	Pincel de formato
 	Format Shape	Formato de forma
 	Format Shape Pane	Panel Formato de forma
 	Format Shape…	Formato de forma…
+	Format the whole document the way a style guide asks, in one step.	Da a todo el documento el formato que pide una guía de estilo, en un solo paso.
 	Formatted	Con formato
 	Formatted Text	Texto con formato
 	Formatting	Formato
@@ -890,6 +995,7 @@
 	Forward	Avanzar
 	Fraction	Fracción
 	Fractions (1/2) as fraction characters (½)	Fracciones (1/2) como caracteres de fracción (½)
+	France	Francia
 	French (France)	Francés (Francia)
 	From Bottom Left Corner	Desde la esquina inferior izquierda
 	From Bottom Right Corner	Desde la esquina inferior derecha
@@ -905,9 +1011,16 @@
 	Full\nScreen	Pantalla\ncompleta
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Dato curioso: una página en blanco es solo un borrador al que aún no se lo han dicho.
 	Function	Función
+	Galician	gallego
 	Gallery	Galería
+	Georgian	georgiano
 	German (Germany)	Alemán (Alemania)
+	Germany	Alemania
+	Get the list of languages again	Volver a obtener la lista de idiomas
+	Get the Missing Fonts	Obtener las fuentes que faltan
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Obtiene la lista de paquetes de idioma y luego el paquete de este idioma, si lo hay.
+	Getting the list of languages…	Obteniendo la lista de idiomas…
 	Glow Colors	Colores de resplandor
 	Go Back	Volver
 	Go To	Ir a
@@ -923,7 +1036,10 @@
 	Grab bag	Miscelánea
 	Gradient fill	Relleno degradado
 	Gradient stops	Puntos de degradado
+	Grammar built in	Gramática integrada
 	Grave	Acento grave
+	Gray-25%	Gris 25 %
+	Gray-50%	Gris 50 %
 	Greater than	Mayor que
 	Greater than or equal	Mayor o igual que
 	Greek	Griego
@@ -932,10 +1048,15 @@
 	Greeting Line	Línea de saludo
 	Greeting\nLine	Línea de\nsaludo
 	Grid Table 1 Light	Tabla de cuadrícula 1 clara
+	Grid Table 4 – Blue	Tabla de cuadrícula 4 – Azul
+	Grid Table 4 – Green	Tabla de cuadrícula 4 – Verde
+	Grid Table 4 – Orange	Tabla de cuadrícula 4 – Naranja
+	Grid Table 4 – Purple	Tabla de cuadrícula 4 – Morado
 	Gridlines	Líneas de cuadrícula
 	Grouping Character Above	Carácter de agrupación arriba
 	Grouping Character Below	Carácter de agrupación abajo
 	Grow Font 1 Point	Aumentar fuente 1 punto
+	Guatemala	Guatemala
 	H:	Al.:
 	Hanging Indent	Sangría francesa
 	Hat	Acento circunflejo
@@ -945,15 +1066,19 @@
 	Header row	Fila de encabezado
 	Header/Footer Position	Posición del encabezado y el pie
 	Headers and footers	Encabezados y pies de página
+	Heading	Título
 	Heading 1	Título 1
 	Heading 2	Título 2
 	Heading 3	Título 3
 	Heading styles (levels 1–{n})	Estilos de título (niveles 1–{n})
+	Heading text	Texto del título
+	Heading {level} follows Heading {after}	El título {level} sigue al título {after}
 	Heading {n}	Título {n}
 	Hebrew	Hebreo
 	Hex:	Hex.:
 	Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?	¡Hola! Soy Nib, tu asistente de escritura. Te ofrezco consejos, atajos y, de vez en cuando, una opinión que nadie me ha pedido. ¿Me quedo por aquí?
 	Hidden bookmarks	Marcadores ocultos
+	Hidden text is not shown unless you display it.	El texto oculto no se muestra a menos que lo muestres.
 	Hide Codes	Ocultar códigos
 	Hide from style lists	Ocultar de las listas de estilos
 	Hide Ink	Ocultar tinta
@@ -966,12 +1091,15 @@
 	Highlight\nMerge Fields	Resaltar campos\nde combinación
 	Highlighter	Resaltador
 	Home folder	Carpeta personal
+	Honduras	Honduras
+	Hong Kong SAR	RAE de Hong Kong
 	Horizontal Line	Línea horizontal
 	How many pages the whole document has	El número de páginas del documento
 	How many pages this section has	El número de páginas de la sección
 	How many words the document holds	El número de palabras del documento
 	HTML Format	Formato HTML
 	Hue:	Matiz:
+	Hungarian	húngaro
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Los archivos .aff y .dic de Hunspell de esta carpeta (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) se usan antes que los del sistema.
 	Hyperbolic Cosecant Function	Función cosecante hiperbólica
 	Hyperbolic Cosine Function	Función coseno hiperbólico
@@ -992,12 +1120,15 @@
 	I'd write something myself, but I'm all nib and no ink.	Escribiría algo yo mismo, pero soy mucha punta y poca tinta.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	islandés
 	Icon Color	Color del icono
 	Icons	Iconos
 	Identity Matrices	Matrices identidad
+	IEEE paper	Artículo IEEE
 	If…Then…Else	Si…Entonces…Si no
 	If…Then…Else…	Si…Entonces…Si no…
 	Ignore All	Omitir todo
+	Ignore Once	Omitir una vez
 	Ignore punctuation characters	Omitir signos de puntuación
 	Ignore web and file addresses	Omitir direcciones web y de archivo
 	Ignore white-space characters	Omitir espacios en blanco
@@ -1007,24 +1138,32 @@
 	Immersive	Inmersivo
 	Immersive Reader	Lector inmersivo
 	Immersive\nReader	Lector\ninmersivo
+	Import pasted text	Importar el texto pegado
+	Import Sources	Importar fuentes
+	Imported 1 source	Se importó 1 fuente
+	Imported {n} sources	Se importaron {n} fuentes
 	In Default apps, choose Letra for the document types you want it to open.	En Aplicaciones predeterminadas, elige Letra para los tipos de documento que quieras que abra.
 	In equations, typing a name after a backslash replaces it with its symbol.	En las ecuaciones, escribir un nombre después de una barra invertida lo sustituye por su símbolo.
 	In Front of Text	Delante del texto
 	In Line with Text	En línea con el texto
 	In margin	En margen
 	In the margin	En el margen
+	In the text	En el texto
 	Include label and number	Incluir rótulo y número
 	Include level number from:	Incluir número de nivel de:
 	Include page numbers	Incluir números de página
 	Increase Indent	Aumentar sangría
 	Indent	Sangría
 	Indent from left:	Sangría desde la izquierda:
+	Indent Leading Spaces	Aplicar sangría a los espacios iniciales
 	Indentation	Sangría
 	Indented	Con sangría
 	Indents	Sangrías
 	Indents and Spacing	Sangría y espaciado
+	Indents to Leading Spaces	Sangrías a espacios iniciales
 	Index and Tables	Índices y tablas
 	Index Heading	Título de índice
+	India	India
 	Indonesian	Indonesio
 	Initial column width:	Ancho de columna inicial:
 	Initials:	Iniciales:
@@ -1039,6 +1178,8 @@
 	Insert a new equation (Alt+=)	Insertar una ecuación nueva (Alt+=)
 	Insert Above	Insertar encima
 	Insert Below	Insertar debajo
+	Insert bibliography	Insertar bibliografía
+	Insert Blank Paragraphs Between	Insertar párrafos en blanco entre ellos
 	Insert Caption	Insertar leyenda
 	Insert Caption…	Insertar leyenda…
 	Insert Chart	Insertar gráfico
@@ -1046,16 +1187,19 @@
 	Insert Columns to the Left	Insertar columnas a la izquierda
 	Insert Columns to the Right	Insertar columnas a la derecha
 	Insert Date Field	Insertar campo de fecha
+	Insert Diagram	Insertar diagrama
 	Insert Endnote	Insertar nota final
 	Insert Footnote	Insertar nota al pie
 	Insert Hyperlink	Insertar hipervínculo
 	Insert Index	Insertar índice
+	Insert it with References > Bibliography	Insértala en Referencias > Bibliografía
 	Insert Left	Insertar a la izquierda
 	Insert Merge Field	Insertar campo de combinación
 	Insert Merge\nField	Insertar campo de\ncombinación
 	Insert New Equation	Insertar nueva ecuación
 	Insert one text or another, depending on a field's value.	Insertar un texto u otro según el valor de un campo.
 	Insert Page Field	Insertar campo de página
+	Insert reference to:	Insertar referencia a:
 	Insert Right	Insertar a la derecha
 	Insert Row or Column by Clicking	Insertar fila o columna haciendo clic
 	Insert Rows Above	Insertar filas encima
@@ -1069,11 +1213,13 @@
 	Insert Table of Authorities	Insertar tabla de autoridades
 	Insert Table of Figures	Insertar tabla de ilustraciones
 	Insert Table…	Insertar tabla…
+	Insert Theorem	Insertar teorema
 	Insert Time Field	Insertar campo de hora
 	Insert\nAbove	Insertar\nencima
 	Insert\nCaption	Insertar\nleyenda
 	Insert\nCitation	Insertar\ncita
 	Insert\nFootnote	Insertar nota\nal pie
+	Insert\nTheorem	Insertar\nteorema
 	Insertions and Deletions	Inserciones y eliminaciones
 	Insertions:	Inserciones:
 	Inside Borders	Bordes interiores
@@ -1081,6 +1227,13 @@
 	Inside Vertical Border	Borde vertical interior
 	Inside:	Interior:
 	Inspect Styles at Selection	Inspeccionar estilos de la selección
+	Install	Instalar
+	Install ({size})	Instalar ({size})
+	Install Language Pack	Instalar paquete de idioma
+	Install spelling ({size})	Instalar ortografía ({size})
+	Installed	Instalado
+	Installing turns on downloading of fonts and Language packs from GitHub.	Instalar activa la descarga de fuentes y paquetes de idioma desde GitHub.
+	Installing… {percent}%	Instalando… {percent}%
 	Institution	Institución
 	Integral	Integral
 	Integral of e^(−x²)	Integral de e^(−x²)
@@ -1098,6 +1251,7 @@
 	Intersection with Limits	Intersección con límites
 	Intersection with Lower Limit	Intersección con límite inferior
 	Intersection with Subscript-Superscript Limits	Intersección con límites en subíndice y superíndice
+	Inverse	Inverso
 	Inverse Cosecant Function	Función cosecante inversa
 	Inverse Cosine Function	Función coseno inverso
 	Inverse Cotangent Function	Función cotangente inversa
@@ -1112,17 +1266,28 @@
 	Inverse Secant Function	Función secante inversa
 	Inverse Sine Function	Función seno inverso
 	Inverse Tangent Function	Función tangente inversa
+	Invoice	Factura
 	Ionosphere	Ionosfera
+	Iraq	Irak
+	Ireland	Irlanda
+	Irish	irlandés
 	Is blank	Está vacío
 	Is not blank	No está vacío
 	Issue	Número
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Parece que estás escribiendo una carta. ¿Quieres un sobre para ella o una plantilla de carta para empezar?
+	Italy	Italia
+	Item Color	Color del elemento
+	Its dictionary couldn't be read: {reason}	No se pudo leer su diccionario: {reason}
+	Jamaica	Jamaica
+	Join Lines	Unir líneas
 	Join the ArtCraft community on Discord	Únete a la comunidad de ArtCraft en Discord
 	Join us on Discord: discord.gg/artcraft	Únete a nosotros en Discord: discord.gg/artcraft
+	Jordan	Jordania
 	Journal	Revista
 	Justification	Alineación
 	Justification of a display equation	Justificación de una ecuación en su propia línea
 	Justified	Justificado
+	Kazakhstan	Kazajistán
 	Keep Lines Together	Mantener líneas juntas
 	Keep lines together	Mantener líneas juntas
 	Keep me around	Quédate por aquí
@@ -1132,10 +1297,17 @@
 	Keep with next	Mantener con el siguiente
 	Keeps the fonts and formatting of the copied text.	Conserva las fuentes y el formato del texto copiado.
 	Kerning for fonts:	Interletraje para fuentes:
+	Keyboard shortcuts	Atajos de teclado
 	Keyboard shortcuts:	Métodos abreviados de teclado:
 	Keys for this command:	Teclas de este comando:
+	Kuwait	Kuwait
 	Label changes with:	Etiquetar cambios con:
 	Label:	Rótulo:
+	Language Packs	Paquetes de idioma
+	Language packs aren't available in the browser	Los paquetes de idioma no están disponibles en el navegador
+	Language packs aren't available in the browser.	Los paquetes de idioma no están disponibles en el navegador.
+	Language packs come from a test source: {source}	Los paquetes de idioma vienen de un origen de prueba: {source}
+	Language packs need the font store folder, and there is none on this computer.	Los paquetes de idioma necesitan la carpeta del almacén de fuentes, y no hay ninguna en este equipo.
 	Language Preferences…	Preferencias de idioma…
 	Large\nOperator	Operador\ngrande
 	Largest Only	Solo el lado más ancho
@@ -1145,6 +1317,7 @@
 	Last Record	Último registro
 	Last, First; Last, First	Apellido, Nombre; Apellido, Nombre
 	Latin text font:	Fuente de texto latino:
+	Latvian	letón
 	Layout Summary	Resumen de disposición
 	Layouts	Diseños
 	Leader	Relleno
@@ -1154,6 +1327,7 @@
 	Leave the equation (Esc)	Salir de la ecuación (Esc)
 	leave the equation first	salga primero de la ecuación
 	Leave the label out of the caption	Omitir el rótulo en la leyenda
+	Lebanon	Líbano
 	Left Arrow with Text Above	Flecha a la izquierda con texto arriba
 	Left Arrow with Text Below	Flecha a la izquierda con texto abajo
 	Left Border	Borde izquierdo
@@ -1172,8 +1346,11 @@
 	Leftwards Harpoon Above	Arpón hacia la izquierda arriba
 	Legal style numbering	Numeración de estilo legal
 	Legend	Leyenda
+	Lemma	Lema
 	Less than	Menor que
 	Less than or equal	Menor o igual que
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra es ahora la aplicación predeterminada para los documentos de Word.
 	Letter headings	Encabezados de letra
 	Letter template	Plantilla de carta
 	Letter-Like Symbols	Símbolos similares a letras
@@ -1185,6 +1362,9 @@
 	Level 9	Nivel 9
 	Level {n}	Nivel {n}
 	Levels:	Niveles:
+	Licence: {licence}. Source: {source}	Licencia: {licence}. Origen: {source}
+	Licences	Licencias
+	Liechtenstein	Liechtenstein
 	Light Variations	Variaciones claras
 	Light with Outline	Claro con contorno
 	Limit	Límite
@@ -1225,15 +1405,22 @@
 	Linked style (paragraph and character)	Estilo vinculado (párrafo y carácter)
 	Links and References	Vínculos y referencias
 	Link…	Vínculo…
+	Linux display server	Servidor de pantalla de Linux
 	List Definition	Definición de lista
 	List entries	Entradas de la lista
 	List Paragraph	Párrafo de lista
+	List Table 3 – Blue	Tabla de lista 3 – Azul
+	List Table 3 – Green	Tabla de lista 3 – Verde
+	List Table 3 – Orange	Tabla de lista 3 – Naranja
+	List Table 3 – Purple	Tabla de lista 3 – Morado
 	Lit from Bottom	Iluminado desde abajo
 	Lit from Top	Iluminado desde arriba
+	Lithuanian	lituano
 	Load System Installed Fonts…	Cargar fuentes del sistema instaladas…
 	Loaded {count} system fonts.	Se cargaron {count} fuentes del sistema.
 	Local font access is not supported by your browser.	Su navegador no admite el acceso a fuentes locales.
 	Local font access was denied.	Se denegó el acceso a las fuentes locales.
+	Local recovery is unavailable or still loading.	La recuperación local no está disponible o aún se está cargando.
 	Location: {path}	Ubicación: {path}
 	Lock aspect ratio	Bloquear relación de aspecto
 	Lock Fields	Bloquear campos
@@ -1245,14 +1432,20 @@
 	Logical OR with Limits	O lógico con límites
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: porque las palabras de verdad siguen tomando café.
 	Lum:	Lum.:
+	Luxembourg	Luxemburgo
+	Macao SAR	RAE de Macao
+	Macedonian	macedonio
+	Macro name:	Nombre de la macro:
 	Macros	Macros
 	Made from the author and year when empty	Si está vacío, se forma con autor y año
 	Magazine or newspaper article	Artículo de revista o periódico
 	Mail Merge	Combinar correspondencia
 	Mailings	Correspondencia
 	Main entry:	Entrada principal:
+	Main menu	Menú principal
 	Make Letra the default for Word documents…	Hacer de Letra la aplicación predeterminada para documentos de Word…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Agranda o reduce la cinta, los menús y los cuadros de diálogo. Auto sigue el escalado de pantalla del sistema; 100% es un píxel de pantalla por punto. El zoom del documento es aparte.
+	Malaysia	Malasia
 	Manage Sources	Administrar fuentes
 	Manage Styles	Administrar estilos
 	Manage Styles…	Administrar estilos…
@@ -1273,7 +1466,10 @@
 	Mark selected text as:	Marcar el texto seleccionado como:
 	Mark\nCitation	Marcar\ncita
 	Mark\nEntry	Marcar\nentrada
+	Markdown	Markdown
 	Markdown (*.md)	Markdown (*.md)
+	Markdown Source	Origen Markdown
+	Markdown Source Text	Texto de origen Markdown
 	Match case	Coincidir mayúsculas y minúsculas
 	Match Fields	Campos coincidentes
 	Match prefix	Coincidir prefijo
@@ -1285,37 +1481,49 @@
 	Maximum Example	Ejemplo de máximo
 	Measured By	Medido por
 	Measurement units:	Unidades de medida:
+	Meeting minutes	Acta de reunión
 	Merge cells before split	Combinar celdas antes de dividir
 	Merge Formatting	Combinar formato
 	Merge Record #	N.º de registro de combinación
 	Mesosphere	Mesosfera
+	Mexico	México
 	Middle	En medio
 	Midline Dots	Puntos suspensivos centrales
 	Minus Equal	Menos igual
 	Mirror indents	Sangrías simétricas
 	Mirror margins	Márgenes simétricos
 	Mirrored	Reflejado
+	Missing Fonts	Fuentes que faltan
+	Missing: {fields}	Falta: {fields}
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT o Apache-2.0. Copyright (c) 2026 ArtCraft Team y los colaboradores de Letra.
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Incluye trabajo de código abierto de otros autores; consulta NOTICE.
 	mm	mm
 	Moderate	Moderado
+	Modern report	Informe moderno
 	Modify Style	Modificar estilo
 	Modify Table Style	Modificar estilo de tabla
 	Modify Table Style…	Modificar estilo de tabla…
 	Modify…	Modificar…
 	Mon	Lun
+	Monaco	Mónaco
+	Montenegro	Montenegro
 	Month	Mes
 	More >>	Más >>
 	More Colors…	Más colores…
 	More Columns…	Más columnas…
 	More Commands…	Más comandos…
 	More Gradients…	Más degradados…
+	More options	Más opciones
 	More Paper Sizes…	Más tamaños de papel…
 	More Symbols…	Más símbolos…
 	More tabs	Más pestañas
 	More templates →	Más plantillas →
 	More Underlines…	Más subrayados…
+	Morocco	Marruecos
+	Mouse wheel scroll speed:	Velocidad de desplazamiento de la rueda del ratón:
 	Move in Equation	Moverse en la ecuación
 	Move or Resize	Mover o cambiar tamaño
+	Move Pane: {title}	Mover panel: {title}
 	Move Paragraph Down	Bajar párrafo
 	Move Paragraph Up	Subir párrafo
 	Move Past Citation	Mover después de la cita
@@ -1329,10 +1537,14 @@
 	Moved to	Movido a
 	Moved to:	Movido a:
 	Moves	Movimientos
+	Mozambique	Mozambique
 	Multilevel List	Lista multinivel
 	Multilevel List Library	Biblioteca de listas multinivel
 	Multiple Pages	Varias páginas
 	Mute agent messages	Silenciar mensajes de agentes
+	My Library	Mi biblioteca
+	My library	Mi biblioteca
+	My library is empty. Import a bibliography or save sources from a document.	Tu biblioteca está vacía. Importa una bibliografía o guarda fuentes de un documento.
 	My list has	Mi lista tiene
 	Name of the file this document is saved as	El nombre de archivo del documento
 	Narrow	Estrecha
@@ -1341,16 +1553,18 @@
 	Nature	Naturaleza
 	Navigation Pane	Panel de navegación
 	Negated Relations	Relaciones negadas
+	Netherlands	Países Bajos
+	New blank documents are written in this language	Los documentos en blanco nuevos se escriben en este idioma
 	New Comment	Nuevo comentario
 	New comments and tracked changes are recorded under this name and these initials.	Los comentarios y cambios con seguimiento nuevos se registran con este nombre y estas iniciales.
 	New Documents Based on This Template	Documentos nuevos basados en esta plantilla
 	New documents based on this template	Documentos nuevos basados en esta plantilla
+	New documents will use Letra's built-in formatting.	Los documentos nuevos usarán el formato integrado de Letra.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Los documentos nuevos usarán el formato integrado de Letra. Tus valores predeterminados guardados no se podrán recuperar. ¿Restablecer?
 	New documents will use this font.	Los documentos nuevos usarán esta fuente.
 	New documents will use this page setup.	Los documentos nuevos usarán esta configuración de página.
 	New documents will use this paragraph formatting.	Los documentos nuevos usarán este formato de párrafo.
 	New documents will use this style.	Los documentos nuevos usarán este estilo.
-	New documents will use Letra's built-in formatting.	Los documentos nuevos usarán el formato integrado de Letra.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Los documentos nuevos usarán el formato integrado de Letra. Tus valores predeterminados guardados no se podrán recuperar. ¿Restablecer?
 	New Drawing Canvas	Nuevo lienzo de dibujo
 	New Entry	Nueva entrada
 	New from Template	Nuevo desde plantilla
@@ -1362,8 +1576,10 @@
 	New Table Style	Nuevo estilo de tabla
 	New Table Style…	Nuevo estilo de tabla…
 	New word	Palabra nueva
+	New Zealand	Nueva Zelanda
 	New\nComment	Nuevo\ncomentario
 	New\nWindow	Nueva\nventana
+	Newsletter	Boletín
 	New…	Nueva…
 	Next Comment	Comentario siguiente
 	Next Field	Campo siguiente
@@ -1372,8 +1588,10 @@
 	Next Section	Sección siguiente
 	Next Sentence	Frase siguiente
 	Next sentence	Frase siguiente
+	Next sheet	Hoja siguiente
 	Nib floats over the window with tips and the occasional remark.	Nib flota sobre la ventana con consejos y algún que otro comentario.
 	Nib, your assistant. Drag to move; right-click for options.	Nib, tu asistente. Arrastra para moverlo; clic derecho para ver las opciones.
+	Nicaragua	Nicaragua
 	No accessibility issues found.	No se encontraron problemas de accesibilidad.
 	No Border	Sin bordes
 	No changes (read only)	Sin cambios (solo lectura)
@@ -1388,19 +1606,28 @@
 	No grid	Sin cuadrícula
 	No header row	Sin fila de encabezado
 	No icons match your search.	Ningún icono coincide con la búsqueda.
+	No items to show.	No hay elementos que mostrar.
+	No language matches your search.	Ningún idioma coincide con tu búsqueda.
+	No languages to show yet.	Aún no hay idiomas que mostrar.
 	No Markup	Sin marcas
 	No model credits were built into this copy.	Esta copia no incluye créditos de modelos.
+	No new sources in that file	No hay fuentes nuevas en ese archivo
+	No other Letra windows are open.	No hay otras ventanas de Letra abiertas.
 	No Outline	Sin contorno
 	No Paragraph Space	Sin espacio entre párrafos
 	No printers found. Configure a system printer or export a PDF.	No se encontraron impresoras. Configura una impresora en el sistema o exporta un PDF.
+	No recovery copies.	No hay copias de recuperación.
 	No Reflection	Sin reflejo
 	No Shadow	Sin sombra
 	No Soft Edges	Sin bordes suaves
+	No sources match your search.	Ninguna fuente coincide con la búsqueda.
 	No sources yet.	Aún no hay fuentes.
 	No Spacing	Sin espaciado
+	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the LETRA_DICTIONARIES folder and in the usual system locations.	No hay ningún diccionario ortográfico de {language} instalado, así que no se revisa. Letra busca el diccionario Hunspell {name} en la carpeta LETRA_DICTIONARIES y en las ubicaciones habituales del sistema.
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	No hay un diccionario ortográfico instalado para {language}, así que no se revisa. Letra busca el diccionario Hunspell {name} en la carpeta WORDCRAFT_DICTIONARIES y en las ubicaciones habituales del sistema.
 	No templates match your search.	Ninguna plantilla coincide con la búsqueda.
 	No Transform	Sin transformación
+	No watermark	Sin marca de agua
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Aún no hay palabras. Añadir al diccionario sobre una palabra mal escrita la pone aquí.
 	No-Width Non Break	Unión sin ancho
 	No-Width Optional Break	Salto opcional sin ancho
@@ -1415,10 +1642,16 @@
 	Normal Word Document	Documento normal
 	North	Norte
 	Norwegian (Bokmål)	Noruego (bokmål)
+	Norwegian (Nynorsk)	noruego (nynorsk)
 	Not	No
 	Not available right now	No disponible por ahora
+	Not available yet	Aún no disponible
 	not editing an equation	no se está editando ninguna ecuación
 	Not equal to	Distinto de
+	not in a protected document	no disponible en un documento protegido
+	Not in Dictionary	No está en el diccionario
+	not in Read Mode	no disponible en el modo lectura
+	Not installed — shown as	No instalada: se muestra como
 	Not linked: click a text box	Sin vincular: haga clic en un cuadro de texto
 	Not now	Ahora no
 	Not saved	Sin guardar
@@ -1426,14 +1659,18 @@
 	Not set	Sin definir
 	Not set: the system's usual places	Sin definir: las ubicaciones habituales del sistema
 	Not used by any command	Ningún comando lo usa
+	not with tracked changes	no disponible con el control de cambios activado
 	Not {name}	Sin {name}
 	Nothing	Nada
 	Nothing collected yet. Items you copy or cut appear here.	Aún no hay nada. Lo que copies o cortes aparecerá aquí.
 	nothing is selected	no hay nada seleccionado
+	Nothing of this type in the document.	No hay nada de este tipo en el documento.
+	Nothing to fix: citations, references and headings are in order.	Nada que corregir: las citas, las referencias y los títulos están en orden.
 	Now used by {command}	Ahora lo usa {command}
 	Nudge	Desplazar ligeramente
 	Num Occurrences	Número de repeticiones
 	Number alignment:	Alineación del número:
+	Number Equation	Numerar ecuación
 	Number format	Formato de número
 	Number of columns:	Número de columnas:
 	Number of rows:	Número de filas:
@@ -1442,6 +1679,8 @@
 	Number only, without the label's words	Solo el número, sin las palabras de la etiqueta
 	Number style for this level:	Estilo de número para este nivel:
 	Number the equation; the number sits at the right margin (or type # then the number)	Numerar la ecuación; el número va al margen derecho (o escribe # y luego el número)
+	Number the headings (1, 1.1, 1.1.1)	Numerar los títulos (1, 1.1, 1.1.1)
+	Number\nEquation	Numerar\necuación
 	Numbering	Numeración
 	Numbering:	Numeración:
 	Numbering…	Numeración…
@@ -1465,8 +1704,9 @@
 	Offset: Top Left	Desplazamiento: arriba a la izquierda
 	Offset: Top Right	Desplazamiento: arriba a la derecha
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Teclas de menú antiguas: Alt, {keys}. Siga escribiendo o pulse Esc para cancelar.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Activado: el cursor se desliza hasta su nueva posición al escribir o usar las flechas, y su parpadeo se desvanece. Desactivado: salta y parpadea de golpe.
+	On X11, the touchpad follows the mouse wheel speed.	En X11, el panel táctil sigue la velocidad de la rueda del ratón.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Activado: Letra se abre en Archivo › Inicio, con un documento en blanco, las plantillas y tus documentos recientes. Desactivado: abre un documento en blanco.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Activado: el cursor se desliza hasta su nueva posición al escribir o usar las flechas, y su parpadeo se desvanece. Desactivado: salta y parpadea de golpe.
 	One	Una
 	One half	Un medio
 	One label per recipient	Una etiqueta por destinatario
@@ -1475,15 +1715,22 @@
 	One-sided	Una cara
 	Only allow this kind of editing:	Permitir solo este tipo de edición:
 	Only comments can be added, except in regions marked editable.	Solo se pueden añadir comentarios, salvo en las regiones marcadas como editables.
+	only floating connectors in the body text can be glued	solo se pueden pegar conectores flotantes del texto principal
+	only for Markdown (.md) files	solo para archivos Markdown (.md)
 	Only for the selected text	Solo para el texto seleccionado
 	Only form fields can be filled in.	Solo se pueden rellenar los campos de formulario.
+	only in Markdown Source	solo en el origen Markdown
 	only in Outline view	solo en la vista Esquema
 	Only in this document	Solo en este documento
+	Only text properties can be changed.	Solo se pueden cambiar las propiedades de texto.
 	Only the allowed styles can be applied.	Solo se pueden aplicar los estilos permitidos.
+	only the desktop app has several windows	solo la aplicación de escritorio admite varias ventanas
 	Only web (http, https) and email (mailto) links can be followed	Solo se pueden seguir vínculos web (http, https) y de correo electrónico (mailto)
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Solo tú puedes activar la descarga: haz clic en el botón tú mismo. Los agentes pueden instalar una vez activada.
 	Open a document first	Abra primero un documento
 	Open a file with Letra's own browser when the system file dialog doesn't appear.	Abre un archivo con el explorador propio de Letra cuando no aparece el cuadro de diálogo de archivos del sistema.
 	OpenDocument Text (*.odt)	Texto de OpenDocument (*.odt)
+	OpenDocument Text Template (*.ott)	Plantilla de texto OpenDocument (*.ott)
 	Opening print dialog…	Abriendo el cuadro de diálogo de impresión…
 	Opens .docx, .doc, .rtf and .odt files and Word templates with Letra from now on.	A partir de ahora, los archivos .docx, .doc, .rtf y .odt y las plantillas de Word se abren con Letra.
 	Opens Settings › Default apps, where you choose Letra for .docx and the other document types.	Abre Configuración › Aplicaciones predeterminadas, donde eliges Letra para .docx y los demás tipos de documento.
@@ -1492,6 +1739,7 @@
 	Operators	Operadores
 	Optional Hyphen	Guion opcional
 	Or	O
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart Letra.	O instálala para todas las aplicaciones: copia los archivos de la fuente en la carpeta .local/share/fonts de tu carpeta personal y reinicia Letra.
 	Or save a copy in another format:	O guarda una copia en otro formato:
 	Ordinals (1st) as superscript	Ordinales (1st) como superíndice
 	Organizer	Organizador
@@ -1526,6 +1774,7 @@
 	Page break before	Salto de página antes
 	Page Breaks	Saltos de página
 	Page Color	Color de página
+	Page color	Color de página
 	Page display	Visualización de página
 	Page Down	Av Pág
 	Page image (*.png)	Imagen de página (*.png)
@@ -1546,8 +1795,12 @@
 	Page\nBorders	Bordes de\npágina
 	Page\nColor	Color de\npágina
 	Page\nNumber	Número de\npágina
+	Pages in the range	Páginas del intervalo
 	Pages like 1-3, 5	Páginas como 1-3, 5
 	Pages of bookmark:	Páginas del marcador:
+	Pages per sheet	Páginas por hoja
+	Panama	Panamá
+	Pane Options	Opciones del panel
 	Paper size:	Tamaño del papel:
 	Paragraph Character	Símbolo de párrafo
 	Paragraph Details	Detalles del párrafo
@@ -1557,16 +1810,21 @@
 	Paragraph Settings	Ajustes de párrafo
 	Paragraph Spacing	Espaciado de párrafo
 	Paragraph style	Estilo de párrafo
+	Paragraph Tools	Herramientas de párrafo
 	Paragraph Up	Párrafo arriba
+	Paragraph\nTools	Herramientas\nde párrafo
 	Paragraphs	Párrafos
 	Paragraph…	Párrafo…
+	Paraguay	Paraguay
 	Parentheses	Paréntesis
 	Parentheses with Separator	Paréntesis con separador
+	Part of Nodalia	Parte de Nodalia
 	Partial Differential	Diferencial parcial
 	Password:	Contraseña:
 	Paste (⌘V)	Pegar (⌘V)
 	Paste All	Pegar todo
 	Paste as:	Pegar como:
+	Paste BibTeX, RIS or CSL-JSON here	Pega aquí BibTeX, RIS o CSL-JSON
 	Paste Clipboard Item	Pegar elemento del portapapeles
 	Paste Formatting	Pegar formato
 	Paste function:	Pegar función:
@@ -1574,24 +1832,30 @@
 	Paste: Keep Text Only	Pegar: mantener solo el texto
 	Paste: Merge Formatting	Pegar: combinar formato
 	Pastes the clipboard's picture.	Pega la imagen del portapapeles.
+	Paste…	Pegar texto…
 	Paused	En pausa
 	PDF document (*.pdf)	Documento PDF (*.pdf)
 	Pens	Plumas
 	People	Personas
 	Periodical	Publicación periódica
+	Persian	persa
 	Personal	Personal
 	Personal Templates	Plantillas personales
 	Personalize	Personalizar
+	Peru	Perú
+	Philippines	Filipinas
 	Phonetic Guide	Guía fonética
 	pi	pi
 	Pi Over 2	Pi sobre 2
 	Pick a custom group (New Group makes one)	Elija un grupo personalizado (Nuevo grupo crea uno)
 	Pick a field from the list	Elige un campo de la lista
+	Pick the font files:	Elige los archivos de la fuente:
 	Picture	Imagen
 	Picture Border	Borde de imagen
 	Picture Content Control	Control de contenido de imagen
 	Picture Format	Formato de imagen
 	Picture Styles	Estilos de imagen
+	Picture watermark	Marca de agua de imagen
 	Pictures	Imágenes
 	Pie	Circular
 	Place in This Document	Lugar de este documento
@@ -1603,8 +1867,12 @@
 	Plus Equal	Más igual
 	Points and above	puntos o más
 	Polish	Polaco
+	Polish Typography	Pulir tipografía
+	Polish typography	Pulir la tipografía
+	Portugal	Portugal
 	Portuguese (Brazil)	Portugués (Brasil)
 	Portuguese (Portugal)	Portugués (Portugal)
+	Possible spelling mistake	Posible error ortográfico
 	Postal Code	Código postal
 	Power series of (1+x)ⁿ	Serie de potencias de (1+x)ⁿ
 	Preferred width:	Ancho preferido:
@@ -1621,6 +1889,7 @@
 	Previous Section	Sección anterior
 	Previous Sentence	Frase anterior
 	Previous sentence	Frase anterior
+	Previous sheet	Hoja anterior
 	Print Documents	Imprimir documentos
 	Print Documents…	Imprimir documentos…
 	Print failed: the printing worker stopped.	La impresión falló: el proceso de impresión se detuvo.
@@ -1636,6 +1905,7 @@
 	Print\nLayout	Diseño de\nimpresión
 	Printer default	Valor predeterminado de la impresora
 	Printer discovery failed.	No se pudieron encontrar impresoras.
+	Printing cancelled. Nothing was sent to the printer.	Impresión cancelada. No se envió nada a la impresora.
 	Privacy for this document	Privacidad de este documento
 	Privacy Options	Opciones de privacidad
 	Privacy Settings	Configuración de privacidad actual
@@ -1647,20 +1917,30 @@
 	Product with Subscript-Superscript Limits	Producto con límites en subíndice y superíndice
 	Products and Coproducts	Productos y coproductos
 	Professional	Profesional
+	Project proposal	Propuesta de proyecto
 	Promote	Promover
 	Promote to Heading 1	Promover a Título 1
+	Proof	Demostración
 	Proofing	Revisión
 	Proofing Issues	Problemas de revisión
 	Proofing language	Idioma de revisión
+	Property names are 1–{max} characters.	Los nombres de propiedad tienen de 1 a {max} caracteres.
+	Property values are at most {max} bytes.	Los valores de propiedad tienen como máximo {max} bytes.
+	Proposition	Proposición
 	Protect Document	Proteger documento
 	pt	pt
 	Publisher	Editorial
+	Puerto Rico	Puerto Rico
 	Put the caret in a content control first.	Coloque primero el cursor en un control de contenido.
+	Put the caret where it goes and use References > Table of Contents	Pon el cursor donde vaya y usa Referencias > Tabla de contenido
 	Put the default commands back on the Quick Access Toolbar?	¿Volver a poner los comandos predeterminados en la barra de herramientas de acceso rápido?
+	Qatar	Catar
 	Quadratic Root	Raíces de la ecuación de segundo grado
 	Quick Access Toolbar	Barra de herramientas de acceso rápido
 	Quick Parts	Elementos rápidos
 	Quick Tables	Tablas rápidas
+	Quit	Salir
+	Quotation marks, dashes and spaces are in order.	Las comillas, los guiones y los espacios están en orden.
 	Quote	Cita
 	Radical	Radical
 	Radical with Degree	Radical con índice
@@ -1676,6 +1956,7 @@
 	Reading Highlight	Resaltado de lectura
 	Reading Line Spacing	Interlineado de lectura
 	Reading Mode	Modo lectura
+	Reading Page Color	Color de la página de lectura
 	Reading Speed	Velocidad de lectura
 	Reading Text Size	Tamaño del texto de lectura
 	Reads the clipboard's rich text and keeps its formatting.	Lee el texto enriquecido del portapapeles y conserva su formato.
@@ -1683,15 +1964,21 @@
 	Recent documents to show:	Documentos recientes que mostrar:
 	Recently Used Fonts	Fuentes usadas recientemente
 	Recently used symbols:	Símbolos usados recientemente:
+	Recipe	Receta
 	Recipient List	Lista de destinatarios
 	Recipient lists	Listas de destinatarios
 	Recipients: {count}	Destinatarios: {count}
 	Recolor a one-color picture, such as an icon	Cambiar el color de una imagen de un solo color, como un icono
 	Recolor Selected Ink	Cambiar el color de la tinta seleccionada
 	Record Macro	Grabar macro
+	Record…	Grabar…
 	Recover Unsaved Documents	Recuperar documentos sin guardar
+	Recovery copy	Copia de recuperación
+	Recovery is disabled while this document has a password.	La recuperación está desactivada mientras este documento tenga contraseña.
 	Red:	Rojo:
 	Reduce Hanging Indent	Reducir sangría francesa
+	Refer to it with References > Cross-reference	Menciónalo en Referencias > Referencia cruzada
+	Reference type:	Tipo de referencia:
 	References	Referencias
 	Reflection	Reflejo
 	Refresh printers	Actualizar impresoras
@@ -1701,21 +1988,31 @@
 	Regular expressions	Expresiones regulares
 	Reject	Rechazar
 	Reject All Changes	Rechazar todos los cambios
+	Reject All Changes and Stop Tracking	Rechazar todos los cambios y dejar de controlarlos
+	Reject and Move to Next	Rechazar y pasar al siguiente
 	Reject Change	Rechazar cambio
 	Relationship	Relación
 	Relative to original picture size	Relativo al tamaño original de la imagen
+	Remark	Observación
 	Remove Added Font	Quitar fuente agregada
 	Remove Background	Quitar fondo
 	Remove condition	Quitar condición
 	Remove Content Control	Quitar control de contenido
 	Remove every custom shortcut and restore the built-in keys?	¿Quitar todos los métodos abreviados personalizados y restaurar las teclas integradas?
 	Remove every custom tab and group and show all tabs again?	¿Quitar todas las pestañas y grupos personalizados y volver a mostrar todas las pestañas?
+	Remove Extra Spaces	Quitar espacios adicionales
+	Remove Extra Spaces in the Whole Document	Quitar los espacios adicionales de todo el documento
 	Remove field	Quitar campo
 	Remove Footer	Quitar pie de página
+	Remove from list	Quitar de la lista
 	Remove from Quick Access Toolbar	Quitar de la barra de herramientas de acceso rápido
 	Remove gradient stop	Quitar punto de degradado
 	Remove Header	Quitar encabezado
 	Remove Hyperlink	Quitar hipervínculo
+	Remove Language Pack	Quitar paquete de idioma
+	Remove Leading Spaces	Quitar espacios iniciales
+	Remove Leading Spaces in the Whole Document	Quitar los espacios iniciales de todo el documento
+	Remove Line Breaks	Quitar saltos de línea
 	Remove my name from comments, changes and file properties when saving	Quitar mi nombre de los comentarios, los cambios y las propiedades del archivo al guardar
 	Remove Password	Quitar contraseña
 	Remove Pen	Quitar pluma
@@ -1726,14 +2023,8 @@
 	Remove Table of Contents	Quitar tabla de contenido
 	Remove the control once edited	Quitar el control al editarlo
 	Remove Watermark	Quitar marca de agua
-	No watermark	Sin marca de agua
-	Picture watermark	Marca de agua de imagen
-	Text watermark	Marca de agua de texto
-	Select Picture…	Seleccionar imagen…
-	Washout	Descolorido
-	Semitransparent	Semitransparente
-	Transparency:	Transparencia:
-	Select a picture first.	Seleccione primero una imagen.
+	Removed {count} documents from the recent list	Se quitaron {count} documentos de la lista de recientes
+	Removed {name} from the recent list	Se quitó {name} de la lista de recientes
 	Rename Document	Cambiar nombre del documento
 	Reopen	Reabrir
 	Repeat as header row on each page	Repetir como fila de encabezado en cada página
@@ -1742,9 +2033,11 @@
 	Replace All	Reemplazar todo
 	Replace as you type	Reemplazar mientras escribe
 	Replace Document Text	Reemplazar texto del documento
+	Replace it with your own text	Sustitúyelo por tu propio texto
 	Replace text as you type	Reemplazar texto mientras escribe
 	Replace with:	Reemplazar por:
 	Replay	Reproducir
+	Report a problem	Informar de un problema
 	Research	Investigación
 	Researcher	Investigador
 	Researcher needs an online service; Letra keeps your documents offline.	Investigador necesita un servicio en línea; Letra mantiene tus documentos sin conexión.
@@ -1758,6 +2051,7 @@
 	Reset tips	Restablecer consejos
 	Reset to Normal	Restablecer a Normal
 	Reset\nGraphic	Restablecer\ngráfico
+	Resize Pane	Cambiar tamaño del panel
 	Resize Table by Dragging	Cambiar tamaño de tabla arrastrando
 	Resolve	Resolver
 	Resolved	Resuelto
@@ -1765,6 +2059,7 @@
 	Restart Each Page	Reiniciar en cada página
 	Restart Each Section	Reiniciar en cada sección
 	Restart list after:	Reiniciar lista después de:
+	Restore opens an unsaved copy. Your original file stays unchanged.	Restaurar abre una copia sin guardar. Tu archivo original no cambia.
 	Restrict Editing	Restringir edición
 	Restrict\nEditing	Restringir\nedición
 	Results	Resultados
@@ -1809,7 +2104,9 @@
 	Rows & Columns	Filas y columnas
 	Ruby text:	Texto ruby:
 	Rules	Reglas
+	Run	Ejecutar
 	Run-in	Continuo
+	Russia	Rusia
 	Résumé	Currículum
 	SAMPLE	MUESTRA
 	Sat:	Sat.:
@@ -1819,23 +2116,36 @@
 	Save the document to turn on AutoSave	Guarda el documento para activar el autoguardado
 	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	Guarda el documento para activar el autoguardado (un archivo que solo has abierto no se reescribe hasta que lo guardes)
 	Save these pages as PDF…	Guardar estas páginas como PDF…
+	Save to My library	Guardar en Mi biblioteca
+	Saved to My library	Guardada en Mi biblioteca
 	Saved. Saved again. Still saved. It's very saved.	Guardado. Guardado otra vez. Sigue guardado. Está guardadísimo.
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	Guarda una plantilla .dotx en su carpeta de plantillas. Aparece en Archivo › Nuevo, en Personal.
 	Saving {name} was cancelled, so it is still open and nothing was lost.	Se canceló el guardado de {name}; sigue abierto y no se perdió nada.
 	Sayings	Ocurrencias
 	Sayings:	Frases:
 	Scale Drawing	Escalar dibujo
+	Scale Font Sizes	Escalar tamaños de fuente
+	Scale to paper size	Ajustar al tamaño del papel
 	Scatter	Dispersión
+	School textbook	Libro de texto
+	Scientific paper	Artículo científico
+	Scientific paper (two columns)	Artículo científico (dos columnas)
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Solo en pantalla. Los fondos del documento, la impresión y las exportaciones conservan sus colores. La página oscura y los colores explícitos del Modo lectura tienen prioridad.
+	Screen Paper Color	Color del papel en pantalla
+	Screen paper color:	Color del papel en pantalla:
 	Script	Índice
 	Scripts	Índices
 	Scroll ribbon left	Desplazar la cinta a la izquierda
 	Scroll ribbon right	Desplazar la cinta a la derecha
+	Scrolling	Desplazamiento
+	Search by author, title, year, DOI or tag	Buscar por autor, título, año, DOI o etiqueta
 	Search Commands	Buscar comandos
 	Search commands and help	Buscar comandos y ayuda
 	Search document	Buscar en el documento
 	Search for templates	Buscar plantillas
 	Search icons	Buscar iconos
 	Search Options	Opciones de búsqueda
+	Search:	Buscar:
 	Secant Function	Función secante
 	Section 1.01	Sección 1.01
 	Section Break	Salto de sección
@@ -1848,23 +2158,31 @@
 	See	Véase
 	select a chart first	seleccione primero un gráfico
 	select a connector first	seleccione primero un conector
+	select a diagram first	selecciona primero un diagrama
 	select a drawing canvas first	seleccione primero un lienzo de dibujo
 	select a floating picture or shape first	seleccione primero una imagen o forma flotante
 	select a group first	seleccione primero un grupo
 	select a picture first	seleccione primero una imagen
+	Select a picture first.	Seleccione primero una imagen.
 	select a picture or shape first	seleccione primero una imagen o forma
 	Select a picture, shape, chart or table to describe it.	Seleccione una imagen, forma, gráfico o tabla para describirlo.
+	Select a place in this document:	Selecciona un lugar de este documento:
 	Select a printer	Selecciona una impresora
+	Select a property to change.	Selecciona una propiedad para cambiarla.
 	select a shape first	seleccione primero una forma
+	select a shape or decorative text first	selecciona primero una forma o texto decorativo
 	Select a shape, text box or drawing canvas to format its fill.	Seleccione una forma, un cuadro de texto o un lienzo de dibujo para dar formato a su relleno.
 	select a SmartArt graphic first	seleccione primero un gráfico SmartArt
+	Select a source to see how it is cited and listed in the current style.	Elige una fuente para ver cómo se cita y se lista en el estilo actual.
 	select a text box first	seleccione primero un cuadro de texto
 	select a text box linked to another first	seleccione primero un cuadro de texto vinculado a otro
+	Select Canvas Member	Seleccionar elemento del lienzo
 	Select Cell	Seleccionar celda
 	Select Column	Seleccionar columna
 	Select Heading and Content	Seleccionar título y contenido
 	Select Line	Seleccionar línea
 	Select Paragraph	Seleccionar párrafo
+	Select Picture…	Seleccionar imagen…
 	Select Range	Seleccionar intervalo
 	Select Recipients	Seleccionar destinatarios
 	select recipients first	seleccione primero los destinatarios
@@ -1884,36 +2202,46 @@
 	Selected Fields	Campos seleccionados
 	Selected text	Texto seleccionado
 	Selection Pane	Panel de selección
+	Semitransparent	Semitransparente
 	Send Backward	Enviar hacia atrás
 	Send the document straight to the system print dialog, or save a copy in another format below.	Envía el documento directamente al cuadro de diálogo de impresión del sistema o guarda una copia en otro formato a continuación.
 	Sentence	Frase
 	Sentence case.	Mayúscula inicial de oración.
+	Separate Paragraphs	Separar párrafos
 	Separate text at	Separar texto en
+	Separate text with	Separar el texto con
 	Separator:	Separador:
+	Sepia	Sepia
 	Sequence name:	Nombre de la secuencia:
 	Serbian (Cyrillic)	Serbio (cirílico)
 	Serbian (Latin)	Serbio (latino)
 	Series name	Nombre de la serie
 	Series {n}	Serie {n}
 	Set As Default	Establecer como predeterminado
+	Set as default	Establecer como predeterminado
 	Set As Default (Font)	Establecer como predeterminado (Fuente)
 	Set As Default (Page Setup)	Establecer como predeterminado (Configurar página)
 	Set As Default (Paragraph)	Establecer como predeterminado (Párrafo)
+	Set as Default Language	Establecer como idioma predeterminado
 	Set Caret	Colocar el cursor
 	Set Character Formatting	Establecer formato de carácter
 	Set Date	Establecer fecha
 	Set Equation	Establecer ecuación
+	Set it in File > Info	Defínelo en Archivo > Información
+	Set left- and first-indent with tabs and backspaces	Establecer sangría izquierda y de primera línea con tabulaciones y retrocesos
 	Set Numbering Value	Establecer valor de numeración
 	Set Paragraph Formatting	Establecer formato de párrafo
 	Set Proofing Language…	Establecer idioma de revisión…
+	Set the colors in the Text Pane to use custom colors.	Configura los colores en el Panel de texto para usar colores personalizados.
 	Setting:	Valor:
 	Shading	Sombreado
 	Shadow, glow and soft edges	Sombra, resplandor y bordes suaves
+	Shape color	Color de la forma
 	Shape Fill	Relleno de forma
 	Shape Format	Formato de forma
 	Shape Outline	Contorno de forma
 	Shape Styles	Estilos de forma
-	{key} starts a new line without starting a new paragraph.	{key} empieza una línea nueva sin empezar un párrafo nuevo.
+	Sheet {page} of {pages}	Hoja {page} de {pages}
 	Shift+Tab	Mayús+Tab
 	Shipping labels	Etiquetas de envío
 	Shortcut key:	Atajo de teclado:
@@ -1962,6 +2290,8 @@
 	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	Mostrar u ocultar ¶ ({key}) muestra los espacios, tabulaciones y saltos que se esconden en tu texto.
 	Show\nComments	Mostrar\ncomentarios
 	Showing the first {count} items.	Se muestran los primeros {count} elementos.
+	Shown as {fonts} · {publisher}	Se muestra como {fonts} · {publisher}
+	Shown in substitute fonts. Click for details.	Se muestra con fuentes sustitutas. Haz clic para ver los detalles.
 	Shows a tree: each item below the item it belongs to.	Muestra un árbol: cada elemento debajo del elemento al que pertenece.
 	Shows items around a central idea: the first item is the centre.	Muestra elementos alrededor de una idea central: el primer elemento es el centro.
 	Shows items of equal weight as blocks in rows.	Muestra elementos de igual peso como bloques en filas.
@@ -1979,6 +2309,7 @@
 	Sine and cosine series of f(x)	Serie de senos y cosenos de f(x)
 	Sine Function	Función seno
 	Sine theta	Seno de theta
+	Singapore	Singapur
 	Single	Sencillo
 	Single Brackets	Corchetes simples
 	Single Closing Quote	Comilla simple de cierre
@@ -2004,6 +2335,8 @@
 	Skip Record If…	Omitir registro si…
 	Slant Down	Inclinación hacia abajo
 	Slant Up	Inclinación hacia arriba
+	Slovak	eslovaco
+	Slovenian	esloveno
 	Small caps	Versalitas
 	Small change	Pequeña variación
 	Smart quotes instead of straight quotes	Comillas tipográficas en lugar de rectas
@@ -2013,17 +2346,21 @@
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	Desplazamiento y zoom suaves, y menús y botones que aparecen gradualmente. Con «Desactivado», cada cambio se muestra al instante.
 	Soft Edges	Bordes suaves
 	Soft Glow	Resplandor suave
+	Soft gray	Gris suave
+	Soft green	Verde suave
 	Solid Accent	Color de énfasis sólido
 	Solid fill	Relleno sólido
 	Sometimes	A veces
 	Sort by:	Ordenar por:
 	Sort order:	Orden:
 	Sort Recipients	Ordenar destinatarios
+	Source code	Código fuente
 	Source code: github.com/storytold/wordcraft	Código fuente: github.com/storytold/wordcraft
 	Source Manager	Administrador de fuentes
 	Source type:	Tipo de fuente:
 	Sources in this document:	Fuentes de este documento:
 	South	Sur
+	South Africa	Sudáfrica
 	Space	Espacio
 	Space after	Espacio posterior
 	Space after: {pt} pt	Espacio posterior: {pt} pt
@@ -2031,8 +2368,11 @@
 	Space before/after:	Espacio antes y después:
 	Space before: {pt} pt	Espacio anterior: {pt} pt
 	Spacing (pt):	Espaciado (pt):
+	Spain	España
+	Spanish (Latin America)	Español (Latinoamérica)
 	Spanish (Mexico)	Español (México)
 	Spanish (Spain)	Español (España)
+	Spanish (Uruguay)	Español (Uruguay)
 	Sparse Matrices	Matrices dispersas
 	Special Characters	Caracteres especiales
 	Specify height:	Especificar alto:
@@ -2043,6 +2383,8 @@
 	Spelling Suggestions	Sugerencias ortográficas
 	Spike	Acumulador
 	Split Cells	Dividir celdas
+	Split it where the idea changes	Divídelo donde cambie la idea
+	Split Lines into Paragraphs	Dividir líneas en párrafos
 	Split Table	Dividir tabla
 	Spreadsheet Table	Tabla de hoja de cálculo
 	Square Root	Raíz cuadrada
@@ -2061,12 +2403,16 @@
 	Start Mail\nMerge	Iniciar combinación\nde correspondencia
 	Start-up	Inicio de la aplicación
 	State	Estado o provincia
+	Status bar	Barra de estado
+	Status bar count:	Recuento en la barra de estado:
 	Still there? I can hear you thinking.	¿Sigues ahí? Te oigo pensar.
 	Stop Protection	Detener protección
 	Stop Reading	Detener la lectura
+	Stop Recording	Detener grabación
 	Stopped	Detenido
 	Straight Arrow Connector	Conector recto de flecha
 	Straight Connector	Conector recto
+	Strict Export Report	Informe de exportación estricta
 	Stroke {n} of {total}	Trazo {n} de {total}
 	Strong	Fuerte
 	Structure Actions	Acciones de estructura
@@ -2074,11 +2420,14 @@
 	Studio cover	Portada de Studio
 	Studio handbook (sample)	Manual de Studio (ejemplo)
 	Style based on:	Estilo basado en:
+	Style Color	Color del estilo
+	Style guide	Guía de estilo
 	Style Inspector	Inspector de estilos
 	Style name:	Nombre del estilo:
 	Style Set	Conjunto de estilos
 	Style: {style}	Estilo: {style}
 	Styles Pane	Panel de estilos
+	Styles Pane Position	Posición del panel de estilos
 	Styles:	Estilos:
 	Subentry:	Subentrada:
 	Submit print job	Enviar trabajo de impresión
@@ -2089,6 +2438,7 @@
 	Subtle Emphasis	Énfasis sutil
 	Subtle Reference	Referencia sutil
 	Suggested	Sugerencias
+	Suggestions	Sugerencias
 	Sum	Suma
 	Sum of cosines	Suma de cosenos
 	Sum or difference of sines	Suma o diferencia de senos
@@ -2104,11 +2454,18 @@
 	Surface Integral	Integral de superficie
 	Surface Integral with Limits	Integral de superficie con límites
 	Surface Integral with Stacked Limits	Integral de superficie con límites apilados
+	Swahili	suajili
 	Swap footnotes and endnotes	Intercambiar notas al pie y notas finales
 	Swedish	Sueco
 	Switch Modes	Cambiar de modo
+	Switch Windows	Cambiar ventanas
 	Switch\nModes	Cambiar\nde modo
+	Switch\nWindows	Cambiar\nventanas
+	Switzerland	Suiza
+	Synchronous Scrolling	Desplazamiento sincrónico
 	Synonyms	Sinónimos
+	Syria	Siria
+	System dictionary	Diccionario del sistema
 	Tab	Tabulador
 	Tab Character	Carácter de tabulación
 	Tab character	Carácter de tabulación
@@ -2136,12 +2493,17 @@
 	Tabs…	Tabulaciones…
 	Tabular List	Lista tabular
 	Tag	Etiqueta
+	Taiwan	Taiwán
 	Take the last match on the page	Tomar la última coincidencia de la página
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Tómate tu tiempo. La página no se va a ninguna parte. Yo tampoco. Nunca.
+	Tamil	tamil
 	Tangent formula	Fórmula de la tangente
 	Tangent Function	Función tangente
 	TC entry fields	Campos de entrada TC
+	Teal	Verde azulado
 	Technology	Tecnología
+	Tell me when a document's missing fonts can be downloaded	Avisarme cuando se puedan descargar las fuentes que faltan de un documento
+	Template text is still here: "{text}"	Aún queda texto de la plantilla: «{text}»
 	Templates and Add-ins	Plantillas y complementos
 	Templates you save in your templates folder show up here.	Las plantillas que guarde en su carpeta de plantillas aparecen aquí.
 	Text Box	Cuadro de texto
@@ -2153,33 +2515,44 @@
 	Text Fill	Relleno de texto
 	Text from File	Texto desde archivo
 	Text Highlight Color	Color de resaltado de texto
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	El texto en una fuente que falta se muestra con otra fuente, así que puede no verse como se escribió. Las descargas son gratuitas.
 	Text indent at:	Sangría de texto en:
 	Text of the nearest paragraph with a given style (running headers)	Texto del párrafo más cercano con un estilo dado (encabezados variables)
 	Text Outline	Contorno de texto
 	Text over Colon Equal	Texto sobre dos puntos igual
 	Text over Equal	Texto sobre igual
 	Text Pane	Panel de texto
+	Text properties only: Word's number, date and yes-no types aren't offered.	Solo propiedades de texto: no se ofrecen los tipos de número, fecha y sí/no de Word.
+	Text Size	Tamaño del texto
 	Text size	Tamaño del texto
 	Text snaps to characters	El texto se ajusta a los caracteres
 	Text to display:	Texto que mostrar:
+	Text watermark	Marca de agua de texto
 	Text Wrapping	Ajuste de texto
 	Text\nBox	Cuadro de\ntexto
 	Text\nDirection	Dirección del\ntexto
+	Thai	tailandés
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Ese formato no conserva todo, así que el documento sigue abierto. Guárdalo como documento de Word (.docx) para continuar.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	La contraseña no es correcta. Revísala (distingue mayúsculas de minúsculas) e inténtalo de nuevo.
+	The citation "{tag}" has no source in the list	La cita «{tag}» no tiene fuente en la lista
 	The clipboard is empty.	El portapapeles está vacío.
 	the Clipboard pane is empty	el panel Portapapeles está vacío
 	the cursor isn't in a table	el cursor no está en una tabla
 	The date it is today	La fecha de hoy
+	The document has no author in its properties	El documento no tiene autor en sus propiedades
 	The document has no bookmarks yet.	El documento aún no tiene marcadores.
+	The document has no title in its properties	El documento no tiene título en sus propiedades
 	the document is protected	el documento está protegido
 	The document is read only, except for regions marked editable.	El documento es de solo lectura, salvo las regiones marcadas como editables.
+	The document or selection changed. Check again to continue.	El documento o la selección han cambiado. Vuelve a revisar para continuar.
 	The document will be saved with a password. Save it to protect it.	El documento se guardará con contraseña. Guárdalo para protegerlo.
 	The document you are editing keeps the names and dates; only the saved file leaves them out.	El documento que editas conserva los nombres y las fechas; solo el archivo guardado los omite.
+	The heading "{text}" ends with a full stop	El título «{text}» termina en punto
 	The margins don't fit on a page this size; make the margins smaller first.	Los márgenes no caben en una página de este tamaño; reduzca primero los márgenes.
 	The measurement must be between {min} and {max}.	La medida debe estar entre {min} y {max}.
 	The new style takes the formatting of the current paragraph.	El nuevo estilo toma el formato del párrafo actual.
 	The Normal template couldn't be read, so this document uses Letra's built-in formatting.	No se pudo leer la plantilla Normal, así que este documento usa el formato integrado de Letra.
+	The number must be a divisor of {max}.	El número debe ser un divisor de {max}.
 	The number must be between 1 and {max}.	El número debe estar entre 1 y {max}.
 	the paragraph is empty	el párrafo está vacío
 	the paragraph starts with a space	el párrafo empieza con un espacio
@@ -2187,16 +2560,25 @@
 	The password is removed. Save the document to keep the change.	Se quitó la contraseña. Guarda el documento para conservar el cambio.
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	La impresora, la impresión a doble cara y las páginas por hoja se eligen en ese cuadro de diálogo.
 	The recipient-list field that fills each part of an address block and greeting line.	El campo de la lista de destinatarios que rellena cada parte del bloque de dirección y la línea de saludo.
+	The source "{text}" is never cited	La fuente «{text}» no se cita nunca
+	The spelling and grammar check is complete.	La revisión de ortografía y gramática ha terminado.
+	The spelling and hyphenation data Letra uses, and their licences.	Los datos de ortografía y separación silábica que usa Letra, y sus licencias.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	No se pudo leer el diccionario ortográfico de {language}, así que no se revisa. Archivo: {file}. Motivo: {reason}
 	the Spike is empty	el acumulador está vacío
 	The system file dialog isn't available, so Letra shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	El cuadro de diálogo de archivos del sistema no está disponible, así que Letra muestra el suyo. Para usar el del sistema, instala un portal selector de archivos (como xdg-desktop-portal-gtk) o zenity.
 	The text at the insertion point is marked Do not check spelling or grammar.	El texto en el punto de inserción está marcado como: No revisar la ortografía ni la gramática.
+	The text cites sources but has no bibliography	El texto cita fuentes pero no tiene bibliografía
 	The time right now	La hora actual
 	Theme Colors	Colores del tema
 	Theme Fonts	Fuentes del tema
 	Theme List	Lista de temas
 	Themes	Temas
+	Then add it to Letra	Después, añádela a Letra
 	Then by	Luego por
 	Then insert:	Entonces insertar:
+	Theorem	Teorema
+	Theorems	Teoremas
+	There are no macros yet. Record one to add it here.	Aún no hay macros. Graba una para añadirla aquí.
 	there is no ink to replay	no hay tinta que reproducir
 	there is nothing to undo	no hay nada que deshacer
 	there's no citation after the caret	no hay ninguna cita después del cursor
@@ -2204,9 +2586,14 @@
 	These marks show even when Show/Hide ¶ is off.	Estas marcas se muestran aunque Mostrar u ocultar ¶ esté desactivado.
 	These merge fields aren't in the recipient list:	Estos campos de combinación no están en la lista de destinatarios:
 	These settings will be used for new documents.	Esta configuración se usará para los documentos nuevos.
+	Thesis / final project	Tesis / TFG
 	Thick	Gruesa
+	This cannot be undone. Your original file stays unchanged.	No se puede deshacer. Tu archivo original no cambia.
 	this chart was made in another program: Letra shows it but can't edit it	este gráfico se creó en otro programa: Letra lo muestra pero no puede editarlo
+	this diagram can't be edited	este diagrama no se puede editar
+	this diagram was made in another program: Letra shows it but can't edit it	este diagrama se creó en otro programa: Letra lo muestra, pero no puede editarlo
 	This document	Este documento
+	This document has no custom properties.	Este documento no tiene propiedades personalizadas.
 	This document only?	¿Solo este documento?
 	This field has no options.	Este campo no tiene opciones.
 	This folder can't be read: {error}	No se puede leer esta carpeta: {error}
@@ -2224,9 +2611,13 @@
 	Through	Transparente
 	Tight	Ajustado
 	Tilde	Tilde
+	Times 10, single spaced, narrow margins	Times 10, interlineado sencillo, márgenes estrechos
+	Times 12, 1.5 spacing, justified, 3 cm binding margin	Times 12, interlineado 1,5, justificado, margen de encuadernación de 3 cm
+	Times 12, double spaced, indented paragraphs, 1 in margins	Times 12, interlineado doble, párrafos con sangría, márgenes de 1 pulgada
 	Tip	Consejo
 	Tips ({n})	Sugerencias ({n})
 preview	Title	Título
+	title	título
 	Title Bar	Barra de título
 	Title from the document properties	El título del documento
 	Title:	Título:
@@ -2245,8 +2636,10 @@ preview	Title	Título
 	Top Left Cell	Celda superior izquierda
 	Top Margin	Margen superior
 	Top of Page	Parte superior de la página
+	Top of the Document	Principio del documento
 	Top Right Cell	Celda superior derecha
 	Total Row	Fila de totales
+	Touchpad scroll speed:	Velocidad de desplazamiento del panel táctil:
 	Track Changes	Control de cambios
 	Track Changes Options	Opciones de control de cambios
 	Track Changes: On	Control de cambios: activado
@@ -2257,6 +2650,7 @@ preview	Title	Título
 	Tracking	Seguimiento
 	Trademark	Marca comercial
 	Trademark Sign	Signo de marca comercial
+	Transparency:	Transparencia:
 	Transport	Transporte
 	Triangle Down	Triángulo hacia abajo
 	Triangle Up	Triángulo hacia arriba
@@ -2269,6 +2663,8 @@ preview	Title	Título
 	Trust Center	Centro de confianza
 	Tue	Mar
 	Turkish	Turco
+	turn on View Side by Side first	activa primero Ver en paralelo
+	Turquoise	Turquesa
 	Two	Dos
 	Two-sided printing	Impresión a doble cara
 	Two-sided: long edge	Doble cara: borde largo
@@ -2276,6 +2672,8 @@ preview	Title	Título
 	Type +2 or -1 to move from the page you are on.	Escribe +2 o -1 para moverte desde la página actual.
 	Type a command, e.g. "insert table"	Escribe un comando, p. ej. «insertar tabla»
 	Type a New List…	Escribir una lista nueva…
+	Type a page number, or +2 / -1.	Escribe un número de página, o +2 / -1.
+	Type a size in any unit, such as 3 cm or 300 px.	Escribe un tamaño en cualquier unidad, como 3 cm o 300 px.
 	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	Escribe un tamaño en cualquier unidad, como 5 cm o 300 px. El otro lado se ajusta, así que la imagen conserva sus proporciones.
 	Type at least one recipient.	Escribe al menos un destinatario.
 	Type Character Code	Escribir código de carácter
@@ -2289,6 +2687,9 @@ preview	Title	Título
 	Type the password to stop the protection.	Escribe la contraseña para detener la protección.
 	Type the recipients, or load them from a file.	Escribe los destinatarios o cárgalos desde un archivo.
 	Typing replaces selected text	Lo que escribes reemplaza el texto seleccionado
+	Typography	Tipografía
+	U.A.E.	Emiratos Árabes Unidos
+	Ukraine	Ucrania
 	Ukrainian	Ucraniano
 	Unchecked symbol	Símbolo sin marcar
 	Underbar	Barra inferior
@@ -2308,11 +2709,16 @@ preview	Title	Título
 	Union with Plus	Unión con signo más
 	Union with Subscript-Superscript Limits	Unión con límites en subíndice y superíndice
 	Unions and Intersections	Uniones e intersecciones
+	United Kingdom	Reino Unido
+	United States	Estados Unidos
+@msg	unknown decorative text style `{id}`	estilo de texto decorativo desconocido `{id}`
 	Unlink Fields	Desvincular campos
 	Unlink\nCitations	Desvincular\ncitas
 	Unlock Fields	Desbloquear campos
 	Up Diagonal Dots	Puntos diagonales hacia arriba
 	Up one level	Subir un nivel
+	Update automatically	Actualizar automáticamente
+	Update check is not supported in the web browser.	La búsqueda de actualizaciones no está disponible en el navegador web.
 	Update Field	Actualizar campo
 	Update fields before printing	Actualizar campos antes de imprimir
 	Update Index	Actualizar índice
@@ -2322,13 +2728,16 @@ preview	Title	Título
 	Update Table of Figures	Actualizar tabla de ilustraciones
 	Update to Match	Actualizar para que coincida
 	Update to Match Selection	Actualizar para que coincida con la selección
+	Updates are off in this window: Letra was started with another program's AppImage settings. Start Letra from its own menu entry to update it.	Las actualizaciones están desactivadas en esta ventana: Letra se inició con los ajustes de AppImage de otro programa. Inicia Letra desde su propia entrada de menú para actualizarla.
 	URGENT	URGENTE
 	URL	URL
+	Uruguay	Uruguay
 	Use an Existing List…	Usar una lista existente…
 	Use system setting	Usar la configuración del sistema
 	Use the browser's full screen (F11)	Use la pantalla completa del navegador (F11)
 	Use the current style set and theme for all new documents?	¿Usar el conjunto de estilos y el tema actuales para todos los documentos nuevos?
 	Use the Insert key to switch overtype on and off	Usar la tecla Insert para activar y desactivar la sobrescritura
+	Use the next level down, so the outline has no gap	Usa el nivel siguiente, para que el esquema no tenga saltos
 	Use this formatting as the default for:	Usar este formato como predeterminado para:
 	Use wildcards	Usar caracteres comodín
 	User Name	Nombre de usuario
@@ -2336,13 +2745,17 @@ preview	Title	Título
 	User templates:	Plantillas de usuario:
 	Vector A	Vector A
 	Vector AB	Vector AB
+	Venezuela	Venezuela
 	Version History	Historial de versiones
 	Version {version} ({build})	Versión {version} ({build})
 	Vertical alignment:	Alineación vertical:
 	Vertical Bars	Barras verticales
 	Vertical Dots	Puntos verticales
+	Vietnamese	vietnamita
 	View Alt Text…	Ver texto alternativo…
+	View and edit the document's custom properties.	Ver y editar las propiedades personalizadas del documento.
 	View Gridlines	Ver líneas de cuadrícula
+	View Side by Side	Ver en paralelo
 	View State	Estado de vista
 	View › Focus hides everything but your words. I'll wait outside.	Vista › Modo concentración oculta todo menos tus palabras. Te espero fuera.
 	Views	Vistas
@@ -2352,15 +2765,19 @@ preview	Title	Título
 	Volume Integral with Limits	Integral de volumen con límites
 	Volume Integral with Stacked Limits	Integral de volumen con límites apilados
 	W:	An.:
+	Wait for the print job to finish submitting before closing.	Espera a que termine de enviarse el trabajo de impresión antes de cerrar.
 	Waiting for the save to finish…	Esperando a que termine de guardarse…
 	Waiting for Zotero…	Esperando a Zotero…
+	Warm cream	Crema cálido
 	Warm Gradient with Outline	Degradado cálido con contorno
 	Warnings ({n})	Advertencias ({n})
+	Washout	Descolorido
 	Weather	Tiempo
 	Web Layout	Diseño web
 	Web page (*.html)	Página web (*.html)
 	Web\nLayout	Diseño\nweb
 	Wed	Mié
+	Welsh	galés
 	West	Oeste
 	When this document was first created	La fecha en que se creó el documento
 	When this document was most recently printed	La fecha en que se imprimió el documento por última vez
@@ -2376,6 +2793,7 @@ preview	Title	Título
 	Widow/Orphan Control	Control de líneas viudas y huérfanas
 	Widow/Orphan control	Control de líneas viudas y huérfanas
 	Width and spacing	Ancho y espaciado
+	Window controls:	Controles de ventana:
 	With:	Con:
 	Word 2003 XML Document (*.xml)	Documento XML de Word 2003 (*.xml)
 	Word Count	Recuento de palabras
@@ -2387,22 +2805,25 @@ preview	Title	Título
 	Word XML Document (*.xml)	Documento XML de Word (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Estilos de WordArt
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra es ahora la aplicación predeterminada para los documentos de Word.
 	Words only	Solo palabras
 	Wrap Text	Ajustar texto
 	Wrap Text Sides	Lados del ajuste
 	Wrap\nText	Ajustar\ntexto
 	Write & Insert Fields	Escribir e insertar campos
 	Write a reply	Escribir una respuesta
+	Write the heading or give the paragraph the Normal style	Escribe el título o dale al párrafo el estilo Normal
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	¿Bloqueo de escritor? A mí me ayuda mirar fijamente el cursor. Lleva años guiñándome el ojo.
 	x bar	x con barra
 	Year	Año
+	year	año
 	Yields	Produce
+	You can also right-click the count in the status bar to change it.	También puedes hacer clic derecho en el recuento de la barra de estado para cambiarlo.
 	You haven't saved in a while, and AutoSave is off. Save now?	Hace rato que no guardas y el autoguardado está desactivado. ¿Guardar ahora?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Has empezado una lista. Pulsa Intro dos veces para terminarla, o Retroceso al principio de un elemento para volver a convertirlo en texto.
 	Your changes will be lost if you don't save them.	Si no guardas los cambios, se perderán.
 	Your document is now the most saved document in history.	Tu documento es ya el documento más guardado de la historia.
+	Your languages	Tus idiomas
+	Your own dictionary	Tu propio diccionario
 	Your system doesn't report an animation setting, so animation effects stay on.	Tu sistema no indica ningún ajuste de animación, así que los efectos de animación siguen activados.
 	Your system has animation effects turned off.	Tu sistema tiene desactivados los efectos de animación.
 	Your system has animation effects turned on.	Tu sistema tiene activados los efectos de animación.
@@ -2411,29 +2832,53 @@ preview	Title	Título
 	Zotero: done	Zotero: listo
 	{added}; {count} couldn't be read: {names}	{added}; no se pudieron leer {count}: {names}
 	{added}; {n} skipped (limit {max})	{added}; {n} omitidas (límite {max})
+	{chars} characters	{chars} caracteres
+	{chars} characters (no spaces)	{chars} caracteres (sin espacios)
 	{cols}×{rows} Table	Tabla de {cols}×{rows}
 	{contributors} contributors · {commits} commits	{contributors} colaboradores · {commits} commits
 	{count} items highlighted	{count} elementos resaltados
 	{count} of {total} pages will print	Se imprimirán {count} de {total} páginas
 	{count} of {total} recipients will be merged.	Se combinarán {count} de {total} destinatarios.
+	{field}, record {n}	{field}, registro {n}
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} no está instalada en este equipo, así que su texto se muestra en {shown}. Los saltos de línea y el número de páginas pueden diferir de donde se creó el documento. Si tienes el archivo de la fuente, añádelo con Añadir fuente… al final de esta lista.
 	{group} settings	Ajustes de {group}
+	{key} checks the spelling and grammar of the whole document.	{key} revisa la ortografía y la gramática de todo el documento.
+	{key} counts your words, characters and paragraphs.	{key} cuenta tus palabras, caracteres y párrafos.
+	{key} finds and replaces text, formatting and special characters.	{key} busca y reemplaza texto, formato y caracteres especiales.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} repite tu última acción. Dar formato a diez títulos pasa a ser un clic y nueve toques.
+	{key} starts a new line without starting a new paragraph.	{key} empieza una línea nueva sin empezar un párrafo nuevo.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} empieza una página nueva. Mucho más limpio que pulsar Intro hasta que pase.
+	{key} turns the selected text into a link.	{key} convierte el texto seleccionado en un vínculo.
 	{key}+Click to follow link	{key}+clic para seguir el vínculo
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (predeterminado)
+	{language} (dictionary unreadable)	{language} (diccionario ilegible)
 	{language} (no dictionary)	{language} (sin diccionario)
 	{language} is now the document's default language.	{language} es ahora el idioma predeterminado del documento.
-	{language}: no dictionary found	{language}: no se encontró ningún diccionario
+	{language} proofing isn't installed.	La revisión de {language} no está instalada.
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra todavía no revisa la ortografía ni la gramática en este idioma.
+	{language}: no dictionary found	{language}: no se encontró ningún diccionario
 	{language}: {file}	{language}: {file}
+	{language}: {file} (unreadable: {reason})	{language}: {file} (ilegible: {reason})
 	{names} and {n} more	{names} y {n} más
 	{name}   {height} × {width} in	{name}   {height} × {width} pulg.
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{name} already exists. Choose Save again to replace it.	{name} ya existe. Elige Guardar otra vez para reemplazarlo.
 	{name} is protected with a password.	{name} está protegido con contraseña.
+	{name} options	Opciones de {name}
 	{name} wasn't found.	No se encontró {name}.
 	{n} entries marked.	Entradas marcadas: {n}.
+@plural	{n} font not installed|{n} fonts not installed	{n} fuente no instalada|{n} fuentes no instaladas
 	{n} headings and no table of contents	{n} títulos y ninguna tabla de contenido
+	{n} KB	{n} KB
 	{n} lines	{n} líneas
+	{n} MB	{n} MB
+@plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded	Se puede descargar {n} fuente que falta|Se pueden descargar {n} fuentes que faltan
 	{n} pt	{n} pt
+@plural	{n} typographic detail can be polished|{n} typographic details can be polished	{n} detalle tipográfico se puede pulir|{n} detalles tipográficos se pueden pulir
+	{paper}   {width} × {height}	{paper}   {width} × {height}
+	{selected} of {chars} characters	{selected} de {chars} caracteres
+	{selected} of {chars} characters (no spaces)	{selected} de {chars} caracteres (sin espacios)
 	{selected} of {words} words	{selected} de {words} palabras
 	{size} pt	{size} pt
 	{width} × {height} mm	{width} × {height} mm
@@ -2443,453 +2888,6 @@ preview	Title	Título
 	{words} words! I'd throw confetti but I'd have to clean it up.	¡{words} palabras! Tiraría confeti, pero luego me tocaría recogerlo.
 	{words} words. That's {words} more than I've written today.	{words} palabras. Son {words} más de las que he escrito yo hoy.
 	“{text}” ({row}, {series}) isn't a number.	«{text}» ({row}, {series}) no es un número.
-	✓ None	✓ Ninguno
-	Add a language…	Añadir un idioma…
-	Add a language	Añadir un idioma
-	Your languages	Tus idiomas
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Inglés, los idiomas de este documento y cada paquete de idioma instalado. Los paquetes de idioma añaden diccionarios ortográficos y separación silábica.
-	Set as default	Establecer como predeterminado
-	New blank documents are written in this language	Los documentos en blanco nuevos se escriben en este idioma
-	{language} (default)	{language} (predeterminado)
-	Built in	Integrado
-	Your own dictionary	Tu propio diccionario
-	System dictionary	Diccionario del sistema
-	Not available yet	Aún no disponible
-	Grammar built in	Gramática integrada
-	Install spelling ({size})	Instalar ortografía ({size})
-	Its dictionary couldn't be read: {reason}	No se pudo leer su diccionario: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	La descarga está desactivada. Al hacer clic en «Añadir un idioma…» o «Instalar» se activa: Letra descargará entonces paquetes de idioma y fuentes desde GitHub.
-	Search:	Buscar:
-	Dutch, Nederlands or nl	Neerlandés, Nederlands o nl
-	No languages to show yet.	Aún no hay idiomas que mostrar.
-	No language matches your search.	Ningún idioma coincide con tu búsqueda.
-	An installed Language pack is used after this folder.	Un paquete de idioma instalado se usa después de esta carpeta.
-	Dictionary files	Archivos de diccionario
-	Possible spelling mistake	Posible error ortográfico
-	Gets the list of Language packs, then this language's pack if there is one.	Obtiene la lista de paquetes de idioma y luego el paquete de este idioma, si lo hay.
-	Afrikaans	afrikáans
-	Belarusian	bielorruso
-	Bulgarian	búlgaro
-	Bosnian	bosnio
-	Catalan	catalán
-	Catalan (Valencian)	catalán (valenciano)
-	Welsh	galés
-	Esperanto	esperanto
-	Persian	persa
-	Irish	irlandés
-	Galician	gallego
-	Hungarian	húngaro
-	Armenian	armenio
-	Icelandic	islandés
-	Georgian	georgiano
-	Lithuanian	lituano
-	Latvian	letón
-	Macedonian	macedonio
-	Norwegian (Nynorsk)	noruego (nynorsk)
-	Slovak	eslovaco
-	Slovenian	esloveno
-	Albanian	albanés
-	Swahili	suajili
-	Tamil	tamil
-	Thai	tailandés
-	Vietnamese	vietnamita
-	Set as Default Language	Establecer como idioma predeterminado
-	U.A.E.	Emiratos Árabes Unidos
-	Angola	Angola
-	Argentina	Argentina
-	Austria	Austria
-	Australia	Australia
-	Bosnia and Herzegovina	Bosnia y Herzegovina
-	Belgium	Bélgica
-	Bolivia	Bolivia
-	Brazil	Brasil
-	Belarus	Bielorrusia
-	Canada	Canadá
-	Switzerland	Suiza
-	Chile	Chile
-	China	China
-	Colombia	Colombia
-	Costa Rica	Costa Rica
-	Cuba	Cuba
-	Cabo Verde	Cabo Verde
-	Cyprus	Chipre
-	Germany	Alemania
-	Dominican Republic	República Dominicana
-	Ecuador	Ecuador
-	Egypt	Egipto
-	Spain	España
-	Finland	Finlandia
-	France	Francia
-	United Kingdom	Reino Unido
-	Equatorial Guinea	Guinea Ecuatorial
-	Guatemala	Guatemala
-	Hong Kong SAR	RAE de Hong Kong
-	Honduras	Honduras
-	Ireland	Irlanda
-	India	India
-	Iraq	Irak
-	Italy	Italia
-	Jamaica	Jamaica
-	Jordan	Jordania
-	Kuwait	Kuwait
-	Kazakhstan	Kazajistán
-	Lebanon	Líbano
-	Liechtenstein	Liechtenstein
-	Luxembourg	Luxemburgo
-	Morocco	Marruecos
-	Monaco	Mónaco
-	Montenegro	Montenegro
-	Macao SAR	RAE de Macao
-	Mexico	México
-	Malaysia	Malasia
-	Mozambique	Mozambique
-	Nicaragua	Nicaragua
-	Netherlands	Países Bajos
-	New Zealand	Nueva Zelanda
-	Panama	Panamá
-	Peru	Perú
-	Philippines	Filipinas
-	Puerto Rico	Puerto Rico
-	Portugal	Portugal
-	Paraguay	Paraguay
-	Qatar	Catar
-	Russia	Rusia
-	Singapore	Singapur
-	El Salvador	El Salvador
-	Syria	Siria
-	Taiwan	Taiwán
-	Ukraine	Ucrania
-	United States	Estados Unidos
-	Uruguay	Uruguay
-	Venezuela	Venezuela
-	South Africa	Sudáfrica
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Diagrama
-	Insert Diagram	Insertar diagrama
-	Diagram Design	Diseño de diagrama
-	Diagram Styles	Estilos de diagrama
-	Decorative Text	Texto decorativo
-	Decorative Text Styles	Estilos de texto decorativo
-	select a diagram first	selecciona primero un diagrama
-	this diagram was made in another program: Letra shows it but can't edit it	este diagrama se creó en otro programa: Letra lo muestra, pero no puede editarlo
-	this diagram can't be edited	este diagrama no se puede editar
-@msg	a diagram holds at most {MAX_ITEMS} items	un diagrama admite como máximo {MAX_ITEMS} elementos
-@msg	unknown decorative text style `{id}`	estilo de texto decorativo desconocido `{id}`
-	select a shape or decorative text first	selecciona primero una forma o texto decorativo
-	Arrange All	Organizar todo
-	No other Letra windows are open.	No hay otras ventanas de Letra abiertas.
-	Switch Windows	Cambiar ventanas
-	Switch\nWindows	Cambiar\nventanas
-	Synchronous Scrolling	Desplazamiento sincrónico
-	View Side by Side	Ver en paralelo
-	A free word processor, written in Rust.	Un procesador de textos libre, escrito en Rust.
-	Back	Atrás
-	Licences	Licencias
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Incluye trabajo de código abierto de otros autores; consulta NOTICE.
-	Part of Nodalia	Parte de Nodalia
-	Report a problem	Informar de un problema
-	Source code	Código fuente
-	Window controls:	Controles de ventana:
-	‹ About Letra	‹ Acerca de Letra
-	Keyboard shortcuts	Atajos de teclado
-	Check for updates…	Buscar actualizaciones…
-	Quit	Salir
-	Main menu	Menú principal
-	Screen paper color:	Color del papel en pantalla:
-	Document background	Fondo del documento
-	Soft green	Verde suave
-	Warm cream	Crema cálido
-	Soft gray	Gris suave
-	Status bar count:	Recuento en la barra de estado:
-	You can also right-click the count in the status bar to change it.	También puedes hacer clic derecho en el recuento de la barra de estado para cambiarlo.
-	No new sources in that file	No hay fuentes nuevas en ese archivo
-	Imported 1 source	Se importó 1 fuente
-	Imported {n} sources	Se importaron {n} fuentes
-	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	No se pudo leer el diccionario ortográfico de {language}, así que no se revisa. Archivo: {file}. Motivo: {reason}
-	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the LETRA_DICTIONARIES folder and in the usual system locations.	No hay ningún diccionario ortográfico de {language} instalado, así que no se revisa. Letra busca el diccionario Hunspell {name} en la carpeta LETRA_DICTIONARIES y en las ubicaciones habituales del sistema.
-	{language} (dictionary unreadable)	{language} (diccionario ilegible)
-	Shown in substitute fonts. Click for details.	Se muestra con fuentes sustitutas. Haz clic para ver los detalles.
-	Not installed — shown as	No instalada: se muestra como
-	Text Size	Tamaño del texto
-	{chars} characters	{chars} caracteres
-	{selected} of {chars} characters	{selected} de {chars} caracteres
-	{chars} characters (no spaces)	{chars} caracteres (sin espacios)
-	{selected} of {chars} characters (no spaces)	{selected} de {chars} caracteres (sin espacios)
-	Updates are off in this window: Letra was started with another program's AppImage settings. Start Letra from its own menu entry to update it.	Las actualizaciones están desactivadas en esta ventana: Letra se inició con los ajustes de AppImage de otro programa. Inicia Letra desde su propia entrada de menú para actualizarla.
-	Update check is not supported in the web browser.	La búsqueda de actualizaciones no está disponible en el navegador web.
-	The document or selection changed. Check again to continue.	El documento o la selección han cambiado. Vuelve a revisar para continuar.
-	The spelling and grammar check is complete.	La revisión de ortografía y gramática ha terminado.
-	Not in Dictionary	No está en el diccionario
-	Suggestions	Sugerencias
-	Change…	Cambiar…
-	Add to AutoCorrect	Añadir a Autocorrección
-	AutoCorrect Options…	Opciones de autocorrección…
-	More options	Más opciones
-	Change to:	Cambiar a:
-	{n} MB	{n} MB
-	{n} KB	{n} KB
-	Couldn't get the list of languages: {error}	No se pudo obtener la lista de idiomas: {error}
-	Couldn't install: {error}	No se pudo instalar: {error}
-	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Solo tú puedes activar la descarga: haz clic en el botón tú mismo. Los agentes pueden instalar una vez activada.
-	Couldn't turn on downloading: {error}	No se pudo activar la descarga: {error}
-	Couldn't remove: {error}	No se pudo quitar: {error}
-	{language} proofing isn't installed.	La revisión de {language} no está instalada.
-	Installing… {percent}%	Instalando… {percent}%
-	Install ({size})	Instalar ({size})
-	Getting the list of languages…	Obteniendo la lista de idiomas…
-	Installing turns on downloading of fonts and Language packs from GitHub.	Instalar activa la descarga de fuentes y paquetes de idioma desde GitHub.
-	Install	Instalar
-	Licence: {licence}. Source: {source}	Licencia: {licence}. Origen: {source}
-	Language packs come from a test source: {source}	Los paquetes de idioma vienen de un origen de prueba: {source}
-	Language packs aren't available in the browser.	Los paquetes de idioma no están disponibles en el navegador.
-	Language packs need the font store folder, and there is none on this computer.	Los paquetes de idioma necesitan la carpeta del almacén de fuentes, y no hay ninguna en este equipo.
-	Installed	Instalado
-	Get the list of languages again	Volver a obtener la lista de idiomas
-	The spelling and hyphenation data Letra uses, and their licences.	Los datos de ortografía y separación silábica que usa Letra, y sus licencias.
-	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	No se pudo confirmar aquí la cancelación. Puede que el controlador de la impresora siga procesando el trabajo. Si aparece en la cola de impresión del sistema, cancélalo allí.
-	Printing cancelled. Nothing was sent to the printer.	Impresión cancelada. No se envió nada a la impresora.
-	Cancel printing	Cancelar impresión
-	Pages in the range	Páginas del intervalo
-	Pages per sheet	Páginas por hoja
-	Booklets: duplex on the short edge. Blank pages are added at the end.	Folletos: impresión a doble cara por el borde corto. Se añaden páginas en blanco al final.
-	Scale to paper size	Ajustar al tamaño del papel
-	Sheet {page} of {pages}	Hoja {page} de {pages}
-	Previous sheet	Hoja anterior
-	Next sheet	Hoja siguiente
-	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Solo en pantalla. Los fondos del documento, la impresión y las exportaciones conservan sus colores. La página oscura y los colores explícitos del Modo lectura tienen prioridad.
-	{language}: {file} (unreadable: {reason})	{language}: {file} (ilegible: {reason})
-	Spanish (Latin America)	Español (Latinoamérica)
-	Spanish (Uruguay)	Español (Uruguay)
-	Every command is available to scripts and AI agents: run `letra-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Todos los comandos están disponibles para scripts y agentes de IA: ejecuta `letra-cli mcp` para un servidor MCP, o inicia la aplicación con `--control <port>` para el canal de control JSON.
-	Display server:	Servidor de pantalla:
-	Folder path	Ruta de la carpeta
-	No items to show.	No hay elementos que mostrar.
-	File type	Tipo de archivo
-	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Recortar en la página funciona con imágenes sin girar: pon antes Rotación a 0° o usa los cuadros de recorte
-	Restore opens an unsaved copy. Your original file stays unchanged.	Restaurar abre una copia sin guardar. Tu archivo original no cambia.
-	Recovery is disabled while this document has a password.	La recuperación está desactivada mientras este documento tenga contraseña.
-	Local recovery is unavailable or still loading.	La recuperación local no está disponible o aún se está cargando.
-	No recovery copies.	No hay copias de recuperación.
-	Recovery copy	Copia de recuperación
-	Discard…	Descartar…
-	Continue without restoring	Continuar sin restaurar
-	Remove from list	Quitar de la lista
-	Clear all	Borrar todo
-	Advanced Properties…	Propiedades avanzadas…
-	View and edit the document's custom properties.	Ver y editar las propiedades personalizadas del documento.
-	Removed {name} from the recent list	Se quitó {name} de la lista de recientes
-	Removed {count} documents from the recent list	Se quitaron {count} documentos de la lista de recientes
-	Couldn't save {name}, so it is still open and nothing was lost: {error}	No se pudo guardar {name}, así que sigue abierto y no se ha perdido nada: {error}
-	Wait for the print job to finish submitting before closing.	Espera a que termine de enviarse el trabajo de impresión antes de cerrar.
-	Could not save the preferences: {error}	No se pudieron guardar las preferencias: {error}
-	Sepia	Sepia
-	Inverse	Inverso
-	Page color	Color de página
-	Set the colors in the Text Pane to use custom colors.	Configura los colores en el Panel de texto para usar colores personalizados.
-	Type a size in any unit, such as 3 cm or 300 px.	Escribe un tamaño en cualquier unidad, como 3 cm o 300 px.
-	{paper}   {width} × {height}	{paper}   {width} × {height}
-	Pane Options	Opciones del panel
-	Dock Left	Acoplar a la izquierda
-	Dock Right	Acoplar a la derecha
-	Float	Flotante
-	Move Pane: {title}	Mover panel: {title}
-	Resize Pane	Cambiar tamaño del panel
-	Enter bookmark name:	Escribe el nombre del marcador:
-	Type a page number, or +2 / -1.	Escribe un número de página, o +2 / -1.
-	Property names are 1–{max} characters.	Los nombres de propiedad tienen de 1 a {max} caracteres.
-	Property values are at most {max} bytes.	Los valores de propiedad tienen como máximo {max} bytes.
-	Only text properties can be changed.	Solo se pueden cambiar las propiedades de texto.
-	Select a property to change.	Selecciona una propiedad para cambiarla.
-	This document has no custom properties.	Este documento no tiene propiedades personalizadas.
-	Text properties only: Word's number, date and yes-no types aren't offered.	Solo propiedades de texto: no se ofrecen los tipos de número, fecha y sí/no de Word.
-	Macro name:	Nombre de la macro:
-	There are no macros yet. Record one to add it here.	Aún no hay macros. Graba una para añadirla aquí.
-	Run	Ejecutar
-	Stop Recording	Detener grabación
-	Record…	Grabar…
-	Shape color	Color de la forma
-	Style Color	Color del estilo
-	*Bold* and _italic_ as real formatting	*Negrita* y _cursiva_ como formato real
-	Add a period with double-space	Añadir punto con doble espacio
-	Built-in Heading styles	Estilos de título integrados
-	Set left- and first-indent with tabs and backspaces	Establecer sangría izquierda y de primera línea con tabulaciones y retrocesos
-	Automatically add words to list (First Letter)	Añadir palabras a la lista automáticamente (Primera letra)
-	Automatically add words to list (INitial CAps)	Añadir palabras a la lista automáticamente (DOs MAyúsculas)
-	Select a place in this document:	Selecciona un lugar de este documento:
-	Top of the Document	Principio del documento
-	Bookmarks	Marcadores
-	Find “{text}” in the document	Buscar «{text}» en el documento
-	Discard the recovery copy of {name}?	¿Descartar la copia de recuperación de {name}?
-	This cannot be undone. Your original file stays unchanged.	No se puede deshacer. Tu archivo original no cambia.
-	{field}, record {n}	{field}, registro {n}
-	Hidden text is not shown unless you display it.	El texto oculto no se muestra a menos que lo muestres.
-	The number must be a divisor of {max}.	El número debe ser un divisor de {max}.
-	Corporate Author	Autor corporativo
-	Reference type:	Tipo de referencia:
-	Insert reference to:	Insertar referencia a:
-	For which item:	Para qué elemento:
-	Nothing of this type in the document.	No hay nada de este tipo en el documento.
-	Current Document	Documento actual
-	Column Edge	Borde de columna
-	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} no está instalada en este equipo, así que su texto se muestra en {shown}. Los saltos de línea y el número de páginas pueden diferir de donde se creó el documento. Si tienes el archivo de la fuente, añádelo con Añadir fuente… al final de esta lista.
-	{name} options	Opciones de {name}
-	Accept All Changes and Stop Tracking	Aceptar todos los cambios y dejar de controlarlos
-	Accept and Move to Next	Aceptar y pasar al siguiente
-	Add Blank Paragraphs Between	Añadir párrafos en blanco entre ellos
-	Applies the next time Letra starts.	Se aplica la próxima vez que se inicie Letra.
-	Bright Green	Verde fluorescente
-	Change to Level 1	Cambiar al nivel 1
-	Change to Level 2	Cambiar al nivel 2
-	Change to Level 3	Cambiar al nivel 3
-	Change to Level 4	Cambiar al nivel 4
-	Change to Level 5	Cambiar al nivel 5
-	Check for\nUpdates…	Buscar\nactualizaciones…
-	Close Document	Cerrar documento
-	Convert Indents to Spaces	Convertir sangrías en espacios
-	Convert Line Breaks to Paragraphs	Convertir saltos de línea en párrafos
-	Convert Spaces to Indentation	Convertir espacios en sangría
-	Cover letter	Carta de presentación
-	Dark Blue	Azul oscuro
-	Dark Red	Rojo oscuro
-	Dark Yellow	Amarillo oscuro
-	Define New Bullet…	Definir nueva viñeta…
-	Delete Blank Paragraphs	Eliminar párrafos en blanco
-	Delete Blank Paragraphs in the Whole Document	Eliminar los párrafos en blanco de todo el documento
-	Delete Previous Sentence	Eliminar la oración anterior
-	Don't show this again	No volver a mostrar esto
-	Download from {publisher}	Descargar de {publisher}
-	Download the font. If it comes as a .zip file, unpack it.	Descarga la fuente. Si viene en un archivo .zip, descomprímelo.
-	Emphasis Mark	Marca de énfasis
-	Essay	Ensayo
-	Event flyer	Folleto de evento
-	Fit\nOne Page	Ajustar a\nuna página
-	Fit One Page	Ajustar a una página
-	Flat OpenDocument Text (*.fodt)	Texto OpenDocument plano (*.fodt)
-	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Las fuentes tienen sus propios términos de licencia. Lee los términos del editor en la página de descarga: cumplirlos es responsabilidad tuya.
-	Get the Missing Fonts	Obtener las fuentes que faltan
-	Gray-25%	Gris 25 %
-	Gray-50%	Gris 50 %
-	Grid Table 4 – Blue	Tabla de cuadrícula 4 – Azul
-	Grid Table 4 – Green	Tabla de cuadrícula 4 – Verde
-	Grid Table 4 – Orange	Tabla de cuadrícula 4 – Naranja
-	Grid Table 4 – Purple	Tabla de cuadrícula 4 – Morado
-	Heading	Título
-	Heading text	Texto del título
-	Ignore Once	Omitir una vez
-	Indent Leading Spaces	Aplicar sangría a los espacios iniciales
-	Indents to Leading Spaces	Sangrías a espacios iniciales
-	Insert Blank Paragraphs Between	Insertar párrafos en blanco entre ellos
-	Install Language Pack	Instalar paquete de idioma
-	Invoice	Factura
-	Item Color	Color del elemento
-	Join Lines	Unir líneas
-	Language Packs	Paquetes de idioma
-	Language packs aren't available in the browser	Los paquetes de idioma no están disponibles en el navegador
-	Linux display server	Servidor de pantalla de Linux
-	List Table 3 – Blue	Tabla de lista 3 – Azul
-	List Table 3 – Green	Tabla de lista 3 – Verde
-	List Table 3 – Orange	Tabla de lista 3 – Naranja
-	List Table 3 – Purple	Tabla de lista 3 – Morado
-	Markdown	Markdown
-	Markdown Source	Origen Markdown
-	Markdown Source Text	Texto de origen Markdown
-	Meeting minutes	Acta de reunión
-	Missing Fonts	Fuentes que faltan
-	Mouse wheel scroll speed:	Velocidad de desplazamiento de la rueda del ratón:
-	Newsletter	Boletín
-	On X11, the touchpad follows the mouse wheel speed.	En X11, el panel táctil sigue la velocidad de la rueda del ratón.
-	OpenDocument Text Template (*.ott)	Plantilla de texto OpenDocument (*.ott)
-	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart Letra.	O instálala para todas las aplicaciones: copia los archivos de la fuente en la carpeta .local/share/fonts de tu carpeta personal y reinicia Letra.
-	Paragraph\nTools	Herramientas\nde párrafo
-	Paragraph Tools	Herramientas de párrafo
-	Pick the font files:	Elige los archivos de la fuente:
-	Project proposal	Propuesta de proyecto
-	Reading Page Color	Color de la página de lectura
-	Recipe	Receta
-	Reject All Changes and Stop Tracking	Rechazar todos los cambios y dejar de controlarlos
-	Reject and Move to Next	Rechazar y pasar al siguiente
-	Remove Extra Spaces	Quitar espacios adicionales
-	Remove Extra Spaces in the Whole Document	Quitar los espacios adicionales de todo el documento
-	Remove Language Pack	Quitar paquete de idioma
-	Remove Leading Spaces	Quitar espacios iniciales
-	Remove Leading Spaces in the Whole Document	Quitar los espacios iniciales de todo el documento
-	Remove Line Breaks	Quitar saltos de línea
-	Scale Font Sizes	Escalar tamaños de fuente
-	School textbook	Libro de texto
-	Scientific paper	Artículo científico
-	Scientific paper (two columns)	Artículo científico (dos columnas)
-	Screen Paper Color	Color del papel en pantalla
-	Scrolling	Desplazamiento
-	Select Canvas Member	Seleccionar elemento del lienzo
-	Separate Paragraphs	Separar párrafos
-	Separate text with	Separar el texto con
-	Shown as {fonts} · {publisher}	Se muestra como {fonts} · {publisher}
-	Split Lines into Paragraphs	Dividir líneas en párrafos
-	Status bar	Barra de estado
-	Strict Export Report	Informe de exportación estricta
-	Styles Pane Position	Posición del panel de estilos
-	Teal	Verde azulado
-	Tell me when a document's missing fonts can be downloaded	Avisarme cuando se puedan descargar las fuentes que faltan de un documento
-	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	El texto en una fuente que falta se muestra con otra fuente, así que puede no verse como se escribió. Las descargas son gratuitas.
-	Then add it to Letra	Después, añádela a Letra
-	Thesis / final project	Tesis / TFG
-	Touchpad scroll speed:	Velocidad de desplazamiento del panel táctil:
-	Turquoise	Turquesa
-	Update automatically	Actualizar automáticamente
-@msg	Document fitted to 1 page (font: -{d} pt, spacing: {a}%).	Documento ajustado a 1 página (fuente: -{d} pt, espaciado: {a} %).
-@msg	Document fitted to {n} pages (font: -{d} pt, spacing: {a}%).	Documento ajustado a {n} páginas (fuente: -{d} pt, espaciado: {a} %).
-@msg	Document fitted to 1 page (spacing: {a}%).	Documento ajustado a 1 página (espaciado: {a} %).
-@msg	Document fitted to {n} pages (spacing: {a}%).	Documento ajustado a {n} páginas (espaciado: {a} %).
-	a shape inside a drawing canvas is placed by the canvas	una forma dentro de un lienzo de dibujo la coloca el propio lienzo
-	not in Read Mode	no disponible en el modo lectura
-	not in a protected document	no disponible en un documento protegido
-	not with tracked changes	no disponible con el control de cambios activado
-	only floating connectors in the body text can be glued	solo se pueden pegar conectores flotantes del texto principal
-	only for Markdown (.md) files	solo para archivos Markdown (.md)
-	only in Markdown Source	solo en el origen Markdown
-	only the desktop app has several windows	solo la aplicación de escritorio admite varias ventanas
-	turn on View Side by Side first	activa primero Ver en paralelo
-	(no title)	(sin título)
-	Add to document	Añadir al documento
-	Added to this document	Añadida a este documento
-	Already in My library	Ya está en Mi biblioteca
-	Bibliography entry	Entrada de la bibliografía
-	Citation style	Estilo de citas
-	Exported {n} sources	Se exportaron {n} fuentes
-	Import pasted text	Importar el texto pegado
-	In the text	En el texto
-	Missing: {fields}	Falta: {fields}
-	My library is empty. Import a bibliography or save sources from a document.	Tu biblioteca está vacía. Importa una bibliografía o guarda fuentes de un documento.
-	My library	Mi biblioteca
-	No sources match your search.	Ninguna fuente coincide con la búsqueda.
-	Paste BibTeX, RIS or CSL-JSON here	Pega aquí BibTeX, RIS o CSL-JSON
-	Paste…	Pegar texto…
-	Save to My library	Guardar en Mi biblioteca
-	Saved to My library	Guardada en Mi biblioteca
-	Search by author, title, year, DOI or tag	Buscar por autor, título, año, DOI o etiqueta
-	Select a source to see how it is cited and listed in the current style.	Elige una fuente para ver cómo se cita y se lista en el estilo actual.
-	author	autor
-	title	título
-	year	año
-	Import Sources	Importar fuentes
-	Export Sources	Exportar fuentes
-	My Library	Mi biblioteca
-	Theorems	Teoremas
-	Insert\nTheorem	Insertar\nteorema
-	Insert Theorem	Insertar teorema
-	Theorem	Teorema
-	Lemma	Lema
-	Proposition	Proposición
-	Corollary	Corolario
-	Definition	Definición
-	Example	Ejemplo
-	Remark	Observación
-	Proof	Demostración
-@plural	{n} font not installed|{n} fonts not installed	{n} fuente no instalada|{n} fuentes no instaladas
-@plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded	Se puede descargar {n} fuente que falta|Se pueden descargar {n} fuentes que faltan
 @plural	…and {n} more|…and {n} more	…y {n} más|…y {n} más
-@plural	{n} typographic detail can be polished|{n} typographic details can be polished	{n} detalle tipográfico se puede pulir|{n} detalles tipográficos se pueden pulir
-	Equations	Ecuaciones
-	Number\nEquation	Numerar\necuación
-	Number Equation	Numerar ecuación
+	‹ About Letra	‹ Acerca de Letra
+	✓ None	✓ Ninguno

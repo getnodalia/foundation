@@ -71,6 +71,7 @@
 	A brush preset with this name already exists	Υπάρχει ήδη προεπιλογή πινέλου με αυτό το όνομα
 	A frame supports affine transforms; select its image for perspective transforms	Το πλαίσιο υποστηρίζει αφινικούς μετασχηματισμούς· επιλέξτε την εικόνα του για μετασχηματισμούς προοπτικής
 	A frame supports affine transforms; select its image to warp it	Το πλαίσιο υποστηρίζει αφινικούς μετασχηματισμούς· επιλέξτε την εικόνα του για στρέβλωση
+	A newer report format is retained. Its details cannot be displayed.	Διατηρείται αναφορά σε νεότερη μορφή. Δεν είναι δυνατή η εμφάνιση των λεπτομερειών της.
 	A picked document is no longer a grayscale document of the same size.	Ένα από τα επιλεγμένα έγγραφα δεν είναι πλέον έγγραφο σε κλίμακα του γκρι ίδιου μεγέθους.
 	A picked document is no longer open.	Ένα από τα επιλεγμένα έγγραφα δεν είναι πλέον ανοιχτό.
 	A save to {name} is still running; try again when it finishes	Η αποθήκευση στο {name} βρίσκεται ακόμη σε εξέλιξη· δοκιμάστε ξανά όταν ολοκληρωθεί
@@ -164,6 +165,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Να επιτρέπεται η συνέχεια
 	Allow Non-Linear History	Να επιτρέπεται μη γραμμικό ιστορικό
 	Allow scripts to connect	Να επιτρέπεται η σύνδεση σεναρίων
+	Alpha Percentile	Εκατοστημόριο άλφα
+	Alpha Weighted	Στάθμιση με άλφα
 	Alt-click a plane to set the clone source	Alt-κλικ σε ένα επίπεδο για να ορίσετε την πηγή κλωνοποίησης
 	Alt-click to define a source point to clone from	Alt-κλικ για ορισμό σημείου προέλευσης κλωνοποίησης
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Το Alt-κλικ πήγε στο περιβάλλον εργασίας, που μετακινεί παράθυρα με Alt-σύρσιμο. Ορίστε το πλήκτρο μετακίνησης παραθύρων του σε Super ή κλειδώστε το Alt στο Παράθυρο › Πλήκτρα τροποποίησης.
@@ -579,6 +582,7 @@ cameraRaw	Color Grading	Χρωματική διαβάθμιση
 	Color Noise Reduction	Μείωση χρωματικού θορύβου
 	Color Overlay	Επικάλυψη χρώματος
 	Color Overlay…	Επικάλυψη χρώματος…
+	Color Percentile	Εκατοστημόριο χρώματος
 	Color picker	Επιλογέας χρώματος
 	Color Picker (Crop Shield Color)	Επιλογέας χρώματος (Χρώμα ασπίδας περικοπής)
 	Color Picker (Fill Color)	Επιλογέας χρώματος (Χρώμα γεμίσματος)
@@ -625,6 +629,7 @@ cameraRaw	Color Grading	Χρωματική διαβάθμιση
 	Confirm	Επιβεβαίωση
 	Confirm or cancel the open action step dialog first	Επιβεβαιώστε ή ακυρώστε πρώτα το ανοιχτό παράθυρο βήματος της ενέργειας
 	Conform	Προσαρμογή
+	Connectivity	Συνδεσιμότητα
 	Consolidate All to Here	Συγκέντρωση όλων εδώ
 	Consolidate All to Tabs	Συγκέντρωση όλων σε καρτέλες
 	Constant	Σταθερό
@@ -654,6 +659,7 @@ cameraRaw	Color Grading	Χρωματική διαβάθμιση
 	Control port	Θύρα ελέγχου
 	Control:	Χειριστήριο:
 	Conté Crayon	Μολύβι κοντέ
+	Conversion not implemented	Η μετατροπή δεν έχει υλοποιηθεί
 	Convert for Smart Filters	Μετατροπή για έξυπνα φίλτρα
 	Convert Frames > Video Layers	Μετατροπή καρέ > Επίπεδα βίντεο
 	Convert Point Tool	Μετατροπή σημείου (Convert Point Tool)
@@ -830,6 +836,7 @@ cameraRaw	Darks	Σκοτεινοί τόνοι
 cameraData	Date Taken	Ημερομηνία λήψης
 	DateTime Original	Αρχική ημερομηνία και ώρα
 	Day For Night	Ημέρα σαν νύχτα
+	DDS Import	Εισαγωγή DDS
 	DDS Options	Επιλογές DDS
 	De-Interlace…	Αποδιαπλοκή…
 	Decontaminate	Απομάκρυνση επιμόλυνσης
@@ -933,6 +940,7 @@ cameraData	Date Taken	Ημερομηνία λήψης
 	Disable Mask	Απενεργοποίηση μάσκας
 	Disable Smart Filters	Απενεργοποίηση έξυπνων φίλτρων
 	Disabled	Απενεργοποιημένο
+	Disc	Κυκλική γειτονιά
 	Discard Changes	Απόρριψη αλλαγών
 	Discard Layers and Save a Copy	Απόρριψη επιπέδων και αποθήκευση αντιγράφου
 	Discard the embedded profile (don't color manage)	Απόρριψη ενσωματωμένου προφίλ (χωρίς διαχείριση χρώματος)
@@ -1019,6 +1027,7 @@ cameraData	Date Taken	Ημερομηνία λήψης
 	Dust & Scratches…	Σκόνη και γρατζουνιές…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Δυναμικά ρυθμιστικά χρώματος
+	Each	Κάθε κανάλι
 	East asian	Ανατολική Ασία
 	East Asian Features	Δυνατότητες ανατολικοασιατικών γλωσσών
 	Edge Detection	Ανίχνευση άκρης
@@ -1232,6 +1241,7 @@ cameraData	F-Stop	Διάφραγμα
 	Flatten Image	Ισοπέδωση εικόνας
 	Flip Canvas Horizontal	Οριζόντια αναστροφή καμβά
 	Flip Canvas Vertical	Κατακόρυφη αναστροφή καμβά
+	Flip vertically	Αναστροφή κάθετα
 	Flip X	Αναστροφή X
 	Flip X Jitter	Διακύμανση αναστροφής X
 	Flip Y	Αναστροφή Y
@@ -1489,6 +1499,7 @@ cameraRaw	Hue	Απόχρωση
 	Import brushes (.abr)	Εισαγωγή πινέλων (.abr)
 	Import Brushes…	Εισαγωγή πινέλων…
 	Import Brushes… (.abr or image)	Εισαγωγή πινέλων… (.abr ή εικόνα)
+	Import Conversion Report	Αναφορά μετατροπής εισαγωγής
 	Import Image	Εισαγωγή εικόνας
 	Import Image…	Εισαγωγή εικόνας…
 	Import keyboard shortcuts?	Εισαγωγή συντομεύσεων πληκτρολογίου;
@@ -1498,6 +1509,7 @@ cameraRaw	Hue	Απόχρωση
 	Import Shortcuts…	Εισαγωγή συντομεύσεων…
 	Import Styles…	Εισαγωγή στιλ…
 	Import Swatches…	Εισαγωγή δειγμάτων χρωμάτων…
+	Import-time outcomes. Editing uses native Lienzo rules.	Αποτελέσματα κατά την εισαγωγή. Η επεξεργασία ακολουθεί τους εγγενείς κανόνες του Lienzo.
 	Imported	Εισήχθη
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Εισήχθη {n} πινέλο από την ομάδα {group}|Εισήχθησαν {n} πινέλα από την ομάδα {group}
 	Imported {n} shortcuts from {file}. Click OK to keep them.	Εισήχθησαν {n} συντομεύσεις από το {file}. Πατήστε OK για να τις κρατήσετε.
@@ -1566,6 +1578,7 @@ cameraRaw	Hue	Απόχρωση
 	Invalid guide layout	Μη έγκυρη διάταξη οδηγών
 	Invalid nested file drop	Μη έγκυρη ένθετη απόθεση αρχείου
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Μη έγκυρη αριθμητική τιμή. Απαιτείται ακέραιος αριθμός μεταξύ {min}% και {max}%. Εισήχθη η προηγούμενη τιμή.
+	Invalid optional data	Μη έγκυρα προαιρετικά δεδομένα
 	Invalid {mode} profile	Μη έγκυρο προφίλ {mode}
 	Inverse	Αντιστροφή
 	Invert All	Αντιστροφή όλων
@@ -1634,6 +1647,7 @@ fontWeight	Italic	Πλάγια
 	Layer from Background…	Επίπεδο από φόντο…
 	Layer Knocks Out Drop Shadow	Το επίπεδο αφαιρεί την προσπίπτουσα σκιά
 	Layer Mask	Μάσκα επιπέδου
+	Layer mask	Μάσκα στρώσης
 	Layer Mask Display Options…	Επιλογές εμφάνισης μάσκας επιπέδου…
 	Layer Properties	Ιδιότητες επιπέδου
 	Layer Style	Στυλ επιπέδου
@@ -1672,6 +1686,17 @@ cameraData	Lens	Φακός
 	Letter Spacing	Διάστημα γραμμάτων
 	Level Based	Βάσει στάθμης
 	Levels	Επίπεδα φωτεινότητας
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Το Lienzo δεν έχει πρόσβαση στο πρόχειρο του συστήματος σε αυτή τη συνεδρία. Στο Wayland, το sandbox του Flatpak κρύβει το πρωτόκολλο μέσω του οποίου διαβάζονται εικόνες από άλλες εφαρμογές.
+	Lienzo Defaults	Προεπιλογές Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Το Lienzo βρήκε σε αυτόν τον υπολογιστή το σετ συντομεύσεων πληκτρολογίου {set} από άλλο πρόγραμμα επεξεργασίας εικόνας: {n} συντομεύσεις του διαφέρουν από του Lienzo. Να γίνει εισαγωγή;
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Το Lienzo χρησιμοποιεί σύνθεση εικόνας μέσω CPU. Το παράθυρο μπορεί να εξακολουθεί να χρησιμοποιεί την κάρτα γραφικών.
+	Lienzo Manages Colors	Διαχείριση χρωμάτων από το Lienzo
+	Lienzo on GitHub	Lienzo στο GitHub
+	Lienzo Website	Ιστότοπος Lienzo
+	Lienzo website	Ιστότοπος Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — εγγενής εφαρμογή επεξεργασίας εικόνας ανοικτού κώδικα, γραμμένη σε Rust.
+	Lienzo — Screen Color Picker	Lienzo — Επιλογή χρώματος οθόνης
 	Ligature	Σύμπλεγμα χαρακτήρων
 cameraRaw	Light	Φως
 fontWeight	Light	Λεπτά
@@ -1729,6 +1754,7 @@ cameraRaw	Lights	Φωτεινοί τόνοι
 	Load settings from a Camera Raw .xmp file	Φόρτωση ρυθμίσεων από αρχείο Camera Raw .xmp
 	Load Settings…	Φόρτωση ρυθμίσεων…
 	Load the brush after each stroke	Φόρτωση του πινέλου μετά από κάθε πινελιά
+	Load transparency as alpha channel	Φόρτωση διαφάνειας ως κανάλι άλφα
 	Loaded contours from {file}	Φορτώθηκαν περιγράμματα από {file}
 	Loaded RAW Develop settings from {file}	Φορτώθηκαν ρυθμίσεις Επεξεργασία RAW από το {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Φορτώθηκαν ρυθμίσεις Επεξεργασία RAW από το {file} ({n} δεν υποστηρίζονται)
@@ -1866,6 +1892,7 @@ fontWeight	Medium	Μεσαία
 	Minimum Diameter	Ελάχιστη διάμετρος
 	Minimum Roundness	Ελάχιστη στρογγυλότητα
 	Minimum…	Ελάχιστο…
+	Mipmaps as separate layers	Mipmap ως ξεχωριστά επίπεδα
 	Missing delete command	Λείπει η εντολή διαγραφής
 	Missing glyph protection	Προστασία από απόντες γλύφους
 	Missing Profiles: Ask When Opening	Απουσία προφίλ: ερώτηση κατά το άνοιγμα
@@ -1911,9 +1938,15 @@ cameraData	Model	Μοντέλο
 	Multiple Flames Various Length	Πολλαπλές φλόγες διαφορετικού μήκους
 	My Brushes	Τα πινέλα μου
 	name	όνομα
+	Native approximation	Εγγενής προσέγγιση
+	Native capability limit	Περιορισμός εγγενών δυνατοτήτων
+	Native equivalent	Εγγενές ισοδύναμο
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Η εγγενής μεταφορά και απόθεση αρχείων δεν υποστηρίζεται ακόμη στο Wayland. Χρησιμοποιήστε Αρχείο › Άνοιγμα ή αντιγράψτε την εικόνα στη διαχείριση αρχείων και επικολλήστε τη με {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Η μεταφορά και απόθεση αρχείων δεν υποστηρίζεται ακόμη στο Wayland. Χρησιμοποιήστε Αρχείο › Άνοιγμα ή εκτελέστε το Lienzo μέσω XWayland με `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Η μεταφορά και απόθεση αρχείων δεν είναι διαθέσιμη
+	Native layer {id} (removed; historical reference)	Εγγενής στρώση {id} (διαγράφηκε· ιστορική αναφορά)
+	Native layer: {name}	Εγγενής στρώση: {name}
+	Native rules	Εγγενείς κανόνες
 	Nearest Neighbor	Πλησιέστερος γείτονας
 	Nearest neighbor	Πλησιέστερος γείτονας
 	Nearest Neighbor (hard edges)	Πλησιέστερος γείτονας (σκληρές ακμές)
@@ -1980,6 +2013,8 @@ cameraData	Model	Μοντέλο
 	No character style	Χωρίς στυλ χαρακτήρων
 	No Color Management	Χωρίς διαχείριση χρώματος
 	No contributor data was built into this copy.	Αυτή η έκδοση δεν περιλαμβάνει δεδομένα συντελεστών.
+	No conversion report was recorded.	Δεν καταγράφηκε αναφορά μετατροπής.
+	No entries on this page.	Δεν υπάρχουν καταχωρίσεις σε αυτή τη σελίδα.
 	No favorite fonts yet: click the star beside a font to add it.	Δεν υπάρχουν ακόμη αγαπημένες γραμματοσειρές: κάντε κλικ στο αστέρι δίπλα σε μια γραμματοσειρά για να την προσθέσετε.
 	No fonts match these filters.	Καμία γραμματοσειρά δεν ταιριάζει με αυτά τα φίλτρα.
 	No Image	Χωρίς εικόνα
@@ -2010,6 +2045,7 @@ cameraData	Model	Μοντέλο
 	Noise Luminance	Θόρυβος φωτεινότητας
 	Noise Luminance Detail	Λεπτομέρεια θορύβου φωτεινότητας
 	Noise Reduction	Μείωση θορύβου
+	Nonessential data skipped	Παραλείφθηκαν μη απαραίτητα δεδομένα
 	Nonlinear History	Μη γραμμικό ιστορικό
 	Normal tip	Κανονική άκρη
 	Not a web color: click for the nearest web color	Δεν είναι χρώμα web: κάντε κλικ για το πλησιέστερο χρώμα web
@@ -2057,10 +2093,12 @@ cameraData	Model	Μοντέλο
 	Open As	Άνοιγμα ως
 	Open as smart object	Άνοιγμα ως έξυπνο αντικείμενο
 	Open As…	Άνοιγμα ως…
+	Open cancelled	Το άνοιγμα ακυρώθηκε
 	Open color-less EXR as ACEScg	Άνοιγμα EXR χωρίς χρωματική δήλωση ως ACEScg
 	Open documents as tabs	Άνοιγμα εγγράφων σε καρτέλες
 	Open Document…	Άνοιγμα…
 	Open EXR Parts…	Άνοιγμα τμημάτων EXR…
+	Open failed: {error}	Το άνοιγμα απέτυχε: {error}
 	Open File	Άνοιγμα αρχείου
 	Open Folder	Άνοιγμα φακέλου
 	Open Image	Άνοιγμα εικόνας
@@ -2172,17 +2210,6 @@ cameraRaw	Orange	Πορτοκαλί
 	Phone	Τηλέφωνο
 	Photo Filter	Φωτογραφικό φίλτρο
 	Photo Filter…	Φωτογραφικό φίλτρο…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Το Lienzo δεν έχει πρόσβαση στο πρόχειρο του συστήματος σε αυτή τη συνεδρία. Στο Wayland, το sandbox του Flatpak κρύβει το πρωτόκολλο μέσω του οποίου διαβάζονται εικόνες από άλλες εφαρμογές.
-	Lienzo Defaults	Προεπιλογές Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Το Lienzo βρήκε σε αυτόν τον υπολογιστή το σετ συντομεύσεων πληκτρολογίου {set} από άλλο πρόγραμμα επεξεργασίας εικόνας: {n} συντομεύσεις του διαφέρουν από του Lienzo. Να γίνει εισαγωγή;
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Το Lienzo χρησιμοποιεί σύνθεση εικόνας μέσω CPU. Το παράθυρο μπορεί να εξακολουθεί να χρησιμοποιεί την κάρτα γραφικών.
-	Lienzo Manages Colors	Διαχείριση χρωμάτων από το Lienzo
-	Lienzo on GitHub	Lienzo στο GitHub
-	Lienzo Website	Ιστότοπος Lienzo
-	Lienzo website	Ιστότοπος Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — εγγενής εφαρμογή επεξεργασίας εικόνας ανοικτού κώδικα, γραμμένη σε Rust.
-	Lienzo — Screen Color Picker	Lienzo — Επιλογή χρώματος οθόνης
 	Photography	Φωτογραφία
 	Photomerge	Συγχώνευση φωτογραφιών
 	Photomerge…	Σύνθεση φωτογραφιών…
@@ -2250,6 +2277,7 @@ cameraRaw	Orange	Πορτοκαλί
 	Posterize…	Μείωση τονικών διαβαθμίσεων…
 	PostScript (72 points/inch)	PostScript (72 σημεία/ίντσα)
 	Precise	Ακριβές
+	Precision conversion	Μετατροπή ακρίβειας
 	Presentation	Παρουσίαση
 	Preserve Details	Διατήρηση λεπτομερειών
 	Preserve details	Διατήρηση λεπτομερειών
@@ -2472,6 +2500,7 @@ fontWeight	Regular	Κανονικά
 	Resolution: {dpi} pixels/inch	Ανάλυση: {dpi} εικονοστοιχεία/ίντσα
 	Resolve Missing Fonts	Επίλυση ελλείψεων γραμματοσειρών
 	Resolve Missing Fonts…	Επίλυση ελλείψεων γραμματοσειρών…
+	Resource unavailable	Ο πόρος δεν είναι διαθέσιμος
 	Response curve	Καμπύλη απόκρισης
 	Restart	Επανεκκίνηση
 	Restart Required	Απαιτείται επανεκκίνηση
@@ -2483,6 +2512,8 @@ fontWeight	Regular	Κανονικά
 	Restore Original Edge	Επαναφορά αρχικής ακμής
 	Restore original size	Επαναφορά αρχικού μεγέθους
 	Restrictive (Web)	Περιοριστικό (ιστός)
+	Retained, not applied	Διατηρήθηκε, δεν εφαρμόστηκε
+	Retention limit	Όριο διατήρησης
 	Reticulation	Δικτύωση
 	Retry	Επανάληψη προσπάθειας
 	Retry GPU	Νέα προσπάθεια χρήσης GPU
@@ -2856,6 +2887,7 @@ curves	Smooth	Εξομάλυνση
 	Some settings could not be saved; the raws stay open	Ορισμένες ρυθμίσεις δεν ήταν δυνατό να αποθηκευτούν· τα raw παραμένουν ανοιχτά
 	Sort By Name	Ταξινόμηση κατά όνομα
 	Source Files	Αρχεία προέλευσης
+	Source item	Στοιχείο προέλευσης
 	Source Layer	Επίπεδο προέλευσης
 	Source: not set ({key}-click with Clone Stamp)	Πηγή: δεν έχει οριστεί ({key}-κλικ με Clone Stamp)
 	Source: set	Πηγή: ορίστηκε
@@ -3124,6 +3156,8 @@ cameraRaw	Tint	Χρωματική απόχρωση
 	Unite Shapes at Overlap	Τομή περιοχών σχημάτων
 	Units & Rulers	Μονάδες και χάρακες
 	Units & Rulers…	Μονάδες και χάρακες…
+	Unknown outcome	Άγνωστο αποτέλεσμα
+	Unknown reason	Άγνωστος λόγος
 	Unlink Layer Mask	Αποσύνδεση μάσκας επιπέδου
 	Unlink the mask from the layer	Αποσύνδεση μάσκας από το επίπεδο
 	Unlock: picking a preset replaces these settings	Ξεκλείδωμα: η επιλογή προεπιλογής αντικαθιστά αυτές τις ρυθμίσεις
@@ -3168,6 +3202,7 @@ cameraRaw	Tint	Χρωματική απόχρωση
 	Use the embedded profile ({profile})	Χρήση ενσωματωμένου προφίλ ({profile})
 	Use:	Χρήση:
 	Uses the foreground and background colors.	Χρησιμοποιεί τα χρώματα προσκηνίου και φόντου.
+	Value	Τιμή
 	Vanishing Point	Σημείο φυγής
 	Vanishing Point is not active	Το Σημείο φυγής δεν είναι ενεργό
 	Vanishing Point: click four corners to create a plane	Σημείο φυγής: κάντε κλικ σε τέσσερις γωνίες για να δημιουργήσετε ένα επίπεδο
@@ -3284,12 +3319,14 @@ cameraRaw	Yellow	Κίτρινο
 	Zoom with trackpad pinch	Μεγέθυνση με τσίμπημα στην επιφάνεια αφής
 	{added}, {removed} subtracted	{added}, αφαιρέθηκαν {removed}
 	{file} is not a style library (.asl)	Το {file} δεν είναι βιβλιοθήκη στιλ (.asl)
+	{first}–{last} of {total}	{first}–{last} από {total}
 	{key} to subtract	{key} για αφαίρεση
 	{key}-click to set the source	{key}-κλικ για ορισμό πηγής
 	{label} is writing the file and can no longer be canceled	{label}: γίνεται εγγραφή του αρχείου και δεν μπορεί πλέον να ακυρωθεί
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Χρώμα {mode} · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	Το {name} δεν μπορεί να κρατήσει όλο το περιεχόμενο αυτού του εγγράφου
 	{name} options	Επιλογές: {name}
 	{name} Properties	Ιδιότητες: {name}
@@ -3300,6 +3337,7 @@ cameraRaw	Yellow	Κίτρινο
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	Δεν ήταν δυνατή η φόρτωση {n} αρχείου: {errors}|Δεν ήταν δυνατή η φόρτωση {n} αρχείων: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	Διαγράφηκε {n} επίπεδο που καταγράφει αυτή η σύνθεση. Ενημερώστε τη σύνθεση ή καταργήστε την προειδοποίηση.|Διαγράφηκαν {n} επίπεδα που καταγράφει αυτή η σύνθεση. Ενημερώστε τη σύνθεση ή καταργήστε την προειδοποίηση.
 @plural	{n} layer|{n} layers	{n} επίπεδο|{n} επίπεδα
+@plural	{n} mip level|{n} mip levels	{n} επίπεδο mip|{n} επίπεδα mip
 	{n} of {max} sample points	{n} από {max} σημεία δειγματοληψίας
 @plural	{n} plane|{n} planes	{n} επίπεδο προοπτικής|{n} επίπεδα προοπτικής
 @plural	{n} preset|{n} presets	{n} προεπιλογή|{n} προεπιλογές

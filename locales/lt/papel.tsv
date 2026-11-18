@@ -55,6 +55,8 @@
 	A bitmap image is drawn at {} ppi	Vieno bito vaizdas piešiamas {} ppi raiška
 	a bookmark cannot be moved inside itself	žymelės negalima perkelti į ją pačią
 	A button	Mygtukas
+template	A calm two-column page about you	Rami dviejų stulpelių pusė apie jus
+template	A clean letterhead and a page to write on	Švari antraštė ir lapas rašyti
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Švarių patalpų principu kuriama atvirojo kodo PDF programa, parašyta „Rust“ kalba. MIT OR Apache-2.0.
 	A colour image is drawn at {} ppi	Spalvotas vaizdas piešiamas {} ppi raiška
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Šio puslapio spalvos nepavyko apskaičiuoti, todėl ji rodoma atsargine spalva.
@@ -82,6 +84,7 @@
 	A gray image is drawn at {} ppi	Pilkas vaizdas piešiamas {} ppi raiška
 	a header cell with no Scope, in a table that doesn't use Headers	antraštės langelis be Scope lentelėje, kurioje nenaudojama Headers
 	A JPEG picture in CMYK can't be converted yet	JPEG paveikslėlio CMYK spalvomis dar negalima konvertuoti
+template	A landscape page to recognise an achievement	Gulsčias lapas pasiekimui pripažinti
 	A line has width 0, the thinnest the printer can draw	Linijos storis 0 – ploniausia, kokią gali nupiešti spausdintuvas
 	A line is {} pt wide	Linijos storis – {} pt
 	A link	Saitas
@@ -118,6 +121,7 @@
 	a table has 1 to {max} columns	lentelėje gali būti nuo 1 iki {max} stulpelių
 	a table has 1 to {max} rows	lentelėje gali būti nuo 1 iki {max} eilučių
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Per kelis puslapius einanti lentelė lieka vientisa; puslapiai lape eina vienas po kito žemyn.
+template	A week of hours, day by day	Savaitė valandų, diena po dienos
 	A {} action isn't allowed	Veiksmas {} neleidžiamas
 	A {} annotation has additional actions	Anotacija {} turi papildomų veiksmų
 	A {} annotation has no appearance stream	Anotacija {} neturi išvaizdos srauto
@@ -320,6 +324,7 @@
 	An indexed colour space's table is too short to convert	Indeksuotos spalvų erdvės lentelė per trumpa, kad būtų galima ją konvertuoti
 	An inline image uses {} colour	Įterptinis vaizdas naudoja {} spalvą
 	An object has additional actions (/AA)	Objektas turi papildomų veiksmų (/AA)
+template	An offer with terms and a place to accept it	Pasiūlymas su sąlygomis ir vieta jam priimti
 	An open-source PDF workbench — local, private, and scriptable.	Atvirojo kodo PDF aplinka — vietinė, privati ir valdoma scenarijais.
 	An optional content configuration has an AS entry	Pasirenkamojo turinio konfigūracija turi įrašą AS
 	and {n} more	ir dar {n}
@@ -388,6 +393,7 @@ calendar date	April	balandžio
 	Attachments	Priedai
 	Attachments panel	Priedų skydelis
 	Attachments Panel and Page	Priedų skydelis ir puslapis
+template	Attendees, decisions and who does what by when	Dalyviai, sprendimai ir kas ką iki kada daro
 	Audit space usage	Patikrinti vietos naudojimą
 	Audit space usage…	Tikrinti vietos naudojimą…
 	August	rugpjūtis
@@ -465,6 +471,7 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Bring your own model (off by default)	Naudoti savo modelį (išjungta pagal numatytuosius parametrus)
 	Browser's print dialog	Naršyklės spausdinimo dialogas
 	Bulleted list	Sąrašas su ženkleliais
+template	Business	Verslas
 	Butt	Plokščias galas
 	Button	Mygtukas
 	Button is checked by default	Mygtukas pažymėtas pagal numatytuosius parametrus
@@ -480,6 +487,7 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Calibrate screen	Kalibruoti ekraną
 	Calibrate…	Kalibruoti…
 	Callout	Išnaša
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Ramūs, paruošti lapai, kuriuos galite iš karto užpildyti. Kiekvienas yra paprastas PDF su tikrais formos laukais.
 	Can't be read: {e}	Nepavyksta perskaityti: {e}
 	Can't save as {level}; nothing was changed:	Negalima įrašyti kaip {level}; niekas nepakeista:
 	Cancel drawing	Atšaukti piešimą
@@ -501,6 +509,7 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Centre point	Centras
 	Centre points	Centrai
 	Certificate	Sertifikatas
+template	Certificate	Sertifikatas
 	Certificate authority	Sertifikavimo įstaiga
 	Certificate encryption will be applied when you save	Šifravimas sertifikatu bus pritaikytas įrašant
 	Certificate Signing	Sertifikatų pasirašymas
@@ -575,6 +584,7 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Checking pages…	Tikrinami puslapiai…
 	Checking the scanner…	Tikrinamas skaitytuvas…
 	Checking the structure… {n} objects so far	Tikrinama struktūra… kol kas {n} objektų
+template	Checklist	Kontrolinis sąrašas
 	Checkmark	Varnelė
 	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Tikrina failą CMYK spaudai: šriftus, spalvas, vaizdų skyrą, itin plonas linijas, skaidrumą, puslapio sritis, šifravimą, JavaScript, anotacijas, Trapped ir PDF versiją
 	Checks not run	Neatliktos patikros
@@ -603,8 +613,8 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Choose image…	Pasirinkite paveikslėlį…
 	Choose individual tools	Pasirinkti atskirus įrankius
 	Choose new keys for {command}	Pasirinkite naujus klavišus komandai {command}
-	Choose paper by PDF page size	Pasirinkti popierių pagal PDF puslapio dydį
 	Choose Papel for .pdf files in Windows Settings.	„Windows“ parametruose pasirinkite „Papel“ .pdf failams.
+	Choose paper by PDF page size	Pasirinkti popierių pagal PDF puslapio dydį
 	Choose photo…	Pasirinkite nuotrauką…
 	Choose raw file…	Pasirinkti pirminį failą…
 	Choose reference…	Pasirinkti etaloną…
@@ -724,6 +734,7 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Connected lines	Sujungtos linijos
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Prijungta per tinklą (Web Services). Parinktis pateikia ši tvarkyklė, o ne USB tvarkyklė.
 	Console	Konsolė
+template	Contact details, choices and a signature	Kontaktiniai duomenys, pasirinkimai ir parašas
 	Content copying	Turinio kopijavimas
 	Content copying for accessibility	Turinio kopijavimas prieinamumui
 	Content not read to the end on pages: {pages}	Turinys neperskaitytas iki galo puslapiuose: {pages}
@@ -875,6 +886,7 @@ certificate	Basic constraints	Pagrindiniai apribojimai
 	Crop pages	Apkirpti puslapius
 	Crop scanner borders to the paper edge	Apkirpti nuskaitytą vaizdą iki popieriaus krašto
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Raktažodžiai, užrašai ir santrauka trijose zonose
 	Currency symbol:	Valiutos simbolis:
 	Current document	Dabartinis dokumentas
 	Current page ({n})	Dabartinis puslapis ({n})
@@ -1205,6 +1217,7 @@ key	Esc	Esc
 	Expand tag	Išskleisti žymą
 	Expand top-level bookmarks	Išskleisti aukščiausio lygio žymeles
 	Expand {folder}	Išskleisti aplanką {folder}
+template	Expense report	Išlaidų ataskaita
 	Expires {date}	Galioja iki {date}
 	Explain	Paaiškinti
 	Explorer selection exceeds the {size} MiB memory limit.	Failų naršyklėje pasirinkti failai viršija {size} MiB atminties ribą.
@@ -1446,6 +1459,7 @@ calendar date	February	vasario
 	Format Studio…	Formato studija…
 	Format text	Formatuoti tekstą
 	Forms	Formos
+template	Forms	Formos
 	Forms & Signatures	Formos ir parašai
 	Forms and signing	Formos ir pasirašymas
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formulėms ir panašiems netekstiniams elementams reikia alternatyviojo teksto. Pridėkite jį.
@@ -1514,8 +1528,8 @@ calendar weekday	Fr	Pn
 	Hide layer	Slėpti sluoksnį
 	Hide menu bar	Slėpti meniu juostą
 	Hide Others	Slėpti kitus
-	Hide password	Slėpti slaptažodį
 	Hide Papel	Slėpti Papel
+	Hide password	Slėpti slaptažodį
 	Hide template {name}	Slėpti šabloną {name}
 	Hide toolbars	Slėpti įrankių juostas
 	Hide window controls	Slėpti lango valdiklius
@@ -1627,6 +1641,7 @@ certificate	Intended usage	Naudojimo paskirtis
 	Inverted page background	Invertuoto puslapio fonas
 	Inverted text	Invertuotas tekstas
 	Invisible Rectangle	Nematomos stačiakampės srities anotacija
+template	Invoice	Sąskaita faktūra
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Netaisyklingos lentelės trikdo naršymą tarp langelių. Kiekvienoje eilutėje turi būti vienodas langelių skaičius, įskaitant sujungimus.
 	is available	prieinama
 	is not available yet	dar neprieinama
@@ -1643,6 +1658,8 @@ certificate	Issuer	Išdavėjas
 	it was still in the document afterwards, so the change was undone	pašalinus jis vis dar buvo dokumente, todėl pakeitimas atšauktas
 	Item List	Elementų sąrašas
 	Item:	Elementas:
+template	Itemised expenses with a total to approve	Išsamios išlaidos su patvirtintina bendra suma
+template	Itemised, with totals and payment notes	Pagal eilutes, su sumomis ir pastabomis apie mokėjimą
 	Items marked Ready work today.	Elementai, pažymėti „Parengta“, veikia dabar.
 	its alternate text is inside another element's and will never be read	alternatyvusis tekstas yra kito elemento alternatyviojo teksto viduje ir nebus perskaitytas
 	its alternate text, actual text or expansion has no language (Lang)	jo alternatyvusis tekstas, tikrasis tekstas ar išplėtimas neturi kalbos (Lang)
@@ -1656,8 +1673,8 @@ calendar date	January	sausio
 	JavaScript and actions	JavaScript ir veiksmai
 	JavaScript Console	JavaScript konsolė
 	JavaScript console…	JavaScript konsolė…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript išjungtas (Nuostatos > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript išjungtas (Nuostatos > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript išjungtas (Nuostatos > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript išjungė jūsų administratorius.
 	JavaScript, e.g. getField("total").value	JavaScript, pvz., getField("total").value
 	JBIG2 (lossless)	JBIG2 (be nuostolių)
@@ -1721,6 +1738,7 @@ certificate	Key usage	Rakto naudojimas
 	Legacy text encoding	Senoji teksto koduotė
 	Less	Mažiau
 	less than a minute left	liko mažiau nei minutė
+template	Letter	Laiškas
 	LI must be a child of L	LI turi būti L antrinis elementas
 	Light blue	Šviesiai mėlyna
 	Light ink	Šviesus rašalas
@@ -1840,6 +1858,7 @@ calendar date	May	gegužės
 	Measurement snapping	Matavimo pritraukimas
 	Measuring tool	Matavimo įrankis
 	MEDIUM (70-89%)	VIDUTINIS (70-89%)
+template	Meeting minutes	Posėdžio protokolas
 	Menu	Meniu
 	Merge all windows	Sujungti visus langus
 	Merge data files into spreadsheet…	Sujungti duomenų failus į skaičiuoklę…
@@ -2298,6 +2317,17 @@ animation effects	On	Įjungta
 	Pan & zoom	Slinkti ir mastelis
 	Panel layout could not be restored: {error}	Nepavyko atkurti skydelių išdėstymo: {error}
 	Panel move was not applied: {error}	Skydelio perkėlimas nepritaikytas: {error}
+	Papel can't check this signature yet: {}.	„Papel“ dar negali patikrinti šio parašo: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	„Papel“ buvo uždaryta netinkamai. Šių dokumentų pakeitimai buvo automatiškai įrašyti:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	„Papel“ atvaizduoja be grafikos procesoriaus, todėl gali veikti lėtai. Gali padėti grafikos tvarkyklės atnaujinimas.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel išsaugo tai, ką darėte. Kai failų parinkiklis veiks, pasirinkite Bandyti dar kartą.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ieško bibliotekų, kurias įdiegia įrenginių gamintojai. Pasirinkite ją tik tada, jei jūsų įrenginys nerandamas.
+	Papel on GitHub	„Papel“ „GitHub“ puslapis
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	„Papel“ atidaro teikėjo puslapį, kuriame prisijungiate su CPF, PIN kodu ir vienkartiniu kodu.
+	Papel web page	„Papel“ svetainė
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	„Papel“ veikia neprisijungus. Nerenkami telemetrijos duomenys, nereikia paskyros ir nenaudojamos debesijos paslaugos, nebent pridėtumėte jų teikėją.
+	Papel {v} is available.	Išleista „Papel“ versija {v}.
+	Papel's own	Papel
 	Paper & Ink	Popierius ir rašalas
 	Paper:	Popierius:
 	Paragraph spacing	Tarpas tarp pastraipų
@@ -2339,20 +2369,10 @@ animation effects	On	Įjungta
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 įterpia spausdinimo sąlygos ICC profilį: pasirinkite profilio failą
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	„Papel“ dar negali patikrinti šio parašo: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	„Papel“ buvo uždaryta netinkamai. Šių dokumentų pakeitimai buvo automatiškai įrašyti:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	„Papel“ atvaizduoja be grafikos procesoriaus, todėl gali veikti lėtai. Gali padėti grafikos tvarkyklės atnaujinimas.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel išsaugo tai, ką darėte. Kai failų parinkiklis veiks, pasirinkite Bandyti dar kartą.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel ieško bibliotekų, kurias įdiegia įrenginių gamintojai. Pasirinkite ją tik tada, jei jūsų įrenginys nerandamas.
-	Papel on GitHub	„Papel“ „GitHub“ puslapis
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	„Papel“ atidaro teikėjo puslapį, kuriame prisijungiate su CPF, PIN kodu ir vienkartiniu kodu.
-	Papel web page	„Papel“ svetainė
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	„Papel“ veikia neprisijungus. Nerenkami telemetrijos duomenys, nereikia paskyros ir nenaudojamos debesijos paslaugos, nebent pridėtumėte jų teikėją.
-	Papel {v} is available.	Išleista „Papel“ versija {v}.
-	Papel's own	Papel
 	People may need more time to respond. Check that nothing has a time limit.	Žmonėms gali reikėti daugiau laiko atsakyti. Patikrinkite, ar nėra laiko apribojimų.
 	Permissions password	Teisių slaptažodis
 	Permitted actions after certifying	Po patvirtinimo leidžiami veiksmai
+template	Personal	Asmeninis
 	Phone Number	Telefono numeris
 	Phone Numbers	Telefono numeriai
 	Photometric	Fotometrinis
@@ -2460,6 +2480,7 @@ animation effects	On	Įjungta
 	Producer	PDF kūrimo programa
 	product (x)	sandauga (×)
 	Profile: {profile}	Profilis: {profile}
+template	Proof of payment, with the way it was paid	Mokėjimo įrodymas su mokėjimo būdu
 	Properties…	Savybės…
 	Protect & Standardize	Apsauga ir standartizavimas
 	Protect a PDF	Apsaugoti PDF
@@ -2480,6 +2501,7 @@ certificate	Public key	Viešasis raktas
 	Quit	Baigti
 	Quit Papel	Išeiti iš Papel
 	Quit {app}	Užverti „{app}“
+template	Quote	Pasiūlymas
 	Radio	Akutė
 	Radio button	Akutė
 	Radio Button Properties	Akutės savybės
@@ -2519,6 +2541,7 @@ certificate	Public key	Viešasis raktas
 	Reason: 	Priežastis: 
 	Reasons: {reasons}	Priežastys: {reasons}
 	Reassign	Priskirti iš naujo
+template	Receipt	Kvitas
 	Recent colours	Paskiausiai naudotos spalvos
 	Recent files to keep	Recent files to keep
 	Recipients	Gavėjai
@@ -2567,6 +2590,7 @@ certificate	Public key	Viešasis raktas
 	Refresh lists scanners. It does not feed paper.	Atnaujinimas parodo skaitytuvų sąrašą. Jis netraukia popieriaus.
 	Refresh plugins	Atnaujinti papildinius
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Sritis coliais. Palikite plotį arba aukštį lygų nuliui, kad būtų nuskaitytas visas plotas.
+template	Registration form	Registracijos forma
 	Registration marks	Sutapdinimo žymės
 	Regularity	Taisyklingumas
 	Reject	Atmesti
@@ -2766,6 +2790,7 @@ review-suggestion	Replacement text	Pakaitinis tekstas
 	Running action… file {d} of {t}	Vykdomas veiksmas… failas {d} iš {t}
 	Runs the Accessibility Checker's rules	Vykdo prieinamumo tikrintuvo taisykles
 	Runtime	Vykdymo aplinka
+template	Résumé	Gyvenimo aprašymas
 calendar weekday	Sa	Št
 	Safety margin (pt)	Apsauginė paraštė (pt)
 	Same as interface	Kaip sąsajos
@@ -2997,6 +3022,7 @@ certificate	Serial number	Serijos numeris
 	Set Trapped to False	Nustatyti Trapped į False
 	Set Trapped to True	Nustatyti Trapped į True
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Šio šaltinio siūlomi nustatymai. Palikite valdiklį nepakeistą, kad būtų išlaikyta tvarkyklės reikšmė.
+template	Seven days and a space for what matters	Septynios dienos ir vietos svarbiam
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Keli failai turi tą patį pavadinimą, todėl jų rezultatai perrašytų vienas kitą; nieko neįrašyta: {list}
 	SHA-1 digest	SHA-1 santrauka
 certificate	SHA-1 digest	SHA-1 santrauka
@@ -3182,6 +3208,7 @@ document scrollbar width	Standard	Standartinis
 	Start	Pradėti
 action wizard	Start	Pradėti
 	Start Checking	Pradėti tikrinimą
+template	Start from a template	Pradėkite nuo šablono
 	Start page number	Pradinio puslapio numeris
 	Steps	Veiksmai
 	Sticky note	Lipnusis raštelis
@@ -3206,6 +3233,7 @@ action wizard	Start	Pradėti
 	Strong	Stiprus
 	Structure Info	Struktūros informacija
 	Structure type {} doesn't map to a standard type	Struktūros tipas {} nesusietas su standartiniu tipu
+template	Study notes	Mokymosi užrašai
 calendar weekday	Su	Sk
 certificate	Subject	Sertifikato subjektas
 	Submit a form	Pateikti formą
@@ -3690,6 +3718,7 @@ calendar weekday	Th	Kt
 	This document is trying to open a local file:	Šis dokumentas bando atverti vietinį failą:
 	This document isn't in a folder yet: save it first	Šis dokumentas dar nėra jokiame aplanke: pirmiausia jį įrašykite
 	This document isn't password-protected	Šis dokumentas neapsaugotas slaptažodžiu
+	This document's script is asking	Šio dokumento scenarijus klausia
 	This drawing exceeds the snapping limit; only the first paths are used.	Brėžinys viršija pritraukimo ribą; naudojami tik pirmieji keliai.
 	This field is locked. Unlock it to change its properties.	Šis laukas užrakintas. Atrakinkite jį, kad galėtumėte keisti savybes.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Šio lauko šriftas negali atvaizduoti simbolio „{c}“ ({code}), todėl „Papel“ vietoj jo rodo ?. Reikšmė įrašoma, o kitos PDF žiūryklės pagal ją iš naujo atvaizduoja lauką.
@@ -3735,6 +3764,7 @@ calendar weekday	Th	Kt
 	This printer only prints in black and white.	Šis spausdintuvas spausdina tik nespalvotai.
 	This printer only prints one-sided.	Šis spausdintuvas spausdina tik vienoje pusėje.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Šio spausdintuvo tvarkyklė neperima dvipusio spausdinimo nuostatų iš kitų programų, todėl taikoma jos nuostata. Pakeiskite ją skiltyje „Savybės“…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ši užklausa gauta iš dokumento, o ne iš Papel. Slaptažodį įveskite tik tada, jei pasitikite šiuo dokumentu.
 	this signature can't be removed on its own	šio parašo negalima pašalinti atskirai
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Šis parašas naudoja trumpesnį nei 2048 bitų RSA raktą, kuris parašams nebelaikomas pakankamai stipriu. Parašas vis dar patvirtinamas, tačiau juo nereikėtų pasikliauti.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Šis parašas naudoja RIPEMD-160 — pasenusį 160 bitų maišos algoritmą, kuris parašams neberekomenduojamas. Parašas vis dar patvirtinamas, tačiau juo nereikėtų pasikliauti.
@@ -3748,8 +3778,10 @@ calendar weekday	Th	Kt
 	This web address uses letters from another alphabet, which can look like familiar ones.	Šiame žiniatinklio adrese naudojamos kitos abėcėlės raidės, kurios gali būti panašios į įprastas.
 	Threshold	Slenkstis
 	Thumbnail size	Miniatiūrų dydis
+template	Tick things off, with room for notes	Pažymėkite užduotis, yra vietos užrašams
 	Tile scale:	Išklotinių mastelis:
 	Timed responses	Atsakymai per ribotą laiką
+template	Timesheet	Darbo laiko apskaita
 	Timestamp	Laiko žyma
 	Timestamp server	Laiko žymų serveris
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Laiko žymoms ir atšaukimo informacijai reikia darbalaukio programos. Norėdami pasirašyti čia, išjunkite jas skiltyje Nuostatos > Parašai.
@@ -3949,6 +3981,7 @@ certificate	Version	Versija
 	watermark	vandenženklis
 calendar weekday	We	Tr
 	Weak	Silpnas
+template	Weekly planner	Savaitės planuoklis
 	Welcome to Papel	Sveiki atvykę į „Papel“
 	What must go, and what the document is	Kas turi dingti ir koks yra dokumentas
 	What takes up the space in this file, by kind of content.	Kas užima vietą šiame faile, pagal turinio rūšį.
@@ -4161,36 +4194,3 @@ document scrollbar width	Wide	Platus
 	…or paste the raw text here; # headings, - bullets	…arba čia įklijuokite pirminį tekstą; # antraštės, - sąrašai
 	− Page {p}	− {p} puslapis
 	−LOC	−Eil.
-	This document's script is asking	Šio dokumento scenarijus klausia
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ši užklausa gauta iš dokumento, o ne iš Papel. Slaptažodį įveskite tik tada, jei pasitikite šiuo dokumentu.
-template	Start from a template	Pradėkite nuo šablono
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Ramūs, paruošti lapai, kuriuos galite iš karto užpildyti. Kiekvienas yra paprastas PDF su tikrais formos laukais.
-template	Business	Verslas
-template	Forms	Formos
-template	Personal	Asmeninis
-template	Invoice	Sąskaita faktūra
-template	Itemised, with totals and payment notes	Pagal eilutes, su sumomis ir pastabomis apie mokėjimą
-template	Quote	Pasiūlymas
-template	An offer with terms and a place to accept it	Pasiūlymas su sąlygomis ir vieta jam priimti
-template	Receipt	Kvitas
-template	Proof of payment, with the way it was paid	Mokėjimo įrodymas su mokėjimo būdu
-template	Letter	Laiškas
-template	A clean letterhead and a page to write on	Švari antraštė ir lapas rašyti
-template	Meeting minutes	Posėdžio protokolas
-template	Attendees, decisions and who does what by when	Dalyviai, sprendimai ir kas ką iki kada daro
-template	Registration form	Registracijos forma
-template	Contact details, choices and a signature	Kontaktiniai duomenys, pasirinkimai ir parašas
-template	Timesheet	Darbo laiko apskaita
-template	A week of hours, day by day	Savaitė valandų, diena po dienos
-template	Expense report	Išlaidų ataskaita
-template	Itemised expenses with a total to approve	Išsamios išlaidos su patvirtintina bendra suma
-template	Résumé	Gyvenimo aprašymas
-template	A calm two-column page about you	Rami dviejų stulpelių pusė apie jus
-template	Weekly planner	Savaitės planuoklis
-template	Seven days and a space for what matters	Septynios dienos ir vietos svarbiam
-template	Checklist	Kontrolinis sąrašas
-template	Tick things off, with room for notes	Pažymėkite užduotis, yra vietos užrašams
-template	Study notes	Mokymosi užrašai
-template	Cues, notes and a summary, in three zones	Raktažodžiai, užrašai ir santrauka trijose zonose
-template	Certificate	Sertifikatas
-template	A landscape page to recognise an achievement	Gulsčias lapas pasiekimui pripažinti

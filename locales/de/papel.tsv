@@ -66,6 +66,8 @@
 	A 3×3 median filter against scan speckle	Ein 3×3-Medianfilter gegen Scanflecken
 	a bookmark cannot be moved inside itself	ein Lesezeichen kann nicht in sich selbst verschoben werden
 	A button	Eine Schaltfläche
+template	A calm two-column page about you	Eine ruhige zweispaltige Seite über Sie
+template	A clean letterhead and a page to write on	Ein klarer Briefkopf und eine Seite zum Schreiben
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Eine in Clean-Room-Entwicklung entstandene Open-Source-PDF-Anwendung, geschrieben in Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Eine Farbe auf dieser Seite konnte nicht berechnet werden und wird in einer Ersatzfarbe angezeigt.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	eine Spalte ist zu schmal: Mach den Bereich breiter, gib der Spalte mehr Breite oder verwende weniger Spalten oder weniger Spaltenabstand
@@ -78,6 +80,7 @@
 	A folder is asked for when a multiple-file run starts	Der Ordner wird abgefragt, wenn ein Lauf über mehrere Dateien beginnt
 	A font isn't embedded	Eine Schrift ist nicht eingebettet
 	A form field has additional actions	Ein Formularfeld hat zusätzliche Aktionen
+template	A landscape page to recognise an achievement	Eine Querformatseite zur Würdigung einer Leistung
 	A link	Ein Link
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Ein lokales Modell ist kein Spitzengroßmodell aus der Cloud: Es kann sich irren, und lange Antworten brauchen auf der CPU ihre Zeit. Prüfen Sie alles Entscheidende und bedenken Sie die Modellgröße gegen diesen Rechner vor dem Download.
@@ -97,6 +100,7 @@
 	a table has 1 to {max} columns	eine Tabelle hat 1 bis {max} Spalten
 	a table has 1 to {max} rows	eine Tabelle hat 1 bis {max} Zeilen
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Eine Tabelle über mehrere Seiten bleibt zusammen; die Seiten folgen auf dem Blatt untereinander.
+template	A week of hours, day by day	Eine Woche voller Stunden, Tag für Tag
 	A {} action isn't allowed	Eine Aktion vom Typ {} ist nicht zulässig
 	A {} annotation has additional actions	Eine Anmerkung vom Typ {} hat zusätzliche Aktionen
 	A {} annotation has no appearance stream	Eine Anmerkung vom Typ {} hat keinen Darstellungsstream
@@ -291,6 +295,7 @@
 	An embedded file has no AFRelationship	Eine eingebettete Datei hat keine AFRelationship
 	An image asks to be interpolated	Ein Bild verlangt Interpolation
 	An image has alternates or OPI information	Ein Bild hat Alternativbilder oder OPI-Informationen
+template	An offer with terms and a place to accept it	Ein Angebot mit Bedingungen und Platz für die Annahme
 	An open-source PDF workbench — local, private, and scriptable.	Eine Open-Source-PDF-Werkbank – lokal, privat und skriptfähig.
 	and {n} more	und {n} weitere
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Blinkende Animationen können Anfälle auslösen. Prüfe Skripte und Medien auf Flackern.
@@ -355,6 +360,7 @@
 	Attachments	Anhänge
 	Attachments panel	Anhangsbereich
 	Attachments Panel and Page	Anhangsbereich und Seite
+template	Attendees, decisions and who does what by when	Teilnehmende, Beschlüsse und wer was bis wann erledigt
 	Audit space usage	Speicherbelegung prüfen
 	Audit space usage…	Speicherbelegung prüfen…
 	August	August
@@ -431,6 +437,7 @@
 	Bring your own model (off by default)	Eigenes Modell nutzen (standardmäßig aus)
 	Browser's print dialog	Druckdialog des Browsers
 	Bulleted list	Aufzählung
+template	Business	Geschäft
 	Butt	Stumpf
 	Button	Schaltfläche
 	Button is checked by default	Optionsfeld ist standardmäßig ausgewählt
@@ -446,6 +453,7 @@
 	Calibrate screen	Bildschirm kalibrieren
 	Calibrate…	Kalibrieren…
 	Callout	Text mit Hinweislinie
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Ruhige, fertige Seiten zum sofortigen Ausfüllen. Jede ist ein normales PDF mit echten Formularfeldern.
 	Can't be read: {e}	Kann nicht gelesen werden: {e}
 	Can't save as {level}; nothing was changed:	Speichern als {level} nicht möglich; nichts wurde geändert:
 	Cancel drawing	Zeichnen abbrechen
@@ -469,6 +477,7 @@
 	Centre point	Zentrum
 	Centre points	Zentren
 	Certificate	Zertifikat
+template	Certificate	Urkunde
 	Certificate authority	Zertifizierungsstelle
 	Certificate encryption will be applied when you save	Die Zertifikatsverschlüsselung wird beim Speichern angewendet
 	Certificate Signing	Zertifikatsignatur
@@ -542,6 +551,7 @@
 	Checking pages…	Seiten werden geprüft…
 	Checking the scanner…	Scanner wird geprüft…
 	Checking the structure… {n} objects so far	Struktur wird geprüft… bisher {n} Objekte
+template	Checklist	Checkliste
 	Checkmark	Häkchen
 	Choose a digital ID file	Datei mit digitaler ID auswählen
 	Choose a digital ID.	Wähle eine digitale ID aus.
@@ -567,8 +577,8 @@
 	Choose image…	Bild auswählen…
 	Choose individual tools	Einzelne Werkzeuge auswählen
 	Choose new keys for {command}	Neue Tasten für {command} wählen
-	Choose paper by PDF page size	Papier nach PDF-Seitengröße wählen
 	Choose Papel for .pdf files in Windows Settings.	Wählen Sie in den Windows-Einstellungen Papel für .pdf-Dateien aus.
+	Choose paper by PDF page size	Papier nach PDF-Seitengröße wählen
 	Choose photo…	Foto auswählen…
 	Choose raw file…	Rohdatei wählen…
 	Choose reference…	Referenz wählen…
@@ -689,6 +699,7 @@
 	Connected lines	Verbundene Linien
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Über das Netzwerk (Web Services) verbunden. Optionen kommen von diesem Treiber, nicht vom USB-Treiber.
 	Console	Konsole
+template	Contact details, choices and a signature	Kontaktdaten, Auswahl und Unterschrift
 	Content copying	Kopieren von Inhalten
 	Content copying for accessibility	Kopieren von Inhalten für Barrierefreiheit
 	Content Streams	Inhalts-Streams
@@ -838,6 +849,7 @@
 	Crop pages	Seiten zuschneiden
 	Crop scanner borders to the paper edge	Scanränder bis zur Papierkante beschneiden
 key	Ctrl	Strg
+template	Cues, notes and a summary, in three zones	Stichwörter, Notizen und Zusammenfassung in drei Bereichen
 	Currency symbol:	Währungssymbol:
 	Current document	Aktuelles Dokument
 	Current page ({n})	Aktuelle Seite ({n})
@@ -998,6 +1010,7 @@ key	Delete	Entf
 	Document structure provides a logical reading order	Dokumentstruktur bietet eine logische Lesereihenfolge
 	Document timestamp	Dokumentzeitstempel
 	Document title is showing in title bar	Dokumenttitel wird in der Titelleiste angezeigt
+	Document: {name}	Dokument: {name}
 	Documents and view	Dokumente und Ansicht
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Dokumente mit mehr als 20 Seiten brauchen Lesezeichen zur Navigation. Füge Lesezeichen für die Hauptabschnitte hinzu.
 	Does not match what was signed	Stimmt nicht mit dem Signierten überein
@@ -1182,6 +1195,7 @@ key	Esc	Esc
 	Expand tag	Tag ausklappen
 	Expand top-level bookmarks	Lesezeichen der obersten Ebene ausklappen
 	Expand {folder}	{folder} ausklappen
+template	Expense report	Spesenabrechnung
 	Expires {date}	Läuft am {date} ab
 	Explain	Erklären
 	Explorer selection exceeds the {size} MiB memory limit.	Die Explorer-Auswahl überschreitet die Speichergrenze von {size} MiB.
@@ -1389,6 +1403,7 @@ scroll speed	Fast	Schnell
 	Format Studio…	Formatstudio…
 	Format text	Text formatieren
 	Forms	Formulare
+template	Forms	Formulare
 	Forms & Signatures	Formulare und Signaturen
 	Forms and signing	Formulare und Unterschrift
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formeln und ähnliche Nicht-Text-Elemente brauchen Alternativtext. Füge ihnen Alternativtext hinzu.
@@ -1464,8 +1479,8 @@ calendar weekday	Fr	Fr
 	Hide hover previews for highlights without comment text	Hover-Vorschau für Hervorhebungen ohne Kommentartext ausblenden
 	Hide layer	Ebene ausblenden
 	Hide menu bar	Menüleiste ausblenden
-	Hide password	Passwort ausblenden
 	Hide Papel	Papel ausblenden
+	Hide password	Passwort ausblenden
 	Hide template {name}	Vorlage {name} ausblenden
 	Hide toolbars	Werkzeugleisten ausblenden
 	Hide window controls	Fenstersteuerelemente ausblenden
@@ -1574,6 +1589,7 @@ key	Home	Pos1
 	Inverted page background	Hintergrund der invertierten Seite
 	Inverted text	Invertierter Text
 	Invisible Rectangle	Unsichtbares Rechteck
+template	Invoice	Rechnung
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Unregelmäßige Tabellen stören die Zellnavigation. Gib jeder Zeile gleich viele Zellen (verbundene Zellen mitgezählt).
 	is available	ist verfügbar
 	is not available yet	ist noch nicht verfügbar
@@ -1587,6 +1603,8 @@ key	Home	Pos1
 	it was still in the document afterwards, so the change was undone	sie war danach noch im Dokument, daher wurde die Änderung rückgängig gemacht
 	Item List	Eintragsliste
 	Item:	Eintrag:
+template	Itemised expenses with a total to approve	Einzelne Ausgaben mit einer Summe zur Genehmigung
+template	Itemised, with totals and payment notes	Mit Positionen, Summen und Zahlungshinweisen
 	Items marked Ready work today.	Als „Bereit“ markierte Einträge funktionieren schon heute.
 	its alternate text is inside another element's and will never be read	sein Alternativtext liegt in dem eines anderen Elements und wird nie gelesen
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Sein Skript liest auch Felder, deren Namen es erst beim Ausführen bildet. Diese Lesezugriffe lassen sich nicht prüfen.
@@ -1595,8 +1613,8 @@ key	Home	Pos1
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript-Konsole
 	JavaScript console…	JavaScript-Konsole…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ist ausgeschaltet (Einstellungen > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript ist ausgeschaltet (Einstellungen > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript ist ausgeschaltet (Einstellungen > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript wurde von Ihrem Administrator ausgeschaltet.
 	JavaScript, e.g. getField("total").value	JavaScript, z. B. getField("total").value
 	JBIG2 (lossless)	JBIG2 (verlustfrei)
@@ -1654,6 +1672,7 @@ key	Home	Pos1
 	Less	Less
 	less than a minute left	noch weniger als eine Minute
 	Letter	US-Letter
+template	Letter	Brief
 	LI must be a child of L	LI muss ein untergeordnetes Element von L sein
 	Light blue	Hellblau
 	Light ink	Helle Tinte
@@ -1771,6 +1790,7 @@ key	Home	Pos1
 	Measurement snapping	Einrasten beim Messen
 	Measuring tool	Messwerkzeug
 	MEDIUM (70-89%)	MITTEL (70–89 %)
+template	Meeting minutes	Sitzungsprotokoll
 	Menu	Menü
 	Merge all windows	Alle Fenster zusammenführen
 	Merge data files into spreadsheet…	Datendateien in Tabelle zusammenführen…
@@ -2216,6 +2236,17 @@ animation effects	On	Ein
 	Panel layout could not be restored: {error}	Die Bereichsanordnung konnte nicht wiederhergestellt werden: {error}
 	Panel move was not applied: {error}	Der Bereich wurde nicht verschoben: {error}
 	Panels	Bereiche
+	Papel can't check this signature yet: {}.	Papel kann diese Signatur noch nicht prüfen: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel wurde nicht ordnungsgemäß beendet. Diese Dokumente hatten automatisch gesicherte Änderungen:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel zeichnet ohne Grafikprozessor und kann daher langsam sein. Ein aktualisierter Grafiktreiber kann helfen.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel behält, woran Sie gerade gearbeitet haben. Sobald die Dateiauswahl funktioniert, wählen Sie Erneut versuchen.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel sucht nach den Bibliotheken, die Gerätehersteller installieren. Wählen Sie nur eine aus, wenn Ihr Gerät nicht gefunden wird.
+	Papel on GitHub	Papel auf GitHub
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel öffnet die Seite des Anbieters, auf der Sie sich mit CPF, PIN und Einmalcode anmelden.
+	Papel web page	Papel-Webseite
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funktioniert offline. Keine Telemetrie, kein Konto und keine Cloud-Verarbeitung, solange du keinen Anbieter hinzufügst.
+	Papel {v} is available.	Papel {v} ist verfügbar.
+	Papel's own	Das von Papel
 	Paper & Ink	Papier & Tinte
 	Paper size	Papierformat
 	Paper:	Papier:
@@ -2255,20 +2286,10 @@ animation effects	On	Ein
 	PDF/A and standards advice	Rat zu PDF/A und Standards
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel kann diese Signatur noch nicht prüfen: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel wurde nicht ordnungsgemäß beendet. Diese Dokumente hatten automatisch gesicherte Änderungen:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel zeichnet ohne Grafikprozessor und kann daher langsam sein. Ein aktualisierter Grafiktreiber kann helfen.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel behält, woran Sie gerade gearbeitet haben. Sobald die Dateiauswahl funktioniert, wählen Sie Erneut versuchen.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel sucht nach den Bibliotheken, die Gerätehersteller installieren. Wählen Sie nur eine aus, wenn Ihr Gerät nicht gefunden wird.
-	Papel on GitHub	Papel auf GitHub
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel öffnet die Seite des Anbieters, auf der Sie sich mit CPF, PIN und Einmalcode anmelden.
-	Papel web page	Papel-Webseite
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel funktioniert offline. Keine Telemetrie, kein Konto und keine Cloud-Verarbeitung, solange du keinen Anbieter hinzufügst.
-	Papel {v} is available.	Papel {v} ist verfügbar.
-	Papel's own	Das von Papel
 	People may need more time to respond. Check that nothing has a time limit.	Manche Menschen brauchen mehr Zeit zum Reagieren. Prüfe, dass nichts ein Zeitlimit hat.
 	Permissions password	Berechtigungspasswort
 	Permitted actions after certifying	Erlaubte Aktionen nach dem Zertifizieren
+template	Personal	Privat
 	Phone Number	Telefonnummer
 	Phone Numbers	Telefonnummern
 	Photometric	Photometrisch
@@ -2376,6 +2397,7 @@ animation effects	On	Ein
 	Private data of other applications	Private Daten anderer Anwendungen
 	Producer	PDF-Erzeuger
 	product (x)	Produkt (x)
+template	Proof of payment, with the way it was paid	Zahlungsnachweis mit Zahlungsart
 	Properties…	Eigenschaften…
 	Protect & Standardize	Schützen und standardisieren
 	Protect a PDF	PDF schützen
@@ -2396,6 +2418,7 @@ animation effects	On	Ein
 	Quit	Beenden
 	Quit Papel	Papel beenden
 	Quit {app}	{app} beenden
+template	Quote	Angebot
 	Radio	Optionsfeld
 	Radio button	Optionsfeld
 	Radio Button Properties	Optionsfeld-Eigenschaften
@@ -2435,6 +2458,7 @@ animation effects	On	Ein
 	Reason: 	Grund: 
 	Reasons: {reasons}	Gründe: {reasons}
 	Reassign	Neu zuweisen
+template	Receipt	Quittung
 	Recent colours	Zuletzt verwendete Farben
 	Recent files to keep	Recent files to keep
 	Recipients	Empfänger
@@ -2483,6 +2507,7 @@ animation effects	On	Ein
 	Refresh lists scanners. It does not feed paper.	Aktualisieren listet Scanner neu auf. Es zieht kein Papier ein.
 	Refresh plugins	Plugins aktualisieren
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Bereich in Zoll. Breite oder Höhe auf null lassen, um die ganze Fläche zu scannen.
+template	Registration form	Anmeldeformular
 	Registration marks	Passermarken
 	Regularity	Regelmäßigkeit
 	Reject	Verwerfen
@@ -2679,6 +2704,7 @@ animation effects	On	Ein
 	Run OCR	OCR ausführen
 	Running action… file {d} of {t}	Aktion läuft… Datei {d} von {t}
 	Runtime	Laufzeit
+template	Résumé	Lebenslauf
 calendar weekday	Sa	Sa
 	Safety margin (pt)	Sicherheitsrand (pt)
 	Same as interface	Wie die Oberfläche
@@ -2909,6 +2935,7 @@ calendar weekday	Sa	Sa
 	Set to current page ({n})	Auf aktuelle Seite setzen ({n})
 	Set to zero	Auf null setzen
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Einstellungen, die diese Quelle anbietet. Unberührt bleibt der Treiberwert.
+template	Seven days and a space for what matters	Sieben Tage und Platz für das Wichtige
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Mehrere Dateien haben denselben Namen, ihre Ergebnisse würden sich gegenseitig überschreiben; es wurde nichts geschrieben: {list}
 	SHA-1 digest	SHA-1-Fingerabdruck
 	SHA-256 digest	SHA-256-Fingerabdruck
@@ -3094,6 +3121,7 @@ document scrollbar width	Standard	Standard
 	Start	Beginnen bei
 action wizard	Start	Starten
 	Start Checking	Prüfung starten
+template	Start from a template	Mit einer Vorlage beginnen
 	Start page number	Erste Seitenzahl
 	Steps	Schritte
 	Sticky note	Notiz
@@ -3118,6 +3146,7 @@ action wizard	Start	Starten
 	Stroke colour	Konturfarbe
 	Strong	Stark
 	Structure Info	Strukturinformationen
+template	Study notes	Lernnotizen
 calendar weekday	Su	So
 certificate	Subject	Zertifikatsinhaber
 	Submit a form	Formular senden
@@ -3536,6 +3565,7 @@ calendar weekday	Th	Do
 	This document is trying to open a local file:	Dieses Dokument versucht, eine lokale Datei zu öffnen:
 	This document isn't in a folder yet: save it first	Dieses Dokument liegt noch in keinem Ordner: Speichern Sie es zuerst
 	This document isn't password-protected	Dieses Dokument ist nicht passwortgeschützt
+	This document's script is asking	Das Skript dieses Dokuments fragt
 	This drawing exceeds the snapping limit; only the first paths are used.	Diese Zeichnung überschreitet das Einrastlimit; nur die ersten Pfade werden verwendet.
 	This field is locked. Unlock it to change its properties.	Dieses Feld ist gesperrt. Entsperre es, um seine Eigenschaften zu ändern.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Die Schrift dieses Felds kann „{c}“ ({code}) nicht darstellen, daher zeigt Papel an dieser Stelle ? an. Der Wert ist gespeichert, und andere PDF-Viewer zeichnen das Feld anhand des Werts neu.
@@ -3580,6 +3610,7 @@ calendar weekday	Th	Do
 	This printer only prints in black and white.	Dieser Drucker druckt nur in Schwarzweiß.
 	This printer only prints one-sided.	Dieser Drucker druckt nur einseitig.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Der Treiber dieses Druckers übernimmt keine Einstellungen für beidseitigen Druck von anderen Programmen, daher gilt seine eigene Einstellung. Ändere sie unter Eigenschaften…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Diese Anfrage stammt vom Dokument, nicht von Papel. Geben Sie ein Passwort nur ein, wenn Sie diesem Dokument vertrauen.
 	this signature can't be removed on its own	diese Signatur kann nicht einzeln entfernt werden
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Diese Signatur verwendet einen RSA-Schlüssel mit weniger als 2048 Bit, der für Signaturen nicht mehr als ausreichend sicher gilt. Sie ist weiterhin gültig, du solltest dich aber nicht darauf verlassen.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Diese Signatur verwendet RIPEMD-160, einen veralteten 160-Bit-Hash-Algorithmus, der für Signaturen nicht mehr empfohlen wird. Sie ist weiterhin gültig, du solltest dich aber nicht darauf verlassen.
@@ -3592,8 +3623,10 @@ calendar weekday	Th	Do
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Diese Webadresse mischt Buchstaben aus verschiedenen Alphabeten – ein häufiger Trick, um den Namen einer anderen Website nachzuahmen.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Diese Webadresse verwendet Buchstaben aus einem anderen Alphabet, die bekannten Buchstaben ähneln können.
 	Thumbnail size	Miniaturgröße
+template	Tick things off, with room for notes	Aufgaben abhaken, mit Platz für Notizen
 	Tile scale:	Kachelmaßstab:
 	Timed responses	Zeitbegrenzte Antworten
+template	Timesheet	Stundenzettel
 	Timestamp	Zeitstempel
 	Timestamp server	Zeitstempelserver
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Zeitstempel und Sperrinformationen brauchen die Desktop-App. Schalten Sie sie unter Einstellungen > Signaturen aus, um hier zu signieren.
@@ -3788,6 +3821,7 @@ signature pad	Type	Tippen
 	watermark	Wasserzeichen
 calendar weekday	We	Mi
 	Weak	Schwach
+template	Weekly planner	Wochenplaner
 	Welcome to Papel	Willkommen bei Papel
 	What must go, and what the document is	Was geschwärzt werden muss und um welches Dokument es geht
 	What takes up the space in this file, by kind of content.	Wofür der Platz in dieser Datei verwendet wird, nach Art des Inhalts.
@@ -3983,37 +4017,3 @@ document scrollbar width	Wide	Breit
 	…or paste the raw text here; # headings, - bullets	…oder Rohtext hier einfügen; # Überschriften, - Aufzählungen
 	− Page {p}	− Seite {p}
 	−LOC	−LOC
-	This document's script is asking	Das Skript dieses Dokuments fragt
-	Document: {name}	Dokument: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Diese Anfrage stammt vom Dokument, nicht von Papel. Geben Sie ein Passwort nur ein, wenn Sie diesem Dokument vertrauen.
-template	Start from a template	Mit einer Vorlage beginnen
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Ruhige, fertige Seiten zum sofortigen Ausfüllen. Jede ist ein normales PDF mit echten Formularfeldern.
-template	Business	Geschäft
-template	Forms	Formulare
-template	Personal	Privat
-template	Invoice	Rechnung
-template	Itemised, with totals and payment notes	Mit Positionen, Summen und Zahlungshinweisen
-template	Quote	Angebot
-template	An offer with terms and a place to accept it	Ein Angebot mit Bedingungen und Platz für die Annahme
-template	Receipt	Quittung
-template	Proof of payment, with the way it was paid	Zahlungsnachweis mit Zahlungsart
-template	Letter	Brief
-template	A clean letterhead and a page to write on	Ein klarer Briefkopf und eine Seite zum Schreiben
-template	Meeting minutes	Sitzungsprotokoll
-template	Attendees, decisions and who does what by when	Teilnehmende, Beschlüsse und wer was bis wann erledigt
-template	Registration form	Anmeldeformular
-template	Contact details, choices and a signature	Kontaktdaten, Auswahl und Unterschrift
-template	Timesheet	Stundenzettel
-template	A week of hours, day by day	Eine Woche voller Stunden, Tag für Tag
-template	Expense report	Spesenabrechnung
-template	Itemised expenses with a total to approve	Einzelne Ausgaben mit einer Summe zur Genehmigung
-template	Résumé	Lebenslauf
-template	A calm two-column page about you	Eine ruhige zweispaltige Seite über Sie
-template	Weekly planner	Wochenplaner
-template	Seven days and a space for what matters	Sieben Tage und Platz für das Wichtige
-template	Checklist	Checkliste
-template	Tick things off, with room for notes	Aufgaben abhaken, mit Platz für Notizen
-template	Study notes	Lernnotizen
-template	Cues, notes and a summary, in three zones	Stichwörter, Notizen und Zusammenfassung in drei Bereichen
-template	Certificate	Urkunde
-template	A landscape page to recognise an achievement	Eine Querformatseite zur Würdigung einer Leistung

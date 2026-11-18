@@ -83,6 +83,7 @@
 	A file is still being placed; try again when it has finished.	Un fișier este încă în curs de plasare; încercați din nou după ce s-a terminat.
 	A frame supports affine transforms; select its image for perspective transforms	Un cadru acceptă transformări afine; selectați imaginea acestuia pentru transformări de perspectivă
 	A frame supports affine transforms; select its image to warp it	Un cadru acceptă transformări afine; selectați imaginea acestuia pentru a o deforma
+	A newer report format is retained. Its details cannot be displayed.	Este păstrat un raport într-un format mai nou. Detaliile sale nu pot fi afișate.
 	A save to {name} is still running; try again when it finishes	O salvare a {name} este încă în curs; încercați din nou când se termină
 	A:	A:
 	About	Despre
@@ -200,6 +201,8 @@
 	Allow Non-Linear History	Permitere istoric neliniar
 	Allow scripts to connect	Permitere conectare scripturi
 	Alpha	Alfa
+	Alpha Percentile	Percentilă alfa
+	Alpha Weighted	Ponderat după alfa
 	Alt	Alt
 	Alt-click a plane to set the clone source	Alt+clic pe un plan pentru a stabili sursa de clonare
 	Alt-click to define a source point to clone from	Alt+clic pentru a defini un punct sursă din care să clonați
@@ -769,6 +772,7 @@ cameraRaw	Color Grading	Gradare culoare
 	Color Noise Reduction	Reducere zgomot de culoare
 	Color Overlay	Suprapunere culoare
 	Color Overlay…	Suprapunere culoare…
+	Color Percentile	Percentilă de culoare
 	Color Picker	Selector de culoare
 	Color picker	Selector de culoare
 	Color Picker (Background Color)	Selector de culoare (culoare de fundal)
@@ -840,6 +844,7 @@ cameraRaw	Color Grading	Gradare culoare
 	Confirm	Confirmare
 	Confirm or cancel the open action step dialog first	Confirmați sau anulați mai întâi dialogul deschis al pasului de acțiune
 	Conform	Conformare
+	Connectivity	Conectivitate
 	Consolidate All to Tabs	Consolidare tot în file
 	Constant	Constant
 	Constrain proportions	Restricționare proporții
@@ -870,6 +875,7 @@ cameraRaw	Color Grading	Gradare culoare
 	Control port	Port de control
 	Control:	Control:
 	Conté Crayon	Creion Conté
+	Conversion not implemented	Conversie neimplementată
 	Convert for Smart Filters	Conversie pentru filtre inteligente
 	Convert Frames > Video Layers	Conversie cadre > Straturi video
 	Convert Point Tool	Instrument Conversie punct
@@ -1237,6 +1243,7 @@ cameraData	Date Taken	Data capturii
 	Disable Smart Filters	Dezactivare filtre inteligente
 	Disable Symmetry Path	Dezactivare traseu de simetrie
 	Disabled	Dezactivat
+	Disc	Vecinătate circulară
 	Discard Changes	Renunțare la modificări
 	Discard Layers and Save a Copy	Eliminare straturi și salvare copie
 	Discard the embedded profile (don't color manage)	Renunțare la profilul încorporat (fără gestionarea culorii)
@@ -1354,6 +1361,7 @@ cameraData	Date Taken	Data capturii
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Glisoare de culoare dinamice
 	Dynamics	Dinamică
+	Each	Fiecare
 	East asian	Asia de Est
 	East Asian Features	Funcții pentru Asia de Est
 	Edge	Margine
@@ -2004,6 +2012,7 @@ cameraRaw	Hue	Nuanță
 	Import brushes (.abr)	Import pensule (.abr)
 	Import Brushes…	Import pensule…
 	Import Brushes… (.abr or image)	Import pensule… (.abr sau imagine)
+	Import Conversion Report	Raport de conversie la import
 	Import Image	Import imagine
 	Import Image…	Import imagine…
 	Import keyboard shortcuts?	Importați comenzile rapide de la tastatură?
@@ -2013,6 +2022,7 @@ cameraRaw	Hue	Nuanță
 	Import Shortcuts…	Import comenzi rapide…
 	Import Styles…	Import stiluri…
 	Import Swatches…	Import mostre…
+	Import-time outcomes. Editing uses native Lienzo rules.	Rezultatele din timpul importului. Editarea folosește regulile native Lienzo.
 	Imported	Importat
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	S-a importat {n} pensulă din {file}|S-au importat {n} pensule din {file}|S-au importat {n} de pensule din {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	S-a importat {n} pensulă din {group}|S-au importat {n} pensule din {group}|S-au importat {n} de pensule din {group}
@@ -2101,6 +2111,7 @@ cameraRaw	Hue	Nuanță
 	Invalid frame transform	Transformare de cadru nevalidă
 	Invalid guide layout	Aranjament de ghidaje nevalid
 	Invalid nested file drop	Plasare imbricată de fișiere nevalidă
+	Invalid optional data	Date opționale nevalide
 	Invalid panel layout; restored the default dock	Aranjament de panouri nevalid; s-a restaurat acoplarea implicită
 	Invalid {mode} profile	Profil {mode} nevalid
 	Inverse	Inversare
@@ -2195,6 +2206,7 @@ fontWeight	Italic	Cursivă
 	Layer from Background…	Strat din fundal…
 	Layer Knocks Out Drop Shadow	Stratul elimină umbra paralelă
 	Layer Mask	Mască de strat
+	Layer mask	Mască de strat
 	layer mask	mască de strat
 	Layer Mask Display Options…	Opțiuni de afișare a măștii de strat…
 	Layer Mask Hides Effects	Masca de strat ascunde efectele
@@ -2252,6 +2264,21 @@ cameraData	Lens	Obiectiv
 	Levels…	Niveluri…
 	Libraries	Biblioteci
 	Library	Bibliotecă
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo nu poate accesa clipboard-ul sistemului în această sesiune. Pe Wayland, un sandbox Flatpak ascunde protocolul prin care se citesc imaginile din alte aplicații.
+	Lienzo Defaults	Valori implicite Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo a găsit pe acest computer setul dvs. de comenzi rapide de la tastatură {set} dintr-un alt editor de imagini: {n} dintre comenzile sale rapide diferă de cele ale Lienzo. Doriți să îl importați?
+	Lienzo is up to date.	Lienzo este actualizat.
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo compune imaginile pe CPU. Fereastra poate utiliza totuși adaptorul grafic.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo va continua să încerce; până când o salvare are succes, modificările preferințelor se vor pierde la închidere.
+	Lienzo Manages Colors	Lienzo gestionează culorile
+	Lienzo on GitHub	Lienzo pe GitHub
+	Lienzo Updates	Actualizări Lienzo
+	Lienzo Website	Site-ul Lienzo
+	Lienzo website	Site-ul web Lienzo
+	Lienzo {version} is available.	Lienzo {version} este disponibil.
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — un editor de imagini nativ, open-source, scris în Rust.
+	Lienzo — Screen Color Picker	Lienzo — Selector de culoare de pe ecran
 	Ligature	Ligatură
 	Light	Fină
 cameraRaw	Light	Lumină
@@ -2589,9 +2616,15 @@ cameraData	Model	Model
 	name	nume
 	Name (A–Z)	Nume (A–Z)
 	Name:	Nume:
+	Native approximation	Aproximare nativă
+	Native capability limit	Limită a capacităților native
+	Native equivalent	Echivalent nativ
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Tragerea și plasarea nativă a fișierelor nu este încă suportată pe Wayland. Utilizați Fișier › Deschidere, sau copiați imaginea din gestionarul de fișiere și inserați-o cu {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Tragerea și plasarea nativă a fișierelor nu este încă suportată pe Wayland. Utilizați Fișier › Deschidere, sau porniți Lienzo prin XWayland cu `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Tragerea și plasarea nativă a fișierelor nu este disponibilă pe Wayland
+	Native layer {id} (removed; historical reference)	Strat nativ {id} (eliminat; referință istorică)
+	Native layer: {name}	Strat nativ: {name}
+	Native rules	Reguli native
 	Navigator	Navigator
 	Nearest	Cel mai apropiat
 	Nearest Neighbor	Vecinul cel mai apropiat
@@ -2681,11 +2714,13 @@ cameraData	Model	Model
 layerLabel	No Color	Fără culoare
 	No Color Management	Fără gestionare a culorii
 	No contributor data was built into this copy.	Această copie nu include date despre contribuitori.
+	No conversion report was recorded.	Nu a fost înregistrat niciun raport de conversie.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Nu există formă personalizată „{name}”: alegeți una din bara de opțiuni sau Fereastră › Forme
 	No Dither	Fără tramare
 	No Document	Fără document
 	No document	Fără document
 	No document open	Niciun document deschis
+	No entries on this page.	Nu există înregistrări pe această pagină.
 	No favorite fonts yet: click the star beside a font to add it.	Nicio fontă favorită încă: faceți clic pe steaua de lângă o fontă pentru a o adăuga.
 	No fonts match these filters.	Niciun font nu corespunde acestor filtre.
 	No Image	Fără imagine
@@ -2725,6 +2760,7 @@ layerLabel	No Color	Fără culoare
 	Noise Luminance Detail	Detaliu luminanță zgomot
 	Noise Reduction	Reducere zgomot
 	None	Niciuna
+	Nonessential data skipped	Date neesențiale omise
 	Nonlinear History	Istoric neliniar
 	Normal	Normal
 	Normal tip	Vârf normal
@@ -2970,21 +3006,6 @@ cameraRaw	Orange	Portocalii
 	Photo Filter	Filtru foto
 	Photo Filter…	Filtru foto…
 	Photocopy	Fotocopie
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo nu poate accesa clipboard-ul sistemului în această sesiune. Pe Wayland, un sandbox Flatpak ascunde protocolul prin care se citesc imaginile din alte aplicații.
-	Lienzo Defaults	Valori implicite Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo a găsit pe acest computer setul dvs. de comenzi rapide de la tastatură {set} dintr-un alt editor de imagini: {n} dintre comenzile sale rapide diferă de cele ale Lienzo. Doriți să îl importați?
-	Lienzo is up to date.	Lienzo este actualizat.
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo compune imaginile pe CPU. Fereastra poate utiliza totuși adaptorul grafic.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo va continua să încerce; până când o salvare are succes, modificările preferințelor se vor pierde la închidere.
-	Lienzo Manages Colors	Lienzo gestionează culorile
-	Lienzo on GitHub	Lienzo pe GitHub
-	Lienzo Updates	Actualizări Lienzo
-	Lienzo Website	Site-ul Lienzo
-	Lienzo website	Site-ul web Lienzo
-	Lienzo {version} is available.	Lienzo {version} este disponibil.
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — un editor de imagini nativ, open-source, scris în Rust.
-	Lienzo — Screen Color Picker	Lienzo — Selector de culoare de pe ecran
 	Photography	Fotografie
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -3064,6 +3085,7 @@ cameraRaw	Orange	Portocalii
 	Posterize…	Posterizare…
 	PostScript (72 points/inch)	PostScript (72 puncte/inch)
 	Precise	Precis
+	Precision conversion	Conversie de precizie
 	Preferences	Preferințe
 	Preferences can't be saved	Preferințele nu pot fi salvate
 	Preferences saved	Preferințe salvate
@@ -3374,6 +3396,7 @@ fontWeight	Regular	Normal
 	Resolution: {dpi} pixels/inch	Rezoluție: {dpi} pixeli/inch
 	Resolve Missing Fonts	Rezolvare fonturi lipsă
 	Resolve Missing Fonts…	Rezolvare fonturi lipsă…
+	Resource unavailable	Resursă indisponibilă
 	Response curve	Curbă de răspuns
 	Restart	Repornire
 	Restart Required	Este necesară repornirea
@@ -3388,6 +3411,8 @@ fontWeight	Regular	Normal
 	Restrictive (Web)	Restrictiv (web)
 	Result	Rezultat
 	Resume	Reluare
+	Retained, not applied	Păstrat, neaplicat
+	Retention limit	Limită de păstrare
 	Reticulation	Reticulare
 	Retry	Reîncercare
 	Retry GPU	Reîncercare GPU
@@ -3891,6 +3916,7 @@ curves	Smooth	Netezire
 	Source Channel	Canal sursă
 	Source Files	Fișiere sursă
 	Source Invert	Inversare sursă
+	Source item	Element sursă
 	Source Layer	Strat sursă
 	Source1 Channel	Canal sursă 1
 	Source1 Invert	Inversare sursă 1
@@ -4289,6 +4315,8 @@ cameraRaw	Tint	Tentă
 	Unix	Unix
 	Unknown	Necunoscut
 	unknown	necunoscut
+	Unknown outcome	Rezultat necunoscut
+	Unknown reason	Motiv necunoscut
 	unknown type	tip necunoscut
 	Unlink	Deconectare
 	Unlink Layer Mask	Deconectare mască de strat
@@ -4348,6 +4376,7 @@ cameraRaw	Tint	Tentă
 	Username	Nume de utilizator
 	Uses the foreground and background colors.	Utilizează culorile frontală și de fundal.
 	Uses the foreground and background colours.	Utilizează culorile frontală și de fundal.
+	Value	Valoare
 	Vanishing Point	Punct de fugă
 	Vanishing Point is not active	Punctul de fugă nu este activ
 	Vanishing Point: click four corners to create a plane	Punct de fugă: faceți clic pe patru colțuri pentru a crea un plan
@@ -4519,6 +4548,7 @@ navigator	Zoom	Zoom
 	Zoom with trackpad pinch	Zoom cu ciupire pe trackpad
 	{added}, {removed} subtracted	{added}, {removed} scăzute
 	{file} is not a style library (.asl)	{file} nu este o bibliotecă de stiluri (.asl)
+	{first}–{last} of {total}	{first}–{last} din {total}
 	{index} of {total}	{index} din {total}
 	{key} to subtract	{key} pentru a scădea
 	{key}-click to set the source	{key}-clic pentru a stabili sursa

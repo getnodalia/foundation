@@ -77,6 +77,7 @@
 	95%	95 %
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PR-er, {commits} commits, +{added} / −{deleted} linjer (Δ {delta}), +{binAdded} / −{binDeleted} binærfiler, {first} – {last}
 	A brush preset with this name already exists	Et penselforvalg med dette navnet finnes allerede
+	A newer report format is retained. Its details cannot be displayed.	Et nyere rapportformat er beholdt. Detaljene kan ikke vises.
 	A picked document is no longer a grayscale document of the same size.	Et av de valgte dokumentene er ikke lenger et dokument i gråtoner av samme størrelse.
 	A picked document is no longer open.	Et av de valgte dokumentene er ikke lenger åpent.
 	A save to {name} is still running; try again when it finishes	En lagring til {name} pågår fortsatt. Prøv igjen når den er ferdig
@@ -180,6 +181,8 @@
 	Allow Continue	Tillat Fortsett
 	Allow Non-Linear History	Tillat ikke-lineær historikk
 	Allow scripts to connect	Tillat at skript kobler til
+	Alpha Percentile	Alfapersentil
+	Alpha Weighted	Alfavektet
 	Alt-click a plane to set the clone source	Alt-klikk på et plan for å angi klonekilden
 	Alt-click to define a source point to clone from	Alt-klikk for å angi et kildepunkt å klone fra
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-klikk gikk til skrivebordet, som flytter vinduer med Alt-dra. Sett vindusflyttetasten til Super, eller lås Alt i Vindu › Modifikasjonstaster.
@@ -664,6 +667,7 @@ cameraRaw	Color Mixer	Fargemikser
 	Color Noise Reduction	Fargestøyreduksjon
 	Color Overlay	Fargeoverlegg
 	Color Overlay…	Fargeoverlegg…
+	Color Percentile	Fargepersentil
 	Color picker	Fargevelger
 	Color Picker (Background Color)	Fargevelger (bakgrunnsfarge)
 	Color Picker (Crop Shield Color)	Fargevelger (farge for beskjæringsskjold)
@@ -717,6 +721,7 @@ cameraRaw	Color Priority	Fargeprioritet
 	Confirm	Bekreft
 	Confirm or cancel the open action step dialog first	Bekreft eller avbryt den åpne dialogen for handlingstrinnet først
 	Conform	Tilpass
+	Connectivity	Konnektivitet
 	Consolidate All to Here	Samle alle her
 	Consolidate All to Tabs	Samle alle i faner
 	Constant	Konstant
@@ -747,6 +752,7 @@ cameraRaw	Contrast	Kontrast
 	Control port	Kontrollport
 	Control:	Kontroll:
 	Conté Crayon	Conté-kritt
+	Conversion not implemented	Konvertering ikke implementert
 	Convert for Smart Filters	Konverter for smartfiltre
 	Convert Frames > Video Layers	Konverter rammer > videolag
 	Convert Point Tool	Verktøy for å konvertere punkt
@@ -1063,6 +1069,7 @@ cameraRaw	Developing {name}	Fremkaller {name}
 	Disable Smart Filters	Deaktiver smartfiltre
 	Disable Symmetry Path	Deaktiver symmetribane
 	Disabled	Deaktivert
+	Disc	Skive
 	Discard Changes	Forkast endringer
 	Discard Layers and Save a Copy	Forkast lag og lagre en kopi
 	Discard the embedded profile (don't color manage)	Forkast den innebygde profilen (ikke bruk fargestyring)
@@ -1159,6 +1166,7 @@ cameraRaw	Developing {name}	Fremkaller {name}
 	Dust & Scratches…	Støv og riper…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1,5)
 	Dynamic color sliders	Dynamiske fargeglidebrytere
+	Each	Hver
 	East asian	Østasiatisk
 	East Asian Features	Østasiatiske funksjoner
 	Edge Detection	Kantgjenkjenning
@@ -1694,6 +1702,7 @@ cameraRaw	Hue	Fargetone
 	Import Brushes…	Importer pensler…
 	Import Brushes… (.abr or image)	Importer pensler… (.abr eller bilde)
 	Import Brushes… (.abr)	Importer pensler… (.abr)
+	Import Conversion Report	Rapport for importkonvertering
 	Import Image	Importer bilde
 	Import keyboard shortcuts?	Importere hurtigtaster?
 	Import Options	Importalternativer
@@ -1703,6 +1712,7 @@ cameraRaw	Hue	Fargetone
 	Import Shortcuts…	Importer hurtigtaster…
 	Import Styles…	Importer stiler…
 	Import Swatches…	Importer fargeprøver…
+	Import-time outcomes. Editing uses native Lienzo rules.	Resultater ved import. Redigering følger PhotoCrafts innebygde regler.
 	Imported	Importert
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	Importerte {n} pensel fra {file}|Importerte {n} pensler fra {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Importerte {n} pensel fra {group}|Importerte {n} pensler fra {group}
@@ -1776,6 +1786,7 @@ cameraRaw	Hue	Fargetone
 	Interval	Intervall
 	Invalid delete command	Ugyldig slettekommando
 	Invalid guide layout	Ugyldig hjelpelinjeoppsett
+	Invalid optional data	Ugyldige valgfrie data
 	Invalid panel layout; restored the default dock	Ugyldig paneloppsett; gjenopprettet standarddokken
 	Invalid {mode} profile	Ugyldig {mode}-profil
 	Inverse	Inverter
@@ -1856,6 +1867,7 @@ fontWeight	Italic	Kursiv
 	Layer from Background…	Lag fra bakgrunn…
 	Layer Knocks Out Drop Shadow	Laget slår ut slagskyggen
 	Layer Mask	Lagmaske
+	Layer mask	Lagmaske
 	layer mask	lagmaske
 	Layer Mask Display Options…	Visningsalternativer for lagmaske…
 	Layer Mask Hides Effects	Lagmaske skjuler effekter
@@ -1898,6 +1910,18 @@ cameraData	Lens	Objektiv
 	Letter Spacing	Bokstavavstand
 	Level Based	Nivåbasert
 	Level:	Nivå:
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo får ikke tilgang til systemets utklippstavle i denne økten. På Wayland skjuler en Flatpak-sandkasse protokollen som bilder fra andre programmer leses gjennom.
+	Lienzo Defaults	Lienzo-standarder
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo fant hurtigtastsettet {set} fra et annet bilderedigeringsprogram på denne datamaskinen: {n} av hurtigtastene avviker fra PhotoCrafts. Importere det?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo bruker CPU-bildekomposisjon. Vinduet kan fortsatt bruke grafikkortet ditt.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo prøver på nytt; til en lagring lykkes, går innstillingsendringer tapt når det lukkes.
+	Lienzo Manages Colors	Lienzo styrer farger
+	Lienzo on GitHub	Lienzo på GitHub
+	Lienzo Website	PhotoCrafts nettsted
+	Lienzo website	PhotoCrafts nettsted
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo: et bilderedigeringsprogram med åpen kildekode, skrevet i Rust.
+	Lienzo — Screen Color Picker	Lienzo: skjermfargevelger
 	Ligature	Ligatur
 cameraRaw	Light	Lys
 fontWeight	Light	Lett
@@ -2172,9 +2196,15 @@ cameraData	Model	Modell
 	Multiple Flames Various Length	Flere flammer med ulik lengde
 	My Brushes	Mine pensler
 	name	navn
+	Native approximation	Innebygd tilnærming
+	Native capability limit	Begrensning i innebygd funksjon
+	Native equivalent	Innebygd ekvivalent
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Innebygd dra-og-slipp av filer støttes ikke på Wayland ennå. Bruk Fil › Åpne, eller kopier bildet i filbehandleren og lim det inn med {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Innebygd dra-og-slipp av filer støttes ikke på Wayland ennå. Bruk Fil › Åpne, eller kjør Lienzo under XWayland med `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Innebygd dra-og-slipp av filer er ikke tilgjengelig
+	Native layer {id} (removed; historical reference)	Innebygd lag {id} (fjernet; historisk referanse)
+	Native layer: {name}	Innebygd lag: {name}
+	Native rules	Innebygde regler
 	Navigator	Navigator
 	Nearest	Nærmeste
 	Nearest Neighbor	Nærmeste nabo
@@ -2243,9 +2273,11 @@ cameraData	Model	Modell
 layerLabel	No Color	Ingen farge
 	No Color Management	Ingen fargestyring
 	No contributor data was built into this copy.	Ingen bidragsyterdata ble bygget inn i denne kopien.
+	No conversion report was recorded.	Ingen konverteringsrapport ble registrert.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Ingen egendefinert form «{name}»: velg en i alternativlinjen eller Vindu › Former
 	No Dither	Ingen dithering
 	No document open	Ingen dokumenter er åpne
+	No entries on this page.	Ingen oppføringer på denne siden.
 	No favorite fonts yet: click the star beside a font to add it.	Ingen favorittskrifter ennå: klikk stjernen ved siden av en skrift for å legge den til.
 	No fonts match these filters.	Ingen skrifter samsvarer med disse filtrene.
 	No Image	Ikke noe bilde
@@ -2280,6 +2312,7 @@ layerLabel	No Color	Ingen farge
 	Noise Reduction	Støyreduksjon
 cameraRaw	Noise Reduction	Støyreduksjon
 	none	ingen
+	Nonessential data skipped	Ikke-vesentlige data ble hoppet over
 	Nonlinear History	Ikke-lineær historikk
 	Normal tip	Normal spiss
 	Not a web color: click for the nearest web color	Ikke en webfarge: klikk for nærmeste webfarge
@@ -2468,18 +2501,6 @@ cameraRaw	Paint Overlay	Malingsoverlegg
 	Photo (8 × 10 in)	Foto (8 × 10 tommer)
 	Photo Filter	Fotofilter
 	Photo Filter…	Fotofilter…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo får ikke tilgang til systemets utklippstavle i denne økten. På Wayland skjuler en Flatpak-sandkasse protokollen som bilder fra andre programmer leses gjennom.
-	Lienzo Defaults	Lienzo-standarder
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo fant hurtigtastsettet {set} fra et annet bilderedigeringsprogram på denne datamaskinen: {n} av hurtigtastene avviker fra PhotoCrafts. Importere det?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo bruker CPU-bildekomposisjon. Vinduet kan fortsatt bruke grafikkortet ditt.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo prøver på nytt; til en lagring lykkes, går innstillingsendringer tapt når det lukkes.
-	Lienzo Manages Colors	Lienzo styrer farger
-	Lienzo on GitHub	Lienzo på GitHub
-	Lienzo Website	PhotoCrafts nettsted
-	Lienzo website	PhotoCrafts nettsted
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo: et bilderedigeringsprogram med åpen kildekode, skrevet i Rust.
-	Lienzo — Screen Color Picker	Lienzo: skjermfargevelger
 	Photography	Fotografi
 	Photomerge	Photomerge
 	Photomerge…	Photomerge…
@@ -2552,6 +2573,7 @@ cameraRaw	Paint Overlay	Malingsoverlegg
 	Posterize…	Posteriser…
 	PostScript (72 points/inch)	PostScript (72 punkter/tomme)
 	Precise	Presis
+	Precision conversion	Presisjonskonvertering
 	Preferences can't be saved	Innstillingene kan ikke lagres
 	Preferences saved	Innstillinger lagret
 	Preferences were reset: {error}	Innstillingene ble tilbakestilt: {error}
@@ -2824,6 +2846,7 @@ fontWeight	Regular	Normal
 	Resolution: {dpi} pixels/inch	Oppløsning: {dpi} piksler/tomme
 	Resolve Missing Fonts	Løs problemer med manglende skrifter
 	Resolve Missing Fonts…	Løs manglende skrifter…
+	Resource unavailable	Ressursen er utilgjengelig
 	Response curve	Responskurve
 	Restart	Start på nytt
 	Restart Required	Omstart kreves
@@ -2835,6 +2858,8 @@ fontWeight	Regular	Normal
 	Restore Original Edge	Gjenopprett opprinnelig kant
 	Restore original size	Gjenopprett opprinnelig størrelse
 	Restrictive (Web)	Begrenset (web)
+	Retained, not applied	Beholdt, ikke anvendt
+	Retention limit	Bevaringsgrense
 	Reticulation	Retikulering
 	Retry	Prøv igjen
 	Retry GPU	Prøv GPU på nytt
@@ -3257,6 +3282,7 @@ curves	Smooth	Jevn ut
 	Source Channel	Kildekanal
 	Source Files	Kildefiler
 	Source Invert	Inverter kilde
+	Source item	Kildeelement
 	Source Layer	Kildelag
 	Source1 Channel	Kilde 1-kanal
 	Source1 Invert	Inverter kilde 1
@@ -3579,6 +3605,8 @@ cameraRaw	Tone Histogram	Tonehistogram
 	Units & Rulers…	Enheter og linjaler…
 	Unix	Unix
 	unknown	ukjent
+	Unknown outcome	Ukjent resultat
+	Unknown reason	Ukjent årsak
 	unknown type	ukjent type
 	Unlink	Koble fra
 	Unlink Layer Mask	Koble fra lagmaske
@@ -3770,6 +3798,7 @@ navigator	Zoom	Zoom
 	Zoom with trackpad pinch	Zoom med knip på styreflaten
 	{added}, {removed} subtracted	{added}, {removed} trukket fra
 	{file} is not a style library (.asl)	{file} er ikke et stilbibliotek (.asl)
+	{first}–{last} of {total}	{first}–{last} av {total}
 	{index} of {total}	{index} av {total}
 	{key} to subtract	{key} for å trekke fra
 	{key}-click to set the source	{key}-klikk for å angi kilden

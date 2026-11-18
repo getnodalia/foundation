@@ -43,6 +43,8 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	zabilješka se ne može premjestiti unutar same sebe
 	A button	Dugme
+template	A calm two-column page about you	Mirna stranica u dvije kolone o vama
+template	A clean letterhead and a page to write on	Čist zaglavlje i stranica za pisanje
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	PDF aplikacija otvorenog koda, napisana od nule u Rustu. MIT OR Apache-2.0.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	kolona je preuska: proširite oblast, dajte koloni veći dio ili koristite manje kolona ili manji razmak između kolona
 	A diagonal CONFIDENTIAL watermark on every page.	Dijagonalni vodeni žig POVJERLJIVO na svakoj stranici.
@@ -51,6 +53,7 @@
 	a field named {name} already exists	polje s nazivom {name} već postoji
 	A font isn't embedded	Font nije ugrađen
 	A form field has additional actions	Polje obrasca ima dodatne akcije
+template	A landscape page to recognise an achievement	Položena stranica za priznanje postignuća
 	A link	Veza
 	A picture covers page {pages} (a scan?), so the background won't show there.	Slika prekriva stranicu {pages} (sken?), pa se pozadina tamo neće vidjeti.
 	A script	Skripta
@@ -60,6 +63,7 @@
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Sažetak opisuje svrhu i raspored tabele. Dodajte atribut Summary svakoj tabeli.
 	a table has 1 to {max} columns	tabela ima od 1 do {max} kolona
 	a table has 1 to {max} rows	tabela ima od 1 do {max} redova
+template	A week of hours, day by day	Sedmica sati, dan po dan
 	A {} action isn't allowed	Akcija {} nije dozvoljena
 	A {} annotation has additional actions	Napomena {} ima dodatne akcije
 	A {} annotation has no appearance stream	Napomena {} nema tok izgleda
@@ -212,6 +216,7 @@
 	An embedded file has no AFRelationship	Ugrađena datoteka nema AFRelationship
 	An image asks to be interpolated	Slika traži interpolaciju
 	An image has alternates or OPI information	Slika ima alternative ili OPI informacije
+template	An offer with terms and a place to accept it	Ponuda s uslovima i mjestom za prihvatanje
 	An open-source PDF workbench — local, private, and scriptable.	PDF radionica otvorenog koda — lokalna, privatna i skriptabilna.
 	and {n} more	i još {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Animacija koja treperi može izazvati napade. Provjerite skripte i medije na treperenje.
@@ -252,6 +257,7 @@ calendar date	April	april
 	Attachment	Prilog
 	Attachments	Prilozi
 	Attachments Panel and Page	Panel priloga i stranica
+template	Attendees, decisions and who does what by when	Prisutni, odluke i ko šta radi do kada
 	Audit space usage	Provjera iskorištenosti prostora
 	Audit space usage…	Provjera iskorištenosti prostora…
 	August	August
@@ -294,6 +300,7 @@ certificate	Basic constraints	Osnovna ograničenja
 	Bring your own model (off by default)	Donesite vlastiti model (isključeno prema zadanom)
 	Browser's print dialog	Dijalog za štampanje preglednika
 	Bulleted list	Lista s oznakama
+template	Business	Posao
 	Butt	Ravno
 	Button	Dugme
 	Button is checked by default	Dugme je označeno prema zadanom
@@ -304,6 +311,7 @@ certificate	Basic constraints	Osnovna ograničenja
 	Calculation order	Redoslijed izračunavanja
 	Calibrate from two points	Kalibriraj iz dvije tačke
 	Callout	Oblačić s tekstom
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Mirne, gotove stranice koje možete odmah popuniti. Svaka je običan PDF sa stvarnim poljima obrasca.
 	Can't be read: {e}	Ne može se pročitati: {e}
 	Cancelled	Otkazano
 	Cancelling…	Otkazivanje…
@@ -315,6 +323,7 @@ certificate	Basic constraints	Osnovna ograničenja
 	Center vertically	Centriraj okomito
 	Center window on screen	Centriraj prozor na ekranu
 	Centre	Sredina
+template	Certificate	Certifikat
 	Certificate authority	Certifikaciono tijelo
 	Certificate Signing	Potpisivanje certifikata
 	Certificate Viewer	Preglednik certifikata
@@ -367,6 +376,7 @@ certificate	Basic constraints	Osnovna ograničenja
 	Checked	Označeno
 	Checking Options ({on} of 32 in all categories)	Opcije provjere ({on} od 32 u svim kategorijama)
 	Checking pages…	Provjera stranica…
+template	Checklist	Kontrolna lista
 	Checkmark	Kvačica
 	Choose a digital ID.	Odaberite digitalni ID.
 	Choose a file…	Odaberi datoteku…
@@ -455,6 +465,7 @@ certificate	Basic constraints	Osnovna ograničenja
 	Conformance level:	Nivo usklađenosti:
 	Connected lines	Povezane linije
 	Console	Konzola
+template	Contact details, choices and a signature	Kontakt podaci, izbori i potpis
 	Content copying	Kopiranje sadržaja
 	Content copying for accessibility	Kopiranje sadržaja radi pristupačnosti
 	Content Streams	Tokovi sadržaja
@@ -546,6 +557,7 @@ certificate	Basic constraints	Osnovna ograničenja
 	Crop page	Izreži stranicu
 	Crop pages	Izreži stranice
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Ključne riječi, bilješke i sažetak u tri zone
 	Currency symbol:	Simbol valute:
 	Current page ({n})	Trenutna stranica ({n})
 	Current page only	Samo trenutna stranica
@@ -662,6 +674,7 @@ key	Delete	Delete
 	document structure	struktura dokumenta
 	Document structure provides a logical reading order	Struktura dokumenta pruža logičan redoslijed čitanja
 	Document title is showing in title bar	Naslov dokumenta se prikazuje u naslovnoj traci
+	Document: {name}	Dokument: {name}
 	Documents and view	Dokumenti i prikaz
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Dokumenti s više od 20 stranica trebaju zabilješke za navigaciju. Dodajte zabilješke za glavne odjeljke.
 	Don't save	Nemoj sačuvati
@@ -779,6 +792,7 @@ key	Esc	Esc
 	Expand all tools	Proširi sve alate
 	Expand tag	Proširi tag
 	Expand top-level bookmarks	Proširi zabilješke najvišeg nivoa
+template	Expense report	Izvještaj o troškovima
 	Explain	Objasni
 	Export a PDF	Izvezi PDF
 	Export all comments to data file…	Izvezi sve komentare u datoteku podataka…
@@ -935,6 +949,7 @@ calendar date	February	februar
 	Form fill-in and digital signatures	Popunjavanje obrazaca i digitalni potpisi
 	Format text	Oblikuj tekst
 	Forms	Obrasci
+template	Forms	Obrasci
 	Forms & Signatures	Obrasci i potpisi
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formule i slični netekstualni elementi trebaju alternativni tekst. Dodajte im alternativni tekst.
 	Found {n} untagged content problems.	Pronađeno problema s neoznačenim sadržajem: {n}.
@@ -1041,6 +1056,7 @@ certificate	Intended usage	Namjena
 	Interface size	Veličina interfejsa
 	Intersections	Presjeci
 	Invisible Rectangle	Nevidljivi pravougaonik
+template	Invoice	Faktura
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Nepravilne tabele zbunjuju navigaciju po ćelijama. Dajte svakom redu isti broj ćelija (računajući spojene).
 	is available	je dostupno
 	is not available yet	još nije dostupno
@@ -1054,6 +1070,8 @@ certificate	Issuer	Izdavalac
 	italic	kurziv
 	Item List	Lista stavki
 	Item:	Stavka:
+template	Itemised expenses with a total to approve	Detaljni troškovi s ukupnim iznosom za odobrenje
+template	Itemised, with totals and payment notes	Stavka po stavka, s ukupnim iznosima i napomenama o plaćanju
 	Items marked Ready work today.	Stavke označene kao Spremno rade već danas.
 	its alternate text is inside another element's and will never be read	njegov alternativni tekst je unutar alternativnog teksta drugog elementa i nikad se neće pročitati
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Njegova skripta također čita polja čije nazive gradi tokom izvršavanja, pa se ta čitanja ne mogu provjeriti.
@@ -1099,6 +1117,7 @@ certificate	Key usage	Upotreba ključa
 	Left Footer Text	Tekst podnožja lijevo
 	Left Header Text	Tekst zaglavlja lijevo
 	Left out: {names}	Izostavljeno: {names}
+template	Letter	Pismo
 	Level {n}	Nivo {n}
 	LI must be a child of L	LI mora biti podređen elementu L
 	Light blue	Svijetloplava
@@ -1172,6 +1191,7 @@ calendar date	May	maj
 	Measurement information	Informacije o mjerenju
 	Measurement snapping	Hvatanje pri mjerenju
 	Measuring tool	Alat za mjerenje
+template	Meeting minutes	Zapisnik sa sastanka
 	Menu	Meni
 	Merge data files into spreadsheet…	Spoji datoteke podataka u proračunsku tabelu…
 	Merge image fragments	Spoji fragmente slika
@@ -1464,6 +1484,13 @@ animation effects	On	Uključeno
 	Pages: {k} of {n}	Stranice: {k} od {n}
 	Panel layout could not be restored: {error}	Raspored panela nije moguće vratiti: {error}
 	Panel move was not applied: {error}	Premještanje panela nije primijenjeno: {error}
+	Papel can't check this signature yet: {}.	Papel još ne može provjeriti ovaj potpis: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel se nije normalno ugasio. Ovi dokumenti su imali promjene koje su automatski sačuvane:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel crta bez grafičkog procesora, pa može biti spor. Ažuriranje upravljačkog programa za grafiku može pomoći.
+	Papel on GitHub	Papel na GitHubu
+	Papel web page	Web stranica PdfCrafta
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel radi van mreže. Bez telemetrije, bez računa i bez obrade u oblaku osim ako ne dodate pružaoca.
+	Papel {v} is available.	Dostupan je Papel {v}.
 	Paper:	Papir:
 	Paragraph spacing	Razmak između pasusa
 	Part of	Dio od
@@ -1484,16 +1511,10 @@ animation effects	On	Uključeno
 	PDF version	PDF verzija
 	PDF, images and text	PDF, slike i tekst
 	PDF/A…	PDF/A…
-	Papel can't check this signature yet: {}.	Papel još ne može provjeriti ovaj potpis: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel se nije normalno ugasio. Ovi dokumenti su imali promjene koje su automatski sačuvane:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel crta bez grafičkog procesora, pa može biti spor. Ažuriranje upravljačkog programa za grafiku može pomoći.
-	Papel on GitHub	Papel na GitHubu
-	Papel web page	Web stranica PdfCrafta
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel radi van mreže. Bez telemetrije, bez računa i bez obrade u oblaku osim ako ne dodate pružaoca.
-	Papel {v} is available.	Dostupan je Papel {v}.
 	People may need more time to respond. Check that nothing has a time limit.	Ljudima može trebati više vremena da odgovore. Provjerite da ništa nema vremensko ograničenje.
 	Permissions password	Lozinka za dozvole
 	Permitted actions after certifying	Dozvoljene radnje nakon certificiranja
+template	Personal	Lično
 	Phone Number	Broj telefona
 	Phone Numbers	Brojevi telefona
 	Pick a tool in the quick bar, or type above.	Odaberite alat u brzoj traci ili upišite iznad.
@@ -1563,6 +1584,7 @@ animation effects	On	Uključeno
 	Private data of other applications	Privatni podaci drugih aplikacija
 	Producer	Proizvođač
 	product (x)	proizvod (x)
+template	Proof of payment, with the way it was paid	Dokaz o uplati, s načinom plaćanja
 	Properties…	Svojstva…
 	Protect & Standardize	Zaštita i standardizacija
 	Protect a PDF	Zaštiti PDF
@@ -1573,6 +1595,7 @@ animation effects	On	Uključeno
 	Public key	Javni ključ
 certificate	Public key	Javni ključ
 	PushButton	Dugme
+template	Quote	Ponuda
 	Radio	Radio
 	Radio button	Radio dugme
 	Radio Button Properties	Svojstva radio dugmeta
@@ -1587,6 +1610,7 @@ certificate	Public key	Javni ključ
 	Reads {name}, which the form doesn't have, so it gets no value there.	Čita {name}, koje obrazac nema, pa tamo ne dobija vrijednost.
 	Reason	Razlog
 	Reason: 	Razlog: 
+template	Receipt	Priznanica
 	Recent colours	Nedavne boje
 	Recent files to keep	Broj nedavnih datoteka
 	Recognize Text	Prepoznaj tekst
@@ -1618,6 +1642,7 @@ certificate	Public key	Javni ključ
 	Redo {action}	Ponovi: {action}
 	Reduce file size	Smanji veličinu datoteke
 	Reduce file size…	Smanji veličinu datoteke…
+template	Registration form	Prijavni obrazac
 	Regularity	Pravilnost
 	Rejected	Odbijeno
 	Reliable character encoding is provided	Obezbijeđeno je pouzdano kodiranje znakova
@@ -1742,6 +1767,7 @@ certificate	Public key	Javni ključ
 	Run form script	Pokreni skriptu obrasca
 	Run JavaScript	Pokreni JavaScript
 	Running action… file {d} of {t}	Izvršavanje akcije… datoteka {d} od {t}
+template	Résumé	Životopis
 calendar weekday	Sa	Su
 	Same as interface ({language})	Isto kao interfejs ({language})
 	Sanitize	Očisti
@@ -1872,6 +1898,7 @@ certificate	Serial number	Serijski broj
 	Set the image of {name}	Postavi sliku za {name}
 	Set to current page ({n})	Postavi na trenutnu stranicu ({n})
 	Set to zero	Postavi na nulu
+template	Seven days and a space for what matters	Sedam dana i prostor za ono što je važno
 	SHA-1 digest	SHA-1 sažetak
 certificate	SHA-1 digest	SHA-1 sažetak
 	SHA-256 digest	SHA-256 sažetak
@@ -1974,6 +2001,7 @@ key	Space	Razmak
 	Start	Početak
 action wizard	Start	Pokreni
 	Start Checking	Pokreni provjeru
+template	Start from a template	Počnite od predloška
 	Start page number	Broj početne stranice
 	Steps	Koraci
 	Stick to a side:	Prilijepi uz stranu:
@@ -1983,6 +2011,7 @@ action wizard	Start	Pokreni
 	Strikethrough text	Precrtaj tekst
 	Strong	Snažno
 	Structure Info	Informacije o strukturi
+template	Study notes	Bilješke za učenje
 calendar weekday	Su	Ne
 certificate	Subject	Subjekt
 	Submit a form	Pošalji obrazac
@@ -2218,6 +2247,7 @@ calendar weekday	Th	Če
 	this document is signed: rewriting it would invalidate its signatures (save it incrementally instead)	ovaj dokument je potpisan: ponovno zapisivanje bi poništilo njegove potpise (umjesto toga sačuvajte ga inkrementalno)
 	This document is trying to open a local file:	Ovaj dokument pokušava otvoriti lokalnu datoteku:
 	This document isn't password-protected	Ovaj dokument nije zaštićen lozinkom
+	This document's script is asking	Skripta ovog dokumenta pita
 	This drawing exceeds the snapping limit; only the first paths are used.	Ovaj crtež premašuje ograničenje hvatanja; koriste se samo prve putanje.
 	This field is locked. Unlock it to change its properties.	Ovo polje je zaključano. Otključajte ga da promijenite njegova svojstva.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Font ovog polja ne može iscrtati „{c}” ({code}), pa Papel na tom mjestu prikazuje ?. Vrijednost je sačuvana i drugi PDF preglednici ponovo iscrtavaju polje iz nje.
@@ -2236,14 +2266,17 @@ calendar weekday	Th	Če
 	This PDF uses the unsupported {s} action.	Ovaj PDF koristi nepodržanu akciju {s}.
 	This printer offers no settings of its own.	Ovaj štampač nema vlastitih postavki.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Upravljački program ovog štampača ne prihvata postavke obostranog štampanja od drugih programa, pa važi njegova vlastita postavka. Promijenite je u Svojstva…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ovaj zahtjev dolazi iz dokumenta, a ne iz PdfCrafta. Unesite lozinku samo ako vjerujete ovom dokumentu.
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Ovaj potpis koristi RSA ključ kraći od 2048 bita, koji se više ne smatra dovoljno jakim za potpise. I dalje se potvrđuje, ali se ne treba oslanjati na njega.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Ovaj potpis koristi RIPEMD-160, zastarjeli 160-bitni heš algoritam koji se više ne preporučuje za potpise. I dalje se potvrđuje, ali se na njega ne treba oslanjati.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	Ovaj potpis koristi SHA-1, slab heš algoritam: kolizije u njemu su dokazane. I dalje se potvrđuje jer ga koriste mnogi dokumenti potpisani prije mnogo godina, ali se na njega ne treba oslanjati.
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Ova web adresa miješa slova iz različitih pisama, što je čest način oponašanja naziva drugog sajta.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Ova web adresa koristi slova iz drugog pisma, koja mogu izgledati kao poznata.
 	Thumbnail size	Veličina sličica
+template	Tick things off, with room for notes	Označavajte zadatke, uz prostor za bilješke
 	Tile scale:	Skala pločica:
 	Timed responses	Vremenski ograničeni odgovori
+template	Timesheet	Evidencija sati
 	Timestamp	Vremenski žig
 	to	do
 	To change locked fields, also set Locked to No.	Da promijenite zaključana polja, postavite i Zaključano na Ne.
@@ -2365,6 +2398,7 @@ certificate	Version	Verzija
 	watermark	vodeni žig
 calendar weekday	We	Sr
 	Weak	Slabo
+template	Weekly planner	Sedmični planer
 	Welcome to Papel	Dobro došli u Papel
 	What takes up the space in this file, by kind of content.	Šta zauzima prostor u ovoj datoteci, po vrsti sadržaja.
 	What word or phrase would you like to search for?	Koju riječ ili izraz želite potražiti?
@@ -2503,37 +2537,3 @@ calendar weekday	We	Sr
 	“{name}” is protected. Enter a password to open it.	„{name}” je zaštićen. Unesite lozinku da ga otvorite.
 	… and {n} more	… i još {n}
 	−LOC	−LOC
-	This document's script is asking	Skripta ovog dokumenta pita
-	Document: {name}	Dokument: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ovaj zahtjev dolazi iz dokumenta, a ne iz PdfCrafta. Unesite lozinku samo ako vjerujete ovom dokumentu.
-template	Start from a template	Počnite od predloška
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Mirne, gotove stranice koje možete odmah popuniti. Svaka je običan PDF sa stvarnim poljima obrasca.
-template	Business	Posao
-template	Forms	Obrasci
-template	Personal	Lično
-template	Invoice	Faktura
-template	Itemised, with totals and payment notes	Stavka po stavka, s ukupnim iznosima i napomenama o plaćanju
-template	Quote	Ponuda
-template	An offer with terms and a place to accept it	Ponuda s uslovima i mjestom za prihvatanje
-template	Receipt	Priznanica
-template	Proof of payment, with the way it was paid	Dokaz o uplati, s načinom plaćanja
-template	Letter	Pismo
-template	A clean letterhead and a page to write on	Čist zaglavlje i stranica za pisanje
-template	Meeting minutes	Zapisnik sa sastanka
-template	Attendees, decisions and who does what by when	Prisutni, odluke i ko šta radi do kada
-template	Registration form	Prijavni obrazac
-template	Contact details, choices and a signature	Kontakt podaci, izbori i potpis
-template	Timesheet	Evidencija sati
-template	A week of hours, day by day	Sedmica sati, dan po dan
-template	Expense report	Izvještaj o troškovima
-template	Itemised expenses with a total to approve	Detaljni troškovi s ukupnim iznosom za odobrenje
-template	Résumé	Životopis
-template	A calm two-column page about you	Mirna stranica u dvije kolone o vama
-template	Weekly planner	Sedmični planer
-template	Seven days and a space for what matters	Sedam dana i prostor za ono što je važno
-template	Checklist	Kontrolna lista
-template	Tick things off, with room for notes	Označavajte zadatke, uz prostor za bilješke
-template	Study notes	Bilješke za učenje
-template	Cues, notes and a summary, in three zones	Ključne riječi, bilješke i sažetak u tri zone
-template	Certificate	Certifikat
-template	A landscape page to recognise an achievement	Položena stranica za priznanje postignuća

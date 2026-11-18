@@ -26,6 +26,7 @@
 	3. Start enforcement	3. Kaitse jõustamine
 	<< Less	<< Vähem
 	<< Remove	<< Eemalda
+@msg	a diagram holds at most {MAX_ITEMS} items	skeem mahutab kuni {MAX_ITEMS} elementi
 	a drawing canvas can't be ungrouped	joonistuslõuendi rühmitust ei saa tühistada
 	a drawing canvas can't go inside a text box	joonistuslõuendit ei saa panna tekstivälja sisse
 	A file dialog is already open.	Failidialoog on juba avatud.
@@ -52,6 +53,8 @@
 	Accessibility Pane	Ligipääsetavuse paan
 	Account	Konto
 	Add >>	Lisa >>
+	Add a language	Lisa keel
+	Add a language…	Lisa keel…
 	Add a Table	Lisa tabel
 	Add at least one field.	Lisa vähemalt üks väli.
 	Add Chart Element	Lisa diagrammi element
@@ -91,11 +94,13 @@
 	Address\nBlock	Aadressi\nplokk
 	Advanced Find	Täpsem otsing
 	Advanced Find…	Täpsem otsing…
+	Afrikaans	afrikaani
 	After:	Pärast:
 	Agents	Agendid
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	WordCraftiga ühendatud agendid saavad assistendi kaudu sulle sõnumeid näidata. Kui need on vaigistatud, antakse agentidele teada, et sa seda ei soovi.
 	Ah, Latin. The language of deadlines.	Ah, ladina keel. Sama surnud kui eilne tähtaeg.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, toimetamise faas. Minu lemmik. Väga otsustav.
+	Albanian	albaania
 	Align Bottom Center	Joonda alla keskele
 	Align Bottom Left	Joonda alla vasakule
 	Align Bottom Right	Joonda alla paremale
@@ -127,8 +132,10 @@
 	Alt:	Asendustekst:
 	Alt\nText	Asendus-\ntekst
 	an agent	agent
+	An installed Language pack is used after this folder.	Installitud keelepaketti kasutatakse pärast seda kausta.
 	And	Ja
 	Angle	Nurk
+	Angola	Angola
 	Animate the caret (it glides and fades)	Animeeri tekstikursorit (libiseb ja hajub)
 	Animation effects:	Animatsiooniefektid:
 	Annoying	Tüütult
@@ -147,6 +154,9 @@
 	Arabic	Araabia
 	Arch Down	Kaar alla
 	Arch Up	Kaar üles
+	Argentina	Argentina
+	Armenian	armeenia
+	Arrange All	Korralda kõik
 	Arrange\nAll	Paiguta\nkõik
 	Article I.	Artikkel I.
 	Artistic Effects	Kunstilised efektid
@@ -162,6 +172,8 @@
 	Atmosphere	Atmosfäär
 	Attach Template	Manusta mall
 	Attach…	Manusta…
+	Australia	Austraalia
+	Austria	Austria
 	AutoCorrect	Automaatparandus
 	AutoCorrect Options	Automaatparanduse valikud
 	AutoFit	Automaatne sobitus
@@ -205,6 +217,9 @@
 	Before:	Enne:
 	Beginning of Word	Sõna algus
 	Behind Text	Teksti taga
+	Belarus	Valgevene
+	Belarusian	valgevene
+	Belgium	Belgia
 	Below text	Teksti all
 	Below the item	Objekti all
 	Between	Vahel
@@ -217,6 +232,7 @@
 	Blue:	Sinine:
 	Body Text	Põhitekst
 	Bold choice. Ctrl+Z is right there if you need it.	Julge valik. Ctrl+Z on kohe käepärast, kui vaja.
+	Bolivia	Boliivia
 	Book	Raamat
 	Book Title	Raamatu pealkiri
 	Book title	Raamatu pealkiri
@@ -227,6 +243,8 @@
 	Border\nPainter	Äärise-\npintsel
 	Borders and Shading	Äärised ja varjustus
 	Borders and Shading…	Äärised ja varjustus…
+	Bosnia and Herzegovina	Bosnia ja Hertsegoviina
+	Bosnian	bosnia
 	Both Sides	Mõlemal küljel
 	Bottom Border	Alumine ääris
 	Bottom Left Cell	Alumine vasak lahter
@@ -235,19 +253,24 @@
 	Bottom Right Cell	Alumine parem lahter
 	Box	Kast
 	Bracket	Sulg
+	Brazil	Brasiilia
 	Breaks	Piirid
 	Browse in Letra…	Sirvi WordCraftis…
 	Building Block Gallery Content Control	Ehitusplokkide galerii sisujuhtelement
+	Built in	Sisseehitatud
 	Built-In	Sisseehitatud
 	Built-in style	Sisseehitatud stiil
 	Built-in styles can't be deleted.	Sisseehitatud stiile ei saa kustutada.
+	Bulgarian	bulgaaria
 	Bullet Library	Täpitähiste kogu
 	Bullets	Täpploend
 	By author	Autori järgi
+	Cabo Verde	Cabo Verde
 	Calendar	Kalender
 	Can't be deleted	Ei saa kustutada
 	Can't find a command? Press {key} and type what you want to do.	Ei leia käsku? Vajuta {key} ja kirjuta, mida soovid teha.
 	can't split at the first row	tabelit ei saa esimese rea kohalt tükeldada
+	Canada	Kanada
 	Canvas Member	Lõuendi element
 	Capitalize Each Word	Iga sõna suure algustähega
 	Capitalize first letter of sentences	Lausete esitäht suureks
@@ -260,6 +283,8 @@
 	Careful, any further back and we'll undo the invention of paper.	Ettevaatust, veel natuke tagasi ja võtame tagasi paberi leiutamise.
 	Caret Character	Katusmärk
 	Case changes	Tähesuuruse muutused
+	Catalan	katalaani
+	Catalan (Valencian)	katalaani (valentsia)
 	Categories	Kategooriad
 	Categories:	Kategooriad:
 	Category {n}	Kategooria {n}
@@ -314,6 +339,8 @@
 	Checked symbol	Märgitud sümbol
 	Chevron Down	Sparre alla
 	Chevron Up	Sparre üles
+	Chile	Tšiili
+	China	Hiina
 	Chinese (Simplified)	Hiina (lihtsustatud)
 	Chinese (Traditional)	Hiina (traditsiooniline)
 	Choose a command	Vali käsk
@@ -347,6 +374,7 @@
 	Collapse Selection	Ahenda valik
 	Collate copies	Järjesta koopiad
 	Collect entries from:	Kirjed võetakse:
+	Colombia	Colombia
 	Color model:	Värvimudel:
 	Color only	Ainult värv
 	Color: {color}	Värv: {color}
@@ -399,6 +427,7 @@
 	Correct accidental usage of cAPS LOCK key	Paranda kogemata sisse jäänud cAPS LOCK
 	Correct TWo INitial CApitals	Paranda KAks SUurt algustähte
 	Corrections	Parandused
+	Costa Rica	Costa Rica
 	Couldn't download {name}: {error}	Faili {name} allalaadimine ebaõnnestus: {error}
 	Couldn't make Letra the default: {error}	WordCrafti ei õnnestunud vaikerakenduseks määrata: {error}
 	Couldn't open {path}: {error}	Faili {path} avamine ebaõnnestus: {error}
@@ -416,10 +445,7 @@
 	Croatian	Horvaadi
 	Cross-reference	Ristviide
 	Cross-reference:	Ristviide:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} alustab uut lehekülge. Palju korralikum kui Enterit vajutada, kuni see juhtub.
-	{key} finds and replaces text, formatting and special characters.	{key} otsib ja asendab teksti, vormingut ja erimärke.
-	{key} turns the selected text into a link.	{key} muudab valitud teksti lingiks.
-	{key} counts your words, characters and paragraphs.	{key} loendab sinu sõnad, märgid ja lõigud.
+	Cuba	Kuuba
 	Current Position	Praegune asukoht
 	Current record	Praegune kirje
 	Current style: {style}	Praegune stiil: {style}
@@ -440,6 +466,7 @@
 	Customize Ribbon	Kohanda linti
 	Customize the Ribbon…	Kohanda linti…
 	Cycle	Tsükkel
+	Cyprus	Küpros
 	Czech	Tšehhi
 	Danish	Taani
 	Dark Mode	Tume režiim
@@ -454,6 +481,8 @@
 	Day	Päev
 	Decimal	Kümnendkoht
 	Decorative objects only add visual interest: screen readers skip them.	Dekoratiivsed objektid lisavad ainult visuaalset huvi: ekraanilugerid jätavad need vahele.
+	Decorative Text	Dekoratiivtekst
+	Decorative Text Styles	Dekoratiivteksti laadid
 	Decrease Indent	Vähenda taanet
 	Deep	Sügav
 	Default formatting	Vaikevorming
@@ -490,9 +519,13 @@
 	Detect language automatically	Tuvasta keel automaatselt
 	Developer	Arendaja
 	development build	Arendusversioon
+	Diagram	Skeem
+	Diagram Design	Skeemi kujundus
+	Diagram Styles	Skeemi laadid
 	Dictate	Dikteeri
 	Dictionaries	Sõnastikud
 	Dictionaries folder:	Sõnastike kaust:
+	Dictionary files	Sõnastikufailid
 	Different First Page	Erinev esileht
 	Different Odd & Even Pages	Erinevad paaris- ja paaritud lehed
 	Direct formatting	Otsevormindus
@@ -526,6 +559,7 @@
 	Documents you open will show up here.	Avatud dokumendid kuvatakse siin.
 	Does not contain	Ei sisalda
 	DOI	DOI
+	Dominican Republic	Dominikaani Vabariik
 	Don't add space between paragraphs of the same style	Ära lisa sama stiiliga lõikude vahele vahet
 	Don't capitalize after:	Ära muuda suureks pärast:
 	Don't hyphenate	Ära poolita
@@ -542,6 +576,7 @@
 	Double strikethrough	Kahekordne läbikriipsutus
 	Double Underline	Kahekordne allajoon
 	Doughnut	Rõngas
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Allalaadimine on välja lülitatud. Klõps nupul „Lisa keel…“ või „Installi“ lülitab selle sisse: siis laadib Letra keelepaketid ja fondid GitHubist alla.
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Lohista ristkülik, et joonistada tabel, või joon üle lahtrite, et need tükeldada. Esc lõpetab.
 	Draw Ink	Joonista tindiga
 	Draw Table	Joonista tabel
@@ -556,7 +591,9 @@
 	Drop-Down List Content Control	Ripploendi sisujuhtelement
 	Dropped	Tekstis
 	Drops all formatting and pastes plain text.	Eemaldab kogu vorminduse ja kleebib lihtteksti.
+	Dutch, Nederlands or nl	Hollandi, Nederlands või nl
 	E-mail Messages	E-kirjad
+	Ecuador	Ecuador
 	Edit Comment	Muuda kommentaari
 	Edit Data	Redigeeri andmeid
 	Edit Document	Redigeeri dokumenti
@@ -579,6 +616,8 @@
 	Editing — edit the document directly	Redigeerimine — muuda dokumenti otse
 	Edition	Väljaanne
 	Editor	Toimetaja
+	Egypt	Egiptus
+	El Salvador	El Salvador
 	Elbow Arrow Connector	Nurgeline noolega ühendusjoon
 	Elbow Connector	Nurgeline ühendusjoon
 	Emphasis	Rõhutus
@@ -601,6 +640,7 @@
 	English (South Africa)	Inglise (Lõuna-Aafrika)
 	English (United Kingdom)	Inglise (Ühendkuningriik)
 	English (United States)	Inglise (Ameerika Ühendriigid)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Inglise keel, selle dokumendi keeled ja iga installitud keelepakett. Keelepaketid lisavad õigekirjasõnastikke ja poolitusreegleid.
 	Engrave	Süvend
 	Enlarge symbol	Suurenda sümbolit
 	Enter a number.	Sisesta arv.
@@ -619,8 +659,10 @@
 	Equation Info	Võrrandi teave
 	Equation Number	Võrrandi number
 	Equation Options	Võrrandi valikud
+	Equatorial Guinea	Ekvatoriaal-Guinea
 	Erase Ink	Kustuta tint
 	Errors ({n})	Vead ({n})
+	Esperanto	esperanto
 	Estonian	Eesti
 	Even Banded Columns	Paaris vahelduvad veerud
 	Even Banded Rows	Paaris vahelduvad read
@@ -639,8 +681,6 @@
 	Export Page as PNG	Ekspordi leht PNG-na
 	Extend Selection	Laienda valikut
 	Extend Selection by Units	Laienda valikut ühikute kaupa
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} kordab viimast toimingut. Kümne pealkirja vormindamine on äkki üks klõps ja üheksa toksu.
-	{key} checks the spelling and grammar of the whole document.	{key} kontrollib kogu dokumendi õigekirja ja grammatikat.
 	Faster: {command} is {key} on the keyboard.	Kiiremini: {command} on klaviatuuril {key}.
 	Field code:	Väljakood:
 	Field Codes	Väljakoodid
@@ -671,6 +711,7 @@
 	Finish & Merge	Lõpeta ja ühenda
 	Finish &\nMerge	Lõpeta ja\nühenda
 	Finished	Valmis
+	Finland	Soome
 	Finnish	Soome
 	First Column	Esimene veerg
 	First line	Esimene rida
@@ -713,6 +754,7 @@
 	Forward	Edasi
 	Fraction	Murd
 	Fractions (1/2) as fraction characters (½)	Murrud (1/2) murrumärkidena (½)
+	France	Prantsusmaa
 	French (France)	Prantsuse (Prantsusmaa)
 	From Bottom Left Corner	Nurgast (all vasakul)
 	From Bottom Right Corner	Nurgast (all paremal)
@@ -728,9 +770,13 @@
 	Full\nScreen	Täis-\nekraan
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Huvitav fakt: tühi lehekülg on lihtsalt mustand, kes veel ei tea, millest ta räägib.
 	Function	Funktsioon
+	Galician	galeegi
 	Gallery	Galerii
+	Georgian	gruusia
 	German (Germany)	Saksa (Saksamaa)
+	Germany	Saksamaa
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Toob keelepakettide loendi ja seejärel selle keele paketi, kui see on olemas.
 	Glow Colors	Kuma värvid
 	Go Back	Mine tagasi
 	Go To	Mine
@@ -747,6 +793,7 @@
 	Gradient	Üleminek
 	Gradient fill	Üleminekutäide
 	Gradient stops	Ülemineku punktid
+	Grammar built in	Grammatika on sisseehitatud
 	Greater than	Suurem kui
 	Greater than or equal	Suurem või võrdne
 	Greek	Kreeka
@@ -755,6 +802,7 @@
 	Greeting\nLine	Tervitus-\nrida
 	Gridlines	Ruudujooned
 	Grow Font 1 Point	Suurenda fonti 1 punkti võrra
+	Guatemala	Guatemala
 	H:	K:
 	Hanging Indent	Eenduv taane
 	Header	Päis
@@ -785,12 +833,15 @@
 	Highlight\nMerge Fields	Tõsta ühendamis-\nväljad esile
 	Highlighter	Marker
 	Home folder	Kodukaust
+	Honduras	Honduras
+	Hong Kong SAR	Hongkongi erihalduspiirkond
 	Horizontal Line	Rõhtjoon
 	How many pages the whole document has	Kogu dokumendi lehekülgede arv
 	How many pages this section has	Selle jaotise lehekülgede arv
 	How many words the document holds	Dokumendi sõnade arv
 	HTML Format	HTML-vorming
 	Hue:	Toon:
+	Hungarian	ungari
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Selle kausta Hunspelli .aff- ja .dic-failid (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) on eelistatud süsteemi omadele.
 	Hyperlink	Hüperlink
 	Hyphenate at:	Poolita kohast:
@@ -802,6 +853,7 @@
 	I'd write something myself, but I'm all nib and no ink.	Kirjutaksin ise ka midagi, aga olen vaid terav ots ilma tindita. Palju teravust, null sisu.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	islandi
 	Icon Color	Ikooni värv
 	Icons	Ikoonid
 	If…Then…Else	Kui…Siis…Muidu
@@ -833,6 +885,7 @@
 	Indents	Taanded
 	Indents and Spacing	Taanded ja vahed
 	Index and Tables	Register ja tabelid
+	India	India
 	Indonesian	Indoneesia
 	Initial column width:	Veeru algne laius:
 	Initials:	Initsiaalid:
@@ -854,6 +907,7 @@
 	Insert Columns to the Left	Lisa veerud vasakule
 	Insert Columns to the Right	Lisa veerud paremale
 	Insert Date Field	Lisa kuupäevaväli
+	Insert Diagram	Lisa skeem
 	Insert Endnote	Lisa lõpumärkus
 	Insert Footnote	Lisa allmärkus
 	Insert Hyperlink	Lisa hüperlink
@@ -889,6 +943,7 @@
 	Inside Vertical Border	Sisemine vertikaalne ääris
 	Inside:	Sisemine:
 	Inspect Styles at Selection	Kontrolli valiku stiile
+	Install spelling ({size})	Installi õigekiri ({size})
 	Institution	Asutus
 	Integral	Integraal
 	Intense Emphasis	Intensiivne rõhutus
@@ -900,14 +955,22 @@
 	Interface\nTheme	Kasutajaliidese\nkujundus
 	Internet addresses as links	Internetiaadressid linkidena
 	Ionosphere	Ionosfäär
+	Iraq	Iraak
+	Ireland	Iirimaa
+	Irish	iiri
 	Is blank	On tühi
 	Is not blank	Pole tühi
 	Issue	Number
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Paistab, et kirjutad kirja. Kas soovid sellele ümbrikku või kirjamalli, millest alustada?
+	Italy	Itaalia
+	Its dictionary couldn't be read: {reason}	Selle sõnastikku ei saanud lugeda: {reason}
+	Jamaica	Jamaica
 	Join the ArtCraft community on Discord	Liitu ArtCrafti kogukonnaga Discordis
 	Join us on Discord: discord.gg/artcraft	Liitu meiega Discordis: discord.gg/artcraft
+	Jordan	Jordaania
 	Journal	Ajakiri
 	Justified	Rööpjoondatud
+	Kazakhstan	Kasahstan
 	Keep Lines Together	Hoia read koos
 	Keep lines together	Hoia read koos
 	Keep me around	Jää alles
@@ -919,6 +982,7 @@
 	Kerning for fonts:	Fondi märgipaaride tihendus:
 	Keyboard shortcuts:	Kiirklahvid:
 	Keys for this command:	Selle käsu klahvid:
+	Kuwait	Kuveit
 	Label changes with:	Muudatuste silt:
 	Label:	Silt:
 	Language Preferences…	Keele-eelistused…
@@ -930,6 +994,7 @@
 	Last Record	Viimane kirje
 	Last, First; Last, First	Perenimi, Eesnimi; Perenimi, Eesnimi
 	Latin text font:	Ladina teksti font:
+	Latvian	läti
 	Layout Summary	Paigutuse kokkuvõte
 	Layouts	Paigutused
 	Leader	Juhtmärgid
@@ -939,6 +1004,7 @@
 	Leave the equation (Esc)	Välju võrrandist (Esc)
 	leave the equation first	lahkuge esmalt valemist
 	Leave the label out of the caption	Jäta silt pealdisest välja
+	Lebanon	Liibanon
 	Left Border	Vasak ääris
 	Left border	Vasak ääris
 	Left indent	Vasak taane
@@ -950,11 +1016,14 @@
 	Legend	Legend
 	Less than	Väiksem kui
 	Less than or equal	Väiksem või võrdne
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra on nüüd Wordi dokumentide vaikerakendus.
 	Letter headings	Tähepealkirjad
 	Letter template	Kirjamall
 	Letters	Kirjad
 	Level {n}	Tase {n}
 	Levels:	Tasemed:
+	Liechtenstein	Liechtenstein
 	Light Variations	Heledad variandid
 	Light with Outline	Hele kontuuriga
 	Limit and\nLog	Piirväärtus ja\nlogaritm
@@ -996,6 +1065,7 @@
 	List Paragraph	Loendilõik
 	Lit from Bottom	Alt valgustatud
 	Lit from Top	Ülalt valgustatud
+	Lithuanian	leedu
 	Load System Installed Fonts…	Laadi süsteemi installitud fondid…
 	Loaded {count} system fonts.	Laaditi {count} süsteemifonti.
 	Local font access is not supported by your browser.	Teie brauser ei toeta kohalike fontide juurdepääsu.
@@ -1005,6 +1075,9 @@
 	Lock Fields	Lukusta väljad
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: sest päris sõnad istuvad veel kohvikus.
 	Lum:	Heledus:
+	Luxembourg	Luksemburg
+	Macao SAR	Macao erihalduspiirkond
+	Macedonian	makedoonia
 	Macros	Makrod
 	Made from the author and year when empty	Tühjana tehakse autorist ja aastast
 	Magazine or newspaper article	Ajakirja- või ajaleheartikkel
@@ -1013,6 +1086,7 @@
 	Main entry:	Põhikirje:
 	Make Letra the default for Word documents…	Määra Letra Wordi dokumentide vaikerakenduseks…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Muudab menüülindi, menüüd ja dialoogid suuremaks või väiksemaks. Automaatne järgib süsteemi ekraani skaleerimist; 100% on üks ekraanipiksel punkti kohta. Dokumendi suum on eraldi.
+	Malaysia	Malaisia
 	Manage Sources	Halda allikaid
 	Manage Styles	Halda stiile
 	Manage Styles…	Halda stiile…
@@ -1046,6 +1120,7 @@
 	Merge Formatting	Ühenda vormindus
 	Merge Record #	Ühendatava kirje nr
 	Mesosphere	Mesosfäär
+	Mexico	Mehhiko
 	Mirror indents	Peegelda taanded
 	Mirror margins	Peegelveerised
 	Mirrored	Peegeldatud
@@ -1057,6 +1132,8 @@
 	Modify Table Style…	Muuda tabelistiili…
 	Modify…	Muuda…
 	Mon	E
+	Monaco	Monaco
+	Montenegro	Montenegro
 	Month	Kuu
 	More >>	Rohkem >>
 	More Colors…	Rohkem värve…
@@ -1068,6 +1145,7 @@
 	More tabs	Veel vahekaarte
 	More templates →	Veel malle →
 	More Underlines…	Rohkem allajooni…
+	Morocco	Maroko
 	Move in Equation	Liigu võrrandis
 	Move or Resize	Teisalda või muuda suurust
 	Move Paragraph Down	Teisalda lõik alla
@@ -1083,6 +1161,7 @@
 	Moved to	Teisaldatud kohta
 	Moved to:	Teisaldatud kohta:
 	Moves	Teisaldused
+	Mozambique	Mosambiik
 	Multilevel List	Mitmetasemeline loend
 	Multilevel List Library	Mitmetasemeliste loendite teek
 	Multiple Pages	Mitu lehte
@@ -1093,16 +1172,18 @@
 	Narrow  {size} all	Kitsas  {size} kõigil külgedel
 	Nature	Loodus
 	Navigation Pane	Navigeerimispaan
+	Netherlands	Holland
+	New blank documents are written in this language	Uued tühjad dokumendid kirjutatakse selles keeles
 	New Comment	Uus kommentaar
 	New comments and tracked changes are recorded under this name and these initials.	Uued kommentaarid ja jälitatud muudatused salvestatakse selle nime ja nende initsiaalidega.
 	New Documents Based on This Template	Uued dokumendid, mis põhinevad sellel mallil
 	New documents based on this template	Uued dokumendid, mis põhinevad sellel mallil
+	New documents will use Letra's built-in formatting.	Uued dokumendid kasutavad WordCrafti sisseehitatud vormingut.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Uued dokumendid kasutavad WordCrafti sisseehitatud vormingut. Salvestatud vaikesätteid ei saa taastada. Kas lähtestada?
 	New documents will use this font.	Uued dokumendid kasutavad seda fonti.
 	New documents will use this page setup.	Uued dokumendid kasutavad seda lehe seadistust.
 	New documents will use this paragraph formatting.	Uued dokumendid kasutavad seda lõiguvormingut.
 	New documents will use this style.	Uued dokumendid kasutavad seda stiili.
-	New documents will use Letra's built-in formatting.	Uued dokumendid kasutavad WordCrafti sisseehitatud vormingut.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Uued dokumendid kasutavad WordCrafti sisseehitatud vormingut. Salvestatud vaikesätteid ei saa taastada. Kas lähtestada?
 	New Drawing Canvas	Uus joonistuslõuend
 	New Entry	Uus kirje
 	New Label	Uus silt
@@ -1113,6 +1194,7 @@
 	New Table Style	Uus tabelistiil
 	New Table Style…	Uus tabelistiil…
 	New word	Uus sõna
+	New Zealand	Uus-Meremaa
 	New\nComment	Uus\nkommentaar
 	New\nWindow	Uus\naken
 	Next Comment	Järgmine kommentaar
@@ -1124,6 +1206,7 @@
 	Next sentence	Järgmine lause
 	Nib floats over the window with tips and the occasional remark.	Nib hõljub akna kohal nõuannete ja aeg-ajalt mõne märkusega.
 	Nib, your assistant. Drag to move; right-click for options.	Nib, sinu assistent. Lohista liigutamiseks; paremklõps valikute jaoks.
+	Nicaragua	Nicaragua
 	No accessibility issues found.	Ligipääsetavuse probleeme ei leitud.
 	No Border	Ääriseta
 	No changes (read only)	Muudatusi pole (kirjutuskaitstud)
@@ -1138,8 +1221,11 @@
 	No grid	Ruudustikuta
 	No header row	Päiserida puudub
 	No icons match your search.	Otsingule vastavaid ikoone pole.
+	No language matches your search.	Ükski keel ei vasta teie otsingule.
+	No languages to show yet.	Kuvatavaid keeli veel pole.
 	No Markup	Märgistuseta
 	No model credits were built into this copy.	Selles versioonis pole mudelite autoriteavet.
+	No other Letra windows are open.	Muid WordCrafti aknaid pole avatud.
 	No Outline	Kontuurita
 	No Paragraph Space	Lõiguvaheta
 	No printers found. Configure a system printer or export a PDF.	Printereid ei leitud. Seadista süsteemis printer või ekspordi PDF.
@@ -1151,6 +1237,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Keele {language} õigekirjasõnastikku pole paigaldatud, seega seda ei kontrollita. Letra otsib Hunspelli sõnastikku {name} kaustast WORDCRAFT_DICTIONARIES ja tavalistest süsteemikohtadest.
 	No templates match your search.	Otsingule vastavaid malle pole.
 	No Transform	Teisenduseta
+	No watermark	Vesimärk puudub
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Sõnu veel pole. Valik „Lisa sõnastikku“ valesti kirjutatud sõnal lisab selle siia.
 	No-Width Non Break	Nullaiusega mittemurduv
 	No-Width Optional Break	Nullaiusega valikuline murdekoht
@@ -1162,8 +1249,10 @@
 	Normal Word Document	Tavaline Wordi dokument
 	North	Põhi
 	Norwegian (Bokmål)	Norra (bokmål)
+	Norwegian (Nynorsk)	norra (uusnorra)
 	Not	Mitte
 	Not available right now	Praegu pole saadaval
+	Not available yet	Pole veel saadaval
 	not editing an equation	võrrandit ei redigeerita
 	Not equal to	Ei võrdu
 	Not linked: click a text box	Linkimata: klõpsa tekstiväljal
@@ -1209,8 +1298,8 @@
 	Offset: Top Left	Nihe: üles vasakule
 	Offset: Top Right	Nihe: üles paremale
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Vanad menüüklahvid: Alt, {keys}. Jätkake tippimist või tühistage Esc-klahviga.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Sees: tekstikursor libiseb tippimisel või nooleklahvide kasutamisel uude kohta ja selle vilkumine hajub sujuvalt. Väljas: kursor hüppab ja vilgub järsult.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Sees: Letra avaneb vaates Fail › Avaleht, kus on tühi dokument, mallid ja hiljutised dokumendid. Väljas: avaneb tühi dokument.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Sees: tekstikursor libiseb tippimisel või nooleklahvide kasutamisel uude kohta ja selle vilkumine hajub sujuvalt. Väljas: kursor hüppab ja vilgub järsult.
 	One	Üks
 	One label per recipient	Üks silt saaja kohta
 	One line per item. Enter adds an item.	Üks rida üksuse kohta. Sisestusklahv lisab üksuse.
@@ -1283,6 +1372,7 @@
 	Page\nNumber	Lehekülje-\nnumber
 	Pages like 1-3, 5	Leheküljed, nt 1-3, 5
 	Pages of bookmark:	Järjehoidja leheküljed:
+	Panama	Panama
 	Paper size:	Paberi suurus:
 	Paragraph Character	Lõigu sümbol
 	Paragraph Details	Lõigu üksikasjad
@@ -1295,6 +1385,7 @@
 	Paragraph Up	Lõigu võrra üles
 	Paragraphs	Lõigud
 	Paragraph…	Lõik…
+	Paraguay	Paraguay
 	Password:	Parool:
 	Paste (⌘V)	Kleebi (⌘V)
 	Paste All	Kleebi kõik
@@ -1312,9 +1403,12 @@
 	Pens	Pliiatsid
 	People	Inimesed
 	Periodical	Perioodika
+	Persian	pärsia
 	Personal	Isiklik
 	Personal Templates	Isiklikud mallid
 	Personalize	Isikupärastamine
+	Peru	Peruu
+	Philippines	Filipiinid
 	Phonetic Guide	Foneetiline juhend
 	pi	pi
 	Pick a custom group (New Group makes one)	Vali kohandatud rühm (nupp Uus rühm loob selle)
@@ -1324,6 +1418,7 @@
 	Picture Content Control	Pildi sisujuhtelement
 	Picture Format	Pildi vorming
 	Picture Styles	Pildistiilid
+	Picture watermark	Pildist vesimärk
 	Pictures	Pildid
 	Pie	Sektor
 	Place in This Document	Koht selles dokumendis
@@ -1333,8 +1428,10 @@
 	Play/Pause	Esita/peata
 	Points and above	punkti ja rohkem
 	Polish	Poola
+	Portugal	Portugal
 	Portuguese (Brazil)	Portugali (Brasiilia)
 	Portuguese (Portugal)	Portugali (Portugal)
+	Possible spelling mistake	Võimalik õigekirjaviga
 	Postal Code	Sihtnumber
 	Preferred width:	Eelistatud laius:
 	Preserve formatting during updates	Säilita värskendamisel vorming
@@ -1377,8 +1474,10 @@
 	Protect Document	Kaitse dokumenti
 	pt	pt
 	Publisher	Kirjastus
+	Puerto Rico	Puerto Rico
 	Put the caret in a content control first.	Pange kursor esmalt sisujuhtelementi.
 	Put the default commands back on the Quick Access Toolbar?	Kas panna vaikekäsud kiirpääsuribale tagasi?
+	Qatar	Katar
 	Quick Access Toolbar	Kiirpääsuriba
 	Quick Parts	Kiirplokid
 	Quick Tables	Kiirtabelid
@@ -1446,14 +1545,6 @@
 	Remove Table of Contents	Eemalda sisukord
 	Remove the control once edited	Eemalda juhtelement pärast redigeerimist
 	Remove Watermark	Eemalda vesimärk
-	No watermark	Vesimärk puudub
-	Picture watermark	Pildist vesimärk
-	Text watermark	Tekstivesimärk
-	Select Picture…	Vali pilt…
-	Washout	Luitunud
-	Semitransparent	Poolläbipaistev
-	Transparency:	Läbipaistvus:
-	Select a picture first.	Vali kõigepealt pilt.
 	Rename Document	Nimeta dokument ümber
 	Reopen	Ava uuesti
 	Repeat as header row on each page	Korda päisereana igal lehel
@@ -1524,6 +1615,7 @@
 	Ruby text:	Ruby-tekst:
 	Rules	Reeglid
 	Run-in	Jooksev
+	Russia	Venemaa
 	Résumé	Elulookirjeldus
 	Sat:	Küllastus:
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	Salvesta koopia teises vormingus. Printimiseks luuakse PDF, mille saad printida PDF-vaaturist.
@@ -1548,6 +1640,7 @@
 	Search for templates	Otsi malle
 	Search icons	Otsi ikoone
 	Search Options	Otsingusuvandid
+	Search:	Otsi:
 	Section 1.01	Jaotis 1.01
 	Section Break	Jaotisepiir
 	Section Breaks	Jaotisepiirid
@@ -1559,14 +1652,17 @@
 	See	Vt
 	select a chart first	valige esmalt diagramm
 	select a connector first	valige esmalt ühendusjoon
+	select a diagram first	vali kõigepealt skeem
 	select a drawing canvas first	valige esmalt joonistuslõuend
 	select a floating picture or shape first	valige esmalt vabalt paigutatud pilt või kujund
 	select a group first	valige esmalt rühm
 	select a picture first	valige esmalt pilt
+	Select a picture first.	Vali kõigepealt pilt.
 	select a picture or shape first	valige esmalt pilt või kujund
 	Select a picture, shape, chart or table to describe it.	Valige pilt, kujund, diagramm või tabel, et seda kirjeldada.
 	Select a printer	Vali printer
 	select a shape first	valige esmalt kujund
+	select a shape or decorative text first	vali kõigepealt kujund või dekoratiivtekst
 	Select a shape, text box or drawing canvas to format its fill.	Valige kujund, tekstiväli või joonistuslõuend, et selle täidet vormindada.
 	select a SmartArt graphic first	valige esmalt SmartArt-pilt
 	select a text box first	valige esmalt tekstiväli
@@ -1576,6 +1672,7 @@
 	Select Heading and Content	Vali pealkiri koos sisuga
 	Select Line	Vali rida
 	Select Paragraph	Vali lõik
+	Select Picture…	Vali pilt…
 	Select Range	Vali vahemik
 	Select Recipients	Vali adressaadid
 	select recipients first	valige esmalt adressaadid
@@ -1595,6 +1692,7 @@
 	Selected Fields	Valitud väljad
 	Selected text	Valitud tekst
 	Selection Pane	Valikupaan
+	Semitransparent	Poolläbipaistev
 	Send the document straight to the system print dialog, or save a copy in another format below.	Ava süsteemi prindidialoog või salvesta koopia mõnes allolevas vormingus.
 	Sentence	Lause
 	Sentence case.	Lause alguses suurtäht.
@@ -1606,9 +1704,11 @@
 	Series name	Sarja nimi
 	Series {n}	Sari {n}
 	Set As Default	Määra vaikeväärtuseks
+	Set as default	Määra vaikimisi
 	Set As Default (Font)	Määra vaikeväärtuseks (Font)
 	Set As Default (Page Setup)	Määra vaikeväärtuseks (Lehe seadistus)
 	Set As Default (Paragraph)	Määra vaikeväärtuseks (Lõik)
+	Set as Default Language	Määra vaikekeeleks
 	Set Caret	Määra tekstikursor
 	Set Character Formatting	Määra märgivormindus
 	Set Date	Määra kuupäev
@@ -1623,7 +1723,6 @@
 	Shape Format	Kujundi vorming
 	Shape Outline	Kujundi kontuur
 	Shape Styles	Kujundistiilid
-	{key} starts a new line without starting a new paragraph.	{key} alustab uut rida ilma uut lõiku alustamata.
 	Shift+Tab	Shift+Tab
 	Shipping labels	Saatmissildid
 	Shortcut key:	Kiirklahv:
@@ -1683,6 +1782,7 @@
 	Side to Side	Kõrvuti
 	Side\nto Side	Kõr-\nvuti
 	Signature Line	Allkirjarida
+	Singapore	Singapur
 	Single	Ühekordne
 	Single Closing Quote	Ühekordne lõpujutumärk
 	Single label	Üks silt
@@ -1698,6 +1798,8 @@
 	Skip Record If…	Jäta kirje vahele, kui…
 	Slant Down	Kalle alla
 	Slant Up	Kalle üles
+	Slovak	slovaki
+	Slovenian	sloveeni
 	Small caps	Kapiteelkiri
 	Smart quotes instead of straight quotes	Nutikad jutumärgid sirgete asemel
 	SmartArt	SmartArt
@@ -1718,6 +1820,7 @@
 	Source type:	Allika tüüp:
 	Sources in this document:	Selle dokumendi allikad:
 	South	Lõuna
+	South Africa	Lõuna-Aafrika Vabariik
 	Space	Tühik
 	Space after	Vahe pärast
 	Space after: {pt} pt	Vahe pärast: {pt} pt
@@ -1725,6 +1828,7 @@
 	Space before/after:	Vahe enne/pärast:
 	Space before: {pt} pt	Vahe enne: {pt} pt
 	Spacing (pt):	Vahe (pt):
+	Spain	Hispaania
 	Spanish (Mexico)	Hispaania (Mehhiko)
 	Spanish (Spain)	Hispaania (Hispaania)
 	Special Characters	Erimärgid
@@ -1774,11 +1878,18 @@
 	Suggested	Soovitused
 	Sum	Summa
 	Suppress line numbers	Peida reanumbrid
+	Swahili	suahiili
 	Swap footnotes and endnotes	Vaheta all- ja lõpumärkused
 	Swedish	Rootsi
 	Switch Modes	Vaheta režiimi
+	Switch Windows	Vaheta akent
 	Switch\nModes	Vaheta\nrežiimi
+	Switch\nWindows	Vaheta\nakent
+	Switzerland	Šveits
+	Synchronous Scrolling	Sünkroonne kerimine
 	Synonyms	Sünonüümid
+	Syria	Süüria
+	System dictionary	Süsteemi sõnastik
 	Tab Character	Tabeldusmärk
 	Tab character	Tabeldusmärk
 	Tab characters	Tabeldusmärgid
@@ -1803,8 +1914,10 @@
 	Tabs…	Tabelduskohad…
 	Tabular List	Tabeliloend
 	Tag	Silt
+	Taiwan	Taiwan
 	Take the last match on the page	Võta lehe viimane vaste
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Võta aega. Lehekülg ei lähe kuhugi. Mina ka mitte. Mitte kunagi.
+	Tamil	tamili
 	TC entry fields	TC-kirjeväljad
 	Technology	Tehnoloogia
 	Templates and Add-ins	Mallid ja lisandmoodulid
@@ -1825,9 +1938,11 @@
 	Text size	Teksti suurus
 	Text snaps to characters	Tekst joondub märkide ruudustikku
 	Text to display:	Kuvatav tekst:
+	Text watermark	Tekstivesimärk
 	Text Wrapping	Tekstimähkimine
 	Text\nBox	Teksti-\nväli
 	Text\nDirection	Teksti\nsuund
+	Thai	tai
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	See vorming ei säilita kõike. Dokument on endiselt avatud. Jätkamiseks salvesta see Wordi dokumendina (.docx).
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	See parool pole õige. Kontrolli seda (paroolides on suur- ja väiketähed erinevad) ja proovi uuesti.
 	The clipboard is empty.	Lõikelaud on tühi.
@@ -1869,6 +1984,8 @@
 	These settings will be used for new documents.	Neid sätteid kasutatakse uute dokumentide puhul.
 	Thick	Paks
 	this chart was made in another program: Letra shows it but can't edit it	see diagramm on loodud teises programmis: Letra kuvab seda, kuid ei saa seda redigeerida
+	this diagram can't be edited	seda skeemi ei saa muuta
+	this diagram was made in another program: Letra shows it but can't edit it	see skeem loodi teises programmis: Letra näitab seda, kuid ei saa seda muuta
 	This document	See dokument
 	This document only?	Ainult see dokument?
 	This field has no options.	Sellel väljal pole suvandeid.
@@ -1915,6 +2032,7 @@
 	Tracked changes	Jälitatud muudatused
 	Trademark	Kaubamärk
 	Trademark Sign	Kaubamärgi märk
+	Transparency:	Läbipaistvus:
 	Transport	Transport
 	Triangle Down	Kolmnurk alla
 	Triangle Up	Kolmnurk üles
@@ -1939,6 +2057,8 @@
 	Type the password to stop the protection.	Kaitse lõpetamiseks sisesta parool.
 	Type the recipients, or load them from a file.	Sisesta adressaadid või laadi need failist.
 	Typing replaces selected text	Kirjutatu asendab valitud teksti
+	U.A.E.	Araabia Ühendemiraadid
+	Ukraine	Ukraina
 	Ukrainian	Ukraina
 	Unchecked symbol	Märkimata sümbol
 	Underline Color	Allajoone värv
@@ -1950,6 +2070,9 @@
 	Undo {n} Actions	Võta tagasi {n} toimingut
 	Undo, undo, undo… we're time travelling now.	Võta tagasi, võta tagasi, võta tagasi… nüüd me rändame ajas.
 	Unformatted Text	Vormindamata tekst
+	United Kingdom	Ühendkuningriik
+	United States	Ameerika Ühendriigid
+@msg	unknown decorative text style `{id}`	tundmatu dekoratiivteksti laad `{id}`
 	Unlink Fields	Eemalda väljade link
 	Unlink\nCitations	Eemalda\nviidete seosed
 	Unlock Fields	Ava väljade lukk
@@ -1964,6 +2087,7 @@
 	Update to Match	Uuenda vastavaks
 	Update to Match Selection	Uuenda valiku järgi
 	URL	URL
+	Uruguay	Uruguay
 	Use an Existing List…	Kasuta olemasolevat loendit…
 	Use system setting	Kasuta süsteemi seadistust
 	Use the browser's full screen (F11)	Kasutage brauseri täisekraani (F11)
@@ -1974,11 +2098,14 @@
 	User Name	Kasutajanimi
 	User name:	Kasutajanimi:
 	User templates:	Kasutaja mallid:
+	Venezuela	Venezuela
 	Version History	Versiooniajalugu
 	Version {version} ({build})	Versioon {version} ({build})
 	Vertical alignment:	Püstjoondus:
+	Vietnamese	vietnami
 	View Alt Text…	Kuva asendustekst…
 	View Gridlines	Kuva ruudujooned
+	View Side by Side	Kuva kõrvuti
 	View State	Vaate olek
 	View › Focus hides everything but your words. I'll wait outside.	Vaade › Keskendu peidab kõik peale sinu sõnade. Ootan väljas.
 	Views	Vaated
@@ -1988,11 +2115,13 @@
 	Waiting for Zotero…	Zotero ootel…
 	Warm Gradient with Outline	Soe üleminek kontuuriga
 	Warnings ({n})	Hoiatused ({n})
+	Washout	Luitunud
 	Weather	Ilm
 	Web Layout	Veebipaigutus
 	Web page (*.html)	Veebileht (*.html)
 	Web\nLayout	Veebi-\npaigutus
 	Wed	K
+	Welsh	kõmri
 	West	Lääs
 	When this document was first created	Millal dokument loodi
 	When this document was most recently printed	Millal dokument viimati prinditi
@@ -2019,8 +2148,6 @@
 	Word XML Document (*.xml)	Wordi XML-dokument (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArti laadid
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra on nüüd Wordi dokumentide vaikerakendus.
 	Words only	Ainult sõnad
 	Wrap Text	Mähi tekst
 	Wrap Text Sides	Mähkimise küljed
@@ -2032,6 +2159,8 @@
 	You haven't saved in a while, and AutoSave is off. Save now?	Sa pole ammu salvestanud ja Automaatsalvestus on välja lülitatud. Kas salvestada kohe?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Alustasid loendit. Selle lõpetamiseks vajuta kaks korda Enterit või vajuta üksuse alguses Backspace'i, et see tagasi tekstiks muuta.
 	Your document is now the most saved document in history.	Sinu dokument on nüüd ajaloo kõige salvestatum dokument.
+	Your languages	Teie keeled
+	Your own dictionary	Teie enda sõnastik
 	Your system doesn't report an animation setting, so animation effects stay on.	Süsteem ei teata animatsiooniseadet, seega jäävad animatsiooniefektid sisse.
 	Your system has animation effects turned off.	Süsteemis on animatsiooniefektid välja lülitatud.
 	Your system has animation effects turned on.	Süsteemis on animatsiooniefektid sisse lülitatud.
@@ -2046,12 +2175,20 @@
 	{count} of {total} pages will print	Prinditakse {count} lehekülge {total}-st
 	{count} of {total} recipients will be merged.	Ühendatavaid adressaate: {count} / {total}.
 	{group} settings	{group}: sätted
+	{key} checks the spelling and grammar of the whole document.	{key} kontrollib kogu dokumendi õigekirja ja grammatikat.
+	{key} counts your words, characters and paragraphs.	{key} loendab sinu sõnad, märgid ja lõigud.
+	{key} finds and replaces text, formatting and special characters.	{key} otsib ja asendab teksti, vormingut ja erimärke.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} kordab viimast toimingut. Kümne pealkirja vormindamine on äkki üks klõps ja üheksa toksu.
+	{key} starts a new line without starting a new paragraph.	{key} alustab uut rida ilma uut lõiku alustamata.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} alustab uut lehekülge. Palju korralikum kui Enterit vajutada, kuni see juhtub.
+	{key} turns the selected text into a link.	{key} muudab valitud teksti lingiks.
 	{key}+Click to follow link	Lingi avamiseks {key}+klõps
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (vaikimisi)
 	{language} (no dictionary)	{language} (sõnastik puudub)
 	{language} is now the document's default language.	{language} on nüüd dokumendi vaikekeel.
-	{language}: no dictionary found	{language}: sõnastikku ei leitud
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra ei kontrolli selles keeles veel õigekirja ega grammatikat.
+	{language}: no dictionary found	{language}: sõnastikku ei leitud
 	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} ja veel {n}
 	{name}   {height} × {width} in	{name}   {height} × {width} tolli
@@ -2071,142 +2208,3 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	Sõnu: {words}! Viskaksin konfetit, aga siis peaksin selle ise ära koristama.
 	{words} words. That's {words} more than I've written today.	Sõnu: {words}. See on {words} rohkem, kui mina täna kirjutanud olen.
 	“{text}” ({row}, {series}) isn't a number.	„{text}” ({row}, {series}) ei ole arv.
-	Add a language…	Lisa keel…
-	Add a language	Lisa keel
-	Your languages	Teie keeled
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Inglise keel, selle dokumendi keeled ja iga installitud keelepakett. Keelepaketid lisavad õigekirjasõnastikke ja poolitusreegleid.
-	Set as default	Määra vaikimisi
-	New blank documents are written in this language	Uued tühjad dokumendid kirjutatakse selles keeles
-	{language} (default)	{language} (vaikimisi)
-	Built in	Sisseehitatud
-	Your own dictionary	Teie enda sõnastik
-	System dictionary	Süsteemi sõnastik
-	Not available yet	Pole veel saadaval
-	Grammar built in	Grammatika on sisseehitatud
-	Install spelling ({size})	Installi õigekiri ({size})
-	Its dictionary couldn't be read: {reason}	Selle sõnastikku ei saanud lugeda: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Allalaadimine on välja lülitatud. Klõps nupul „Lisa keel…“ või „Installi“ lülitab selle sisse: siis laadib Letra keelepaketid ja fondid GitHubist alla.
-	Search:	Otsi:
-	Dutch, Nederlands or nl	Hollandi, Nederlands või nl
-	No languages to show yet.	Kuvatavaid keeli veel pole.
-	No language matches your search.	Ükski keel ei vasta teie otsingule.
-	An installed Language pack is used after this folder.	Installitud keelepaketti kasutatakse pärast seda kausta.
-	Dictionary files	Sõnastikufailid
-	Possible spelling mistake	Võimalik õigekirjaviga
-	Gets the list of Language packs, then this language's pack if there is one.	Toob keelepakettide loendi ja seejärel selle keele paketi, kui see on olemas.
-	Afrikaans	afrikaani
-	Belarusian	valgevene
-	Bulgarian	bulgaaria
-	Bosnian	bosnia
-	Catalan	katalaani
-	Catalan (Valencian)	katalaani (valentsia)
-	Welsh	kõmri
-	Esperanto	esperanto
-	Persian	pärsia
-	Irish	iiri
-	Galician	galeegi
-	Hungarian	ungari
-	Armenian	armeenia
-	Icelandic	islandi
-	Georgian	gruusia
-	Lithuanian	leedu
-	Latvian	läti
-	Macedonian	makedoonia
-	Norwegian (Nynorsk)	norra (uusnorra)
-	Slovak	slovaki
-	Slovenian	sloveeni
-	Albanian	albaania
-	Swahili	suahiili
-	Tamil	tamili
-	Thai	tai
-	Vietnamese	vietnami
-	Set as Default Language	Määra vaikekeeleks
-	U.A.E.	Araabia Ühendemiraadid
-	Angola	Angola
-	Argentina	Argentina
-	Austria	Austria
-	Australia	Austraalia
-	Bosnia and Herzegovina	Bosnia ja Hertsegoviina
-	Belgium	Belgia
-	Bolivia	Boliivia
-	Brazil	Brasiilia
-	Belarus	Valgevene
-	Canada	Kanada
-	Switzerland	Šveits
-	Chile	Tšiili
-	China	Hiina
-	Colombia	Colombia
-	Costa Rica	Costa Rica
-	Cuba	Kuuba
-	Cabo Verde	Cabo Verde
-	Cyprus	Küpros
-	Germany	Saksamaa
-	Dominican Republic	Dominikaani Vabariik
-	Ecuador	Ecuador
-	Egypt	Egiptus
-	Spain	Hispaania
-	Finland	Soome
-	France	Prantsusmaa
-	United Kingdom	Ühendkuningriik
-	Equatorial Guinea	Ekvatoriaal-Guinea
-	Guatemala	Guatemala
-	Hong Kong SAR	Hongkongi erihalduspiirkond
-	Honduras	Honduras
-	Ireland	Iirimaa
-	India	India
-	Iraq	Iraak
-	Italy	Itaalia
-	Jamaica	Jamaica
-	Jordan	Jordaania
-	Kuwait	Kuveit
-	Kazakhstan	Kasahstan
-	Lebanon	Liibanon
-	Liechtenstein	Liechtenstein
-	Luxembourg	Luksemburg
-	Morocco	Maroko
-	Monaco	Monaco
-	Montenegro	Montenegro
-	Macao SAR	Macao erihalduspiirkond
-	Mexico	Mehhiko
-	Malaysia	Malaisia
-	Mozambique	Mosambiik
-	Nicaragua	Nicaragua
-	Netherlands	Holland
-	New Zealand	Uus-Meremaa
-	Panama	Panama
-	Peru	Peruu
-	Philippines	Filipiinid
-	Puerto Rico	Puerto Rico
-	Portugal	Portugal
-	Paraguay	Paraguay
-	Qatar	Katar
-	Russia	Venemaa
-	Singapore	Singapur
-	El Salvador	El Salvador
-	Syria	Süüria
-	Taiwan	Taiwan
-	Ukraine	Ukraina
-	United States	Ameerika Ühendriigid
-	Uruguay	Uruguay
-	Venezuela	Venezuela
-	South Africa	Lõuna-Aafrika Vabariik
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Skeem
-	Insert Diagram	Lisa skeem
-	Diagram Design	Skeemi kujundus
-	Diagram Styles	Skeemi laadid
-	Decorative Text	Dekoratiivtekst
-	Decorative Text Styles	Dekoratiivteksti laadid
-	select a diagram first	vali kõigepealt skeem
-	this diagram was made in another program: Letra shows it but can't edit it	see skeem loodi teises programmis: Letra näitab seda, kuid ei saa seda muuta
-	this diagram can't be edited	seda skeemi ei saa muuta
-@msg	a diagram holds at most {MAX_ITEMS} items	skeem mahutab kuni {MAX_ITEMS} elementi
-@msg	unknown decorative text style `{id}`	tundmatu dekoratiivteksti laad `{id}`
-	select a shape or decorative text first	vali kõigepealt kujund või dekoratiivtekst
-	Arrange All	Korralda kõik
-	No other Letra windows are open.	Muid WordCrafti aknaid pole avatud.
-	Switch Windows	Vaheta akent
-	Switch\nWindows	Vaheta\nakent
-	Synchronous Scrolling	Sünkroonne kerimine
-	View Side by Side	Kuva kõrvuti

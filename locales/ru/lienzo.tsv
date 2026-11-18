@@ -76,6 +76,7 @@
 	A brush preset with this name already exists	Набор параметров кисти с таким именем уже существует
 	A frame supports affine transforms; select its image for perspective transforms	Рамка поддерживает аффинные преобразования; для перспективных преобразований выберите её изображение
 	A frame supports affine transforms; select its image to warp it	Рамка поддерживает аффинные преобразования; для деформации выберите её изображение
+	A newer report format is retained. Its details cannot be displayed.	Сохранён отчёт в более новом формате. Его подробности нельзя отобразить.
 	A picked document is no longer a grayscale document of the same size.	Один из выбранных документов больше не является документом в градациях серого того же размера.
 	A picked document is no longer open.	Один из выбранных документов больше не открыт.
 	A save to {name} is still running; try again when it finishes	Сохранение в {name} ещё выполняется; повторите попытку после его завершения
@@ -183,6 +184,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Разрешить продолжение
 	Allow Non-Linear History	Разрешить нелинейную историю
 	Allow scripts to connect	Разрешить подключение сценариев
+	Alpha Percentile	Процентиль альфа-канала
+	Alpha Weighted	С учётом альфа-канала
 	Alt-click a plane to set the clone source	Щёлкните плоскость с Alt, чтобы задать источник клонирования
 	Alt-click to define a source point to clone from	Alt+щелчок, чтобы задать точку-источник клонирования
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt+щелчок перехватило окружение рабочего стола: оно перемещает окна через Alt+перетаскивание. Назначьте для перемещения окон клавишу Super или зафиксируйте Alt в меню Окно › Клавиши-модификаторы.
@@ -653,6 +656,7 @@ cameraRaw	Color Mixer	Смеситель цветов
 	Color Noise Reduction	Цветовое шумоподавление
 	Color Overlay	Наложение цвета
 	Color Overlay…	Наложение цвета…
+	Color Percentile	Процентиль цвета
 	Color picker	Пипетка
 	Color Picker (Background Color)	Палитра цветов (цвет фона)
 	Color Picker (Crop Shield Color)	Палитра цветов (Цвет экрана кадрирования)
@@ -708,6 +712,7 @@ cameraRaw	Color Mixer	Смеситель цветов
 	Confirm	Подтвердить
 	Confirm or cancel the open action step dialog first	Сначала подтвердите или отмените открытый диалог шага операции
 	Conform	Подогнать
+	Connectivity	Связность
 	Consolidate All to Here	Объединить всё здесь
 	Consolidate All to Tabs	Объединить всё во вкладки
 	Constant	Константа
@@ -738,6 +743,7 @@ cameraRaw	Contrast	Контраст
 	Control port	Порт управления
 	Control:	Управление:
 	Conté Crayon	Восковой карандаш
+	Conversion not implemented	Преобразование не реализовано
 	Convert for Smart Filters	Преобразовать для смарт-фильтров
 	Convert Frames > Video Layers	Кадры → видеослои
 	Convert Point Tool	Преобразование узла
@@ -935,6 +941,7 @@ cameraRaw	Darks	Тёмные тона
 cameraData	Date Taken	Дата съёмки
 	DateTime Original	Дата и время съёмки
 	Day For Night	День как ночь
+	DDS Import	Импорт DDS
 	DDS Options	Параметры DDS
 	De-Interlace…	Устранить чересстрочность…
 	Decontaminate	Очистить
@@ -1047,6 +1054,7 @@ cameraRaw	Detail	Детализация
 	Disable Smart Filters	Отключить смарт-фильтры
 	Disable Symmetry Path	Отключить контур симметрии
 	Disabled	Отключено
+	Disc	Диск
 	Discard Changes	Отменить изменения
 	Discard Layers and Save a Copy	Удалить слои и сохранить копию
 	Discard the embedded profile (don't color manage)	Не использовать встроенный профиль (без управления цветом)
@@ -1145,6 +1153,7 @@ cameraRaw	Detail	Детализация
 	Dust & Scratches…	Пыль и царапины…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Динамические цветовые ползунки
+	Each	Каждый
 	East asian	Восточноазиатская
 	East Asian Features	Восточноазиатские возможности
 	Edge Brightness	Яркость краёв
@@ -1394,6 +1403,7 @@ layers	Fill:	Заливка:
 	Flip Canvas Vertical	Отразить холст по вертикали
 	Flip Horizontal	Отразить по горизонтали
 	Flip Vertical	Отразить по вертикали
+	Flip vertically	Отразить по вертикали
 	Flip X	Отразить по X
 	Flip X Jitter	Колебание отражения по X
 	Flip Y	Отразить по Y
@@ -1695,6 +1705,7 @@ cameraRaw	Hue	Тон
 	Import Brushes…	Импортировать кисти…
 	Import Brushes… (.abr or image)	Импортировать кисти… (.abr или изображение)
 	Import Brushes… (.abr)	Импортировать кисти… (.abr)
+	Import Conversion Report	Отчёт о преобразовании при импорте
 	Import Image	Импортировать изображение
 	Import Image…	Импортировать изображение…
 	Import keyboard shortcuts?	Импортировать сочетания клавиш?
@@ -1705,6 +1716,7 @@ cameraRaw	Hue	Тон
 	Import Shortcuts…	Импортировать сочетания клавиш…
 	Import Styles…	Импортировать стили…
 	Import Swatches…	Импортировать образцы…
+	Import-time outcomes. Editing uses native Lienzo rules.	Результаты на момент импорта. Редактирование следует собственным правилам Lienzo.
 	Imported	Импортирован
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	Импортирована {n} кисть из {file}|Импортированы {n} кисти из {file}|Импортировано {n} кистей из {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Импортирована {n} кисть из {group}|Импортированы {n} кисти из {group}|Импортировано {n} кистей из {group}
@@ -1785,6 +1797,7 @@ cameraRaw	Hue	Тон
 	Invalid guide layout	Недопустимый макет направляющих
 	Invalid nested file drop	Недопустимое вложенное перетаскивание файла
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Недопустимое числовое значение. Требуется целое число от {min}% до {max}%. Вставлено предыдущее значение.
+	Invalid optional data	Некорректные необязательные данные
 	Invalid panel layout; restored the default dock	Недопустимый макет панелей; восстановлена пристыковка по умолчанию
 	Invalid {mode} profile	Недопустимый профиль {mode}
 	Inverse	Инверсия
@@ -1866,6 +1879,7 @@ fontWeight	Italic	Курсив
 	Layer from Background…	Слой из фона…
 	Layer Knocks Out Drop Shadow	Слой выбивает тень
 	Layer Mask	Маска слоя
+	Layer mask	Маска слоя
 	layer mask	маска слоя
 	Layer Mask Display Options…	Параметры отображения маски слоя…
 	Layer Mask Hides Effects	Маска слоя скрывает эффекты
@@ -1909,6 +1923,18 @@ cameraData	Lens	Объектив
 	Lens Info	Сведения об объективе
 	Letter Spacing	Межбуквенные интервалы
 	Level Based	На основе уровней
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	В этом сеансе Lienzo не может получить доступ к системному буферу обмена. В Wayland песочница Flatpak скрывает протокол, через который читаются изображения из других приложений.
+	Lienzo Defaults	Стандартные Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo нашёл на этом компьютере ваш набор сочетаний клавиш {set} из другого графического редактора: сочетаний, отличных от Lienzo: {n}. Импортировать его?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo обрабатывает изображения на CPU. Окно может продолжать использовать графический адаптер.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo продолжает попытки; пока сохранение не удастся, изменения настроек будут потеряны при закрытии.
+	Lienzo Manages Colors	Lienzo управляет цветами
+	Lienzo on GitHub	Lienzo на GitHub
+	Lienzo Website	Сайт Lienzo
+	Lienzo website	Сайт Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — открытый нативный графический редактор на Rust.
+	Lienzo — Screen Color Picker	Lienzo — Пипетка цвета экрана
 	Ligature	Лигатура
 	Light	Светлый
 cameraRaw	Light	Свет
@@ -1970,6 +1996,7 @@ cameraRaw	Lights	Светлые тона
 	Load settings from a Camera Raw .xmp file	Загрузить настройки из файла Camera Raw .xmp
 	Load Settings…	Загрузить настройки…
 	Load the brush after each stroke	Загружать кисть после каждого штриха
+	Load transparency as alpha channel	Загрузить прозрачность как альфа-канал
 	Loaded contours from {file}	Контуры загружены из {file}
 	Loaded RAW Develop settings from {file}	Настройки Обработка RAW загружены из {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Настройки Обработка RAW загружены из {file} (не поддерживается: {n})
@@ -2132,6 +2159,7 @@ cameraRaw	Midtones	Средние тона
 	Minimum Diameter	Минимальный диаметр
 	Minimum Roundness	Минимальная круглость
 	Minimum…	Минимум…
+	Mipmaps as separate layers	Мип-уровни отдельными слоями
 	Mirror	Отражение
 	Missing delete command	Отсутствует команда удаления
 	Missing glyph protection	Защита от отсутствующих глифов
@@ -2191,9 +2219,15 @@ cameraData	Model	Модель
 	Multiple Flames Various Length	Несколько языков пламени разной длины
 	My Brushes	Мои кисти
 	name	имя
+	Native approximation	Приближённое преобразование
+	Native capability limit	Ограничение собственных возможностей
+	Native equivalent	Собственный эквивалент
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Нативное перетаскивание файлов в Wayland пока не поддерживается. Откройте файл через Файл › Открыть или скопируйте изображение в файловом менеджере и вставьте его с помощью {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Перетаскивание файлов ещё не поддерживается в Wayland. Используйте «Файл › Открыть» или запустите Lienzo под XWayland с `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Нативное перетаскивание файлов в Wayland недоступно
+	Native layer {id} (removed; historical reference)	Собственный слой {id} (удалён; историческая ссылка)
+	Native layer: {name}	Собственный слой: {name}
+	Native rules	Собственные правила
 	Nearest	Ближайший
 	Nearest Neighbor	По ближайшим соседям
 	Nearest neighbor	По ближайшим соседям
@@ -2263,7 +2297,9 @@ cameraData	Model	Модель
 layerLabel	No Color	Без цвета
 	No Color Management	Без управления цветом
 	No contributor data was built into this copy.	В эту копию не встроены данные об участниках.
+	No conversion report was recorded.	Отчёт о преобразовании не был записан.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Нет произвольной фигуры «{name}»: выберите её на панели параметров или в меню «Окно › Фигуры»
+	No entries on this page.	На этой странице нет записей.
 	No favorite fonts yet: click the star beside a font to add it.	Избранных шрифтов пока нет: нажмите на звёздочку рядом со шрифтом, чтобы добавить его.
 	No fonts match these filters.	Нет шрифтов, подходящих под эти фильтры.
 	No Image	Нет изображения
@@ -2297,6 +2333,7 @@ layerLabel	No Color	Без цвета
 	Noise Luminance Detail	Яркостная детализация шума
 	Noise Reduction	Шумоподавление
 	none	нет
+	Nonessential data skipped	Необязательные данные пропущены
 	Nonlinear History	Нелинейная история
 	Normal	Обычная
 	Normal tip	Контур кисти (50%)
@@ -2353,10 +2390,12 @@ layerLabel	No Color	Без цвета
 	Open As	Открыть как
 	Open as smart object	Открывать как смарт-объект
 	Open As…	Открыть как…
+	Open cancelled	Открытие отменено
 	Open color-less EXR as ACEScg	Открывать EXR без цветового профиля как ACEScg
 	Open documents as tabs	Открывать документы во вкладках
 	Open Document…	Открыть…
 	Open EXR Parts…	Открыть части EXR…
+	Open failed: {error}	Не удалось открыть: {error}
 	Open File	Открыть файл
 	Open Folder	Открыть папку
 	Open Image	Открыть изображение
@@ -2486,18 +2525,6 @@ document	Orientation	Ориентация
 	Photo (8 × 10 in)	Фото (8 × 10 дюймов)
 	Photo Filter	Фотофильтр
 	Photo Filter…	Фотофильтр…
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	В этом сеансе Lienzo не может получить доступ к системному буферу обмена. В Wayland песочница Flatpak скрывает протокол, через который читаются изображения из других приложений.
-	Lienzo Defaults	Стандартные Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo нашёл на этом компьютере ваш набор сочетаний клавиш {set} из другого графического редактора: сочетаний, отличных от Lienzo: {n}. Импортировать его?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo обрабатывает изображения на CPU. Окно может продолжать использовать графический адаптер.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo продолжает попытки; пока сохранение не удастся, изменения настроек будут потеряны при закрытии.
-	Lienzo Manages Colors	Lienzo управляет цветами
-	Lienzo on GitHub	Lienzo на GitHub
-	Lienzo Website	Сайт Lienzo
-	Lienzo website	Сайт Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — открытый нативный графический редактор на Rust.
-	Lienzo — Screen Color Picker	Lienzo — Пипетка цвета экрана
 	Photography	Фотография
 	Photomerge	Фотослияние
 	Photomerge…	Фотослияние…
@@ -2573,6 +2600,7 @@ document	Orientation	Ориентация
 	Posterize…	Постеризация…
 	PostScript (72 points/inch)	PostScript (72 пункта/дюйм)
 	Precise	Точный
+	Precision conversion	Преобразование точности
 	Preferences can't be saved	Не удаётся сохранить настройки
 	Preferences saved	Настройки сохранены
 	Preferences were reset: {error}	Настройки сброшены: {error}
@@ -2832,6 +2860,7 @@ fontWeight	Regular	Обычный
 	Resolution: {dpi} pixels/inch	Разрешение: {dpi} пикс./дюйм
 	Resolve Missing Fonts	Устранить отсутствующие шрифты
 	Resolve Missing Fonts…	Устранить отсутствующие шрифты…
+	Resource unavailable	Ресурс недоступен
 	Response curve	Кривая отклика
 	Restart	Перезапустить
 	Restart Required	Требуется перезапуск
@@ -2844,6 +2873,8 @@ fontWeight	Regular	Обычный
 	Restore Original Edge	Восстановить исходный край
 	Restore original size	Восстановить исходный размер
 	Restrictive (Web)	Ограниченная (Web)
+	Retained, not applied	Сохранено, не применено
+	Retention limit	Лимит хранения
 	Reticulation	Ретикуляция
 	Retry	Повторить
 	Retry GPU	Повторить GPU
@@ -3255,6 +3286,7 @@ curves	Smooth	Сгладить
 	Source Channel	Канал-источник
 	Source Files	Исходные файлы
 	Source Invert	Инвертировать источник
+	Source item	Исходный элемент
 	Source Layer	Исходный слой
 	Source1 Channel	Канал источника 1
 	Source1 Invert	Инвертировать источник 1
@@ -3584,6 +3616,8 @@ cameraRaw	Tint	Оттенок
 	Units & Rulers…	Единицы и линейки…
 	Unix	Unix
 	unknown	неизвестно
+	Unknown outcome	Неизвестный результат
+	Unknown reason	Неизвестная причина
 	unknown type	неизвестный тип
 	Unlink	Разъединить
 	Unlink Layer Mask	Отвязать маску слоя
@@ -3770,6 +3804,7 @@ navigator	Zoom	Масштаб
 	Zoom with trackpad pinch	Масштаб щипком на трекпаде
 	{added}, {removed} subtracted	{added}, вычтено {removed}
 	{file} is not a style library (.asl)	{file} не является библиотекой стилей (.asl)
+	{first}–{last} of {total}	{first}–{last} из {total}
 	{index} of {total}	{index} из {total}
 	{key} to subtract	{key} — вычесть
 	{key}-click to set the source	{key}-клик, чтобы задать источник
@@ -3779,6 +3814,7 @@ navigator	Zoom	Масштаб
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	{mode}, {bits} бит
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} не может сохранить все содержимое этого документа
 	{name} options	Параметры: {name}
 	{name} Properties	Свойства: {name}
@@ -3789,6 +3825,7 @@ navigator	Zoom	Масштаб
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	Не удалось загрузить {n} файл: {errors}|Не удалось загрузить {n} файла: {errors}|Не удалось загрузить {n} файлов: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	Удалён {n} слой, записанный в этом варианте. Обновите вариант или сбросьте предупреждение.|Удалены {n} слоя, записанных в этом варианте. Обновите вариант или сбросьте предупреждение.|Удалено {n} слоёв, записанных в этом варианте. Обновите вариант или сбросьте предупреждение.
 @plural	{n} layer|{n} layers	{n} слой|{n} слоя|{n} слоёв
+@plural	{n} mip level|{n} mip levels	{n} MIP-уровень|{n} MIP-уровня|{n} MIP-уровней
 	{n} of {max} sample points	{n} из {max} точек замера
 @plural	{n} plane|{n} planes	{n} плоскость|{n} плоскости|{n} плоскостей
 @plural	{n} preset|{n} presets	{n} набор|{n} набора|{n} наборов

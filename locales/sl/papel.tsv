@@ -53,6 +53,8 @@
 	A 3×3 median filter against scan speckle	Medianski filter 3×3 proti madežem skeniranja
 	a bookmark cannot be moved inside itself	zaznamka ni mogoče premakniti vase
 	A button	Gumb
+template	A calm two-column page about you	Mirna dvostolpčna stran o vas
+template	A clean letterhead and a page to write on	Čista glava in stran za pisanje
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Odprtokodna aplikacija za PDF, razvita po postopku clean-room in napisana v jeziku Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Barve na tej strani ni bilo mogoče izračunati, zato je prikazana z nadomestno barvo.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	stolpec je preozek: razširite območje, stolpcu dajte več širine ali uporabite manj stolpcev ali manjši razmik med stolpci
@@ -64,6 +66,7 @@
 	a field named {name} already exists	polje z imenom {name} že obstaja
 	A folder is asked for when a multiple-file run starts	Mapa se izbere ob zagonu obdelave več datotek
 	A form field has additional actions	Polje obrazca ima dodatna dejanja
+template	A landscape page to recognise an achievement	Ležeča stran za priznanje dosežka
 	A link	Povezava
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Krajevni model ni vodilni oblak: lahko se zmoti, dolg odgovor pa na procesorju vzame svoj čas. Preverite vse ključno in pred prenosom primerjte velikost modela s tem računalnikom.
@@ -81,6 +84,7 @@
 	A stream uses LZW compression	Tok uporablja stiskanje LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Povzetek opisuje namen in postavitev tabele. Vsaki tabeli dodajte atribut Summary.
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Tabela, ki se nadaljuje čez več strani, ostane skupaj; strani si na listu sledijo navzdol.
+template	A week of hours, day by day	Teden ur, dan za dnem
 	About Papel	O programu Papel
 	About {app}	O programu {app}
 	about {h} h {m} min left	preostane približno {h} h {m} min
@@ -266,6 +270,7 @@
 	An embedded file has no AFRelationship	Vdelana datoteka nima AFRelationship
 	An image asks to be interpolated	Slika zahteva interpolacijo
 	An image has alternates or OPI information	Slika ima nadomestke ali podatke OPI
+template	An offer with terms and a place to accept it	Ponudba s pogoji in prostorom za sprejem
 	An open-source PDF workbench — local, private, and scriptable.	Odprtokodno delovno okolje za PDF — lokalno, zasebno in skriptabilno.
 	and {n} more	in še {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Animacije, ki utripajo, lahko sprožijo napade. Preverite skripte in predstavnostne vsebine glede utripanja.
@@ -329,6 +334,7 @@
 	Attachments	Priponke
 	Attachments panel	Razdelek s priponkami
 	Attachments Panel and Page	Razdelek in stran s priponkami
+template	Attendees, decisions and who does what by when	Udeleženci, odločitve in kdo kaj naredi do kdaj
 	Audit space usage	Preglej porabo prostora
 	Audit space usage…	Preglej porabo prostora…
 	August	avgust
@@ -402,6 +408,7 @@
 	Bring your own model (off by default)	Uporabite lasten model (privzeto izklopljeno)
 	Browser's print dialog	Pogovorno okno za tiskanje v brskalniku
 	Bulleted list	Označen seznam
+template	Business	Poslovno
 	Butt	Raven rob
 	Button	Gumb
 	Button is checked by default	Gumb je privzeto označen
@@ -417,6 +424,7 @@
 	Calibrate screen	Umeri zaslon
 	Calibrate…	Umeri…
 	Callout	Oblaček
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Mirne, že pripravljene strani, ki jih lahko takoj izpolnite. Vsaka je navaden PDF z resničnimi polji obrazca.
 	Can't be read: {e}	Ni mogoče prebrati: {e}
 	Can't save as {level}; nothing was changed:	Shranjevanje kot {level} ni mogoče; nič ni bilo spremenjeno:
 	Cancel drawing	Prekliči risanje
@@ -438,6 +446,7 @@
 	Centre point	Središče
 	Centre points	Središča
 	Certificate	Potrdilo
+template	Certificate	Certifikat
 	Certificate encryption will be applied when you save	Šifriranje s potrdilom bo uporabljeno ob shranjevanju
 	Certificate Viewer	Pregledovalnik potrdil
 	Certificates	Potrdila
@@ -506,6 +515,7 @@
 	Checking pages…	Preverjanje strani…
 	Checking the scanner…	Preverjanje optičnega bralnika…
 	Checking the structure… {n} objects so far	Preverjanje strukture… doslej {n} objektov
+template	Checklist	Kontrolni seznam
 	Checkmark	Kljukica
 	Choose a digital ID file	Izberite datoteko digitalne identitete
 	Choose a folder for the exported files	Izberite mapo za izvožene datoteke
@@ -528,8 +538,8 @@
 	Choose image…	Izberi sliko …
 	Choose individual tools	Izberi posamezna orodja
 	Choose new keys for {command}	Izberite nove tipke za {command}
-	Choose paper by PDF page size	Izberi papir glede na velikost strani PDF
 	Choose Papel for .pdf files in Windows Settings.	V nastavitvah sistema Windows za datoteke .pdf izberite Papel.
+	Choose paper by PDF page size	Izberi papir glede na velikost strani PDF
 	Choose photo…	Izberi fotografijo…
 	Choose raw file…	Izberi surovo datoteko…
 	Choose reference…	Izberi referenco…
@@ -644,6 +654,7 @@
 	Connected lines	Povezane črte
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Povezan prek omrežja (spletne storitve). Možnosti so iz tega gonilnika, ne USB.
 	Console	Konzola
+template	Contact details, choices and a signature	Kontaktni podatki, izbire in podpis
 	Content copying	Kopiranje vsebine
 	Content copying for accessibility	Kopiranje vsebine za dostopnost
 	Content Streams	Tokovi vsebine
@@ -781,6 +792,7 @@
 	Crop pages	Obreži strani
 	Crop scanner borders to the paper edge	Obreži robove skena do roba papirja
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Ključne besede, zapiski in povzetek v treh območjih
 	Currency symbol:	Simbol valute:
 	Current document	Trenutni dokument
 	Current page ({n})	Trenutna stran ({n})
@@ -925,6 +937,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Struktura dokumenta zagotavlja logičen vrstni red branja
 	Document timestamp	Časovni žig dokumenta
 	Document title is showing in title bar	Naslov dokumenta je prikazan v naslovni vrstici
+	Document: {name}	Dokument: {name}
 	Documents	Dokumenti
 	Documents and view	Dokumenti in pogled
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	Dokumenti z več kot 20 stranmi potrebujejo zaznamke za navigacijo. Dodajte zaznamke za glavne razdelke.
@@ -1088,6 +1101,7 @@ key	Esc	Esc
 	Expand tag	Razširi oznako
 	Expand top-level bookmarks	Razširi zaznamke najvišje ravni
 	Expand {folder}	Razširi: {folder}
+template	Expense report	Poročilo o stroških
 	Expires {date}	Poteče {date}
 	Explain	Razloži
 	Explorer selection exceeds the {size} MiB memory limit.	Izbira v Raziskovalcu presega pomnilniško omejitev {size} MiB.
@@ -1279,6 +1293,7 @@ scroll speed	Fast	Hitro
 	Format Studio…	Studio za oblikovanje…
 	Format text	Oblikuj besedilo
 	Forms	Obrazci
+template	Forms	Obrazci
 	Forms & Signatures	Obrazci in podpisi
 	Forms and signing	Obrazci in podpisovanje
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formule in podobni nebesedilni elementi potrebujejo nadomestno besedilo. Dodajte jim nadomestno besedilo.
@@ -1343,8 +1358,8 @@ scroll speed	Fast	Hitro
 	Hide layer	Skrij plast
 	Hide menu bar	Skrij menijsko vrstico
 	Hide Others	Skrij ostale
-	Hide password	Skrij geslo
 	Hide Papel	Skrij Papel
+	Hide password	Skrij geslo
 	Hide template {name}	Skrij predlogo {name}
 	Hide toolbars	Skrij orodne vrstice
 	Hide window controls	Skrij kontrolnike okna
@@ -1452,6 +1467,7 @@ key	Home	Home
 	Inverted page background	Ozadje obrnjene strani
 	Inverted text	Obrnjeno besedilo
 	Invisible Rectangle	Nevidni pravokotnik
+template	Invoice	Račun
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Nepravilne tabele zmedejo premikanje po celicah. Vsaka vrstica naj ima enako število celic (vključno z razponi).
 	is available	je na voljo
 	is not available yet	še ni na voljo
@@ -1465,6 +1481,8 @@ key	Home	Home
 	it was still in the document afterwards, so the change was undone	po odstranitvi je bil še vedno v dokumentu, zato je bila sprememba razveljavljena
 	Item List	Seznam elementov
 	Item:	Element:
+template	Itemised expenses with a total to approve	Podrobni stroški s skupnim zneskom za potrditev
+template	Itemised, with totals and payment notes	Po postavkah, s skupnimi zneski in opombami o plačilu
 	Items marked Ready work today.	Elementi, označeni s Pripravljeno, delujejo že danes.
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Njegov skript bere tudi polja, katerih imena sestavi med izvajanjem, zato teh branj ni mogoče preveriti.
 	Its security settings don't allow copying pages	Njene varnostne nastavitve ne dovoljujejo kopiranja strani
@@ -1472,8 +1490,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	Konzola JavaScript
 	JavaScript console…	Konzola JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript je izklopljen (Nastavitve > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript je izklopljen (Nastavitve > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript je izklopljen (Nastavitve > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript je izklopil vaš skrbnik.
 	JavaScript, e.g. getField("total").value	JavaScript, npr. getField("total").value
 	JBIG2 (lossless)	JBIG2 (brez izgub)
@@ -1528,6 +1546,7 @@ key	Home	Home
 	Legacy text encoding	Starejše kodiranje besedila
 	Less	Manj
 	less than a minute left	preostane manj kot minuta
+template	Letter	Pismo
 	LI must be a child of L	LI mora biti podrejen element elementa L
 	Light blue	Svetlo modra
 	Light ink	Svetlo črnilo
@@ -1641,6 +1660,7 @@ key	Home	Home
 	Measurement snapping	Pripenjanje meritev
 	Measuring tool	Orodje za merjenje
 	MEDIUM (70-89%)	SREDNJA (70–89 %)
+template	Meeting minutes	Zapisnik sestanka
 	Menu	Meni
 	Merge all windows	Združi vsa okna
 	Merge data files into spreadsheet…	Združi podatkovne datoteke v preglednico…
@@ -2044,6 +2064,16 @@ animation effects	On	Vklopljeni
 	Pages:	Strani:
 	Pages: {k} of {n}	Strani: {k} od {n}
 	Pan & zoom	Premik in povečava
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel se ni zaprl običajno. Ti dokumenti so imeli samodejno shranjene spremembe:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel riše brez grafičnega procesorja, zato je lahko počasen. Pomaga lahko posodobitev grafičnega gonilnika.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel hrani, kar ste delali. Ko bo izbirnik datotek deloval, izberite Poskusi znova.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel išče knjižnice, ki jih namestijo proizvajalci naprav. Izberite jo le, če vaše naprave ne najde.
+	Papel on GitHub	Papel na GitHubu
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel odpre stran ponudnika, kjer se prijavite s CPF, kodo PIN in enkratno kodo.
+	Papel web page	Spletna stran Papel
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel deluje brez povezave. Brez telemetrije, brez računa in brez obdelave v oblaku, razen če dodate ponudnika.
+	Papel {v} is available.	Na voljo je Papel {v}.
+	Papel's own	PdfCraftov
 	Paper & Ink	Papir in črnilo
 	Paper:	Papir:
 	Paragraph spacing	Razmik med odstavki
@@ -2084,19 +2114,10 @@ animation effects	On	Vklopljeni
 	PDF/A and standards advice	Nasveti za PDF/A in standarde
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel se ni zaprl običajno. Ti dokumenti so imeli samodejno shranjene spremembe:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel riše brez grafičnega procesorja, zato je lahko počasen. Pomaga lahko posodobitev grafičnega gonilnika.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel hrani, kar ste delali. Ko bo izbirnik datotek deloval, izberite Poskusi znova.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel išče knjižnice, ki jih namestijo proizvajalci naprav. Izberite jo le, če vaše naprave ne najde.
-	Papel on GitHub	Papel na GitHubu
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel odpre stran ponudnika, kjer se prijavite s CPF, kodo PIN in enkratno kodo.
-	Papel web page	Spletna stran Papel
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel deluje brez povezave. Brez telemetrije, brez računa in brez obdelave v oblaku, razen če dodate ponudnika.
-	Papel {v} is available.	Na voljo je Papel {v}.
-	Papel's own	PdfCraftov
 	People may need more time to respond. Check that nothing has a time limit.	Ljudje bodo morda potrebovali več časa za odziv. Preverite, da nič nima časovne omejitve.
 	Permissions password	Geslo za dovoljenja
 	Permitted actions after certifying	Dovoljena dejanja po overitvi
+template	Personal	Osebno
 	Phone Number	Telefonska številka
 	Phone Numbers	Telefonske številke
 	Photometric	Fotometrija
@@ -2197,6 +2218,7 @@ animation effects	On	Vklopljeni
 	Privacy	Zasebnost
 	Private data of other applications	Zasebni podatki drugih programov
 	product (x)	zmnožek (x)
+template	Proof of payment, with the way it was paid	Dokazilo o plačilu z načinom plačila
 	Properties…	Lastnosti…
 	Protect & Standardize	Zaščita in standardizacija
 	Protect a PDF	Zaščiti PDF
@@ -2216,6 +2238,7 @@ animation effects	On	Vklopljeni
 	Quit	Izhod
 	Quit Papel	Končaj Papel
 	Quit {app}	Izhod iz {app}
+template	Quote	Ponudba
 	Radio	Izbirni gumb
 	Radio button	Izbirni gumb
 	Radio Button Properties	Lastnosti izbirnega gumba
@@ -2255,6 +2278,7 @@ animation effects	On	Vklopljeni
 	Reason: 	Razlog: 
 	Reasons: {reasons}	Razlogi: {reasons}
 	Reassign	Dodeli znova
+template	Receipt	Potrdilo o prejemu
 	Recent colours	Nedavne barve
 	Recent files to keep	Recent files to keep
 	Recipients	Prejemniki
@@ -2304,6 +2328,7 @@ animation effects	On	Vklopljeni
 	Refresh lists scanners. It does not feed paper.	Osveži znova navede optične bralnike. Ne podaja papirja.
 	Refresh plugins	Osveži vtičnike
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Območje v palcih. Širino ali višino pustite na nič za celotno površino.
+template	Registration form	Prijavnica
 	Registration marks	Oznake za poravnavo
 	Regularity	Pravilnost
 	Reject	Zavrni
@@ -2486,6 +2511,7 @@ animation effects	On	Vklopljeni
 	Run OCR	Zaženi OCR
 	Running action… file {d} of {t}	Izvajanje dejanja… datoteka {d} od {t}
 	Runtime	Izvajalnik
+template	Résumé	Življenjepis
 	Safety margin (pt)	Varnostni rob (pt)
 	Same as interface	Enako kot vmesnik
 	Same as interface ({language})	Enako kot vmesnik ({language})
@@ -2703,6 +2729,7 @@ animation effects	On	Vklopljeni
 	Set to current page ({n})	Nastavi na trenutno stran ({n})
 	Set to zero	Nastavi na nič
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Nastavitve, ki jih ponuja ta vir. Pustite kontrolnik, da ohranite vrednost gonilnika.
+template	Seven days and a space for what matters	Sedem dni in prostor za pomembno
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Več datotek ima isto ime, zato bi njihovi rezultati prepisali drug drugega; nič ni bilo zapisano: {list}
 	SHA-1 digest	Izvleček SHA-1
 	SHA-256 digest	Izvleček SHA-256
@@ -2877,6 +2904,7 @@ document scrollbar width	Standard	Standardna
 	Start	Začetek
 action wizard	Start	Začni
 	Start Checking	Začni preverjanje
+template	Start from a template	Začnite s predlogo
 	Start page number	Številka začetne strani
 	Steps	Koraki
 	Sticky note	Opomba
@@ -2899,6 +2927,7 @@ action wizard	Start	Začni
 	Stroke colour	Barva obrobe
 	Strong	Močno
 	Structure Info	Podatki o strukturi
+template	Study notes	Učni zapiski
 certificate	Subject	Imetnik
 	Submit a form	Oddaj obrazec
 	Submit PDF document	Pošlji PDF dokument
@@ -3231,6 +3260,7 @@ certificate	Subject	Imetnik
 	This document is trying to open a local file:	Ta dokument poskuša odpreti lokalno datoteko:
 	This document isn't in a folder yet: save it first	Ta dokument še ni v nobeni mapi: najprej ga shranite
 	This document isn't password-protected	Ta dokument ni zaščiten z geslom
+	This document's script is asking	Skript tega dokumenta sprašuje
 	This drawing exceeds the snapping limit; only the first paths are used.	Ta risba presega mejo pripenjanja; uporabljene so samo prve poti.
 	This field is locked. Unlock it to change its properties.	To polje je zaklenjeno. Odklenite ga, da spremenite njegove lastnosti.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Pisava tega polja ne more prikazati »{c}« ({code}), zato Papel namesto njega prikaže ?. Vrednost se shrani, drugi pregledovalniki PDF pa polje znova narišejo iz nje.
@@ -3274,6 +3304,7 @@ certificate	Subject	Imetnik
 	This printer only prints in black and white.	Ta tiskalnik tiska samo črno-belo.
 	This printer only prints one-sided.	Ta tiskalnik tiska samo enostransko.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Gonilnik tega tiskalnika ne sprejema nastavitev obojestranskega tiskanja iz drugih programov, zato velja njegova lastna nastavitev. Spremenite jo v Lastnosti…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ta zahteva prihaja iz dokumenta, ne iz programa Papel. Geslo vnesite le, če temu dokumentu zaupate.
 	this signature can't be removed on its own	tega podpisa ni mogoče odstraniti samostojno
 	this signing service can't be used: it needs OAuth sign-in in a browser, which Papel doesn't support yet	te storitve za podpisovanje ni mogoče uporabiti: zahteva prijavo OAuth v brskalniku, ki je Papel še ne podpira
 	This tab is already first	Ta zavihek je že prvi
@@ -3284,8 +3315,10 @@ certificate	Subject	Imetnik
 	This web address uses letters from another alphabet, which can look like familiar ones.	Ta spletni naslov uporablja črke iz druge abecede, ki so lahko podobne znanim črkam.
 	Threshold	Prag
 	Thumbnail size	Velikost sličic
+template	Tick things off, with room for notes	Odkljukajte opravila, s prostorom za opombe
 	Tile scale:	Merilo ploščic:
 	Timed responses	Časovno omejeni odzivi
+template	Timesheet	Evidenca ur
 	Timestamp	Časovni žig
 	Timestamp server	Strežnik časovnih žigov
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Časovni žigi in podatki o preklicu potrebujejo namizno aplikacijo. Če želite podpisati tukaj, jih izklopite v Nastavitve > Podpisi.
@@ -3472,6 +3505,7 @@ signature pad	Type	Vtipkaj
 	Waiting in the printer's queue	Čaka v vrsti tiskalnika
 	watermark	vodni žig
 	Weak	Šibko
+template	Weekly planner	Tedenski načrtovalnik
 	Welcome to Papel	Dobrodošli v PdfCraftu
 	What must go, and what the document is	Kaj mora izginiti in kaj je dokument
 	What takes up the space in this file, by kind of content.	Kaj zaseda prostor v tej datoteki, po vrsti vsebine.
@@ -3645,37 +3679,3 @@ document scrollbar width	Wide	Široka
 	…or paste the raw text here; # headings, - bullets	…ali sem prilepite surovo besedilo; # naslovi, - seznami
 	− Page {p}	− Stran {p}
 	−LOC	−LOC
-	This document's script is asking	Skript tega dokumenta sprašuje
-	Document: {name}	Dokument: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Ta zahteva prihaja iz dokumenta, ne iz programa Papel. Geslo vnesite le, če temu dokumentu zaupate.
-template	Start from a template	Začnite s predlogo
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Mirne, že pripravljene strani, ki jih lahko takoj izpolnite. Vsaka je navaden PDF z resničnimi polji obrazca.
-template	Business	Poslovno
-template	Forms	Obrazci
-template	Personal	Osebno
-template	Invoice	Račun
-template	Itemised, with totals and payment notes	Po postavkah, s skupnimi zneski in opombami o plačilu
-template	Quote	Ponudba
-template	An offer with terms and a place to accept it	Ponudba s pogoji in prostorom za sprejem
-template	Receipt	Potrdilo o prejemu
-template	Proof of payment, with the way it was paid	Dokazilo o plačilu z načinom plačila
-template	Letter	Pismo
-template	A clean letterhead and a page to write on	Čista glava in stran za pisanje
-template	Meeting minutes	Zapisnik sestanka
-template	Attendees, decisions and who does what by when	Udeleženci, odločitve in kdo kaj naredi do kdaj
-template	Registration form	Prijavnica
-template	Contact details, choices and a signature	Kontaktni podatki, izbire in podpis
-template	Timesheet	Evidenca ur
-template	A week of hours, day by day	Teden ur, dan za dnem
-template	Expense report	Poročilo o stroških
-template	Itemised expenses with a total to approve	Podrobni stroški s skupnim zneskom za potrditev
-template	Résumé	Življenjepis
-template	A calm two-column page about you	Mirna dvostolpčna stran o vas
-template	Weekly planner	Tedenski načrtovalnik
-template	Seven days and a space for what matters	Sedem dni in prostor za pomembno
-template	Checklist	Kontrolni seznam
-template	Tick things off, with room for notes	Odkljukajte opravila, s prostorom za opombe
-template	Study notes	Učni zapiski
-template	Cues, notes and a summary, in three zones	Ključne besede, zapiski in povzetek v treh območjih
-template	Certificate	Certifikat
-template	A landscape page to recognise an achievement	Ležeča stran za priznanje dosežka

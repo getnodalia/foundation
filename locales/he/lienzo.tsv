@@ -82,6 +82,7 @@
 	A file is still being placed; try again when it has finished.	קובץ עדיין נמצא בתהליך הצבה; נסה שוב כשההצבה תסתיים.
 	A frame supports affine transforms; select its image for perspective transforms	מסגרת תומכת בהתמרות אפיניות; בחר את התמונה שלה להתמרות פרספקטיבה
 	A frame supports affine transforms; select its image to warp it	מסגרת תומכת בהתמרות אפיניות; בחר את התמונה שלה כדי לעוות אותה
+	A newer report format is retained. Its details cannot be displayed.	נשמר דוח בפורמט חדש יותר. לא ניתן להציג את פרטיו.
 	A save to {name} is still running; try again when it finishes	שמירה ל-{name} עדיין פועלת; נסה שוב כשתסתיים
 	A:	A:
 	About Lienzo	אודות Lienzo
@@ -194,6 +195,8 @@
 	Allow Non-Linear History	אפשר היסטוריה לא לינארית
 	Allow scripts to connect	אפשר לסקריפטים להתחבר
 	Alpha	אלפא
+	Alpha Percentile	אחוזון אלפא
+	Alpha Weighted	משוקלל לפי אלפא
 	Alt	Alt
 	Alt-click a plane to set the clone source	Alt-לחיצה על מישור כדי להגדיר את מקור השכפול
 	Alt-click to define a source point to clone from	Alt-לחיצה כדי להגדיר נקודת מקור לשכפול
@@ -746,6 +749,7 @@ cameraRaw	Color Grading	דירוג צבע
 	Color Noise Reduction	הפחתת רעש צבע
 	Color Overlay	שכבת-על צבע
 	Color Overlay…	שכבת-על צבע…
+	Color Percentile	אחוזון צבע
 	Color Picker	בוחר צבעים
 	Color picker	בוחר צבעים
 	Color Picker (Background Color)	בוחר צבעים (צבע רקע)
@@ -812,6 +816,7 @@ cameraRaw	Color Grading	דירוג צבע
 	Confirm	אשר
 	Confirm or cancel the open action step dialog first	אשר או בטל קודם את תיבת הדו-שיח של שלב הפעולה הפתוחה
 	Conform	התאמה (Conform)
+	Connectivity	קישוריות
 	Consolidate All to Tabs	אחד הכול לכרטיסיות
 	Constant	קבוע
 	Constrain proportions	שמור על פרופורציות
@@ -841,6 +846,7 @@ cameraRaw	Color Grading	דירוג צבע
 	Control port	פורט בקרה
 	Control:	בקרה:
 	Conté Crayon	עפרון קונטה
+	Conversion not implemented	ההמרה לא מומשה
 	Convert for Smart Filters	המר למסננים חכמים
 	Convert Frames > Video Layers	המר פריימים > שכבות וידאו
 	Convert Point Tool	כלי המרת נקודה
@@ -1196,6 +1202,7 @@ cameraData	Date Taken	תאריך צילום
 	Disable Smart Filters	השבת מסננים חכמים
 	Disable Symmetry Path	השבת נתיב סימטריה
 	Disabled	מושבת
+	Disc	סביבה מעגלית
 	Discard Changes	השלך שינויים
 	Discard Layers and Save a Copy	השלך שכבות ושמור עותק
 	Discard the embedded profile (don't color manage)	התעלם מהפרופיל המוטבע (אל תנהל צבע)
@@ -1304,6 +1311,7 @@ cameraData	Date Taken	תאריך צילום
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	מחוונים דינמיים לצבע
 	Dynamics	דינמיקה
+	Each	כל אחד
 	East asian	מזרח אסייתי
 	East Asian Features	תכונות מזרח אסייתיות
 	Edge	קצה
@@ -1931,6 +1939,7 @@ cameraRaw	Hue	גוון
 	Import brushes (.abr)	ייבוא מברשות (‎.abr)
 	Import Brushes…	ייבוא מברשות…
 	Import Brushes… (.abr or image)	ייבוא מברשות… (‎.abr או תמונה)
+	Import Conversion Report	דוח המרה בייבוא
 	Import Image	ייבוא תמונה
 	Import Image…	ייבוא תמונה…
 	Import keyboard shortcuts?	לייבא קיצורי מקלדת?
@@ -1940,6 +1949,7 @@ cameraRaw	Hue	גוון
 	Import Shortcuts…	ייבוא קיצורים…
 	Import Styles…	ייבוא סגנונות…
 	Import Swatches…	ייבוא דוגמיות…
+	Import-time outcomes. Editing uses native Lienzo rules.	תוצאות בזמן הייבוא. העריכה משתמשת בכללים המובנים של Lienzo.
 	Imported	יובא
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	יובאה {n} מברשת מתוך {file}|יובאו {n} מברשות מתוך {file}|יובאו {n} מברשות מתוך {file}
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	יובאה {n} מברשת מתוך {group}|יובאו {n} מברשות מתוך {group}|יובאו {n} מברשות מתוך {group}
@@ -2024,6 +2034,7 @@ cameraRaw	Hue	גוון
 	Invalid frame transform	התמרת מסגרת לא חוקית
 	Invalid guide layout	פריסת קווים מנחים לא תקינה
 	Invalid nested file drop	גרירת קובץ מקונן לא חוקית
+	Invalid optional data	נתונים אופציונליים לא תקינים
 	Invalid panel layout; restored the default dock	פריסת פאנלים לא תקינה; העוגן ברירת המחדל שוחזר
 	Invalid {mode} profile	פרופיל {mode} לא תקין
 	Inverse	היפוך בחירה
@@ -2109,6 +2120,7 @@ fontWeight	Italic	נטוי
 	Layer from Background…	שכבה מרקע…
 	Layer Knocks Out Drop Shadow	השכבה מנקבת את הצל הנפל (Knocks Out)
 	Layer Mask	מסכת שכבה
+	Layer mask	מסכת שכבה
 	layer mask	מסכת שכבה
 	Layer Mask Display Options…	אפשרויות תצוגת מסכת שכבה…
 	Layer Mask Hides Effects	מסכת שכבה מסתירה אפקטים
@@ -2163,6 +2175,21 @@ cameraData	Lens	עדשה
 	Levels…	רמות…
 	Libraries	ספריות
 	Library	ספרייה
+	Lienzo	Lienzo
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo לא יכול להגיע ללוח הגזירים של המערכת בהפעלה זו. ב-Wayland, ארגז חול של Flatpak מסתיר את הפרוטוקול שבאמצעותו נקראות תמונות מיישומים אחרים.
+	Lienzo Defaults	ברירות המחדל של Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo מצא את ערכת קיצורי המקלדת שלך {set} מעורך תמונות אחר במחשב זה: {n} מהקיצורים שלה שונים מאלה של Lienzo. לייבא אותה?
+	Lienzo is up to date.	Lienzo מעודכן.
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo משתמש במרכיב התמונה של ה-CPU. החלון עדיין עשוי להשתמש במאיץ הגרפי שלך.
+	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo ממשיך לנסות; עד שהשמירה תצליח, שינויי ההעדפות יאבדו בסגירה.
+	Lienzo Manages Colors	Lienzo מנהל צבעים
+	Lienzo on GitHub	Lienzo ב-GitHub
+	Lienzo Updates	עדכוני Lienzo
+	Lienzo Website	אתר Lienzo
+	Lienzo website	אתר Lienzo
+	Lienzo {version} is available.	Lienzo {version} זמין.
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — עורך תמונות קוד-פתוח וטבעי, שנכתב ב-Rust.
+	Lienzo — Screen Color Picker	Lienzo — בוחר צבעים מהמסך
 	Ligature	ליגטורה
 	Light	קליל (Light)
 cameraRaw	Light	אור
@@ -2487,9 +2514,15 @@ cameraData	Model	דגם
 	My Brushes	המברשות שלי
 	name	שם
 	Name (A–Z)	שם (א-ת)
+	Native approximation	קירוב מובנה
+	Native capability limit	מגבלת יכולת מובנית
+	Native equivalent	מקבילה מובנית
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	גרירה ושחרור טבעיים של קבצים עדיין לא נתמכים ב-Wayland. השתמש בקובץ › פתח, או העתק את התמונה במנהל הקבצים שלך והדבק אותה עם {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	גרירה ושחרור טבעיים של קבצים עדיין לא נתמכים ב-Wayland. השתמש בקובץ › פתח, או הפעל את Lienzo תחת XWayland עם `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	גרירה ושחרור טבעיים של קבצים אינם זמינים
+	Native layer {id} (removed; historical reference)	שכבה מובנית {id} (הוסרה; הפניה היסטורית)
+	Native layer: {name}	שכבה מובנית: {name}
+	Native rules	כללים מובנים
 	Navigator	נווט
 	Nearest	שכן קרוב
 	Nearest Neighbor	שכן קרוב (Nearest Neighbor)
@@ -2570,11 +2603,13 @@ cameraData	Model	דגם
 layerLabel	No Color	בלי צבע
 	No Color Management	בלי ניהול צבע
 	No contributor data was built into this copy.	לא נבנו נתוני תורמים בעותק זה.
+	No conversion report was recorded.	לא נרשם דוח המרה.
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	אין צורה מותאמת אישית "{name}": בחר אחת בסרגל האפשרויות או בחלון › צורות
 	No Dither	בלי דיתור
 	No Document	אין מסמך
 	No document	אין מסמך
 	No document open	אין מסמך פתוח
+	No entries on this page.	אין רשומות בדף זה.
 	No favorite fonts yet: click the star beside a font to add it.	אין עדיין גופנים מועדפים: לחץ על הכוכב לצד גופן כדי להוסיף אותו.
 	No fonts match these filters.	אין גופנים התואמים למסננים אלה.
 	No Image	אין תמונה
@@ -2613,6 +2648,7 @@ layerLabel	No Color	בלי צבע
 	Noise Luminance	בהירות רעש
 	Noise Luminance Detail	פרטי בהירות רעש
 	Noise Reduction	הפחתת רעש
+	Nonessential data skipped	דולגו נתונים לא חיוניים
 	Nonlinear History	היסטוריה לא לינארית
 	Normal tip	קצה רגיל
 	Not a web colour: click for the nearest web colour	לא צבע אינטרנט: לחץ לצבע האינטרנט הקרוב ביותר
@@ -2848,21 +2884,6 @@ cameraRaw	Orange	כתום
 	Photo Filter	מסנן תמונה
 	Photo Filter…	מסנן תמונה…
 	Photocopy	העתק צילומי
-	Lienzo	Lienzo
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo לא יכול להגיע ללוח הגזירים של המערכת בהפעלה זו. ב-Wayland, ארגז חול של Flatpak מסתיר את הפרוטוקול שבאמצעותו נקראות תמונות מיישומים אחרים.
-	Lienzo Defaults	ברירות המחדל של Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo מצא את ערכת קיצורי המקלדת שלך {set} מעורך תמונות אחר במחשב זה: {n} מהקיצורים שלה שונים מאלה של Lienzo. לייבא אותה?
-	Lienzo is up to date.	Lienzo מעודכן.
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo משתמש במרכיב התמונה של ה-CPU. החלון עדיין עשוי להשתמש במאיץ הגרפי שלך.
-	Lienzo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Lienzo ממשיך לנסות; עד שהשמירה תצליח, שינויי ההעדפות יאבדו בסגירה.
-	Lienzo Manages Colors	Lienzo מנהל צבעים
-	Lienzo on GitHub	Lienzo ב-GitHub
-	Lienzo Updates	עדכוני Lienzo
-	Lienzo Website	אתר Lienzo
-	Lienzo website	אתר Lienzo
-	Lienzo {version} is available.	Lienzo {version} זמין.
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — עורך תמונות קוד-פתוח וטבעי, שנכתב ב-Rust.
-	Lienzo — Screen Color Picker	Lienzo — בוחר צבעים מהמסך
 	Photography	צילום
 	Photomerge	מיזוג תמונות
 	Photomerge…	מיזוג תמונות (Photomerge)…
@@ -2939,6 +2960,7 @@ cameraRaw	Orange	כתום
 	Posterize…	פוסטריזציה…
 	PostScript (72 points/inch)	PostScript ‏(72 נקודות/אינץ')
 	Precise	מדויק
+	Precision conversion	המרת דיוק
 	Preferences	העדפות
 	Preferences can't be saved	לא ניתן לשמור את ההעדפות
 	Preferences saved	ההעדפות נשמרו
@@ -3240,6 +3262,7 @@ fontWeight	Regular	רגיל
 	Resolution: {dpi} pixels/inch	רזולוציה: {dpi} פיקסלים/אינץ'
 	Resolve Missing Fonts	פתור גופנים חסרים
 	Resolve Missing Fonts…	פתור גופנים חסרים…
+	Resource unavailable	המשאב אינו זמין
 	Response curve	עקומת תגובה
 	Restart	הפעל מחדש
 	Restart Required	נדרשת הפעלה מחדש
@@ -3253,6 +3276,8 @@ fontWeight	Regular	רגיל
 	Restore original size	שחזר גודל מקורי
 	Restrictive (Web)	מגביל (אינטרנט)
 	Resume	המשך
+	Retained, not applied	נשמר, לא הוחל
+	Retention limit	מגבלת שימור
 	Reticulation	רשתור (Reticulation)
 	Retry	נסה שוב
 	Retry GPU	נסה GPU שוב
@@ -3739,6 +3764,7 @@ curves	Smooth	החלק
 	Source Channel	ערוץ מקור
 	Source Files	קובצי מקור
 	Source Invert	היפוך מקור
+	Source item	פריט מקור
 	Source Layer	שכבת מקור
 	Source1 Channel	ערוץ מקור1
 	Source1 Invert	היפוך מקור1
@@ -4116,6 +4142,8 @@ cameraRaw	Tint	טינט
 	Unix	Unix
 	Unknown	לא ידוע
 	unknown	לא ידוע
+	Unknown outcome	תוצאה לא ידועה
+	Unknown reason	סיבה לא ידועה
 	unknown type	סוג לא ידוע
 	Unlink	בטל קישור
 	Unlink Layer Mask	בטל קישור מסכת שכבה
@@ -4336,6 +4364,7 @@ navigator	Zoom	תקריב
 	Zoom with trackpad pinch	תקריב עם צביטה במשטח מגע
 	{added}, {removed} subtracted	{added}, {removed} הוחסרו
 	{file} is not a style library (.asl)	{file} אינו ספריית סגנונות (‎.asl)
+	{first}–{last} of {total}	{first}–{last} מתוך {total}
 	{index} of {total}	{index} מתוך {total}
 	{key} to subtract	{key} להפחתה
 	{key}-click to set the source	{key}-לחיצה כדי להגדיר את המקור

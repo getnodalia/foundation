@@ -70,6 +70,7 @@
 	A brush preset with this name already exists	Đã có thiết lập sẵn cọ với tên này
 	A frame supports affine transforms; select its image for perspective transforms	Khung hỗ trợ các phép biến đổi affine; chọn ảnh trong khung để biến đổi phối cảnh
 	A frame supports affine transforms; select its image to warp it	Khung hỗ trợ các phép biến đổi affine; chọn ảnh trong khung để làm cong
+	A newer report format is retained. Its details cannot be displayed.	Một báo cáo ở định dạng mới hơn được giữ lại. Không thể hiển thị chi tiết của báo cáo đó.
 	A picked document is no longer a grayscale document of the same size.	Một tài liệu đã chọn không còn là tài liệu thang xám cùng kích thước.
 	A picked document is no longer open.	Một tài liệu đã chọn không còn mở.
 	A save to {name} is still running; try again when it finishes	Đang lưu {name}; thử lại khi hoàn tất
@@ -154,6 +155,8 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Allow Continue	Cho phép tiếp tục
 	Allow Non-Linear History	Cho phép lịch sử không tuyến tính
 	Allow scripts to connect	Cho phép script kết nối
+	Alpha Percentile	Phân vị alpha
+	Alpha Weighted	Có trọng số alpha
 	Alt-click a plane to set the clone source	Nhấp Alt vào một mặt phẳng để đặt nguồn sao chép
 	Alt-click to define a source point to clone from	Alt+nhấp để chỉ định điểm nguồn nhân bản
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt+nhấp bị desktop chiếm (Alt-kéo để di chuyển cửa sổ). Đặt phím di chuyển cửa sổ thành Super, hoặc cố định Alt trong Cửa sổ › Phím bổ trợ.
@@ -565,6 +568,7 @@ cameraRaw	Color Grading	Phân cấp màu
 cameraRaw	Color Mixer	Bộ trộn màu
 	Color Overlay	Phủ màu
 	Color Overlay…	Phủ màu…
+	Color Percentile	Phân vị màu
 	Color picker	Bộ chọn màu
 	Color Picker (Crop Shield Color)	Bộ chọn màu (màu màn chắn cắt)
 	Color Picker (Fill Color)	Ống hút màu (Màu tô)
@@ -604,6 +608,7 @@ cameraRaw	Color Mixer	Bộ trộn màu
 	Cone - Inverted	Hình nón - Đảo ngược
 	Confirm or cancel the open action step dialog first	Hãy xác nhận hoặc hủy hộp thoại bước hành động đang mở trước
 	Conform	Tuân theo
+	Connectivity	Độ liên thông
 	Consolidate All to Here	Gom tất cả vào đây
 	Consolidate All to Tabs	Gom tất cả vào tab
 	Constant	Hằng số
@@ -635,6 +640,7 @@ cameraRaw	Contrast	Độ tương phản
 	Control port	Cổng điều khiển
 	Control:	Điều khiển:
 	Conté Crayon	Bút sáp Conté
+	Conversion not implemented	Chuyển đổi chưa được triển khai
 	Convert	Chuyển sang không gian màu làm việc
 	Convert for Smart Filters	Chuyển cho bộ lọc thông minh
 	Convert Point Tool	Công cụ Chuyển đổi điểm
@@ -809,6 +815,7 @@ cameraRaw	Darks	Vùng tối vừa
 	Data Sets…	Tập dữ liệu…
 cameraData	Date Taken	Ngày chụp
 	Day For Night	Ngày đổi thành đêm
+	DDS Import	Nhập DDS
 	DDS Options	Tùy chọn DDS
 	De-Interlace…	Khử xen kẽ…
 	Decontaminate	Khử nhiễm màu
@@ -902,6 +909,7 @@ cameraRaw	Detail	Chi tiết
 	Disable Filter Mask	Tắt mặt nạ bộ lọc
 	Disable Layer Mask	Tắt mặt nạ lớp
 	Disable Smart Filters	Tắt bộ lọc thông minh
+	Disc	Lân cận hình tròn
 	Discard Layers and Save a Copy	Bỏ các lớp và lưu bản sao
 	Discard the embedded profile (don't color manage)	Bỏ hồ sơ nhúng (không quản lý màu)
 	Discontiguous	Không liền kề
@@ -989,6 +997,7 @@ cameraRaw	Detail	Chi tiết
 	Dust & Scratches…	Bụi và vết xước…
 	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dynamic color sliders	Thanh trượt màu động
+	Each	Mỗi kênh
 	East asian	Đông Á
 	East Asian Features	Tính năng Đông Á
 	Edge Detection	Phát hiện cạnh
@@ -1189,6 +1198,7 @@ layers	Fill:	Độ tô:
 	Flatten Image	Làm phẳng ảnh
 	Flip Canvas Horizontal	Lật canvas ngang
 	Flip Canvas Vertical	Lật canvas dọc
+	Flip vertically	Lật dọc
 	Flip X	Lật X
 	Flip X Jitter	Dao động lật X
 	Flip Y	Lật Y
@@ -1445,6 +1455,7 @@ cameraRaw	Hue	Sắc màu
 	Import brushes (.abr)	Nhập cọ (.abr)
 	Import Brushes…	Nhập cọ…
 	Import Brushes… (.abr)	Nhập các cọ… (.abr)
+	Import Conversion Report	Báo cáo chuyển đổi khi nhập
 	Import Image…	Nhập ảnh…
 	Import keyboard shortcuts?	Nhập phím tắt?
 	Import Photoshop brushes (.abr)	Nhập cọ Photoshop (.abr)
@@ -1452,6 +1463,7 @@ cameraRaw	Hue	Sắc màu
 	Import Shortcuts…	Nhập phím tắt…
 	Import Styles…	Nhập kiểu…
 	Import Swatches…	Nhập mẫu màu…
+	Import-time outcomes. Editing uses native Lienzo rules.	Kết quả tại thời điểm nhập. Việc chỉnh sửa dùng các quy tắc gốc của Lienzo.
 	Imported	Đã nhập
 @plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Đã nhập {n} cọ từ {group}
 	Imported {n} shortcuts from {file}. Click OK to keep them.	Đã nhập {n} phím tắt từ {file}. Nhấp OK để giữ.
@@ -1514,6 +1526,7 @@ cameraRaw	Hue	Sắc màu
 	Invalid guide layout	Bố cục đường căn không hợp lệ
 	Invalid nested file drop	Thả tệp lồng nhau không hợp lệ
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Giá trị số không hợp lệ. Cần một số nguyên từ {min}% đến {max}%. Đã chèn giá trị trước đó.
+	Invalid optional data	Dữ liệu tùy chọn không hợp lệ
 	Invalid {mode} profile	Hồ sơ {mode} không hợp lệ
 	Inverse	Đảo vùng chọn
 colorRange	Invert	Đảo ngược
@@ -1583,6 +1596,7 @@ fontWeight	Italic	Nghiêng
 	Layer from Background…	Lớp từ nền…
 	Layer Knocks Out Drop Shadow	Lớp cắt xuyên bóng đổ
 	Layer Mask	Mặt nạ lớp
+	Layer mask	Mặt nạ lớp
 	Layer Mask Display Options…	Tùy chọn hiển thị mặt nạ lớp…
 	Layer Properties	Thuộc tính lớp
 	Layer Style	Kiểu lớp
@@ -1617,6 +1631,18 @@ cameraData	Lens	Ống kính
 	Level Based	Theo mức
 	Levels	Mức
 	Levels…	Mức…
+	Lienzo	Lienzo
+smartSvg	Lienzo (internal editor)	Lienzo (trình chỉnh sửa nội bộ)
+	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo không truy cập được bộ nhớ tạm của hệ thống trong phiên này. Trên Wayland, sandbox của Flatpak ẩn giao thức dùng để đọc hình ảnh từ ứng dụng khác.
+	Lienzo Defaults	Mặc định của Lienzo
+	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo tìm thấy bộ phím tắt {set} từ trình chỉnh sửa ảnh khác trên máy này: {n} phím tắt khác với Lienzo. Nhập vào?
+	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo đang dùng bộ kết hợp ảnh CPU. Cửa sổ vẫn có thể dùng bộ điều hợp đồ họa của bạn.
+	Lienzo Manages Colors	Lienzo quản lý màu
+	Lienzo on GitHub	Lienzo trên GitHub
+	Lienzo Website	Trang web Lienzo
+	Lienzo website	Trang web Lienzo
+	Lienzo — an open-source, native image editor written in Rust.	Lienzo — trình chỉnh sửa ảnh gốc mã nguồn mở viết bằng Rust.
+	Lienzo — Screen Color Picker	Lienzo — Bộ chọn màu màn hình
 	Ligature	Liên kết chữ
 cameraRaw	Light	Ánh sáng
 fontWeight	Light	Nhẹ
@@ -1674,6 +1700,7 @@ cameraRaw	Lights	Vùng sáng vừa
 	Load settings from a Camera Raw .xmp file	Tải cài đặt từ tệp .xmp Camera Raw
 	Load Settings…	Tải cài đặt…
 	Load the brush after each stroke	Nạp sơn cho cọ sau mỗi nét vẽ
+	Load transparency as alpha channel	Tải độ trong suốt thành kênh alpha
 	Loaded contours from {file}	Đã tải đường viền từ {file}
 	Loaded RAW Develop settings from {file}	Đã tải cài đặt Xử lý RAW từ {file}
 	Loaded RAW Develop settings from {file} ({n} not supported)	Đã tải cài đặt Xử lý RAW từ {file} ({n} không được hỗ trợ)
@@ -1813,6 +1840,7 @@ cameraRaw	Midtones	Tông trung gian
 	Minimum Diameter	Đường kính tối thiểu
 	Minimum Roundness	Độ tròn tối thiểu
 	Minimum…	Cực tiểu…
+	Mipmaps as separate layers	Mipmap thành các lớp riêng
 	Mirror	Phản chiếu
 	Missing delete command	Thiếu lệnh xóa
 	Missing glyph protection	Bảo vệ khi thiếu glyph
@@ -1858,9 +1886,15 @@ cameraData	Model	Kiểu máy
 	Multiple Flames Various Length	Nhiều ngọn lửa với độ dài khác nhau
 	My Brushes	Cọ của tôi
 	name	tên
+	Native approximation	Biểu diễn gốc gần đúng
+	Native capability limit	Giới hạn khả năng gốc
+	Native equivalent	Biểu diễn gốc tương đương
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Chưa hỗ trợ kéo-thả tệp gốc trên Wayland. Hãy dùng Tệp › Mở, hoặc sao chép ảnh trong trình quản lý tệp và dán bằng {paste}.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run Lienzo under XWayland with `WAYLAND_DISPLAY= photocraft`.	Kéo thả tệp gốc chưa được hỗ trợ trên Wayland. Dùng Tệp › Mở, hoặc chạy Lienzo dưới XWayland với `WAYLAND_DISPLAY= photocraft`.
 	Native file drag-and-drop is unavailable	Kéo thả tệp gốc không khả dụng
+	Native layer {id} (removed; historical reference)	Lớp gốc {id} (đã xóa; tham chiếu lịch sử)
+	Native layer: {name}	Lớp gốc: {name}
+	Native rules	Quy tắc gốc
 	Navigator	Điều hướng
 	Nearest Neighbor	Nearest Neighbor
 	Nearest neighbor	Lân cận gần nhất
@@ -1921,6 +1955,8 @@ cameraData	Model	Kiểu máy
 	No character style	Không có kiểu ký tự
 	No Color Management	Không quản lý màu
 	No contributor data was built into this copy.	Bản sao này không có dữ liệu người đóng góp.
+	No conversion report was recorded.	Không có báo cáo chuyển đổi nào được ghi lại.
+	No entries on this page.	Không có mục nào trên trang này.
 	No favorite fonts yet: click the star beside a font to add it.	Chưa có phông chữ yêu thích: nhấp vào ngôi sao bên cạnh phông chữ để thêm.
 	No fonts match these filters.	Không có phông chữ nào khớp với các bộ lọc này.
 	No matching settings	Không có cài đặt phù hợp
@@ -1947,6 +1983,7 @@ cameraData	Model	Kiểu máy
 	Noise Reduction	Giảm nhiễu
 	None	Không
 	none	Không
+	Nonessential data skipped	Đã bỏ qua dữ liệu không thiết yếu
 	Normal	Bình thường
 	Normal tip	Đầu cọ thường
 	Not a web color: click for the nearest web color	Không phải màu web: nhấp để lấy màu web gần nhất
@@ -1992,10 +2029,12 @@ cameraData	Model	Kiểu máy
 	Open As	Mở bằng
 	Open as smart object	Mở dưới dạng đối tượng thông minh
 	Open As…	Mở dạng…
+	Open cancelled	Đã hủy mở
 	Open color-less EXR as ACEScg	Mở EXR không khai báo màu sắc dưới dạng ACEScg
 	Open documents as tabs	Mở tài liệu dưới dạng thẻ
 	Open Document…	Mở…
 	Open EXR Parts…	Mở các phần EXR…
+	Open failed: {error}	Mở thất bại: {error}
 	Open paths use centered strokes	Đường dẫn mở dùng nét căn giữa
 	open source	mã nguồn mở
 	Open the release page to choose an installer for your system.	Mở trang phát hành để chọn bộ cài đặt cho hệ thống của bạn.
@@ -2104,18 +2143,6 @@ smartSvg	Other application	Ứng dụng khác
 	Phone	Điện thoại
 	Photo Filter	Bộ lọc ảnh
 	Photo Filter…	Bộ lọc ảnh…
-	Lienzo	Lienzo
-smartSvg	Lienzo (internal editor)	Lienzo (trình chỉnh sửa nội bộ)
-	Lienzo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Lienzo không truy cập được bộ nhớ tạm của hệ thống trong phiên này. Trên Wayland, sandbox của Flatpak ẩn giao thức dùng để đọc hình ảnh từ ứng dụng khác.
-	Lienzo Defaults	Mặc định của Lienzo
-	Lienzo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from Lienzo's. Import it?	Lienzo tìm thấy bộ phím tắt {set} từ trình chỉnh sửa ảnh khác trên máy này: {n} phím tắt khác với Lienzo. Nhập vào?
-	Lienzo is using the CPU image compositor. The window may still use your graphics adapter.	Lienzo đang dùng bộ kết hợp ảnh CPU. Cửa sổ vẫn có thể dùng bộ điều hợp đồ họa của bạn.
-	Lienzo Manages Colors	Lienzo quản lý màu
-	Lienzo on GitHub	Lienzo trên GitHub
-	Lienzo Website	Trang web Lienzo
-	Lienzo website	Trang web Lienzo
-	Lienzo — an open-source, native image editor written in Rust.	Lienzo — trình chỉnh sửa ảnh gốc mã nguồn mở viết bằng Rust.
-	Lienzo — Screen Color Picker	Lienzo — Bộ chọn màu màn hình
 	Photography	Nhiếp ảnh
 	Photomerge	Ghép ảnh
 	Photomerge…	Photomerge…
@@ -2185,6 +2212,7 @@ smartSvg	Lienzo (internal editor)	Lienzo (trình chỉnh sửa nội bộ)
 	Posterize…	Poster hóa…
 	PostScript (72 points/inch)	PostScript (72 point/inch)
 	Precise	Chính xác
+	Precision conversion	Chuyển đổi độ chính xác
 	Presentation	Trình bày
 	Preserve Details	Giữ chi tiết
 	Preserve details	Giữ chi tiết
@@ -2409,6 +2437,7 @@ fontWeight	Regular	Thường
 	Resolution: {dpi} pixels/inch	Độ phân giải: {dpi} pixel/inch
 	Resolve Missing Fonts	Khôi phục phông còn thiếu
 	Resolve Missing Fonts…	Xử lý phông chữ thiếu…
+	Resource unavailable	Tài nguyên không khả dụng
 	Response curve	Đường cong phản hồi
 	Restore All	Khôi phục tất cả
 	Restore All Frames	Khôi phục mọi khung
@@ -2417,6 +2446,8 @@ fontWeight	Regular	Thường
 	Restore Original Edge	Khôi phục cạnh gốc
 	Restore original size	Khôi phục kích thước gốc
 	Restrictive (Web)	Hạn chế (Web)
+	Retained, not applied	Được giữ lại, chưa áp dụng
+	Retention limit	Giới hạn lưu giữ
 	Reticulation	Mạng lưới nổi
 	Retry GPU	Thử lại GPU
 	Retry GPU requires a restart. Save your work first.	Thử lại GPU cần khởi động lại. Hãy lưu công việc trước.
@@ -2788,6 +2819,7 @@ curves	Smooth	Làm mượt
 	Some settings could not be saved; the raws stay open	Không thể lưu một số cài đặt; các ảnh raw vẫn mở
 	Sort By Name	Sắp xếp theo tên
 	Source Files	Tệp nguồn
+	Source item	Mục nguồn
 	Source Layer	Lớp nguồn
 	Source: not set ({key}-click with Clone Stamp)	Nguồn: chưa đặt ({key}+nhấp bằng Dấu nhân bản)
 	Source: set	Nguồn: bộ
@@ -3064,6 +3096,8 @@ cameraRaw	Tint	Sắc độ
 	Units & Rulers	Đơn vị & thước
 	Units & Rulers…	Đơn vị & thước…
 	Unix	Unix
+	Unknown outcome	Kết quả không xác định
+	Unknown reason	Lý do không xác định
 	Unlink Layer Mask	Bỏ liên kết mặt nạ lớp
 	Unlink the mask from the layer	Bỏ liên kết mặt nạ khỏi lớp
 	Unlock: picking a preset replaces these settings	Mở khóa: chọn thiết lập sẵn sẽ thay các thiết lập này
@@ -3221,12 +3255,14 @@ cameraRaw	Yellow	Vàng
 	Zoom with trackpad pinch	Thu phóng bằng pinch trên trackpad
 	{added}, {removed} subtracted	{added}, đã bớt {removed}
 	{file} is not a style library (.asl)	{file} không phải là thư viện kiểu (.asl)
+	{first}–{last} of {total}	{first}–{last} trên {total}
 	{key} to subtract	{key} để trừ
 	{key}-click to set the source	{key}-bấm để đặt nguồn
 	{label} is writing the file and can no longer be canceled	{label} đang ghi tệp và không thể hủy nữa
 	{message} ({note})	{message} ({note})
 	{mode} Color · {bits} bit	Màu {mode} · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({width} × {height})	{name} ({width} × {height})
 	{name} can't keep everything in this document	{name} không thể giữ mọi thứ trong tài liệu này
 	{name} options	Tùy chọn {name}
 	{name} Properties	Thuộc tính {name}
@@ -3237,6 +3273,7 @@ cameraRaw	Yellow	Vàng
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	Không thể nạp {n} tệp: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} lớp được ghi trong tổ hợp này đã bị xóa. Hãy cập nhật tổ hợp hoặc xóa cảnh báo.
 @plural	{n} layer|{n} layers	{n} lớp
+@plural	{n} mip level|{n} mip levels	{n} mức mip
 	{n} of {max} sample points	{n} trên {max} điểm lấy mẫu
 @plural	{n} plane|{n} planes	{n} mặt phẳng
 @plural	{n} preset|{n} presets	{n} thiết lập sẵn

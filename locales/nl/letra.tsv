@@ -44,9 +44,11 @@
 	3×3 Identity Matrix (sparse)	Eenheidsmatrix 3×3 (ijl)
 	<< Less	<< Minder
 	<< Remove	<< Verwijderen
+@msg	a diagram holds at most {MAX_ITEMS} items	een diagram kan maximaal {MAX_ITEMS} items bevatten
 	a drawing canvas can't be ungrouped	de groepering van een tekenvlak kan niet worden opgeheven
 	a drawing canvas can't go inside a text box	een tekenvlak kan niet in een tekstvak
 	A file dialog is already open.	Er is al een bestandsdialoogvenster geopend.
+	A free word processor, written in Rust.	Een vrije tekstverwerker, geschreven in Rust.
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Een gratis, open source-tekstverwerker die volledig van scratch in Rust is geschreven.\nOnderdeel van de Crafting Apps van het team van ArtCraft.
 	a group holding Word ink can't be ungrouped yet	een groep met Word-inkt kan nog niet worden opgeheven
 	A mail merge field	Een samenvoegveld
@@ -77,6 +79,8 @@
 	Acute	Acuut
 	Add >>	Toevoegen >>
 	Add a comment	Een opmerking toevoegen
+	Add a language	Een taal toevoegen
+	Add a language…	Een taal toevoegen…
 	Add a Table	Een tabel toevoegen
 	Add at least one field.	Voeg minstens één veld toe.
 	Add Chart Element	Grafiekelement toevoegen
@@ -117,11 +121,13 @@
 	Adjust	Aanpassen
 	Advanced Find	Geavanceerd zoeken
 	Advanced Find…	Geavanceerd zoeken…
+	Afrikaans	Afrikaans
 	After:	Na:
 	Agents	Agents
 	Agents connected to Letra can show you messages through the Assistant. Muted, they're told you'd rather not.	Agents die met Letra verbonden zijn, kunnen je via de Assistent berichten tonen. Staan ze gedempt, dan horen ze dat je liever niet gestoord wordt.
 	Ah, Latin. The language of deadlines.	Ah, Latijn. De moedertaal van alle deadlines.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, de redactiefase. Mijn favoriet. Heel besluitvaardig.
+	Albanian	Albanees
 	Align Bottom Center	Uitlijnen onder midden
 	Align Bottom Left	Uitlijnen onder links
 	Align Bottom Right	Uitlijnen onder rechts
@@ -162,10 +168,12 @@
 	Alt:	Alt:
 	Alt\nText	Alt-\ntekst
 	an agent	een agent
+	An installed Language pack is used after this folder.	Een geïnstalleerd taalpakket wordt na deze map gebruikt.
 	And	En
 	Angle Brackets	Hoekige haakjes
 	Angle Brackets with Separator	Hoekige haakjes met scheidingsteken
 	Angle Brackets with Two Separators	Hoekige haakjes met twee scheidingstekens
+	Angola	Angola
 	Animate the caret (it glides and fades)	De invoegcursor animeren (die beweegt en vervaagt)
 	Animation	Animatie
 	Animation effects:	Animatie-effecten:
@@ -191,6 +199,9 @@
 	Arch Down	Boog omlaag
 	Arch Up	Boog omhoog
 	Area	Gebied
+	Argentina	Argentinië
+	Armenian	Armeens
+	Arrange All	Alles schikken
 	Arrange\nAll	Alles\nschikken
 	Arrows	Pijlen
 	Article I.	Artikel I.
@@ -209,6 +220,8 @@
 	Atmosphere	Atmosfeer
 	Attach Template	Sjabloon koppelen
 	Attach…	Koppelen…
+	Australia	Australië
+	Austria	Oostenrijk
 	Auto	Auto
 	Auto ({percent}%)	Automatisch ({percent}%)
 	AutoCorrect	AutoCorrect
@@ -239,6 +252,7 @@
 	AutoSave saves every change to the file (needs a saved document)	AutoSave slaat elke wijziging op in het bestand (vereist een opgeslagen document)
 	AutoSave writes your changes to the file a moment after you stop typing.	AutoSave schrijft je wijzigingen kort nadat je stopt met typen naar het bestand.
 	AutoText	AutoTekst
+	Back	Terug
 	Balloons	Ballonnen
 	Banded Columns	Bandkolommen
 	Banded Rows	Bandrijen
@@ -258,6 +272,9 @@
 	Before:	Voor:
 	Beginning of Word	Begin van woord
 	Behind Text	Achter tekst
+	Belarus	Belarus
+	Belarusian	Wit-Russisch
+	Belgium	België
 	Below text	Onder tekst
 	Below the item	Onder het item
 	Between	Tussen
@@ -277,6 +294,7 @@
 	Body Text	Bodytekst
 	Body text in a short paragraph to show spacing.	Bodytekst in een korte alinea om de afstand te tonen.
 	Bold choice. Ctrl+Z is right there if you need it.	Gewaagde keuze. Ctrl+Z staat klaar als je het nodig hebt.
+	Bolivia	Bolivia
 	Book	Boek
 	Book Title	Boektitel
 	Book title	Boektitel
@@ -288,6 +306,8 @@
 	Borders	Randen
 	Borders and Shading	Randen en arcering
 	Borders and Shading…	Randen en arcering…
+	Bosnia and Herzegovina	Bosnië en Herzegovina
+	Bosnian	Bosnisch
 	Both Sides	Beide zijden
 	Bottom Border	Onderrand
 	Bottom Left Cell	Linkerondercel
@@ -304,21 +324,26 @@
 	Bracket	Haakje
 	Brackets	Vierkante haakjes
 	Brackets with Separators	Vierkante haakjes met scheidingstekens
+	Brazil	Brazilië
 	Break Link	Link verbreken
 	Breaks	Einden
 	Breve	Brevis
 	Browse in Letra…	Bladeren in Letra…
 	Building Block Gallery Content Control	Inhoudsbesturingselement galerij bouwstenen
+	Built in	Ingebouwd
 	Built-In	Ingebouwd
 	Built-in style	Ingebouwde stijl
 	Built-in styles can't be deleted.	Ingebouwde stijlen kunnen niet worden verwijderd.
+	Bulgarian	Bulgaars
 	Bullet Library	Opsommingstekensbibliotheek
 	Bullets	Opsommingstekens
 	By author	Op auteur
+	Cabo Verde	Kaapverdië
 	Calendar	Kalender
 	Can't be deleted	Kan niet worden verwijderd
 	Can't find a command? Press {key} and type what you want to do.	Kun je een opdracht niet vinden? Druk op {key} en typ wat je wilt doen.
 	can't split at the first row	kan niet splitsen op de eerste rij
+	Canada	Canada
 	Canvas Member	Canvasobject
 	Capitalize Each Word	Eerste letter van elk woord als hoofdletter
 	Capitalize first letter of sentences	De eerste letter van zinnen hoofdletter maken
@@ -335,6 +360,8 @@
 	Cases (Three Conditions)	Gevallen (drie voorwaarden)
 	Cases (Two Conditions)	Gevallen (twee voorwaarden)
 	Cases and Stacks	Gevallen en stapelingen
+	Catalan	Catalaans
+	Catalan (Valencian)	Catalaans (Valenciaans)
 	Categories	Categorieën
 	Categories:	Categorieën:
 	Category {n}	Categorie {n}
@@ -398,6 +425,7 @@
 	Check Box Content Control	Inhoudsbesturingselement selectievakje
 	Check Compatibility	Compatibiliteit controleren
 	Check for Errors	Controleren op fouten
+	Check for updates…	Controleren op updates…
 	Check Spelling as You Type	Spelling controleren tijdens het typen
 	Check spelling as you type	Spelling controleren tijdens het typen
 	Check\nAccessibility	Toegankelijkheid\ncontroleren
@@ -406,6 +434,8 @@
 	Chevron Down	Pijl omlaag
 	Chevron Up	Pijl omhoog
 	Chicago	Chicago
+	Chile	Chili
+	China	China
 	Chinese (Simplified)	Chinees (vereenvoudigd)
 	Chinese (Traditional)	Chinees (traditioneel)
 	Choose a command	Kies een opdracht
@@ -442,6 +472,7 @@
 	Collapse Selection	Selectie inklappen
 	Collate copies	Exemplaren sorteren
 	Collect entries from:	Vermeldingen ophalen uit:
+	Colombia	Colombia
 	Colon Equal	Dubbele punt gelijk
 	Color model:	Kleurmodel:
 	Color only	Alleen kleur
@@ -524,6 +555,7 @@
 	Cosecant Function	Cosecansfunctie
 	Cosine 2x	Cosinus 2x
 	Cosine Function	Cosinusfunctie
+	Costa Rica	Costa Rica
 	Cotangent Function	Cotangentfunctie
 	Couldn't download {name}: {error}	Kan {name} niet downloaden: {error}
 	Couldn't make Letra the default: {error}	Kan Letra niet de standaardapp maken: {error}
@@ -542,6 +574,7 @@
 	Croatian	Kroatisch
 	Cross-reference	Kruisverwijzing
 	Cross-reference:	Kruisverwijzing:
+	Cuba	Cuba
 	Cube Root	Derdemachtswortel
 	Current - Linear	Huidige - lineair
 	Current - Professional	Huidige - professioneel
@@ -566,6 +599,7 @@
 	Customize Ribbon	Lint aanpassen
 	Customize the Ribbon…	Het lint aanpassen…
 	Cycle	Cyclus
+	Cyprus	Cyprus
 	Czech	Tsjechisch
 	Danish	Deens
 	Dark Mode	Donkere modus
@@ -580,6 +614,8 @@
 	Day	Dag
 	Decimal	Decimaal
 	Decorative objects only add visual interest: screen readers skip them.	Decoratieve objecten voegen alleen visuele aantrekking toe: schermlezers slaan ze over.
+	Decorative Text	Decoratieve tekst
+	Decorative Text Styles	Stijlen voor decoratieve tekst
 	Decrease Font Size	Lettergrootte verkleinen
 	Decrease Indent	Inspringen verkleinen
 	Default formatting	Standaardopmaak
@@ -623,9 +659,13 @@
 	Developer	Ontwikkelaar
 	development build	ontwikkelbuild
 	Diagonal Dots	Diagonale punten
+	Diagram	Diagram
+	Diagram Design	Diagramontwerp
+	Diagram Styles	Diagramstijlen
 	Dictate	Dicteren
 	Dictionaries	Woordenboeken
 	Dictionaries folder:	Woordenboekenmap:
+	Dictionary files	Woordenboekbestanden
 	Different First Page	Eerste pagina anders
 	Different Odd & Even Pages	Oneven en even pagina's anders
 	Differential	Differentiaal
@@ -650,6 +690,7 @@
 	DO NOT COPY	NIET KOPIËREN
 	Do Not Show in TOC	Niet weergeven in inhoudsopgave
 	Do you want to save changes to {name}?	Wil je de wijzigingen in {name} opslaan?
+	Document background	Documentachtergrond
 	Document End	Einde document
 	Document Formatting	Documentopmaak
 	Document Grid	Documentraster
@@ -665,6 +706,7 @@
 	Documents you open will show up here.	Documenten die je opent verschijnen hier.
 	Does not contain	Bevat niet
 	DOI	DOI
+	Dominican Republic	Dominicaanse Republiek
 	Don't add space between paragraphs of the same style	Geen ruimte tussen alinea’s van dezelfde stijl toevoegen
 	Don't capitalize after:	Niet met hoofdletter beginnen na:
 	Don't hyphenate	Geen afbreekstreepjes gebruiken
@@ -695,6 +737,7 @@
 	Double Underline	Dubbel onderstrepen
 	Double Vertical Bars	Dubbele verticale strepen
 	Doughnut	Donut
+	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Downloaden staat uit. Klikken op ‘Een taal toevoegen…’ of ‘Installeren’ zet het aan: Letra downloadt dan taalpakketten en lettertypen van GitHub.
 	DRAFT	CONCEPT
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Sleep een rechthoek om een tabel te tekenen, of trek een lijn over cellen om ze te splitsen. Esc stopt.
 	Draw Ink	Inkt tekenen
@@ -710,7 +753,9 @@
 	Drop-Down List Content Control	Inhoudsbesturingselement vervolgkeuzelijst
 	Dropped	Verlaagd
 	Drops all formatting and pastes plain text.	Verwijdert alle opmaak en plakt platte tekst.
+	Dutch, Nederlands or nl	Nederlands, Nederlands of nl
 	E-mail Messages	E-mailberichten
+	Ecuador	Ecuador
 	Edit Comment	Opmerking bewerken
 	Edit Data	Gegevens bewerken
 	Edit Document	Document bewerken
@@ -732,6 +777,8 @@
 	Editing — edit the document directly	Bewerken — werk rechtstreeks in het document
 	Edition	Editie
 	Editor	Editor
+	Egypt	Egypte
+	El Salvador	El Salvador
 	Elbow Arrow Connector	Hoekverbindingslijn met pijl
 	Elbow Connector	Hoekverbindingslijn
 	Ellipsis	Ellips
@@ -754,6 +801,7 @@
 	Endnotes to footnotes	Eindnoten naar voetnoten
 	English (United Kingdom)	Engels (Verenigd Koninkrijk)
 	English (United States)	Engels (Verenigde Staten)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Engels, de talen van dit document en elk geïnstalleerd taalpakket. Taalpakketten voegen spellingwoordenboeken en woordafbreking toe.
 	Engrave	Graveer
 	Enlarge symbol	Symbool vergroten
 	Enter a number.	Voer een getal in.
@@ -776,9 +824,11 @@
 	Equation Info	Vergelijkingsinformatie
 	Equation Number	Vergelijkingsnummer
 	Equation Options	Vergelijkingsopties
+	Equatorial Guinea	Equatoriaal-Guinea
 	Erase Ink	Inkt wissen
 	Eraser	Gum
 	Errors ({n})	Fouten ({n})
+	Esperanto	Esperanto
 	Estonian	Estisch
 	Euler's identity	Identiteit van Euler
 	Even Banded Columns	Even gebandeerde kolommen
@@ -839,6 +889,7 @@
 	Finish & Merge	Voltooien en samenvoegen
 	Finish &\nMerge	Voltooien en\nsamenvoegen
 	Finished	Voltooid
+	Finland	Finland
 	Finnish	Fins
 	First Column	Eerste kolom
 	First line	Eerste regel
@@ -885,6 +936,7 @@
 	Forward	Vooruit
 	Fraction	Breuk
 	Fractions (1/2) as fraction characters (½)	Breuken (1/2) als breuktekens (½)
+	France	Frankrijk
 	French (France)	Frans (Frankrijk)
 	From text:	Uit tekst:
 	from Unicode (hex)	uit Unicode (hex)
@@ -895,11 +947,15 @@
 	Full\nScreen	Volledig\nscherm
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Leuk weetje: een lege pagina is gewoon een concept dat het zelf nog niet weet.
 	Function	Functie
+	Galician	Galicisch
 	Gallery	Galerij
 	GB/T 7714	GB/T 7714
 	Geometry	Meetkunde
+	Georgian	Georgisch
 	German (Germany)	Duits (Duitsland)
+	Germany	Duitsland
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Haalt de lijst met taalpakketten op en daarna het pakket van deze taal, als er een is.
 	Glow	Schijnsel
 	Glow Colors	Schijnselkleuren
 	Go Back	Terug
@@ -916,6 +972,7 @@
 	GOST (name sort)	GOST (op naam)
 	GOST (title sort)	GOST (op titel)
 	Grab bag	Allerlei
+	Grammar built in	Grammatica ingebouwd
 	Grave	Accent grave
 	Grayscale	Grijstinten
 	Greater than	Groter dan
@@ -934,6 +991,7 @@
 	Grouping Character Above	Groeperingsstreep erboven
 	Grouping Character Below	Groeperingsstreep eronder
 	Grow Font 1 Point	Lettertype 1 punt vergroten
+	Guatemala	Guatemala
 	H:	H:
 	Hanging Indent	Hangende inspringing
 	Harvard (Anglia)	Harvard (Anglia)
@@ -970,12 +1028,15 @@
 	Highlighter	Markeerstift
 	Home	Start
 	Home folder	Thuismap
+	Honduras	Honduras
+	Hong Kong SAR	Hongkong SAR
 	Horizontal Line	Horizontale lijn
 	How many pages the whole document has	Hoeveel pagina's het hele document heeft
 	How many pages this section has	Hoeveel pagina's deze sectie heeft
 	How many words the document holds	Hoeveel woorden het document bevat
 	HTML Format	HTML-opmaak
 	Hue:	Tint:
+	Hungarian	Hongaars
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Hunspell .aff- en .dic-bestanden hier (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) worden vóór die van het systeem gebruikt.
 	Hyperbolic Cosecant Function	Hyperbolische cosecansfunctie
 	Hyperbolic Cosine Function	Hyperbolische cosinusfunctie
@@ -996,6 +1057,7 @@
 	I'd write something myself, but I'm all nib and no ink.	Ik zou zelf wel iets schrijven, maar ik ben een en al punt en geen druppel inkt.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	IJslands
 	Icon Color	Pictogramkleur
 	Icons	Pictogrammen
 	Identity Matrices	Eenheidsmatrices
@@ -1032,6 +1094,7 @@
 	Index and Tables	Index en tabellen
 	Index Heading	Indexkop
 	Index {n}	Index {n}
+	India	India
 	Indonesian	Indonesisch
 	Initial column width:	Beginbreedte kolommen:
 	Initials:	Initialen:
@@ -1053,6 +1116,7 @@
 	Insert Columns to the Left	Kolommen links invoegen
 	Insert Columns to the Right	Kolommen rechts invoegen
 	Insert Date Field	Datumveld invoegen
+	Insert Diagram	Diagram invoegen
 	Insert Endnote	Eindnoot invoegen
 	Insert Footnote	Voetnoot invoegen
 	Insert Hyperlink	Hyperlink invoegen
@@ -1090,6 +1154,7 @@
 	Inside:	Binnen:
 	Inspect Document	Document controleren
 	Inspect Styles at Selection	Stijlen bij selectie controleren
+	Install spelling ({size})	Spelling installeren ({size})
 	Institution	Instelling
 	Integral	Integraal
 	Integral of e^(−x²)	Integraal van e^(−x²)
@@ -1125,18 +1190,26 @@
 	Inverse Sine Function	Inverse sinusfunctie
 	Inverse Tangent Function	Inverse tangensfunctie
 	Ionosphere	Ionosfeer
+	Iraq	Irak
+	Ireland	Ierland
+	Irish	Iers
 	Is blank	Is leeg
 	Is not blank	Is niet leeg
 	ISO 690 (author-date)	ISO 690 (auteur-datum)
 	ISO 690 (numerical)	ISO 690 (numeriek)
 	Issue	Nummer
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Zo te zien schrijf je een brief. Wil je er een envelop bij, of een briefsjabloon om mee te beginnen?
+	Italy	Italië
+	Its dictionary couldn't be read: {reason}	Het woordenboek kon niet worden gelezen: {reason}
+	Jamaica	Jamaica
 	Join the ArtCraft community on Discord	Sluit je aan bij de ArtCraft-community op Discord
 	Join us on Discord: discord.gg/artcraft	Volg ons op Discord: discord.gg/artcraft
+	Jordan	Jordanië
 	Journal	Tijdschrift
 	Justification	Uitvulling
 	Justification of a display equation	Uitvullen van een weergegeven vergelijking
 	Justified	Uitvullen
+	Kazakhstan	Kazachstan
 	Keep Lines Together	Regels bij elkaar houden
 	Keep lines together	Regels bij elkaar houden
 	Keep me around	Blijf maar
@@ -1146,9 +1219,11 @@
 	Keep with next	Bij volgende houden
 	Keeps the fonts and formatting of the copied text.	Behoudt de lettertypen en opmaak van de gekopieerde tekst.
 	Kerning for fonts:	Kerning voor lettertypen:
+	Keyboard shortcuts	Sneltoetsen
 	Keyboard shortcuts:	Sneltoetsen:
 	Keys for this command:	Toetsen voor deze opdracht:
 	Korean	Koreaans
+	Kuwait	Koeweit
 	Label changes with:	Wijzigingen labelen met:
 	Label:	Label:
 	Language Preferences…	Taalvoorkeuren…
@@ -1160,6 +1235,7 @@
 	Last Record	Laatste record
 	Last, First; Last, First	Achternaam, voornaam; Achternaam, voornaam
 	Latin text font:	Lettertype voor Latijns tekst:
+	Latvian	Lets
 	Layout	Lay-out
 	Layout Summary	Lay-outoverzicht
 	Layouts	Lay-outs
@@ -1170,6 +1246,7 @@
 	Leave the equation (Esc)	Vergelijking verlaten (Esc)
 	leave the equation first	verlaat eerst de vergelijking
 	Leave the label out of the caption	Label niet opnemen in het bijschrift
+	Lebanon	Libanon
 	Left Arrow with Text Above	Linkerpijl met tekst erboven
 	Left Arrow with Text Below	Linkerpijl met tekst eronder
 	Left Border	Linkerrand
@@ -1190,6 +1267,8 @@
 	Legend	Legenda
 	Less than	Kleiner dan
 	Less than or equal	Kleiner dan of gelijk aan
+	Letra	Letra
+	Letra is now the default app for Word documents.	Letra is nu de standaardapp voor Word-documenten.
 	Letter headings	Letterkoppen
 	Letter template	Briefsjabloon
 	Letter-Like Symbols	Letterachtige symbolen
@@ -1205,6 +1284,8 @@
 	Level 9	Niveau 9
 	Level {n}	Niveau {n}
 	Levels:	Niveaus:
+	Licences	Licenties
+	Liechtenstein	Liechtenstein
 	Light with Outline	Licht met omtrek
 	Limit	Grens
 	Limit and	Limiet en
@@ -1249,6 +1330,7 @@
 	List Table 3 – Green	Lijsttabel 3 – groen
 	List Table 3 – Orange	Lijsttabel 3 – oranje
 	List Table 3 – Purple	Lijsttabel 3 – paars
+	Lithuanian	Litouws
 	Load System Installed Fonts…	Systeemlettertypen laden…
 	Loaded {count} system fonts.	{count} systeemlettertypen geladen.
 	Local font access is not supported by your browser.	Toegang tot lokale lettertypen wordt niet ondersteund door je browser.
@@ -1265,14 +1347,19 @@
 	Logical OR with Limits	Logische OF met grenzen
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: omdat de echte woorden nog op het terras zitten.
 	Lum:	Lum:
+	Luxembourg	Luxemburg
+	Macao SAR	Macau SAR
+	Macedonian	Macedonisch
 	Macros	Macro's
 	Made from the author and year when empty	Wordt gemaakt uit auteur en jaar als dit leeg is
 	Magazine or newspaper article	Artikel in een tijdschrift of krant
 	Mail Merge	Afdrukken en samenvoegen
 	Mailings	Mailings
 	Main entry:	Hoofditem:
+	Main menu	Hoofdmenu
 	Make Letra the default for Word documents…	Letra de standaardapp maken voor Word-documenten…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Maakt het lint, menu's en dialoogvensters groter of kleiner. Automatisch volgt de schaalinstelling van je beeldscherm; 100% is één schermpixel per punt. Documentzoom staat daar los van.
+	Malaysia	Maleisië
 	Manage Sources	Bronnen beheren
 	Manage Styles	Stijlen beheren
 	Manage Styles…	Stijlen beheren…
@@ -1311,6 +1398,7 @@
 	Merge Formatting	Opmaak samenvoegen
 	Merge Record #	Samenvoegrecord #
 	Mesosphere	Mesosfeer
+	Mexico	Mexico
 	Midline Dots	Middellijnspunten
 	Millimeters	Millimeters
 	Minus Equal	Min gelijk
@@ -1318,6 +1406,7 @@
 	Mirror margins	Marges spiegelen
 	Mirrored	Gespiegeld
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team en de Letra-bijdragers.
+	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Bevat opensourcewerk van andere auteurs; zie NOTICE.
 	MLA	MLA
 	Moderate	Gemiddeld
 	Modify Style	Stijl wijzigen
@@ -1325,6 +1414,8 @@
 	Modify Table Style…	Tabelstijl wijzigen…
 	Modify…	Wijzigen…
 	Mon	Ma
+	Monaco	Monaco
+	Montenegro	Montenegro
 	Month	Maand
 	More >>	Meer >>
 	More Colors…	Meer kleuren…
@@ -1333,6 +1424,7 @@
 	More Paper Sizes…	Meer papierformaten…
 	More Symbols…	Meer symbolen…
 	More templates →	Meer sjablonen →
+	Morocco	Marokko
 	Move in Equation	Verplaatsen in vergelijking
 	Move or Resize	Verplaatsen of formaat wijzigen
 	Move Paragraph Down	Alinea omlaag verplaatsen
@@ -1348,6 +1440,7 @@
 	Moved to	Verplaatst naar
 	Moved to:	Verplaatst naar:
 	Moves	Verplaatsingen
+	Mozambique	Mozambique
 	Multilevel List	Lijst met meerdere niveaus
 	Multilevel List Library	Bibliotheek met lijsten met meerdere niveaus
 	Multiple Pages	Meerdere pagina's
@@ -1361,16 +1454,18 @@
 	Navigation	Navigatie
 	Navigation Pane	Navigatievenster
 	Negated Relations	Ontkenende relaties
+	Netherlands	Nederland
+	New blank documents are written in this language	Nieuwe lege documenten worden in deze taal geschreven
 	New Comment	Nieuwe opmerking
 	New comments and tracked changes are recorded under this name and these initials.	Nieuwe opmerkingen en bijgehouden wijzigingen worden vastgelegd onder deze naam en deze initialen.
 	New Documents Based on This Template	Nieuwe documenten op basis van dit sjabloon
 	New documents based on this template	Nieuwe documenten op basis van dit sjabloon
+	New documents will use Letra's built-in formatting.	Nieuwe documenten gebruiken de ingebouwde opmaak van Letra.
+	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Nieuwe documenten gebruiken de ingebouwde opmaak van Letra. Je opgeslagen standaardinstellingen kunnen niet worden hersteld. Opnieuw instellen?
 	New documents will use this font.	Nieuwe documenten gebruiken dit lettertype.
 	New documents will use this page setup.	Nieuwe documenten gebruiken deze pagina-instelling.
 	New documents will use this paragraph formatting.	Nieuwe documenten gebruiken deze alinea-opmaak.
 	New documents will use this style.	Nieuwe documenten gebruiken deze stijl.
-	New documents will use Letra's built-in formatting.	Nieuwe documenten gebruiken de ingebouwde opmaak van Letra.
-	New documents will use Letra's built-in formatting. Your saved defaults can't be recovered. Reset?	Nieuwe documenten gebruiken de ingebouwde opmaak van Letra. Je opgeslagen standaardinstellingen kunnen niet worden hersteld. Opnieuw instellen?
 	New Drawing Canvas	Nieuwe tekencanvas
 	New Entry	Nieuw item
 	New from Template	Nieuw vanuit sjabloon
@@ -1382,6 +1477,7 @@
 	New Table Style	Nieuwe tabelstijl
 	New Table Style…	Nieuwe tabelstijl…
 	New word	Nieuw woord
+	New Zealand	Nieuw-Zeeland
 	New\nComment	Nieuwe\nopmerking
 	New\nWindow	Nieuw\nvenster
 	Next Change	Volgende wijziging
@@ -1394,6 +1490,7 @@
 	Next sentence	Volgende zin
 	Nib floats over the window with tips and the occasional remark.	Nib zweeft boven het venster met tips en af en toe een opmerking.
 	Nib, your assistant. Drag to move; right-click for options.	Nib, je assistent. Sleep om te verplaatsen; klik met rechts voor opties.
+	Nicaragua	Nicaragua
 	No accessibility issues found.	Geen problemen met toegankelijkheid gevonden.
 	No Border	Geen rand
 	No changes (read only)	Geen wijzigingen (alleen lezen)
@@ -1407,9 +1504,12 @@
 	No header row	Geen koprij
 	No icons match your search.	Geen pictogrammen komen overeen met je zoekopdracht.
 	No items to show.	Geen items om te tonen.
+	No language matches your search.	Geen taal komt overeen met je zoekopdracht.
+	No languages to show yet.	Er zijn nog geen talen om te tonen.
 	No limit	Geen limiet
 	No Markup	Geen markeringen
 	No model credits were built into this copy.	Er zijn geen modelvermeldingen opgenomen in deze build.
+	No other Letra windows are open.	Er zijn geen andere Letra-vensters geopend.
 	No Outline	Geen omtrek
 	No Paragraph Space	Geen alineaafstand
 	No printers found. Configure a system printer or export a PDF.	Geen printers gevonden. Configureer een systeemprinter of exporteer een PDF.
@@ -1421,6 +1521,7 @@
 	No spelling dictionary for {language} is installed, so it isn't checked. Letra looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Er is geen spellingwoordenboek voor {language} geïnstalleerd, dus de spelling wordt niet gecontroleerd. Letra zoekt het Hunspell-woordenboek {name} in de map WORDCRAFT_DICTIONARIES en op de gebruikelijke systeemlocaties.
 	No templates match your search.	Er zijn geen sjablonen die overeenkomen met je zoekopdracht.
 	No Transform	Geen transformatie
+	No watermark	Geen watermerk
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Nog geen woorden. Met Toevoegen aan woordenboek wordt een foutspeld woord hier geplaatst.
 	No-Width Non Break	Niet afbreken zonder breedte
 	No-Width Optional Break	Optioneel afbreken zonder breedte
@@ -1437,8 +1538,10 @@
 	Normal Word Document	Normaal Word-document
 	North	Noord
 	Norwegian (Bokmål)	Noors (Bokmål)
+	Norwegian (Nynorsk)	Noors (Nynorsk)
 	Not	Niet
 	Not available right now	Nu niet beschikbaar
+	Not available yet	Nog niet beschikbaar
 	not editing an equation	u bewerkt geen vergelijking
 	Not equal to	Niet gelijk aan
 	Not linked: click a text box	Niet gekoppeld: klik op een tekstvak
@@ -1488,8 +1591,8 @@
 	Offset: Top Left	Verschuiving: linksboven
 	Offset: Top Right	Verschuiving: rechtsboven
 	Omit	Overslaan
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Aan: de invoercursor gleedt naar de nieuwe plaats wanneer je typt of de pijltoetsen gebruikt en het knipperen vervaagt. Uit: hij springt en knippert aan en uit.
 	On: Letra opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aan: Letra opent Bestand › Start met een leeg document, de sjablonen en je recente documenten. Uit: er wordt een leeg document geopend.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Aan: de invoercursor gleedt naar de nieuwe plaats wanneer je typt of de pijltoetsen gebruikt en het knipperen vervaagt. Uit: hij springt en knippert aan en uit.
 	One	Eén
 	One half	Eén halve
 	One label per recipient	Eén label per ontvanger
@@ -1571,6 +1674,7 @@
 	Page\nNumber	Pagina-\nnummer
 	Pages like 1-3, 5	Pagina's zoals 1-3, 5
 	Pages of bookmark:	Pagina's van bladwijzer:
+	Panama	Panama
 	Paper size:	Papierformaat:
 	Paragraph Character	Alineateken
 	Paragraph Details	Alinedetails
@@ -1583,8 +1687,10 @@
 	Paragraph Up	Alinea omhoog
 	Paragraphs	Alinea's
 	Paragraph…	Alinea…
+	Paraguay	Paraguay
 	Parentheses	Haakjes
 	Parentheses with Separator	Haakjes met scheidingsteken
+	Part of Nodalia	Onderdeel van Nodalia
 	Partial Differential	Partiële differentiaal
 	Password:	Wachtwoord:
 	Paste (⌘V)	Plakken (⌘V)
@@ -1604,8 +1710,11 @@
 	Pens	Pennen
 	People	Personen
 	Periodical	Periodiek
+	Persian	Perzisch
 	Personal Templates	Personal Templates
 	Personalize	Personaliseren
+	Peru	Peru
+	Philippines	Filipijnen
 	Phonetic Guide	Fonetische hulp
 	Pi Over 2	Pi gedeeld door 2
 	Pick a custom group (New Group makes one)	Kies een eigen groep (Nieuwe groep maakt er een)
@@ -1615,6 +1724,7 @@
 	Picture Content Control	Inhoudsbesturingselement afbeelding
 	Picture Format	Afbeeldingsopmaak
 	Picture Styles	Afbeeldingsstijlen
+	Picture watermark	Afbeeldingswatermerk
 	Pictures	Afbeeldingen
 	Pie	Cirkeldiagram
 	Place in This Document	Plaats in dit document
@@ -1626,6 +1736,7 @@
 	Plus Equal	Plus gelijk
 	Points and above	punt en groter
 	Polish	Pools
+	Portugal	Portugal
 	Portuguese (Brazil)	Portugees (Brazilië)
 	Portuguese (Portugal)	Portugees (Portugal)
 	Position:	Positie:
@@ -1680,13 +1791,16 @@
 	Protect Document	Document beveiligen
 	pt	pt
 	Publisher	Uitgever
+	Puerto Rico	Puerto Rico
 	Put the caret in a content control first.	Plaats de invoercursor eerst in een inhoudsbesturingselement.
 	Put the default commands back on the Quick Access Toolbar?	De standaardopdrachten weer op de sneltoegangslijst zetten?
 	Pyramid	Piramide
+	Qatar	Qatar
 	Quadratic Root	Kwadratische wortel
 	Quick Access Toolbar	Sneltoegangslijst
 	Quick Parts	Sneldelen
 	Quick Tables	Sneltabellen
+	Quit	Afsluiten
 	Quote	Citaat
 	Radical	Wortel
 	Radical with Degree	Wortel met graad
@@ -1772,6 +1886,7 @@
 	Replay	Opnieuw afspelen
 	Reply	Beantwoorden
 	Report	Rapport
+	Report a problem	Een probleem melden
 	Research	Onderzoek
 	Researcher	Onderzoeker
 	Researcher needs an online service; Letra keeps your documents offline.	Onderzoeker heeft een onlinedienst nodig; Letra houdt je documenten offline.
@@ -1840,6 +1955,7 @@
 	Ruby text:	Rubittekst:
 	Rules	Regels
 	Run-in	Doorlopend
+	Russia	Rusland
 	Russian	Russisch
 	Résumé	Cv
 	SAMPLE	VOORBEELD
@@ -1855,6 +1971,7 @@
 	Sayings:	Kwinkslagen:
 	Scale Drawing	Tekening schalen
 	Scatter	Spreiding
+	Screen paper color:	Papierkleur op het scherm:
 	Script	Index
 	Scroll ribbon left	Lint naar links schuiven
 	Scroll ribbon right	Lint naar rechts schuiven
@@ -1864,6 +1981,7 @@
 	Search for templates	Zoeken naar sjablonen
 	Search icons	Pictogrammen zoeken
 	Search Options	Zoekopties
+	Search:	Zoeken:
 	Secant Function	Secansfunctie
 	Section 1.01	Sectie 1.01
 	Section Break	Sectie-einde
@@ -1876,14 +1994,17 @@
 	See	Zie
 	select a chart first	selecteer eerst een grafiek
 	select a connector first	selecteer eerst een verbindingslijn
+	select a diagram first	selecteer eerst een diagram
 	select a drawing canvas first	selecteer eerst een tekenvlak
 	select a floating picture or shape first	selecteer eerst een zwevende afbeelding of vorm
 	select a group first	selecteer eerst een groep
 	select a picture first	selecteer eerst een afbeelding
+	Select a picture first.	Selecteer eerst een afbeelding.
 	select a picture or shape first	selecteer eerst een afbeelding of vorm
 	Select a picture, shape, chart or table to describe it.	Selecteer een afbeelding, vorm, grafiek of tabel om deze te beschrijven.
 	Select a printer	Selecteer een printer
 	select a shape first	selecteer eerst een vorm
+	select a shape or decorative text first	selecteer eerst een vorm of decoratieve tekst
 	select a SmartArt graphic first	selecteer eerst een SmartArt-afbeelding
 	select a text box first	selecteer eerst een tekstvak
 	select a text box linked to another first	selecteer eerst een tekstvak dat aan een ander is gekoppeld
@@ -1892,6 +2013,7 @@
 	Select Heading and Content	Kop en inhoud selecteren
 	Select Line	Regel selecteren
 	Select Paragraph	Alinea selecteren
+	Select Picture…	Afbeelding selecteren…
 	Select Range	Bereik selecteren
 	Select Recipients	Ontvangers selecteren
 	select recipients first	selecteer eerst ontvangers
@@ -1912,6 +2034,7 @@
 	Selected pages	Geselecteerde pagina's
 	Selected text	Geselecteerde tekst
 	Selection Pane	Selectievenster
+	Semitransparent	Halfdoorzichtig
 	Send Backward	Naar achteren verplaatsen
 	Send the document straight to the system print dialog, or save a copy in another format below.	Stuur het document rechtstreeks naar het systeemvenster voor afdrukken, of sla hieronder een kopie op in een ander formaat.
 	Sentence	Zin
@@ -1926,9 +2049,11 @@
 	Set	Instellen
 	Set As Default	Instellen als standaard
 	Set as Default	Instellen als standaard
+	Set as default	Instellen als standaard
 	Set As Default (Font)	Instellen als standaard (Lettertype)
 	Set As Default (Page Setup)	Instellen als standaard (Pagina-instelling)
 	Set As Default (Paragraph)	Instellen als standaard (Alinea)
+	Set as Default Language	Instellen als standaardtaal
 	Set Caret	Invoegteken plaatsen
 	Set Character Formatting	Tekstopmaak instellen
 	Set Date	Datum instellen
@@ -2008,6 +2133,7 @@
 	Sine and cosine series of f(x)	Sinus- en cosinusreeks van f(x)
 	Sine Function	Sinusfunctie
 	Sine theta	Sinus theta
+	Singapore	Singapore
 	Single	Enkelvoudig
 	Single Brackets	Enkele haakjes
 	Single Closing Quote	Enkelvoudig sluitend aanhalingsteken
@@ -2034,6 +2160,8 @@
 	Skip Record If…	Record overslaan als…
 	Slant Down	Schuin omlaag
 	Slant Up	Schuin omhoog
+	Slovak	Slowaaks
+	Slovenian	Sloveens
 	Small Caps	Kleine hoofdletters
 	Small caps	Kleine hoofdletters
 	Small change	Kleine verandering
@@ -2044,17 +2172,21 @@
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	Vloeiend scrollen en zoomen, en menu's en knoppen die langzaam verschijnen. Uit toont alle wijzigingen tegelijk.
 	Soft Edges	Zachte randen
 	Soft Glow	Zachte gloed
+	Soft gray	Zacht grijs
+	Soft green	Zacht groen
 	Solid Accent	Massief accent
 	Sometimes	Soms
 	Sort by	Sorteren op
 	Sort by:	Sorteren op:
 	Sort order:	Sorteervolgorde:
 	Sort Recipients	Geadresseerden sorteren
+	Source code	Broncode
 	Source code: github.com/storytold/wordcraft	Broncode: github.com/storytold/wordcraft
 	Source Manager	Bronnenbeheer
 	Source type:	Brontype:
 	Sources in this document:	Bronnen in dit document:
 	South	Zuid
+	South Africa	Zuid-Afrika
 	Space	Spatie
 	Space after	Ruimte na
 	Space after: {pt} pt	Ruimte na: {pt} pt
@@ -2064,6 +2196,7 @@
 	Spacing	Afstand
 	Spacing (pt):	Afstand (pt):
 	Spacing:	Afstand:
+	Spain	Spanje
 	Spanish (Mexico)	Spaans (Mexico)
 	Spanish (Spain)	Spaans (Spanje)
 	Sparse Matrices	IJle matrices
@@ -2097,6 +2230,7 @@
 	Start-up	Opstarten
 	State	Provincie
 	Status Bar	Statusbalk
+	Status bar count:	Telling in de statusbalk:
 	Still there? I can hear you thinking.	Ben je er nog? Ik hoor je denken.
 	Stop Protection	Beveiliging stoppen
 	Stop Reading	Voorlezen stoppen
@@ -2141,11 +2275,18 @@
 	Surface Integral	Oppervlakte-integraal
 	Surface Integral with Limits	Oppervlakte-integraal met grenzen
 	Surface Integral with Stacked Limits	Oppervlakte-integraal met gestapelde grenzen
+	Swahili	Swahili
 	Swap footnotes and endnotes	Voetnoten en eindnoten wisselen
 	Swedish	Zweeds
 	Switch Modes	Modi wisselen
+	Switch Windows	Venster wisselen
 	Switch\nModes	Modi\nwisselen
+	Switch\nWindows	Venster\nwisselen
+	Switzerland	Zwitserland
+	Synchronous Scrolling	Synchroon schuiven
 	Synonyms	Synoniemen
+	Syria	Syrië
+	System dictionary	Systeemwoordenboek
 	Tab Character	Tabteken
 	Tab character	Tabteken
 	Tab characters	Tabtekens
@@ -2174,8 +2315,10 @@
 	Tabs…	Tabstops…
 	Tabular List	Tabellarische lijst
 	Tag	Tag
+	Taiwan	Taiwan
 	Take the last match on the page	Laatste overeenkomst op de pagina nemen
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	Neem je tijd. De pagina loopt niet weg. Ik ook niet. Nooit.
+	Tamil	Tamil
 	Tangent formula	Tangensformule
 	Tangent Function	Tangensfunctie
 	TC entry fields	TC-itemvelden
@@ -2199,9 +2342,11 @@
 	Text size	Tekstgrootte
 	Text snaps to characters	Tekst aan tekens koppelen
 	Text to display:	Weer te geven tekst:
+	Text watermark	Tekstwatermerk
 	Text Wrapping	Tekstomloop
 	Text\nBox	Tekst-\nvak
 	Text\nDirection	Tekst-\nrichting
+	Thai	Thai
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Dat formaat bewaart niet alles, dus het document blijft open. Sla het op als Word-document (.docx) om verder te gaan.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Dat wachtwoord is onjuist. Controleer het (wachtwoorden zijn hoofdlettergevoelig) en probeer het opnieuw.
 	The clipboard is empty.	Het klembord is leeg.
@@ -2245,6 +2390,8 @@
 	These settings will be used for new documents.	Deze instellingen worden gebruikt voor nieuwe documenten.
 	Thick	Dik
 	this chart was made in another program: Letra shows it but can't edit it	deze grafiek is gemaakt in een ander programma: Letra toont hem, maar kan hem niet bewerken
+	this diagram can't be edited	dit diagram kan niet worden bewerkt
+	this diagram was made in another program: Letra shows it but can't edit it	dit diagram is in een ander programma gemaakt: Letra toont het, maar kan het niet bewerken
 	This document	Dit document
 	This document only?	Alleen dit document?
 	This field has no options.	Dit veld heeft geen opties.
@@ -2300,6 +2447,7 @@ preview	Title	Titel
 	Trademark	Handelsmerk
 	Trademark Sign	Handelsmerksteken
 	Translate	Vertalen
+	Transparency:	Transparantie:
 	Transport	Transport
 	Triangle Down	Driehoek omlaag
 	Triangle Up	Driehoek omhoog
@@ -2333,6 +2481,8 @@ preview	Title	Titel
 	Type the password to stop the protection.	Voer het wachtwoord in om de beveiliging op te heffen.
 	Type the recipients, or load them from a file.	Voer de ontvangers in of laad ze uit een bestand.
 	Typing replaces selected text	Typen vervangt de geselecteerde tekst
+	U.A.E.	Verenigde Arabische Emiraten
+	Ukraine	Oekraïne
 	Ukrainian	Oekraïens
 	Unchecked symbol	Symbool voor niet aangevinkt
 	Underbar	Onderstreep
@@ -2355,6 +2505,9 @@ preview	Title	Titel
 	Union with Plus	Vereniging met plus
 	Union with Subscript-Superscript Limits	Vereniging met grenzen in subscript en superscript
 	Unions and Intersections	Verenigingen en doorsneden
+	United Kingdom	Verenigd Koninkrijk
+	United States	Verenigde Staten
+@msg	unknown decorative text style `{id}`	onbekende stijl voor decoratieve tekst `{id}`
 	Unlink Fields	Velden loskoppelen
 	Unlink\nCitations	Citaten\nontkoppelen
 	Unlock Fields	Velden ontgrendelen
@@ -2372,6 +2525,7 @@ preview	Title	Titel
 	Update to Match Selection	Bijwerken om te laten overeenkomen met selectie
 	URGENT	DRINGEND
 	URL	URL
+	Uruguay	Uruguay
 	Use "a" before a consonant sound	Gebruik „a” voor een medeklinkergeluid
 	Use "an" before a vowel sound	Gebruik „an” voor een klinkergeluid
 	Use an Existing List…	Een bestaande lijst gebruiken…
@@ -2386,15 +2540,18 @@ preview	Title	Titel
 	Value	Waarde
 	Vector A	Vector A
 	Vector AB	Vector AB
+	Venezuela	Venezuela
 	Version History	Versiegeschiedenis
 	Version {version} ({build})	Versie {version} ({build})
 	Vertical Alignment	Verticaal uitlijnen
 	Vertical alignment:	Verticale uitlijning:
 	Vertical Bars	Verticale strepen
 	Vertical Dots	Verticale punten
+	Vietnamese	Vietnamees
 	View	Weergave
 	View Alt Text…	Alternatieve tekst weergeven…
 	View Gridlines	Rasterlijnen weergeven
+	View Side by Side	Naast elkaar weergeven
 	View State	Weergavestatus
 	View › Focus hides everything but your words. I'll wait outside.	Weergave › Focus verbergt alles behalve je woorden. Ik wacht wel buiten.
 	Views	Weergaven
@@ -2407,23 +2564,18 @@ preview	Title	Titel
 	W:	B:
 	Waiting for the save to finish…	Wachten tot het opslaan is voltooid…
 	Waiting for Zotero…	Wachten op Zotero…
+	Warm cream	Warm crème
 	Warm Gradient with Outline	Warm verloop met omtrek
 	Warnings ({n})	Waarschuwingen ({n})
-	Watermark	Watermerk
-	No watermark	Geen watermerk
-	Picture watermark	Afbeeldingswatermerk
-	Text watermark	Tekstwatermerk
-	Select Picture…	Afbeelding selecteren…
 	Washout	Vervaagd
-	Semitransparent	Halfdoorzichtig
-	Transparency:	Transparantie:
-	Select a picture first.	Selecteer eerst een afbeelding.
+	Watermark	Watermerk
 	Weather	Weer
 	Web Layout	Web-lay-out
 	Web page (*.html)	Webpagina (*.html)
 	Web\nLayout	Web-\nlay-out
 	Website	Website
 	Wed	Wo
+	Welsh	Welsh
 	West	West
 	When this document was first created	Wanneer dit document voor het eerst is gemaakt
 	When this document was most recently printed	Wanneer dit document voor het laatst is afgedrukt
@@ -2440,6 +2592,7 @@ preview	Title	Titel
 	Widow/Orphan control	Weduwen- en wezencontrole
 	Width and spacing	Breedte en afstand
 	Wildcards (regex)	Jokertekens (regex)
+	Window controls:	Vensterknoppen:
 	With:	Met:
 	Word 2003 XML Document (*.xml)	Word 2003 XML-document (*.xml)
 	Word Count	Woordentelling
@@ -2451,8 +2604,6 @@ preview	Title	Titel
 	Word XML Document (*.xml)	Word XML-document (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt-stijlen
-	Letra	Letra
-	Letra is now the default app for Word documents.	Letra is nu de standaardapp voor Word-documenten.
 	Words	Woorden
 	Words only	Alleen woorden
 	Wrap Text	Tekstterugloop
@@ -2464,9 +2615,12 @@ preview	Title	Titel
 	x bar	x met streep
 	Year	Jaar
 	Yields	Levert op
+	You can also right-click the count in the status bar to change it.	Je kunt ook met rechts op de telling in de statusbalk klikken om die te wijzigen.
 	You haven't saved in a while, and AutoSave is off. Save now?	Je hebt al een tijdje niet opgeslagen en Automatisch opslaan staat uit. Nu opslaan?
 	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Je bent een lijst begonnen. Druk twee keer op Enter om hem te beëindigen, of op Backspace aan het begin van een item om er weer gewone tekst van te maken.
 	Your document is now the most saved document in history.	Je document is nu het vaakst opgeslagen document uit de geschiedenis.
+	Your languages	Je talen
+	Your own dictionary	Je eigen woordenboek
 	Your system doesn't report an animation setting, so animation effects stay on.	Je systeem meldt geen animatie-instelling, dus animatie-effecten blijven aan.
 	Your system has animation effects turned off.	In je systeem zijn animatie-effecten uitgeschakeld.
 	Your system has animation effects turned on.	In je systeem zijn animatie-effecten ingeschakeld.
@@ -2490,10 +2644,11 @@ preview	Title	Titel
 	{key} turns the selected text into a link.	{key} maakt van de geselecteerde tekst een koppeling.
 	{key}+Click to follow link	{key}+klik om de koppeling te volgen
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (standaard)
 	{language} (no dictionary)	{language} (geen woordenboek)
 	{language} is now the document's default language.	{language} is nu de standaardtaal van het document.
-	{language}: no dictionary found	{language}: geen woordenboek gevonden
 	{language}: Letra doesn't check spelling or grammar in this language yet.	{language}: Letra controleert in deze taal nog geen spelling of grammatica.
+	{language}: no dictionary found	{language}: geen woordenboek gevonden
 	{language}: {file}	{language}: {file}
 	{names} and {n} more	{names} en nog {n}
 	{name}   {height} × {width} in	{name}   {height} × {width} inch
@@ -2514,164 +2669,7 @@ preview	Title	Titel
 	{words} words! I'd throw confetti but I'd have to clean it up.	{words} woorden! Ik zou confetti gooien, maar dan moet ik het ook opruimen.
 	{words} words. That's {words} more than I've written today.	{words} woorden. Dat zijn er {words} meer dan ik vandaag heb geschreven.
 	“{text}” ({row}, {series}) isn't a number.	„{text}” ({row}, {series}) is geen getal.
+	‹ About Letra	‹ Over Letra
 	✓ None	✓ Geen
 	➕ New comment	➕ Nieuwe opmerking
 	📂  Browse…	📂  Bladeren…
-	Add a language…	Een taal toevoegen…
-	Add a language	Een taal toevoegen
-	Your languages	Je talen
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Engels, de talen van dit document en elk geïnstalleerd taalpakket. Taalpakketten voegen spellingwoordenboeken en woordafbreking toe.
-	Set as default	Instellen als standaard
-	New blank documents are written in this language	Nieuwe lege documenten worden in deze taal geschreven
-	{language} (default)	{language} (standaard)
-	Built in	Ingebouwd
-	Your own dictionary	Je eigen woordenboek
-	System dictionary	Systeemwoordenboek
-	Not available yet	Nog niet beschikbaar
-	Grammar built in	Grammatica ingebouwd
-	Install spelling ({size})	Spelling installeren ({size})
-	Its dictionary couldn't be read: {reason}	Het woordenboek kon niet worden gelezen: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: Letra then downloads language packs and fonts from GitHub.	Downloaden staat uit. Klikken op ‘Een taal toevoegen…’ of ‘Installeren’ zet het aan: Letra downloadt dan taalpakketten en lettertypen van GitHub.
-	Search:	Zoeken:
-	Dutch, Nederlands or nl	Nederlands, Nederlands of nl
-	No languages to show yet.	Er zijn nog geen talen om te tonen.
-	No language matches your search.	Geen taal komt overeen met je zoekopdracht.
-	An installed Language pack is used after this folder.	Een geïnstalleerd taalpakket wordt na deze map gebruikt.
-	Dictionary files	Woordenboekbestanden
-	Gets the list of Language packs, then this language's pack if there is one.	Haalt de lijst met taalpakketten op en daarna het pakket van deze taal, als er een is.
-	Afrikaans	Afrikaans
-	Belarusian	Wit-Russisch
-	Bulgarian	Bulgaars
-	Bosnian	Bosnisch
-	Catalan	Catalaans
-	Catalan (Valencian)	Catalaans (Valenciaans)
-	Welsh	Welsh
-	Esperanto	Esperanto
-	Persian	Perzisch
-	Irish	Iers
-	Galician	Galicisch
-	Hungarian	Hongaars
-	Armenian	Armeens
-	Icelandic	IJslands
-	Georgian	Georgisch
-	Lithuanian	Litouws
-	Latvian	Lets
-	Macedonian	Macedonisch
-	Norwegian (Nynorsk)	Noors (Nynorsk)
-	Slovak	Slowaaks
-	Slovenian	Sloveens
-	Albanian	Albanees
-	Swahili	Swahili
-	Tamil	Tamil
-	Thai	Thai
-	Vietnamese	Vietnamees
-	Set as Default Language	Instellen als standaardtaal
-	U.A.E.	Verenigde Arabische Emiraten
-	Angola	Angola
-	Argentina	Argentinië
-	Austria	Oostenrijk
-	Australia	Australië
-	Bosnia and Herzegovina	Bosnië en Herzegovina
-	Belgium	België
-	Bolivia	Bolivia
-	Brazil	Brazilië
-	Belarus	Belarus
-	Canada	Canada
-	Switzerland	Zwitserland
-	Chile	Chili
-	China	China
-	Colombia	Colombia
-	Costa Rica	Costa Rica
-	Cuba	Cuba
-	Cabo Verde	Kaapverdië
-	Cyprus	Cyprus
-	Germany	Duitsland
-	Dominican Republic	Dominicaanse Republiek
-	Ecuador	Ecuador
-	Egypt	Egypte
-	Spain	Spanje
-	Finland	Finland
-	France	Frankrijk
-	United Kingdom	Verenigd Koninkrijk
-	Equatorial Guinea	Equatoriaal-Guinea
-	Guatemala	Guatemala
-	Hong Kong SAR	Hongkong SAR
-	Honduras	Honduras
-	Ireland	Ierland
-	India	India
-	Iraq	Irak
-	Italy	Italië
-	Jamaica	Jamaica
-	Jordan	Jordanië
-	Kuwait	Koeweit
-	Kazakhstan	Kazachstan
-	Lebanon	Libanon
-	Liechtenstein	Liechtenstein
-	Luxembourg	Luxemburg
-	Morocco	Marokko
-	Monaco	Monaco
-	Montenegro	Montenegro
-	Macao SAR	Macau SAR
-	Mexico	Mexico
-	Malaysia	Maleisië
-	Mozambique	Mozambique
-	Nicaragua	Nicaragua
-	Netherlands	Nederland
-	New Zealand	Nieuw-Zeeland
-	Panama	Panama
-	Peru	Peru
-	Philippines	Filipijnen
-	Puerto Rico	Puerto Rico
-	Portugal	Portugal
-	Paraguay	Paraguay
-	Qatar	Qatar
-	Russia	Rusland
-	Singapore	Singapore
-	El Salvador	El Salvador
-	Syria	Syrië
-	Taiwan	Taiwan
-	Ukraine	Oekraïne
-	United States	Verenigde Staten
-	Uruguay	Uruguay
-	Venezuela	Venezuela
-	South Africa	Zuid-Afrika
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	Diagram
-	Insert Diagram	Diagram invoegen
-	Diagram Design	Diagramontwerp
-	Diagram Styles	Diagramstijlen
-	Decorative Text	Decoratieve tekst
-	Decorative Text Styles	Stijlen voor decoratieve tekst
-	select a diagram first	selecteer eerst een diagram
-	this diagram was made in another program: Letra shows it but can't edit it	dit diagram is in een ander programma gemaakt: Letra toont het, maar kan het niet bewerken
-	this diagram can't be edited	dit diagram kan niet worden bewerkt
-@msg	a diagram holds at most {MAX_ITEMS} items	een diagram kan maximaal {MAX_ITEMS} items bevatten
-@msg	unknown decorative text style `{id}`	onbekende stijl voor decoratieve tekst `{id}`
-	select a shape or decorative text first	selecteer eerst een vorm of decoratieve tekst
-	Arrange All	Alles schikken
-	No other Letra windows are open.	Er zijn geen andere Letra-vensters geopend.
-	Switch Windows	Venster wisselen
-	Switch\nWindows	Venster\nwisselen
-	Synchronous Scrolling	Synchroon schuiven
-	View Side by Side	Naast elkaar weergeven
-	A free word processor, written in Rust.	Een vrije tekstverwerker, geschreven in Rust.
-	Back	Terug
-	Licences	Licenties
-	MIT OR Apache-2.0. Includes open-source work by other authors; see NOTICE.	MIT OR Apache-2.0. Bevat opensourcewerk van andere auteurs; zie NOTICE.
-	Part of Nodalia	Onderdeel van Nodalia
-	Report a problem	Een probleem melden
-	Source code	Broncode
-	Window controls:	Vensterknoppen:
-	‹ About Letra	‹ Over Letra
-	Keyboard shortcuts	Sneltoetsen
-	Check for updates…	Controleren op updates…
-	Quit	Afsluiten
-	Main menu	Hoofdmenu
-	Screen paper color:	Papierkleur op het scherm:
-	Document background	Documentachtergrond
-	Soft green	Zacht groen
-	Warm cream	Warm crème
-	Soft gray	Zacht grijs
-	Status bar count:	Telling in de statusbalk:
-	You can also right-click the count in the status bar to change it.	Je kunt ook met rechts op de telling in de statusbalk klikken om die te wijzigen.

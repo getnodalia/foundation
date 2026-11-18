@@ -56,6 +56,8 @@
 	A 3×3 median filter against scan speckle	Tarama lekelerine karşı 3×3 medyan filtresi
 	a bookmark cannot be moved inside itself	bir yer işareti kendi içine taşınamaz
 	A button	Bir düğme
+template	A calm two-column page about you	Sizinle ilgili sakin, iki sütunlu bir sayfa
+template	A clean letterhead and a page to write on	Temiz bir antet ve yazı yazmak için bir sayfa
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust ile yazılmış, temiz oda tekniğiyle geliştirilmiş açık kaynaklı bir PDF uygulaması. MIT VEYA Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Bu sayfadaki bir renk hesaplanamadı ve yedek bir renkle gösteriliyor.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	bir sütun çok dar: alanı genişletin, sütuna daha fazla yer verin ya da daha az sütun veya daha az sütun aralığı kullanın
@@ -68,6 +70,7 @@
 	A folder is asked for when a multiple-file run starts	Klasör, çoklu dosya işlemi başlarken sorulur
 	A font isn't embedded	Bir yazı tipi gömülü değil
 	A form field has additional actions	Bir form alanının ek eylemleri var
+template	A landscape page to recognise an achievement	Bir başarıyı takdir etmek için yatay bir sayfa
 	A link	Bir bağlantı
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Yerel bir model, en iyi bulut modeli değildir: yanılabilir ve uzun bir yanıt işlemcide zaman alır. Kritik olan her şeyi denetleyin; indirmeden önce modelin boyutunu bu makineyle karşılaştırın.
@@ -87,6 +90,7 @@
 	a table has 1 to {max} columns	bir tabloda 1 ile {max} arası sütun olur
 	a table has 1 to {max} rows	bir tabloda 1 ile {max} arası satır olur
 	A table that runs across pages stays together; the pages follow one another down the sheet.	Birden çok sayfaya yayılan bir tablo bir arada kalır; sayfalar çalışma sayfasında alt alta sıralanır.
+template	A week of hours, day by day	Gün gün bir haftalık saatler
 	A {} action isn't allowed	{} eylemine izin verilmiyor
 	A {} annotation has additional actions	Bir {} açıklamasının ek eylemleri var
 	A {} annotation has no appearance stream	Bir {} açıklamasının görünüm akışı yok
@@ -280,6 +284,7 @@
 	An embedded file has no AFRelationship	Gömülü bir dosyanın AFRelationship ilişkisi yok
 	An image asks to be interpolated	Bir resim enterpolasyon istiyor
 	An image has alternates or OPI information	Bir resmin alternatifleri veya OPI bilgileri var
+template	An offer with terms and a place to accept it	Koşulları ve kabul için yeri olan bir teklif
 	An open-source PDF workbench — local, private, and scriptable.	Açık kaynaklı bir PDF çalışma alanı — yerel, gizli ve komut dosyalarıyla yönetilebilir.
 	and {n} more	ve {n} tane daha
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Yanıp sönen animasyon nöbetlere neden olabilir. Titreme olup olmadığını görmek için komut dosyalarını ve medyayı denetleyin.
@@ -343,6 +348,7 @@
 	Attachments	Ekler
 	Attachments panel	Ekler paneli
 	Attachments Panel and Page	Ekler Paneli ve Sayfa
+template	Attendees, decisions and who does what by when	Katılanlar, kararlar ve kimin neyi ne zamana kadar yapacağı
 	Audit space usage	Alan kullanımını denetle
 	Audit space usage…	Alan kullanımını denetle…
 	August	Ağustos
@@ -419,6 +425,7 @@
 	Bring your own model (off by default)	Kendi modelini getir (varsayılan olarak kapalı)
 	Browser's print dialog	Tarayıcının yazdırma penceresi
 	Bulleted list	Madde işaretli liste
+template	Business	İş
 	Butt	Düz uç
 	Button	Düğme
 	Button is checked by default	Düğme varsayılan olarak seçilidir
@@ -434,6 +441,7 @@
 	Calibrate screen	Ekranı kalibre et
 	Calibrate…	Kalibre et…
 	Callout	Açıklama Balonu
+template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Hemen doldurabileceğiniz sakin, hazır sayfalar. Her biri gerçek form alanlarına sahip sıradan bir PDF'tir.
 	Can't be read: {e}	Okunamıyor: {e}
 	Can't save as {level}; nothing was changed:	{level} olarak kaydedilemiyor; hiçbir şey değiştirilmedi:
 	Cancel drawing	Çizimi iptal et
@@ -455,6 +463,7 @@
 	Centre point	Merkez
 	Centre points	Merkezler
 	Certificate	Sertifika
+template	Certificate	Sertifika
 	Certificate authority	Sertifika yetkilisi
 	Certificate encryption will be applied when you save	Sertifika ile şifreleme kaydettiğinizde uygulanacaktır
 	Certificate Signing	Sertifika İmzalama
@@ -528,6 +537,7 @@
 	Checking pages…	Sayfalar denetleniyor…
 	Checking the scanner…	Tarayıcı denetleniyor…
 	Checking the structure… {n} objects so far	Yapı denetleniyor… şu ana kadar {n} nesne
+template	Checklist	Kontrol listesi
 	Checkmark	Onay işareti
 	Choose a digital ID file	Bir dijital kimlik dosyası seçin
 	Choose a digital ID.	Bir dijital kimlik seçin.
@@ -553,8 +563,8 @@
 	Choose image…	Resim seç…
 	Choose individual tools	Araçları tek tek seç
 	Choose new keys for {command}	{command} için yeni tuşlar seçin
-	Choose paper by PDF page size	Kâğıdı PDF sayfa boyutuna göre seç
 	Choose Papel for .pdf files in Windows Settings.	Windows Ayarları'nda .pdf dosyaları için Papel'ı seçin.
+	Choose paper by PDF page size	Kâğıdı PDF sayfa boyutuna göre seç
 	Choose photo…	Fotoğraf seç…
 	Choose raw file…	Ham dosya seç…
 	Choose reference…	Referans seç…
@@ -671,6 +681,7 @@
 	Connected lines	Bağlantılı çizgiler
 	Connected over the network (Web Services). Options come from that driver, not the USB one.	Ağ üzerinden (Web Services) bağlı. Seçenekler USB sürücüsünden değil, o sürücüden gelir.
 	Console	Konsol
+template	Contact details, choices and a signature	İletişim bilgileri, seçimler ve imza
 	Content copying	İçerik kopyalama
 	Content copying for accessibility	Erişilebilirlik için içerik kopyalama
 	Content Streams	İçerik Akışları
@@ -816,6 +827,7 @@
 	Crop scanner borders to the paper edge	Tarayıcı kenarlıklarını kâğıt kenarına kadar kırp
 	Cross	Çarpı
 key	Ctrl	Ctrl
+template	Cues, notes and a summary, in three zones	Anahtar sözcükler, notlar ve özet, üç bölgede
 	Currency symbol:	Para birimi simgesi:
 	Current document	Geçerli belge
 	Current page ({n})	Geçerli sayfa ({n})
@@ -975,6 +987,7 @@ key	Delete	Delete
 	Document structure provides a logical reading order	Belge yapısı mantıksal bir okuma sırası sağlar
 	Document timestamp	Belge zaman damgası
 	Document title is showing in title bar	Belge başlığı başlık çubuğunda gösteriliyor
+	Document: {name}	Belge: {name}
 	Documents and view	Belgeler ve görünüm
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	20 sayfadan fazla olan belgelerde gezinme için yer işaretleri gerekir. Ana bölümler için yer işaretleri ekleyin.
 	Does not match what was signed	İmzalananla eşleşmiyor
@@ -1145,6 +1158,7 @@ key	Esc	Esc
 	Expand tag	Etiketi genişlet
 	Expand top-level bookmarks	Üst düzey yer işaretlerini genişlet
 	Expand {folder}	{folder} genişlet
+template	Expense report	Masraf raporu
 	Expires {date}	Son geçerlilik: {date}
 	Explain	Açıkla
 	Explorer selection exceeds the {size} MiB memory limit.	Dosya Gezgini seçimi {size} MiB bellek sınırını aşıyor.
@@ -1348,6 +1362,7 @@ scroll speed	Fast	Hızlı
 	Format Studio…	Biçim Stüdyosu…
 	Format text	Metni biçimlendir
 	Forms	Formlar
+template	Forms	Formlar
 	Forms & Signatures	Formlar ve İmzalar
 	Forms and signing	Formlar ve imza
 	Formulas and similar non-text elements need alternate text. Add alternate text to them.	Formüller ve benzeri metin dışı öğeler alternatif metne ihtiyaç duyar. Bunlara alternatif metin ekleyin.
@@ -1413,8 +1428,8 @@ calendar weekday	Fr	Cu
 	Hide hover previews for highlights without comment text	Yorum metni olmayan vurgular için üzerine gelme önizlemelerini gizle
 	Hide layer	Katmanı gizle
 	Hide menu bar	Menü çubuğunu gizle
-	Hide password	Parolayı gizle
 	Hide Papel	Papel’i Gizle
+	Hide password	Parolayı gizle
 	Hide template {name}	{name} şablonunu gizle
 	Hide toolbars	Araç çubuklarını gizle
 	Hide window controls	Pencere kontrollerini gizle
@@ -1531,6 +1546,7 @@ key	Home	Home
 	Inverted page background	Ters çevrilmiş sayfa arka planı
 	Inverted text	Ters çevrilmiş metin
 	Invisible Rectangle	Görünmez Dikdörtgen
+template	Invoice	Fatura
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Düzensiz tablolar hücre gezintisini zorlaştırır. Her satıra aynı sayıda hücre verin (birleştirmeleri sayarak).
 	is available	kullanılabilir
 	is not available yet	henüz kullanılamıyor
@@ -1545,6 +1561,8 @@ key	Home	Home
 	italic	italik
 	Item List	Öğe Listesi
 	Item:	Öğe:
+template	Itemised expenses with a total to approve	Onaylanacak toplamlı kalem kalem masraflar
+template	Itemised, with totals and payment notes	Kalem kalem, toplamlar ve ödeme notlarıyla
 	Items marked Ready work today.	Hazır olarak işaretlenen öğeler bugün çalışmaktadır.
 	its alternate text is inside another element's and will never be read	alternatif metni başka bir öğeninkinin içinde ve hiçbir zaman okunmayacak
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Komut dosyası, adlarını çalışırken oluşturduğu alanları da okur; bu okumalar denetlenemez.
@@ -1553,8 +1571,8 @@ key	Home	Home
 	JavaScript	JavaScript
 	JavaScript Console	JavaScript Konsolu
 	JavaScript console…	JavaScript konsolu…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript kapalı (Tercihler > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript kapalı (Tercihler > JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript kapalı (Tercihler > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript yöneticiniz tarafından kapatıldı.
 	JavaScript, e.g. getField("total").value	JavaScript, ör. getField("total").value
 	JBIG2 (lossless)	JBIG2 (kayıpsız)
@@ -1614,6 +1632,7 @@ key	Home	Home
 	Legacy text encoding	Eski metin kodlaması
 	Less	Less
 	less than a minute left	bir dakikadan az kaldı
+template	Letter	Mektup
 	Level {n}	Düzey {n}
 	LI must be a child of L	LI, L öğesinin alt öğesi olmalıdır
 	Light blue	Açık mavi
@@ -1737,6 +1756,7 @@ key	Home	Home
 	Measurement snapping	Ölçüm yakalama
 	Measuring tool	Ölçüm aracı
 	MEDIUM (70-89%)	ORTA (%70-89)
+template	Meeting minutes	Toplantı tutanağı
 	Menu	Menü
 	Merge all windows	Tüm pencereleri birleştir
 	Merge data files into spreadsheet…	Veri dosyalarını elektronik tabloda birleştir…
@@ -2180,6 +2200,17 @@ animation effects	On	Açık
 	Pan & zoom	Kaydır ve yakınlaştır
 	Panel layout could not be restored: {error}	Panel düzeni geri yüklenemedi: {error}
 	Panel move was not applied: {error}	Panel taşıma uygulanmadı: {error}
+	Papel can't check this signature yet: {}.	Papel bu imzayı henüz denetleyemiyor: {}.
+	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel normal şekilde kapanmadı. Bu belgelerde otomatik olarak kaydedilen değişiklikler vardı:
+	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel grafik işlemcisi olmadan çizim yapıyor, bu nedenle yavaş olabilir. Grafik sürücüsünü güncellemek yardımcı olabilir.
+	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel yaptığınız işi saklıyor. Dosya seçici çalıştığında Tekrar dene'yi seçin.
+	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel, cihaz üreticilerinin yüklediği kitaplıkları arar. Yalnızca cihazınız bulunamazsa birini seçin.
+	Papel on GitHub	GitHub'da Papel
+	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel sağlayıcının sayfasını açar; orada CPF, PIN ve tek kullanımlık kodla oturum açarsınız.
+	Papel web page	Papel web sayfası
+	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel çevrimdışı çalışır. Bir sağlayıcı eklemediğiniz sürece telemetri yok, hesap yok ve bulut işleme yok.
+	Papel {v} is available.	Papel {v} kullanılabilir.
+	Papel's own	Papel'ınki
 	Paper & Ink	Kâğıt ve Mürekkep
 	Paper:	Kağıt:
 	Paragraph spacing	Paragraf aralığı
@@ -2219,20 +2250,10 @@ animation effects	On	Açık
 	PDF/A and standards advice	PDF/A ve standartlar için öneriler
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	Papel can't check this signature yet: {}.	Papel bu imzayı henüz denetleyemiyor: {}.
-	Papel didn't shut down normally. These documents had changes that were autosaved:	Papel normal şekilde kapanmadı. Bu belgelerde otomatik olarak kaydedilen değişiklikler vardı:
-	Papel is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Papel grafik işlemcisi olmadan çizim yapıyor, bu nedenle yavaş olabilir. Grafik sürücüsünü güncellemek yardımcı olabilir.
-	Papel is keeping what you were doing. Once the file chooser works, choose Try again.	Papel yaptığınız işi saklıyor. Dosya seçici çalıştığında Tekrar dene'yi seçin.
-	Papel looks for the libraries device vendors install. Choose one only if your device isn't found.	Papel, cihaz üreticilerinin yüklediği kitaplıkları arar. Yalnızca cihazınız bulunamazsa birini seçin.
-	Papel on GitHub	GitHub'da Papel
-	Papel opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Papel sağlayıcının sayfasını açar; orada CPF, PIN ve tek kullanımlık kodla oturum açarsınız.
-	Papel web page	Papel web sayfası
-	Papel works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Papel çevrimdışı çalışır. Bir sağlayıcı eklemediğiniz sürece telemetri yok, hesap yok ve bulut işleme yok.
-	Papel {v} is available.	Papel {v} kullanılabilir.
-	Papel's own	Papel'ınki
 	People may need more time to respond. Check that nothing has a time limit.	Kullanıcıların yanıt vermek için daha fazla zamana ihtiyacı olabilir. Hiçbir şeyin zaman sınırı olmadığını denetleyin.
 	Permissions password	İzin parolası
 	Permitted actions after certifying	Sertifikalandırma sonrası izin verilen eylemler
+template	Personal	Kişisel
 	Phone Number	Telefon Numarası
 	Phone Numbers	Telefon Numaraları
 	Photometric	Fotometrik
@@ -2335,6 +2356,7 @@ animation effects	On	Açık
 	Private data of other applications	Diğer uygulamaların özel verileri
 	Producer	Üretici
 	product (x)	çarpım (x)
+template	Proof of payment, with the way it was paid	Ödeme şekliyle birlikte ödeme belgesi
 	Properties…	Özellikler…
 	Protect & Standardize	Koru ve Standartlaştır
 	Protect a PDF	PDF'i koru
@@ -2354,6 +2376,7 @@ animation effects	On	Açık
 	Quit	Çıkış
 	Quit Papel	Papel’ten Çık
 	Quit {app}	{app} Uygulamasından Çık
+template	Quote	Teklif
 	Radio	Radyo
 	Radio button	Radyo düğmesi
 	Radio Button Properties	Radyo Düğmesi Özellikleri
@@ -2393,6 +2416,7 @@ animation effects	On	Açık
 	Reason: 	Neden: 
 	Reasons: {reasons}	Nedenler: {reasons}
 	Reassign	Yeniden ata
+template	Receipt	Makbuz
 	Recent	Son kullanılanlar
 	Recent colours	Son kullanılan renkler
 	Recent files to keep	Saklanacak son dosya sayısı
@@ -2442,6 +2466,7 @@ animation effects	On	Açık
 	Refresh lists scanners. It does not feed paper.	Yenile tarayıcıları yeniden listeler. Kâğıt beslemez.
 	Refresh plugins	Eklentileri yenile
 	Region in inches. Leave the width or the height at zero to scan the whole area.	Bölge (inç). Genişlik veya yüksekliği sıfır bırakırsanız tüm alan taranır.
+template	Registration form	Kayıt formu
 	Registration marks	Hizalama işaretleri
 	Regularity	Düzenlilik
 	Reject	Reddet
@@ -2635,6 +2660,7 @@ animation effects	On	Açık
 	Run OCR	OCR çalıştır
 	Running action… file {d} of {t}	Eylem çalıştırılıyor… Dosya {d} / {t}
 	Runtime	Çalışma zamanı
+template	Résumé	Özgeçmiş
 calendar weekday	Sa	Ct
 	Safety margin (pt)	Güvenlik payı (pt)
 	Same as interface	Arayüz ile aynı
@@ -2861,6 +2887,7 @@ calendar weekday	Sa	Ct
 	Set to current page ({n})	Geçerli sayfaya ayarla ({n})
 	Set to zero	Sıfırla
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Bu kaynağın sunduğu ayarlar. Sürücü değerini korumak için bir denetimi olduğu gibi bırakın.
+template	Seven days and a space for what matters	Yedi gün ve önemli şeyler için yer
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Birkaç dosya aynı ada sahip, bu yüzden sonuçları birbirinin üzerine yazılırdı; hiçbir şey yazılmadı: {list}
 	SHA-1 digest	SHA-1 özeti
 	SHA-256 digest	SHA-256 özeti
@@ -3041,6 +3068,7 @@ document scrollbar width	Standard	Standart
 	Start	Başlangıç
 action wizard	Start	Başlat
 	Start Checking	Denetimi Başlat
+template	Start from a template	Bir şablonla başlayın
 	Start page number	Başlangıç sayfa numarası
 	Steps	Adımlar
 	Stick to a side:	Bir kenara yapıştır:
@@ -3066,6 +3094,7 @@ action wizard	Start	Başlat
 	Stroke colour	Çizgi rengi
 	Strong	Güçlü
 	Structure Info	Yapı Bilgisi
+template	Study notes	Ders notları
 calendar weekday	Su	Pz
 certificate	Subject	Konu
 	Submit a form	Formu gönder
@@ -3475,6 +3504,7 @@ calendar weekday	Th	Pe
 	This document is trying to open a local file:	Bu belge yerel bir dosya açmaya çalışıyor:
 	This document isn't in a folder yet: save it first	Bu belge henüz bir klasörde değil: önce kaydedin
 	This document isn't password-protected	Bu belge parola korumalı değil
+	This document's script is asking	Bu belgenin betiği soruyor
 	This drawing exceeds the snapping limit; only the first paths are used.	Bu çizim yakalama sınırını aşıyor; yalnızca ilk yollar kullanılır.
 	This field is locked. Unlock it to change its properties.	Bu alan kilitli. Özelliklerini değiştirmek için kilidini açın.
 	This field's font can't draw “{c}” ({code}), so Papel shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Bu alanın yazı tipi “{c}” ({code}) karakterini çizemiyor, bu yüzden Papel yerine ? gösteriyor. Değer kaydedilir ve diğer PDF görüntüleyiciler alanı ondan yeniden çizer.
@@ -3518,6 +3548,7 @@ calendar weekday	Th	Pe
 	This printer only prints in black and white.	Bu yazıcı yalnızca siyah beyaz yazdırır.
 	This printer only prints one-sided.	Bu yazıcı yalnızca tek yüze yazdırır.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Bu yazıcının sürücüsü diğer programlardan gelen çift taraflı yazdırma ayarlarını kabul etmez, bu yüzden kendi ayarı geçerlidir. Değiştirmek için: Özellikler…
+	This request comes from the document, not Papel. Only enter a password if you trust this document.	Bu istek Papel'tan değil, belgeden geliyor. Yalnızca bu belgeye güveniyorsanız parola girin.
 	this signature can't be removed on its own	bu imza tek başına kaldırılamaz
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Bu imza, artık imzalar için yeterince güçlü sayılmayan, 2048 bitten kısa bir RSA anahtarı kullanıyor. Hâlâ doğrulanıyor ancak güvenilmemelidir.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Bu imza, artık imzalar için önerilmeyen eski bir 160 bitlik karma algoritması olan RIPEMD-160'ı kullanıyor. Hâlâ doğrulanıyor ancak güvenilmemelidir.
@@ -3530,9 +3561,11 @@ calendar weekday	Th	Pe
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	Bu web adresi, başka bir sitenin adını taklit etmenin yaygın bir yolu olan farklı alfabelerden harfleri karıştırıyor.
 	This web address uses letters from another alphabet, which can look like familiar ones.	Bu web adresi, tanıdık harflere benzeyebilen başka bir alfabeden harfler kullanıyor.
 	Thumbnail size	Küçük resim boyutu
+template	Tick things off, with room for notes	Görevleri işaretleyin, notlar için yer var
 	Tile scale:	Döşeme ölçeği:
 	Time	Saat
 	Timed responses	Zamanlanmış yanıtlar
+template	Timesheet	Mesai çizelgesi
 	Timestamp	Zaman damgası
 	Timestamp server	Zaman damgası sunucusu
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Zaman damgaları ve iptal bilgileri masaüstü uygulamasını gerektirir. Burada imzalamak için bunları Tercihler > İmzalar bölümünden kapatın.
@@ -3734,6 +3767,7 @@ signature pad	Type	Yaz
 	watermark	filigran
 calendar weekday	We	Ça
 	Weak	Zayıf
+template	Weekly planner	Haftalık planlayıcı
 	Welcome to Papel	Papel'a Hoş Geldiniz
 	What must go, and what the document is	Neyin gitmesi gerektiği ve belgenin ne olduğu
 	What takes up the space in this file, by kind of content.	Bu dosyadaki alanı neyin kapladığı, içerik türüne göre.
@@ -3923,37 +3957,3 @@ document scrollbar width	Wide	Geniş
 	…or paste the raw text here; # headings, - bullets	…veya ham metni buraya yapıştırın; # başlıklar, - madde işaretleri
 	− Page {p}	− Sayfa {p}
 	−LOC	−LOC
-	This document's script is asking	Bu belgenin betiği soruyor
-	Document: {name}	Belge: {name}
-	This request comes from the document, not Papel. Only enter a password if you trust this document.	Bu istek Papel'tan değil, belgeden geliyor. Yalnızca bu belgeye güveniyorsanız parola girin.
-template	Start from a template	Bir şablonla başlayın
-template	Calm, ready-made pages you can fill in right away. Each one is a normal PDF with real form fields.	Hemen doldurabileceğiniz sakin, hazır sayfalar. Her biri gerçek form alanlarına sahip sıradan bir PDF'tir.
-template	Business	İş
-template	Forms	Formlar
-template	Personal	Kişisel
-template	Invoice	Fatura
-template	Itemised, with totals and payment notes	Kalem kalem, toplamlar ve ödeme notlarıyla
-template	Quote	Teklif
-template	An offer with terms and a place to accept it	Koşulları ve kabul için yeri olan bir teklif
-template	Receipt	Makbuz
-template	Proof of payment, with the way it was paid	Ödeme şekliyle birlikte ödeme belgesi
-template	Letter	Mektup
-template	A clean letterhead and a page to write on	Temiz bir antet ve yazı yazmak için bir sayfa
-template	Meeting minutes	Toplantı tutanağı
-template	Attendees, decisions and who does what by when	Katılanlar, kararlar ve kimin neyi ne zamana kadar yapacağı
-template	Registration form	Kayıt formu
-template	Contact details, choices and a signature	İletişim bilgileri, seçimler ve imza
-template	Timesheet	Mesai çizelgesi
-template	A week of hours, day by day	Gün gün bir haftalık saatler
-template	Expense report	Masraf raporu
-template	Itemised expenses with a total to approve	Onaylanacak toplamlı kalem kalem masraflar
-template	Résumé	Özgeçmiş
-template	A calm two-column page about you	Sizinle ilgili sakin, iki sütunlu bir sayfa
-template	Weekly planner	Haftalık planlayıcı
-template	Seven days and a space for what matters	Yedi gün ve önemli şeyler için yer
-template	Checklist	Kontrol listesi
-template	Tick things off, with room for notes	Görevleri işaretleyin, notlar için yer var
-template	Study notes	Ders notları
-template	Cues, notes and a summary, in three zones	Anahtar sözcükler, notlar ve özet, üç bölgede
-template	Certificate	Sertifika
-template	A landscape page to recognise an achievement	Bir başarıyı takdir etmek için yatay bir sayfa
