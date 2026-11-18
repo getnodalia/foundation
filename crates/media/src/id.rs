@@ -44,6 +44,8 @@ pub enum Container {
     MpegTs,
     /// MPEG-1/2 program stream (MPG, VOB).
     MpegPs,
+    /// Sierra VMD (Video and Music Data).
+    Vmd,
 }
 
 impl Container {
@@ -66,6 +68,7 @@ impl Container {
             Container::Mxf => "MXF",
             Container::MpegTs => "MPEG-TS",
             Container::MpegPs => "MPEG-PS",
+            Container::Vmd => "VMD",
         }
     }
 }
@@ -132,6 +135,10 @@ pub enum CodecId {
     Dnxhd,
     /// APV (Advanced Professional Video).
     Apv,
+    /// Sierra VMD video (8-bit paletted).
+    VmdVideo,
+    /// Sierra VMD audio (8-bit PCM or 16-bit DPCM).
+    VmdAudio,
     /// A codec this crate has no identifier for.
     Unknown,
 }
@@ -168,6 +175,8 @@ impl CodecId {
             CodecId::Theora => "Theora",
             CodecId::Dnxhd => "DNxHD",
             CodecId::Apv => "APV",
+            CodecId::VmdVideo => "VMD video",
+            CodecId::VmdAudio => "VMD audio",
             CodecId::Unknown => "unknown",
         }
     }
@@ -192,6 +201,7 @@ impl CodecId {
                 | CodecId::Opus
                 | CodecId::Vorbis
                 | CodecId::Speex
+                | CodecId::VmdAudio
         )
     }
 
@@ -211,6 +221,7 @@ impl CodecId {
                 | CodecId::Theora
                 | CodecId::Dnxhd
                 | CodecId::Apv
+                | CodecId::VmdVideo
         )
     }
 }
@@ -260,6 +271,7 @@ impl PcmFormat {
 /// | H.264 / HEVC / AV1 | the `avcC` / `hvcC` / `av1C` record |
 /// | VP9 | the MP4 `vpcC` payload, or Matroska's codec feature metadata |
 /// | APV | the `apvC` record |
+/// | VMD video, VMD audio | the 816-byte VMD file header |
 ///
 /// `sample_rate` and `channels` are what the container declares (for HE-AAC with implicit
 /// signalling, usually the core rate), except that Opus is always 48 kHz, the rate it decodes at;
@@ -351,4 +363,40 @@ pub fn xiph_lace(packets: &[Vec<u8>]) -> Option<Vec<u8>> {
         out.extend_from_slice(p);
     }
     Some(out)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn audio_and_video_are_disjoint() {
+        for c in [CodecId::Aac, CodecId::Opus, CodecId::Pcm, CodecId::Eac3, CodecId::Speex, CodecId::VmdAudio] {
+            assert!(c.is_audio() && !c.is_video(), "{c:?}");
+        }
+        for c in [CodecId::H264, CodecId::Av1, CodecId::ProRes, CodecId::Theora, CodecId::Dnxhd, CodecId::Apv, CodecId::VmdVideo] {
+            assert!(c.is_video() && !c.is_audio(), "{c:?}");
+        }
+        assert!(!CodecId::Unknown.is_audio() && !CodecId::Unknown.is_video());
+        assert_eq!((CodecId::VmdVideo.name(), CodecId::VmdAudio.name(), Container::Vmd.name()), ("VMD video", "VMD audio", "VMD"));
+    }
+
+    #[test]
+    fn params_builder() {
+        let p = CodecParams::new(CodecId::Aac).with_extradata([0x12, 0x10]).with_sample_rate(48_000).with_channels(2).with_sample_rate(0);
+        assert_eq!((p.codec, p.extradata.as_slice(), p.sample_rate, p.channels), (CodecId::Aac, &[0x12, 0x10][..], None, Some(2)));
+        let v = CodecParams::new(CodecId::ProRes).with_tag(*b"apcn").with_size(1920, 1080);
+        assert_eq!((v.tag, v.width, v.height), (Some(*b"apcn"), Some(1920), Some(1080)));
+        assert_eq!(v.with_size(0, 1080).width, None);
+    }
+
+    #[test]
+    fn xiph_lacing() {
+        let laced = xiph_lace(&[vec![1; 30], vec![2; 300], vec![3; 5]]).unwrap();
+        assert_eq!(&laced[..4], &[2, 30, 255, 45]);
+        assert_eq!(laced.len(), 4 + 335);
+        assert_eq!(xiph_lace(&[]), None);
+        assert_eq!(xiph_lace(&vec![vec![0]; 257]), None);
+        assert!(xiph_lace(&vec![vec![0]; 256]).is_some());
+    }
 }
