@@ -31,7 +31,7 @@ on:
         type: string
         default: "cargo-nextest"
       fonts-repository:
-        description: "Repository holding the fonts build input (NODALIA_FONTS_DIR, and CRAFT_FONTS_DIR for apps not yet moved); empty skips it"
+        description: "Repository holding the fonts build input (NODALIA_FONTS_DIR); empty skips it"
         type: string
         default: ""
       fonts-ref:
@@ -39,7 +39,7 @@ on:
         type: string
         default: ""
       i18n-repository:
-        description: "Repository holding the translations build input (NODALIA_I18N_DIR, and CRAFT_I18N_DIR for apps not yet moved). Checked out only when the repo has nodalia-i18n.rev (or craft-i18n.rev)"
+        description: "Repository holding the translations build input (NODALIA_I18N_DIR). Checked out only when the repo has nodalia-i18n.rev"
         type: string
         default: ""
       env:
@@ -101,9 +101,6 @@ jobs:
           {
             echo "NODALIA_FONTS_DIR=$GITHUB_WORKSPACE/.nodalia/fonts"
             echo "NODALIA_FONTS_REQUIRED=1"
-            # Apps that still build against craft-libs read the old names.
-            echo "CRAFT_FONTS_DIR=$GITHUB_WORKSPACE/.nodalia/fonts"
-            echo "CRAFT_FONTS_REQUIRED=1"
           } >> "$GITHUB_ENV"
 
       - name: Read translations pin
@@ -111,12 +108,9 @@ jobs:
         shell: bash
         run: |
           if [ -n "${{ inputs.i18n-repository }}" ]; then
-            for pin in nodalia-i18n.rev craft-i18n.rev; do
-              if [ -f "$pin" ]; then
-                echo "rev=$(tr -d '[:space:]' < "$pin")" >> "$GITHUB_OUTPUT"
-                break
-              fi
-            done
+            if [ -f nodalia-i18n.rev ]; then
+              echo "rev=$(tr -d '[:space:]' < nodalia-i18n.rev)" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - name: Check out translations build input
@@ -133,7 +127,6 @@ jobs:
         shell: bash
         run: |
           echo "NODALIA_I18N_DIR=$GITHUB_WORKSPACE/.nodalia/i18n" >> "$GITHUB_ENV"
-          echo "CRAFT_I18N_DIR=$GITHUB_WORKSPACE/.nodalia/i18n" >> "$GITHUB_ENV"
 
       - name: Caller environment
         if: inputs.env != '' || inputs.linux-env != '' || inputs.windows-env != ''
