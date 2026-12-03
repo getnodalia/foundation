@@ -11,6 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	"{text}" is never mentioned in the text	«{text}» no se menciona nunca en el texto
 	(All)	(Todos)
 	(no style)	(sin estilo)
 	(no suggestions)	(sin sugerencias)
@@ -42,6 +43,52 @@
 	3×3 Identity Matrix (sparse)	Matriz identidad 3×3 (dispersa)
 	<< Less	<< Menos
 	<< Remove	<< Quitar
+	A cross-reference points at something that no longer exists	Una referencia cruzada apunta a algo que ya no existe
+	A heading has no text	Un título no tiene texto
+	A paragraph of {n} words	Un párrafo de {n} palabras
+	A source that is not cited does not appear in the bibliography	Una fuente que no se cita no aparece en la bibliografía
+	APA 7	APA 7
+	Academic	Académico
+	Academic Pane	Panel académico
+	Add the source with References > Manage Sources	Añade la fuente en Referencias > Administrar fuentes
+	Cambria text, Calibri headings in colour	Texto en Cambria, títulos en Calibri y en color
+	Check Document	Revisar el documento
+	Classic thesis	Trabajo clásico
+	Delete it and insert the cross-reference again	Bórrala y vuelve a insertar la referencia cruzada
+	Document check	Revisión del documento
+	Format &\nCheck	Formato y\nrevisión
+	Format Document	Dar formato al documento
+	Format document	Dar formato al documento
+	Format the whole document the way a style guide asks, in one step.	Da a todo el documento el formato que pide una guía de estilo, en un solo paso.
+	Heading {level} follows Heading {after}	El título {level} sigue al título {after}
+	IEEE paper	Artículo IEEE
+	Insert bibliography	Insertar bibliografía
+	Insert it with References > Bibliography	Insértala en Referencias > Bibliografía
+	Modern report	Informe moderno
+	Nothing to fix: citations, references and headings are in order.	Nada que corregir: las citas, las referencias y los títulos están en orden.
+	Number the headings (1, 1.1, 1.1.1)	Numerar los títulos (1, 1.1, 1.1.1)
+	Polish Typography	Pulir tipografía
+	Polish typography	Pulir la tipografía
+	Put the caret where it goes and use References > Table of Contents	Pon el cursor donde vaya y usa Referencias > Tabla de contenido
+	Quotation marks, dashes and spaces are in order.	Las comillas, los guiones y los espacios están en orden.
+	Refer to it with References > Cross-reference	Menciónalo en Referencias > Referencia cruzada
+	Replace it with your own text	Sustitúyelo por tu propio texto
+	Set it in File > Info	Defínelo en Archivo > Información
+	Split it where the idea changes	Divídelo donde cambie la idea
+	Style guide	Guía de estilo
+	Template text is still here: "{text}"	Aún queda texto de la plantilla: «{text}»
+	The citation "{tag}" has no source in the list	La cita «{tag}» no tiene fuente en la lista
+	The document has no author in its properties	El documento no tiene autor en sus propiedades
+	The document has no title in its properties	El documento no tiene título en sus propiedades
+	The heading "{text}" ends with a full stop	El título «{text}» termina en punto
+	The source "{text}" is never cited	La fuente «{text}» no se cita nunca
+	The text cites sources but has no bibliography	El texto cita fuentes pero no tiene bibliografía
+	Times 10, single spaced, narrow margins	Times 10, interlineado sencillo, márgenes estrechos
+	Times 12, 1.5 spacing, justified, 3 cm binding margin	Times 12, interlineado 1,5, justificado, margen de encuadernación de 3 cm
+	Times 12, double spaced, indented paragraphs, 1 in margins	Times 12, interlineado doble, párrafos con sangría, márgenes de 1 pulgada
+	Typography	Tipografía
+	Use the next level down, so the outline has no gap	Usa el nivel siguiente, para que el esquema no tenga saltos
+	Write the heading or give the paragraph the Normal style	Escribe el título o dale al párrafo el estilo Normal
 	a drawing canvas can't be ungrouped	un lienzo de dibujo no se puede desagrupar
 	a drawing canvas can't go inside a text box	un lienzo de dibujo no puede ir dentro de un cuadro de texto
 	A file dialog is already open.	Ya hay un cuadro de diálogo de archivo abierto.
@@ -2384,6 +2431,7 @@ preview	Title	Título
 	{name} is protected with a password.	{name} está protegido con contraseña.
 	{name} wasn't found.	No se encontró {name}.
 	{n} entries marked.	Entradas marcadas: {n}.
+	{n} headings and no table of contents	{n} títulos y ninguna tabla de contenido
 	{n} lines	{n} líneas
 	{n} pt	{n} pt
 	{selected} of {words} words	{selected} de {words} palabras
@@ -2841,6 +2889,7 @@ preview	Title	Título
 @plural	{n} font not installed|{n} fonts not installed	{n} fuente no instalada|{n} fuentes no instaladas
 @plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded	Se puede descargar {n} fuente que falta|Se pueden descargar {n} fuentes que faltan
 @plural	…and {n} more|…and {n} more	…y {n} más|…y {n} más
+@plural	{n} typographic detail can be polished|{n} typographic details can be polished	{n} detalle tipográfico se puede pulir|{n} detalles tipográficos se pueden pulir
 	Equations	Ecuaciones
 	Number\nEquation	Numerar\necuación
 	Number Equation	Numerar ecuación
