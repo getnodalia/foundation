@@ -19,7 +19,7 @@ Levels, never percentages: 0 does not exist, 1 prototype, 2 basic, 3 usable and 
 | Hito panel inside Ágora | Slack Jira Cloud app, Teams Planner tab | 2 | Ágora desktop lists projects and my tasks through a `hito_pat_` token and `hito-client`; read only | agora desktop `integrations.rs` | Metadata only; no actions; token is pasted by hand; no link from a message to a task | Open task in Hito from a message; assign from the panel |
 | Message to task | Slack "create issue", Teams message action | 0 | none | | Needs a device that holds the keys to read the message, then a Hito write with the user's own token | Design with both threads: the Ágora client creates the task, Hito never reads the message |
 | Task to conversation | Linear/Jira thread per issue | 0 | none | | | A channel or thread per project, created on request |
-| Presence and notifications across apps | Teams/Slack | 0 | each app has its own, content-free notifications | agora notifications note | No shared "do not disturb" | Shared workspace state (see below) |
+| Presence and notifications across apps | Teams/Slack | 0 | each app has its own, content-free notifications | agora `apps/agora-desktop/src/notify.rs` | No shared "do not disturb" | Shared workspace state (see below) |
 | Shared identity and sessions | Atlassian/Slack accounts | 0 | separate accounts, passwords and sessions per app | | Two sign-ins, two 2FA enrolments | Shared identity crate first, then SSO |
 | Shared 2FA code | n/a | 1 | Hito's TOTP is a copy of Ágora's | hito PR for two-step verification | Two copies drift | Extract one crate used by both |
 | Audit log across apps | Enterprise audit APIs | 0 | each app keeps activity metadata only | | No unified or exportable log | Workspace audit log in both apps (P1) |
