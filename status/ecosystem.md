@@ -3,7 +3,7 @@
 Every state here is backed by a PR, a CI run or a file in the repository; anything not verified
 says **pending**. Updated with each Foundation PR.
 
-Last update: 2026-12-04.
+Last update: 2026-12-09. App readiness numbers are in [apps.md](apps.md).
 
 ## Definitions
 
