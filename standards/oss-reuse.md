@@ -75,13 +75,20 @@ is `MIT OR Apache-2.0`.
 6. A row in `NOTICE` and `deny.toml`/`cargo deny` clean; third-party code kept with its notice.
 7. The exit plan: what replaces it if it is abandoned.
 
-## Open questions for Daniel
+## Decisions
 
-1. Atlas: accept the pure-Rust first path with GDAL/PROJ as oracles, and an optional GDAL feature
-   later, or require pure Rust throughout? Recommendation: pure Rust first, optional feature gated.
-2. Torno additive manufacturing: confirm an own slicer is wanted rather than shelling out to a
-   user-installed slicer (which would break the no-wrappers rule).
-3. Modelica: confirm own implementation from the language specification.
-4. VST3: confirm no work until the licence is read from the SDK itself.
+Daniel delegated these on 2026-12-10 ("que haga todo lo que crea mejor"); the recommendations were
+applied. Reopen any of them with evidence.
 
-Revision history: 1 (2026-12-10) first version, licences unverified.
+1. **Atlas** starts with pure-Rust code and permissive crates. GDAL, PROJ and GEOS are test oracles
+   only; an optional GDAL feature needs its own adoption PR showing a format the Rust path cannot read.
+2. **Torno additive manufacturing** gets Nodalia's own slicer inside the Torno CAM work; no slicer
+   is embedded or launched.
+3. **Modelica** is implemented from the language specification; OpenModelica stays an oracle.
+4. **VST3** is not touched until the SDK licence is read from the SDK itself and recorded here.
+
+Names and portraits of the new apps follow the same delegation: Atlas (Mercator), Onda (Helmholtz),
+Relieve (Dürer) are adopted as working choices; the portrait artwork and the accent colours still go
+through `nodalia-design`.
+
+Revision history: 1 (2026-12-10) first version, licences unverified; 2 (2026-12-10) decisions recorded.
