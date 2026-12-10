@@ -1,0 +1,462 @@
+# Quality registry: one block per active repository. Rules and meaning: ../../standards/maintenance.md.
+#
+# Fields are facts or explicit "unknown". Never write an estimate or a score here.
+#   scanned_commit / scanned_on  last `scripts/quality_scan.py` run (a static lead generator, NOT an audit)
+#   audited_commit / audited_on  last level 2 audit that followed the cycle in maintenance.md; absent = never
+#   iterations_since_audit       functional iterations merged since that audit; absent = not counted yet
+#   open_p0..open_p3             verified open findings in audits.md (counted per finding, not per occurrence); absent = none recorded
+#   next_review                  date the review falls due (initial dates are scheduling choices, see README)
+#   ci / tests / security / benchmarks   short evidence strings, or "not recorded"
+
+[policy]
+last_cross_app_audit = "2026-12-10"   # level 3, first pass: static scan of 37 checkouts (audits.md)
+last_deep_audit = ""                  # level 4: none yet
+cross_app_every_days = 31
+deep_every_days = 92
+max_iterations_without_audit = 5
+
+[app.letra]
+suite = "office"
+kind = "desktop app"
+version = "0.8.1"   # Cargo.toml on the scanned commit
+scanned_commit = "daec6f8"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 4 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.celdas]
+suite = "office"
+kind = "desktop app"
+version = "0.10.0"   # Cargo.toml on the scanned commit
+scanned_commit = "8d34cb1"
+scanned_on = "2026-12-10"
+open_p2 = 2
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 5 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.lamina]
+suite = "office"
+kind = "desktop app"
+version = "0.6.3"   # Cargo.toml on the scanned commit
+scanned_commit = "5e5caae"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 4 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.pluma]
+suite = "creator"
+kind = "desktop app"
+version = "0.4.0"   # Cargo.toml on the scanned commit
+scanned_commit = "b1f673a"
+scanned_on = "2026-12-10"
+open_p2 = 3
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 5 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.lienzo]
+suite = "creator"
+kind = "desktop app"
+version = "0.6.0"   # Cargo.toml on the scanned commit
+scanned_commit = "5811db7"
+scanned_on = "2026-12-10"
+open_p2 = 3
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 8 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.trama]
+suite = "creator"
+kind = "desktop app"
+version = "0.7.0"   # Cargo.toml on the scanned commit
+scanned_commit = "f6be1a4"
+scanned_on = "2026-12-10"
+open_p2 = 2
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 4 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.toma]
+suite = "creator"
+kind = "desktop app"
+version = "0.7.0"   # Cargo.toml on the scanned commit
+scanned_commit = "2513794"
+scanned_on = "2026-12-10"
+open_p2 = 6
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 24 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.luz]
+suite = "creator"
+kind = "desktop app"
+version = "0.4.0"   # Cargo.toml on the scanned commit
+scanned_commit = "087fc76"
+scanned_on = "2026-12-10"
+open_p2 = 5
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 19 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.pulso]
+suite = "creator"
+kind = "desktop app"
+version = "0.4.1"   # Cargo.toml on the scanned commit
+scanned_commit = "0d85a19"
+scanned_on = "2026-12-10"
+open_p2 = 3
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 12 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.pliego]
+suite = "creator"
+kind = "desktop app"
+version = "0.3.2"   # Cargo.toml on the scanned commit
+scanned_commit = "caf1195"
+scanned_on = "2026-12-10"
+open_p2 = 3
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 10 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.papel]
+suite = "creator"
+kind = "desktop app"
+version = "0.2.6"   # Cargo.toml on the scanned commit
+scanned_commit = "f1c0d60"
+scanned_on = "2026-12-10"
+open_p2 = 2
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 5 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.anima]
+suite = "creator"
+kind = "desktop app"
+version = "0.3.1"   # Cargo.toml on the scanned commit
+scanned_commit = "0569d6c"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 4 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.orbe]
+suite = "creator"
+kind = "game engine and editor"
+version = "0.4.0-dev"   # Cargo.toml on the scanned commit
+scanned_commit = "6660687"
+scanned_on = "2026-12-10"
+open_p3 = 2
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 0 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.torno]
+suite = "engineering"
+kind = "desktop app"
+version = "0.5.0"   # Cargo.toml on the scanned commit
+scanned_commit = "5439d05f"
+scanned_on = "2026-12-10"
+open_p2 = 2
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 3 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.forja]
+suite = "engineering"
+kind = "desktop app"
+version = "0.13.0"   # Cargo.toml on the scanned commit
+scanned_commit = "68c69ea"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 4 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.vortia]
+suite = "engineering"
+kind = "desktop app"
+scanned_commit = "159f8cc"
+scanned_on = "2026-12-10"
+open_p2 = 3
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 3 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.circuito]
+suite = "engineering"
+kind = "desktop app"
+version = "0.15.0"   # Cargo.toml on the scanned commit
+scanned_commit = "98b0e3b"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 3 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.abaco]
+suite = "engineering"
+kind = "desktop app"
+version = "0.29.0-dev"   # Cargo.toml on the scanned commit
+scanned_commit = "ad2480b"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2027-01-14"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 3 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.agora]
+suite = "enterprise"
+kind = "server and desktop app"
+version = "0.13.0"   # Cargo.toml on the scanned commit
+scanned_commit = "344da6c"
+scanned_on = "2026-12-10"
+open_p1 = 1
+open_p2 = 2
+open_p3 = 1
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 11 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.hito]
+suite = "enterprise"
+kind = "server and desktop app"
+version = "0.11.0"   # Cargo.toml on the scanned commit
+scanned_commit = "7526c52"
+scanned_on = "2026-12-10"
+open_p1 = 1
+open_p2 = 2
+open_p3 = 1
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 11 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.codigo]
+suite = "development"
+kind = "desktop app"
+version = "0.10.0-dev"   # Cargo.toml on the scanned commit
+scanned_commit = "dc7145e"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 3 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.lumbre]
+suite = "development"
+kind = "desktop app"
+version = "0.1.0"   # Cargo.toml on the scanned commit
+scanned_commit = "ab47e42"
+scanned_on = "2026-12-10"
+open_p2 = 1
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 5 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.buzon]
+suite = "personal"
+kind = "desktop app"
+version = "0.1.12"   # Cargo.toml on the scanned commit
+scanned_commit = "438157a"
+scanned_on = "2026-12-10"
+open_p1 = 1
+open_p2 = 2
+open_p3 = 3
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 9 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.brujula]
+suite = "personal"
+kind = "desktop app"
+version = "0.11.0"   # Cargo.toml on the scanned commit
+scanned_commit = "f98a61c"
+scanned_on = "2026-12-10"
+open_p1 = 1
+open_p2 = 4
+open_p3 = 2
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 7 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.vinilo]
+suite = "personal"
+kind = "desktop app"
+version = "0.3.0"   # Cargo.toml on the scanned commit
+scanned_commit = "61635bb"
+scanned_on = "2026-12-10"
+open_p2 = 2
+open_p3 = 2
+next_review = "2027-01-31"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 5 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.nodalia-launcher]
+suite = "infrastructure"
+kind = "desktop app and update client"
+version = "0.2.0"   # Cargo.toml on the scanned commit
+scanned_commit = "f44a3c1"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 2
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "cargo audit 2026-12-10: 4 advisories at the scanned commit (audits.md Q-007 to Q-014)"
+benchmarks = "not recorded"
+
+[app.nodalix-os]
+suite = "infrastructure"
+kind = "operating system"
+scanned_commit = "784975f"
+scanned_on = "2026-12-10"
+open_p3 = 1
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"
+
+[app.guardian]
+suite = "infrastructure"
+kind = "GitHub App and CLI (Python)"
+scanned_commit = "e9ec52f"
+scanned_on = "2026-12-10"
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"
+
+[app.foundation]
+suite = "infrastructure"
+kind = "standards, CI and shared libraries"
+scanned_commit = "244d5bb"
+scanned_on = "2026-12-10"
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"
+
+[app.nodalia-design]
+suite = "infrastructure"
+kind = "design language and shared UI crates"
+scanned_commit = "c53f194"
+scanned_on = "2026-12-10"
+open_p2 = 1
+open_p3 = 1
+next_review = "2026-12-24"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"
+
+[app.nodalia-web]
+suite = "infrastructure"
+kind = "website"
+scanned_commit = "d0fa7c3"
+scanned_on = "2026-12-10"
+next_review = "2027-01-31"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"
+
+[app.studium]
+suite = "other"
+kind = "app"
+scanned_commit = "d50bb57"
+scanned_on = "2026-12-10"
+open_p2 = 3
+open_p3 = 1
+next_review = "2027-01-31"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"
+
+[app.tienda]
+suite = "infrastructure"
+kind = "app store"
+scanned_commit = "f98550d"
+scanned_on = "2026-12-10"
+open_p2 = 1
+next_review = "2027-01-31"
+ci = "not recorded"
+tests = "not recorded"
+security = "not recorded"
+benchmarks = "not recorded"

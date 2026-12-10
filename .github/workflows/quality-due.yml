@@ -1,0 +1,53 @@
+name: Quality reviews due
+
+# Weekly, free: reads status/quality/registry.toml and keeps one open issue listing the reviews that
+# are due (policy: standards/maintenance.md). It reads only this repository; no other repository,
+# no secrets, no paid service. The issue closes itself when nothing is due.
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: quality-due
+  cancel-in-progress: false
+
+jobs:
+  due:
+    name: Open or update the due-reviews issue
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the registry
+        run: python3 scripts/quality_due.py --check
+      - name: Render the report
+        run: python3 scripts/quality_due.py > due.md
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('due.md', 'utf8');
+            const nothingDue = body.includes('Nothing is due.');
+            const title = 'Quality reviews due';
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
+              ...context.repo, state: 'open', per_page: 100,
+            });
+            const existing = issues.find((i) => !i.pull_request && i.title === title);
+            if (nothingDue) {
+              if (existing) {
+                await github.rest.issues.update({ ...context.repo, issue_number: existing.number, state: 'closed', state_reason: 'completed' });
+              }
+              return;
+            }
+            if (existing) {
+              await github.rest.issues.update({ ...context.repo, issue_number: existing.number, body });
+            } else {
+              await github.rest.issues.create({ ...context.repo, title, body });
+            }

@@ -36,3 +36,7 @@ jobs:
         run: python3 scripts/check_pins.py .github/workflows
       - name: Library renaming tests
         run: python3 -m unittest scripts/test_nodalia_libs.py
+      - name: Quality registry is valid and its tests pass
+        run: |
+          python3 scripts/quality_due.py --check
+          python3 -m unittest scripts/test_quality_due.py
