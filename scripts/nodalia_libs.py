@@ -344,10 +344,14 @@ class MissingCommit(Exception):
 def app_rules(slug: str, repo: Path) -> tuple[Path, Path]:
     """An app's rebrand.py and its rules (without the formatter step), cloned once per repo."""
     home = Path(git("rev-parse", "--absolute-git-dir", cwd=repo)) / "nodalia-rules" / slug.replace("/", "-")
-    if not (home / "scripts" / "rebrand.py").exists():
+    if not home.exists():
         git("clone", "--quiet", "--depth", "1", f"https://github.com/{slug}", str(home))
     config = home / "rebrand-no-after.toml"
-    rules = (home / ".github" / "rebrand.toml").read_text()
+    rules_file = home / ".github" / "rebrand.toml"
+    if not rules_file.exists() or not (home / "scripts" / "rebrand.py").exists():
+        # The app dropped its rename rules (it no longer follows an upstream): nothing to generate.
+        raise MissingCommit(f"{slug} has no rename rules any more")
+    rules = rules_file.read_text()
     # A library is not formatted: its users never check its style, and a formatter would need cargo.
     config.write_text(re.sub(r"^after\s*=.*$", "", rules, flags=re.M))
     return home / "scripts" / "rebrand.py", config
