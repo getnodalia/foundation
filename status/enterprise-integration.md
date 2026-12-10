@@ -1,6 +1,6 @@
 # Ágora and Hito: integration matrix
 
-Status: revision 1, 2026-12-09. Self-audit from the code and tests of getnodalia/agora (main after #68) and getnodalia/hito (main after #23). Per-app matrices: [agora docs/parity.md](https://github.com/getnodalia/agora/blob/main/docs/parity.md), [hito docs/parity.md](https://github.com/getnodalia/hito/blob/main/docs/parity.md).
+Status: revision 2, 2026-12-10. Self-audit from the code and tests of getnodalia/agora (main after #68) and getnodalia/hito (main after #23); revision 2 re-reads both after Ágora 0.13.0 and Hito 0.10.0. Per-app matrices: [agora docs/parity.md](https://github.com/getnodalia/agora/blob/main/docs/parity.md), [hito docs/parity.md](https://github.com/getnodalia/hito/blob/main/docs/parity.md).
 
 Levels, never percentages: 0 does not exist, 1 prototype, 2 basic, 3 usable and tested, 4 professional, 5 demonstrable parity for the defined scope, 6 demonstrable superiority. "Reference" rows name a capability of products people compare against; this revision has **not** re-checked them against current vendor documentation, so do not quote a row as a comparison before doing that.
 
@@ -20,9 +20,10 @@ Levels, never percentages: 0 does not exist, 1 prototype, 2 basic, 3 usable and 
 | Message to task | Slack "create issue", Teams message action | 0 | none | | Needs a device that holds the keys to read the message, then a Hito write with the user's own token | Design with both threads: the Ágora client creates the task, Hito never reads the message |
 | Task to conversation | Linear/Jira thread per issue | 0 | none | | | A channel or thread per project, created on request |
 | Presence and notifications across apps | Teams/Slack | 0 | each app has its own, content-free notifications | agora `apps/agora-desktop/src/notify.rs` | No shared "do not disturb" | Shared workspace state (see below) |
-| Shared identity and sessions | Atlassian/Slack accounts | 0 | separate accounts, passwords and sessions per app | | Two sign-ins, two 2FA enrolments | Shared identity crate first, then SSO |
+| Shared identity and sessions | Atlassian/Slack accounts | 0 | separate accounts, passwords and sessions per app | | Two sign-ins, two 2FA enrolments | Shared identity crate first, then OIDC and SCIM: design in [enterprise-infrastructure.md](enterprise-infrastructure.md) |
 | Shared 2FA code | n/a | 1 | Hito's TOTP is a copy of Ágora's | hito PR for two-step verification | Two copies drift | Extract one crate used by both |
-| Audit log across apps | Enterprise audit APIs | 0 | each app keeps activity metadata only | | No unified or exportable log | Workspace audit log in both apps (P1) |
+| Audit log across apps | Enterprise audit APIs | 0 | each app keeps activity metadata only | | No unified or exportable log | Hash-chained, metadata-only workspace audit log, Hito first (design in [enterprise-infrastructure.md](enterprise-infrastructure.md)) |
+| Hybrid post-quantum key agreement in both apps | Signal PQXDH, iMessage PQ3 | 3 | Both apps create new groups with ML-KEM-768 + X25519 when every device can, show the suite, flag a server that stops accepting hybrid keys and can require it (`require_post_quantum`) | agora `tests/post_quantum.rs` (6), hito `tests/post_quantum.rs` (6), each app's `e2e` tests | Same limits in both: existing groups stay classical, signatures and client TLS are classical, the MLS suite is an Internet-Draft, no independent audit, two copies of the wrapper | Migrate old groups; verified device lists; extract the shared wrapper |
 
 ## Rules for new integration work
 
@@ -34,3 +35,4 @@ Levels, never percentages: 0 does not exist, 1 prototype, 2 basic, 3 usable and 
 ## Revision history
 
 - Revision 1 (2026-12-09): first matrix.
+- Revision 2 (2026-12-10): added the post-quantum row (both apps), pointed the identity and audit rows at the new design in [enterprise-infrastructure.md](enterprise-infrastructure.md).
