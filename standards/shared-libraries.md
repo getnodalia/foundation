@@ -10,6 +10,7 @@ has no better home. Today:
 | Window, UI helpers, PDF, docpath, web host (Rust desktop apps) | `nodalia-*` crates on `nodalia/libs` in `getnodalia/foundation` | generated from the upstream mirror; see [vendor/README.md](../vendor/README.md) |
 | Fonts build input | `nodalia/fonts` in `getnodalia/foundation` (`NODALIA_FONTS_DIR`) | never committed into app repositories |
 | Translations build input | `nodalia/i18n` in `getnodalia/foundation` (`NODALIA_I18N_DIR`) | pinned per app by `nodalia-i18n.rev` |
+| Engineering engines (units, numerics, aerospace, calculation trace, formula library) | `nodalia-*` crates in `getnodalia/abaco`, consumed by git rev | contracts in [engineering-contracts.md](engineering-contracts.md); move to their own repository when a maintainer creates it |
 | CI/CD | this repository | reusable workflows |
 
 Not created, and why:
