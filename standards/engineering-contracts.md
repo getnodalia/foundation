@@ -105,3 +105,33 @@ no confidential geometry, code or results are sent to a provider without per-ses
 Plugins, importers, exporters, solvers and post-processors declare permissions (files, network,
 other apps) and run isolated (WebAssembly or a separate process). The API is documented per app and
 versioned; an extension never edits core crates.
+
+## 11. Module admission: education, research and enterprise from the architecture
+
+Status: added 2026-12-10 (Daniel's expansion directive, section 22). Applies to every new module
+or workspace in an Engineering app, and to a new application before it is announced. A module is
+**not** called complete because it compiles or shows results; the pull request that adds it
+fills this table in its description, each row with a link (test, file, run) or the word "none":
+
+| Dimension | What must exist | Evidence to link |
+|---|---|---|
+| Same engine | Students and professionals use the one implementation; no reduced "educational" solver, format or option set | the engine test run under all three experience profiles with identical output |
+| Explainability | Calculations record into `nodalia-trace` (steps, method, convergence, warnings, limits) and cite formulas from `nodalia-knowledge` where one exists | a test that reads the trace of a reference case |
+| Progressive examples | At least one Fundamentals example with an analytic solution and one University example, in the example manifest format (section 7) | manifest files in `nodalia-corpus` |
+| Validation | Which kind is claimed (code verification, solution verification, external tool, experiment) and a reference result with tolerance; corpus split fixed vs exploratory | reference test, corpus list with sha256 |
+| Research use | Deterministic with a seed, parameters and versions recorded, batch/parametric execution possible, results exportable without the GUI | CLI or API call and its recorded output |
+| Automation | Every user action is a command reachable from CLI, API and MCP | command list / parity test |
+| Professional use | Real files from outside our tools, kept without silent loss, and what a format will not keep is told before saving | per-file results (fixed corpus), save report |
+| Enterprise | Works offline with no mandatory server, configurable by managed settings, extensions isolated, no data leaves without consent | settings file, permission test |
+
+Rules that follow:
+
+- A row without evidence is written "planned" or "experimental" in the module's own matrix; the
+  module is not described as complete anywhere (README, website, release notes).
+- The explanation layer reads the engine's own trace. A module whose engine records nothing offers
+  no "Explain" affordance; it never reconstructs steps afterwards.
+- A new dependency on external software (GDAL, OCCT, FFmpeg, OpenModelica…) follows the
+  dependency standard (licence, maintenance, security, API stability, integration cost) and is
+  recorded in the module's matrix as a dependency, not as a Nodalia engine.
+- Learning-oriented material (examples, guided exercises) is built on the shipping engine and
+  checked by the same CI; sealed reference results follow section 6.
