@@ -11,6 +11,7 @@ only by pull request.
 
 | Crate | What it is | State |
 |---|---|---|
+| `nodalia-audit` | Append-only, hash-chained audit log: metadata only, tamper-evident, JSON Lines export | 0.1.0, unit-tested; no app uses it yet |
 
 Planned, not existing: `nodalia-identity`, `nodalia-org`, the event schema and the blob-store trait.
 
