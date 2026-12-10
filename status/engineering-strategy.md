@@ -44,7 +44,7 @@ threads through the coordinator.
 
 | Cross-cutting piece | Home | State (2026-12-10) |
 |---|---|---|
-| Calculation trace contract | `nodalia-trace` crate in getnodalia/abaco (the engineering core home, with `nodalia-units`, `nodalia-numerics`) | landed in abaco PR (this cycle); no engine records into it yet except `nodalia-knowledge` |
+| Calculation trace contract | `nodalia-trace` crate in getnodalia/abaco (the engineering core home, with `nodalia-units`, `nodalia-numerics`) | landed (abaco #62); `nodalia-numerics::traced` records bisection and Newton (abaco #64); no other engine and no UI yet |
 | Knowledge library (formulas) | `nodalia-knowledge` crate, same home | 15 formulas with sources, domains and reference examples; units/materials/constants stay in `nodalia-units` |
 | Experience profiles | contract in the standards; widget and state in `nodalia-design` | **specified, not implemented** |
 | Reproducible report contract | standards + `nodalia-trace` Markdown/JSON; export through Letra/Celdas/Lámina | **specified, not implemented** |
