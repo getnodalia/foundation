@@ -90,12 +90,12 @@ What a connector to Odoo, SAP, n8n or a script can count on, and what it cannot:
 
 ## Where the shared code lives
 
-[shared-libraries.md](../standards/shared-libraries.md) creates a shared repository only when two apps need the same code and it has no better home. The duplicated account, TOTP and MLS-wrapper code meets that test. The open choice is the home:
+[shared-libraries.md](../standards/shared-libraries.md) creates a shared repository only when two apps need the same code and it has no better home. The duplicated account, TOTP and MLS-wrapper code meets that test. **Decision (owner, 2026-12-10): everything shared for the enterprise apps lives in this repository, Foundation; no new repository is created.**
 
-- A new repository, `getnodalia/enterprise-core`, owning `nodalia-identity`, `nodalia-org`, `nodalia-audit`, the event-schema crate and the blob-store trait, consumed by git revision like the other shared crates. Recommended: it keeps the dependency direction clean (apps depend on it, it depends on no app) and gives the libraries their own release notes.
-- A branch of this repository like `nodalia/libs`. Cheaper to start, but that branch is generated from an upstream mirror and would mix hand-written code into it.
-
-Creating a repository is the owner's decision; nothing here assumes it. Until then, the extraction can be prepared inside Hito and Ágora behind module boundaries that match the future crates. Rules for any such crate: it never depends on an app, no two shared crates depend on each other in a cycle, and it carries its own tests and release notes.
+- Home: a branch of this repository, `nodalia/enterprise`, next to `nodalia/libs`, `nodalia/i18n` and `nodalia/fonts`. Unlike those it is not generated from an upstream mirror: it is hand-written, starts as an orphan branch with its own Cargo workspace, its own CI gate, tests and release notes, and changes only by pull request. Mixing it into `nodalia/libs` is ruled out because that branch is regenerated from the mirror and would overwrite it.
+- Contents: `nodalia-identity`, `nodalia-org`, `nodalia-audit`, the event-schema crate and the blob-store trait. Apps consume them by git revision, like the other shared crates.
+- Rules for every such crate: it never depends on an app, no two shared crates depend on each other in a cycle, and it carries its own tests and release notes. Cryptography uses maintained libraries, never primitives of our own.
+- Order: extract inside Hito and Ágora behind module boundaries that match the future crates, then move each module to the branch when both apps compile against it. `standards/shared-libraries.md` gets a row for the branch in the same pull request that creates it.
 
 ## Ranked next slices
 
@@ -120,12 +120,12 @@ Each slice moves one matrix row and says what evidence would move it.
 
 ## Open questions
 
-- Where the shared crates live (above); the owner decides whether a repository is created.
 - Whether a built-in identity provider is worth its maintenance cost, or "bring your own OIDC provider" is enough for every organisation size Nodalia targets.
 - How a person's several devices are verified when SSO, not a password, proves them: this ties to the planned verified device lists and safety numbers.
 - Whether documents are a feature of Ágora and Hito (a "space") or only references to Letra and Celdas files. This changes where the blob store is first used.
 
 ## Revision history
 
+- Revision 3 (2026-12-10): the owner decided that the shared crates live in Foundation (branch `nodalia/enterprise`), not in a new repository.
 - Revision 2 (2026-12-10): slice 1 (Hito webhook outbox) landed in Hito 0.11.0.
 - Revision 1 (2026-12-10): first version, written with the second post-quantum slice (Ágora 0.13.0, Hito 0.10.0) as the starting point.
