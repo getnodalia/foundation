@@ -3,7 +3,7 @@
 Every state here is backed by a PR, a CI run or a file in the repository; anything not verified
 says **pending**. Updated with each Foundation PR.
 
-Last update: 2026-12-09. App readiness numbers are in [apps.md](apps.md).
+Last update: 2026-12-09. App readiness numbers are in [apps.md](apps.md). Engineering strategy and differentiated maturity: [engineering-strategy.md](engineering-strategy.md), [engineering-maturity.md](engineering-maturity.md).
 
 ## Definitions
 
