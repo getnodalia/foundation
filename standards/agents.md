@@ -38,6 +38,10 @@ Optional: "Known traps", "Upstream" (for inherited code: the mirror branch and r
   who never saw the conversation.
 - Merge your own PR once its required checks pass and reviews are resolved; fix non-required
   failures afterwards.
+- Follow the [maintenance and quality policy](maintenance.md): review levels, P0-P3 severity, release gate. When
+  you finish a functional iteration, bump `iterations_since_audit` for the app in
+  `status/quality/registry.toml`; when an audit is due (the weekly issue in Foundation says so), do it before
+  new features. Never record a finding as fixed before the fix is merged and verified.
 - Never push tags, publish releases, change billing, add paid services, or touch signing secrets
   without the maintainer's explicit go-ahead.
 - Code, comments and commits in English; conventional commits where the repository uses them.

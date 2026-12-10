@@ -13,6 +13,7 @@ profile; this repository holds everything an app needs to build, test and releas
 | [`standards/security.md`](standards/security.md) | Reporting, secrets, supply chain, repository settings |
 | [`standards/dependencies.md`](standards/dependencies.md) | Licence allowlist, inherited code, the code vendored here |
 | [`standards/release.md`](standards/release.md) | Versioning and the release pipeline per platform |
+| [`standards/maintenance.md`](standards/maintenance.md) | Permanent quality policy: review levels, P0-P3 severity, audit cycle, release gate; state in [`status/quality/`](status/quality/README.md) |
 | [`standards/agents.md`](standards/agents.md) | What every `AGENTS.md` contains, and the rules every agent follows |
 | [`standards/ndl.md`](standards/ndl.md) | How apps consume the Nodalia Design Language |
 | [`standards/shared-libraries.md`](standards/shared-libraries.md) | Which shared libraries exist and when to add one |

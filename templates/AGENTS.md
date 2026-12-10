@@ -9,6 +9,7 @@ Engineering rules for every Nodalia repository: [getnodalia/foundation](https://
 [CI](https://github.com/getnodalia/foundation/blob/main/standards/ci.md),
 [security](https://github.com/getnodalia/foundation/blob/main/standards/security.md),
 [release](https://github.com/getnodalia/foundation/blob/main/standards/release.md),
+[maintenance and quality](https://github.com/getnodalia/foundation/blob/main/standards/maintenance.md),
 [NDL](https://github.com/getnodalia/foundation/blob/main/standards/ndl.md)).
 
 ## What this is
