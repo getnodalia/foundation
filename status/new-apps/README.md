@@ -22,8 +22,9 @@ An app leaves "foundations" only when its dossier is accepted by Daniel and thes
    placeholder release is published as a product; the first release needs that milestone.
 4. The maturity matrix (A coverage, B real work, C evidence) is created in the app repository at
    the first commit, with every cell `P` or `–`.
-5. Name, portrait icon and accent are confirmed by Daniel. The names and figures below are
-   proposals; none is final.
+5. Name, portrait icon and accent: Daniel delegated the choice on 2026-12-10, so Atlas (Mercator),
+   Onda (Helmholtz) and Relieve (Dürer) are the working choices; artwork and accents are made in
+   `nodalia-design`.
 
 Intensity: about 5 % of effort across the three together, Atlas first. Foundations means types,
 file readers, a CLI and tests, not an interface, until the gate passes. An app thread that is
