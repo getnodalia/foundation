@@ -95,6 +95,7 @@ What a connector to Odoo, SAP, n8n or a script can count on, and what it cannot:
 - Home: a branch of this repository, `nodalia/enterprise`, next to `nodalia/libs`, `nodalia/i18n` and `nodalia/fonts`. Unlike those it is not generated from an upstream mirror: it is hand-written, starts as an orphan branch with its own Cargo workspace, its own CI gate, tests and release notes, and changes only by pull request. Mixing it into `nodalia/libs` is ruled out because that branch is regenerated from the mirror and would overwrite it.
 - Contents: `nodalia-identity`, `nodalia-org`, `nodalia-audit`, the event-schema crate and the blob-store trait. Apps consume them by git revision, like the other shared crates.
 - Rules for every such crate: it never depends on an app, no two shared crates depend on each other in a cycle, and it carries its own tests and release notes. Cryptography uses maintained libraries, never primitives of our own.
+- Created 2026-12-10 with its first crate, `nodalia-audit` (hash-chained audit log, 13 tests; no app uses it yet).
 - Order: extract inside Hito and Ágora behind module boundaries that match the future crates, then move each module to the branch when both apps compile against it. `standards/shared-libraries.md` gets a row for the branch in the same pull request that creates it.
 
 ## Ranked next slices
