@@ -13,6 +13,10 @@ Engineering rules for every Nodalia repository: [getnodalia/foundation](https://
 The `nodalia/enterprise` branch of getnodalia/foundation: hand-written Rust crates shared by
 Ágora, Hito and the other enterprise apps. See `README.md` for the crates and `status/enterprise-infrastructure.md` on `main` for the design.
 
+## Architecture
+
+One Cargo workspace, one crate per directory under `crates/`. `nodalia-audit` is the first; the planned ones are in `README.md`.
+
 ## Rules
 
 - Never crash: no `unwrap`, `expect`, `panic!`, `todo!`, `unimplemented!`, `unreachable!` or `unsafe` outside tests (workspace lints, `-D warnings`). Input from outside is hostile: bound sizes, return errors.
@@ -28,3 +32,7 @@ The `nodalia/enterprise` branch of getnodalia/foundation: hand-written Rust crat
 ```bash
 cargo fmt --all -- --check && cargo clippy --workspace --all-targets --locked -- -D warnings && cargo test --workspace --locked
 ```
+
+## Release
+
+There is no release process yet. Apps pin a crate by git revision of this branch. Each crate keeps its version in `Cargo.toml` and says in `README.md` what has not been verified.
