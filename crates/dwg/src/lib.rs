@@ -141,7 +141,7 @@ mod native {
             ));
         }
         written.map_err(|e| format!("DWG→DXF: {e}"))?;
-        Ok((add_header_vars(out.buf, &doc.header), notes))
+        Ok((add_header_vars(out.buf, doc.version, &doc.header), notes))
     }
 
     /// acadrust 0.6.6's ASCII writer treats a caret followed by a literal space as already
@@ -848,25 +848,134 @@ mod native {
         dropped
     }
 
-    /// Header variables the DWG reader fills in but acadrust's DXF writer (0.6.3) leaves out of
-    /// the HEADER section: (name, group code, value).
-    fn unwritten_header_vars(h: &acadrust::document::HeaderVariables) -> [(&'static str, i32, String); 7] {
-        [
+    /// One header variable as DXF groups: the group codes and their values, as text.
+    type Groups = Vec<(i32, String)>;
+
+    fn int(code: i32, v: impl ToString) -> Groups {
+        vec![(code, v.to_string())]
+    }
+
+    fn flag(code: i32, v: bool) -> Groups {
+        int(code, i32::from(v))
+    }
+
+    fn real(code: i32, v: f64) -> Groups {
+        int(code, v)
+    }
+
+    fn text(code: i32, v: &str) -> Groups {
+        int(code, v)
+    }
+
+    fn point2(v: acadrust::types::Vector2) -> Groups {
+        vec![(10, v.x.to_string()), (20, v.y.to_string())]
+    }
+
+    fn point3(v: acadrust::types::Vector3) -> Groups {
+        vec![(10, v.x.to_string()), (20, v.y.to_string()), (30, v.z.to_string())]
+    }
+
+    /// Header variables the DWG reader fills in but acadrust's DXF writer (0.6.6) leaves out of
+    /// the HEADER section: (name, the version that first holds it, its groups). A variable older
+    /// than the file's version is not listed: the reader leaves it at acadrust's default there,
+    /// and reporting that default would claim a value the file never had.
+    fn unwritten_header_vars(h: &acadrust::document::HeaderVariables) -> Vec<(&'static str, acadrust::DxfVersion, Groups)> {
+        use acadrust::DxfVersion::{AC1012, AC1015, AC1021, AC1027};
+        vec![
             // DWG holds radians; `$ANGBASE` is in degrees.
-            ("$ANGBASE", 50, h.angle_base.to_degrees().to_string()),
-            ("$ANGDIR", 70, h.angle_direction.to_string()),
-            ("$FILLETRAD", 40, h.fillet_radius.to_string()),
-            ("$CHAMFERA", 40, h.chamfer_distance_a.to_string()),
-            ("$CHAMFERB", 40, h.chamfer_distance_b.to_string()),
-            ("$ELEVATION", 40, h.elevation.to_string()),
-            ("$THICKNESS", 40, h.thickness.to_string()),
+            ("$ANGBASE", AC1012, real(50, h.angle_base.to_degrees())),
+            ("$ANGDIR", AC1012, int(70, h.angle_direction)),
+            ("$FILLETRAD", AC1012, real(40, h.fillet_radius)),
+            ("$CHAMFERA", AC1012, real(40, h.chamfer_distance_a)),
+            ("$CHAMFERB", AC1012, real(40, h.chamfer_distance_b)),
+            ("$ELEVATION", AC1012, real(40, h.elevation)),
+            ("$THICKNESS", AC1012, real(40, h.thickness)),
+            ("$CHAMFERC", AC1012, real(40, h.chamfer_length)),
+            ("$CHAMFERD", AC1012, real(40, h.chamfer_angle)),
+            ("$USERI1", AC1012, int(70, h.user_int1)),
+            ("$USERI2", AC1012, int(70, h.user_int2)),
+            ("$USERI3", AC1012, int(70, h.user_int3)),
+            ("$USERI4", AC1012, int(70, h.user_int4)),
+            ("$USERI5", AC1012, int(70, h.user_int5)),
+            ("$USERR1", AC1012, real(40, h.user_real1)),
+            ("$USERR2", AC1012, real(40, h.user_real2)),
+            ("$USERR3", AC1012, real(40, h.user_real3)),
+            ("$USERR4", AC1012, real(40, h.user_real4)),
+            ("$USERR5", AC1012, real(40, h.user_real5)),
+            ("$USRTIMER", AC1012, flag(70, h.user_timer)),
+            ("$SHADEDGE", AC1012, int(70, h.shade_edge)),
+            ("$SHADEDIF", AC1012, int(70, h.shade_diffuse)),
+            ("$LIMCHECK", AC1012, flag(70, h.limit_check)),
+            ("$PLIMMIN", AC1012, point2(h.paper_space_limits_min)),
+            ("$PLIMMAX", AC1012, point2(h.paper_space_limits_max)),
+            ("$PEXTMIN", AC1012, point3(h.paper_space_extents_min)),
+            ("$PEXTMAX", AC1012, point3(h.paper_space_extents_max)),
+            ("$PINSBASE", AC1012, point3(h.paper_space_insertion_base)),
+            ("$UCSNAME", AC1012, text(2, &h.model_space_ucs_name)),
+            ("$PUCSNAME", AC1012, text(2, &h.paper_space_ucs_name)),
+            ("$PUCSORG", AC1012, point3(h.paper_space_ucs_origin)),
+            ("$PUCSXDIR", AC1012, point3(h.paper_space_ucs_x_axis)),
+            ("$PUCSYDIR", AC1012, point3(h.paper_space_ucs_y_axis)),
+            ("$DIMASO", AC1012, flag(70, h.associate_dimensions)),
+            ("$DIMSHO", AC1012, flag(70, h.update_dimensions_while_dragging)),
+            ("$DIMBLK", AC1012, text(1, &h.dim_arrow_block)),
+            ("$DIMBLK1", AC1012, text(1, &h.dim_arrow_block1)),
+            ("$DIMBLK2", AC1012, text(1, &h.dim_arrow_block2)),
+            ("$MENU", AC1012, text(1, &h.menu_name)),
+            ("$TREEDEPTH", AC1012, int(70, h.tree_depth)),
+            ("$PROXYGRAPHICS", AC1012, int(70, h.proxy_graphics)),
+            ("$CMLJUST", AC1012, int(70, h.multiline_justification)),
+            ("$CMLSCALE", AC1012, real(40, h.multiline_scale)),
+            ("$DIMUPT", AC1015, flag(70, h.dim_user_positioned_text)),
+            ("$DIMALTRND", AC1015, real(40, h.dim_alt_rounding)),
+            ("$DIMAZIN", AC1015, int(70, h.dim_alt_zero_suppression)),
+            ("$DIMLDRBLK", AC1015, text(1, &h.dim_leader_arrow_block)),
+            ("$UCSBASE", AC1015, text(2, &h.ucs_base)),
+            ("$UCSORTHOVIEW", AC1015, int(70, h.ucs_ortho_view)),
+            ("$PUCSORTHOVIEW", AC1015, int(70, h.paper_ucs_ortho_view)),
+            ("$CEPSNTYPE", AC1015, int(380, h.current_plotstyle_type)),
+            ("$ENDCAPS", AC1015, int(280, h.end_caps)),
+            ("$JOINSTYLE", AC1015, int(280, h.join_style)),
+            ("$EXTNAMES", AC1015, flag(290, h.extended_names)),
+            ("$XEDIT", AC1015, flag(290, h.xedit)),
+            ("$OLESTARTUP", AC1015, flag(290, h.ole_startup)),
+            ("$INDEXCTL", AC1015, int(280, h.index_control)),
+            ("$SORTENTS", AC1015, int(280, h.sort_entities)),
+            ("$HIDETEXT", AC1015, int(280, h.hide_text)),
+            ("$DIMASSOC", AC1015, int(280, h.dimension_associativity)),
+            ("$PSVPSCALE", AC1015, real(40, h.viewport_scale_factor)),
+            ("$STYLESHEET", AC1015, text(7, &h.stylesheet)),
+            ("$PROJECTNAME", AC1015, text(1, &h.project_name)),
+            ("$HALOGAP", AC1021, int(280, h.halo_gap)),
+            ("$OBSCOLOR", AC1021, int(70, h.obscured_color)),
+            ("$OBSLTYPE", AC1021, int(280, h.obscured_linetype)),
+            ("$INTERSECTIONDISPLAY", AC1021, int(290, h.intersection_display)),
+            ("$INTERSECTIONCOLOR", AC1021, int(70, h.intersection_color)),
+            ("$CAMERADISPLAY", AC1021, flag(290, h.camera_display)),
+            ("$CAMERAHEIGHT", AC1021, real(40, h.camera_height)),
+            ("$LENSLENGTH", AC1021, real(40, h.lens_length)),
+            ("$STEPSPERSEC", AC1021, real(40, h.steps_per_second)),
+            ("$STEPSIZE", AC1021, real(40, h.step_size)),
+            ("$LOFTANG1", AC1021, real(40, h.loft_angle1)),
+            ("$LOFTANG2", AC1021, real(40, h.loft_angle2)),
+            ("$LOFTMAG1", AC1021, real(40, h.loft_magnitude1)),
+            ("$LOFTMAG2", AC1021, real(40, h.loft_magnitude2)),
+            ("$LOFTPARAM", AC1021, int(70, h.loft_param)),
+            ("$LOFTNORMALS", AC1021, int(280, h.loft_normals)),
+            ("$LATITUDE", AC1021, real(40, h.latitude)),
+            ("$LONGITUDE", AC1021, real(40, h.longitude)),
+            ("$NORTHDIRECTION", AC1021, real(40, h.north_direction)),
+            ("$TIMEZONE", AC1021, int(70, h.timezone)),
+            ("$SHADOWPLANELOCATION", AC1021, real(40, h.shadow_plane_location)),
+            ("$REQUIREDVERSIONS", AC1027, int(160, h.required_versions)),
         ]
     }
 
-    /// Add the [`unwritten_header_vars`] to the HEADER section of acadrust's DXF text, before its
-    /// ENDSEC; a variable the writer already wrote is left alone. Text of another layout than
-    /// acadrust's (`  0\r\nSECTION\r\n  2\r\nHEADER\r\n` … `  0\r\nENDSEC\r\n`) is returned unchanged.
-    fn add_header_vars(mut dxf: Vec<u8>, h: &acadrust::document::HeaderVariables) -> Vec<u8> {
+    /// Add the [`unwritten_header_vars`] the file's version holds to the HEADER section of
+    /// acadrust's DXF text, before its ENDSEC; a variable the writer already wrote is left alone.
+    /// Text of another layout than acadrust's (`  0\r\nSECTION\r\n  2\r\nHEADER\r\n` …
+    /// `  0\r\nENDSEC\r\n`) is returned unchanged.
+    fn add_header_vars(mut dxf: Vec<u8>, version: acadrust::DxfVersion, h: &acadrust::document::HeaderVariables) -> Vec<u8> {
         const START: &[u8] = b"  0\r\nSECTION\r\n  2\r\nHEADER\r\n";
         const END: &[u8] = b"\r\n  0\r\nENDSEC\r\n";
         if !dxf.starts_with(START) {
@@ -875,10 +984,18 @@ mod native {
         let Some(end) = dxf.windows(END.len()).position(|w| w == END).map(|p| p + 2) else { return dxf };
         let section = dxf.get(..end).unwrap_or_default();
         let mut add = String::new();
-        for (name, code, value) in unwritten_header_vars(h) {
+        for (name, since, groups) in unwritten_header_vars(h) {
             let written = section.windows(name.len() + 2).any(|w| w.starts_with(name.as_bytes()) && w.ends_with(b"\r\n"));
-            if !written && value.parse::<f64>().is_ok_and(f64::is_finite) {
-                add.push_str(&format!("  9\r\n{name}\r\n{code:>3}\r\n{value}\r\n"));
+            // A number the DXF text can't hold (NaN, infinity) or a line break inside a name
+            // would corrupt the section, so the variable is left out.
+            let sound = groups.iter().all(|(code, v)| {
+                if matches!(code, 1 | 2 | 7) { !v.contains(['\r', '\n']) } else { *code >= 160 || v.parse::<f64>().is_ok_and(f64::is_finite) }
+            });
+            if !written && version >= since && sound {
+                add.push_str(&format!("  9\r\n{name}\r\n"));
+                for (code, value) in groups {
+                    add.push_str(&format!("{code:>3}\r\n{value}\r\n"));
+                }
             }
         }
         dxf.splice(end..end, add.into_bytes());
