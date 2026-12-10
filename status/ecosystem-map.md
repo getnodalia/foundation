@@ -42,7 +42,7 @@ are claimed nowhere.
 | Engineering | Ábaco, Vortia, Torno, Forja, Circuito, Nexo, Atlas (new) | `nodalia-{units,numerics,aerospace,trace,knowledge}` in `abaco`; `nodalia-theme` `engineering` feature in `nodalia-design`; contracts in [engineering-contracts.md](../standards/engineering-contracts.md) |
 | Office | Letra, Celdas, Lámina, Papel | `nodalia-i18n`, `nodalia-fonts`, office Home/Preferences in `nodalia-design` |
 | Creator | Lienzo, Pluma, Luz, Pliego, Trama, Ánima, Pulso, Toma, Orbe, Onda (new), Relieve (new) | `nodalia_theme::creator` in `nodalia-design` |
-| Enterprise | Ágora, Hito | MLS stack, `hito-client`; see [enterprise-integration.md](enterprise-integration.md) |
+| Enterprise | Ágora, Hito | MLS stack, `hito-client`; see [enterprise-integration.md](enterprise-integration.md) and, for the shared-infrastructure design, [enterprise-infrastructure.md](enterprise-infrastructure.md) |
 | Development | Código, Lumbre, Guardian | Lumbre is the local-inference layer other apps may use, never a requirement |
 | Personal and system | Buzón, Brújula, Vinilo, Tienda, Nodalix OS, Nodalia Launcher | `nodalia-gtk`, `nodalia-update` |
 
@@ -88,7 +88,7 @@ Maturity is stated per area there (15 axes); here only the headline stage.
 | App | Owns | Version on main |
 |---|---|---|
 | Letra, Celdas, Lámina, Papel | documents, workbooks (BI/ETL planned), presentations, PDF | see [apps.md](apps.md) |
-| Ágora, Hito | encrypted chat and calls (planned), projects and planning | 0.12.0, 0.9.0 |
+| Ágora, Hito | encrypted chat and basic calls (level 2, tested on loopback only), projects and planning | 0.13.0, 0.10.0 |
 | Código | editor and IDE | see `codigo` |
 | Lumbre | local AI runtime | 0.1.0 |
 | Guardian | review bot | Python, see `guardian` |
@@ -185,4 +185,4 @@ only multi-app flow with evidence is Ágora/Hito.
 | relieve | empty | reused for 3D creation |
 | balance, bitacora, empuje, ensamble, lazo, malla, mecanismo, orbita, perfil, rumbo | empty, private, created 2026-11-14, no description (`bitacora` answered the GitHub API with a renamed-or-transferred redirect error, so it may have moved) | purpose unrecorded; ask before using or renaming |
 
-Revision history: 1 (2026-12-10) first version.
+Revision history: 1 (2026-12-10) first version; 2 (2026-12-10) Enterprise row: versions and the state of calls, link to enterprise-infrastructure.md.
