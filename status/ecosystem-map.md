@@ -88,7 +88,7 @@ Maturity is stated per area there (15 axes); here only the headline stage.
 | App | Owns | Version on main |
 |---|---|---|
 | Letra, Celdas, Lámina, Papel | documents, workbooks (BI/ETL planned), presentations, PDF | see [apps.md](apps.md) |
-| Ágora, Hito | encrypted chat and basic calls (level 2, tested on loopback only), projects and planning | 0.13.0, 0.10.0 |
+| Ágora, Hito | encrypted chat and basic calls (level 2, tested on loopback only), projects and planning | 0.13.0, 0.11.0 |
 | Código | editor and IDE | see `codigo` |
 | Lumbre | local AI runtime | 0.1.0 |
 | Guardian | review bot | Python, see `guardian` |

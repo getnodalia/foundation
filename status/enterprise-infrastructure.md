@@ -17,7 +17,7 @@ These come from the owner's brief and from how the two apps already work. A desi
 
 ## What exists today, by domain
 
-Levels are those of the app matrices at the time of writing (Ágora 0.13.0, Hito 0.10.0). "Shared" says whether the two apps use one piece of code or two copies.
+Levels are those of the app matrices at the time of writing (Ágora 0.13.0, Hito 0.11.0). "Shared" says whether the two apps use one piece of code or two copies.
 
 | Domain | Ágora | Hito | Shared | Gap that matters |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Levels are those of the app matrices at the time of writing (Ágora 0.13.0, Hito
 | Versions | none for messages or files | optimistic revision on tasks only | n/a | no history of edits or file versions |
 | Audit | none (0) | per-project activity metadata (1) | n/a | no workspace audit log, no export |
 | Notifications | generic desktop notice, opt-in (2) | desktop notices (2) | two copies | no preferences, no push, no do-not-disturb |
-| Automation | none (0) | outbound signed webhooks, one attempt, no queue (3) | n/a | no rules, no retries, no delivery log |
+| Automation | none (0) | outbound signed webhooks with a persistent outbox and retries, no rules (3) | n/a | no rules; the delivery log has no desktop view |
 | Integrations | inbound signed webhooks, GitHub events, Hito notices (3) | outbound webhooks, API tokens without scopes (3) | one signed-webhook contract | no scoped tokens, no documented public API |
 | Encryption and its upgrade path | MLS, hybrid post-quantum for new conversations, downgrade detection (3) | same (3) | two copies of the MLS wrapper | classical signatures and TLS, no migration of old groups |
 
@@ -101,7 +101,7 @@ Creating a repository is the owner's decision; nothing here assumes it. Until th
 
 Each slice moves one matrix row and says what evidence would move it.
 
-1. **Persistent outbox with retries and a delivery log** (Hito, then Ágora's own outbound needs). Unblocks reliable integrations. Evidence: a test that kills the receiver, restarts it and sees exactly one delivery.
+1. **Persistent outbox with retries and a delivery log** (Hito done in 0.11.0, `tests/outbox.rs`; Ágora's own outbound needs remain). Unblocks reliable integrations. Evidence: a test that kills the receiver, restarts it and sees exactly one delivery.
 2. **Workspace audit log** (Hito first). Hash-chained, exportable, metadata only. Evidence: tamper test (change a row, verification fails), export round trip, an admin-only read.
 3. **Extract identity and TOTP into one crate**, give Hito recovery from it. Evidence: both servers pass the same test suite against the crate, and the drift row in [enterprise-integration.md](enterprise-integration.md) closes.
 4. **Scoped, expiring API tokens** with an OpenAPI description. Evidence: a test per scope, and a connector example that uses only the contract.
@@ -127,4 +127,5 @@ Each slice moves one matrix row and says what evidence would move it.
 
 ## Revision history
 
+- Revision 2 (2026-12-10): slice 1 (Hito webhook outbox) landed in Hito 0.11.0.
 - Revision 1 (2026-12-10): first version, written with the second post-quantum slice (Ágora 0.13.0, Hito 0.10.0) as the starting point.
