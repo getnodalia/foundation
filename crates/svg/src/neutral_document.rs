@@ -298,6 +298,8 @@ struct Walker<'a> {
     /// Byte range of every element that has an `id`.
     ids: HashMap<String, (usize, usize)>,
     use_depth: usize,
+    /// The ranges of the elements being drawn through a `<use>`: naming one again is a cycle.
+    active: Vec<(usize, usize)>,
     uses: usize,
     /// Inside a `<use>`, a `<symbol>` is drawn like a group instead of skipped.
     symbol_ok: bool,
@@ -484,7 +486,7 @@ impl Walker<'_> {
     fn use_element(&mut self, e: &BytesStart<'_>) -> Result<(), Error> {
         let target = attr(e, b"href").or_else(|| attr(e, b"xlink:href"));
         let range = target.as_deref().and_then(|h| h.trim().strip_prefix('#')).and_then(|id| self.ids.get(id)).copied();
-        let Some((from, to)) = range.filter(|_| self.use_depth < MAX_USE_DEPTH) else {
+        let Some((from, to)) = range.filter(|r| self.use_depth < MAX_USE_DEPTH && !self.active.contains(r)) else {
             self.note(Skipped::Use);
             return Ok(());
         };
@@ -498,10 +500,12 @@ impl Walker<'_> {
         self.push(mul(mul(self.current(), own), at), paint);
         let (base, symbols, src) = (self.stack.len(), self.symbol_ok, self.src);
         self.use_depth += 1;
+        self.active.push((from, to));
         self.symbol_ok = true;
         let result = src.get(from..to).map_or(Ok(()), |part| self.run(part, base));
         self.symbol_ok = symbols;
         self.use_depth -= 1;
+        self.active.pop();
         self.stack.truncate(base - 1);
         self.paints.truncate(base - 1);
         result
@@ -645,6 +649,7 @@ pub fn visit(text: &str, sink: &mut dyn FnMut(Event) -> Result<(), Error>) -> Re
         src: text,
         ids,
         use_depth: 0,
+        active: Vec::new(),
         uses: 0,
         symbol_ok: false,
         sink,
@@ -827,6 +832,13 @@ mod tests {
         let d = import(svg).unwrap();
         assert_eq!(d.shapes.len(), 1);
         assert_eq!(d.shapes[0].stroke, None);
+    }
+    #[test]
+    fn a_use_that_leads_back_to_itself_is_left_out_not_an_error() {
+        let svg = r##"<svg><g id="a"><use href="#b"/><use href="#b"/><use href="#b"/></g><g id="b"><use href="#a"/><use href="#a"/><use href="#a"/><circle r="1"/></g><use href="#a"/><use href="#b"/></svg>"##;
+        let d = import(svg).unwrap();
+        assert!(d.shapes.len() < 100, "{}", d.shapes.len());
+        assert!(d.skipped.get(&Skipped::Use).is_some_and(|n| *n > 0));
     }
     #[test]
     fn use_expansion_bombs_are_refused() {
