@@ -1,0 +1,7 @@
+# Math font for the Nodalia apps (opt-in, native builds). Same format as fonts/manifest.txt:
+#   family | style | file (relative to the repo root) | scripts (ISO 15924, comma-separated) | licence | licence file | sha256 | source
+# Lines starting with '#' and blank lines are ignored. Apps that read only fonts/manifest.txt or
+# fonts/latin-manifest.txt do NOT get this font; an app that lays out equations opts in by also
+# reading this file from its build.rs (see docs/integration.md). The face carries an OpenType MATH
+# table (constants, size variants, glyph assemblies), which equation layout needs.
+STIX Two Math | Regular | fonts/stix-two-math/STIXTwoMath-Regular.otf | Zmth,Latn,Grek | OFL-1.1 | fonts/stix-two-math/OFL.txt | 3a5f3f26f40d5698b3c62dd085d48d6663696a3f80825aab8b553d5097518e8c | https://github.com/stipub/stixfonts/tree/744a22a4dd626cd14d75728aef34fc8ad7c85db0/fonts/static_otf
