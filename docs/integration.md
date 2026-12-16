@@ -189,6 +189,10 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
 `fonts/simplified-chinese-manifest.txt` uses the same eight-field format and parser, but it is a
 separate opt-in input. Read it only for non-wasm builds, after the main manifest has been parsed:
 
+`fonts/math-manifest.txt` is the same kind of native-only opt-in for one math face (STIX Two
+Math, with an OpenType MATH table). The Office apps read it for equation layout; a consumer
+without it falls back to fixed proportions with a text face, so it is never required.
+
 - **Native builds only.** Never read it from a wasm branch and never add its row to `WEB_FONTS`.
   Native builds that do not opt in embed no added bytes.
 - **Missing file is compatible.** An older nodalia-fonts checkout without the optional manifest is

@@ -1776,3 +1776,38 @@ fn all_latin_licences_match_the_reviewed_upstream_catalog() {
         assert_eq!(hex, hash, "{path}: complete upstream licence changed");
     }
 }
+
+/// The opt-in math manifest: one face with an OpenType MATH table, for equation layout in the
+/// Office apps. Native-only like the Chinese one, and outside `FONTS` and the embed payload.
+const MATH_MANIFEST: &str = "fonts/math-manifest.txt";
+
+#[test]
+fn math_opt_in_row_is_exact_hashed_and_not_in_the_default_manifest() {
+    let entries = optional_entries(MATH_MANIFEST);
+    assert_eq!(entries.len(), 1, "{MATH_MANIFEST} must hold exactly the one reviewed math row");
+    let e = &entries[0];
+    assert_eq!(e.family, "STIX Two Math");
+    assert_eq!(e.style, "Regular");
+    assert_eq!(e.file, "fonts/stix-two-math/STIXTwoMath-Regular.otf");
+    assert_eq!(e.licence, "OFL-1.1");
+    assert_eq!(e.licence_file, "fonts/stix-two-math/OFL.txt");
+    assert_eq!(
+        e.source,
+        "https://github.com/stipub/stixfonts/tree/744a22a4dd626cd14d75728aef34fc8ad7c85db0/fonts/static_otf"
+    );
+    let data = bytes_from_entry(e);
+    assert_eq!(hex_digest(&Sha256::digest(&data)), e.sha256, "{}: the file changed", e.file);
+    assert!(data.len() <= 2 * 1024 * 1024, "{}: {} bytes", e.file, data.len());
+    assert!(
+        data.windows(4).take(4096).any(|w| w == b"MATH"),
+        "{}: no MATH table in the table directory",
+        e.file
+    );
+    let licence = std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file)).unwrap();
+    assert!(licence.contains("SIL OPEN FONT LICENSE Version 1.1"));
+    assert!(licence.contains("The STIX Fonts Project Authors"));
+    assert!(!FONTS.iter().any(|f| f.family == e.family.as_str()));
+    let default =
+        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt")).unwrap();
+    assert!(!default.contains("STIX"), "the default font manifest must not list the math face");
+}
