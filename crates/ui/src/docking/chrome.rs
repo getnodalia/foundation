@@ -6,7 +6,9 @@
 use std::sync::Arc;
 
 use egui::{
-    Color32, Context, FontId, Galley, Id, Key, LayerId, Order, Pos2, Rect, Response, Sense, Stroke, StrokeKind, Ui, Vec2, WidgetText, pos2, vec2,
+    Color32, Context, FontId, Galley, Id, Key, LayerId, Order, Pos2, Rect, Response, Sense, Shadow, Shape, Stroke, StrokeKind, Ui, Vec2, WidgetText,
+    layers::{PaintList, ShapeIdx},
+    pos2, vec2,
 };
 
 use super::{DockStyle, PanelLimits, resize::AnchoredResize};
@@ -28,6 +30,11 @@ pub struct ChromeStyle {
     /// Painted under the contents, so the window stays opaque when the contents are not.
     pub background: Color32,
     pub stroke: Stroke,
+    /// Corner radius of the frame. Above zero, everything the contents paint into the frame's
+    /// corners is rounded to fit inside it (see [`round_corners`]).
+    pub radius: f32,
+    /// Drawn under the frame; [`Shadow::NONE`] draws none.
+    pub shadow: Shadow,
     pub title_background: Color32,
     pub text: Color32,
     pub weak_text: Color32,
@@ -50,6 +57,8 @@ impl ChromeStyle {
         Self {
             background: visuals.window_fill,
             stroke: visuals.window_stroke,
+            radius: 0.0,
+            shadow: Shadow::NONE,
             title_background: visuals.extreme_bg_color,
             text: visuals.text_color(),
             weak_text: visuals.weak_text_color(),
@@ -64,6 +73,8 @@ impl ChromeStyle {
         Self {
             background: style.floating_background,
             stroke: style.floating_stroke,
+            radius: style.floating_radius,
+            shadow: style.floating_shadow,
             title_background: style.tab_background,
             text: style.text,
             weak_text: style.inactive_text,
@@ -72,6 +83,43 @@ impl ChromeStyle {
             font: style.font.clone(),
             right_to_left: style.right_to_left,
         }
+    }
+}
+
+/// Round the corners of every rectangle painted from `first` to `last` that reaches into a corner
+/// of `frame`, so nothing the contents paint (a title bar, a tab strip, a panel's back) squares
+/// a frame of corner `radius`. A rectangle set in from the corner gets the smaller radius that
+/// keeps it inside the frame's curve; one that is already rounder is left as it is.
+pub fn round_corners(list: &mut PaintList, first: ShapeIdx, last: ShapeIdx, frame: Rect, radius: f32) {
+    for index in first.0..=last.0 {
+        list.mutate_shape(ShapeIdx(index), |clipped| round_shape(&mut clipped.shape, frame, radius, 0));
+    }
+}
+
+fn round_shape(shape: &mut Shape, frame: Rect, radius: f32, depth: u8) {
+    match shape {
+        Shape::Rect(rect) => {
+            let inner = rect.rect;
+            // How far the rectangle's corner is set in from the frame's, per corner; a hairline
+            // outside (an outline drawn around the frame) counts as on it.
+            let fit = |dx: f32, dy: f32, current: u8| {
+                let inset = dx.max(dy).max(0.0);
+                if dx < -1.5 || dy < -1.5 || inset >= radius {
+                    return current;
+                }
+                // Bounded by the clamp, so the cast cannot wrap.
+                #[allow(clippy::cast_possible_truncation, clippy::cast_sign_loss)]
+                let wanted = (radius - inset).round().clamp(0.0, 255.0) as u8;
+                current.max(wanted)
+            };
+            let corners = &mut rect.corner_radius;
+            corners.nw = fit(inner.left() - frame.left(), inner.top() - frame.top(), corners.nw);
+            corners.ne = fit(frame.right() - inner.right(), inner.top() - frame.top(), corners.ne);
+            corners.sw = fit(inner.left() - frame.left(), frame.bottom() - inner.bottom(), corners.sw);
+            corners.se = fit(frame.right() - inner.right(), frame.bottom() - inner.bottom(), corners.se);
+        }
+        Shape::Vec(shapes) if depth < 8 => shapes.iter_mut().for_each(|shape| round_shape(shape, frame, radius, depth + 1)),
+        _ => {}
     }
 }
 
@@ -234,14 +282,21 @@ impl<'a> FloatingFrame<'a> {
             // Drawn at `rect` itself, also in egui's first (sizing) pass of a new area.
             ui.set_min_size(rect.size());
             ui.allocate_rect(rect, Sense::hover());
-            ui.painter().rect_filled(rect, 0.0, style.background);
+            let radius = if style.radius.is_finite() { style.radius.clamp(0.0, rect.size().min_elem() / 2.0) } else { 0.0 };
+            if style.shadow != Shadow::NONE {
+                ui.painter().add(style.shadow.as_shape(rect, radius));
+            }
+            let first = ui.painter().rect_filled(rect, radius, style.background);
             let contents = if self.resizable && self.reserve_top_resize_band {
                 Rect::from_min_max(pos2(rect.left(), (rect.top() + RESIZE_BAND).min(rect.bottom())), rect.max)
             } else {
                 rect
             };
             let inner = add_contents(ui, contents);
-            ui.painter().rect_stroke(rect, 0.0, style.stroke, StrokeKind::Outside);
+            let last = ui.painter().rect_stroke(rect, radius, style.stroke, StrokeKind::Outside);
+            if radius > 0.0 {
+                ctx.graphics_mut(|layers| round_corners(layers.entry(ui.layer_id()), first, last, rect, radius));
+            }
             let (resized, resize_started, handles) = if self.resizable { self.handles(ui, rect, bounds, style) } else { (None, None, Vec::new()) };
             FrameResponse { inner, rect, layer: Self::layer(self.id), resized, resize_started, handles }
         });
@@ -640,5 +695,44 @@ mod compatibility_tests {
             // Audit result: legacy targets do NOT meet a 24-by-24 logical-pixel target.
             assert!(hit.width() < 24.0 || hit.height() < 24.0);
         }
+    }
+
+    /// What a rounded frame's contents paint into its corners is rounded with it; a square frame
+    /// (the default) leaves every rectangle as painted.
+    #[test]
+    fn a_rounded_frame_rounds_what_its_contents_paint_into_its_corners() {
+        use egui::{CornerRadius, RawInput};
+        let rect = Rect::from_min_size(pos2(40.0, 40.0), vec2(200.0, 160.0));
+        let corners = |radius: f32| {
+            let ctx = Context::default();
+            let input = || RawInput { screen_rect: Some(Rect::from_min_size(Pos2::ZERO, vec2(400.0, 400.0))), ..Default::default() };
+            let show = |ui: &mut Ui| {
+                let style = ChromeStyle { radius, ..ChromeStyle::from_ui(ui) };
+                FloatingFrame::new(Id::unique("rounded"), rect).resizable(false).show(ui.ctx(), &style, |ui, contents| {
+                    // A title strip across the top, a back set in 4 pt, and a swatch in the middle.
+                    let strip = Rect::from_min_max(contents.min, pos2(contents.right(), contents.top() + 20.0));
+                    ui.painter().rect_filled(strip, 0.0, Color32::RED);
+                    ui.painter().rect_filled(contents.shrink(4.0), 2.0, Color32::GREEN);
+                    ui.painter().rect_filled(Rect::from_center_size(contents.center(), vec2(20.0, 20.0)), 0.0, Color32::BLUE);
+                });
+            };
+            // A new area's first pass only sizes it: the second one paints.
+            ctx.run_ui(input(), show).textures_delta.clear();
+            let mut output = ctx.run_ui(input(), show);
+            output.textures_delta.clear();
+            let find = |fill: Color32| {
+                output.shapes.iter().find_map(|clipped| match &clipped.shape {
+                    Shape::Rect(shape) if shape.fill == fill => Some(shape.corner_radius),
+                    _ => None,
+                })
+            };
+            [find(Color32::RED), find(Color32::GREEN), find(Color32::BLUE)]
+        };
+        let round = corners(10.0);
+        assert_eq!(round[0], Some(CornerRadius { nw: 10, ne: 10, sw: 0, se: 0 }), "the strip takes the frame's top corners");
+        assert_eq!(round[1], Some(CornerRadius::same(6)), "a back set in 4 pt keeps inside the curve");
+        assert_eq!(round[2], Some(CornerRadius::ZERO), "nothing away from the corners changes");
+        let square = corners(0.0);
+        assert_eq!(square, [Some(CornerRadius::ZERO), Some(CornerRadius::same(2)), Some(CornerRadius::ZERO)]);
     }
 }
