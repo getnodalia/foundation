@@ -42,6 +42,9 @@ Optional: "Known traps", "Upstream" (for inherited code: the mirror branch and r
   you finish a functional iteration, bump `iterations_since_audit` for the app in
   `status/quality/registry.toml`; when an audit is due (the weekly issue in Foundation says so), do it before
   new features. Never record a finding as fixed before the fix is merged and verified.
+- Follow the [parity and superiority directive](parity-directive.md): a PR that implements, fixes or validates a
+  feature updates the matching rows of the repository's parity matrix in the same PR
+  ([schema](parity-matrix-schema.md)); the repository's matrix is the single source of truth.
 - Never push tags, publish releases, change billing, add paid services, or touch signing secrets
   without the maintainer's explicit go-ahead.
 - Code, comments and commits in English; conventional commits where the repository uses them.

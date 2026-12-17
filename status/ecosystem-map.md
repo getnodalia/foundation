@@ -9,7 +9,7 @@ that states a fact names where to check it; anything not read from a repository 
 Repository state in this revision was read on 2026-12-10 from the checkouts and the GitHub API
 (versions from each `Cargo.toml` on `main`; "empty" means no commit).
 
-Companion documents: [ecosystem.md](ecosystem.md) (migration and independence per repository),
+Companion documents: [parity-audit.md](parity-audit.md), [backlog.md](backlog.md), [dependencies.md](dependencies.md) (2026-12-17 directive), [ecosystem.md](ecosystem.md) (migration and independence per repository),
 [apps.md](apps.md) (Office and Creator readiness), [engineering-strategy.md](engineering-strategy.md)
 and [engineering-maturity.md](engineering-maturity.md) (Engineering), [enterprise-integration.md](enterprise-integration.md),
 [new-apps/](new-apps/) (pre-work for Atlas, Onda and Relieve), [../standards/oss-reuse.md](../standards/oss-reuse.md)

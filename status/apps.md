@@ -10,6 +10,10 @@ Levels for the evidence column: 0 none, 1 own synthetic tests only, 2 round trip
 3 files from the reference software or an open corpus, 4 reviewed by a person using the reference
 product. Every app below is at 1 or 2 unless its row says otherwise.
 
+> **2026-12-17:** these estimates come from matrices last reviewed in October and November and are
+> inherited from upstream projects; treat them as `legacy (not re-evaluated)` until each app re-scores
+> under [parity-matrix-schema.md](../standards/parity-matrix-schema.md). See [parity-audit.md](parity-audit.md).
+
 ## Office and Creator (priority apps)
 
 | App | Competitors | Version | Stage | Ready for real work (est.) | To beta (est. agent hours) | Evidence level | Main blockers | Last verified change |
