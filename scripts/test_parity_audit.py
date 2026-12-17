@@ -12,6 +12,9 @@ class ReviewDate(unittest.TestCase):
     def test_revision_line_falls_back_to_first_date(self):
         self.assertEqual(pa.review_date("Revisión 13 · 2026-12-10 · Vortia"), "2026-12-10")
 
+    def test_unrelated_date_is_not_a_review_date(self):
+        self.assertEqual(pa.review_date("Target: Lightroom 15.5 (2026-08-01)"), "undated")
+
     def test_undated(self):
         self.assertEqual(pa.review_date("# Title\n\nNo dates here."), "undated")
 

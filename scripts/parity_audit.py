@@ -13,10 +13,11 @@ import argparse
 import json
 import re
 import subprocess
+import urllib.parse
 
 MATRICES = ("docs/target-app-parity.md", "docs/parity.md", "docs/PARITY.md",
             "docs/industrial-parity.md", "docs/parity-matrix.md")
-DATE = re.compile(r"(20\d\d-\d\d-\d\d)")
+REVISION = re.compile(r"(?:revisi[oó]n|revision|matrix version|version)\b[^\n]{0,40}?(20\d\d-\d\d-\d\d)", re.I)
 REVIEWED = re.compile(r"(?:last )?reviewed:?\**\s*(20\d\d-\d\d-\d\d)", re.I)
 DEFAULT = ("letra,celdas,lamina,papel,lienzo,pluma,luz,toma,pulso,pliego,anima,trama,vortia,torno,"
            "forja,abaco,circuito,agora,hito,codigo,orbe,lumbre,guardian")
@@ -36,8 +37,21 @@ def gh(path, raw=False):
 
 def review_date(text):
     head = "\n".join(text.splitlines()[:14])
-    found = REVIEWED.search(head) or DATE.search(head)
+    found = REVIEWED.search(head) or REVISION.search(head)
     return found.group(1) if found else "undated"
+
+
+def count_open_prs(owner, repo):
+    total = 0
+    for page in range(1, 51):
+        data = gh(f"repos/{owner}/{repo}/pulls?state=open&per_page=100&page={page}")
+        if data is None:
+            return "?"
+        count = len(json.loads(data))
+        total += count
+        if count < 100:
+            return total
+    return f">{total}"
 
 
 def row(owner, repo):
@@ -45,9 +59,10 @@ def row(owner, repo):
     if info is None:
         return f"| {repo} | no access | | | | |"
     branch = json.loads(info)["default_branch"]
+    ref = urllib.parse.quote(branch, safe="")
     mats = []
     for path in MATRICES:
-        text = gh(f"repos/{owner}/{repo}/contents/{path}?ref={branch}", raw=True)
+        text = gh(f"repos/{owner}/{repo}/contents/{path}?ref={ref}", raw=True)
         if text is not None:
             mats.append(f"`{path.split('/')[-1]}` {review_date(text)}")
     rel = gh(f"repos/{owner}/{repo}/releases/latest")
@@ -55,8 +70,7 @@ def row(owner, repo):
     if rel:
         data = json.loads(rel)
         release = f"{data['tag_name']} ({data['published_at'][:10]})"
-    prs = gh(f"repos/{owner}/{repo}/pulls?state=open&per_page=100")
-    open_prs = len(json.loads(prs)) if prs else "?"
+    open_prs = count_open_prs(owner, repo)
     return f"| {repo} | {branch} | {'; '.join(mats) or 'none found'} | {release} | {open_prs} |"
 
 

@@ -56,7 +56,7 @@ technology must reach Launcher or Nodalix, this thread defines and documents the
    development times or upstream capabilities are removed or kept only as history.
 7. **Competitive differentiation** per app: problem, current workflow, competitors' answer,
    Nodalia's proposal, expected benefit, complexity, dependencies, state, evidence, limits; state
-   Proposed, Experimental, Functional, Verified or Comparatively demonstrated. A advantage must
+   Proposed, Experimental, Functional, Verified or Comparatively demonstrated. An advantage must
    measurably improve time, number of actions, precision, reliability, reproducibility, privacy,
    interoperability, cost, learnability or result quality. Research competitors before calling
    anything exclusive. Doing an existing thing considerably better is valid.
