@@ -17,7 +17,7 @@ import urllib.parse
 
 MATRICES = ("docs/target-app-parity.md", "docs/parity.md", "docs/PARITY.md",
             "docs/industrial-parity.md", "docs/parity-matrix.md")
-REVISION = re.compile(r"(?:revisi[oó]n|revision|matrix version|version)\b[^\n]{0,40}?(20\d\d-\d\d-\d\d)", re.I)
+REVISION = re.compile(r"(?:revisi[oó]n|revision|version)\b[^\n]{0,40}?(20\d\d-\d\d-\d\d)", re.I)
 REVIEWED = re.compile(r"(?:last )?reviewed:?\**\s*(20\d\d-\d\d-\d\d)", re.I)
 DEFAULT = ("letra,celdas,lamina,papel,lienzo,pluma,luz,toma,pulso,pliego,anima,trama,vortia,torno,"
            "forja,abaco,circuito,agora,hito,codigo,orbe,lumbre,guardian")
