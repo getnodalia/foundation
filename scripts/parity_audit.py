@@ -22,7 +22,13 @@ DEFAULT = ("letra,celdas,lamina,papel,lienzo,pluma,luz,toma,pulso,pliego,anima,t
            "forja,abaco,circuito,agora,hito,codigo,orbe,lumbre,guardian")
 
 
+NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
+API_PATH = re.compile(r"repos/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+(/[A-Za-z0-9._/?&=-]*)?")
+
+
 def gh(path, raw=False):
+    if not API_PATH.fullmatch(path) or ".." in path:
+        raise ValueError(f"refusing unexpected API path: {path!r}")
     cmd = ["gh", "api", path] + (["-H", "Accept: application/vnd.github.raw"] if raw else [])
     done = subprocess.run(cmd, capture_output=True, text=True)
     return done.stdout if done.returncode == 0 else None
@@ -61,8 +67,12 @@ def main():
     args = ap.parse_args()
     print("| Repo | Branch | Matrix files (review date) | Latest release | Open PRs |")
     print("|---|---|---|---|---|")
-    for repo in filter(None, args.repos.split(",")):
-        print(row(args.owner, repo.strip()))
+    if not NAME.fullmatch(args.owner):
+        raise SystemExit(f"invalid owner: {args.owner!r}")
+    for repo in filter(None, (r.strip() for r in args.repos.split(","))):
+        if not NAME.fullmatch(repo):
+            raise SystemExit(f"invalid repository name: {repo!r}")
+        print(row(args.owner, repo))
 
 
 if __name__ == "__main__":

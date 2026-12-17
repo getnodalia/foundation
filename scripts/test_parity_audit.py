@@ -20,5 +20,12 @@ class ReviewDate(unittest.TestCase):
         self.assertEqual(pa.review_date(text), "undated")
 
 
+class Hostile(unittest.TestCase):
+    def test_gh_refuses_option_like_or_foreign_paths(self):
+        for bad in ("--hostname evil.example", "user", "repos/a/b c", "repos/-x/../../..;ls"):
+            with self.assertRaises(ValueError):
+                pa.gh(bad)
+
+
 if __name__ == "__main__":
     unittest.main()
