@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Read-only report of each app's matrix freshness, version, release and open PRs.
+
+Usage: parity_audit.py [--repos a,b,c] [--owner getnodalia]   (needs an authenticated `gh`)
+
+For each repository it prints one Markdown row: default branch, matrix files found, the date on
+the first dated line in the head of each matrix (`Reviewed`/`Last reviewed`/`Revision ... date`),
+latest published release and its date, and the number of open pull requests. It only reads facts;
+whether a matrix is stale is a judgement the caller makes (a matrix is stale when its review date
+is older than the latest release). Nothing is written to any repository.
+"""
+import argparse
+import json
+import re
+import subprocess
+
+MATRICES = ("docs/target-app-parity.md", "docs/parity.md", "docs/PARITY.md",
+            "docs/industrial-parity.md", "docs/parity-matrix.md")
+DATE = re.compile(r"(20\d\d-\d\d-\d\d)")
+REVIEWED = re.compile(r"(?:last )?reviewed:?\**\s*(20\d\d-\d\d-\d\d)", re.I)
+DEFAULT = ("letra,celdas,lamina,papel,lienzo,pluma,luz,toma,pulso,pliego,anima,trama,vortia,torno,"
+           "forja,abaco,circuito,agora,hito,codigo,orbe,lumbre,guardian")
+
+
+def gh(path, raw=False):
+    cmd = ["gh", "api", path] + (["-H", "Accept: application/vnd.github.raw"] if raw else [])
+    done = subprocess.run(cmd, capture_output=True, text=True)
+    return done.stdout if done.returncode == 0 else None
+
+
+def review_date(text):
+    head = "\n".join(text.splitlines()[:14])
+    found = REVIEWED.search(head) or DATE.search(head)
+    return found.group(1) if found else "undated"
+
+
+def row(owner, repo):
+    info = gh(f"repos/{owner}/{repo}")
+    if info is None:
+        return f"| {repo} | no access | | | | |"
+    branch = json.loads(info)["default_branch"]
+    mats = []
+    for path in MATRICES:
+        text = gh(f"repos/{owner}/{repo}/contents/{path}?ref={branch}", raw=True)
+        if text is not None:
+            mats.append(f"`{path.split('/')[-1]}` {review_date(text)}")
+    rel = gh(f"repos/{owner}/{repo}/releases/latest")
+    release = "none"
+    if rel:
+        data = json.loads(rel)
+        release = f"{data['tag_name']} ({data['published_at'][:10]})"
+    prs = gh(f"repos/{owner}/{repo}/pulls?state=open&per_page=100")
+    open_prs = len(json.loads(prs)) if prs else "?"
+    return f"| {repo} | {branch} | {'; '.join(mats) or 'none found'} | {release} | {open_prs} |"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--repos", default=DEFAULT)
+    ap.add_argument("--owner", default="getnodalia")
+    args = ap.parse_args()
+    print("| Repo | Branch | Matrix files (review date) | Latest release | Open PRs |")
+    print("|---|---|---|---|---|")
+    for repo in filter(None, args.repos.split(",")):
+        print(row(args.owner, repo.strip()))
+
+
+if __name__ == "__main__":
+    main()
