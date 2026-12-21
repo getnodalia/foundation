@@ -183,6 +183,7 @@
 	Clear Guides	Kılavuzları Temizle
 	Clear History	Geçmişi Temizle
 	Clear Recent Files	Son Dosyaları Temizle
+	Clear thumbnail cache	Küçük resim önbelleğini temizle
 	Clipboard	Pano
 	Clipping Mask	Kırpma Maskesi
 	Clone	Klon
@@ -1013,6 +1014,7 @@
 	Show Mesh	Mesh'i Göster
 	Show Rulers	Cetvelleri Göster
 	Show rulers	Cetvelleri göster
+	Show thumbnails of recent files	Son dosyaların küçük resimlerini göster
 	Show:	Göster:
 	Sides:	Taraflar:
 	Size	Boyut

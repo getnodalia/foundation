@@ -172,6 +172,7 @@ theme	Appearance	Външен вид
 	Clear Guides	Изчистване на водачите
 	Clear History	Изчистване на историята
 	Clear Recent Files	Изчистване на скорошните файлове
+	Clear thumbnail cache	Изчистване на кеша с миниатюри
 	Clipboard	Клипборд
 	Clipping Mask	Маска за изрязване
 	Close	Затваряне
@@ -949,6 +950,7 @@ theme	Appearance	Външен вид
 	Show Mesh	Показване на мрежа
 	Show Rulers	Показване на линийките
 	Show rulers	Показване на линийките
+	Show thumbnails of recent files	Показване на миниатюри на последните файлове
 	Show Tool Tips	Показване на подсказки
 	Show:	Показване:
 	Sides:	Страни:

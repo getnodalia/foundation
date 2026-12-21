@@ -194,6 +194,7 @@ theme	Appearance	Motiv
 	Clear Guides	Vymazat vodítka
 	Clear History	Vymazat historii
 	Clear Recent Files	Vymazat nedávné soubory
+	Clear thumbnail cache	Vymazat mezipaměť miniatur
 	Clipboard	Schránka
 	Clipping Mask	Ořezová maska
 	Clone	Klonovat
@@ -1057,6 +1058,7 @@ theme	Appearance	Motiv
 	Show Mesh	Zobrazit síť
 	Show Rulers	Zobrazit pravítka
 	Show rulers	Zobrazit pravítka
+	Show thumbnails of recent files	Zobrazovat miniatury posledních souborů
 	Show Tool Tips	Zobrazovat popisky nástrojů
 	Show:	Zobrazit:
 	Sides:	Strany:

@@ -198,6 +198,7 @@ theme	Appearance	Izgled
 	Clear Guides	Očisti vodilice
 	Clear History	Očisti historiju
 	Clear Recent Files	Očisti nedavne datoteke
+	Clear thumbnail cache	Obriši predmemoriju sličica
 	Clipboard	Međuspremnik
 	Clipping Mask	Maska isijecanja
 	Clone	Kloniraj
@@ -1067,6 +1068,7 @@ theme	Appearance	Izgled
 	Show Mesh	Prikaži mrežu poligona
 	Show Rulers	Prikaži ravnala
 	Show rulers	Prikaži ravnala
+	Show thumbnails of recent files	Prikaži sličice nedavnih datoteka
 	Show Tool Tips	Prikaži opise alata
 	Show:	Prikaži:
 	Sides:	Stranice:

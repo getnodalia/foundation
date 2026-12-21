@@ -72,6 +72,7 @@
 	City	Linn
 	Clear	Tühjenda
 	Clear All	Tühjenda kõik
+	Clear thumbnail cache	Tühjenda pisipiltide vahemälu
 	Clipboard	Lõikelaud
 	Close	Sulge
 	Collapse	Ahenda
@@ -358,6 +359,7 @@
 	Share	Jaga
 	Show	Kuva
 	Show rulers	Kuva joonlauad
+	Show thumbnails of recent files	Näita hiljutiste failide pisipilte
 	Size	Suurus
 	Size:	Suurus:
 	Small Caps	Kapiteelkiri

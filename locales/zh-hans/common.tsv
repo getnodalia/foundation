@@ -195,6 +195,7 @@
 	Clear Guides	清除参考线
 	Clear History	清除历史记录
 	Clear Recent Files	清除最近文件
+	Clear thumbnail cache	清除缩略图缓存
 	Clipboard	剪贴板
 	Clipping Mask	剪切蒙版
 	Clone	克隆
@@ -1062,6 +1063,7 @@
 	Show Mesh	显示网格
 	Show Rulers	显示标尺
 	Show rulers	显示标尺
+	Show thumbnails of recent files	显示最近文件的缩略图
 	Show Tool Tips	显示工具提示
 	Show:	显示：
 	Sides:	边数：

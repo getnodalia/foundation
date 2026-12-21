@@ -13,4 +13,6 @@
 
 @id	language.name	Română
 @plural	{n} byte|{n} bytes	{n} octet|{n} octeți|{n} de octeți
+	Clear thumbnail cache	Golire cache de miniaturi
+	Show thumbnails of recent files	Afișare miniaturi ale fișierelor recente
 	Templates	Șabloane

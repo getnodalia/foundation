@@ -191,6 +191,7 @@ theme	Appearance	외관
 	Clear Guides	안내선 지우기
 	Clear History	히스토리 지우기
 	Clear Recent Files	최근 파일 목록 지우기
+	Clear thumbnail cache	미리 보기 캐시 지우기
 	Clipboard	클립보드
 	Clipping Mask	클리핑 마스크
 	Clone	복제
@@ -1041,6 +1042,7 @@ theme	Appearance	외관
 	Show Mesh	메시 표시
 	Show Rulers	눈금자 표시
 	Show rulers	눈금자 표시
+	Show thumbnails of recent files	최근 파일의 미리 보기 표시
 	Show Tool Tips	도구 설명 표시
 	Show:	표시:
 	Sides:	면 수:
