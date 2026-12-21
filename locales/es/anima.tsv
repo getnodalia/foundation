@@ -1641,8 +1641,10 @@
 	Show only the effect, not the artwork	Mostrar solo el efecto, no la ilustración
 	Show over objects	Mostrar sobre los objetos
 	Show the keyframes between the markers at full strength, and select and move their artwork together	Mostrar con toda su intensidad los fotogramas clave entre los marcadores, y seleccionar y mover su ilustración a la vez
+	Show the loading banner	Mostrar el banner de carga
 	Show the markers on the frame ruler even when onion skin is off	Mostrar los marcadores en la regla de fotogramas aunque el papel cebolla esté desactivado
 	Show the stage as the movie shows it (View › Preview Through Camera)	Mostrar el escenario como lo muestra la película (Ver › Vista previa a través de la cámara)
+	Show the start screen	Mostrar la pantalla de inicio
 	Show the whole sound	Mostrar el sonido entero
 	Show this layer's frames around the playhead while onion skin is on	Mostrar los fotogramas de esta capa alrededor del cabezal mientras el papel cebolla esté activado
 	Show this line in the script	Mostrar esta línea en el script
@@ -1721,6 +1723,8 @@
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Empieza un hueso dentro de una forma, o en una instancia de símbolo y arrastra hasta la instancia que mueve.
 	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Inícialo desde el menú como cualquier aplicación y abre archivos .anima, .fla y .xfl con doble clic. Solo cambia tu propia carpeta de datos; Preferencias › Acerca de lo vuelve a quitar.
 	Starting the graphics card…	Iniciando la tarjeta gráfica…
+	Starting…	Iniciando…
+	Startup	Inicio
 	Static text	Texto estático
 	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	El texto estático se dibuja tal como está maquetado. Los scripts definen el texto dinámico mientras se reproduce la película; quien la ve escribe en el texto de entrada.
 	Step one frame	Avanzar un fotograma
