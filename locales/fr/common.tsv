@@ -197,6 +197,7 @@ theme	Appearance	Apparence
 	Clear Guides	Effacer les repères
 	Clear History	Effacer l’historique
 	Clear Recent Files	Effacer les fichiers récents
+	Clear thumbnail cache	Vider le cache des miniatures
 	Clipboard	Presse-papiers
 	Clipping Mask	Masque d’écrêtage
 	Clone	Cloner
@@ -1067,6 +1068,7 @@ theme	Appearance	Apparence
 	Show Mesh	Afficher le filet
 	Show Rulers	Afficher les règles
 	Show rulers	Afficher les règles
+	Show thumbnails of recent files	Afficher les miniatures des fichiers récents
 	Show Tool Tips	Afficher les info-bulles
 	Show:	Afficher :
 	Sides:	Côtés :

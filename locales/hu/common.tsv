@@ -195,6 +195,7 @@ theme	Appearance	Kinézet
 	Clear Guides	Segédvonalak törlése
 	Clear History	Előzmények törlése
 	Clear Recent Files	Legutóbbi fájlok listájának törlése
+	Clear thumbnail cache	Bélyegkép-gyorsítótár ürítése
 	Clipboard	Vágólap
 	Clipping Mask	Vágómaszk
 	Clone	Klónozás
@@ -1065,6 +1066,7 @@ theme	Appearance	Kinézet
 	Show Mesh	Háló megjelenítése
 	Show Rulers	Vonalzók megjelenítése
 	Show rulers	Vonalzók megjelenítése
+	Show thumbnails of recent files	A legutóbbi fájlok bélyegképeinek megjelenítése
 	Show Tool Tips	Elemleírások megjelenítése
 	Show:	Megjelenítés:
 	Sides:	Oldalak:

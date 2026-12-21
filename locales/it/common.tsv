@@ -196,6 +196,7 @@
 	Clear Guides	Cancella guide
 	Clear History	Cancella cronologia
 	Clear Recent Files	Cancella file recenti
+	Clear thumbnail cache	Svuota la cache delle miniature
 	Clipboard	Appunti
 	Clipping Mask	Maschera di ritaglio
 	Clone	Clona
@@ -1066,6 +1067,7 @@
 	Show Mesh	Mostra trama
 	Show Rulers	Mostra righelli
 	Show rulers	Mostra righelli
+	Show thumbnails of recent files	Mostra le miniature dei file recenti
 	Show Tool Tips	Mostra descrizioni comandi
 	Show:	Mostra:
 	Sides:	Lati:

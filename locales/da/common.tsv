@@ -135,6 +135,7 @@ theme	Appearance	Udseende
 	Clear Guides	Fjern hjælpelinjer
 	Clear History	Ryd historik
 	Clear Recent Files	Ryd seneste filer
+	Clear thumbnail cache	Ryd miniaturecache
 	Clipping Mask	Beskæringsmask
 	Close	Luk
 	Close All	Luk alle
@@ -755,6 +756,7 @@ theme	Appearance	Udseende
 	Show in Folder	Vis i mappe
 	Show Mesh	Vis mesh
 	Show Rulers	Vis linealer
+	Show thumbnails of recent files	Vis miniaturer af seneste filer
 	Show Tool Tips	Vis værktøjstips
 	Show:	Vis:
 	Sides:	Sider:

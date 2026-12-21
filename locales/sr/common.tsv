@@ -71,6 +71,7 @@
 	City	Град
 	Clear	Обриши
 	Clear All	Обриши све
+	Clear thumbnail cache	Обриши кеш сличица
 	Clipboard	Остава
 	Close	Затвори
 	Collapse	Скупи
@@ -354,6 +355,7 @@
 	Share	Дели
 	Show	Прикажи
 	Show rulers	Прикажи лењире
+	Show thumbnails of recent files	Прикажи сличице недавних датотека
 	Size	Величина папира
 	Size:	Величина:
 	Small Caps	Капителке

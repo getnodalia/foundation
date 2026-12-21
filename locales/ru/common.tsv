@@ -197,6 +197,7 @@ theme	Appearance	Оформление
 	Clear Guides	Удалить направляющие
 	Clear History	Очистить историю
 	Clear Recent Files	Очистить список недавних файлов
+	Clear thumbnail cache	Очистить кэш миниатюр
 	Clipboard	Буфер обмена
 	Clipping Mask	Маска обрезки
 	Clone	Клонировать
@@ -1066,6 +1067,7 @@ theme	Appearance	Оформление
 	Show Mesh	Показать сетку
 	Show Rulers	Показать линейки
 	Show rulers	Показать линейки
+	Show thumbnails of recent files	Показывать миниатюры последних файлов
 	Show Tool Tips	Показывать подсказки
 	Show:	Показать:
 	Sides:	Стороны:

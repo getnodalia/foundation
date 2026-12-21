@@ -194,6 +194,7 @@ theme	Appearance	Wygląd
 	Clear Guides	Usuń linie pomocnicze
 	Clear History	Wyczyść historię
 	Clear Recent Files	Wyczyść listę ostatnich plików
+	Clear thumbnail cache	Wyczyść pamięć podręczną miniatur
 	Clipboard	Schowek
 	Clipping Mask	Maska przycinająca
 	Clone	Klonuj
@@ -1051,6 +1052,7 @@ theme	Appearance	Wygląd
 	Show Mesh	Pokaż siatkę
 	Show Rulers	Pokaż linijki
 	Show rulers	Pokaż linijki
+	Show thumbnails of recent files	Pokaż miniatury ostatnich plików
 	Show Tool Tips	Pokaż podpowiedzi
 	Show:	Pokaż:
 	Sides:	Boki:

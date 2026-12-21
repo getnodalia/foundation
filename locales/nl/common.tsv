@@ -168,6 +168,7 @@ theme	Appearance	Vormgeving
 	Clear Guides	Hulplijnen wissen
 	Clear History	Historie wissen
 	Clear Recent Files	Recente bestanden wissen
+	Clear thumbnail cache	Miniatuurcache wissen
 	Clipboard	Klembord
 	Clipping Mask	Knipmasker
 	Clone	Klonen
@@ -961,6 +962,7 @@ theme	Appearance	Vormgeving
 	Show Mesh	Vlechtwerk tonen
 	Show Rulers	Linialen tonen
 	Show rulers	Linialen tonen
+	Show thumbnails of recent files	Miniaturen van recente bestanden weergeven
 	Show Tool Tips	Tooltips tonen
 	Show:	Weergeven:
 	Sides:	Zijden:

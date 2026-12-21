@@ -81,6 +81,7 @@
 	Clear All	مسح الكل
 	Clear History	مسح السجل
 	Clear Recent Files	مسح الملفات الأخيرة
+	Clear thumbnail cache	مسح ذاكرة التخزين المؤقت للصور المصغرة
 	Clipboard	الحافظة
 	Close	إغلاق
 	Close (Esc)	إغلاق (Esc)
@@ -420,6 +421,7 @@
 	Share	مشاركة
 	Show	إظهار
 	Show All	إظهار الكل
+	Show thumbnails of recent files	إظهار الصور المصغرة للملفات الأخيرة
 	Show:	إظهار:
 	Size	الحجم
 	Sort	فرز

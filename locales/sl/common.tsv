@@ -63,6 +63,7 @@
 	Clear	Počisti
 	Clear All	Počisti vse
 	Clear Recent Files	Počisti nedavne datoteke
+	Clear thumbnail cache	Počisti predpomnilnik sličic
 	Clipboard	Odložišče
 	Close	Zapri
 	Close (Esc)	Zapri (Esc)
@@ -321,6 +322,7 @@
 	Sent to {printer}	Poslano na {printer}
 	Settings	Nastavitve
 	Show	Pokaži
+	Show thumbnails of recent files	Prikaži sličice nedavnih datotek
 	Show:	Pokaži:
 	Size	Velikost
 	Sort	Razvrsti

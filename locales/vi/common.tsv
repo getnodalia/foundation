@@ -190,6 +190,7 @@ theme	Appearance	Giao diện
 	Clear Guides	Xóa đường căn
 	Clear History	Xóa lịch sử
 	Clear Recent Files	Xóa tệp gần đây
+	Clear thumbnail cache	Xóa bộ nhớ đệm hình thu nhỏ
 	Clipboard	Bảng tạm
 	Clipping Mask	Mặt nạ cắt
 	Clone	Nhân bản
@@ -1042,6 +1043,7 @@ theme	Appearance	Giao diện
 	Show Mesh	Hiện lưới
 	Show Rulers	Hiện thước
 	Show rulers	Hiện thước
+	Show thumbnails of recent files	Hiện hình thu nhỏ của các tệp gần đây
 	Show Tool Tips	Hiện chú thích công cụ
 	Show:	Hiện:
 	Sides:	Các cạnh:

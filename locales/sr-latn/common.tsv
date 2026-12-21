@@ -170,6 +170,7 @@
 	Clear Guides	Ukloni vodilje
 	Clear History	Obriši istoriju
 	Clear Recent Files	Obriši spisak nedavnih datoteka
+	Clear thumbnail cache	Obriši keš sličica
 	Clipboard	Ostava
 	Clipping Mask	Maska isecanja
 	Clone	Kloniraj
@@ -960,6 +961,7 @@
 	Show Mesh	Prikaži mrežicu
 	Show Rulers	Prikaži lenjire
 	Show rulers	Prikaži lenjire
+	Show thumbnails of recent files	Prikaži sličice nedavnih datoteka
 	Show:	Prikaži:
 	Sides:	Stranice:
 	Size	Veličina papira

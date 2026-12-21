@@ -191,6 +191,7 @@
 	Clear Guides	Видалити напрямні
 	Clear History	Очистити історію
 	Clear Recent Files	Очистити список нещодавніх файлів
+	Clear thumbnail cache	Очистити кеш мініатюр
 	Clipboard	Буфер обміну
 	Clipping Mask	Відсічна маска
 	Clone	Клонування
@@ -1045,6 +1046,7 @@
 	Show Mesh	Показати сітку
 	Show Rulers	Показати лінійки
 	Show rulers	Показати лінійки
+	Show thumbnails of recent files	Показувати мініатюри останніх файлів
 	Show Tool Tips	Показувати підказки
 	Show:	Показати:
 	Sides:	Сторони:

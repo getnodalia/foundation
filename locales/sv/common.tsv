@@ -163,6 +163,7 @@ theme	Appearance	Utseende
 	Clear Guides	Rensa stödlinjer
 	Clear History	Rensa historik
 	Clear Recent Files	Rensa senaste filer
+	Clear thumbnail cache	Rensa miniatyrcachen
 	Clipboard	Urklipp
 	Clipping Mask	Klippmask
 	Close	Stäng
@@ -909,6 +910,7 @@ theme	Appearance	Utseende
 	Show Mesh	Visa nät
 	Show Rulers	Visa linjaler
 	Show rulers	Visa linjaler
+	Show thumbnails of recent files	Visa miniatyrer av de senaste filerna
 	Show Tool Tips	Visa verktygstips
 	Show:	Visa:
 	Sides:	Sidor:

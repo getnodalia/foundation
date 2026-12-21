@@ -189,6 +189,7 @@ theme	Appearance	Erscheinungsbild
 	Clear Guides	Hilfslinien löschen
 	Clear History	Protokoll löschen
 	Clear Recent Files	Zuletzt geöffnete Dateien leeren
+	Clear thumbnail cache	Miniaturansichten-Cache leeren
 	Clipboard	Zwischenablage
 	Clipping Mask	Schnittmaske
 	Close	Schließen
@@ -1015,6 +1016,7 @@ theme	Appearance	Erscheinungsbild
 	Show Mesh	Gitter einblenden
 	Show Rulers	Lineale einblenden
 	Show rulers	Lineale anzeigen
+	Show thumbnails of recent files	Miniaturansichten der zuletzt verwendeten Dateien anzeigen
 	Show Tool Tips	Tooltips anzeigen
 	Show:	Anzeigen:
 	Sides:	Seiten:

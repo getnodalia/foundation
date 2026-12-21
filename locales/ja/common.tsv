@@ -197,6 +197,7 @@ theme	Appearance	外観
 	Clear Guides	ガイドを消去
 	Clear History	ヒストリーを消去
 	Clear Recent Files	最近使ったファイルを消去
+	Clear thumbnail cache	サムネイルのキャッシュを消去
 	Clipboard	クリップボード
 	Clipping Mask	クリッピングマスク
 	Clone	クローン
@@ -1064,6 +1065,7 @@ theme	Appearance	外観
 	Show Mesh	メッシュを表示
 	Show Rulers	定規を表示
 	Show rulers	定規を表示
+	Show thumbnails of recent files	最近使ったファイルのサムネイルを表示する
 	Show Tool Tips	ツールヒントを表示
 	Show:	表示:
 	Sides:	辺の数:

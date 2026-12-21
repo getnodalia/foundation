@@ -72,6 +72,7 @@
 	City	Grad
 	Clear	Očisti
 	Clear All	Očisti sve
+	Clear thumbnail cache	Očisti predmemoriju sličica
 	Clipboard	Međuspremnik
 	Close	Zatvori
 	Collapse	Sažmi
@@ -372,6 +373,7 @@
 	Share	Podijeli
 	Show	Prikaži
 	Show rulers	Prikaži ravnala
+	Show thumbnails of recent files	Prikaži sličice nedavnih datoteka
 	Size	Veličina
 	Size:	Veličina:
 	Small Caps	Kapitelice
