@@ -22,14 +22,18 @@
 	5 minutes	5 minutos
 	9-Slice Scaling	Escala en 9 sectores
 	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	Una publicación de 1080 × 1080 a 30 fps, de 15 segundos, con un margen seguro y tercios en una capa guía
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	Una historia de 1080 × 1920 a 30 fps, de 15 segundos, con las zonas que tapa la aplicación marcadas en una capa guía
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	Un rótulo de 1920 × 1080 a 24 fps, de 10 segundos, con zonas seguras para el título y una banda de tercio inferior en una capa guía
 	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Un banner web de 300 × 250 a 24 fps, de 15 segundos, con su área segura en una capa guía
 	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Un banner web de 728 × 90 a 24 fps, de 15 segundos, con su área segura en una capa guía
 	A Lottie animation (JSON) for web and apps.	Una animación Lottie (JSON) para web y aplicaciones.
 	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	Un símbolo gráfico Boca con diez formas de boca etiquetadas para redibujar, colocado sobre una guía de cara
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	Una pelota que bota en 24 fotogramas a 24 fps: fotogramas clave de altura, contacto, aplastamiento, rebote y cima sobre líneas de suelo y altura
 	A bitmap fill can't be a swatch: swatches hold colours and gradients.	Un relleno de mapa de bits no puede ser una muestra: las muestras contienen colores y degradados.
 	A black stroke and a white fill	Un trazo negro y un relleno blanco
 	A bone ends on another symbol instance: release over the instance it should move.	Un hueso termina en otra instancia de símbolo: suéltalo sobre la instancia que debe mover.
 	A broad stroke with a ragged, worn edge.	Un trazo ancho con un borde irregular y gastado.
+	A change takes effect the next time Ánima starts.	El cambio se aplica la próxima vez que se abra Ánima.
 	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	Los cambios se aplican la próxima vez que se inicie Ánima. Si un modo no funciona, Ánima arranca con el siguiente.
 	A chisel-tipped marker of one width, whatever the pressure.	Un rotulador de punta biselada de un solo grosor, sea cual sea la presión.
 	A file with this name is already there. Replace it? This can't be undone.	Ya hay un archivo con este nombre. ¿Reemplazarlo? No se puede deshacer.
@@ -133,6 +137,7 @@
 	Always Show Markers	Mostrar siempre los marcadores
 	Always render off the UI thread. The window never waits; the picture can trail by a frame.	Renderizar siempre fuera del hilo de la interfaz. La ventana nunca espera; la imagen puede ir un fotograma por detrás.
 	Always snap	Ajustar siempre
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	Un bucle de 800 × 800 a 24 fps, de 2 segundos, con el primer fotograma, el central y el último marcados y una cruz en el centro
 	An animated GIF, with exact frame timing.	Un GIF animado, con la temporización exacta de los fotogramas.
 	An animated PNG: full colour and real transparency, for the web and chat apps.	Un PNG animado: color completo y transparencia real, para la web y las aplicaciones de chat.
 	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	Un WebP animado sin pérdida: color completo y transparencia real, más pequeño que PNG.
@@ -228,6 +233,7 @@
 	Bone: {name}	Hueso: {name}
 	Bottom 9-slice guide	Guía inferior de 9 sectores
 	Bounce	Rebote
+	Bouncing ball	Pelota que bota
 	Box	Caja
 	Break Apart	Separar
 	Brush	Pincel
@@ -582,6 +588,7 @@
 	Edit this saved ease	Editar este suavizado guardado
 	Edit what it does on clicks and the pointer ({key})	Editar lo que hace con los clics y el puntero ({key})
 	Edits show immediately; heavy scenes render in the background with an outline preview.	Las ediciones se ven al instante; las escenas pesadas se renderizan en segundo plano con una vista previa de contorno.
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	Ocho poses rotuladas en 24 fotogramas a 24 fps, sobre líneas de suelo, cadera y cabeza
 	Elastic	Elástico
 	Empty frame — press F7 for a blank keyframe	Fotograma vacío — pulsa F7 para un fotograma clave vacío
 	Empty text	Texto vacío
@@ -631,6 +638,7 @@
 	Every scene, and every symbol in the Library	Todas las escenas y todos los símbolos de la Biblioteca
 	Every shortcut is back to the defaults.	Todos los atajos vuelven a sus valores predeterminados.
 	Every symbol in the Library, with what is inside it	Todos los símbolos de la Biblioteca, con lo que hay dentro
+	Exercise	Ejercicio
 	Expand All Folders	Expandir todas las carpetas
 	Expand the Dock	Expandir el panel acoplable
 	Expand the dock	Expandir el panel acoplable
@@ -1013,6 +1021,7 @@
 	Loop forever	Repetir siempre
 	Loop playback	Reproducir en bucle
 	Looping	Bucle
+	Looping animation	Animación en bucle
 	Lottie	Lottie
 	Lottie animation	Animación Lottie
 	Lowers how much the bone moves the points under the brush; their other bones take up the rest	Reduce cuánto mueve el hueso los puntos bajo el pincel; sus otros huesos asumen el resto
@@ -1117,6 +1126,7 @@
 	New Folder	Nueva carpeta
 	New Text	Texto nuevo
 	New document from the template “{name}”	Nuevo documento a partir de la plantilla “{name}”
+	New file	Archivo nuevo
 	New folder above the active layer (move layers in under it with Up and Down)	Nueva carpeta encima de la capa activa (mete capas en ella con Arriba y Abajo)
 	New from Sample	Nuevo a partir de un ejemplo
 	New from Template…	Nuevo a partir de plantilla…
@@ -1238,6 +1248,7 @@
 	Opened in your system's file viewer	Abierto en el visor de archivos de tu sistema
 	Opened the plug-ins folder	Se ha abierto la carpeta de complementos
 	Opened the user guide in your browser	Se ha abierto la guía del usuario en tu navegador
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	Abrir… también abre archivos .fla y .xfl de Animate. O suelta un documento en cualquier parte de esta ventana.
 	Or after	O después de
 	Or drop a document anywhere on this window.	O suelta un documento en cualquier parte de esta ventana.
 	Orient to Path	Orientar según trazado
@@ -1411,6 +1422,7 @@
 	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	Lo pone en el fotograma clave de la capa activa en el cabezal (Intro, o arrástralo al escenario)
 	Quad	Cuad
 	Quart	Cuart
+	Quickly start a new animation	Empieza rápidamente una animación nueva
 	Quint	Quint
 	Quit	Salir
 	Quit Ánima	Salir de Ánima
@@ -1424,6 +1436,7 @@
 	Reading the sound…	Leyendo el sonido…
 	Rebind All	Volver a vincular todo
 	Rebind all points	Volver a vincular todos los puntos
+	Recent files	Archivos recientes
 	Recoloured the fill. {undo} to undo.	Se ha cambiado el color del relleno. {undo} para deshacer.
 	Recover Autosaved Documents…	Recuperar documentos guardados automáticamente…
 	Recover unsaved work	Recuperar trabajo sin guardar
@@ -1641,8 +1654,10 @@
 	Show only the effect, not the artwork	Mostrar solo el efecto, no la ilustración
 	Show over objects	Mostrar sobre los objetos
 	Show the keyframes between the markers at full strength, and select and move their artwork together	Mostrar con toda su intensidad los fotogramas clave entre los marcadores, y seleccionar y mover su ilustración a la vez
+	Show the loading banner	Mostrar el banner de carga
 	Show the markers on the frame ruler even when onion skin is off	Mostrar los marcadores en la regla de fotogramas aunque el papel cebolla esté desactivado
 	Show the stage as the movie shows it (View › Preview Through Camera)	Mostrar el escenario como lo muestra la película (Ver › Vista previa a través de la cámara)
+	Show the start screen	Mostrar la pantalla de inicio
 	Show the whole sound	Mostrar el sonido entero
 	Show this layer's frames around the playhead while onion skin is on	Mostrar los fotogramas de esta capa alrededor del cabezal mientras el papel cebolla esté activado
 	Show this line in the script	Mostrar esta línea en el script
@@ -1721,6 +1736,8 @@
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Empieza un hueso dentro de una forma, o en una instancia de símbolo y arrastra hasta la instancia que mueve.
 	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Inícialo desde el menú como cualquier aplicación y abre archivos .anima, .fla y .xfl con doble clic. Solo cambia tu propia carpeta de datos; Preferencias › Acerca de lo vuelve a quitar.
 	Starting the graphics card…	Iniciando la tarjeta gráfica…
+	Starting…	Iniciando…
+	Startup	Inicio
 	Static text	Texto estático
 	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	El texto estático se dibuja tal como está maquetado. Los scripts definen el texto dinámico mientras se reproduce la película; quien la ve escribe en el texto de entrada.
 	Step one frame	Avanzar un fotograma
@@ -1732,6 +1749,7 @@
 	Stop {stop} at	Parada {stop} en
 	Stopping…	Deteniendo…
 	Stops this sound	Detiene este sonido
+	Story 9:16	Historia 9:16
 	Storyboard	Guion gráfico
 	Storyboard 16:9	Guion gráfico 16:9
 	Straight	Recto
@@ -1975,6 +1993,7 @@
 	Vertical story	Historia vertical
 	Video (WebM or MP4)	Vídeo (WebM o MP4)
 	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	La exportación de vídeo ejecuta ffmpeg, que un navegador web no puede iniciar: usa la aplicación de escritorio o exporta un GIF animado o una secuencia PNG
+	Video title card	Rótulo de vídeo
 	View action	Ver acción
 	View as outlines in the layer's colour (on the stage only)	Ver como contornos en el color de la capa (solo en el escenario)
 	View layer as outlines	Ver capa como contornos
@@ -2014,6 +2033,7 @@
 	Whole word	Palabra completa
 	Width Profile	Perfil de anchura
 	Width at Point	Anchura en el punto
+	Window controls	Controles de ventana
 	Window graphics	Gráficos de la ventana
 	Window grip: drag to dock this window	Asa de la ventana: arrastra para acoplar esta ventana
 	Window › Brush Library: every brush with a preview, and your own	Ventana › Biblioteca de pinceles: todos los pinceles con vista previa, y los tuyos
