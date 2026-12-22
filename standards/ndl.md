@@ -25,7 +25,8 @@ first, then the app's pin moves.
 - Hamburger menu in the header: Preferences, Keyboard shortcuts, About. No Preferences button in
   the sidebar. The light/dark selector lives only in Preferences.
 - Round 28 px window controls drawn by NDL **on Linux only**, unless the user picks the desktop's
-  own in Preferences. macOS and Windows use native window controls.
+  own in Preferences. macOS uses its native window controls, inside the app's own bar. On Windows
+  the bar is the app's too, with Windows-style buttons drawn by `nodalia-caption` (nodalia-design).
 - Dialogs use NDL controls (Preferences: close only), never a GNOME titlebar.
 - Linux apps export their menu over D-Bus to the shell's global menu; the in-window menu bar shows
   only when the desktop has no global menu.
@@ -36,7 +37,7 @@ first, then the app's pin moves.
 - **Linux**: NDL is the visual language.
 - **macOS**: an app may ship an NDL edition and a native SwiftUI edition (Liquid Glass, built with
   the macOS 26 SDK). Both share the engine (Rust core, sidecar or library); only the UI differs.
-- **Windows**: NDL adapted to Windows conventions (native window controls, Windows menus).
+- **Windows**: NDL adapted to Windows conventions (Windows-style window buttons in the app's own bar, Windows menus).
 - **Nodalix OS** is the exception: its shell and system apps are GNOME/Adwaita. Nodalia identity
   goes into wallpapers, icons, accent and extensions, never by replacing GNOME components with NDL.
 
