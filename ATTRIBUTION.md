@@ -359,3 +359,5 @@ from the plain meaning of the English; no other product's localisation was consu
 not been reviewed by a native speaker, and the rarer scripts (dv, ckb, lo, ta, te, ka, kk and
 similar) are the most likely to need a correction. The page contents of the templates themselves
 exist in English and Spanish only and are not part of the catalogs.
+
+Ánima (`es`): more rows added on 2026-12-22, AI-assisted, not reviewed by a native speaker.
