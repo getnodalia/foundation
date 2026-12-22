@@ -2893,3 +2893,24 @@ preview	Title	Título
 	✓ None	✓ Ninguno
 @plural	{n} result|{n} results	{n} resultado|{n} resultados
 	Style set: {name}	Conjunto de estilos: {name}
+	Chart or diagram has no alternative text	El gráfico o diagrama no tiene texto alternativo
+	Missing alternative text	Falta el texto alternativo
+	Object isn't in line with text, so its reading order is unclear	El objeto no está en línea con el texto, así que su orden de lectura no está claro
+	Link text "click here" isn't descriptive	El texto de enlace «click here» no describe el destino
+	{n} empty paragraphs in a row	{n} párrafos vacíos seguidos
+	Text is hard to read: contrast {ratio}:1, {need}:1 needed	El texto se lee mal: contraste {ratio}:1, hace falta {need}:1
+	Table has no alternative text	La tabla no tiene texto alternativo
+	Table has no header row	La tabla no tiene fila de encabezado
+	Row {n} of a table is empty: it looks like spacing	La fila {n} de una tabla está vacía: parece usada como espacio
+	Column {n} of a table is empty: it looks like spacing	La columna {n} de una tabla está vacía: parece usada como espacio
+	Table has merged cells, which screen readers can lose track of	La tabla tiene celdas combinadas, en las que un lector de pantalla puede perderse
+	Describe it in the Alt Text pane, or mark it as decorative	Descríbelo en el panel Texto alternativo o márcalo como decorativo
+	Place it in line with text with Layout > Wrap Text	Ponlo en línea con el texto en Disposición > Ajustar texto
+	Say where the link goes	Di adónde lleva el enlace
+	Use the spacing before or after a paragraph, or a page break	Usa el espaciado antes o después del párrafo, o un salto de página
+	Use a darker or lighter text colour, or change the shading behind it	Usa un color de texto más oscuro o más claro, o cambia el sombreado de detrás
+	Give it a title or a description in the Alt Text pane	Ponle un título o una descripción en el panel Texto alternativo
+	Repeat the first row as a header row	Repite la primera fila como fila de encabezado
+	Delete the row and use cell margins or spacing instead	Elimina la fila y usa márgenes de celda o espaciado
+	Delete the column and use cell margins instead	Elimina la columna y usa márgenes de celda
+	Split the merged cells with Table Layout > Merge	Divide las celdas combinadas en Disposición de tabla > Combinar

@@ -363,3 +363,5 @@ exist in English and Spanish only and are not part of the catalogs.
 Ánima (`es`): more rows added on 2026-12-22, AI-assisted, not reviewed by a native speaker.
 
 Letra (36 locales): two rows added on 2026-12-22 (result count, style set tooltip), AI-assisted, not reviewed by native speakers.
+
+Letra (`es`): the accessibility checker's findings and advice added on 2026-12-22, AI-assisted, not reviewed by a native speaker.
