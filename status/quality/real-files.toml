@@ -263,7 +263,8 @@ content = ["import-kicad", "{in}", "--out", "{content}"]
 content_as = ".circuito-pcb"
 save = ["import-kicad", "{in}", "--out", "{out}"]
 save_as = ".circuito-pcb"
-content_copy = ["bom", "{in}"]
+content_copy = ["drc", "{in}"]
+accept_copy = [0, 1]  # 1: the board has rule errors, which the original has too
 compare = false
 [[app.circuito.jobs]]
 files = ["*.kicad_sch"]

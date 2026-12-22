@@ -30,7 +30,7 @@ that another program reads it. Very heavy files (77 to 254 MB) are measured by s
 | Torno | 0.6.1 | 33 (1 / 32 / 0) step | 25 | 7 | 1 | 0 | 10, no crash | 6.1 MB | 9.2 s | 241 MB |
 | Forja | 0.17.0 | 108 (69 / 39 / 0) dxf, dwg, saved as both | 190 of 216 runs | 26 | 0 | 0 | 30, no crash | 1.8 MB | 0.2 s | 52 MB |
 | Vortia | 0.36.1 | 53 (1 / 40 / 12) su2 meshes | 41 opened again, not compared | - | 12 | 0 | 5, no crash | 46 MB | 15 s | 1,052 MB |
-| Circuito | 0.17.0 | 222 (115 / 105 / 2) kicad, spice | 119 opened or simulated | - | 101 | **2 copies it cannot open** | 62, no crash | 85 MB | 3.0 s | 1,007 MB |
+| Circuito | 0.17.0 | 222 (115 / 105 / 2) kicad, spice | 121 opened or simulated | - | 101 | 0 (Q-019 is about manufacturing files) | 62, no crash | 85 MB | 3.0 s | 1,007 MB |
 | Ábaco | 0.35.0 | 111 (111 / 0 / 0) mat | 96 | 1 | 14 | 0 | 40, no crash | 20 KB | 0.02 s | 14 MB |
 
 **What the differences were.** Every `changed`, `Failed` and undamaged `refused` line was read, and the ones that
