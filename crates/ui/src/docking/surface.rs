@@ -15,6 +15,9 @@ pub struct DockStyle {
     pub gap: f32,
     /// Optional gap beside attached side docks. Other split/row dividers retain `gap`.
     pub dock_gap: Option<f32>,
+    /// Room between the groups stacked in a dock column, showing what is behind the dock. 0 by
+    /// default: the groups touch and the column is one surface.
+    pub stack_gap: f32,
     pub min_pane: f32,
     pub background: Color32,
     pub tab_background: Color32,
@@ -182,6 +185,7 @@ impl DockStyle {
             tab_height: 26.0,
             gap: 4.0,
             dock_gap: None,
+            stack_gap: 0.0,
             min_pane: 40.0,
             background: visuals.panel_fill,
             tab_background: visuals.extreme_bg_color,
@@ -287,6 +291,7 @@ impl DockStyle {
         [
             self.tab_height,
             self.gap,
+            self.stack_gap,
             self.min_pane,
             self.border.width,
             self.font.size,
@@ -846,6 +851,9 @@ pub trait DockContent<P> {
 
     /// Observe the fitted rectangle of each attached column, before its chrome is drawn.
     fn column_rect(&mut self, _ctx: &Context, _column: &super::Column<P>, _rect: Rect, _side: super::Side) {}
+    /// Where each group stacked in a dock column is drawn, tab strip included, clipped to the
+    /// column: called before the group's panels, for a host that rounds every group's corners.
+    fn group_rect(&mut self, _ctx: &Context, _panels: &[P], _rect: Rect) {}
 
     /// An exclusive host surface replaces stock iconic painting, focus, drag and resize.
     /// Placement and column-edge drop targets still belong to the workspace renderer.
@@ -1020,6 +1028,9 @@ impl<P, C: DockContent<P> + ?Sized> DockContent<P> for Overrides<'_, P, C> {
     }
     fn column_rect(&mut self, ctx: &Context, column: &super::Column<P>, rect: Rect, side: super::Side) {
         self.inner.column_rect(ctx, column, rect, side);
+    }
+    fn group_rect(&mut self, ctx: &Context, panels: &[P], rect: Rect) {
+        self.inner.group_rect(ctx, panels, rect);
     }
     fn owns_iconic_column(&self, first: &P) -> bool {
         self.inner.owns_iconic_column(first)
