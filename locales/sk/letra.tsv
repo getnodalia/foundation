@@ -3009,3 +3009,5 @@ preview	Title	Názov
 	Uruguay	Uruguaj
 	Venezuela	Venezuela
 	South Africa	Južná Afrika
+@plural	{n} result|{n} results	{n} výsledok|{n} výsledky|{n} výsledkov
+	Style set: {name}	Súprava štýlov: {name}

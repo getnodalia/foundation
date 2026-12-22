@@ -2851,3 +2851,5 @@ preview	Title	Naslov
 	✓ None	✓ Brez
 	➕ New comment	➕ Nov komentar
 	📂  Browse…	📂  Prebrskaj …
+@plural	{n} result|{n} results	{n} zadetek|{n} zadetka|{n} zadetki|{n} zadetkov
+	Style set: {name}	Nabor slogov: {name}

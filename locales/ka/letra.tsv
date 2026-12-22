@@ -3171,3 +3171,5 @@ preview	Title	სათაური
 	✓ None	✓ არცერთი
 	➕ New comment	➕ ახალი კომენტარი
 	📂  Browse…	📂  არჩევა…
+@plural	{n} result|{n} results	{n} შედეგი|{n} შედეგი
+	Style set: {name}	სტილების ნაკრები: {name}

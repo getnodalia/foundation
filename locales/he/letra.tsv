@@ -2592,3 +2592,5 @@ preview	Title	כותרת
 	Uruguay	אורוגוואי
 	Venezuela	ונצואלה
 	South Africa	דרום אפריקה
+@plural	{n} result|{n} results	תוצאה אחת|{n} תוצאות|{n} תוצאות
+	Style set: {name}	ערכת סגנונות: {name}

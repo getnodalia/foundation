@@ -2615,3 +2615,5 @@ preview	Title	제목
 	✓ None	✓ 없음
 	➕ New comment	➕ 새 메모
 	📂  Browse…	📂  찾아보기…
+@plural	{n} result|{n} results	결과 {n}개
+	Style set: {name}	스타일 집합: {name}

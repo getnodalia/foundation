@@ -2891,3 +2891,5 @@ preview	Title	Título
 @plural	…and {n} more|…and {n} more	…y {n} más|…y {n} más
 	‹ About Letra	‹ Acerca de Letra
 	✓ None	✓ Ninguno
+@plural	{n} result|{n} results	{n} resultado|{n} resultados
+	Style set: {name}	Conjunto de estilos: {name}

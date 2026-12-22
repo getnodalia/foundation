@@ -2650,3 +2650,5 @@ preview	Title	Ukázka
 	✓ None	✓ Žádné
 	➕ New comment	➕ Nový komentář
 	📂  Browse…	📂  Procházet…
+@plural	{n} result|{n} results	{n} výsledek|{n} výsledky|{n} výsledků
+	Style set: {name}	Sada stylů: {name}

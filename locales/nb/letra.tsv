@@ -2601,3 +2601,5 @@ preview	Title	Tittel
 	Uruguay	Uruguay
 	Venezuela	Venezuela
 	South Africa	Sør-Afrika
+@plural	{n} result|{n} results	{n} resultat|{n} resultater
+	Style set: {name}	Stilsett: {name}

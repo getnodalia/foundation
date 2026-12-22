@@ -2673,3 +2673,5 @@ template	Letter	Thư
 	✓ None	✓ Không có
 	➕ New comment	➕ Nhận xét mới
 	📂  Browse…	📂  Duyệt…
+@plural	{n} result|{n} results	{n} kết quả
+	Style set: {name}	Bộ kiểu: {name}

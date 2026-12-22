@@ -2222,3 +2222,5 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	Reči: {words}! Bacio bih konfete, ali onda bih morao da ih počistim.
 	{words} words. That's {words} more than I've written today.	Reči: {words}. To je {words} više nego što sam ja danas napisao.
 	“{text}” ({row}, {series}) isn't a number.	„{text}” ({row}, {series}) nije broj.
+@plural	{n} result|{n} results	{n} rezultat|{n} rezultata|{n} rezultata
+	Style set: {name}	Skup stilova: {name}
