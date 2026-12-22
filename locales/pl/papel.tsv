@@ -70,7 +70,7 @@ template	A clean letterhead and a page to write on	Czysty nagłówek i strona do
 	A form field has additional actions	Pole formularza zawiera dodatkowe akcje
 template	A landscape page to recognise an achievement	Strona pozioma do uhonorowania osiągnięcia
 	A link	Łącze
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Link lub plik specjalny, który nie jest śledzony
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Lokalny model to nie czołowy model z chmury: może się mylić, a długa odpowiedź na procesorze zajmuje chwilkę. Sprawdzaj wszystko krytyczne i przed pobraniem porównaj rozmiar modelu z tym komputerem.
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Logo lub nazwa po lewej stronie kart, tam gdzie pokazałby je pasek tytułu: Papel albo Twojej firmy.
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Liczba stron zatrzymuje podajnik po tylu arkuszach. Anulowanie kończy transfer wcześniej; już odebrane strony pozostają w dokumencie.
@@ -730,7 +730,7 @@ template	Contact details, choices and a signature	Dane kontaktowe, wybory i podp
 	Could not save: {e}	Nie można zapisać: {e}
 	Couldn't add {name}: {e}	Nie można dodać {name}: {e}
 	Couldn't attach the file	Nie udało się załączyć pliku
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Nie można odczytać: {reason}
 	Couldn't combine files: {e}	Nie można połączyć plików: {e}
 	Couldn't copy the image: {e}	Nie można skopiować obrazu: {e}
 	Couldn't create a PDF: {e}	Nie można utworzyć PDF: {e}
@@ -1591,7 +1591,7 @@ certificate	Key usage	Użycie klucza
 	Larger drawing tools. Use two fingers to move or zoom; use Hand to move with one finger.	Większe narzędzia rysowania. Przesuwaj lub powiększaj dwoma palcami; narzędziem Rączka przesuwaj jednym palcem.
 	Larger pages	Większe strony
 	Larger text	Większy tekst
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	Większy niż 512 MiB
 	Larger thumbnails	Większe miniatury
 	Last page	Ostatnia strona
 	Later in calculation order	Później w kolejności obliczeń
@@ -1649,14 +1649,14 @@ template	Letter	List
 	List labels and bodies belong in a list item. Fix the list's tags.	Etykiety i treść listy należą do jej elementu. Popraw tagi listy.
 	List view	Widok listy
 	Listing scanners…	Listing scanners…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Wyświetlanie zawartości folderu…
 	Lists	Listy
 	Load document font	Wczytaj czcionkę dokumentu
 	Load font…	Wczytaj czcionkę…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.
 	Load sheets in the feeder, then choose Try again.	Load sheets in the feeder, then choose Try again.
 	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Loading {name}…	Wczytywanie {name}…
 	Loading…	Wczytywanie…
 	Local and private	Lokalnie i prywatnie
 	Local cross-PDF links require the desktop app	Lokalne łącza między plikami PDF wymagają aplikacji komputerowej
@@ -1680,7 +1680,7 @@ template	Letter	List
 	Low resolution	Niska rozdzielczość
 	Low Resolution (150 dpi)	Niska rozdzielczość (150 dpi)
 	LOW-CONFIDENCE WORDS	SŁOWA O NISKIEJ PEWNOŚCI
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	Obniżenie tej wartości usuwa najstarsze pliki. Przy 0 nie ma listy.
 	Make accessible	Zapewnij dostępność
 	Make Current Properties Default	Ustaw bieżące właściwości jako domyślne
 	Make default paper size	Ustaw jako domyślny format papieru
@@ -1718,7 +1718,7 @@ calendar date	March	marca
 	Match field sizes	Dopasuj rozmiary pól
 	Match page at 100%	Dopasuj stronę w skali 100%
 	Matches what was signed	Odpowiada temu, co podpisano
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Dopasowania: {matches}. Pliki z dopasowaniami: {files}. PDF-y odczytane do końca: {searched} z {found}.
 	Maximize	Zmaksymalizuj
 	maximum	maksimum
 	May	Maj
@@ -1951,7 +1951,7 @@ scroll speed	Normal	Normalna
 	Not present	Brak
 	Not rated	Bez oceny
 	Not replaced: {why}	Nie zastąpiono: {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Nieprzeszukane: {n}
 	Note	Notatka
 	Nothing	Nic
 	nothing in the file matches this document	żadne dane w pliku nie pasują do tego dokumentu
@@ -2157,7 +2157,7 @@ animation effects	On	Włączone
 	Pages per sheet:	Strony na arkusz:
 	Pages selected	Zaznaczone strony
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Stron będących jedynie obrazami tekstu nie można odczytać na głos ani przeszukiwać. Rozpoznaj tekst (OCR), aby dodać warstwę tekstową.
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Strony, których nie udało się odczytać: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close Papel while printing them. The other pages print as usual.	Strony z czcionkami Type 3 są drukowane jako obrazy, ponieważ Windows może zamknąć Papel podczas ich drukowania. Pozostałe strony drukują się jak zwykle.
 	Pages to Print	Strony do wydrukowania
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Strony, których tekstu nie udało się odczytać: {n}. Dopasowania na nich nie są wymienione.
@@ -2371,7 +2371,7 @@ template	Quote	Oferta
 	Read to end of document	Czytaj do końca dokumentu
 	Read {n} words on {m} of {t} pages	Odczytano {n} słów na {m} z {t} stron
 	Reading colours	Kolory do czytania
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	Odczytywanie pliku {n} z {total}: {name}
 	Reading options…	Opcje czytania…
 	Reading page {page}…	Czytanie strony {page}…
 	Reading Preferences	Preferencje czytania
@@ -2389,7 +2389,7 @@ template	Quote	Oferta
 	Reassign	Przypisz ponownie
 template	Receipt	Pokwitowanie
 	Recent colours	Ostatnie kolory
-	Recent files to keep	Recent files to keep
+	Recent files to keep	Ostatnie pliki do zachowania
 	Recipients	Odbiorcy
 	Recognize scanned text automatically	Automatycznie rozpoznawaj zeskanowany tekst
 	Recognize Text	Rozpoznaj tekst
@@ -2746,8 +2746,8 @@ calendar weekday	Sa	So
 	Scroll tabs right	Przewiń karty w prawo
 	Scroll the page	Przewiń stronę
 	Search	Szukaj
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Przeszukaj folder
+	Search a folder…	Przeszukaj folder…
 	Search comments	Szukaj komentarzy
 	Search complete.	Wyszukiwanie zakończone.
 	Search panel	Panel wyszukiwania
@@ -2757,7 +2757,7 @@ calendar weekday	Sa	So
 	Search tools…	Szukaj narzędzi…
 	Searchable Image	Obraz z możliwością wyszukiwania
 	Searchable Image (Exact)	Obraz z możliwością wyszukiwania (dokładny)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	Przeszukiwanie folderu wymaga aplikacji na komputer
 	Searching… {s} of {p} pages	Wyszukiwanie… strona {s} z {p}
 	Searching… {s}/{p}	Wyszukiwanie… {s}/{p}
 	Search…	Szukaj…
@@ -2899,7 +2899,7 @@ key	Shift	Shift
 	Show Report	Pokaż raport
 	Show template {name}	Pokaż szablon {name}
 	Show the accessibility report	Pokaż raport dostępności
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Pokaż bieżący numer strony nad dokumentem
 	Show the Discord button in the title bar and the community card on Home	Pokaż przycisk Discord na pasku tytułu i kartę społeczności na stronie głównej
 	Show the formatting toolbar when editing text	Pokazuj pasek formatowania podczas edycji tekstu
 	Show the menus in the macOS menu bar	Pokazuj menu na pasku menu macOS
@@ -3040,9 +3040,9 @@ template	Start from a template	Zacznij od szablonu
 	Still waiting for your email app…	Nadal czekam na aplikację pocztową…
 	Stop	Stop
 	Stop reading	Zatrzymaj czytanie
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	Zatrzymano po {limit} dopasowaniach.
+	Stopped before the end.	Zatrzymano przed końcem.
+	Stopped: too many files took too long to read.	Zatrzymano: zbyt wiele plików czytało się zbyt długo.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	Zapisuj obrazy JPEG jako JPEG XL (mniejsze, odwracalne; wymaga czytnika obsługującego JPEG XL)
 	Straighten scanned page	Wyprostuj zeskanowaną stronę
 	Straighten skewed scans	Prostuj przekrzywione skany
@@ -3306,7 +3306,7 @@ calendar weekday	Th	Cz
 	The release is not a published stable update. Try again later.	To wydanie nie jest opublikowaną stabilną aktualizacją. Spróbuj ponownie później.
 	The replacement file doesn't have that many pages.	Plik zastępczy nie ma tylu stron.
 	the request stopped without an answer	żądanie zakończyło się bez odpowiedzi
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Pozostałe pozycje nie znalazły się na tej liście.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Ograniczenia dotyczą odbiorców bez „Wszystkie uprawnienia”. Zostanie zastosowane podczas zapisu.
 	The reverse sides already scanned are kept.	The reverse sides already scanned are kept.
 	The reverse sides were cancelled: their document was closed.	The reverse sides were cancelled: their document was closed.
@@ -3329,7 +3329,7 @@ calendar weekday	Th	Cz
 	The scanner needs attention.	The scanner needs attention.
 	The scanner reported a lamp or device error.	The scanner reported a lamp or device error.
 	The scanner reported a paper problem (a jam or several sheets fed together).	The scanner reported a paper problem (a jam or several sheets fed together).
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	Wyszukiwanie zostało nieoczekiwanie przerwane.
 	The searchable copies are written here under the source names	Kopie z możliwością wyszukiwania są zapisywane tutaj pod nazwami plików źródłowych
 	The security settings don't allow screen readers to read the text	Ustawienia zabezpieczeń nie pozwalają czytnikom ekranu odczytywać tekstu
 	The selected area has been copied ({w} × {h} pixels)	Zaznaczony obszar został skopiowany ({w} × {h} pikseli)
@@ -3474,7 +3474,7 @@ calendar weekday	Th	Cz
 	This file is already as small as it can be made ({size}). No copy was saved.	Ten plik ma już najmniejszy możliwy rozmiar ({size}). Nie zapisano kopii.
 	this file isn't XFDF, FDF, XML or text form data	ten plik nie zawiera danych formularza XFDF, FDF, XML ani tekstowych
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Ten plik był uszkodzony i został naprawiony. Zapis zachowa naprawioną wersję.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Ten folder jest zbyt duży lub zbyt głęboko zagnieżdżony, aby przeszukać go w całości.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Ten folder jest teraz niedostępny. Mógł zostać przeniesiony albo jego dysk lub synchronizacja z chmurą jest nieaktywna.
 	This font file cannot be used. Choose a readable TTF, OTF or TTC file.	Nie można użyć tego pliku czcionki. Wybierz czytelny plik TTF, OTF lub TTC.
 	This form also contains XFA data, which Papel doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Ten formularz zawiera również dane XFA, których Papel jeszcze nie odczytuje. Możesz wypełniać jego pola, ale Acrobat może zamiast nich wyświetlać wartości XFA.
@@ -3489,7 +3489,7 @@ calendar weekday	Th	Cz
 	This is the last PDF in its folder	To ostatni plik PDF w tym folderze
 	This key is used for “{what}” and can't be changed.	Ten klawisz służy do „{what}” i nie można go zmienić.
 	This key moves around the interface on its own. Add Ctrl to use it.	Ten klawisz sam porusza się po interfejsie. Dodaj Ctrl, aby go użyć.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Ten duży plik jest odczytywany z dysku, aby oszczędzać pamięć, więc na razie nie można go edytować, wypełniać ani podpisywać.
 	This machine: {ram} GB RAM, {disk} GB free	Ten komputer: {ram} GB RAM, wolne {disk} GB
 	This measurement needs at least {n} points.	Ten pomiar wymaga co najmniej {n} punktów.
 	This page contains objects that cannot be selected together.	Ta strona zawiera obiekty, których nie można zaznaczyć razem.
@@ -3528,7 +3528,7 @@ template	Timesheet	Karta czasu pracy
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Znaczniki czasu i informacje o unieważnieniu wymagają aplikacji komputerowej. Wyłącz je w Preferencje > Podpisy, aby podpisać tutaj.
 	to	do
 	To change locked fields, also set Locked to No.	Aby zmienić zablokowane pola, ustaw również Zablokowane na Nie.
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Aby wydrukować ten duży plik, najpierw wczytaj go w całości przyciskiem Load to edit.
 	to {n}	do {n}
 	To:	Do:
 	Today	Dzisiaj
@@ -3541,7 +3541,7 @@ template	Timesheet	Karta czasu pracy
 	Too many spot inks to separate: {names}	Zbyt wiele farb dodatkowych do rozbarwienia: {names}
 	Too many windows are open	Otwarto zbyt wiele okien
 	Too many windows for this document	Zbyt wiele okien dla tego dokumentu
-	Took too long to read	Took too long to read
+	Took too long to read	Odczyt trwał zbyt długo
 	Tools panel side	Strona panelu narzędzi
 	Tools shown in All tools	Narzędzia pokazywane w sekcji Wszystkie narzędzia
 	Tooltip	Podpowiedź

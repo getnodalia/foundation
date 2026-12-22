@@ -69,7 +69,7 @@ template	A clean letterhead and a page to write on	Чистий бланк і с
 	A form field has additional actions	Поле форми має додаткові дії
 template	A landscape page to recognise an achievement	Альбомна сторінка для визнання досягнення
 	A link	Посилання
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Посилання або спеціальний файл, за яким не переходять
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Локальна модель — не передова хмарна: вона може помилятися, і довга відповідь на процесорі займає час. Перевіряйте все важливе й співвідносьте розмір моделі з цією машиною до завантаження.
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Логотип або назва ліворуч від вкладок, там, де їх показав би рядок заголовка: Papel або вашої компанії.
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Кількість сторінок зупиняє подавач після стількох аркушів. Скасування раніше завершує передачу; уже отримані сторінки лишаються в документі.
@@ -713,7 +713,7 @@ template	Contact details, choices and a signature	Контактні дані, �
 	Could not save: {e}	Не вдалося зберегти: {e}
 	Couldn't add {name}: {e}	Не вдалося додати {name}: {e}
 	Couldn't attach the file	Не вдалося вкласти файл
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Не вдалося прочитати: {reason}
 	Couldn't combine files: {e}	Не вдалося об’єднати файли: {e}
 	Couldn't copy the image: {e}	Не вдалося скопіювати зображення: {e}
 	Couldn't create a PDF: {e}	Не вдалося створити PDF: {e}
@@ -1547,7 +1547,7 @@ calendar date	June	червня
 	Larger drawing tools. Use two fingers to move or zoom; use Hand to move with one finger.	Більші інструменти малювання. Двома пальцями переміщуйте сторінку або змінюйте масштаб; інструментом «Рука» переміщуйте одним пальцем.
 	Larger pages	Більші сторінки
 	Larger text	Більший текст
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	Більше 512 МіБ
 	Larger thumbnails	Збільшити мініатюри
 	Last page	Остання сторінка
 	Later in calculation order	Пізніше в порядку обчислень
@@ -1602,14 +1602,14 @@ template	Letter	Лист
 	List labels and bodies belong in a list item. Fix the list's tags.	Позначки й вміст списку мають належати елементу списку. Виправте теги списку.
 	List PKCS #11 token (smart card, HSM) signing identities	Список ідентифікаторів підпису з токенів PKCS #11 (смарт-карти, HSM)
 	Listing scanners…	Список сканерів…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Перелік вмісту папки…
 	Lists	Списки
 	Load document font	Завантажити шрифт документа
 	Load font…	Завантажити шрифт…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Завантажте ще аркуші й виберіть «Продовжити сканування» або виберіть «Готово», щоб зберегти відскановане.
 	Load sheets in the feeder, then choose Try again.	Завантажте аркуші в пристрій подачі, потім виберіть «Повторити».
 	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Loading {name}…	Завантаження {name}…
 	Local and private	Локально й приватно
 	Local cross-PDF links require the desktop app	Локальні посилання між PDF працюють лише в настільному застосунку
 	Location: 	Місце: 
@@ -1633,7 +1633,7 @@ template	Letter	Лист
 	Low resolution	Низька роздільна здатність
 	Low Resolution (150 dpi)	Низька роздільна здатність (150 dpi)
 	LOW-CONFIDENCE WORDS	СЛОВА З НИЗЬКОЮ ДОСТОВІРНІСТЮ
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	Зменшення цього значення забуває найстаріші файли. При 0 списку немає.
 	Make accessible	Зробити доступним
 	Make Current Properties Default	Зробити поточні властивості типовими
 	Make default paper size	Зробити стандартним форматом паперу
@@ -1673,7 +1673,7 @@ calendar date	March	березня
 	Match field sizes	Задати однакові розміри полів
 	Match page at 100%	Підібрати папір, масштаб 100%
 	Matches what was signed	Відповідає підписаному
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Збіги: {matches}. Файли зі збігами: {files}. PDF, прочитані до кінця: {searched} з {found}.
 	Maximum	Максимальна
 	maximum	максимум
 	May	Травень
@@ -1898,7 +1898,7 @@ scroll speed	Normal	Звичайна
 	Not present	Відсутнє
 	Not rated	Без оцінки
 	Not replaced: {why}	Не замінено: {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Не шукано: {n}
 	Note	Нотатка
 	Nothing	Нічого
 	nothing in the file matches this document	ніщо у файлі не відповідає цьому документу
@@ -2087,7 +2087,7 @@ animation effects	On	Увімкнено
 	Pages per sheet:	Сторінок на аркуші:
 	Pages selected	Вибрані сторінки
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Сторінки, які є лише зображеннями тексту, неможливо прочитати вголос або шукати. Розпізнайте текст (OCR), щоб додати текстовий шар.
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Сторінки, які не вдалося прочитати: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close Papel while printing them. The other pages print as usual.	Сторінки зі шрифтами Type 3 друкуються як зображення, бо Windows може закрити Papel під час їх друку. Інші сторінки друкуються як зазвичай.
 	Pages to Print	Сторінки для друку
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Сторінки, текст яких не вдалося прочитати: {n}. Збіги на них не показано.
@@ -2295,7 +2295,7 @@ template	Quote	Комерційна пропозиція
 	Read to end of document	Читати до кінця документа
 	Read {n} words on {m} of {t} pages	Прочитано {n} слів на {m} з {t} сторінок
 	Reading colours	Кольори для читання
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	Читання файлу {n} з {total}: {name}
 	Reading options…	Параметри читання…
 	Reading page {page}…	Читання сторінки {page}…
 	Reading Preferences	Параметри читання
@@ -2313,7 +2313,7 @@ template	Quote	Комерційна пропозиція
 	Reassign	Перепризначити
 template	Receipt	Квитанція
 	Recent colours	Нещодавні кольори
-	Recent files to keep	Recent files to keep
+	Recent files to keep	Нещодавні файли, які зберегти
 	Recipients	Одержувачі
 	Recognize scanned text automatically	Автоматично розпізнавати сканований текст
 	Recognize Text	Розпізнати текст
@@ -2659,8 +2659,8 @@ template	Résumé	Резюме
 	Scroll tabs left	Прокрутити вкладки ліворуч
 	Scroll tabs right	Прокрутити вкладки праворуч
 	Scroll the page	Прокрутити сторінку
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Пошук у папці
+	Search a folder…	Пошук у папці…
 	Search comments	Пошук коментарів
 	Search complete.	Пошук завершено.
 	Search panel	Панель пошуку
@@ -2669,7 +2669,7 @@ template	Résumé	Резюме
 	Search tools…	Шукати інструменти…
 	Searchable Image	Зображення з пошуком
 	Searchable Image (Exact)	Зображення з пошуком (точне)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	Пошук у папці потребує настільного застосунку
 	Searching…	Пошук…
 	Searching… {s} of {p} pages	Пошук… {s} із {p} сторінок
 	Searching… {s}/{p}	Пошук… {s}/{p}
@@ -2806,7 +2806,7 @@ key	Shift	Shift
 	Show Report	Показати звіт
 	Show template {name}	Показати шаблон {name}
 	Show the accessibility report	Показати звіт про доступність
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Показувати номер поточної сторінки над документом
 	Show the Discord button in the title bar and the community card on Home	Показувати кнопку Discord у заголовку вікна і картку спільноти на головній
 	Show the formatting toolbar when editing text	Показувати панель форматування під час редагування тексту
 	Show the menus in the macOS menu bar	Показувати меню в рядку меню macOS
@@ -2950,9 +2950,9 @@ template	Start from a template	Почати з шаблону
 	Still waiting for your email app…	Досі чекаємо на поштовий застосунок…
 	Stop	Стоп
 	Stop reading	Зупинити читання
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	Зупинено після {limit} збігів.
+	Stopped before the end.	Зупинено до кінця.
+	Stopped: too many files took too long to read.	Зупинено: забагато файлів читалися занадто довго.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	Зберігати зображення JPEG як JPEG XL (менші, можна скасувати; потрібна програма перегляду з підтримкою JPEG XL)
 	Straighten scanned page	Вирівняти відскановану сторінку
 	Straighten skewed scans	Вирівнювати нахилені скани
@@ -3187,7 +3187,7 @@ certificate	Subject	Власник сертифіката
 	The release is not a published stable update. Try again later.	Це не опубліковане стабільне оновлення. Спробуйте пізніше.
 	The replacement file doesn't have that many pages.	Файл заміни не має такої кількості сторінок.
 	the request stopped without an answer	запит завершився без відповіді
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Решта не включена до цього списку.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Обмеження діють для одержувачів без «Усі дозволи». Застосовується під час збереження.
 	The reverse sides already scanned are kept.	Уже відскановані зворотні боки збережено.
 	the rows are too short: make the area taller, or use fewer rows or less row spacing	рядки занадто низькі: збільште висоту області, зменште кількість рядків або інтервал між ними
@@ -3207,7 +3207,7 @@ certificate	Subject	Власник сертифіката
 	The scanner reported a lamp or device error.	Сканер повідомив про помилку лампи або пристрою.
 	The scanner reported a paper problem (a jam or several sheets fed together).	Сканер повідомив про проблему з папером (зминання або одночасна подача кількох аркушів).
 	The screen's own pixels per inch. Calibrate with a ruler so that Actual size (100%) shows pages at their real size.	Справжня кількість пікселів на дюйм екрана. Відкалібруйте лінійкою, щоб реальний розмір (100%) показував сторінки в їхньому справжньому розмірі.
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	Пошук несподівано зупинився.
 	The searchable copies are written here under the source names	Копії з пошуком записуються сюди під назвами вихідних файлів
 	The selected area has been copied ({w} × {h} pixels)	Вибрану область скопійовано ({w} × {h} пікселів)
 	The selected area is no longer on a page of this document.	Вибраної області більше немає на жодній сторінці цього документа.
@@ -3312,7 +3312,7 @@ certificate	Subject	Власник сертифіката
 	This file is already as small as it can be made ({size}). No copy was saved.	Цей файл уже мінімального розміру ({size}). Копію не збережено.
 	this file isn't XFDF, FDF, XML or text form data	цей файл не містить даних форми XFDF, FDF, XML чи текстових даних
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Цей файл було пошкоджено й виправлено. Збереження збереже виправлену версію.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Ця папка завелика або занадто глибока, щоб шукати в ній усе.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Ця тека зараз недоступна. Можливо, її переміщено або її диск чи хмарна синхронізація не в мережі.
 	This font file cannot be used. Choose a readable TTF, OTF or TTC file.	Цей файл шрифту неможливо використати. Виберіть доступний для читання файл TTF, OTF або TTC.
 	This form also contains XFA data, which Papel doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Ця форма також містить дані XFA, які Papel ще не читає. Ви можете заповнювати поля, але Acrobat може показувати натомість значення XFA.
@@ -3328,7 +3328,7 @@ certificate	Subject	Власник сертифіката
 	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	Це остання спроба перед блокуванням PIN-коду токена. Неправильний PIN-код тут може заблокувати його назавжди.
 	This key is used for “{what}” and can't be changed.	Ця клавіша використовується для «{what}» і не може бути змінена.
 	This key moves around the interface on its own. Add Ctrl to use it.	Ця клавіша сама по собі переміщує інтерфейсом. Додайте Ctrl, щоб використати її.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Цей великий файл читається з диска, щоб заощадити пам'ять, тому його ще не можна редагувати, заповнювати чи підписувати.
 	This machine: {ram} GB RAM, {disk} GB free	Ця машина: пам'яті {ram} ГБ, вільно {disk} ГБ
 	This measurement needs at least {n} points.	Для цього вимірювання потрібно щонайменше точок: {n}.
 	This page contains objects that cannot be selected together.	На цій сторінці є об’єкти, які не можна виділити разом.
@@ -3365,7 +3365,7 @@ template	Timesheet	Табель обліку часу
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Для позначок часу й відомостей про відкликання потрібен настільний застосунок. Вимкніть їх у Налаштування > Підписи, щоб підписати тут.
 	to	до
 	To change locked fields, also set Locked to No.	Щоб змінити заблоковані поля, також установіть «Заблоковано» в «Ні».
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Щоб надрукувати цей великий файл, спершу завантажте його повністю через Load to edit.
 	to {n}	до {n}
 	To:	До:
 	Today	Сьогодні
@@ -3378,7 +3378,7 @@ template	Timesheet	Табель обліку часу
 	Too many copies: increase the spacing or the size.	Забагато копій: збільште відстань або розмір.
 	Too many spot inks to separate: {names}	Забагато плашкових фарб для кольороподілу: {names}
 	Too many windows are open	Відкрито забагато вікон
-	Took too long to read	Took too long to read
+	Took too long to read	Читання тривало занадто довго
 	Tools	Інструменти
 	Tools panel side	Бік панелі інструментів
 	Tools shown in All tools	Інструменти в списку «Усі інструменти»

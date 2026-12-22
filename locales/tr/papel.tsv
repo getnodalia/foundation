@@ -72,7 +72,7 @@ template	A clean letterhead and a page to write on	Temiz bir antet ve yazı yazm
 	A form field has additional actions	Bir form alanının ek eylemleri var
 template	A landscape page to recognise an achievement	Bir başarıyı takdir etmek için yatay bir sayfa
 	A link	Bir bağlantı
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Takip edilmeyen bir bağlantı veya özel dosya
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Yerel bir model, en iyi bulut modeli değildir: yanılabilir ve uzun bir yanıt işlemcide zaman alır. Kritik olan her şeyi denetleyin; indirmeden önce modelin boyutunu bu makineyle karşılaştırın.
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Sekmelerin solunda, başlık çubuğunun göstereceği yerde bir logo veya ad: Papel'ınki ya da şirketinizinki.
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Sayfa sayısı, o kadar yapraktan sonra besleyiciyi durdurur. İptal aktarımı erken bitirir; alınan sayfalar belgede kalır.
@@ -735,7 +735,7 @@ template	Contact details, choices and a signature	İletişim bilgileri, seçimle
 	Could not save: {e}	Kaydedilemedi: {e}
 	Couldn't add {name}: {e}	{name} eklenemedi: {e}
 	Couldn't attach the file	Dosya eklenemedi
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Okunamadı: {reason}
 	Couldn't combine files: {e}	Dosyalar birleştirilemedi: {e}
 	Couldn't copy the image: {e}	Resim kopyalanamadı: {e}
 	Couldn't create a PDF: {e}	PDF oluşturulamadı: {e}
@@ -1610,7 +1610,7 @@ template	Itemised, with totals and payment notes	Kalem kalem, toplamlar ve ödem
 	Larger drawing tools. Use two fingers to move or zoom; use Hand to move with one finger.	Daha büyük çizim araçları. Taşımak veya yakınlaştırmak için iki parmağınızı, tek parmakla taşımak için El aracını kullanın.
 	Larger pages	Daha büyük sayfalar
 	Larger text	Daha büyük metin
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	512 MiB'den büyük
 	Larger thumbnails	Küçük resimleri büyüt
 	Last commit	Son işleme
 	Last page	Son sayfa
@@ -1668,14 +1668,14 @@ template	Letter	Mektup
 	List labels and bodies belong in a list item. Fix the list's tags.	Liste etiketleri ve gövdeleri bir liste öğesine aittir. Listenin etiketlerini düzeltin.
 	List PKCS #11 token (smart card, HSM) signing identities	PKCS #11 belirteçlerindeki (akıllı kart, HSM) imza kimliklerini listele
 	Listing scanners…	Tarayıcılar listeleniyor…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Klasör listeleniyor…
 	Lists	Listeler
 	Load document font	Belge yazı tipini yükle
 	Load font…	Yazı tipi yükle…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Daha fazla sayfa yerleştirip “Taramaya devam et” seçeneğini seçin veya taranan sayfaları tutmak için “Bitir” seçeneğini seçin.
 	Load sheets in the feeder, then choose Try again.	Besleyiciye sayfa yerleştirin, ardından “Yeniden dene” seçeneğini seçin.
 	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Loading {name}…	{name} yükleniyor…
 	Loading…	Yükleniyor…
 	Local and private	Yerel ve özel
 	Local cross-PDF links require the desktop app	PDF'ler arası yerel bağlantılar masaüstü uygulamasını gerektirir
@@ -1740,7 +1740,7 @@ template	Letter	Mektup
 	Match field sizes	Alan boyutlarını eşleştir
 	Match page at 100%	Sayfayı %100'de eşleştir
 	Matches what was signed	İmzalananla eşleşiyor
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Eşleşmeler: {matches}. Eşleşme içeren dosyalar: {files}. Sonuna kadar okunan PDF'ler: {searched} / {found}.
 	Maximum	En Yüksek
 	maximum	en büyük
 	May	Mayıs
@@ -1982,7 +1982,7 @@ scroll speed	Normal	Orta
 	Not present	Mevcut değil
 	Not rated	Derecelendirilmedi
 	Not replaced: {why}	Değiştirilmedi: {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Aranmadı: {n}
 	Note	Not
 	Nothing	Hiçbiri
 	nothing in the file matches this document	dosyadaki hiçbir şey bu belgeyle eşleşmiyor
@@ -2187,7 +2187,7 @@ animation effects	On	Açık
 	Pages per sheet:	Yaprak başına sayfa:
 	Pages selected	Seçilen sayfalar
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Yalnızca metin resimlerinden oluşan sayfalar sesli okunamıyor veya aranamıyor. Metin katmanı eklemek için metni tanıyın (OCR).
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Okunamayan sayfalar: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close Papel while printing them. The other pages print as usual.	Type 3 yazı tipleri kullanan sayfalar resim olarak yazdırılır, çünkü Windows bu sayfaları yazdırırken Papel'ı kapatabilir. Diğer sayfalar her zamanki gibi yazdırılır.
 	Pages to Print	Yazdırılacak Sayfalar
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Metni okunamayan sayfalar: {n}. Bu sayfalardaki eşleşmeler listelenmez.
@@ -2400,7 +2400,7 @@ template	Quote	Teklif
 	Read to end of document	Belgenin sonuna kadar oku
 	Read {n} words on {m} of {t} pages	{t} sayfanın {m} sayfasında {n} sözcük okundu
 	Reading colours	Okuma renkleri
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	{total} dosyadan {n}. okunuyor: {name}
 	Reading options…	Okuma seçenekleri…
 	Reading page {page}…	{page}. sayfa okunuyor…
 	Reading Preferences	Okuma Tercihleri
@@ -2780,8 +2780,8 @@ calendar weekday	Sa	Ct
 	Scroll tabs left	Sekmeleri sola kaydır
 	Scroll tabs right	Sekmeleri sağa kaydır
 	Scroll the page	Sayfayı kaydır
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Klasörde ara
+	Search a folder…	Klasörde ara…
 	Search all tools…	Tüm araçlarda ara…
 	Search comments	Yorumları ara
 	Search complete.	Arama tamamlandı.
@@ -2793,7 +2793,7 @@ calendar weekday	Sa	Ct
 	Search tools…	Araçları ara…
 	Searchable Image	Aranabilir Resim
 	Searchable Image (Exact)	Aranabilir Resim (Tam)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	Klasörde arama masaüstü uygulamasını gerektirir
 	Searching… {s} of {p} pages	Aranıyor… {s} / {p} sayfa
 	Searching… {s}/{p}	Aranıyor… {s}/{p}
 	Search…	Ara…
@@ -2933,7 +2933,7 @@ key	Shift	Shift
 	Show Report	Raporu Göster
 	Show template {name}	{name} şablonunu göster
 	Show the accessibility report	Erişilebilirlik raporunu göster
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Belgenin üzerinde geçerli sayfa numarasını göster
 	Show the Discord button in the title bar and the community card on Home	Başlık çubuğunda Discord düğmesini ve Ana Sayfa'da topluluk kartını göster
 	Show the formatting toolbar when editing text	Metin düzenlerken biçimlendirme araç çubuğunu göster
 	Show the menus in the macOS menu bar	Menüleri macOS menü çubuğunda göster
@@ -3079,9 +3079,9 @@ template	Start from a template	Bir şablonla başlayın
 	Still waiting for your email app…	E-posta uygulaması hâlâ bekleniyor…
 	Stop	Stop
 	Stop reading	Okumayı durdur
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	{limit} eşleşmede durduruldu.
+	Stopped before the end.	Sonuna gelmeden durduruldu.
+	Stopped: too many files took too long to read.	Durduruldu: Okunması çok uzun süren çok fazla dosya var.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	JPEG görüntülerini JPEG XL olarak sakla (daha küçük, geri alınabilir; JPEG XL destekleyen bir okuyucu gerekir)
 	Straighten scanned page	Taranmış sayfayı düzelt
 	Straighten skewed scans	Eğik taramaları düzelt
@@ -3345,7 +3345,7 @@ calendar weekday	Th	Pe
 	The release is not a published stable update. Try again later.	Sürüm, yayımlanmış kararlı bir güncelleme değil. Daha sonra yeniden deneyin.
 	The replacement file doesn't have that many pages.	Yedek dosyada o kadar sayfa yok.
 	the request stopped without an answer	istek yanıt vermeden durdu
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Kalanlar bu listeden çıkarıldı.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Kısıtlamalar “Tüm izinler” olmayan alıcılar için geçerlidir. Kaydettiğinizde uygulanır.
 	The reverse sides already scanned are kept.	Daha önce taranan arka yüzler saklandı.
 	the rows are too short: make the area taller, or use fewer rows or less row spacing	satırlar çok kısa: alanı uzatın ya da daha az satır veya daha az satır aralığı kullanın
@@ -3367,7 +3367,7 @@ calendar weekday	Th	Pe
 	The scanner reported a lamp or device error.	Tarayıcı bir lamba veya aygıt hatası bildirdi.
 	The scanner reported a paper problem (a jam or several sheets fed together).	Tarayıcı bir kağıt sorunu bildirdi (sıkışma veya birden fazla sayfanın birlikte çekilmesi).
 	The screen's own pixels per inch. Calibrate with a ruler so that Actual size (100%) shows pages at their real size.	Ekranın inç başına gerçek piksel sayısı. Gerçek boyutun (%100) sayfaları gerçek büyüklüklerinde göstermesi için bir cetvelle kalibre edin.
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	Arama beklenmedik şekilde durdu.
 	The searchable copies are written here under the source names	Aranabilir kopyalar buraya kaynak adlarıyla yazılır
 	The security settings don't allow screen readers to read the text	Güvenlik ayarları ekran okuyucuların metni okumasına izin vermiyor
 	The selected area has been copied ({w} × {h} pixels)	Seçilen alan kopyalandı ({w} × {h} piksel)
@@ -3515,7 +3515,7 @@ calendar weekday	Th	Pe
 	This file is already as small as it can be made ({size}). No copy was saved.	Bu dosya zaten olabildiğince küçük ({size}). Kopya kaydedilmedi.
 	this file isn't XFDF, FDF, XML or text form data	bu dosya XFDF, FDF, XML veya metin form verisi değil
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Bu dosya hasarlıydı ve onarıldı. Kaydetmek onarılan sürümü korur.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Bu klasör, tamamını aramak için çok büyük veya çok derin.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Bu klasör şu anda kullanılamıyor. Taşınmış olabilir veya sürücüsü ya da bulut eşitlemesi çevrimdışı olabilir.
 	This font file cannot be used. Choose a readable TTF, OTF or TTC file.	Bu yazı tipi dosyası kullanılamıyor. Okunabilir bir TTF, OTF veya TTC dosyası seçin.
 	This form also contains XFA data, which Papel doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Bu form aynı zamanda Papel'ın henüz okumadığı XFA verilerini de içerir. Alanlarını doldurabilirsiniz ancak Acrobat bunun yerine XFA değerlerini gösterebilir.
@@ -3530,7 +3530,7 @@ calendar weekday	Th	Pe
 	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	Bu, belirtecin PIN'i kilitlenmeden önceki son deneme. Buradaki yanlış bir PIN, kalıcı olarak kilitleyebilir.
 	This key is used for “{what}” and can't be changed.	Bu tuş “{what}” için kullanılıyor ve değiştirilemez.
 	This key moves around the interface on its own. Add Ctrl to use it.	Bu tuş tek başına arayüzde gezinir. Kullanmak için Ctrl ekleyin.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Bu büyük dosya belleği korumak için diskten okunuyor, bu yüzden henüz düzenlenemez, doldurulamaz veya imzalanamaz.
 	This machine: {ram} GB RAM, {disk} GB free	Bu makine: {ram} GB RAM, {disk} GB boş
 	This measurement needs at least {n} points.	Bu ölçüm en az {n} nokta gerektirir.
 	This page contains objects that cannot be selected together.	Bu sayfa birlikte seçilemeyen nesneler içeriyor.
@@ -3571,7 +3571,7 @@ template	Timesheet	Mesai çizelgesi
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	Zaman damgaları ve iptal bilgileri masaüstü uygulamasını gerektirir. Burada imzalamak için bunları Tercihler > İmzalar bölümünden kapatın.
 	to	bitiş
 	To change locked fields, also set Locked to No.	Kilitli alanları değiştirmek için Kilitli ayarını da Hayır olarak belirleyin.
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Bu büyük dosyayı yazdırmak için önce Load to edit ile tamamını yükleyin.
 	to {n}	şuraya kadar: {n}
 	To:	Bitiş:
 	Today	Bugün
@@ -3585,7 +3585,7 @@ template	Timesheet	Mesai çizelgesi
 	Too many spot inks to separate: {names}	Ayrıştırılamayacak kadar çok spot mürekkep: {names}
 	Too many windows are open	Çok fazla pencere açık
 	Too many windows for this document	Bu belge için çok fazla pencere var
-	Took too long to read	Took too long to read
+	Took too long to read	Okumak çok uzun sürdü
 	Toolbar size	Araç çubuğu boyutu
 	Tools panel side	Araçlar panelinin yeri
 	Tools shown in All tools	Tüm araçlar'da gösterilen araçlar
