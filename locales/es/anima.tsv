@@ -2377,3 +2377,131 @@ right channel	R	D
 @plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} fotograma clave|{properties} · {n} fotogramas clave
 @plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · {n} elemento seleccionado|{what} · {n} elementos seleccionados
 @plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Ánima no se cerró correctamente la última vez. Este documento tenía cambios sin guardar:|Ánima no se cerró correctamente la última vez. Estos documentos tenían cambios sin guardar:
+	? Help for {panel}	? Ayuda para {panel}
+	A bone ends on another symbol instance or a shape: release over the one it should move.	Un hueso termina en otra instancia de símbolo o en una forma: suéltalo sobre la que debe mover.
+	A solid colour, from clear to opaque	Un color sólido, de transparente a opaco
+	Add from File…	Añadir desde archivo…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	Se ha añadido un hueso de la forma a la instancia: sigue a los huesos de la forma. Arrastra huesos o la instancia con la herramienta Selección para posarlos juntos. {undo} para deshacer.
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	Se ha añadido un hueso a la forma: se mueve como un conjunto. Arrastra desde el extremo de este hueso, dentro de la forma, para darle huesos propios. {undo} para deshacer.
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	Se ha añadido un hueso. Arrastra un hueso o una instancia con la herramienta Selección para posar el esqueleto. {undo} para deshacer.
+	Added “{name}” to your commands	Se ha añadido “{name}” a tus comandos
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	Un asistente puede editar este documento a través de un puerto de control de este equipo. Sus ediciones aparecen aquí al instante y se deshacen como las tuyas. Se inició con --control; cierra Ánima para desactivarlo.
+	Built on AniCraft, by the ArtCraft Team and its contributors.	Basado en AniCraft, de ArtCraft Team y sus colaboradores.
+	Built-in Presets	Ajustes integrados
+	Character position	Posición del carácter
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	Haz clic para volver a este paso · Ctrl+clic lo elige para Guardar como comando, Mayús+clic para un rango
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	Parada de color {stop} de {count} en {at} %, alfa {alpha} %
+	Command {n}	Comando {n}
+	Copied from Ánima	Copiado de Ánima
+	Copy a saved command someone shared into your commands	Copia a tus comandos un comando guardado que alguien haya compartido
+	Ctrl+click steps to save them as a command	Ctrl+clic en los pasos para guardarlos como comando
+	Delete this saved command's file (asks first)	Elimina el archivo de este comando guardado (pide confirmación)
+	Deleted “{name}”	Se ha eliminado “{name}”
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	Arrastrar selecciona fotogramas. Para mover un fotograma clave, haz clic primero en él y luego arrástralo.
+	Each object's centre	El centro de cada objeto
+	Each object's own point	El punto propio de cada objeto
+	Each selected object turns, scales and skews about the centre of its own box	Cada objeto seleccionado gira, escala e inclina respecto al centro de su propio cuadro
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	Cada objeto seleccionado gira, escala e inclina desde donde está: un símbolo o grupo respecto a su punto de registro, y cualquier otra cosa respecto a su centro
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	Cada paso es una banda del color del relleno, más tenue cuanto más lejos. Funciona mejor en un relleno sin contorno.
+	Expand Fill	Expandir relleno
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	Color de relleno: haz clic para elegir el color y su opacidad. Cada parada de un degradado tiene la suya.
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	Relleno: haz clic para ver su color y su opacidad, o un degradado o un relleno de mapa de bits
+	First-line indent	Sangría de primera línea
+	Give it a key in Keyboard Shortcuts	Asígnale una tecla en Atajos de teclado
+	Help for This	Ayuda de esto
+	Hide all layers	Ocultar todas las capas
+	Holds each key until the next one (no ease)	Mantiene cada valor clave hasta la siguiente (sin suavizado)
+	How far the fill's edge moves, in stage pixels	Cuánto se mueve el borde del relleno, en píxeles del escenario
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	Cuántas bandas forman el borde suave: más bandas lo suavizan más, pero hay más formas que dibujar
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	Cuánto se ve la capa en la película y en cada exportación. Su ilustración se desvanece en conjunto, así que las partes que se solapan no se ven a través unas de otras; una carpeta desvanece las capas que contiene
+	How wide the soft edge is, in stage pixels	Cuán ancho es el borde suave, en píxeles del escenario
+	Indent	Sangría
+	Inset	Contraer
+	It runs on whatever is selected when you choose it in the Commands menu.	Se ejecuta sobre lo que esté seleccionado cuando lo eliges en el menú Comandos.
+	Keep the picked steps as a command in the Commands menu, to run on any selection	Guarda los pasos elegidos como comando en el menú Comandos, para ejecutarlo sobre cualquier selección
+	Layer opacity	Opacidad de la capa
+	Layer opacity (percent)	Opacidad de la capa (por ciento)
+	Left margin	Margen izquierdo
+	Lock all layers	Bloquear todas las capas
+	Lock scale	Bloquear escala
+	Main menu	Menú principal
+	Manage Saved Commands	Gestionar comandos guardados
+	Move “{name}” down	Mover “{name}” hacia abajo
+	Move “{name}” up	Mover “{name}” hacia arriba
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	Todavía no hay comandos guardados. Elige pasos en el panel Historial (Ctrl+clic) y luego Guardar como comando: se volverán a ejecutar sobre la selección como un solo paso de deshacer.
+	No saved commands yet: pick steps in the History panel and Save As Command	Todavía no hay comandos guardados: elige pasos en el panel Historial y pulsa Guardar como comando
+	Number of steps	Número de pasos
+	Opened the user guide at “{section}”	Se ha abierto la guía de usuario en “{section}”
+	Opened the user guide's search in your browser	Se ha abierto en tu navegador la búsqueda de la guía de usuario
+	Or click anything on the stage to take its colour.	O haz clic en cualquier punto del escenario para tomar su color.
+	Pasted image	Imagen pegada
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	Se ha pegado la imagen copiada ({w} × {h} px): {undo} para deshacer
+	Pick for Save As Command	Elegir para Guardar como comando
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	Primero elige los pasos que quieras guardar: Ctrl+clic en ellos en el panel Historial (Mayús+clic elige un rango).
+	Picked {colour} from the stage.	Se ha tomado {colour} del escenario.
+	Pivot	Pivote
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	La vista a través de la cámara está activada, pero la capa de cámara está oculta. Muéstrala para mirar a través de ella.
+	Put the transformation point back at the centre	Devuelve el punto de transformación al centro
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	El control remoto está desactivado: el puerto {port} está en uso o no está permitido ({reason}). ¿Hay otra Ánima abierta con el control remoto?
+	Remote control is off: {reason}	El control remoto está desactivado: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	El control remoto está activado, pero no se pudo guardar su token ({reason}); define ANIMA_CONTROL_TOKEN para el asistente.
+	Remote control on (port {port})	Control remoto activado (puerto {port})
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	Elimina el hueso y los huesos que cuelgan de él; lo que movían se queda donde está, en una capa propia
+	Rename “{name}”	Renombrar “{name}”
+	Reset Workspace	Restablecer espacio de trabajo
+	Reset transformation point	Restablecer punto de transformación
+	Resize the layer names and the frames	Cambiar el tamaño de los nombres de capa y de los fotogramas
+	Right margin	Margen derecho
+	Run it on the selection (one undo step)	Ejecútalo sobre la selección (un solo paso de deshacer)
+	Run “{name}”	Ejecutar “{name}”
+	Save As Command	Guardar como comando
+	Save As Command…	Guardar como comando…
+	Saved command name	Nombre del comando guardado
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	Los comandos guardados se guardan en una carpeta de tu equipo: guárdalos desde la aplicación de escritorio.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	Los comandos guardados son pequeños archivos JSON: compártelos enviándolos; Comandos › Ejecutar comando… ejecuta un archivo sin añadirlo.
+	Saved “{name}”: find it at the end of the Commands menu	Se ha guardado “{name}”: lo encontrarás al final del menú Comandos
+	Search the User Guide	Buscar en la guía de usuario
+	Shortcut for “{name}”	Atajo de “{name}”
+	Shortcut…	Atajo…
+	Show all layers	Mostrar todas las capas
+	Show all layers as artwork	Mostrar todas las capas como ilustración
+	Show all layers as outlines	Mostrar todas las capas como contornos
+	Show the built-in preset {name}	Mostrar el ajuste integrado {name}
+	Soften Fill Edges	Suavizar bordes del relleno
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	Empieza un hueso dentro de una forma, o sobre una instancia de símbolo, y arrastra hasta la instancia o la forma que mueve.
+	Steps	Pasos
+	Stop {n}	Parada {n}
+	Stroke colour: click to pick the colour and how clear it is	Color del trazo: haz clic para elegir el color y su opacidad
+	Stroke width: drag all the way down for a hairline	Grosor del trazo: arrastra hasta abajo del todo para un trazo fino
+	Text: at the caret	Texto: en el cursor
+	The characters differ here; it shows the first one's. A change applies to all of them	Los caracteres son distintos aquí; se muestra el del primero. Un cambio se aplica a todos
+	The copied picture could not be pasted: {error}	No se pudo pegar la imagen copiada: {error}
+	The fill grows by the distance; its corners round	El relleno crece la distancia indicada, y sus esquinas se redondean
+	The fill shrinks by the distance; its corners stay sharp	El relleno se encoge la distancia indicada, y sus esquinas siguen afiladas
+	The selected objects turn, scale and skew together, as one arrangement	Los objetos seleccionados giran, escalan e inclinan juntos, como un solo conjunto
+	The soft edge is added round the fill	El borde suave se añade alrededor del relleno
+	The soft edge is taken from the fill, which keeps its size	El borde suave se toma del relleno, que conserva su tamaño
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	El punto de transformación (el círculo blanco que muestra Transformación libre): desde dónde giran, escalan e inclinan esta instancia en el escenario, aquí y en las interpolaciones. Arrastra el círculo con Transformación libre, o defínelo aquí
+	The whole selection	Toda la selección
+	Transform about	Transformar desde
+	Transformation origin: {mode}.	Origen de la transformación: {mode}.
+	Transformation point X	Punto de transformación X
+	Transformation point Y	Punto de transformación Y
+	Type on the stage (or double-click the text); select characters to style them on their own	Escribe en el escenario (o haz doble clic en el texto); selecciona caracteres para darles estilo por separado
+	Unlock all layers	Desbloquear todas las capas
+	Unpick Step	Desmarcar paso
+	Unpick every step	Desmarcar todos los pasos
+	Untick one to hide it from this menu	Desmarca una para ocultarla de este menú
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	Desde dónde se transforman los objetos seleccionados. Asígnale una tecla en el editor de atajos a Modificar › Transformar › Siguiente origen de transformación para cambiarlo desde el teclado.
+	What several selected objects are transformed about. {key} moves to the next choice.	Desde dónde se transforman varios objetos seleccionados. {key} pasa a la siguiente opción.
+	Where the characters link to in SVG and other exports; empty for no link	Adónde enlazan los caracteres en SVG y otras exportaciones; vacío si no hay enlace
+	Yours	Tuyos
+	Zoom presets	Ajustes de zoom
+	can't be kept: {why}	no se puede conservar: {why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file} no es un comando guardado: {why}
+	{filter}: {colour}	{filter}: {colour}
+	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
+	{name} — Edited	{name} — Editado
+	{row} · {percent} % opacity	{row} · {percent} % de opacidad
+	…	…
