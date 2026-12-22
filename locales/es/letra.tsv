@@ -203,6 +203,7 @@
 	Apply formatting to:	Aplicar formato a:
 	Apply Style	Aplicar estilo
 	Apply Styles	Aplicar estilos
+	Apply to the whole document	Aplicar a todo el documento
 	Arabic	Árabe
 	Arch Down	Arco hacia abajo
 	Arch Up	Arco hacia arriba
@@ -342,6 +343,7 @@
 	Built-in style	Estilo integrado
 	Built-in styles can't be deleted.	Los estilos integrados no se pueden eliminar.
 	Bulgarian	búlgaro
+	Bullet character	Carácter de viñeta
 	Bullet Library	Biblioteca de viñetas
 	Bullets	Viñetas
 	By author	Por autor
@@ -429,6 +431,7 @@
 	charts and diagrams can't be moved or resized yet	los gráficos y diagramas aún no se pueden mover ni cambiar de tamaño
 	Check	Carón
 	Check Accessibility	Comprobar accesibilidad
+	Check Again	Volver a revisar
 	Check Box Content Control	Control de contenido de casilla
 	Check Compatibility	Comprobar compatibilidad
 	Check Document	Revisar el documento
@@ -643,6 +646,7 @@
 	Decorative Text Styles	Estilos de texto decorativo
 	Decrease Indent	Reducir sangría
 	Deep	Profundo
+	Default format saved.	Formato predeterminado guardado.
 	Default formatting	Formato predeterminado
 	Default Paragraph Font	Fuente de párrafo predeterminada
 	Default tab stops:	Tabulaciones predeterminadas:
@@ -1018,6 +1022,7 @@
 	Germany	Alemania
 	Get the list of languages again	Volver a obtener la lista de idiomas
 	Get the Missing Fonts	Obtener las fuentes que faltan
+	Get the Missing Fonts…	Obtener las fuentes que faltan…
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
 	Gets the list of Language packs, then this language's pack if there is one.	Obtiene la lista de paquetes de idioma y luego el paquete de este idioma, si lo hay.
 	Getting the list of languages…	Obteniendo la lista de idiomas…
@@ -1278,6 +1283,7 @@
 	Italy	Italia
 	Item Color	Color del elemento
 	Its dictionary couldn't be read: {reason}	No se pudo leer su diccionario: {reason}
+	Its licence limits who may use it: read the terms first.	Su licencia limita quién puede usarla: lee antes las condiciones.
 	Jamaica	Jamaica
 	Join Lines	Unir líneas
 	Join the ArtCraft community on Discord	Únete a la comunidad de ArtCraft en Discord
@@ -1464,11 +1470,13 @@
 	Mark grammar errors as you type	Marcar errores gramaticales mientras escribes
 	Mark Index Entry	Marcar entrada de índice
 	Mark selected text as:	Marcar el texto seleccionado como:
+	Mark the whole document as:	Marcar todo el documento como:
 	Mark\nCitation	Marcar\ncita
 	Mark\nEntry	Marcar\nentrada
 	Markdown	Markdown
 	Markdown (*.md)	Markdown (*.md)
 	Markdown Source	Origen Markdown
+	Markdown Source takes up to 2 MB of text	El origen Markdown admite hasta 2 MB de texto
 	Markdown Source Text	Texto de origen Markdown
 	Match case	Coincidir mayúsculas y minúsculas
 	Match Fields	Campos coincidentes
@@ -1632,6 +1640,7 @@
 	No-Width Non Break	Unión sin ancho
 	No-Width Optional Break	Salto opcional sin ancho
 	Nonbreaking Hyphen	Guion no separable
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Ninguna de las fuentes que le faltan a este documento se puede descargar gratis de su editor.
 	Normal  {size} all	Normal  {size} en todos
 	Normal Indent	Sangría normal
 	Normal probability density	Densidad de probabilidad normal
@@ -1666,6 +1675,8 @@
 	nothing is selected	no hay nada seleccionado
 	Nothing of this type in the document.	No hay nada de este tipo en el documento.
 	Nothing to fix: citations, references and headings are in order.	Nada que corregir: las citas, las referencias y los títulos están en orden.
+	Nothing to redo	No hay nada que rehacer
+	Nothing to undo	No hay nada que deshacer
 	Now used by {command}	Ahora lo usa {command}
 	Nudge	Desplazar ligeramente
 	Num Occurrences	Número de repeticiones
@@ -1740,6 +1751,8 @@
 	Optional Hyphen	Guion opcional
 	Or	O
 	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart Letra.	O instálala para todas las aplicaciones: copia los archivos de la fuente en la carpeta .local/share/fonts de tu carpeta personal y reinicia Letra.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart Letra.	O instálala para todas las aplicaciones: haz doble clic en cada archivo de fuente, elige Instalar en Catálogo Tipográfico y reinicia Letra.
+	Or install it for every app: select the font files, right-click and choose Install, then restart Letra.	O instálala para todas las aplicaciones: selecciona los archivos de fuente, haz clic derecho, elige Instalar y reinicia Letra.
 	Or save a copy in another format:	O guarda una copia en otro formato:
 	Ordinals (1st) as superscript	Ordinales (1st) como superíndice
 	Organizer	Organizador
@@ -2118,6 +2131,7 @@
 	Save these pages as PDF…	Guardar estas páginas como PDF…
 	Save to My library	Guardar en Mi biblioteca
 	Saved to My library	Guardada en Mi biblioteca
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Guardado. Al editar en la vista con formato hubo que volver a escribir el Markdown, así que no se conservó su disposición original.
 	Saved. Saved again. Still saved. It's very saved.	Guardado. Guardado otra vez. Sigue guardado. Está guardadísimo.
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	Guarda una plantilla .dotx en su carpeta de plantillas. Aparece en Archivo › Nuevo, en Personal.
 	Saving {name} was cancelled, so it is still open and nothing was lost.	Se canceló el guardado de {name}; sigue abierto y no se perdió nada.
@@ -2462,6 +2476,7 @@
 	Switch\nModes	Cambiar\nde modo
 	Switch\nWindows	Cambiar\nventanas
 	Switzerland	Suiza
+	Symbol…	Símbolo…
 	Synchronous Scrolling	Desplazamiento sincrónico
 	Synonyms	Sinónimos
 	Syria	Siria
@@ -2593,6 +2608,7 @@
 	this diagram can't be edited	este diagrama no se puede editar
 	this diagram was made in another program: Letra shows it but can't edit it	este diagrama se creó en otro programa: Letra lo muestra, pero no puede editarlo
 	This document	Este documento
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Este documento tiene contenido que Markdown no admite. Si cambias el texto aquí, se elimina; con Deshacer una vez lo recuperas.
 	This document has no custom properties.	Este documento no tiene propiedades personalizadas.
 	This document only?	¿Solo este documento?
 	This field has no options.	Este campo no tiene opciones.
