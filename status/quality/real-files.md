@@ -52,6 +52,6 @@ East Asian code pages; Torno: a STEP file with triangles only); and Trama's limi
 | Large files in Letra, Celdas, Lámina, Pluma, Pliego, Papel, Toma, Pulso, Torno, Forja, Ábaco | the open collections hold few; the heavy-file work covers part of them |
 | Luz with camera RAW, Pluma with PDF, Vortia with STL and OpenFOAM cases, Forja with IFC and LandXML, Ábaco with `.m` and `.slx`, Circuito with Gerber | not in this plan yet; some app threads tried them on their own |
 | Trama with Figma and Sketch files | no openly licensed set found |
-| Código | no command line; its window with large real repositories |
+| Código | macOS and Windows; language servers and the terminal on a large repository (Linux results in [`audits.md`](audits.md)) |
 | Ágora, Hito, Buzón | need a test server: attachments, tracker imports, public mail archives |
 | Brújula, Lumbre, Vinilo, Studium, Orbe | not planned in detail; see `real_files` in the registry |

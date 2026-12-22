@@ -30,6 +30,10 @@ finding is **fixed** only after the fix is merged and its test or check was run;
 | Q-020 | trama | P2 | 9 of 157 real Penpot files (design systems of up to 82 MB) are refused by a limit of the importer ("JSON structure exceeds import value budget"), and 51 in Penpot's older binary format are refused as "invalid ZIP", which does not tell the person what is wrong. 0.7.3, 2026-12-22. | open | the same files |
 | Q-021 | forja | P3 | One entity of ezdxf's `uncommon.dxf` is not read and is missing from the saved copy. Forja says so when it opens the file, so the loss is announced. 0.17.0, 2026-12-22. | open | the same file |
 | Q-022 | lamina | P3 | Saving renumbers the build groups of an animated slide: a slide with 7 text animations in the XML still has 7, but Lámina counts 2 when it reopens the copy (POI `...HowWeRefactor.pptx`, slide 27). Whether it plays differently was not checked. 0.18.0, 2026-12-22. | open | the count is the same after saving |
+| Q-023 | codigo | P2 | After opening a small file from *Go to file…*, the keyboard reaches nothing until a click: the editor asks for the focus in the frame after the dialog closes, when egui still refuses it. Seen in the window on `main` at c218d5a, 2026-12-22. | open, fix in codigo#87 | `focus_tests` fails without the fix |
+| Q-024 | codigo | P2 | Project search skips matches past byte 400 of a line, which *Replace all* does change, and files over 2 MB, without saying so. `interface` in the TypeScript repository: 125,971 matches, `git grep` finds 163,664. `main` at c218d5a, 2026-12-22. | open, fix in codigo#87 (163,664 there; the limit becomes 16 MB, still unannounced) | search tests; the count against `git grep` |
+| Q-025 | codigo | P2 | Files that mix line endings: with more CRLF than LF, saving rewrites the untouched LF lines (10,107 files of TypeScript and Rust); with more LF, `End` puts the caret inside a `\r\n` and converting to CRLF writes `\r\r\n` (these two read in the code and covered by tests). `main` at c218d5a, 2026-12-22. | open, fix in codigo#87 (no file of the TypeScript and Rust repositories changes) | `mixed_line_endings_survive_editing_and_saving` |
+| Q-026 | codigo | P3 | Enter in *Go to file…* with no match leaves the field without the keyboard. `main` at c218d5a, 2026-12-22. | open, fix in codigo#87 | `picker_tests` |
 
 Checked and **not** findings (kept so the next pass does not repeat them):
 
@@ -81,3 +85,15 @@ Checked and **not** findings (kept so the next pass does not repeat them):
 - **Fixed.** Nothing yet; each finding goes to its app.
 - **Changed here.** The pass is now a rule of the policy, `scripts/real_files.py` repeats it, and the weekly
   reminder lists every app that has not been tried in 92 days.
+
+### 2026-12-22: Código with whole repositories (part of its level 2 audit)
+
+- **Scope.** `main` at c218d5a: every file of Linux (204d9a6), Rust (7e1da70), TypeScript (fa38120) and CPython
+  (083a1bf) opened, parsed, edited, undone, saved and compared through the engine (239,508 files), and the window
+  on Linux with the first and part of the third. `cargo audit`: no vulnerability, only unmaintained and yanked crates.
+- **Found.** Q-023 to Q-026: three P2 and one P3. No crash and no hang. 242 binary files refused, as intended.
+- **Measured** (4 cores): listing Linux 0.3 s, git status 0.7 s, searching it 4.7 s (5.3 s with codigo#87); a header
+  of 152,000 lines opens, scrolls and edits with the program under 290 MB.
+- **Unexplained.** One `Ctrl+S` did nothing while the machine was compiling; seven later tries saved.
+- **Not done.** Architecture and security review, macOS, Windows, language servers, terminal and AI. The level 2
+  audit stays due.
