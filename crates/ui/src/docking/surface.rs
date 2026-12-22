@@ -13,6 +13,9 @@ pub(super) const TAB_PADDING: f32 = 24.0;
 pub struct DockStyle {
     pub tab_height: f32,
     pub gap: f32,
+    /// Room between a dock's columns and between the groups stacked in one, showing what is
+    /// behind the dock. 0 by default: they touch and the dock is one surface.
+    pub stack_gap: f32,
     pub min_pane: f32,
     pub background: Color32,
     pub tab_background: Color32,
@@ -175,6 +178,7 @@ impl DockStyle {
         Self {
             tab_height: 26.0,
             gap: 4.0,
+            stack_gap: 0.0,
             min_pane: 40.0,
             background: visuals.panel_fill,
             tab_background: visuals.extreme_bg_color,
@@ -278,6 +282,7 @@ impl DockStyle {
         [
             self.tab_height,
             self.gap,
+            self.stack_gap,
             self.min_pane,
             self.border.width,
             self.font.size,
@@ -832,6 +837,11 @@ pub fn send_keys(ctx: &Context, viewport: egui::ViewportId, events: Vec<egui::Ev
 /// `show*` functions override `logical_label`, `permissions` and `limits`.
 pub trait DockContent<P> {
     fn body(&mut self, ui: &mut Ui, panel: &P);
+
+    /// Where each group stacked in a dock column is drawn, tab strip included, clipped to the
+    /// column, and each column collapsed to icons, whole and named by its first panel: called
+    /// before its contents, for a host that rounds every island's corners.
+    fn group_rect(&mut self, _ctx: &Context, _panels: &[P], _rect: Rect) {}
     /// Plain text name for accessibility, menus and the default visual label.
     fn logical_label(&self, panel: &P) -> String
     where
@@ -967,6 +977,9 @@ struct Overrides<'a, P, C: ?Sized> {
 impl<P, C: DockContent<P> + ?Sized> DockContent<P> for Overrides<'_, P, C> {
     fn body(&mut self, ui: &mut Ui, panel: &P) {
         self.inner.body(ui, panel);
+    }
+    fn group_rect(&mut self, ctx: &Context, panels: &[P], rect: Rect) {
+        self.inner.group_rect(ctx, panels, rect);
     }
     fn logical_label(&self, panel: &P) -> String {
         (self.label)(panel)
