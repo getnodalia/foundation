@@ -107,14 +107,24 @@ pub(in crate::docking) struct DockColumns {
     pub(in crate::docking) rects: Vec<(usize, f32, Rect)>,
 }
 
-/// The rects of groups `heights` high, stacked from the top of `area`.
-pub(in crate::docking) fn stacked(area: Rect, heights: &[f32]) -> Vec<Rect> {
+/// The room between `count` stacked groups, `gap` apart.
+fn gaps(count: usize, gap: f32) -> f32 {
+    count.saturating_sub(1) as f32 * gap
+}
+
+/// The height of groups `heights` high, stacked `gap` apart.
+pub(in crate::docking) fn stacked_height(heights: &[f32], gap: f32) -> f32 {
+    heights.iter().sum::<f32>() + gaps(heights.len(), gap)
+}
+
+/// The rects of groups `heights` high, stacked `gap` apart from the top of `area`.
+pub(in crate::docking) fn stacked(area: Rect, heights: &[f32], gap: f32) -> Vec<Rect> {
     let mut top = area.top();
     heights
         .iter()
         .map(|height| {
             let rect = Rect::from_min_max(pos2(area.left(), top), pos2(area.right(), top + height));
-            top += height;
+            top += height + gap;
             rect
         })
         .collect()
@@ -290,7 +300,7 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
             self.dock_targets.push(DockDrop { target: DockTarget::NewDock { side }, band, line, outer: true });
             return;
         }
-        if usable(rect) {
+        if usable(rect) && self.style.stack_gap <= 0.0 {
             ui.painter().rect_filled(rect, 0.0, self.style.background);
         }
         let DockColumns { bounds, natural, widths, rects } = self.dock_columns(side, columns, rect);
@@ -408,7 +418,8 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
             .iter()
             .map(|g| GroupSize { minimized: g.minimized, saved: g.height, min: self.group_min(g), content: self.dock_heights(g) })
             .collect();
-        (bar, body, group_heights(&sizes, self.style.tab_height, body.height()))
+        let room = (body.height() - gaps(sizes.len(), self.style.stack_gap)).max(0.0);
+        (bar, body, group_heights(&sizes, self.style.tab_height, room))
     }
 
     fn handle_style(&self) -> ResizeHandleStyle {
@@ -454,6 +465,9 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
         }
         self.record_column_float(column.groups.iter().flat_map(|g| g.panels.iter().cloned()).collect(), rect);
         let (bar, body, heights) = self.column_layout(column, rect);
+        if column.iconic && self.style.stack_gap > 0.0 {
+            ui.painter().rect_filled(rect, 0.0, self.style.background);
+        }
         self.column_bar(ui, column, first, bar, rect, edge);
         if column.iconic && usable(body) {
             self.iconic_column(ui, column, body, edge);
@@ -462,7 +476,7 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
             ui.painter().rect_stroke(rect, 0.0, self.style.border, StrokeKind::Inside);
             return;
         }
-        let total: f32 = heights.iter().sum();
+        let total = stacked_height(&heights, self.style.stack_gap);
         let start = self.targets.len();
         if total > body.height() + 0.5 {
             let mut child =
@@ -489,14 +503,24 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
                 *tab = tab.intersect(body);
             }
         }
-        ui.painter().rect_stroke(rect, 0.0, self.style.border, StrokeKind::Inside);
+        if self.style.stack_gap <= 0.0 {
+            ui.painter().rect_stroke(rect, 0.0, self.style.border, StrokeKind::Inside);
+        }
     }
 
     /// Groups top to bottom in `area` (the scrolled content when the column scrolls), their
     /// seams and bands clipped to the visible `view`, and the height dividers.
     fn column_groups(&mut self, ui: &mut Ui, column: &Column<P>, heights: &[f32], area: Rect, view: Rect) {
-        let rects = stacked(area, heights);
+        let gap = self.style.stack_gap;
+        let rects = stacked(area, heights, gap);
+        if gap > 0.0 {
+            // The gaps show what is behind the dock, so each group brings its own fill.
+            for rect in &rects {
+                ui.painter().rect_filled(*rect, 0.0, self.style.background);
+            }
+        }
         for (group, rect) in column.groups.iter().zip(&rects) {
+            self.content.group_rect(ui.ctx(), &group.panels, rect.intersect(view));
             self.group(ui, &group.panels, group.active, group.minimized, *rect, GroupKind::Dock);
         }
         let top = rects.last().map_or(area.top(), |r| r.bottom());
@@ -515,8 +539,10 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
         for (group, rect) in column.groups.iter().zip(&rects) {
             let Some(anchor) = group.panels.first() else { continue };
             if let Some(above) = previous {
-                let band = Rect::from_x_y_ranges(xs, (rect.top() - half)..=(rect.top() + half));
-                push(&mut self.dock_targets, DockTarget::Seam { anchor: above.clone() }, band, line(rect.top()));
+                let seam = rect.top() - gap * 0.5;
+                let half = half.max(gap * 0.5);
+                let band = Rect::from_x_y_ranges(xs, (seam - half)..=(seam + half));
+                push(&mut self.dock_targets, DockTarget::Seam { anchor: above.clone() }, band, line(seam));
             }
             let header = if stripless(&group.panels, &*self.content) { 0.0 } else { self.style.tab_height };
             let body = Rect::from_min_max(pos2(rect.left(), (rect.top() + header).min(rect.bottom())), rect.max).intersect(view);
@@ -553,7 +579,8 @@ impl<P: Clone + Eq + Hash + Debug + Send + Sync + 'static> Renderer<'_, P> {
             let (Some(upper), Some(rect), Some(a)) = (column.groups.get(i), rects.get(i), heights.get(i)) else { continue };
             let Some(first) = upper.panels.first() else { continue };
             let (lo, hi) = row_range(&row, index);
-            let divider = Rect::from_x_y_ranges(rect.x_range(), (rect.bottom() - 1.0)..=(rect.bottom() + 1.0));
+            let seam = rect.bottom() + gap * 0.5;
+            let divider = Rect::from_x_y_ranges(rect.x_range(), (seam - 1.0)..=(seam + 1.0));
             let response = ResizeHandle::new(
                 self.id.with(("group-resize", Some(first))),
                 SplitAxis::Vertical,
