@@ -85,7 +85,7 @@ template	A landscape page to recognise an achievement	O pagină pe orizontală p
 	A line has width 0, the thinnest the printer can draw	O linie are lățimea 0, cea mai subțire pe care o poate desena imprimanta
 	A line is {} pt wide	O linie are lățimea de {} pt
 	A link	Un link
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Un link sau un fișier special, care nu este urmat
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Un logo sau un nume în stânga filelor, unde o bară de titlu ar afișa unul: al Papel sau al companiei tale.
 	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	Culorile unei umbriri mesh se schimbă prea brusc între colțuri pentru a fi convertite exact în CMYK
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.
@@ -778,7 +778,7 @@ template	Contact details, choices and a signature	Date de contact, opțiuni și 
 	Could not save: {e}	Nu s-a putut salva: {e}
 	Couldn't add {name}: {e}	Nu s-a putut adăuga {name}: {e}
 	Couldn't attach the file	Nu s-a putut atașa fișierul
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Nu a putut fi citit: {reason}
 	Couldn't check for updates: {e}	Nu s-au putut căuta actualizări: {e}
 	Couldn't combine files: {e}	Nu s-au putut combina fișierele: {e}
 	Couldn't copy the image: {e}	Nu s-a putut copia imaginea: {e}
@@ -1702,7 +1702,7 @@ certificate	Key usage	Utilizare cheie
 	Language and spelling	Limbă și ortografie
 	Large scan	Large scan
 	Larger pages	Pagini mai mari
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	Mai mare de 512 MiB
 	Larger thumbnails	Larger thumbnails
 	Last	Ultimul
 	Last commit	Ultimul commit
@@ -1774,14 +1774,14 @@ template	Letter	Scrisoare
 	List labels and bodies belong in a list item. Fix the list's tags.	Etichetele și corpurile listei trebuie să fie într-un element de listă. Corectați etichetele listei.
 	List view	Vizualizare listă
 	Listing scanners…	Listing scanners…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Se listează folderul…
 	Lists	Liste
 	Load document font	Încărcare font document
 	Load font…	Încărcare font…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.
 	Load sheets in the feeder, then choose Try again.	Load sheets in the feeder, then choose Try again.
 	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Loading {name}…	Se încarcă {name}…
 	Loading…	Se încarcă…
 	Local cross-PDF links require the desktop app	Linkurile locale între PDF-uri necesită aplicația desktop
 	Location	Locație
@@ -1804,7 +1804,7 @@ template	Letter	Scrisoare
 	Low	Scăzută
 	Low resolution	Rezoluție mică
 	Low Resolution (150 dpi)	Rezoluție mică (150 dpi)
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	Dacă reduci această valoare, se uită cele mai vechi fișiere. La 0 nu există nicio listă.
 	Magnification	Mărire
 	Make accessible	Asigurare accesibilitate
 	Make Current Properties Default	Proprietățile curente devin implicite
@@ -1839,7 +1839,7 @@ calendar date	March	martie
 	Mask:	Mască:
 	Match field sizes	Potrivire dimensiuni câmpuri
 	Match page at 100%	Potrivire pagină la 100%
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Potriviri: {matches}. Fișiere cu potriviri: {files}. PDF-uri citite până la capăt: {searched} din {found}.
 	Maximize	Maximizare
 	Maximum	Maxim
 	maximum	maxim
@@ -2084,7 +2084,7 @@ scroll speed	Normal	Normală
 	Not now	Nu acum
 	Not present	Absent
 	Not replaced: {why}	Neînlocuit: {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Necăutate: {n}
 	not the first child of its list	nu este primul copil al listei sale
 	not the first or last child of its table	nu este nici primul, nici ultimul copil al tabelului său
 	Note	Notă
@@ -2295,7 +2295,7 @@ animation effects	On	Activate
 	Pages per sheet:	Pagini pe foaie:
 	Pages selected	Pagini selectate
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Paginile care sunt doar imagini ale textului nu pot fi citite cu voce tare sau căutate. Rulați recunoașterea textului (OCR) pentru a adăuga un strat de text.
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Pagini care nu au putut fi citite: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close Papel while printing them. The other pages print as usual.	Paginile care folosesc fonturi Type 3 se imprimă ca imagini, deoarece Windows poate închide Papel în timp ce le imprimă. Celelalte pagini se imprimă ca de obicei.
 	Pages to Print	Pagini de imprimat
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Pagini al căror text nu a putut fi citit: {n}. Potrivirile de pe ele nu sunt listate.
@@ -2506,7 +2506,7 @@ template	Quote	Ofertă
 	Read mode	Mod citire
 	Read Only	Doar citire
 	Reading colours	Culori de citire
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	Se citește fișierul {n} din {total}: {name}
 	Reading the printer's settings…	Reading the printer's settings…
 	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.
 	Reads {name}, which calculates later, so it shows an old value.	Reads {name}, which calculates later, so it shows an old value.
@@ -2520,7 +2520,7 @@ template	Quote	Ofertă
 template	Receipt	Chitanță
 	Recent	Recente
 	Recent colours	Culori recente
-	Recent files to keep	Recent files to keep
+	Recent files to keep	Fișiere recente de păstrat
 	Recipients	Destinatari
 	Recognize scanned text automatically	Recunoaște automat textul scanat
 	Recognize Text	Recunoaștere text
@@ -2877,8 +2877,8 @@ calendar weekday	Sa	Sâ
 	Scroll tabs right	Derulare file la dreapta
 	Scroll the page	Derulează pagina
 	Search	Căutare
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Caută într-un folder
+	Search a folder…	Caută într-un folder…
 	Search comments	Căutare în comentarii
 	Search panel	Panou căutare
 	Search results	Rezultatele căutării
@@ -2887,7 +2887,7 @@ calendar weekday	Sa	Sâ
 	Search tools…	Caută instrumente…
 	Searchable Image	Imagine în care se poate căuta
 	Searchable Image (Exact)	Imagine în care se poate căuta (exactă)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	Căutarea într-un folder necesită aplicația desktop
 	Searching… {s} of {p} pages	Se caută… {s} din {p} pagini
 	Searching… {s}/{p}	Se caută… {s}/{p}
 	Search…	Caută…
@@ -3024,7 +3024,7 @@ key	Shift	Shift
 	Show Report	Afișare raport
 	Show template {name}	Afișare șablon {name}
 	Show the accessibility report	Afișare raport de accesibilitate
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Afișează numărul paginii curente deasupra documentului
 	Show the Discord button in the title bar and the community card on Home	Afișează butonul Discord în bara de titlu și cardul comunității în Acasă
 	Show the menus in the macOS menu bar	Afișare meniuri în bara de meniu macOS
 	Show this dialog when the Checker starts	Afișează acest dialog la pornirea verificatorului
@@ -3156,9 +3156,9 @@ template	Start from a template	Începe de la un șablon
 	Still rendering — this page is unusually complex…	Se randează încă: această pagină este neobișnuit de complexă…
 	Still waiting for your email app…	Se așteaptă încă aplicația dvs. de e-mail…
 	Stop	Stop
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	S-a oprit la {limit} potriviri.
+	Stopped before the end.	S-a oprit înainte de final.
+	Stopped: too many files took too long to read.	S-a oprit: prea multe fișiere au durat prea mult la citire.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	Stochează imaginile JPEG ca JPEG XL (mai mici, reversibil; necesită un cititor care acceptă JPEG XL)
 	Straighten skewed scans	Îndreptare scanări înclinate
 	Straighten the page	Straighten the page
@@ -3445,7 +3445,7 @@ calendar weekday	Th	Jo
 	The replacement file doesn't have that many pages.	Fișierul de înlocuire nu are atâtea pagini.
 	the request stopped without an answer	cererea s-a oprit fără răspuns
 	The resolution of an image can't be measured	Rezoluția unei imagini nu poate fi măsurată
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Restul sunt lăsate în afara acestei liste.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Restricțiile se aplică destinatarilor fără „Toate permisiunile”. Se aplică la salvare.
 	The reverse sides already scanned are kept.	The reverse sides already scanned are kept.
 	The reverse sides were cancelled: their document was closed.	The reverse sides were cancelled: their document was closed.
@@ -3469,7 +3469,7 @@ calendar weekday	Th	Jo
 	The scanner needs attention.	The scanner needs attention.
 	The scanner reported a lamp or device error.	The scanner reported a lamp or device error.
 	The scanner reported a paper problem (a jam or several sheets fed together).	The scanner reported a paper problem (a jam or several sheets fed together).
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	Căutarea s-a oprit neașteptat.
 	The security settings don't allow screen readers to read the text	Setările de securitate nu permit cititoarelor de ecran să citească textul
 	The selected area has been copied ({w} × {h} pixels)	Zona selectată a fost copiată ({w} × {h} pixeli)
 	The selected area is no longer on a page of this document.	Zona selectată nu se mai află pe o pagină a acestui document.
@@ -3620,7 +3620,7 @@ calendar weekday	Th	Jo
 	This file is already as small as it can be made ({size}). No copy was saved.	Acest fișier este deja cât de mic poate fi ({size}). Nu s-a salvat nicio copie.
 	this file isn't XFDF, FDF, XML or text form data	acest fișier nu conține date de formular XFDF, FDF, XML sau text
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Acest fișier era deteriorat și a fost reparat. Salvarea păstrează versiunea reparată.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Acest folder este prea mare sau prea adânc pentru a fi căutat în întregime.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Acest folder nu este disponibil acum. Poate a fost mutat sau unitatea ori sincronizarea cloud este offline.
 	This form also contains XFA data, which Papel doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Acest formular conține și date XFA, pe care Papel nu le citește încă. Puteți completa câmpurile, dar Acrobat poate afișa în schimb valorile XFA.
 	This form has too many fields, or a field name too long, for Papel to read them all. Any signature among the rest is not listed, so the document is treated as signed.	Acest formular are prea multe câmpuri sau un nume de câmp prea lung pentru ca Papel să le poată citi pe toate. Nicio semnătură dintre celelalte nu apare în listă, așa că documentul este tratat ca semnat.
@@ -3631,7 +3631,7 @@ calendar weekday	Th	Jo
 	This is the last PDF in its folder	Acesta este ultimul PDF din folderul său
 	This key is used for “{what}” and can't be changed.	Această tastă este folosită pentru „{what}” și nu poate fi modificată.
 	This key moves around the interface on its own. Add Ctrl to use it.	Această tastă navighează singură prin interfață. Adăugați Ctrl pentru a o folosi.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Acest fișier mare este citit de pe disc pentru a economisi memorie, așa că nu poate fi editat, completat sau semnat încă.
 	This measurement needs at least {n} points.	Această măsurătoare are nevoie de cel puțin {n} puncte.
 	This page contains objects that cannot be selected together.	Această pagină conține obiecte care nu pot fi selectate împreună.
 	This page couldn't be displayed.\n{e}	Această pagină nu a putut fi afișată.\n{e}
@@ -3670,7 +3670,7 @@ template	Timesheet	Foaie de pontaj
 	Title	Titlu
 	to	până la
 	To change locked fields, also set Locked to No.	Pentru a modifica câmpurile blocate, setați și Blocat la Nu.
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Pentru a imprima acest fișier mare, încarcă-l mai întâi integral cu Load to edit.
 	to {n}	până la {n}
 	To:	Către:
 	Today	Astăzi
@@ -3682,7 +3682,7 @@ template	Timesheet	Foaie de pontaj
 	Too early	Too early
 	Too many spot inks to separate: {names}	Prea multe cerneluri spot de separat: {names}
 	Too many windows are open	Sunt deschise prea multe ferestre
-	Took too long to read	Took too long to read
+	Took too long to read	Citirea a durat prea mult
 	Tool	Instrument
 	Tools	Instrumente
 	Tools panel side	Partea panoului de instrumente

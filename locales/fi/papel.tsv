@@ -85,7 +85,7 @@ template	A landscape page to recognise an achievement	Vaakasivu saavutuksen tunn
 	A line has width 0, the thinnest the printer can draw	Viivan leveys on 0, ohuin, jonka tulostin voi piirtää
 	A line is {} pt wide	Viivan leveys on {} pt
 	A link	Linkki
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	Linkki tai erikoistiedosto, jota ei seurata
 	A logo or name at the left of the tabs, where a title bar would show one: Papel's own, or your company's.	Logo tai nimi välilehtien vasemmalla puolella, jossa otsikkorivi näyttäisi sellaisen: PdfCraftin oma tai yrityksesi.
 	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	Verkkosävytyksen värit muuttuvat kulmien välillä liian jyrkästi tarkasti CMYK:ksi muunnettaviksi
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.
@@ -743,7 +743,7 @@ template	Contact details, choices and a signature	Yhteystiedot, valinnat ja alle
 	Could not save: {e}	Tallennus epäonnistui: {e}
 	Couldn't add {name}: {e}	Tiedoston {name} lisääminen epäonnistui: {e}
 	Couldn't attach the file	Tiedostoa ei voitu liittää
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	Tiedostoa ei voitu lukea: {reason}
 	Couldn't check for updates: {e}	Päivitysten tarkistus epäonnistui: {e}
 	Couldn't combine files: {e}	Tiedostojen yhdistäminen epäonnistui: {e}
 	Couldn't copy the image: {e}	Kuvan kopiointi epäonnistui: {e}
@@ -1616,7 +1616,7 @@ certificate	Key usage	Avaimen käyttö
 	Language and spelling	Kieli ja oikeinkirjoitus
 	Large scan	Large scan
 	Larger pages	Suuremmat sivut
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	Yli 512 MiB
 	Larger thumbnails	Larger thumbnails
 	Last page	Viimeinen sivu
 	Later	Myöhemmin
@@ -1678,14 +1678,14 @@ template	Letter	Kirje
 	List labels and bodies belong in a list item. Fix the list's tags.	Luettelon nimiöiden ja runko-osien kuuluu olla luettelon kohteessa. Korjaa luettelon tagit.
 	List view	Luettelonäkymä
 	Listing scanners…	Listing scanners…
-	Listing the folder…	Listing the folder…
+	Listing the folder…	Luetellaan kansiota…
 	Lists	Luettelot
 	Load document font	Lataa asiakirjan fontti
 	Load font…	Lataa fontti…
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.
 	Load sheets in the feeder, then choose Try again.	Load sheets in the feeder, then choose Try again.
 	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Loading {name}…	Ladataan {name}…
 	Loading…	Ladataan…
 	Local cross-PDF links require the desktop app	Paikalliset PDF-tiedostojen väliset linkit edellyttävät työpöytäsovellusta
 	Location: 	Sijainti: 
@@ -1740,7 +1740,7 @@ calendar date	March	maaliskuuta
 	Mask:	Maski:
 	Match field sizes	Yhtenäistä kenttien koot
 	Match page at 100%	Sivu koossa 100 %
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Osumia: {matches}. Osumia sisältävät tiedostot: {files}. Loppuun luetut PDF-tiedostot: {searched}/{found}.
 	maximum	maksimi
 	May	Toukokuu
 calendar date	May	toukokuuta
@@ -1967,7 +1967,7 @@ scroll speed	Normal	Normaali
 	Not now	Ei nyt
 	Not present	Ei mukana
 	Not replaced: {why}	Ei korvattu: {why}
-	Not searched: {n}	Not searched: {n}
+	Not searched: {n}	Hakematta: {n}
 	not the first child of its list	ei luettelonsa ensimmäinen lapsi
 	not the first or last child of its table	ei taulukkonsa ensimmäinen eikä viimeinen lapsi
 	Note	Huomautus
@@ -2163,7 +2163,7 @@ animation effects	On	Käytössä
 	Pages per sheet:	Sivuja arkille:
 	Pages selected	Valitut sivut
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	Sivuja, jotka ovat pelkkiä kuvia tekstistä, ei voi lukea ääneen eikä hakea. Lisää tekstitaso tunnistamalla teksti (OCR).
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	Luettavissa olemattomat sivut: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close Papel while printing them. The other pages print as usual.	Type 3 -fontteja käyttävät sivut tulostetaan kuvina, koska Windows voi sulkea PdfCraftin niitä tulostettaessa. Muut sivut tulostetaan tavalliseen tapaan.
 	Pages to Print	Tulostettavat sivut
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Sivuja, joiden tekstiä ei voitu lukea: {n}. Niillä olevia osumia ei näytetä.
@@ -2356,7 +2356,7 @@ template	Quote	Tarjous
 	Read mode	Lukutila
 	Read Only	Vain luku
 	Reading colours	Lukuvärit
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading file {n} of {total}: {name}	Luetaan tiedostoa {n}/{total}: {name}
 	Reading the printer's settings…	Reading the printer's settings…
 	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.
 	Reads {name}, which calculates later, so it shows an old value.	Reads {name}, which calculates later, so it shows an old value.
@@ -2704,8 +2704,8 @@ calendar weekday	Sa	La
 	Scroll tabs left	Vieritä välilehtiä vasemmalle
 	Scroll tabs right	Vieritä välilehtiä oikealle
 	Scroll the page	Vieritä sivua
-	Search a folder	Search a folder
-	Search a folder…	Search a folder…
+	Search a folder	Hae kansiosta
+	Search a folder…	Hae kansiosta…
 	Search all tools…	Etsi kaikista työkaluista…
 	Search comments	Hae kommenteista
 	Search panel	Hakupaneeli
@@ -2716,7 +2716,7 @@ calendar weekday	Sa	La
 	Search tools…	Etsi työkaluja…
 	Searchable Image	Haettava kuva
 	Searchable Image (Exact)	Haettava kuva (tarkka)
-	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching a folder needs the desktop app	Kansiosta hakeminen vaatii työpöytäsovelluksen
 	Searching… {s} of {p} pages	Haetaan… {s}/{p} sivua
 	Searching… {s}/{p}	Haetaan… {s}/{p}
 	Search…	Hae…
@@ -2851,7 +2851,7 @@ key	Shift	Vaihto
 	Show Report	Näytä raportti
 	Show template {name}	Näytä malli {name}
 	Show the accessibility report	Näytä saavutettavuusraportti
-	Show the current page number over the document	Show the current page number over the document
+	Show the current page number over the document	Näytä nykyinen sivunumero asiakirjan päällä
 	Show the Discord button in the title bar and the community card on Home	Näytä Discord-painike otsikkorivillä ja yhteisökortti Aloitus-näkymässä
 	Show the menus in the macOS menu bar	Näytä valikot macOSin valikkorivillä
 	Show this dialog when the Checker starts	Näytä tämä ikkuna, kun tarkistus käynnistyy
@@ -2978,9 +2978,9 @@ template	Start from a template	Aloita mallista
 	Still rendering — this page is unusually complex…	Hahmonnetaan yhä – tämä sivu on tavallista monimutkaisempi…
 	Still waiting for your email app…	Odotetaan yhä sähköpostisovellustasi…
 	Stop	Stop
-	Stopped at {limit} matches.	Stopped at {limit} matches.
-	Stopped before the end.	Stopped before the end.
-	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.
+	Stopped at {limit} matches.	Pysähtyi {limit} osumaan.
+	Stopped before the end.	Pysähtyi ennen loppua.
+	Stopped: too many files took too long to read.	Pysähtyi: liian monen tiedoston lukeminen kesti liian kauan.
 	Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)	Tallenna JPEG-kuvat JPEG XL -muodossa (pienempiä, peruttavissa; vaatii JPEG XL:ää tukevan lukuohjelman)
 	Straighten skewed scans	Suorista vinot skannaukset
 	Straighten the page	Straighten the page
@@ -3262,7 +3262,7 @@ calendar weekday	Th	To
 	The replacement file doesn't have that many pages.	Korvaavassa tiedostossa ei ole niin montaa sivua.
 	the request stopped without an answer	pyyntö päättyi ilman vastausta
 	The resolution of an image can't be measured	Kuvan tarkkuutta ei voi mitata
-	The rest are left out of this list.	The rest are left out of this list.
+	The rest are left out of this list.	Loput jätetään tästä luettelosta pois.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Rajoitukset koskevat vastaanottajia, joilla ei ole “Kaikki oikeudet” -oikeutta. Ne otetaan käyttöön tallennettaessa.
 	The reverse sides already scanned are kept.	The reverse sides already scanned are kept.
 	The reverse sides were cancelled: their document was closed.	The reverse sides were cancelled: their document was closed.
@@ -3286,7 +3286,7 @@ calendar weekday	Th	To
 	The scanner needs attention.	The scanner needs attention.
 	The scanner reported a lamp or device error.	The scanner reported a lamp or device error.
 	The scanner reported a paper problem (a jam or several sheets fed together).	The scanner reported a paper problem (a jam or several sheets fed together).
-	The search stopped unexpectedly.	The search stopped unexpectedly.
+	The search stopped unexpectedly.	Haku pysähtyi odottamatta.
 	The security settings don't allow screen readers to read the text	Suojausasetukset eivät salli näytönlukuohjelmien lukea tekstiä
 	The selected area has been copied ({w} × {h} pixels)	Valittu alue on kopioitu ({w} × {h} pikseliä)
 	The selected area is no longer on a page of this document.	Valittu alue ei ole enää tämän asiakirjan millään sivulla.
@@ -3438,7 +3438,7 @@ calendar weekday	Th	To
 	This file is already as small as it can be made ({size}). No copy was saved.	Tiedosto on jo niin pieni kuin mahdollista ({size}). Kopiota ei tallennettu.
 	this file isn't XFDF, FDF, XML or text form data	tämä tiedosto ei ole XFDF-, FDF-, XML- tai tekstimuotoista lomaketietoa
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Tämä tiedosto oli vioittunut, ja se on korjattu. Tallennus säilyttää korjatun version.
-	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
+	This folder is too large or too deep to search all of it.	Kansio on liian suuri tai liian syvä kokonaan haettavaksi.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Kansio ei ole juuri nyt käytettävissä. Se on ehkä siirretty, tai sen asema tai pilvisynkronointi on offline-tilassa.
 	This form also contains XFA data, which Papel doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Tämä lomake sisältää myös XFA-tietoja, joita Papel ei vielä lue. Voit täyttää kentät, mutta Acrobat saattaa näyttää XFA-arvot niiden sijaan.
 	This form has too many fields, or a field name too long, for Papel to read them all. Any signature among the rest is not listed, so the document is treated as signed.	Tässä lomakkeessa on liian monta kenttää tai liian pitkä kentän nimi, jotta Papel voisi lukea ne kaikki. Muiden joukossa olevia allekirjoituksia ei näytetä luettelossa, joten asiakirjaa käsitellään allekirjoitettuna.
@@ -3449,7 +3449,7 @@ calendar weekday	Th	To
 	This is the last PDF in its folder	Tämä on kansionsa viimeinen PDF
 	This key is used for “{what}” and can't be changed.	Tätä näppäintä käytetään toimintoon ”{what}”, eikä sitä voi muuttaa.
 	This key moves around the interface on its own. Add Ctrl to use it.	Tämä näppäin liikkuu käyttöliittymässä yksinään. Lisää Ctrl käyttääksesi sitä.
-	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.
+	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	Tämä suuri tiedosto luetaan levyltä muistin säästämiseksi, joten sitä ei voi vielä muokata, täyttää tai allekirjoittaa.
 	This measurement needs at least {n} points.	Tämä mittaus vaatii vähintään {n} pistettä.
 	This page contains objects that cannot be selected together.	Tällä sivulla on objekteja, joita ei voi valita yhdessä.
 	This page couldn't be displayed.\n{e}	Tätä sivua ei voitu näyttää.\n{e}
@@ -3488,7 +3488,7 @@ template	Timesheet	Tuntilista
 	Title	Otsikko
 	to	–
 	To change locked fields, also set Locked to No.	Jos haluat muuttaa lukittuja kenttiä, aseta myös Lukittu-arvoksi Ei.
-	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	To print this large file, load all of it first with Load to edit.	Tulostaaksesi tämän suuren tiedoston lataa se ensin kokonaan painikkeella Load to edit.
 	to {n}	– {n}
 	To:	Mihin:
 	Today	Tänään
@@ -3500,7 +3500,7 @@ template	Timesheet	Tuntilista
 	Too early	Too early
 	Too many spot inks to separate: {names}	Liian monta spottimustetta eroteltavaksi: {names}
 	Too many windows are open	Liian monta ikkunaa on auki
-	Took too long to read	Took too long to read
+	Took too long to read	Lukeminen kesti liian kauan
 	Toolbar size	Työkalupalkin koko
 	Tools panel side	Työkalupaneelin puoli
 	Tools shown in All tools	Kaikki työkalut -näkymässä näytettävät työkalut
