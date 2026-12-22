@@ -2664,3 +2664,5 @@ preview	Title	Titel
 	✓ None	✓ Ingen
 	➕ New comment	➕ Ny kommentar
 	📂  Browse…	📂  Gennemse…
+@plural	{n} result|{n} results	{n} resultat|{n} resultater
+	Style set: {name}	Typografisæt: {name}

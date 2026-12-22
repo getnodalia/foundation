@@ -2300,3 +2300,5 @@
 	{words} words. That's {words} more than I've written today.	{words} 个字。比我今天写的多了 {words} 个。
 	“{text}” ({row}, {series}) isn't a number.	“{text}”（{row}，{series}）不是数字。
 	‹ About Letra	‹ 关于 Letra
+@plural	{n} result|{n} results	{n} 个结果
+	Style set: {name}	样式集：{name}

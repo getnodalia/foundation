@@ -2828,3 +2828,5 @@ preview	Title	Título
 	✓ None	✓ Nenhum
 	➕ New comment	➕ Novo comentário
 	📂  Browse…	📂  Procurar…
+@plural	{n} result|{n} results	{n} resultado|{n} resultados
+	Style set: {name}	Conjunto de estilos: {name}

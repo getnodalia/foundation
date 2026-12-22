@@ -2597,3 +2597,5 @@
 	✓ None	✓ Nincs
 	➕ New comment	➕ Új megjegyzés
 	📂  Browse…	📂  Tallózás…
+@plural	{n} result|{n} results	{n} találat|{n} találat
+	Style set: {name}	Stíluskészlet: {name}

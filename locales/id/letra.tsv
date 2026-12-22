@@ -2489,3 +2489,5 @@ template	Letter	Surat
 	Uruguay	Uruguay
 	Venezuela	Venezuela
 	South Africa	Afrika Selatan
+@plural	{n} result|{n} results	{n} hasil
+	Style set: {name}	Set gaya: {name}

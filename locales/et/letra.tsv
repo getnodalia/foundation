@@ -2208,3 +2208,5 @@
 	{words} words! I'd throw confetti but I'd have to clean it up.	Sõnu: {words}! Viskaksin konfetit, aga siis peaksin selle ise ära koristama.
 	{words} words. That's {words} more than I've written today.	Sõnu: {words}. See on {words} rohkem, kui mina täna kirjutanud olen.
 	“{text}” ({row}, {series}) isn't a number.	„{text}” ({row}, {series}) ei ole arv.
+@plural	{n} result|{n} results	{n} tulemus|{n} tulemust
+	Style set: {name}	Laadikomplekt: {name}

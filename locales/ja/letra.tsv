@@ -2334,3 +2334,5 @@
 	{words} words. That's {words} more than I've written today.	{words} 語。わたしが今日書いた分より {words} 語も上回っています。
 	“{text}” ({row}, {series}) isn't a number.	「{text}」（{row}、{series}）は数値ではありません。
 	‹ About Letra	‹ Letra について
+@plural	{n} result|{n} results	{n} 件の結果
+	Style set: {name}	スタイル セット: {name}

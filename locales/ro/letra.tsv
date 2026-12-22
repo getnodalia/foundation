@@ -3024,3 +3024,5 @@ preview	Title	Titlu
 	✓ None	✓ Niciunul
 	➕ New comment	➕ Comentariu nou
 	📂  Browse…	📂  Răsfoire…
+@plural	{n} result|{n} results	{n} rezultat|{n} rezultate|{n} de rezultate
+	Style set: {name}	Set de stiluri: {name}

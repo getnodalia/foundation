@@ -2307,3 +2307,5 @@
 	{words} words. That's {words} more than I've written today.	Слів: {words}. Це на {words} більше, ніж я написав сьогодні.
 	“{text}” ({row}, {series}) isn't a number.	«{text}» ({row}, {series}) — не число.
 	‹ About Letra	‹ Про Letra
+@plural	{n} result|{n} results	{n} результат|{n} результати|{n} результатів
+	Style set: {name}	Набір стилів: {name}

@@ -2565,3 +2565,5 @@ preview	Title	Örnek
 	{words} words. That's {words} more than I've written today.	{words} sözcük. Bugün benim yazdığımdan {words} fazla.
 	“{text}” ({row}, {series}) isn't a number.	“{text}” ({row}, {series}) bir sayı değil.
 	✓ None	✓ Yok
+@plural	{n} result|{n} results	{n} sonuç|{n} sonuç
+	Style set: {name}	Stil kümesi: {name}

@@ -2303,3 +2303,5 @@
 	{words} words. That's {words} more than I've written today.	{words} Wörter. Das sind {words} mehr, als ich heute geschrieben habe.
 	“{text}” ({row}, {series}) isn't a number.	„{text}“ ({row}, {series}) ist keine Zahl.
 	‹ About Letra	‹ Über Letra
+@plural	{n} result|{n} results	{n} Ergebnis|{n} Ergebnisse
+	Style set: {name}	Formatvorlagensatz: {name}

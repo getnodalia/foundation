@@ -2673,3 +2673,5 @@ preview	Title	Titel
 	✓ None	✓ Geen
 	➕ New comment	➕ Nieuwe opmerking
 	📂  Browse…	📂  Bladeren…
+@plural	{n} result|{n} results	{n} resultaat|{n} resultaten
+	Style set: {name}	Stijlenset: {name}

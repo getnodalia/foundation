@@ -2621,3 +2621,5 @@ preview	Title	Пример
 	“{text}” ({row}, {series}) isn't a number.	«{text}» ({row}, {series}) — не число.
 	‹ About Letra	‹ О программе Letra
 	✓ None	✓ Нет
+@plural	{n} result|{n} results	{n} результат|{n} результата|{n} результатов
+	Style set: {name}	Набор стилей: {name}

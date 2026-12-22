@@ -2724,3 +2724,5 @@ preview	Title	Esempio
 	✓ None	✓ Nessuno
 	➕ New comment	➕ Nuovo commento
 	📂  Browse…	📂  Sfoglia…
+@plural	{n} result|{n} results	{n} risultato|{n} risultati
+	Style set: {name}	Set di stili: {name}

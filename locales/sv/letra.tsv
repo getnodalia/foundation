@@ -2702,3 +2702,5 @@ preview	Title	Titel
 	✓ None	✓ Ingen
 	➕ New comment	➕ Ny kommentar
 	📂  Browse…	📂  Bläddra…
+@plural	{n} result|{n} results	{n} resultat|{n} resultat
+	Style set: {name}	Formatmallsuppsättning: {name}

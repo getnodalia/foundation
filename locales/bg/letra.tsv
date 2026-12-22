@@ -2593,3 +2593,5 @@
 	{words} words. That's {words} more than I've written today.	Думи: {words}. Това са с {words} повече, отколкото съм написал аз днес.
 	“{text}” ({row}, {series}) isn't a number.	„{text}“ ({row}, {series}) не е число.
 	✓ None	✓ Няма
+@plural	{n} result|{n} results	{n} резултат|{n} резултата
+	Style set: {name}	Набор стилове: {name}

@@ -2686,3 +2686,5 @@ preview	Title	Virsraksts
 	✓ None	✓ Nav
 	➕ New comment	➕ Jauns komentārs
 	📂  Browse…	📂  Pārlūkot…
+@plural	{n} result|{n} results	{n} rezultātu|{n} rezultāts|{n} rezultāti
+	Style set: {name}	Stilu kopa: {name}

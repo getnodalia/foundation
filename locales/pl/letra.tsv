@@ -2732,3 +2732,5 @@ preview	Title	Tytuł
 	✓ None	✓ Brak
 	➕ New comment	➕ Nowy komentarz
 	📂  Browse…	📂  Przeglądaj…
+@plural	{n} result|{n} results	{n} wynik|{n} wyniki|{n} wyników
+	Style set: {name}	Zestaw stylów: {name}

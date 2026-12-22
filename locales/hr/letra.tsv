@@ -2578,3 +2578,5 @@ preview	Title	Naslov
 	✓ None	✓ Nema
 	➕ New comment	➕ Novi komentar
 	📂  Browse…	📂  Pregledaj…
+@plural	{n} result|{n} results	{n} rezultat|{n} rezultata|{n} rezultata
+	Style set: {name}	Skup stilova: {name}
