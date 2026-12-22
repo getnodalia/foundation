@@ -15,11 +15,11 @@ import tomllib
 APP_KEYS = {
     "suite", "kind", "version", "scanned_commit", "scanned_on", "audited_commit", "audited_on",
     "last_maintenance_release", "iterations_since_audit", "open_p0", "open_p1", "open_p2", "open_p3",
-    "next_review", "ci", "tests", "security", "benchmarks",
+    "next_review", "ci", "tests", "security", "benchmarks", "real_files", "real_files_on",
 }
 POLICY_KEYS = {"last_cross_app_audit", "last_deep_audit", "cross_app_every_days", "deep_every_days",
-               "max_iterations_without_audit"}
-DATES = ("scanned_on", "audited_on", "next_review")
+               "max_iterations_without_audit", "real_files_every_days"}
+DATES = ("scanned_on", "audited_on", "next_review", "real_files_on")
 
 
 def parse_date(value):
@@ -43,6 +43,8 @@ def validate(reg):
         for key in ("iterations_since_audit", "open_p0", "open_p1", "open_p2", "open_p3"):
             if key in app and (not isinstance(app[key], int) or app[key] < 0):
                 errors.append(f"app.{name}.{key}: must be a non-negative integer")
+        if "real_files_on" not in app and not app.get("real_files"):
+            errors.append(f"app.{name}: real_files must say what is missing, or why it does not apply")
         if "next_review" not in app:
             errors.append(f"app.{name}: next_review is required")
     return errors
@@ -63,6 +65,12 @@ def due(reg, today):
             reasons.append(f"{app['open_p0']} open P0")
         if app.get("open_p1", 0):
             reasons.append(f"{app['open_p1']} open P1")
+        tried = parse_date(app.get("real_files_on", ""))
+        every = policy.get("real_files_every_days", 92)
+        if tried is None and not app.get("real_files", "").startswith("not applicable"):
+            reasons.append("never tried with real files")
+        elif tried and (today - tried).days >= every:
+            reasons.append(f"last tried with real files on {tried}, every {every} days")
         if reasons:
             rows.append((name, app.get("audited_on") or "never", reasons))
     cross = []

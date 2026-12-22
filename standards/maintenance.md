@@ -59,7 +59,7 @@ roadmap; the registry counts them.
 3. Run the applicable checks: `quality_scan.py`, the repository gate, `cargo audit`/`cargo deny` where the
    repo has them, fuzzers and perf checks it owns.
 4. Hunt bugs and regressions (see below), analyse architecture and dependencies, review security,
-   measure performance, test real files from [nodalia-corpus](https://github.com/getnodalia/nodalia-corpus).
+   measure performance, run the real-file pass ([Real files](#real-files)).
 5. Classify findings P0-P3, fix the priority ones with regression tests, re-run the checks, compare
    benchmarks, let Guardian review the fixes.
 6. Update the registry and the audit log, prepare a maintenance release if justified, check the
@@ -146,6 +146,8 @@ compatibility with external tools, with real files (DOCX, XLSX, PPTX, PDF, PSD/P
 DWG, DXF, IFC, SLX/MDL, MAT, KiCad, SPICE, Gerber, Nastran, Abaqus, OpenFOAM, media, native formats as
 they apply). Report any important loss. Protect the original file; never corrupt it.
 
+The [Real files](#real-files) section says how this is tested.
+
 **UX and NDL.** Consistency with NDL, scaling, small windows, high density, light and dark, contrast,
 keyboard, screen readers, shortcuts, focus, menus, dialogs, loading and error states, translations, RTL,
 clipped text, mouse/trackpad/pen. Use screenshots of the running app. Fix inconsistencies through shared
@@ -171,6 +173,50 @@ with no tracking, tests that assert nothing, docs that contradict code, parallel
 concept and APIs that differ between sessions. Follow the repository's and Foundation's conventions; an
 outside developer must be able to maintain the code without an agent.
 
+## Real files
+
+Every app is tested, for as long as it exists, with files that people and other programs really made, not
+only with files its own tests write. This applies to every app that opens, imports, syncs or shows somebody
+else's data, including a mailbox, a repository, a music library or a web page.
+
+**What the set must hold.** For each format the app announces:
+
+- **All sizes.** Small (under 100 KB), medium (100 KB to 10 MB) and large (over 10 MB, up to what a
+  professional really opens in that field). A tier with no file is written down as a gap.
+- **All kinds of content.** Files from several programs and versions, old and new; several languages, with
+  right-to-left and East Asian text; the features people use together (tables, images, equations, comments,
+  tracked changes, macros, layers, effects, references, embedded objects); and ordinary dull files too.
+- **Damaged copies.** Cut short, with changed bytes and with zeroed blocks. The app may refuse them with a
+  message a person understands; it may not crash, hang or use memory without limit.
+
+**What is done with each file.** Open it, use it (edit, render, calculate, play or simulate), save it,
+reopen the copy, compare the content with the original and export it where the app exports. Record time and
+peak memory. Then open the app's own window with a few of them and look at the result: a command line that
+reads a file does not prove that the screen shows it well.
+
+**When.**
+
+- In every level 2 audit, and at least once every `real_files_every_days` (registry, 92 days).
+- Before a release that changes how a format is read or written: that format's files.
+- A bug found with a real file gets a small regression test in the app's repository, written from
+  scratch or reduced from a file whose licence allows it.
+
+**How a result counts.** `refused` is right only for a damaged file or for something the app says it does not
+support. A crash or a hang on a file somebody could really have is P1. Content lost on saving without a warning
+is P1 when a person would miss it and P2 when it is a detail; it is P0 when it destroys the original or gives a
+wrong scientific result without saying so. A difference between
+the original and the copy is a lead until somebody looks at the file itself.
+
+**Where files come from.** Openly licensed sources, pinned by commit, listed with their licence in
+[`status/quality/real-files.toml`](../status/quality/real-files.toml). They are downloaded to a scratch
+folder and never committed to an app's repository; a shared one goes to
+[nodalia-corpus](https://github.com/getnodalia/nodalia-corpus) with its provenance. Files that belong to a
+person are never committed, uploaded or quoted. The clean-room rules of each repository come first.
+
+`scripts/real_files.py` does the repeatable part through each app's command line, and
+[`status/quality/real-files.md`](../status/quality/real-files.md) holds the latest result per app and what
+has not been tried. An app with no command line is tried in its window and recorded in the same table.
+
 ## Guardian
 
 Guardian is a continuous check, not an approver. It separates deterministic checks (format, pins,
@@ -180,7 +226,8 @@ change on an AI judgement alone. Branch protection and required checks stay as t
 
 ## Release gate
 
-A release does not ship if it contains a known P0; an unresolved serious regression; file corruption;
+A release does not ship if it contains a known P0; an unresolved serious regression; file corruption
+or silent loss found by the [real-file pass](#real-files) in a format it changed;
 an unwarned wrong scientific result; a failing mandatory check; a secret; an unmitigated critical
 vulnerability; a broken relevant migration; or lacks the installer for a platform it announces.
 Document justified exceptions; do not weaken a control to hit a date. An unfinished feature may ship
@@ -204,7 +251,7 @@ possible. (Apps already declared independent keep only the legally required noti
 
 Each completed audit adds an entry to [`status/quality/audits.md`](../status/quality/audits.md) with:
 app, version and commit; findings and severity; fixes and the tests added; vulnerabilities fixed;
-architectural changes; performance before and after (measured, with method); dependencies reviewed;
+architectural changes; the real-file pass (files, sizes, states, what was lost); performance before and after (measured, with method); dependencies reviewed;
 limits of the audit; pending problems; maintenance release if any; next review date. The registry in
 [`registry.toml`](../status/quality/registry.toml) is updated in the same pull request. Critical
 security findings are handled with private advisories and published after the fix.
