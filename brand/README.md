@@ -118,16 +118,17 @@ The licence travels with each font in `fonts/<family>/OFL.txt`. Apps take their 
 
 ## App icons
 
-Every Nodalia app icon is a historical figure tied to what the app does, drawn by Nodalia in four flat
-tones over something of their trade, on a 512 tile with a 112 radius. The suite decides the rest, so
-that it reads at a glance:
+Every Nodalia app icon is a historical figure tied to what the app does, drawn by Nodalia in flat
+colours over one big drawing of their trade, on a 512 tile with a 112 radius. Skin, hair and clothes
+never share a colour and the features are a layer of ink, so the face reads at any size. The suite
+decides the rest, so that it shows at a glance:
 
 | Suite | Look |
 |---|---|
-| Creator | Full colour, one big shape in a second colour |
-| Office | Paper, the document the app makes, one ink |
-| Engineering | Graphite with a drafting grid, construction lines, faces cut in straight planes |
-| Enterprise | One deep hue, tone on tone |
+| Creator | Full colour, natural skin, one big shape that fills the tile |
+| Office | The app's colour, a white document behind the figure, one ink |
+| Engineering | Graphite with a drafting grid and one luminous shape in the app's colour |
+| Enterprise | One deep hue with strong contrast, tone on tone |
 | Day to day | A strong colour and the object the person is known for |
 
 The drawings start from public-domain portraits, recorded in each app's `ATTRIBUTION`. A new app gets

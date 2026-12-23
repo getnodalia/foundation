@@ -125,16 +125,20 @@ Las apps de ingeniería (Torno, Vortia, Forja) comparten además un juego de ico
 
 ## Iconos de aplicación
 
-Cada app Nodalia lleva como icono a una figura histórica ligada a lo que hace, dibujada por Nodalia: cabeza y hombros en cuatro tonos planos, sobre algo de su oficio, en una baldosa de 512 con radio 112. El busto llega al borde inferior y no se corta a los lados. El dibujo es vectorial, sin degradados, y todas las figuras tienen el mismo tamaño y altura.
+Cada app Nodalia lleva como icono a una figura histórica ligada a lo que hace, dibujada por Nodalia en vectores y colores planos: cabeza y hombros delante de un dibujo grande de su oficio, en una baldosa de 512 con radio 112. El busto llega al borde inferior y no se corta a los lados. No hay degradados, y todas las figuras tienen el mismo tamaño y altura.
 
-La suite decide el resto, para reconocerla de un vistazo:
+- **La figura se reconoce a cualquier tamaño.** Piel, pelo, sombrero, barba, camisa y ropa son piezas distintas y no comparten color; cada una tiene sus dos o tres tonos. Los ojos, la nariz y la boca van encima, en una capa de tinta.
+- **El fondo es una sola idea, grande.** Un dibujo del oficio que llena la baldosa y asoma alrededor de la cabeza, con contraste de sobra detrás del pelo. Nada de detalles que solo se ven a 512.
+- Se mira a 16, 24, 32 y 48 px, en claro y en oscuro, antes de darlo por bueno.
+
+La suite decide el color, para reconocerla de un vistazo:
 
 | Suite | Cómo se ve |
 | --- | --- |
-| Creator | A todo color, con una forma grande del oficio en un segundo color |
-| Office | Papel, el documento que hace la app y una sola tinta |
-| Ingeniería | Grafito con retícula de dibujo, líneas de construcción y caras talladas en planos rectos |
-| Enterprise | Un tono profundo, todo en matices de ese color |
+| Creator | A todo color, piel natural y ropa en un color que contrasta con el de la app |
+| Office | El color de la app, el documento que hace en blanco detrás de la figura y una sola tinta |
+| Ingeniería | Grafito con retícula de dibujo y una forma luminosa en el color de la app |
+| Enterprise | Un tono profundo, todo en matices de ese color, con mucho contraste |
 | Día a día | Un color fuerte y el objeto por el que se conoce a la persona |
 
 El retrato de partida es siempre de dominio público, con su fuente y licencia en el `ATTRIBUTION` de cada app. No se calcan iconos ni ilustraciones de otros.
@@ -153,7 +157,7 @@ El retrato de partida es siempre de dominio público, con su fuente y licencia e
 | Hito | Lillian Moller Gilbreth | Código | Alan Turing |
 | Orbe | John von Neumann | Circuito | Gustav Kirchhoff |
 | Ábaco | Carl Friedrich Gauss | Ágora | Alexander Graham Bell |
-| Lumbre | Leonardo Torres Quevedo |  |  |
+| Lumbre | Leonardo Torres Quevedo | Relieve | Miguel Ángel |
 
 `tools/app-icon` dibuja los iconos y los pone en el repositorio de cada app, en todos sus tamaños y formatos; su README explica cómo cambiar uno o hacer el de una app nueva. En nodalix-icon-theme van en la retícula de Colloid.
 
