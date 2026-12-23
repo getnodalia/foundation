@@ -12,6 +12,9 @@ name: Release tag
 # When the version is already tagged, it instead copies the notes into that release if they
 # differ, so notes added or fixed after a release reach its page with a merge, not by hand.
 #
+# When a run tagged the version but GitHub failed before the draft existed, running it again on
+# the same commit carries on from the tag instead of taking the version for released.
+#
 # With `retag-draft` (for a manual rerun after a packaging fix), a tag whose release is still an
 # unpublished draft moves to the current commit and the release is built again from there.
 #
@@ -143,6 +146,13 @@ jobs:
           RETAG_DRAFT: ${{ inputs.retag-draft }}
         run: |
           set -euo pipefail
+          # yes, no, or unknown when GitHub did not answer: an outage is never taken for "no release".
+          has_release() {
+            local answer
+            if answer="$(gh release view "$TAG" --repo "$REPO" 2>&1)"; then echo yes
+            elif [[ "$answer" == *"release not found"* ]]; then echo no
+            else echo unknown; fi
+          }
           echo "created=false" >>"$GITHUB_OUTPUT"
           notes="$NOTES_DIR/$TAG.md"
           if [[ "$VERSION" == *-dev* ]]; then
@@ -167,7 +177,21 @@ jobs:
               exit 1
             fi
           fi
+          tag_exists=false
           if gh api "repos/$REPO/git/ref/tags/$TAG" >/dev/null 2>&1; then
+            tag_exists=true
+          fi
+          resume=false
+          if [[ "$tag_exists" == true && "$(has_release)" == no ]]; then
+            tagged="$(gh api "repos/$REPO/commits/$TAG" --jq .sha)"
+            if [[ "$tagged" == "$SHA" ]]; then
+              resume=true
+              echo "$TAG is on this commit but has no release: an earlier run stopped halfway, carrying on."
+            else
+              echo "::warning::$TAG is tagged on $tagged and has no release. Run that commit's release workflow again to finish it, or bump the version."
+            fi
+          fi
+          if [[ "$tag_exists" == true && "$resume" == false ]]; then
             # Notes written or corrected after the tag still reach its release, so the page never
             # keeps a stub. Only the body changes: no tag, package or publish step runs.
             if [[ -s "$notes" ]] && gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
@@ -201,12 +225,25 @@ jobs:
             exit 1
           fi
 
-          gh api -X POST "repos/$REPO/git/refs" -f "ref=refs/tags/$TAG" -f "sha=$SHA" >/dev/null
-          echo "Tagged $SHA as $TAG"
+          if [[ "$resume" == false ]]; then
+            gh api -X POST "repos/$REPO/git/refs" -f "ref=refs/tags/$TAG" -f "sha=$SHA" >/dev/null
+            echo "Tagged $SHA as $TAG"
+          fi
           args=(--repo "$REPO" --draft --verify-tag --title "$NAME $VERSION" --notes-file "$notes")
           [[ "$PRERELEASE" == true ]] && args+=(--prerelease)
-          if ! gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
-            gh release create "$TAG" "${args[@]}"
+          # GitHub answers 500 now and then, and may have made the draft all the same: look before each try.
+          drafted=false
+          for wait in 5 15 45 0; do
+            case "$(has_release)" in
+              yes) drafted=true ;;
+              no) if gh release create "$TAG" "${args[@]}"; then drafted=true; fi ;;
+            esac
+            if [[ "$drafted" == true ]]; then break; fi
+            sleep "$wait"
+          done
+          if [[ "$drafted" != true ]]; then
+            echo "::error::$TAG is tagged but GitHub did not create its draft release. Run this job again: it carries on from the tag."
+            exit 1
           fi
           echo "created=true" >>"$GITHUB_OUTPUT"
           echo "### $NAME $VERSION: tagged and drafted" >>"$GITHUB_STEP_SUMMARY"
