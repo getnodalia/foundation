@@ -38,7 +38,7 @@ jobs:
       - name: Library renaming tests
         run: python3 -m unittest scripts/test_nodalia_libs.py
       - name: Release tagging and parity report tests
-        run: python3 -m unittest scripts/test_release_tag.py scripts/test_parity_audit.py
+        run: python3 -m unittest scripts/test_release_tag.py scripts/test_release_pins.py scripts/test_parity_audit.py
       - name: Quality registry is valid and its tests pass
         run: |
           python3 scripts/quality_due.py --check
