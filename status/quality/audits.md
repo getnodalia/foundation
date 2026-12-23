@@ -37,6 +37,10 @@ finding is **fixed** only after the fix is merged and its test or check was run;
 | Q-027 | foundation | P2 | A release stops for good when GitHub fails between the tag and its draft: the next run finds the tag, says "nothing to release" and ends green. It happened: brujula v0.12.0 and buzon v0.2.0 (2026-12-17, HTTP 500 in the brujula log) have a tag and never had a release. | fix in the pull request that adds this row: the step tries again, and a second run on the same commit carries on. Apps get it when they move their Foundation pin | `scripts/test_release_tag.py` (five of its eight tests fail without the fix) |
 | Q-028 | codigo, nodalia-launcher | P2 | The default branch on GitHub is an old working branch (`claude/project-thread-ma6s06`, 51 commits behind `main`; `claude/project-thread-klml6q`, 53 behind). Visitors read and clone old code, scheduled workflows run on it, and the first scan of codigo (dc7145e) measured it instead of `main`. Read from the API on 2026-12-23. | open: a repository setting, asked to the owner | `default_branch` is `main` |
 | Q-029 | foundation | P3 | Reusable workflows: `rust-gate.yml` pasted an input into a shell script; `git-sources.yml` accepted packages from any registry, not only crates.io; actionlint was downloaded without a checksum; `test_parity_audit.py` ran nowhere. No app has a package from another registry (checked in the lockfiles checked out here). | fix in the pull request that adds this row | actionlint; the self-check |
+| Q-030 | nodalia-design (`nodalia-cloud`) | P2 | With two apps open on one cloud account, each rewrote the whole index from what it read at start: a file saved offline in one left the upload queue, and opening it later downloaded over it. Reproduced with two `Mirror`s on b31650f, 2026-12-23. It would be P1 in a published app, but no app uses `Mirror` yet. | open: fix in nodalia-design#193 | `mirror::tests::two_apps_on_one_account_keep_each_others_queue` and three more |
+| Q-031 | nodalia-design (`nodalia-assistant`) | P2 | The assistant followed redirects with the `x-api-key` header, so an address that redirects sent the person's key to another server (received by a second local server in the test). It takes a custom address or a provider that redirects. b31650f, 2026-12-23. | open: fix in nodalia-design#193; apps get it when they move their pin | `a_redirect_never_takes_the_key_to_another_server` |
+| Q-032 | nodalia-design (`nodalia-update`) | P3 | On Linux the AppImage installed was not hashed again against the verified digest, as macOS and Windows do. Read in the code, b31650f, 2026-12-23. | open: fix in nodalia-design#193 | `a_package_that_changed_since_it_was_verified_is_not_installed` |
+| Q-033 | nodalia-design (`nodalia-cloud`) | P3 | A transfer with a server that stops answering halfway has no time limit, so that upload or download never ends. Read in the code, not reproduced; ureq offers only a limit for the whole body, which a large file would hit. | open | none yet |
 
 Checked and **not** findings (kept so the next pass does not repeat them):
 
@@ -109,3 +113,14 @@ Checked and **not** findings (kept so the next pass does not repeat them):
 - **Verified.** Q-015, Q-020 and Q-023 to Q-026, each as its row says.
 - **Not done.** `nodalia_libs.py` beyond its tests, the `vendor/*` and `nodalia/*` branches (the shared crates), Windows, FreeBSD
   and Nix workflows were read, not run.
+
+### 2026-12-23: nodalia-design shared crates (level 2, partial)
+
+- **Scope.** b31650f: `cloud`, `assistant` (network and keys), `update` and `open` read; `secrets` only by its
+  tests. `cargo audit` on all eleven lockfiles; `cargo test` on Linux for the five crates.
+- **Found.** Q-030, Q-031 (P2), Q-032, Q-033 (P3). `serde_json` 1.0.154 in three lockfiles (Q-012) and
+  `quick-xml` 0.38 in one, updated in nodalia-design#193; the parts of `quick-xml` its advisories name are not called.
+- **Sound.** Downloads are refused without a SHA-256, key and password only travel encrypted or on the
+  local network, cloud paths cannot leave the cache, the hand-over between launches checks a token.
+- **Not evaluated.** `egui`, `gtk`, `caption`, `splash`, `global-menu`, `typography`, the web packages, macOS
+  and Windows, a real WebDAV server, performance.

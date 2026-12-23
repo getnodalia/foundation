@@ -470,12 +470,15 @@ suite = "infrastructure"
 kind = "design language and shared UI crates"
 scanned_commit = "c53f194"
 scanned_on = "2026-12-10"
-open_p3 = 1
-next_review = "2026-12-24"
+open_p2 = 2
+open_p3 = 3
+audited_on = "2026-12-23"
+audited_commit = "b31650f"
+next_review = "2027-01-23"
 real_files = "not applicable: interface library"
 ci = "not recorded"
-tests = "not recorded"
-security = "not recorded"
+tests = "cloud, assistant, update, open, secrets pass on Linux (2026-12-23)"
+security = "Q-030 to Q-033; five crates read, the rest not evaluated"
 benchmarks = "not recorded"
 
 [app.nodalia-web]
