@@ -15,14 +15,14 @@ Collected on 2026-11-18 from `nodalia-web` (`assets/`), `nodalia-design` (`docs/
 |---|---|---|
 | `logo/` | The mark, the wordmarks and the website icons, as SVG | `nodalia-web/assets` |
 | `logo/png/` | PNG renders of the marks (512 px) and wordmarks (256 px high), for places that take no SVG | rendered here from `logo/*.svg` |
-| `app-icons/*.png`, `*.svg` | Every app's icon, 512 × 512 (Brújula and Nodalix OS as SVG) | each app's repository; Luz rendered from its theme SVG |
-| `app-icons/linux-theme/` | The same portraits fitted to the Colloid tile, as Nodalix OS shows them (`dev.danielmiguelt.<App>.svg`) | `nodalix-icon-theme/src/apps/scalable` |
+| `app-icons/*.svg`, `*.png` | Every app's icon: the drawing on its 512 tile as SVG, and a 512 px PNG with the margin and shadow of a Linux icon (Nodalix OS as SVG only) | drawn by `nodalia-design/tools/app-icon` |
+| `app-icons/linux-theme/` | The same icons fitted to the Colloid tile, as Nodalix OS shows them (`dev.danielmiguelt.<App>.svg`) | `nodalix-icon-theme/src/apps/scalable` |
 | `fonts/` | Sora, Inter, IBM Plex Sans and IBM Plex Mono, each with its `OFL.txt` | `nodalia-design` |
 | `dmg-backgrounds/` | The Finder window background of every app's macOS DMG: SVG master and a 2× PNG (1320 × 800) | generated with `nodalia-design/tools/dmg-background` |
 | `ndl/` | The NDL guide: design language, tokens, components, iconography, the Creator and Engineering suite specs, and the token JSON files | `nodalia-design/docs`, `packages/tokens/src` |
 
 `nodalia-design` stays the source for NDL and the fonts, and each app's repository for its icon.
-The two generators also live in `nodalia-design`: `tools/app-portrait` for the icon portraits and
+The two generators also live in `nodalia-design`: `tools/app-icon` for the app icons and
 `tools/dmg-background` for the DMG windows. When one of them changes, refresh the copy here.
 
 ## Logo
@@ -79,18 +79,22 @@ uses a gradient or a glow. Inside the apps every colour comes from the NDL token
 
 | App | Accent | Suite | Icon portrait |
 |---|---|---|---|
-| Ágora | `#0F7C80` | Communication | Socrates |
+| Ábaco | `#A23B72` | Engineering | Carl Friedrich Gauss |
+| Ágora | `#0F7C80` | Enterprise | Alexander Graham Bell |
 | Ánima | `#6B4CE8` | Creator | Émile Cohl |
 | Brújula | `#0C9A58` | Browser | Juan Sebastián Elcano |
 | Buzón | `#D4241B` | Communication | Rowland Hill |
 | Celdas | `#1D6B3B` | Office | Blaise Pascal |
+| Circuito | `#C06A4F` | Engineering | Gustav Kirchhoff |
+| Código | `#0B9A80` | Engineering | Alan Turing |
 | Forja | `#96501F` | Engineering | Gustave Eiffel |
-| Hito | `#3D9A2B` | Office | Lillian Moller Gilbreth |
+| Hito | `#3D9A2B` | Enterprise | Lillian Moller Gilbreth |
 | Lámina | `#7C1F41` | Office | Cicero |
 | Letra | `#1C86D2` | Office | Miguel de Cervantes |
 | Lienzo | `#EE3B6B` | Creator | Diego Velázquez |
 | Luz | `#F59300` | Creator | Louis Daguerre |
 | Nodalix OS | `#0A93B8` | Operating system | (Nodalix mark) |
+| Orbe | `#DDA10A` | Creator | John von Neumann |
 | Papel | `#68778F` | Office | Aldus Manutius |
 | Pliego | `#3340D0` | Creator | Benjamin Franklin |
 | Pluma | `#EE5A14` | Creator | René Descartes |
@@ -114,14 +118,24 @@ The licence travels with each font in `fonts/<family>/OFL.txt`. Apps take their 
 
 ## App icons
 
-Every Nodalia app icon is a portrait of a historical figure tied to what the app does, cut out in
-black and white on a full-bleed field of the app's accent, on a 512 tile with a 112 radius. The
-portraits come from public-domain sources, recorded in each app's `ATTRIBUTION` and
-`assets/app-icon/README.md`; the illustrations are Nodalia's own work. A new app gets its own
-figure, made with `nodalia-design/tools/app-portrait`. The rule is in `ndl/iconography.md`.
+Every Nodalia app icon is a historical figure tied to what the app does, drawn by Nodalia in four flat
+tones over something of their trade, on a 512 tile with a 112 radius. The suite decides the rest, so
+that it reads at a glance:
+
+| Suite | Look |
+|---|---|
+| Creator | Full colour, one big shape in a second colour |
+| Office | Paper, the document the app makes, one ink |
+| Engineering | Graphite with a drafting grid, construction lines, faces cut in straight planes |
+| Enterprise | One deep hue, tone on tone |
+| Day to day | A strong colour and the object the person is known for |
+
+The drawings start from public-domain portraits, recorded in each app's `ATTRIBUTION`. A new app gets
+its own figure, made with `nodalia-design/tools/app-icon`. The rule and the list of figures are in
+`ndl/iconography.md`. Lumbre (Leonardo Torres Quevedo) has an icon and no accent of its own yet.
 
 `nodalix-icon-theme` keeps the icons of third-party applications as they are; only Nodalia's own
-apps use the portraits.
+apps use the figures.
 
 ## DMG backgrounds
 
