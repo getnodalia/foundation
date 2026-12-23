@@ -372,5 +372,5 @@ Papel (22 locales): sentences left in English (folder search, large files, recen
 
 ## Ánima: new interface languages
 
-The `anima.tsv` catalogs in `da`, `de`, `fi`, `fr`, `hu`, `it`, `nb`, `nl`, `pt-br` and `sv` were written from the plain meaning of the English with Claude
+The `anima.tsv` catalogs in `bg`, `cs`, `da`, `de`, `fi`, `fr`, `hu`, `it`, `nb`, `nl`, `pl`, `pt-br`, `ro`, `ru`, `sv` and `uk` were written from the plain meaning of the English with Claude
 (Anthropic), AI-assisted. No native speaker has reviewed them yet.
