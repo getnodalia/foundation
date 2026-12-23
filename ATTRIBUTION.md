@@ -370,7 +370,7 @@ Letra (`es`): sixteen rows for proofing, fonts, Markdown, bullets and dialogs ad
 
 Papel (22 locales): sentences left in English (folder search, large files, recent files) translated on 2026-12-22, AI-assisted, not reviewed by native speakers.
 
-## Ánima: French, German, Italian and Brazilian Portuguese
+## Ánima: new interface languages
 
-`locales/{fr,de,it,pt-br}/anima.tsv` were written from the plain meaning of the English with Claude
+The `anima.tsv` catalogs in `da`, `de`, `fi`, `fr`, `hu`, `it`, `nb`, `nl`, `pt-br` and `sv` were written from the plain meaning of the English with Claude
 (Anthropic), AI-assisted. No native speaker has reviewed them yet.
