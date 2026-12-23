@@ -1,0 +1,2502 @@
+# Indonesian (id) interface catalog for Ánima.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+# See docs/catalog-format.md.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	$1 puts back a group	$1 mengembalikan grup
+	// Type or paste a frame script	// Ketik atau tempel skrip bingkai
+	1 minute	1 menit
+	10 minutes	10 menit
+	100 %: as wide as it is tall. Less flattens the tip, for calligraphic strokes	100%: selebar tingginya. Nilai lebih rendah meratakan ujung, untuk goresan kaligrafi
+	2 minutes	2 menit
+	30 seconds	30 detik
+	32-bit float	Float 32-bit
+	5 minutes	5 menit
+	9-Slice Scaling	Penskalaan 9-Slice
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	Kiriman 1080 × 1080 pada 30 fps, panjang 15 detik, dengan margin aman dan garis sepertiga di lapisan panduan
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	Story 1080 × 1920 pada 30 fps, panjang 15 detik, dengan area yang tertutup aplikasi ditandai di lapisan panduan
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	Kartu judul 1920 × 1080 pada 24 fps, panjang 10 detik, dengan area aman judul dan pita lower-third di lapisan panduan
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Banner web 300 × 250 pada 24 fps, panjang 15 detik, dengan area aman di lapisan panduan
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Banner web 728 × 90 pada 24 fps, panjang 15 detik, dengan area aman di lapisan panduan
+	A Lottie animation (JSON) for web and apps.	Animasi Lottie (JSON) untuk web dan aplikasi.
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	Simbol grafis Mulut dengan sepuluh bentuk mulut berlabel untuk digambar ulang, ditempatkan pada panduan wajah
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	Bola memantul dalam 24 bingkai pada 24 fps: keyframe puncak, kontak, gepeng, pantul, dan titik tertinggi pada garis tanah dan tinggi
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	Isian bitmap tidak bisa menjadi swatch: swatch hanya menyimpan warna dan gradien.
+	A black stroke and a white fill	Goresan hitam dan isian putih
+	A bone ends on another symbol instance: release over the instance it should move.	Ujung tulang berakhir pada instance simbol lain: lepaskan di atas instance yang seharusnya digerakkan.
+	A broad stroke with a ragged, worn edge.	Goresan lebar dengan tepi kasar dan aus.
+	A change takes effect the next time Ánima starts.	Perubahan berlaku saat Ánima dimulai berikutnya.
+	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	Perubahan berlaku saat Ánima dimulai berikutnya. Jika satu cara tidak berhasil, Ánima memakai cara berikutnya.
+	A chisel-tipped marker of one width, whatever the pressure.	Spidol ujung pahat dengan satu lebar, berapa pun tekanannya.
+	A file with this name is already there. Replace it? This can't be undone.	Berkas dengan nama ini sudah ada. Ganti? Tindakan ini tidak bisa diurungkan.
+	A flat nib at 45°: thick and thin strokes by direction.	Pena datar 45°: goresan tebal dan tipis menurut arah.
+	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	Skrip bingkai: berjalan saat film diputar. Pilih untuk keyframe di panel Aksi (F9)
+	A leaning pen paints wider, up to twice as wide lying flat	Pena yang dimiringkan melukis lebih lebar, hingga dua kali saat dibaringkan
+	A light touch already paints wide	Sentuhan ringan sudah melukis lebar
+	A line whose width you can shape with the Width tool.	Garis yang lebarnya bisa dibentuk dengan alat Lebar.
+	A list of actions, in order	Daftar aksi, berurutan
+	A menu entry of Ánima's name that Ánima didn't add is there; it is left as it is	Ada entri menu bernama Ánima yang tidak ditambahkan Ánima; dibiarkan apa adanya
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	Tekstur kertas tampak melalui cat, seperti arang di kertas kasar. Tekstur tetap di panggung, sehingga goresan yang saling tumpang tindih berbagi tekstur yang sama
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	Pola seperti h.llo atau \\d+ (sintaks regex Rust; berjalan dalam waktu linear)
+	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	Tulang yang disematkan, dan tulang tempat ia menggantung, tetap diam saat Anda menyeret tulang di bawahnya
+	A recovery copy of your unsaved work. If Ánima closes unexpectedly, the next start offers it back.	Salinan pemulihan pekerjaan Anda yang belum disimpan. Jika Ánima tertutup tiba-tiba, saat dibuka berikutnya akan ditawarkan untuk dipulihkan.
+	A round brush that swells from a point and thins back to one.	Kuas bulat yang membesar dari satu titik lalu menipis kembali.
+	A round eraser	Penghapus bulat
+	A round or oval tip	Ujung bulat atau oval
+	A script runs only when all of it is in the ActionScript 3.0 subset Ánima runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	Skrip hanya berjalan jika seluruhnya berada dalam subset ActionScript 3.0 yang dijalankan Ánima: kontrol linimasa (stop, play, pergi ke bingkai atau label), pendengar mouse, trace, dan mengatur x, y, alpha, visible, rotation dan scale pada instance bernama. Sampai saat itu, skrip disimpan apa adanya dan tidak berjalan.
+	A short animation to look at and take apart	Animasi pendek untuk dilihat dan dibongkar
+	A smooth inking line that follows a light touch and tapers at both ends.	Garis tinta halus yang mengikuti sentuhan ringan dan menipis di kedua ujungnya.
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	Goresan lembut dan lebar dengan tekstur kertas terlihat; mengikuti kemiringan pena.
+	A sound keeps at least one point	Suara mempertahankan setidaknya satu titik
+	A square eraser	Penghapus persegi
+	A square or flat tip	Ujung persegi atau datar
+	A template called “{name}” is in this category already: saving asks to replace it.	Templat bernama “{name}” sudah ada di kategori ini: menyimpan akan menanyakan apakah akan menggantinya.
+	A thin line with short tapered ends; it takes a firm press to paint wide.	Garis tipis dengan ujung menirus pendek; butuh tekanan kuat untuk melukis lebar.
+	ANIMA_STAGE_RENDERER is set, and it takes precedence over this choice.	ANIMA_STAGE_RENDERER diatur, dan didahulukan dibanding pilihan ini.
+	About Ánima	Tentang Ánima
+	ActionScript 1.0 & 2.0	ActionScript 1.0 & 2.0
+	ActionScript 3.0	ActionScript 3.0
+	Actions Panel	Panel Aksi
+	Actions…	Aksi…
+	Actual size (100%)	Ukuran asli (100%)
+	Add Anchor Point	Tambah Titik Jangkar
+	Add Bone	Tambah Tulang
+	Add Bone in Shape	Tambah Tulang dalam Bentuk
+	Add Camera	Tambah Kamera
+	Add Classic Motion Guide	Tambah Panduan Gerak Klasik
+	Add Colour Effect	Tambah Efek Warna
+	Add Corner Point	Tambah Titik Sudut
+	Add Ease Point	Tambah Titik Easing
+	Add Envelope Point	Tambah Titik Envelope
+	Add Guide…	Tambah Panduan…
+	Add Motion Path Point	Tambah Titik Jalur Gerak
+	Add Shape Hint	Tambah Petunjuk Bentuk
+	Add Swatch	Tambah Swatch
+	Add Warp Mesh	Tambah Jaring Lengkung
+	Add Warp Pin	Tambah Pin Lengkung
+	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	Tambahkan titik di tempat objek berada pada bingkai {frame}, disematkan padanya: sekarang tidak ada yang bergerak, dan objek akan melewati titik itu apa pun cara jalurnya diedit
+	Add a shortcut	Tambah pintasan
+	Add a shortcut for {action}	Tambah pintasan untuk {action}
+	Add a {property} keyframe at frame {frame}	Tambah keyframe {property} pada bingkai {frame}
+	Add action	Tambah aksi
+	Add another shortcut	Tambah pintasan lain
+	Add another shortcut for {action}	Tambah pintasan lain untuk {action}
+	Add camera	Tambah kamera
+	Add colour stop	Tambah titik warna
+	Add event	Tambah peristiwa
+	Add filter	Tambah filter
+	Add guide	Tambah panduan
+	Add the copied filters after these	Tambahkan filter yang disalin setelah ini
+	Add the fill as a swatch	Tambahkan isian sebagai swatch
+	Add the presets in a filter preset file (.json)	Tambahkan preset dari berkas preset filter (.json)
+	Add the stroke colour as a swatch	Tambahkan warna goresan sebagai swatch
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	Tambahkan swatch dari berkas swatch (.json) atau palet GIMP (.gpl)
+	Add to / remove from selection	Tambah ke / hapus dari pilihan
+	Add to Applications Menu	Tambahkan ke Menu Aplikasi
+	Add to Menu	Tambahkan ke Menu
+	Add {what} to the Library	Tambahkan {what} ke Pustaka
+	Add {what} to “{folder}”	Tambahkan {what} ke “{folder}”
+	Add Ánima to your applications menu?	Tambahkan Ánima ke menu aplikasi Anda?
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	Menambahkan tulang di dalam bentuk; titiknya mengikuti tulang terdekat. Seret tulang dengan alat Pilih untuk membengkokkannya, atau atur titik dengan alat Ikat. {undo} untuk mengurungkan.
+	Added a camera. Drag on the stage to pan it, turn it with the round handle, zoom with the wheel. {undo} to undo.	Menambahkan kamera. Seret di panggung untuk menggeser, putar dengan pegangan bulat, zoom dengan roda. {undo} untuk mengurungkan.
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	Menambahkan panduan. Seret dengan alat Pilih untuk memindahkan, atau kembalikan ke penggaris untuk menghapus. {undo} untuk mengurungkan.
+	Added a point to the motion path. {undo} to undo.	Menambahkan titik ke jalur gerak. {undo} untuk mengurungkan.
+	Added a point. {undo} to undo.	Menambahkan titik. {undo} untuk mengurungkan.
+	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Menambahkan petunjuk bentuk {letter}: seret ke tepi di sini, lalu ke tepi yang sesuai pada keyframe terakhir tween.
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Menambahkan simbol grafis “{name}” ke Pustaka. Seret ke panggung untuk menempatkannya.
+	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Ditambahkan: menu akan memulai AppImage ini dan membuka berkas .anima, .fla dan .xfl Anda
+	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Menambahkannya di tengah tampilan, pada lapisan aktif (Enter, atau seret ke panggung)
+	Adds the brushes in a brush set file to yours	Menambahkan kuas dari berkas set kuas ke milik Anda
+	Adjust Color	Sesuaikan Warna
+	Adjust colour	Sesuaikan warna
+	Advertising	Iklan
+	After	Sesudah
+	After colour	Warna sesudah
+	Agent / contributor guide	Panduan agen / kontributor
+	Align centre	Rata tengah
+	Align on Multiple Frames	Rata pada Banyak Bingkai
+	Align to Stage On / Off	Rata ke Panggung Aktif / Nonaktif
+	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	Rata ke panggung, bukan batas pilihan (satu bentuk selalu rata ke panggung)
+	Align: to stage	Rata: ke panggung
+	Align: to the selection	Rata: ke pilihan
+	All scenes	Semua adegan
+	Allow Smoothing	Izinkan Penghalusan
+	Allow smoothing	Izinkan penghalusan
+	Alpha multiplier	Pengali alpha
+	Alpha offset	Offset alpha
+	Alpha: 0 % is clear, 100 % opaque	Alpha: 0% transparan, 100% opak
+	Also morphs one shape into another	Juga memorfing satu bentuk menjadi bentuk lain
+	Always Show Markers	Selalu Tampilkan Penanda
+	Always render off the UI thread. The window never waits; the picture can trail by a frame.	Selalu render di luar thread UI. Jendela tidak pernah menunggu; gambar bisa tertinggal satu bingkai.
+	Always snap	Selalu tarik-pas
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	Loop 800 × 800 pada 24 fps, panjang 2 detik, dengan bingkai awal, tengah, dan akhir ditandai serta silang di tengah
+	An animated GIF, with exact frame timing.	GIF animasi, dengan waktu bingkai yang tepat.
+	An animated PNG: full colour and real transparency, for the web and chat apps.	PNG animasi: warna penuh dan transparansi nyata, untuk web dan aplikasi chat.
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	WebP animasi, tanpa kehilangan: warna penuh dan transparansi nyata, lebih kecil dari PNG.
+	An entry point of a frame-script plug-in (WebAssembly)	Titik masuk plug-in skrip bingkai (WebAssembly)
+	An export format: find it in File › Export	Format ekspor: temukan di Berkas › Ekspor
+	An Ánima document, or an Animate .fla or .xfl	Dokumen Ánima, atau .fla atau .xfl Animate
+	Anchor Markers	Penanda Jangkar
+	Animate each property on its own curve	Animasikan setiap properti pada kurvanya sendiri
+	Animate this span's object property by property	Animasikan properti objek pada rentang ini satu per satu
+	Animate this span's object property by property (edit the curves in the Motion Editor)	Animasikan properti objek pada rentang ini satu per satu (edit kurva di Motion Editor)
+	Animated GIF	GIF Animasi
+	Animated PNG	PNG Animasi
+	Animated WebP	WebP Animasi
+	Animator	Animator
+	Any colour: hue, saturation and brightness	Warna apa pun: hue, saturasi, dan kecerahan
+	Applications Menu Status	Status Menu Aplikasi
+	Applications menu	Menu aplikasi
+	Applied the preset “{name}” — {undo} to undo	Menerapkan preset “{name}” — {undo} untuk mengurungkan
+	Apply Filter Preset	Terapkan Preset Filter
+	Apply Style	Terapkan Gaya
+	Apply Swatch	Terapkan Swatch
+	Apply a preset	Terapkan preset
+	Apply to Fill	Terapkan ke Isian
+	Apply to Stroke	Terapkan ke Goresan
+	Apply: {filters} (replaces the filters)	Terapkan: {filters} (menggantikan filter)
+	Architecture philosophy	Filosofi arsitektur
+	Armature	Kerangka
+	Armature layer	Lapisan kerangka
+	Armatures	Kerangka
+	Arrow keys	Tombol panah
+	Artwork on Multiple Frames	Gambar pada Banyak Bingkai
+	Ascending: click for descending	Naik: klik untuk turun
+	Asset Warp	Lengkung Aset
+	At the centre of the view, on the active layer (Enter; or drag onto the stage)	Di tengah tampilan, pada lapisan aktif (Enter; atau seret ke panggung)
+	Attach	Lampirkan
+	Attach Layer to Camera	Lampirkan Lapisan ke Kamera
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	Lampirkan Lapisan ke Kamera: lapisan tetap di posisinya di layar saat kamera bergerak
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	Lampirkan Lapisan ke Kamera: lapisan tetap di posisinya di layar saat kamera bergerak (judul, HUD)
+	Attach Text to Path	Lampirkan Teks ke Jalur
+	Attach layer to camera	Lampirkan lapisan ke kamera
+	Attach to Path	Lampirkan ke Jalur
+	Attach to Path cancelled.	Lampirkan ke Jalur dibatalkan.
+	Attach {layer} to camera	Lampirkan {layer} ke kamera
+	Attach {name} to camera	Lampirkan {name} ke kamera
+	Audio Scrubbing	Scrubbing Audio
+	Audio scrubbing	Scrubbing audio
+	Autosave	Simpan Otomatis
+	Autosave Now	Simpan Otomatis Sekarang
+	Autosave after this many changes	Simpan otomatis setelah sekian perubahan
+	Autosave every	Simpan otomatis setiap
+	Autosave failed: {error}. Save your work to be safe; Ánima will keep trying.	Simpan otomatis gagal: {error}. Simpan pekerjaan Anda agar aman; Ánima akan terus mencoba.
+	Autosave is off on this system, so there is nothing to recover	Simpan otomatis nonaktif di sistem ini, jadi tidak ada yang bisa dipulihkan
+	Autosave is off: this system has no settings folder	Simpan otomatis nonaktif: sistem ini tidak punya folder pengaturan
+	Autosave is off: {error}	Simpan otomatis nonaktif: {error}
+	Back	Kembali
+	Back to lines of text, where the text starts	Kembali ke baris teks, tempat teks dimulai
+	Back to the default ({keys})	Kembali ke default ({keys})
+	Back to the document	Kembali ke dokumen
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	Kembali ke panggung apa adanya: di tengah, 100%, tanpa putaran, tanpa efek warna
+	Back to the straight path the X and Y curves trace	Kembali ke jalur lurus yang dilalui kurva X dan Y
+	Back to the theme's colours	Kembali ke warna tema
+	Back to the workspace as built or saved	Kembali ke ruang kerja seperti saat dibuat atau disimpan
+	Back to this symbol	Kembali ke simbol ini
+	Before	Sebelum
+	Before colour	Warna sebelum
+	Bend	Bengkokkan
+	Bend Segment	Bengkokkan Segmen
+	Bevel	Bevel
+	Bevel highlight colour	Warna sorot bevel
+	Bevel offset	Offset bevel
+	Bevel shadow colour	Warna bayangan bevel
+	Bind	Ikat
+	Bind Points	Ikat Titik
+	Bind Tool	Alat Ikat
+	Bind tool	Alat Ikat
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	Mengikat ulang setiap titik bentuk ke tulang terdekat, menghapus perubahan yang dibuat dengan alat Ikat
+	Bit depth	Kedalaman bit
+	Bitmap fill	Isian bitmap
+	Bitmap fill: a Library image, tiled	Isian bitmap: gambar Pustaka, diubin
+	Bitmap · {width}×{height}	Bitmap · {width}×{height}
+	Black and White	Hitam dan Putih
+	Blank Keyframe	Keyframe Kosong
+	Blending	Pencampuran
+	Blue keys are pinned motion path points: drag one to move its point	Kunci biru adalah titik jalur gerak yang disematkan: seret satu untuk memindahkan titiknya
+	Blue multiplier	Pengali biru
+	Blue offset	Offset biru
+	Blur X	Blur X
+	Blur Y	Blur Y
+	Bone	Tulang
+	Bone Spring	Pegas Tulang
+	Bone angle	Sudut tulang
+	Bone weight at the point	Bobot tulang pada titik
+	Bone: {name}	Tulang: {name}
+	Bottom 9-slice guide	Panduan 9-slice bawah
+	Bounce	Pantul
+	Bouncing ball	Bola memantul
+	Box	Kotak
+	Break Apart	Pecah
+	Brush	Kuas
+	Brush Library	Pustaka Kuas
+	Brush Presets	Preset Kuas
+	Brush Size Down	Kecilkan Ukuran Kuas
+	Brush Size Up	Besarkan Ukuran Kuas
+	Brush Stroke	Goresan Kuas
+	Brush angle	Sudut kuas
+	Brush name	Nama kuas
+	Brush preset	Preset kuas
+	Brush roundness	Kebulatan kuas
+	Brush set	Set kuas
+	Brush size	Ukuran kuas
+	Brush size ({keys})	Ukuran kuas ({keys})
+	Brush size {size} px	Ukuran kuas {size} px
+	Brush smoothing	Penghalusan kuas
+	Built on Ánima, by the ArtCraft Team and its contributors.	Dibangun di atas Ánima, oleh Tim ArtCraft dan para kontributornya.
+	Built-in	Bawaan
+	Built-in workspaces can be reset but not deleted	Ruang kerja bawaan dapat diatur ulang tetapi tidak dapat dihapus
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	Ruang kerja bawaan dapat diatur ulang tetapi tidak dapat dihapus. Simpan Ruang Kerja… menambahkan ruang kerja milik Anda sendiri.
+	Button	Tombol
+	Button (unnamed)	Tombol (tanpa nama)
+	Button “{name}”	Tombol “{name}”
+	Button: {name}	Tombol: {name}
+	Buttons, movie clips and graphics	Tombol, klip film, dan grafis
+	CPU (GPU stopped)	CPU (GPU berhenti)
+	CPU (GPU stopped; trying again soon)	CPU (GPU berhenti; akan mencoba lagi segera)
+	CPU (GPU unavailable)	CPU (GPU tidak tersedia)
+	CPU (reference)	CPU (referensi)
+	CPU for {reason}	CPU untuk {reason}
+	Camera	Kamera
+	Camera Colour Effect	Efek Warna Kamera
+	Camera Info	Info Kamera
+	Camera X	Kamera X
+	Camera Y	Kamera Y
+	Camera colour effect style	Gaya efek warna kamera
+	Camera layer	Lapisan kamera
+	Camera rotation	Rotasi kamera
+	Camera view	Tampilan kamera
+	Camera zoom	Zoom kamera
+	Can be distant	Bisa jauh
+	Can't import {file}: {why}	Tidak dapat mengimpor {file}: {why}
+	Can't open {file}: {why}	Tidak dapat membuka {file}: {why}
+	Cancelled	Dibatalkan
+	Cap	Tutup ujung
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	Sel di sisi terpanjang gambar: lebih banyak membuat tekukan lebih halus, lebih sedikit lebih cepat
+	Centre	Tengah
+	Chalk	Kapur
+	Changed the stroke's width. {undo} to undo.	Mengubah lebar goresan. {undo} untuk mengurungkan.
+	Changes apply to the selection and to new drawing.	Perubahan berlaku untuk pilihan dan gambar baru.
+	Change…	Ubah…
+	Character turnaround	Putaran karakter
+	Charcoal	Arang
+	Check Frame Script	Periksa Skrip Bingkai
+	Check again	Periksa lagi
+	Check for Updates…	Periksa Pembaruan…
+	Checking for updates…	Memeriksa pembaruan…
+	Choose a Library item.	Pilih item Pustaka.
+	Choose a font	Pilih font
+	Choose a font the document's text uses.	Pilih font yang digunakan teks dokumen.
+	Choose a preset	Pilih preset
+	Choose from the Library	Pilih dari Pustaka
+	Choose which points of the shape follow this bone	Pilih titik bentuk mana yang mengikuti tulang ini
+	Circ	Circ
+	Class	Kelas
+	Classic Ease	Classic Easing
+	Classic Ease {strength}	Classic Easing {strength}
+	Classic ease strength	Kekuatan classic easing
+	Classic tween	Tween klasik
+	Clear Actions	Hapus Aksi
+	Clear Frame Script	Hapus Skrip Bingkai
+	Clear Keyframe	Hapus Keyframe
+	Clear Swatches	Hapus Swatch
+	Clear on Multiple Frames	Hapus pada Banyak Bingkai
+	Cleared keyframe — {undo} to undo	Keyframe dihapus — {undo} untuk mengurungkan
+	Clears every visible, unlocked layer at this frame, as double-clicking the Eraser tool does. You can undo it	Menghapus setiap lapisan yang terlihat dan tidak terkunci pada bingkai ini, seperti klik ganda alat Penghapus. Anda bisa mengurungkannya.
+	Click	Klik
+	Click a brush to draw with it in the Paint Brush.	Klik kuas untuk menggambar dengannya di Kuas Lukis.
+	Click a brush to paint with it in the Brush.	Klik kuas untuk melukis dengannya di Kuas.
+	Click a fill or an enclosed area to pour it.	Klik isian atau area tertutup untuk menuangkannya.
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	Klik isian untuk mengambil warna, gradien, atau bitmapnya (lalu tuangkan dengan Ember Cat), atau garis untuk mengambil warna, lebar, dan profilnya (lalu terapkan dengan Botol Tinta). Jika bentuk dipilih, gaya yang diambil diterapkan padanya. Shift-klik hanya mengambil ke swatch lainnya.
+	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	Klik kunci untuk mengubahnya atau + untuk menambah; klik kanan kunci untuk menghapus. Perubahan disimpan otomatis.
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	Klik bentuk atau bitmap untuk menyematkan (pin pertama menutupinya dengan jaring lengkung). Seret pin untuk membengkokkan gambar di sekitar pin lain; dengan satu pin, gambar bergerak. Klik pin dan tekan Delete untuk menghapus. Pin yang digeser pada bingkai lain membuat kunci, dan pin ikut tween.
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	Klik bentuk atau bitmap dengan alat Lengkung Aset untuk menyematkan; seret pin untuk membengkokkannya di sekitar yang lain.
+	Click a shape to give it the current stroke colour and width.	Klik bentuk untuk memberinya warna dan lebar goresan saat ini.
+	Click a shape to give it this line.	Klik bentuk untuk memberinya garis ini.
+	Click a shape to set the text along its outline. Esc cancels.	Klik bentuk untuk mengatur teks sepanjang garis tepinya. Esc untuk membatalkan.
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	Klik bentuk untuk menampilkan titiknya; pada gambar gabungan, titik dari semua yang terhubung dengannya. Seret titik atau pegangan untuk membentuk ulang (titik bersama menggerakkan semua bentuk yang memilikinya; pegangan titik halus tetap sejajar, Alt menggerakkan satu saja); seret garis atau isian untuk memindahkan semua yang terhubung. Shift menambah pilihan titik, seret di ruang kosong untuk memilih titik dengan kotak, tombol panah menggeser. Klik ganda tepi untuk menambah titik, Delete menghapus titik, dan klik kanan membuat titik halus atau sudut. Titik jalur gerak diedit dengan cara yang sama (ujungnya tetap).
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	Klik bentuk dengan isian gradien atau bitmap untuk menampilkan pegangannya. Seret pusat untuk memindahkan isian, kotak untuk mengubah lebar, lingkaran untuk ukuran, tombol putar untuk memutar (Shift: langkah 15°), dan pada gradien radial, segitiga untuk memindahkan titik fokus. Isian bitmap juga punya kotak untuk tinggi dan berlian untuk memiringkan. Setiap seretan adalah satu langkah urung.
+	Click a shape…	Klik bentuk…
+	Click again to delete it; this can't be undone	Klik lagi untuk menghapus; ini tidak bisa diurungkan
+	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	Klik di dalam garis tepi untuk mengisinya (pada garis lapisan), atau pada isian untuk mewarnainya ulang. Ukuran celah menutup bukaan kecil.
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	Klik kurva untuk menambah titik. Seret titik atau pegangan; klik ganda titik untuk halus atau sudut, klik kanan untuk menghapus.
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	Klik kurva untuk menambah titik; seret titik dan pegangan. Tombol: [ ] pilih titik, panah memindahkan, S halus atau sudut, + tambah, Delete hapus.
+	Click the movie to give it the keyboard	Klik film untuk memberikan keyboard padanya
+	Click to add a colour stop	Klik untuk menambah titik warna
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	Klik untuk menambah titik warna. Seret titik untuk memindahkan, atau keluarkan dari bilah untuk menghapus. Saat titik fokus, tombol panah memindahkannya dan Delete menghapusnya.
+	Click to apply; drag to move; right-click for more.	Klik untuk menerapkan; seret untuk memindahkan; klik kanan untuk lainnya.
+	Click to change · right-click to remove	Klik untuk mengubah · klik kanan untuk menghapus
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle). Click the first point to close; Enter, Esc or a click on the last point finishes. Backspace removes the last point. Alt-click a selected shape, a merged drawing's line or a motion path to add a point to it. Points snap to points and lines while Snap to Objects is on.	Klik untuk menempatkan titik sudut, seret untuk menarik pegangan halus (Alt menggerakkan satu pegangan). Klik titik pertama untuk menutup; Enter, Esc, atau klik titik terakhir untuk selesai. Backspace menghapus titik terakhir. Alt-klik bentuk terpilih, garis gambar gabungan, atau jalur gerak untuk menambah titik. Titik menempel ke titik dan garis saat Tarik-pas ke Objek aktif.
+	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	Klik untuk memilih, seret untuk memindahkan, seret di ruang kosong untuk memilih kotak. Shift menambah ke pilihan.
+	Click to set the fill	Klik untuk mengatur isian
+	Click to set the stroke	Klik untuk mengatur goresan
+	Click to type new text, or click text to edit it. Esc or a click elsewhere finishes. The options set the font, size and colour; double-click text with the Selection tool to edit it too.	Klik untuk mengetik teks baru, atau klik teks untuk mengeditnya. Esc atau klik di tempat lain untuk selesai. Opsi mengatur font, ukuran, dan warna; klik ganda teks dengan alat Pilih juga untuk mengedit.
+	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	Klik untuk zoom masuk, Alt-klik untuk zoom keluar. Ctrl+roda zoom di mana saja.
+	Clip Content Outside the Stage	Potong Konten di Luar Panggung
+	Clip content outside the stage	Potong konten di luar panggung
+	Close Envelope	Tutup Envelope
+	Close Tab Group	Tutup Grup Tab
+	Close Window	Tutup Jendela
+	Close folder	Tutup folder
+	Close large gaps	Tutup celah besar
+	Close medium gaps	Tutup celah sedang
+	Close small gaps	Tutup celah kecil
+	Close {panel}	Tutup {panel}
+	Code in a scripting language (such as an Animate document's ActionScript), kept with the document. ActionScript 3.0 runs when it uses only timeline control, mouse listeners, trace and instance properties	Kode dalam bahasa skrip (seperti ActionScript dokumen Animate), disimpan bersama dokumen. ActionScript 3.0 berjalan jika hanya memakai kontrol linimasa, pendengar mouse, trace, dan properti instance
+	Collapse All Folders	Ciutkan Semua Folder
+	Collapse the Dock to Icons	Ciutkan Dock ke Ikon
+	Collapse to icons	Ciutkan ke ikon
+	Colour Effect	Efek Warna
+	Colour effect	Efek warna
+	Colour effect style	Gaya efek warna
+	Colour of the frames after the playhead	Warna bingkai setelah kepala putar
+	Colour of the frames before the playhead	Warna bingkai sebelum kepala putar
+	Colour of {name}	Warna {name}
+	Colour picker	Pemilih warna
+	Colour stop	Titik warna
+	Colour stop position	Posisi titik warna
+	Colour stop {stop} of {count} at {at}%	Titik warna {stop} dari {count} pada {at}%
+	Colour swatches	Swatch warna
+	Colour swatches and the document's swatches	Swatch warna dan swatch dokumen
+	Colour to find	Warna yang dicari
+	Colour to replace with	Warna pengganti
+	Colours	Warna
+	Colours you mix or type show here	Warna yang Anda campur atau ketik tampil di sini
+	Combine Objects	Gabungkan Objek
+	Command Palette…	Palet Perintah…
+	Command palette	Palet perintah
+	Commands	Perintah
+	Confirmations	Konfirmasi
+	Constrain	Batasi
+	Constrain rotation	Batasi rotasi
+	Constrain shape / 45° line	Batasi bentuk / garis 45°
+	Context actions	Aksi konteks
+	Control	Kontrol
+	Convert Anchor Point	Ubah Titik Jangkar
+	Convert Anchor Points	Ubah Titik Jangkar
+	Convert Ease Point	Ubah Titik Easing
+	Convert Motion Path Point	Ubah Titik Jalur Gerak
+	Convert to Symbol	Ubah ke Simbol
+	Convert to Symbol…	Ubah ke Simbol…
+	Copy All Filters	Salin Semua Filter
+	Copy Ease	Salin Easing
+	Copy Filter	Salin Filter
+	Copy Filters	Salin Filter
+	Copy Frames	Salin Bingkai
+	Copy on Multiple Frames	Salin pada Banyak Bingkai
+	Corner radius	Radius sudut
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	Sudut lebih tajam dari ini akan di-bevel: seberapa jauh titik boleh meraih, dalam lebar goresan
+	Could not make the archive: {e}	Tidak dapat membuat arsip: {e}
+	Could not open {name}: {e}	Tidak dapat membuka {name}: {e}
+	Could not restore {name}: {error}	Tidak dapat memulihkan {name}: {error}
+	Could not save preferences: {e}	Tidak dapat menyimpan preferensi: {e}
+	Couldn't check for updates: {error}	Tidak dapat memeriksa pembaruan: {error}
+	Create Classic Tween	Buat Tween Klasik
+	Create Motion Tween	Buat Tween Gerak
+	Create Shape Tween	Buat Tween Bentuk
+	Create new	Buat baru
+	Create tween	Buat tween
+	Credits	Kredit
+	Cubic	Kubik
+	Current document	Dokumen saat ini
+	Current frame	Bingkai saat ini
+	Custom Ease	Easing Kustom
+	Custom height	Tinggi kustom
+	Custom size	Ukuran kustom
+	Custom width	Lebar kustom
+	Cut Frames	Potong Bingkai
+	Cut on Multiple Frames	Potong pada Banyak Bingkai
+	Dab spacing	Jarak tutul
+	Dabs	Tutul
+	Damping	Redaman
+	Dark (Graphite)	Gelap (Grafit)
+	Dash	Strip
+	Dash length	Panjang strip
+	Data font	Font data
+	Date added	Tanggal ditambahkan
+	Decision records (ADRs)	Catatan keputusan (ADR)
+	Default (bundled: {font})	Default (bawaan: {font})
+	Default ({font})	Default ({font})
+	Default Swatches	Swatch Default
+	Delete Anchor Points	Hapus Titik Jangkar
+	Delete Ease Point	Hapus Titik Easing
+	Delete Envelope Point	Hapus Titik Envelope
+	Delete Filter Preset	Hapus Preset Filter
+	Delete Guide	Hapus Panduan
+	Delete Motion Path Points	Hapus Titik Jalur Gerak
+	Delete Point	Hapus Titik
+	Delete Points	Hapus Titik
+	Delete Preset	Hapus Preset
+	Delete Saved Ease	Hapus Easing Tersimpan
+	Delete Scene	Hapus Adegan
+	Delete Sound	Hapus Suara
+	Delete Swatch	Hapus Swatch
+	Delete Template	Hapus Templat
+	Delete Unused Items	Hapus Item Tidak Terpakai
+	Delete Unused Items…	Hapus Item Tidak Terpakai…
+	Delete Width Point	Hapus Titik Lebar
+	Delete for Good	Hapus Permanen
+	Delete layer	Hapus lapisan
+	Delete or right-click; the ends stay	Hapus atau klik kanan; ujungnya tetap
+	Delete template {name}	Hapus templat {name}
+	Delete the preset “{name}” (asks once more)	Hapus preset “{name}” (akan ditanyakan sekali lagi)
+	Delete the selected swatch	Hapus swatch yang dipilih
+	Delete this autosaved copy	Hapus salinan simpan otomatis ini
+	Delete this guide	Hapus panduan ini
+	Delete this keyframe's script	Hapus skrip keyframe ini
+	Delete this template and its picture (asks first)	Hapus templat ini dan gambarnya (akan ditanyakan dulu)
+	Delete this workspace (asks with a second click)	Hapus ruang kerja ini (akan meminta dengan klik kedua)
+	Delete whole fills and lines	Hapus seluruh isian dan garis
+	Delete {axis} guide {n}	Hapus panduan {axis} {n}
+	Delete “{name}”	Hapus “{name}”
+	Deleted layer — {undo} to undo	Lapisan dihapus — {undo} untuk mengurungkan
+	Deleted scene — {undo} to undo	Adegan dihapus — {undo} untuk mengurungkan
+	Deleted sound — {undo} to undo	Suara dihapus — {undo} untuk mengurungkan
+	Deleted the fill. {undo} to undo.	Isian dihapus. {undo} untuk mengurungkan.
+	Deleted the guide. {undo} to undo.	Panduan dihapus. {undo} untuk mengurungkan.
+	Deleted the line. {undo} to undo.	Garis dihapus. {undo} untuk mengurungkan.
+	Deleted the preset “{name}”	Preset “{name}” dihapus
+	Deletes the selected items and folders (Delete)	Menghapus item dan folder yang dipilih (Delete)
+	Deleting a preset can't be undone	Menghapus preset tidak dapat diurungkan
+	Depth key	Kunci kedalaman
+	Depth of {layer}	Kedalaman {layer}
+	Depth works through the camera: deeper layers move and zoom less as it moves.	Kedalaman bekerja melalui kamera: lapisan lebih dalam bergerak dan di-zoom lebih sedikit saat kamera bergerak.
+	Descending: click for ascending	Turun: klik untuk naik
+	Deselected {name}	Batal memilih {name}
+	Designer	Desainer
+	Desktop app (source)	Aplikasi desktop (sumber)
+	DirectX 12	DirectX 12
+	Disable All	Nonaktifkan Semua
+	Discard Autosaved Document	Buang Dokumen Simpan Otomatis
+	Discard {name}…	Buang {name}…
+	Discarded the autosaved copy	Salinan simpan otomatis dibuang
+	Discarding deletes this work for good. This cannot be undone.	Membuang akan menghapus pekerjaan ini secara permanen. Tidak bisa diurungkan.
+	Discard…	Buang…
+	Distribute Horizontal Centers	Distribusikan Pusat Horizontal
+	Distribute Vertical Centers	Distribusikan Pusat Vertikal
+	Dock	Dock
+	Dock Above the Stage	Dock di Atas Panggung
+	Dock Below the Stage	Dock di Bawah Panggung
+	Dock Left	Dock Kiri
+	Dock Right	Dock Kanan
+	Dock, float or close this panel	Dock, mengambang, atau tutup panel ini
+	Document Info	Info Dokumen
+	Document Settings	Pengaturan Dokumen
+	Document class	Kelas dokumen
+	Document swatches (Window › Swatches)	Swatch dokumen (Jendela › Swatch)
+	Documents you open or save show here, with a picture of their first frame.	Dokumen yang Anda buka atau simpan tampil di sini, dengan gambar bingkai pertamanya.
+	Don't ask again this session	Jangan tanya lagi di sesi ini
+	Don't close gaps	Jangan tutup celah
+	Dot spacing	Jarak titik
+	Down: the button while it is pressed	Turun: tombol saat ditekan
+	Downloading and verifying the update…	Mengunduh dan memverifikasi pembaruan…
+	Drag	Seret
+	Drag Bone	Seret Tulang
+	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Seret sudut atau tepi untuk skala (Shift menjaga proporsi, Alt skala dari pusat), tepat di luar sudut untuk memutar (Shift menempel 15°), di dalam untuk memindahkan.
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	Seret kunci ke samping untuk memindahkannya dalam waktu, atau naik turun untuk mengubah nilai; seret pegangan untuk membentuk easing. Shift-klik memilih lebih banyak kunci, Kiri dan Kanan menggeser satu bingkai. Klik ganda untuk menambah kunci.
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	Seret lapisan sepanjang jalurnya, atau ketik kedalamannya. Berlian membuat kunci kedalaman pada bingkai ini.
+	Drag a panel's tab to dock it on any side, stack it with others or float it	Seret tab panel untuk dock di sisi mana pun, menumpuk dengan yang lain, atau mengambangkannya
+	Drag bones or instances with the Selection tool to pose; a pose at another frame keys it, and poses tween.	Seret tulang atau instance dengan alat Pilih untuk memposisikan; pose pada bingkai lain membuat kunci, dan pose ikut tween.
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	Seret tulang dengan alat Pilih untuk membengkokkan bentuk; pose pada bingkai lain membuat kunci, dan pose ikut tween.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Seret dari satu instance simbol ke instance lain untuk menghubungkannya dengan tulang (mereka pindah ke lapisan kerangka), atau seret di dalam bentuk untuk menggambar tulang di dalamnya (bentuk membengkok mengikuti tulangnya); mulai dari ujung tulang untuk melanjutkan rantai. Klik tulang untuk memilih. Atur pose kerangka dengan menyeret tulang atau instance memakai alat Pilih.
+	Drag from the centre to draw a star or a polygon (Shape in the options).	Seret dari pusat untuk menggambar bintang atau poligon (Bentuk di opsi).
+	Drag on the stage to pan the camera, drag the round handle to turn it, and use the wheel to zoom (each drag is one undo step). Picking the tool adds a camera if the scene has none.	Seret di panggung untuk menggeser kamera, seret pegangan bulat untuk memutarnya, dan gunakan roda untuk zoom (setiap seretan adalah satu langkah urung). Memilih alat ini menambah kamera jika adegan belum punya.
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	Seret ke panggung untuk menambah panduan (Tampilan › Panduan › Edit Panduan untuk menambah berdasarkan posisi)
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	Seret di atas bentuk untuk menyapukan pengaruh tulang ini ke titiknya, ditampilkan sebagai peta panas: biru tidak ada, merah penuh. Nonaktif: klik atau pilih kotak titik untuk mengikatnya
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	Seret pin dengan alat Lengkung Aset untuk membengkokkan gambar; pin yang digeser pada bingkai lain membuat kunci, dan pin ikut tween.
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	Seret pegangan untuk membengkokkan bentuk. Kotak memindahkan sudut, lingkaran membengkokkan sisi.
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	Seret tab untuk men-dock panel di tempat lain, menumpuknya dengan yang lain, atau mengambangkannya
+	Drag to change the order (filters apply from the top down)	Seret untuk mengubah urutan (filter diterapkan dari atas ke bawah)
+	Drag to choose how many frames onion skin shows before and after the playhead	Seret untuk memilih berapa banyak bingkai onion skin ditampilkan sebelum dan sesudah kepala putar
+	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	Seret untuk memilih bingkai yang ditampilkan onion skin (terkunci: tetap saat kepala putar bergerak)
+	Drag to dock the whole window; drag a tab to move one panel	Seret untuk men-dock seluruh jendela; seret tab untuk memindahkan satu panel
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	Seret untuk menggambar garis dengan warna goresan yang lebarnya mengikuti tekanan pena dan penyempitan kuas. Bentuk setelahnya dengan alat Lebar. [ dan ] mengubah ukuran; opsi mengatur kuas dan kurva tekanannya.
+	Drag to draw a line. Shift snaps to 45°.	Seret untuk menggambar garis. Shift menempel ke 45°.
+	Drag to draw a rectangle. Shift draws a square.	Seret untuk menggambar persegi panjang. Shift menggambar persegi.
+	Drag to draw an oval. Shift draws a circle.	Seret untuk menggambar oval. Shift menggambar lingkaran.
+	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	Seret untuk menggambar bebas. Bilah opsi mengatur Halus, Luruskan, atau Tinta.
+	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	Seret untuk menghapus garis dan isian yang digambar dengan Object Drawing nonaktif (objek gambar dan simbol tetap ada). [ dan ] mengubah ukuran; opsi mengatur bentuk dan mode hapus, dan Keran menghapus seluruh isian atau garis dengan satu klik. Klik ganda alat untuk menghapus semua di panggung.
+	Drag to move the tools; click for more	Seret untuk memindahkan alat; klik untuk lainnya
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	Seret untuk melukis bentuk berisi dengan warna isian (satu klik melukis satu tutul). [ dan ] mengubah ukuran; opsi mengatur kuas, bentuknya, tekanan, penghalusan, dan mode lukis.
+	Drag to pan the stage. Space works with any tool.	Seret untuk menggeser panggung. Spasi berfungsi dengan alat apa pun.
+	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	Titik dan pilihan yang diseret menempel ke titik, garis, dan tepi isian dalam jarak 10 piksel (magnet di bawah alat)
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	Menyeret kepala putar memutar sepotong pendek suara stream di bawahnya. Volume dan bisu hanya untuk pemutaran: ekspor tetap menyimpan suaranya.
+	Draw a line round the field and fill its box	Gambar garis mengelilingi bidang dan isi kotaknya
+	Draw onion frames as outlines only	Gambar bingkai onion skin hanya sebagai garis tepi
+	Draw the grid over the artwork; off, it shows under it, on the stage	Gambar kisi di atas gambar; nonaktif, kisi tampil di bawahnya, di panggung
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	Gambar gambar lapisan sebagai garis tepi dengan warnanya, hanya di panggung (tidak pernah di film atau ekspor)
+	Draw where each button answers the pointer (its Hit frame) over the movie	Gambar area tempat setiap tombol merespons penunjuk (bingkai Hit) di atas film
+	Draw without this colour	Gambar tanpa warna ini
+	Drawing	Menggambar
+	Drawing Object	Objek Gambar
+	Drawing on {adapter}, straight into the window.	Menggambar di {adapter}, langsung ke jendela.
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	Menggambar di {adapter}, lalu disalin ke jendela (lebih lambat: perangkat grafis jendela tidak bisa dibagi).
+	Drawing, image or sound	Gambar, gambar, atau suara
+	Draws a regular polygon.	Menggambar poligon beraturan.
+	Draws a star.	Menggambar bintang.
+	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	Menggambar panggung dengan kartu grafis, dan dengan CPU jika tidak ada kartu yang bisa. Gambarnya sama dalam kedua kasus.
+	Drop	Lepas
+	Drop at most {n} files at once	Lepaskan paling banyak {n} berkas sekaligus
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	Lepaskan gambar, gambar, dan suara di panggung atau bingkai lapisan untuk menempatkannya, atau di Pustaka untuk menambahkannya
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	Lepaskan {what} di panggung atau bingkai lapisan untuk menempatkannya, atau di Pustaka untuk menambahkannya
+	Drops of paint thrown either side of the stroke.	Tetesan cat dilempar ke kedua sisi goresan.
+	Duplicate Scene	Duplikat Adegan
+	Duplicate Swatch	Duplikat Swatch
+	Duplicate Symbol	Duplikat Simbol
+	Duplicate the selected swatch	Duplikat swatch yang dipilih
+	Dynamic text	Teks dinamis
+	Ease	Easing
+	Ease Properties Separately	Easing Properti Secara Terpisah
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	Kurva easing, {count} titik. [ dan ] memilih titik, panah memindahkannya, S membuatnya halus atau sudut, + menambah satu, Delete menghapusnya
+	Ease each property separately	Easing setiap properti secara terpisah
+	Ease point	Titik easing
+	Eased separately: {groups}	Easing terpisah: {groups}
+	Eases	Easing
+	Eases: pick them in a tween's ease menu	Easing: pilih di menu easing tween
+	Easing	Easing
+	Edit Document	Edit Dokumen
+	Edit Ease…	Edit Easing…
+	Edit Envelope — {name}	Edit Envelope — {name}
+	Edit Envelope: the volume of each channel over the sound's time	Edit Envelope: volume setiap kanal sepanjang waktu suara
+	Edit Grid	Edit Kisi
+	Edit Grid…	Edit Kisi…
+	Edit Guides	Edit Panduan
+	Edit Guides…	Edit Panduan…
+	Edit Motion Path	Edit Jalur Gerak
+	Edit Multiple Frames	Edit Banyak Bingkai
+	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	Edit Banyak Bingkai memindahkan, mentransformasi, merata-kan, menghapus, menyalin, dan menempel gambar pada beberapa keyframe; untuk ini, nonaktifkan dan kerjakan bingkai demi bingkai.
+	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	Edit Banyak Bingkai: keyframe di antara penanda onion skin tampil dengan kekuatan penuh. Pilih dan seret gambar untuk memindahkannya di semuanya; seret penanda pada penggaris bingkai untuk memilih bingkai.
+	Edit Multiple Frames: {first}–{last}	Edit Banyak Bingkai: {first}–{last}
+	Edit Symbol	Edit Simbol
+	Edit Symbols	Edit Simbol
+	Edit Text	Edit Teks
+	Edit actions	Edit aksi
+	Edit event	Edit peristiwa
+	Edit script	Edit skrip
+	Edit sound envelope	Edit envelope suara
+	Edit the ease: drag its points and handles	Edit easing: seret titik dan pegangannya
+	Edit the property curves	Edit kurva properti
+	Edit the property curves and eases	Edit kurva dan easing properti
+	Edit this saved ease	Edit easing tersimpan ini
+	Edit what it does on clicks and the pointer ({key})	Edit apa yang dilakukannya saat klik dan penunjuk ({key})
+	Edits show immediately; heavy scenes render in the background with an outline preview.	Perubahan langsung tampil; adegan berat dirender di latar belakang dengan pratinjau garis tepi.
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	Delapan pose berlabel dalam 24 bingkai pada 24 fps, pada garis tanah, pinggul, dan kepala
+	Elastic	Elastis
+	Empty frame — press F7 for a blank keyframe	Bingkai kosong — tekan F7 untuk keyframe kosong
+	Empty text	Teks kosong
+	Enable All	Aktifkan Semua
+	Enable Filter	Aktifkan Filter
+	Enable Springs	Aktifkan Pegas
+	Enable guides for 9-slice scaling	Aktifkan panduan untuk penskalaan 9-slice
+	Enable springs	Aktifkan pegas
+	End the name in .webm (VP9) or .mp4 (H.264). Ánima uses the ffmpeg on this computer.	Akhiri nama dengan .webm (VP9) atau .mp4 (H.264). Ánima memakai ffmpeg di komputer ini.
+	Engine crates (source)	Crate engine (sumber)
+	Enter applies · Esc cancels · one undo step	Enter menerapkan · Esc membatalkan · satu langkah urung
+	Enter confirms · Esc cancels	Enter mengonfirmasi · Esc membatalkan
+	Enter saves · Esc cancels	Enter menyimpan · Esc membatalkan
+	Entry	Entri
+	Entry point	Titik masuk
+	Envelope	Envelope
+	Envelope Point	Titik Envelope
+	Erase Everything	Hapus Semua
+	Erase Everything…	Hapus Semua…
+	Erase Fills	Hapus Isian
+	Erase Inside	Hapus Bagian Dalam
+	Erase Lines	Hapus Garis
+	Erase Normal	Hapus Normal
+	Erase Selected Fills	Hapus Isian yang Dipilih
+	Erase mode	Mode hapus
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	Garis dan isian dihapus. {undo} untuk mengurungkan. Simbol dan objek gambar tetap ada: klik ganda salah satunya dengan alat Pilih untuk menghapus bagian dalamnya.
+	Erased. {undo} to undo.	Dihapus. {undo} untuk mengurungkan.
+	Eraser size	Ukuran penghapus
+	Eraser size ({keys})	Ukuran penghapus ({keys})
+	Eraser size {size} px	Ukuran penghapus {size} px
+	Erases fills only, leaving lines alone.	Hanya menghapus isian, garis dibiarkan.
+	Erases lines and fills on the layer.	Menghapus garis dan isian pada lapisan.
+	Erases lines only, leaving fills alone.	Hanya menghapus garis, isian dibiarkan.
+	Erases only inside the fill where the stroke starts.	Hanya menghapus bagian dalam isian tempat goresan dimulai.
+	Erases only the selected fills.	Hanya menghapus isian yang dipilih.
+	Esc cancels · click the red button to proceed	Esc membatalkan · klik tombol merah untuk melanjutkan
+	Essentials	Esensial
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	Meratakan bagian tulang di titik-titik di bawah kuas, melembutkan tepi tajam antar tulang
+	Event	Peristiwa
+	Events	Peristiwa
+	Every	Setiap
+	Every edit renders before the next frame. Lowest latency; can stutter on very heavy scenes.	Setiap perubahan dirender sebelum bingkai berikutnya. Latensi terendah; bisa tersendat pada adegan yang sangat berat.
+	Every frame of every scene, in order	Setiap bingkai dari setiap adegan, berurutan
+	Every frame of the movie	Setiap bingkai film
+	Every frame of the timeline	Setiap bingkai linimasa
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	Kunci setiap properti pada bingkai {frame}: klik untuk memilihnya, seret untuk memindahkannya dalam waktu
+	Every scene, and every symbol in the Library	Setiap adegan, dan setiap simbol di Pustaka
+	Every shortcut is back to the defaults.	Semua pintasan kembali ke default.
+	Every symbol in the Library, with what is inside it	Setiap simbol di Pustaka, beserta isinya
+	Exercise	Latihan
+	Expand All Folders	Buka Semua Folder
+	Expand the Dock	Buka Dock
+	Expand the dock	Buka dock
+	Export Animated GIF…	Ekspor GIF Animasi…
+	Export Animated PNG…	Ekspor PNG Animasi…
+	Export Animated WebP…	Ekspor WebP Animasi…
+	Export Audio…	Ekspor Audio…
+	Export Brushes	Ekspor Kuas
+	Export Filter Presets	Ekspor Preset Filter
+	Export Formats	Format Ekspor
+	Export Frame as PNG…	Ekspor Bingkai sebagai PNG…
+	Export Frame as SVG…	Ekspor Bingkai sebagai SVG…
+	Export HTML Canvas…	Ekspor HTML Canvas…
+	Export HTML canvas (one web page)	Ekspor HTML canvas (satu halaman web)
+	Export Lottie Animation…	Ekspor Animasi Lottie…
+	Export Lottie animation (JSON, for web and apps)	Ekspor animasi Lottie (JSON, untuk web dan aplikasi)
+	Export PNG Sequence…	Ekspor Urutan PNG…
+	Export PNG sequence to folder	Ekspor urutan PNG ke folder
+	Export Presets…	Ekspor Preset…
+	Export Sprite Sheet…	Ekspor Sprite Sheet…
+	Export Swatches	Ekspor Swatch
+	Export Swatches…	Ekspor Swatch…
+	Export Video…	Ekspor Video…
+	Export animated GIF	Ekspor GIF animasi
+	Export animated PNG (full colour, transparent)	Ekspor PNG animasi (warna penuh, transparan)
+	Export animated WebP (lossless, transparent)	Ekspor WebP animasi (tanpa kehilangan, transparan)
+	Export audio (the movie's soundtrack as a WAV)	Ekspor audio (soundtrack film sebagai WAV)
+	Export cancelled: nothing was written	Ekspor dibatalkan: tidak ada yang ditulis
+	Export frame as PNG	Ekspor bingkai sebagai PNG
+	Export frame as SVG	Ekspor bingkai sebagai SVG
+	Export sprite sheet (PNG + JSON frame map)	Ekspor sprite sheet (PNG + peta bingkai JSON)
+	Export swatches (a swatch file)	Ekspor swatch (sebuah berkas swatch)
+	Export the movie in this format	Ekspor film dalam format ini
+	Export video (.webm or .mp4, made with your ffmpeg)	Ekspor video (.webm atau .mp4, dibuat dengan ffmpeg Anda)
+	Export with Plug-in…	Ekspor dengan Plug-in…
+	Export your brushes (a brush set file)	Ekspor kuas Anda (sebuah berkas set kuas)
+	Export your filter presets (a preset file)	Ekspor preset filter Anda (sebuah berkas preset)
+	Export {format}	Ekspor {format}
+	Exported {path} ({secs} s).	Diekspor {path} ({secs} s).
+	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	Diekspor {path} ({secs} s). Tidak ada suara yang diputar pada rentang itu, jadi berkasnya senyap.
+	Exported {path} ({size} KB)	Diekspor {path} ({size} KB)
+	Extend	Perpanjang
+	Extra start gap	Jeda awal tambahan
+	Fade by Distance	Pudar menurut Jarak
+	Fade in	Muncul
+	Fade left to right	Pudar dari kiri ke kanan
+	Fade out	Pudar
+	Fade right to left	Pudar dari kanan ke kiri
+	Failed	Gagal
+	Falls from full volume to silence while it plays	Turun dari volume penuh ke senyap saat diputar
+	Farther	Lebih jauh
+	Faucet	Keran
+	Field height	Tinggi bidang
+	Field size	Ukuran bidang
+	Field width	Lebar bidang
+	File dialogs	Dialog berkas
+	File › Save as Template keeps the open document here, with a picture, to start from again.	Berkas › Simpan sebagai Templat menyimpan dokumen yang terbuka di sini, dengan gambar, untuk dimulai lagi.
+	File › Start Screen brings it back	Berkas › Layar Awal akan memunculkannya kembali
+	Files go beside the document, in {folder}	Berkas disimpan di samping dokumen, di {folder}
+	Files go to your downloads (several as one ZIP).	Berkas masuk ke unduhan Anda (beberapa sebagai satu ZIP).
+	Fill Colour	Warna Isian
+	Fill bitmap	Isian bitmap
+	Fill colour	Warna isian
+	Fill colour picker	Pemilih warna isian
+	Fill colour: click to pick the colour shapes are filled with	Warna isian: klik untuk memilih warna isi bentuk
+	Fill on/off	Isian aktif/nonaktif
+	Fill type: {kind}	Jenis isian: {kind}
+	Fill: click for its colour, or a gradient or bitmap fill	Isian: klik untuk warnanya, atau isian gradien atau bitmap
+	Filled the area. {undo} to undo.	Area diisi. {undo} untuk mengurungkan.
+	Fills	Isian
+	Filter Presets	Preset Filter
+	Filter blur	Blur filter
+	Filter by name or key…	Filter menurut nama atau tombol…
+	Filter colour	Warna filter
+	Filter fonts	Filter font
+	Filter fonts…	Filter font…
+	Filter offset	Offset filter
+	Filter options	Opsi filter
+	Filter options: copy, paste, enable, disable, remove	Opsi filter: salin, tempel, aktifkan, nonaktifkan, hapus
+	Filter preset file	Berkas preset filter
+	Filter preset name	Nama preset filter
+	Filter presets: apply, save, rename, delete, import, export	Preset filter: terapkan, simpan, ganti nama, hapus, impor, ekspor
+	Filter quality	Kualitas filter
+	Filter shortcuts	Pintasan filter
+	Filter strength	Kekuatan filter
+	Filter type	Jenis filter
+	Filters	Filter
+	Find Previous	Cari Sebelumnya
+	Firm	Kencang
+	First frame	Bingkai pertama
+	Fit Stage in Window	Sesuaikan Panggung ke Jendela
+	Fit in Window	Sesuaikan ke Jendela
+	Fit in window	Sesuaikan ke jendela
+	Fit stage in window	Sesuaikan panggung ke jendela
+	Fits smooth curves to the stroke, keeping sharp corners.	Menyesuaikan kurva halus dengan goresan, dengan tetap mempertahankan sudut tajam.
+	Flat Calligraphy	Kaligrafi Datar
+	Float in a Window	Mengambang dalam Jendela
+	Focal point	Titik fokus
+	Focused point	Titik yang difokuskan
+	Fold Group	Lipat Grup
+	Fold this panel group	Lipat grup panel ini
+	Folders and guide layers don't run actions. Pick another layer in the timeline.	Folder dan lapisan panduan tidak menjalankan aksi. Pilih lapisan lain di linimasa.
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	Folder menyimpan lapisan, bukan bingkai. Menyembunyikan atau mengunci folder menyembunyikan atau mengunci semua isinya; pindahkan lapisan ke dalamnya dengan Atas dan Bawah.
+	Follow system	Ikuti sistem
+	Follows	Mengikuti
+	Follows the hand closely with little smoothing.	Mengikuti tangan dengan dekat dan sedikit penghalusan.
+	Font to find	Font yang dicari
+	Font to replace with	Font pengganti
+	Font “{name}” is not installed; using the bundled font	Font “{name}” tidak terpasang; memakai font bawaan
+	Font: Hack (MIT, Bitstream Vera)	Font: Hack (MIT, Bitstream Vera)
+	Font: Noto Emoji (SIL OFL 1.1)	Font: Noto Emoji (SIL OFL 1.1)
+	Font: Ubuntu Light (Ubuntu Font Licence 1.0)	Font: Ubuntu Light (Ubuntu Font Licence 1.0)
+	Font: emoji-icon-font (MIT)	Font: emoji-icon-font (MIT)
+	Formats	Format
+	Frame Label	Label Bingkai
+	Frame label	Label bingkai
+	Frame labels	Label bingkai
+	Frame labels survive frames being added or moved	Label bingkai tetap ada saat bingkai ditambah atau dipindahkan
+	Frame number	Nomor bingkai
+	Frame rate	Laju bingkai
+	Frame rate, and the time the last picture took to draw	Laju bingkai, dan waktu gambar terakhir digambar
+	Frame script	Skrip bingkai
+	Frame script set — {undo} to undo	Skrip bingkai diatur — {undo} untuk mengurungkan
+	Frame scripts and instance actions	Skrip bingkai dan aksi instance
+	Frame to publish	Bingkai untuk dipublikasikan
+	Frame view	Tampilan bingkai
+	Frame view: frame width and row height	Tampilan bingkai: lebar bingkai dan tinggi baris
+	Frame zoom	Zoom bingkai
+	Frame zoom: frame width (Ctrl+wheel over the frames)	Zoom bingkai: lebar bingkai (Ctrl+roda di atas bingkai)
+	Frame {a}	Bingkai {a}
+	Frame {done} of {total}	Bingkai {done} dari {total}
+	Frame {frame}	Bingkai {frame}
+	Frame {frame} is empty on this layer. Add a blank keyframe ({key}) to give it actions.	Bingkai {frame} kosong pada lapisan ini. Tambahkan keyframe kosong ({key}) untuk memberinya aksi.
+	Frame {frame} · point {anchor} of the motion path: drag to move the point	Bingkai {frame} · titik {anchor} pada jalur gerak: seret untuk memindahkan titik
+	Frame {frame} · {layer} · {what}	Bingkai {frame} · {layer} · {what}
+	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	Bingkai {frame} · {seconds} s · X {x} Y {y} · {keys}
+	Frame {frame}: {label}	Bingkai {frame}: {label}
+	Frames	Bingkai
+	Frames farther from the playhead are fainter	Bingkai yang lebih jauh dari kepala putar tampak lebih pudar
+	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	Bingkai di sini tidak berjalan (linimasa grafis dan tombol, lapisan panduan); skrip disimpan bersama dokumen.
+	Frames in a grid on one PNG, with a JSON frame map beside it.	Bingkai disusun dalam kisi pada satu PNG, dengan peta bingkai JSON di sampingnya.
+	Frames of {name}	Bingkai dari {name}
+	Frames that repeat the one before are stored once, shown longer.	Bingkai yang mengulang bingkai sebelumnya disimpan sekali, ditampilkan lebih lama.
+	Frames {a}–{b}	Bingkai {a}–{b}
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	Tampak depan, tiga perempat, samping, dan belakang berdampingan, pada panduan tinggi kepala delapan kepala
+	Full HD video	Video Full HD
+	Full volume on both channels	Volume penuh di kedua kanal
+	GPU starting	GPU sedang dimulai
+	Gap length	Panjang celah
+	Gap size	Ukuran celah
+	Get Layer Properties	Ambil Properti Lapisan
+	Give every property's segment at this frame this ease	Berikan easing ini pada segmen setiap properti di bingkai ini
+	Give the workspace a name	Beri nama ruang kerja
+	Glow options	Opsi cahaya
+	Go to	Pergi ke
+	Go to First Frame	Pergi ke Bingkai Pertama
+	Go to Found Item	Pergi ke Item yang Ditemukan
+	Go to Frame	Pergi ke Bingkai
+	Go to Last Frame	Pergi ke Bingkai Terakhir
+	Go to Scene	Pergi ke Adegan
+	Go to and play	Pergi ke dan putar
+	Go to and stop	Pergi ke dan henti
+	Go to the next result	Pergi ke hasil berikutnya
+	Go to the previous result	Pergi ke hasil sebelumnya
+	Gradient Bevel	Bevel Gradien
+	Gradient Glow	Cahaya Gradien
+	Gradient Transform	Transformasi Gradien
+	Gradient swatch: {name}	Swatch gradien: {name}
+	Gradient swatches	Swatch gradien
+	Gradient: add a colour stop	Gradien: tambah titik warna
+	Graphic: missing	Grafis: hilang
+	Graphic: {name}	Grafis: {name}
+	Graphics card (GPU)	Kartu grafis (GPU)
+	Green multiplier	Pengali hijau
+	Green offset	Offset hijau
+	Grid colour	Warna kisi
+	Guide	Panduan
+	Guide colour	Warna panduan
+	Guide layer	Lapisan panduan
+	Guided	Dipandu
+	Guides in this scene	Panduan di adegan ini
+	Guides x	Panduan x
+	Guides y	Panduan y
+	HD video	Video HD
+	HTML canvas	HTML canvas
+	Handles in line (S); off: a corner	Pegangan sejajar (S); nonaktif: sudut
+	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	Terdengar selama {time} ({why}). Preset dibentuk sepanjang waktu ini; mengedit satu akan membuatnya Kustom.
+	Hex colour	Warna hex
+	Hex colour: #rrggbb	Warna hex: #rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	Warna hex: #rrggbb, atau #rrggbbaa dengan alpha
+	Hide object	Sembunyikan objek
+	High contrast	Kontras tinggi
+	Highlight	Sorot
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	Hit: area yang merespons penunjuk, tidak pernah ditampilkan (digambar di atas status lain saat Anda mengeditnya)
+	Horizontal Center	Pusat Horizontal
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	Panduan horizontal berada di y, vertikal di x, dalam piksel panggung dari sudut kiri atasnya
+	Horizontal ruler	Penggaris horizontal
+	Horizontal spacing	Jarak horizontal
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	Arahkan ke goresan untuk melihat titik lebarnya. Seret pegangan titik untuk melebarkan atau menyempitkan goresan di sana (Alt: hanya satu sisi), seret titiknya untuk menggesernya, atau seret di mana saja pada goresan untuk menambah titik. Klik titik dan tekan Delete untuk menghapusnya.
+	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	Cara sudut berbelok: tajam (Miter), membulat, atau dipotong miring (Bevel)
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	Seberapa dalam titiknya: mendekati 0 mereka berupa duri tipis, pada 1 bintang menjadi poligon yang melalui ujungnya.
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	Seberapa jauh lapisan ini di belakang panggung: melalui kamera, lapisan yang lebih dalam bergerak dan di-zoom lebih sedikit, dan digambar di belakang lapisan yang lebih dekat. Nilai negatif berarti di depan.
+	How far the joint has slid at the playhead, from where it was drawn	Seberapa jauh sendi telah bergeser di kepala putar, dari tempat ia digambar
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	Berapa banyak titik bentuk yang digerakkan tulang ini. Atur dengan alat Ikat
+	How much of the stroke swells from a point at its start	Seberapa besar goresan membesar dari sebuah titik di awalnya
+	How much of the stroke thins to a point at its end	Seberapa besar goresan menipis menjadi sebuah titik di ujungnya
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	Seberapa besar satu tutul mengubah bobot di pusat kuas, 1 sampai 100; memudar hingga nol di tepi
+	How much the stroke is smoothed: 0 follows the hand closely	Seberapa halus goresan: 0 mengikuti tangan dengan dekat
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	Seberapa besar tulang ini menggerakkan titik, 0 sampai 100%; tulang lain pada titik membagi sisanya
+	How open ends finish: flat at the end (None), rounded, or squared off past it	Cara ujung terbuka diselesaikan: rata di ujung (None), membulat, atau dipotong kotak melewati ujungnya
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	Seberapa cepat ayunan pegas mereda, 0 sampai 100: 0 terus berayun, 100 menyerap semuanya
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	Seberapa kaku pegas tulang, 0 sampai 100: 0 berarti tanpa pegas; pegas yang lebih kaku berayun lebih cepat dan tertinggal lebih sedikit
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	Cara lebar goresan berubah sepanjang goresan. Bentuk secara manual dengan alat Lebar (U).
+	Icons: Lucide (ISC)	Ikon: Lucide (ISC)
+	If you don't save, your changes since the last save will be lost.	Jika tidak menyimpan, perubahan Anda sejak penyimpanan terakhir akan hilang.
+	If Ánima closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	Jika Ánima tertutup tiba-tiba, saat dibuka berikutnya akan ditawarkan untuk dipulihkan. Salinan tetap di folder pengaturan, tidak pernah menimpa berkas Anda, dan hilang saat Anda menyimpan.
+	If Ánima has trouble starting, this start-up log says why (attach it to a bug report):	Jika Ánima kesulitan dimulai, log startup ini menjelaskan alasannya (lampirkan pada laporan bug):
+	Image added to the Library	Gambar ditambahkan ke Pustaka
+	Immediate	Segera
+	Import Brushes	Impor Kuas
+	Import Dropped Files	Impor Berkas yang Dilepas
+	Import Filter Presets	Impor Preset Filter
+	Import Presets…	Impor Preset…
+	Import Swatches	Impor Swatch
+	Import Swatches…	Impor Swatch…
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	Impor gambar ke Pustaka dahulu (Berkas › Impor › Impor ke Pustaka), lalu isi dengannya.
+	Import brushes (a brush set file)	Impor kuas (sebuah berkas set kuas)
+	Import filter presets (a preset file)	Impor preset filter (sebuah berkas preset)
+	Import swatches (a swatch file or a GIMP palette)	Impor swatch (berkas swatch atau palet GIMP)
+	Import to Library…	Impor ke Pustaka…
+	Import to Stage…	Impor ke Panggung…
+	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	Impor ke pustaka (suara WAV, OGG, atau MP3; gambar PNG atau JPEG)
+	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	Impor ke panggung (SVG, PNG, atau JPEG; WAV, OGG, atau MP3 ke lapisan baru)
+	In	Masuk
+	In Out	Masuk Keluar
+	In the browser: settings are kept in this site's storage	Di browser: pengaturan disimpan di penyimpanan situs ini
+	In {folder}	Di {folder}
+	Include sound	Sertakan suara
+	Include sounds	Sertakan suara
+	Ink	Tinta
+	Ink Bottle	Botol Tinta
+	Ink Pen	Pena Tinta
+	Inner	Dalam
+	Input text	Teks masukan
+	Insert blank keyframe	Sisipkan keyframe kosong
+	Insert frame	Sisipkan bingkai
+	Insert keyframe	Sisipkan keyframe
+	Inside and outside the edge	Di dalam dan di luar tepi
+	Inside the artwork's edge	Di dalam tepi gambar
+	Inside the editor: a web page can't open a window of its own	Di dalam editor: halaman web tidak bisa membuka jendela sendiri
+	Inside the editor: this system can't open another window for it	Di dalam editor: sistem ini tidak bisa membuka jendela lain untuknya
+	Install plug-in (.wasm file)	Pasang plug-in (berkas .wasm)
+	Installed {name} {version} — find it in Commands › Plug-ins	Terpasang {name} {version} — temukan di Perintah › Plug-in
+	Installed: settings are kept in your user folder	Terpasang: pengaturan disimpan di folder pengguna Anda
+	Instance	Instance
+	Instance Name	Nama Instance
+	Instance name	Nama instance
+	Instance names	Nama instance
+	Inter + Hack (fallback)	Inter + Hack (cadangan)
+	Inter + JetBrains Mono (nodalia-fonts, {size} KB)	Inter + JetBrains Mono (nodalia-fonts, {size} KB)
+	Interface font	Font antarmuka
+	Interface scale	Skala antarmuka
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	Ini adalah proyek independen, tidak berafiliasi dengan dan tidak didukung oleh Adobe. Font dan crate Rust bawaan tetap memakai lisensinya sendiri yang permisif, tercantum di bawah.
+	It takes a firm press to paint wide	Butuh tekanan kuat untuk melukis lebar
+	Item to find	Item yang dicari
+	Item to replace with	Item pengganti
+	Its actions run on the timeline it is on: “this” is the main timeline.	Aksinya berjalan pada linimasa tempat ia berada: “this” adalah linimasa utama.
+	Join Motion	Gabung Gerak
+	Joint Limits	Batas Sendi
+	Joint Translation	Translasi Sendi
+	Joint X translation	Translasi sendi X
+	Joint X translation maximum	Translasi sendi X maksimum
+	Joint X translation minimum	Translasi sendi X minimum
+	Joint Y translation	Translasi sendi Y
+	Joint Y translation maximum	Translasi sendi Y maksimum
+	Joint Y translation minimum	Translasi sendi Y minimum
+	Joint maximum angle	Sudut sendi maksimum
+	Joint minimum angle	Sudut sendi minimum
+	Joint slide X	Geser sendi X
+	Joint slide Y	Geser sendi Y
+	Keep	Pertahankan
+	Keep a recovery copy of unsaved work	Simpan salinan pemulihan pekerjaan yang belum disimpan
+	Keep it at the top of the list	Tetap di bagian atas daftar
+	Keep the markers on their frames instead of moving them with the playhead	Biarkan penanda tetap di bingkainya alih-alih memindahkannya bersama kepala putar
+	Keep these filters under a name, for any document	Simpan filter ini dengan sebuah nama, untuk dokumen apa pun
+	Keep these settings as a preset you can apply to any document	Simpan pengaturan ini sebagai preset yang bisa diterapkan ke dokumen apa pun
+	Keep this ease in the document, with the presets, for any tween	Simpan easing ini di dokumen, bersama preset, untuk tween apa pun
+	Keeps step with the timeline it is on (looping options below)	Mengikuti linimasa tempat ia berada (opsi pengulangan di bawah)
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	Dipertahankan dari dokumen Animate: variabel ActionScript 1.0 atau 2.0, yang tidak berjalan di sini
+	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	Pekerjaan simpan otomatis disimpan. Berkas › Pulihkan Dokumen Simpan Otomatis… akan memunculkannya kembali.
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	Disimpan bersama dokumen apa adanya. ActionScript 3.0 yang mengontrol linimasa berjalan di Uji Film dan ekspor HTML canvas.
+	Kept with the document, but outside the ActionScript 3.0 subset Ánima runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	Disimpan bersama dokumen, tetapi di luar subset ActionScript 3.0 yang dijalankan Ánima (atau pada linimasa yang tidak menjalankan skrip). Baris Keluaran pertama menjelaskan alasannya; panel Aksi menunjukkan setiap masalah di tempatnya.
+	Key the depth on this frame: the depth then tweens between keys	Buat kunci kedalaman pada bingkai ini: kedalaman kemudian di-tween di antara kunci
+	Keyboard shortcuts (this editor)	Pintasan keyboard (editor ini)
+	Keyframe	Keyframe
+	Keyframe at {frame} · {frames} · {elements}	Keyframe pada {frame} · {frames} · {elements}
+	Keyframes Only	Hanya Keyframe
+	Keys go to the movie	Tombol diteruskan ke film
+	Knockout	Knockout
+	Last frame	Bingkai terakhir
+	Later keeps them: File › Recover Autosaved Documents… brings this back.	Nanti menyimpannya: Berkas › Pulihkan Dokumen Simpan Otomatis… akan memunculkannya kembali.
+	Layer Colour	Warna Lapisan
+	Layer Depth	Kedalaman Lapisan
+	Layer Depths	Kedalaman Lapisan
+	Layer Height	Tinggi Lapisan
+	Layer Properties	Properti Lapisan
+	Layer Type	Jenis Lapisan
+	Layer Volume	Volume Lapisan
+	Layer colour	Warna lapisan
+	Layer colour as hex	Warna lapisan sebagai hex
+	Layer colour {hex}	Warna lapisan {hex}
+	Layer colour: its outlines and its bar on the timeline	Warna lapisan: garis tepinya dan batangnya di linimasa
+	Layer depth	Kedalaman lapisan
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	Kedalaman lapisan milik lapisan adegan. Edit dokumen (Edit › Edit Dokumen) untuk mengatur.
+	Layer height	Tinggi lapisan
+	Layer name	Nama lapisan
+	Layer names	Nama lapisan
+	Layer names, menus and dialog text read like this.	Nama lapisan, menu, dan teks dialog tampil seperti ini.
+	Layer volume	Volume lapisan
+	Layer {layer}	Lapisan {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	Lapisan {layer} · x {x}, y {y} · {w} × {h} px
+	Layers and frames	Lapisan dan bingkai
+	Leaderboard banner	Banner papan peringkat
+	Left 9-slice guide	Panduan 9-slice kiri
+	Left channel	Kanal kiri
+	Left channel volume	Volume kanal kiri
+	Left out {files}: {why}	Dilewati {files}: {why}
+	Legal compliance	Kepatuhan hukum
+	Length of each dash	Panjang setiap strip
+	Length of each gap	Panjang setiap celah
+	Let it move down the list again	Biarkan ia bergerak turun dalam daftar lagi
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	Membiarkan sendi bergeser sepanjang sumbu x tempat tulang berawal, sehingga tulang bisa meregang menjauh darinya. Saat memposisikan, sendi hanya bergeser di tempat putaran tidak bisa menjangkau
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	Membiarkan sendi bergeser sepanjang sumbu y tempat tulang berawal, sehingga tulang bisa meregang menjauh darinya. Saat memposisikan, sendi hanya bergeser di tempat putaran tidak bisa menjangkau
+	Letter spacing	Jarak huruf
+	Letters	Huruf
+	Library (top level)	Pustaka (tingkat atas)
+	Library folder	Folder Pustaka
+	Library name	Nama Pustaka
+	Library options	Opsi Pustaka
+	Library: drop here for the top level	Pustaka: lepaskan di sini untuk tingkat atas
+	Library…	Pustaka…
+	Licenses & Notices	Lisensi & Pemberitahuan
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	Panel abu-abu terang dan teks gelap, untuk ruangan terang dan mata yang sulit dengan antarmuka gelap.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	Terang atau gelap sesuai aplikasi sistem Anda, dan kontras tinggi saat sistem meminta kontras lebih. Sekarang sistem memintanya, jadi kontras tinggi.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	Terang atau gelap sesuai aplikasi sistem Anda, dan kontras tinggi saat sistem meminta kontras lebih. Sistem ini tidak menyatakan terang atau gelap, jadi gelap.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	Terang atau gelap sesuai aplikasi sistem Anda, dan kontras tinggi saat sistem meminta kontras lebih. Sistem Anda sekarang gelap.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	Terang atau gelap sesuai aplikasi sistem Anda, dan kontras tinggi saat sistem meminta kontras lebih. Sistem Anda sekarang terang.
+	Like Event, but not if the sound is already playing	Seperti Peristiwa, tetapi tidak jika suara sudah diputar
+	Limit how far the joint slides, in every pose	Batasi seberapa jauh sendi bergeser, di setiap pose
+	Limit how far the joint turns, in every pose	Batasi seberapa jauh sendi berputar, di setiap pose
+	Limits	Batas
+	Limits X	Batas X
+	Limits Y	Batas Y
+	Line type	Jenis garis
+	Line {line}, column {column}: {message}	Baris {line}, kolom {column}: {message}
+	Linear RGB	RGB linear
+	Linear gradient	Gradien linear
+	Linear gradient, {n} colours	Gradien linear, {n} warna
+	Linear gradient: colours along a line	Gradien linear: warna sepanjang sebuah garis
+	Lines written	Baris ditulis
+	Linkage class	Kelas tautan
+	Linux / BSD	Linux / BSD
+	Lip-sync mouth chart	Bagan mulut sinkronisasi bibir
+	List Actions	Daftar Aksi
+	List Frame Scripts	Daftar Skrip Bingkai
+	List Library	Daftar Pustaka
+	List Templates	Daftar Templat
+	List a colour effect style's properties here; keying one adds it to the tween	Daftar properti gaya efek warna di sini; membuat kunci untuk satu properti akan menambahkannya ke tween
+	Load Default Swatches	Muat Swatch Default
+	Lock Fill	Kunci Isian
+	Lock fill	Kunci isian
+	Lock guides	Kunci panduan
+	Lock {name}	Kunci {name}
+	Lock/Unlock Layer	Kunci/Buka Kunci Lapisan
+	Locked guides can't be dragged; new ones can still be added	Panduan yang terkunci tidak bisa diseret; panduan baru tetap bisa ditambahkan
+	Logs	Log
+	Look in	Cari di
+	Loop	Ulang
+	Loop Playback	Putar Ulang
+	Loop forever	Ulang terus
+	Loop playback	Putar ulang
+	Looping	Pengulangan
+	Looping animation	Animasi berulang
+	Lottie	Lottie
+	Lottie animation	Animasi Lottie
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	Menurunkan seberapa banyak tulang menggerakkan titik di bawah kuas; tulang lain dari titik tersebut mengambil sisanya
+	MP3	MP3
+	Main timeline frame	Bingkai linimasa utama
+	Make Corner	Jadikan Sudut
+	Make Smooth	Jadikan Halus
+	Manage Plug-ins…	Kelola Plug-in…
+	Manage Workspaces	Kelola Ruang Kerja
+	Manage Workspaces…	Kelola Ruang Kerja…
+	Marker	Penanda
+	Markers	Penanda
+	Mask Type	Jenis Masker
+	Mask layer	Lapisan masker
+	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	Lapisan masker: isiannya menampakkan lapisan yang dimasker di bawahnya. Kunci untuk menyembunyikan garis tepinya.
+	Mask type	Jenis masker
+	Masked	Dimasker
+	Match case	Cocokkan huruf besar/kecil
+	Max characters	Karakter maks
+	Menus, panels and dialogs. Your documents, layer names and the command line stay as they are.	Menu, panel, dan dialog. Dokumen, nama lapisan, dan baris perintah Anda tetap apa adanya.
+	Merge Shapes	Gabungkan Bentuk
+	Merge on Multiple Frames	Gabungkan pada Banyak Bingkai
+	Mesh resolution	Resolusi jaring
+	Message	Pesan
+	Metal	Logam
+	Middle-drag	Seret dengan tengah
+	Miter	Miter
+	Miter limit	Batas miter
+	Mix the colours in linear light: brighter, more even blends	Campurkan warna dalam cahaya linear: campuran lebih terang dan lebih merata
+	Mixer	Pencampur
+	More…	Lainnya…
+	Morph this keyframe's shapes into the next keyframe's	Morfing bentuk keyframe ini menjadi bentuk keyframe berikutnya
+	Morphs one shape into another	Memorfing satu bentuk menjadi bentuk lain
+	Most characters a viewer may type (0: no limit)	Jumlah karakter maksimum yang boleh diketik penonton (0: tanpa batas)
+	Motion Editor	Motion Editor
+	Motion Tween	Tween Gerak
+	Motion path start X	Awal jalur gerak X
+	Motion path start Y	Awal jalur gerak Y
+	Motion tween	Tween gerak
+	Motion tween: {property} at frame {frame}	Tween gerak: {property} pada bingkai {frame}
+	Mouse	Mouse
+	Move 9-Slice Guide	Pindahkan Panduan 9-Slice
+	Move Armature	Pindahkan Kerangka
+	Move Camera	Pindahkan Kamera
+	Move Ease Handle	Pindahkan Pegangan Easing
+	Move Ease Point	Pindahkan Titik Easing
+	Move Envelope Point	Pindahkan Titik Envelope
+	Move Filter	Pindahkan Filter
+	Move Guide	Pindahkan Panduan
+	Move Handle	Pindahkan Pegangan
+	Move Keyframes	Pindahkan Keyframe
+	Move Layer Down	Pindahkan Lapisan ke Bawah
+	Move Layer Up	Pindahkan Lapisan ke Atas
+	Move Motion Path	Pindahkan Jalur Gerak
+	Move Point	Pindahkan Titik
+	Move Points	Pindahkan Titik
+	Move Property Keyframes	Pindahkan Keyframe Properti
+	Move Scene Earlier	Pindahkan Adegan ke Awal
+	Move Scene Later	Pindahkan Adegan ke Akhir
+	Move Shape Hint	Pindahkan Petunjuk Bentuk
+	Move Spans	Pindahkan Rentang
+	Move Swatch	Pindahkan Swatch
+	Move Warp Pin	Pindahkan Pin Lengkung
+	Move colour stop	Pindahkan titik warna
+	Move down	Pindah ke bawah
+	Move layer down	Pindahkan lapisan ke bawah
+	Move layer up	Pindahkan lapisan ke atas
+	Move on Multiple Frames	Pindahkan pada Banyak Bingkai
+	Move property keyframes	Pindahkan keyframe properti
+	Move the playhead between frames {first} and {last}, where the object moves along the path	Pindahkan kepala putar di antara bingkai {first} dan {last}, tempat objek bergerak sepanjang jalur
+	Move to	Pindah ke
+	Move to Folder	Pindah ke Folder
+	Move up	Pindah ke atas
+	Move {filter}: drag, or {up} and {down}	Pindahkan {filter}: seret, atau {up} dan {down}
+	Moves from the left channel to the right while it plays	Berpindah dari kanal kiri ke kanan saat diputar
+	Moves from the right channel to the left while it plays	Berpindah dari kanal kanan ke kiri saat diputar
+	Moves, scales, rotates and recolours	Memindahkan, menskalakan, memutar, dan mewarnai ulang
+	Movie Explorer	Movie Explorer
+	Movie clip	Klip film
+	Movie clip (unnamed)	Klip film (tanpa nama)
+	Movie clip “{name}”	Klip film “{name}”
+	Movie clip: {name}	Klip film: {name}
+	Moving the object on the stage inside the span adds keys here	Memindahkan objek di panggung dalam rentang ini menambah kunci di sini
+	Multiline	Multibaris
+	Multiline no wrap	Multibaris tanpa pembungkusan
+	Must be close	Harus dekat
+	Mute	Bisukan
+	Mute Sounds	Bisukan Suara
+	Mute layer	Bisukan lapisan
+	Mute sounds	Bisukan suara
+	Mute sounds (while you work; exports keep their sound)	Bisukan suara (saat Anda bekerja; ekspor tetap menyimpan suaranya)
+	Mute this layer's sounds (in playback and every export)	Bisukan suara lapisan ini (saat pemutaran dan setiap ekspor)
+	Mute {name}	Bisukan {name}
+	Mute/Unmute Layer	Bisukan/Batalkan Bisu Lapisan
+	My Templates	Templat Saya
+	My templates	Templat saya
+	NOTICE	PEMBERITAHUAN
+	Name for the brush	Nama untuk kuas
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	Beri nama agar bisa dipanggil dari aksi (huruf, angka, dan _). Peristiwanya tetap berfungsi tanpa nama.
+	Nearer	Lebih dekat
+	Never saved	Belum pernah disimpan
+	New Folder	Folder Baru
+	New Text	Teks Baru
+	New document from the template “{name}”	Dokumen baru dari templat “{name}”
+	New file	Berkas baru
+	New folder above the active layer (move layers in under it with Up and Down)	Folder baru di atas lapisan aktif (pindahkan lapisan ke dalamnya dengan Atas dan Bawah)
+	New from Sample	Baru dari Contoh
+	New from Template…	Baru dari Templat…
+	New from template {name}	Baru dari templat {name}
+	New guide direction	Arah panduan baru
+	New guide position	Posisi panduan baru
+	New layer	Lapisan baru
+	New name for “{name}”	Nama baru untuk “{name}”
+	New preset name	Nama preset baru
+	New shapes and text use these colours.	Bentuk dan teks baru memakai warna-warna ini.
+	New {name}, {size}	{name} baru, {size}
+	Next Frame	Bingkai Berikutnya
+	Next Panel	Panel Berikutnya
+	Next Scene	Adegan Berikutnya
+	Next frame	Bingkai berikutnya
+	Next scene	Adegan berikutnya
+	No Ease	Tanpa Easing
+	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	Belum ada aksi. Tambahkan satu: Berhenti pada bingkai akan menahan film di sana; Klik tombol kemudian dapat melanjutkan.
+	No autosaved work to recover	Tidak ada pekerjaan simpan otomatis untuk dipulihkan
+	No bone: the point stays where it was drawn	Tidak ada tulang: titik tetap di tempat digambar
+	No colour	Tanpa warna
+	No ease: a steady speed	Tanpa easing: kecepatan konstan
+	No fill	Tanpa isian
+	No fill. Choose a type above to fill again.	Tanpa isian. Pilih jenis di atas untuk mengisi lagi.
+	No fonts found on this computer	Tidak ada font yang ditemukan di komputer ini
+	No format is on in Publish Settings: turn one on first.	Tidak ada format yang aktif di Pengaturan Publikasi: aktifkan salah satu terlebih dahulu.
+	No frame labels yet: name a keyframe in Properties › Label	Belum ada label bingkai: beri nama keyframe di Properti › Label
+	No frame-script plug-ins are installed (Commands › Install Plug-in…)	Belum ada plug-in skrip bingkai yang terpasang (Perintah › Pasang Plug-in…)
+	No panel to move to yet	Belum ada panel untuk dipindahkan
+	No plug-ins installed yet	Belum ada plug-in yang terpasang
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	Belum ada plug-in yang terpasang. Plug-in adalah berkas WebAssembly (.wasm) yang menambah perintah (generator, efek pilihan), format ekspor, dan easing.
+	No points of the bone's shape inside the box.	Tidak ada titik bentuk tulang di dalam kotak.
+	No presets yet. Set up filters, then Save as Preset.	Belum ada preset. Atur filter, lalu Simpan sebagai Preset.
+	No property keyframes yet: move or change the object at a later frame to add some.	Belum ada keyframe properti: pindahkan atau ubah objek pada bingkai berikutnya untuk menambahkannya.
+	No recent files yet. Documents you open or save show here.	Belum ada berkas terbaru. Dokumen yang Anda buka atau simpan tampil di sini.
+	No sound: {error}	Tidak ada suara: {error}
+	No swatches. Add the current colour with +, or load the defaults from the menu.	Tidak ada swatch. Tambahkan warna saat ini dengan +, atau muat default dari menu.
+	No symbols, images or sounds yet. Select artwork and press {convert} to make a symbol, or import an image or a sound with {import}.	Belum ada simbol, gambar, atau suara. Pilih gambar dan tekan {convert} untuk membuat simbol, atau impor gambar atau suara dengan {import}.
+	No text uses a font yet	Belum ada teks yang memakai font
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	Belum ada. Tambahkan di bawah, atau seret dari penggaris (Tampilan › Penggaris).
+	None yet. Set up a brush in Properties, then save it below.	Belum ada. Atur kuas di Properti, lalu simpan di bawah.
+	Not Now	Jangan Sekarang
+	Not added: this AppImage is not in your applications menu	Belum ditambahkan: AppImage ini tidak ada di menu aplikasi Anda
+	Not made yet	Belum dibuat
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	Tidak ada yang terhapus: di panggung Penghapus mempertahankan simbol. Klik ganda salah satunya dengan alat Pilih untuk menghapus bagian dalamnya.
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	Tidak ada yang terhapus: Penghapus mempertahankan objek gambar. Klik ganda salah satunya dengan alat Pilih untuk menghapus bagian dalamnya.
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	Tidak ada yang terhapus: Penghapus mempertahankan simbol dan objek gambar. Klik ganda salah satunya dengan alat Pilih untuk menghapus bagian dalamnya.
+	Nothing erased: {why}. The eraser works on lines and fills drawn with Object Drawing off; drawing objects and symbols are kept.	Tidak ada yang terhapus: {why}. Penghapus bekerja pada garis dan isian yang digambar dengan Object Drawing nonaktif; objek gambar dan simbol tetap ada.
+	Nothing found	Tidak ditemukan
+	Nothing matches the search.	Tidak ada yang cocok dengan pencarian.
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	Tidak ada yang dilukis: Lukis Bagian Dalam hanya melukis di dalam isian tempat goresan dimulai.
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	Tidak ada yang dilukis: Lukis Pilihan hanya melukis di dalam isian yang dipilih. Pilih dengan alat Pilih terlebih dahulu.
+	Nothing to erase: the visible, unlocked layers are empty at this frame.	Tidak ada yang bisa dihapus: lapisan yang terlihat dan tidak terkunci kosong pada bingkai ini.
+	Nothing to paint behind there: Paint Behind only paints empty areas.	Tidak ada yang bisa dilukis di belakang: Lukis di Belakang hanya melukis area kosong.
+	Nothing to show: turn on more Show buttons.	Tidak ada yang bisa ditampilkan: aktifkan lebih banyak tombol Tampilkan.
+	Nudge selection 1 px	Geser pilihan 1 px
+	Nudge selection 10 px	Geser pilihan 10 px
+	Number of points	Jumlah titik
+	Number of sides	Jumlah sisi
+	Object Drawing	Object Drawing
+	Object drawing	Object drawing
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	Nonaktif: mengambang di dalam editor. Di Wayland, desktop yang menempatkan jendela, jadi tidak bisa dibuka di posisi terakhir.
+	Off: it floats inside the editor. The window opens where it was last.	Nonaktif: mengambang di dalam editor. Jendela dibuka di posisi terakhir.
+	Off: it plays once and stops on the last frame	Nonaktif: diputar sekali lalu berhenti di bingkai terakhir
+	Off: it plays the number of times you set, then stops on the last frame	Nonaktif: diputar sebanyak jumlah yang Anda atur, lalu berhenti di bingkai terakhir
+	Off: the movie shows at its stage size	Nonaktif: film ditampilkan dalam ukuran panggungnya
+	Off: transparent	Nonaktif: transparan
+	Off: what is on them, straight under the scene	Nonaktif: isinya, langsung di bawah adegan
+	Offset along the path	Offset sepanjang jalur
+	Ogg Vorbis	Ogg Vorbis
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	Lebih lama dan lebih lambat, tetapi bekerja dengan sebagian besar driver grafis. Panggung digambar oleh CPU atau oleh perangkat grafis tersendiri.
+	On click	Saat diklik
+	On pointer out	Saat penunjuk keluar
+	On pointer over	Saat penunjuk di atas
+	On press	Saat ditekan
+	On release	Saat dilepas
+	On {event}: {actions}	Saat {event}: {actions}
+	On: a click deletes the whole fill or line under it. Off: drag to erase	Aktif: satu klik menghapus seluruh isian atau garis di bawahnya. Nonaktif: seret untuk menghapus
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	Aktif: gradien atau bitmap dituang di tempat ia berada di panggung, sehingga berlanjut melintasi bentuk. Nonaktif: setiap bentuk mendapatkannya dengan disesuaikan pada batasnya sendiri.
+	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	Aktif: setiap bentuk adalah objek tersendiri. Nonaktif: bentuk saling memotong dan menggabungkan dengan bentuk yang disentuhnya ({key})
+	One PNG per frame, in a folder.	Satu PNG per bingkai, dalam satu folder.
+	One frame as a PNG image.	Satu bingkai sebagai gambar PNG.
+	One frame as an SVG drawing.	Satu bingkai sebagai gambar SVG.
+	One strength: −100 eases in, +100 eases out	Satu kekuatan: −100 easing masuk, +100 easing keluar
+	One web page that plays the movie, buttons and actions included.	Satu halaman web yang memutar film, termasuk tombol dan aksi.
+	Onion All	Onion Skin Semua
+	Onion Skin	Onion Skin
+	Onion Skin Layer	Onion Skin Lapisan
+	Onion Skin On / Off	Onion Skin Aktif / Nonaktif
+	Onion Skin Options	Opsi Onion Skin
+	Onion end marker	Penanda akhir onion skin
+	Onion skin	Onion skin
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	Onion skin nonaktif: aktifkan di header linimasa untuk melihat bingkai di sekitar kepala putar
+	Onion skin on every layer again	Onion skin pada setiap lapisan lagi
+	Onion skin on {name} only (Alt-click it again for every layer)	Onion skin hanya pada {name} (Alt-klik lagi untuk setiap lapisan)
+	Onion skin options	Opsi onion skin
+	Onion skin options: markers, outlines, colours	Opsi onion skin: penanda, garis tepi, warna
+	Onion skin this layer	Onion skin lapisan ini
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	Onion skin lapisan ini (Alt-klik: hanya lapisan ini, lagi: setiap lapisan)
+	Onion skin {name}	Onion skin {name}
+	Onion start marker	Penanda awal onion skin
+	Onion {n}	Onion {n}
+	Onion-skin only the frames where a keyframe starts	Onion skin hanya pada bingkai tempat keyframe dimulai
+	Only a layer right under a mask layer can be masked	Hanya lapisan tepat di bawah lapisan masker yang bisa dimasker
+	Only a layer right under a motion guide can be guided	Hanya lapisan tepat di bawah panduan gerak yang bisa dipandu
+	Only workspaces of your own can be renamed	Hanya ruang kerja milik Anda yang bisa diganti namanya
+	Open document	Buka dokumen
+	Open folder	Buka folder
+	Open it as unsaved work	Buka sebagai pekerjaan yang belum disimpan
+	Open or create a document first, then drop drawings, images and sounds on its stage	Buka atau buat dokumen terlebih dahulu, lalu lepaskan gambar, gambar, dan suara di panggungnya
+	Open {label}	Buka {label}
+	Open {name}	Buka {name}
+	Open {name} (you'll be asked about unsaved changes)	Buka {name} (Anda akan ditanya tentang perubahan yang belum disimpan)
+	Open {name}, pinned	Buka {name}, disematkan
+	Open-source 2D vector animation studio, written in Rust.	Studio animasi vektor 2D sumber terbuka, ditulis dengan Rust.
+	OpenGL	OpenGL
+	Opened	Dibuka
+	Opened document	Dokumen dibuka
+	Opened in your system's file viewer	Dibuka di penampil berkas sistem Anda
+	Opened the plug-ins folder	Membuka folder plug-in
+	Opened the user guide in your browser	Membuka panduan pengguna di browser Anda
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	Buka… juga membuka berkas Animate .fla dan .xfl. Atau lepaskan dokumen di mana saja pada jendela ini.
+	Or after	Atau setelah
+	Or drop a document anywhere on this window.	Atau lepaskan dokumen di mana saja pada jendela ini.
+	Orient to Path	Orientasi ke Jalur
+	Orient to path	Orientasi ke jalur
+	Other language	Bahasa lain
+	Out	Keluar
+	Outer	Luar
+	Outline Layer	Lapisan Garis Tepi
+	Outline colour	Warna garis tepi
+	Outline {name}	Garis tepi {name}
+	Outlines	Garis tepi
+	Outside the artwork's edge	Di luar tepi gambar
+	Over: the button with the pointer over it	Over: tombol saat penunjuk berada di atasnya
+	Overflow	Luapan
+	PNG image	Gambar PNG
+	PNG sequence	Urutan PNG
+	PNG sprite sheet	Sprite sheet PNG
+	Padding	Padding
+	Page title	Judul halaman
+	Paint Behind	Lukis di Belakang
+	Paint Brush	Kuas Lukis
+	Paint Bucket	Ember Cat
+	Paint Fills	Lukis Isian
+	Paint Inside	Lukis Bagian Dalam
+	Paint Normal	Lukis Normal
+	Paint Selection	Lukis Pilihan
+	Paint Weights	Lukis Bobot
+	Paint mode	Mode lukis
+	Paints only empty areas, behind the lines and fills on the layer.	Hanya melukis area kosong, di belakang garis dan isian pada lapisan.
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	Hanya melukis di dalam isian tempat goresan dimulai, garis dibiarkan. Dimulai di panggung kosong, hanya melukis area kosong di sana.
+	Paints only inside the selected fills, leaving lines alone.	Hanya melukis di dalam isian yang dipilih, garis dibiarkan.
+	Paints over fills and empty areas, leaving lines alone.	Melukis di atas isian dan area kosong, garis dibiarkan.
+	Paints over lines and fills on the layer.	Melukis di atas garis dan isian pada lapisan.
+	Pan with any tool	Geser dengan alat apa pun
+	Past its ends the gradient keeps its end colours	Melewati ujungnya, gradien mempertahankan warna ujungnya
+	Past its ends the gradient mirrors back and forth	Melewati ujungnya, gradien memantul bolak-balik
+	Past its ends the gradient starts again	Melewati ujungnya, gradien dimulai lagi
+	Paste Ease	Tempel Easing
+	Paste Filters	Tempel Filter
+	Paste Frames	Tempel Bingkai
+	Paste in Center	Tempel di Tengah
+	Paste in Place	Tempel di Tempatnya
+	Paste in Place on Multiple Frames	Tempel di Tempatnya pada Banyak Bingkai
+	Path start	Awal jalur
+	Pen Path	Jalur Pena
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	Tekanan pena (mendatar) ke ukuran atau opasitas kuas (naik). Seret titik untuk memindahkannya, seret di tempat lain untuk menambah satu, klik ganda titik untuk menghapusnya
+	Pen pressure sets the stroke's opacity (its average over the stroke)	Tekanan pena menentukan opasitas goresan (rata-ratanya di sepanjang goresan)
+	Pen pressure varies the size, from 10 % to the full size	Tekanan pena mengubah ukuran, dari 10% hingga ukuran penuh
+	Pencil Stroke	Goresan Pensil
+	Performance & budgets	Kinerja & anggaran
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	Pilih dulu tulang bentuk (klik), lalu seret kotak di sekitar titik yang harus digerakkannya.
+	Pick a bone of a shape first (click it), then paint its weights.	Pilih dulu tulang bentuk (klik), lalu lukis bobotnya.
+	Pick a bone of this shape first (click it), then click the points it should move.	Pilih dulu tulang bentuk ini (klik), lalu klik titik yang harus digerakkannya.
+	Pick a key that has another key after it	Pilih kunci yang memiliki kunci lain setelahnya
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	Pilih ukuran untuk memulai animasi baru, atau buka yang sudah Anda buat. Esc kembali ke dokumen.
+	Pick a template to start a new document from. Esc goes back to the document.	Pilih templat untuk memulai dokumen baru. Esc kembali ke dokumen.
+	Pick any colour in Layer Properties	Pilih warna apa pun di Properti Lapisan
+	Picked the bitmap fill.	Mengambil isian bitmap.
+	Picked the fill {color}.	Mengambil isian {color}.
+	Picked the line {color}, {width} px.	Mengambil garis {color}, {width} px.
+	Picked the linear gradient.	Mengambil gradien linear.
+	Picked the radial gradient.	Mengambil gradien radial.
+	Picked {color} into the fill colour.	Mengambil {color} ke warna isian.
+	Picked {color} into the stroke colour.	Mengambil {color} ke warna goresan.
+	Pin	Pin
+	Pin Bone	Pin Tulang
+	Pin Here	Pin di Sini
+	Pin Motion Path Point	Pin Titik Jalur Gerak
+	Pin removed. {undo} to undo.	Pin dihapus. {undo} untuk mengurungkan.
+	Pin the motion path at this frame	Pin jalur gerak pada bingkai ini
+	Pin to Frame {frame}	Pin ke Bingkai {frame}
+	Pin to Recent Files	Sematkan ke Berkas Terbaru
+	Pinch	Cubit
+	Pinned	Disematkan
+	Pinned files stay	Berkas yang disematkan tetap ada
+	Pinned point {anchor} to frame {frame}: the object passes it then. {undo} to undo.	Titik {anchor} disematkan ke bingkai {frame}: objek melewatinya saat itu. {undo} untuk mengurungkan.
+	Pinned to Frame {frame}	Disematkan ke Bingkai {frame}
+	Pins	Pin
+	Place Sound	Tempatkan Suara
+	Place on Stage	Tempatkan di Panggung
+	Place on Timeline	Tempatkan di Linimasa
+	Place on stage	Tempatkan di panggung
+	Place on timeline	Tempatkan di linimasa
+	Place on {layer}	Tempatkan di {layer}
+	Place {what} on {layer} at frame {frame}	Tempatkan {what} di {layer} pada bingkai {frame}
+	Play / Stop	Putar / Berhenti
+	Play Test Movie in a window of its own	Putar Uji Film di jendelanya sendiri
+	Play once	Putar sekali
+	Play the sound	Putar suara
+	Play the sound with this envelope	Putar suara dengan envelope ini
+	Playback	Pemutaran
+	Playback volume	Volume pemutaran
+	Playback volume: {pct} %	Volume pemutaran: {pct}%
+	Playhead	Kepala putar
+	Playhead (frame ruler)	Kepala putar (penggaris bingkai)
+	Playing without sound: {e}	Memutar tanpa suara: {e}
+	Plays	Diputar
+	Plays again and again: to the end of the movie (event) or of this span (stream)	Diputar berulang kali: sampai akhir film (peristiwa) atau rentang ini (stream)
+	Plays in full from this keyframe, independent of the timeline	Diputar penuh dari keyframe ini, tidak bergantung pada linimasa
+	Plays its own timeline on a loop, from when it appears	Memutar linimasanya sendiri secara berulang, sejak ia muncul
+	Plays on the left channel only	Hanya diputar di kanal kiri
+	Plays on the right channel only	Hanya diputar di kanal kanan
+	Plays the sound on its own	Memutar suara itu sendiri
+	Plug-in	Plug-in
+	Plug-in eases	Easing plug-in
+	Plug-in · .{ext}	Plug-in · .{ext}
+	Plug-in · {by}	Plug-in · {by}
+	Plug-ins are installed into a folder on your computer: use the desktop app	Plug-in dipasang ke sebuah folder di komputer Anda: gunakan aplikasi desktop
+	Plug-ins run sandboxed: they can change the open document through Ánima's commands, never your files. An export format only reads the frames; Ánima writes its file.	Plug-in berjalan dalam sandbox: mereka hanya dapat mengubah dokumen yang terbuka melalui perintah Ánima, tidak pernah berkas Anda. Format ekspor hanya membaca bingkai; Ánima yang menulis berkasnya.
+	Plug-ins: {error}	Plug-in: {error}
+	Point size	Ukuran titik
+	Point time	Waktu titik
+	Point value	Nilai titik
+	Point {anchor} is pinned to frame {frame}: pins keep the path's order	Titik {anchor} disematkan ke bingkai {frame}: pin menjaga urutan jalur
+	Point {anchor} shapes the path only again; the X and Y keyframes of frame {frame} go	Titik {anchor} hanya membentuk jalur lagi; keyframe X dan Y pada bingkai {frame} dihapus
+	Point {index} of {count}	Titik {index} dari {count}
+	Point {index} of {count}, {channel}: {level} % at {time}	Titik {index} dari {count}, {channel}: {level}% pada {time}
+	Pointer out	Penunjuk keluar
+	Pointer over	Penunjuk di atas
+	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	Titik jalur gerak yang disematkan ke bingkai: objek melewati masing-masing tepat pada saat itu, dan keyframe X dan Y di sana adalah posisinya. Ujungnya selalu disematkan. Memindahkan objek di panggung pada suatu bingkai akan menyematkan titik di sana; dengan alat Subseleksi (A), klik kanan titik untuk menyematkan atau melepas sematannya.
+	PolyStar	PolyStar
+	Portable: everything is kept in the data folder beside Ánima	Portabel: semuanya disimpan di folder data di samping Ánima
+	Pose Armature	Posisikan Kerangka
+	Pose Bone	Posisikan Tulang
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	Diposisikan oleh tulangnya: seret dengan alat Pilih. Efek warna, pencampuran, dan filter berlaku pada setiap pose kerangka.
+	Position X	Posisi X
+	Position Y	Posisi Y
+	Position, rotation, scale, colour and filters each with their own ease	Posisi, rotasi, skala, warna, dan filter masing-masing dengan easing sendiri
+	Press	Tekan
+	Press the new keys for {action}. Esc cancels.	Tekan tombol baru untuk {action}. Esc membatalkan.
+	Pressed and released on it	Ditekan dan dilepas di atasnya
+	Pressure as the pen measures it	Tekanan sebagaimana diukur pena
+	Pressure curve	Kurva tekanan
+	Preview Through Camera	Pratinjau Melalui Kamera
+	Preview on the stage	Pratinjau di panggung
+	Preview through camera	Pratinjau melalui kamera
+	Preview through camera is on; add a camera (the camera button on the timeline, or the Camera tool) to look through it.	Pratinjau melalui kamera aktif; tambahkan kamera (tombol kamera di linimasa, atau alat Kamera) untuk melihat melaluinya.
+	Previewing through the camera: artwork edits are paused. Turn off View › Preview Through Camera to edit.	Pratinjau melalui kamera: pengeditan gambar dijeda. Matikan Tampilan › Pratinjau Melalui Kamera untuk mengedit.
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	Pratinjau melalui kamera: alat Pilih memilih dan memindahkan gambar di sini; alat lain menunggu. Matikan Tampilan › Pratinjau Melalui Kamera untuk menggambar.
+	Previous Frame	Bingkai Sebelumnya
+	Previous Panel	Panel Sebelumnya
+	Previous Scene	Adegan Sebelumnya
+	Previous frame	Bingkai sebelumnya
+	Previous scene	Adegan sebelumnya
+	Project Files	Berkas Proyek
+	Project Files & Docs	Berkas Proyek & Dokumen
+	Project Files & Docs…	Berkas Proyek & Dokumen…
+	Project folder	Folder proyek
+	Properties…	Properti…
+	Property	Properti
+	Property Ease	Easing Properti
+	Property Keyframe	Keyframe Properti
+	Property curves of the motion tween at the playhead (double-click a motion span)	Kurva properti dari tween gerak pada kepala putar (klik ganda rentang gerak)
+	Property ease	Easing properti
+	Property keyframe	Keyframe properti
+	Publish	Publikasikan
+	Publish Settings	Pengaturan Publikasi
+	Publish Settings…	Pengaturan Publikasi…
+	Publish report	Laporan publikasi
+	Publish {format}	Publikasikan {format}
+	Published	Dipublikasikan
+	Publishing	Mempublikasikan
+	Publishing is already running	Publikasi sudah berjalan
+	Publishing is running	Publikasi sedang berjalan
+	Punch	Pukul
+	Put every shortcut back to the defaults	Kembalikan setiap pintasan ke default
+	Put on {layer} at frame {frame}	Taruh di {layer} pada bingkai {frame}
+	Put the panel back in the dock it came from	Kembalikan panel ke dock asalnya
+	Put the panels back in the docks they came from	Kembalikan panel ke dock asalnya
+	Put {what} on {layer}'s keyframe at frame {frame}	Taruh {what} pada keyframe {layer} di bingkai {frame}
+	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	Menaruhnya pada keyframe lapisan aktif di kepala putar (Enter, atau seret ke panggung)
+	Quad	Kuadrat
+	Quart	Kuart
+	Quickly start a new animation	Mulai animasi baru dengan cepat
+	Quint	Kuint
+	Quit	Keluar
+	Quit Ánima	Keluar dari Ánima
+	Radial gradient	Gradien radial
+	Radial gradient, {n} colours	Gradien radial, {n} warna
+	Radial gradient: colours out from a centre	Gradien radial: warna memancar dari pusat
+	Raises how much the bone moves the points under the brush	Meningkatkan seberapa banyak tulang menggerakkan titik di bawah kuas
+	Raw Points	Titik Mentah
+	Read times in frames	Baca waktu dalam bingkai
+	Read times in seconds	Baca waktu dalam detik
+	Reading the sound…	Membaca suara…
+	Rebind All	Ikat Ulang Semua
+	Rebind all points	Ikat ulang semua titik
+	Recent files	Berkas terbaru
+	Recoloured the fill. {undo} to undo.	Mewarnai ulang isian. {undo} untuk mengurungkan.
+	Recover Autosaved Documents…	Pulihkan Dokumen Simpan Otomatis…
+	Recover unsaved work	Pulihkan pekerjaan yang belum disimpan
+	Rectangle banner	Banner persegi panjang
+	Red multiplier	Pengali merah
+	Red offset	Offset merah
+	Redid {action}	Mengulang {action}
+	Reflect	Refleksi
+	Regular expression	Ekspresi reguler
+	Release	Lepas
+	Release Text from Path	Lepaskan Teks dari Jalur
+	Releases	Rilis
+	Reload Plug-ins	Muat Ulang Plug-in
+	Remove All	Hapus Semua
+	Remove All Hints	Hapus Semua Petunjuk
+	Remove Bone	Hapus Tulang
+	Remove Camera	Hapus Kamera
+	Remove Depth Key	Hapus Kunci Kedalaman
+	Remove Filter	Hapus Filter
+	Remove Frame	Hapus Bingkai
+	Remove Hint {letter}	Hapus Petunjuk {letter}
+	Remove Motion Path	Hapus Jalur Gerak
+	Remove Pin	Hapus Pin
+	Remove Plug-in	Hapus Plug-in
+	Remove Property Keyframe	Hapus Keyframe Properti
+	Remove Shape Hint	Hapus Petunjuk Bentuk
+	Remove Sound	Hapus Suara
+	Remove Transform	Hapus Transformasi
+	Remove Tween	Hapus Tween
+	Remove Warp	Hapus Lengkung
+	Remove Warp Pin	Hapus Pin Lengkung
+	Remove bone	Hapus tulang
+	Remove camera	Hapus kamera
+	Remove colour stop	Hapus titik warna
+	Remove event	Hapus peristiwa
+	Remove every swatch but black and white	Hapus setiap swatch kecuali hitam dan putih
+	Remove from Applications Menu	Hapus dari Menu Aplikasi
+	Remove from Recent Files	Hapus dari Berkas Terbaru
+	Remove script	Hapus skrip
+	Remove the depth key on this frame	Hapus kunci kedalaman pada bingkai ini
+	Remove the {property} keyframe at frame {frame}	Hapus keyframe {property} pada bingkai {frame}
+	Remove this action	Hapus aksi ini
+	Remove this colour stop	Hapus titik warna ini
+	Remove this colour stop (or drag it off the bar)	Hapus titik warna ini (atau seret keluar dari bilah)
+	Remove tween	Hapus tween
+	Remove warp	Hapus lengkung
+	Remove warp pin	Hapus pin lengkung
+	Remove {filter}	Hapus {filter}
+	Remove {filter} colour stop	Hapus titik warna {filter}
+	Removed frame — {undo} to undo	Bingkai dihapus — {undo} untuk mengurungkan
+	Removed shape hint {letter}. {undo} to undo.	Petunjuk bentuk {letter} dihapus. {undo} untuk mengurungkan.
+	Removed the actions — {undo} to undo	Aksi dihapus — {undo} untuk mengurungkan
+	Removed the click event — {undo} to undo	Peristiwa klik dihapus — {undo} untuk mengurungkan
+	Removed the plug-in	Plug-in dihapus
+	Removed the plug-in frame script — {undo} to undo	Skrip bingkai plug-in dihapus — {undo} untuk mengurungkan
+	Removed the pointer out event — {undo} to undo	Peristiwa penunjuk keluar dihapus — {undo} untuk mengurungkan
+	Removed the pointer over event — {undo} to undo	Peristiwa penunjuk di atas dihapus — {undo} untuk mengurungkan
+	Removed the press event — {undo} to undo	Peristiwa tekan dihapus — {undo} untuk mengurungkan
+	Removed the release event — {undo} to undo	Peristiwa lepas dihapus — {undo} untuk mengurungkan
+	Removed the script — {undo} to undo	Skrip dihapus — {undo} untuk mengurungkan
+	Removed the width point. {undo} to undo.	Titik lebar dihapus. {undo} untuk mengurungkan.
+	Removed {name}	{name} dihapus
+	Removed Ánima from the applications menu. Add it again here any time.	Ánima dihapus dari menu aplikasi. Tambahkan lagi di sini kapan saja.
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	Menghapus tulang dan tulang di bawahnya; titik bentuk mengikuti tulang yang tersisa
+	Removes the bone and the bones below it; their instances stay where they are, on a layer of their own	Menghapus tulang dan tulang di bawahnya; instance mereka tetap di tempatnya, pada lapisan tersendiri
+	Removes the picked pin from every keyframe (Delete)	Menghapus pin yang dipilih dari setiap keyframe (Delete)
+	Remove…	Hapus…
+	Rename Brush	Ganti Nama Kuas
+	Rename Filter Preset	Ganti Nama Preset Filter
+	Rename Layer	Ganti Nama Lapisan
+	Rename Preset	Ganti Nama Preset
+	Rename Saved Ease	Ganti Nama Easing Tersimpan
+	Rename Scene	Ganti Nama Adegan
+	Rename Sound	Ganti Nama Suara
+	Rename Swatch	Ganti Nama Swatch
+	Rename layer	Ganti nama lapisan
+	Rename scene	Ganti nama adegan
+	Renderer	Renderer
+	Rendering	Rendering
+	Repeat or loop	Ulangi atau putar ulang
+	Replace All	Ganti Semua
+	Replace every result, as one step you can undo	Ganti setiap hasil, sebagai satu langkah yang bisa diurungkan
+	Replace the current result, then go to the next	Ganti hasil saat ini, lalu pindah ke berikutnya
+	Replace these swatches with a new document's set	Ganti swatch ini dengan set dari dokumen baru
+	Replace with	Ganti dengan
+	Replacement text	Teks pengganti
+	Requirements & technology	Persyaratan & teknologi
+	Reset all	Atur ulang semua
+	Reset all…	Atur ulang semua…
+	Reset camera	Atur ulang kamera
+	Reset {action}	Atur ulang {action}
+	Reset “{name}”	Atur ulang “{name}”
+	Resize the dock above the stage	Ubah ukuran dock di atas panggung
+	Resize the dock below the stage	Ubah ukuran dock di bawah panggung
+	Resize the left dock	Ubah ukuran dock kiri
+	Resize the right-hand panels	Ubah ukuran panel kanan
+	Resize {first} and {second}	Ubah ukuran {first} dan {second}
+	Restart from frame 1 with the document as it is now ({key})	Mulai ulang dari bingkai 1 dengan dokumen seperti sekarang ({key})
+	Restore Autosaved Document	Pulihkan Dokumen Simpan Otomatis
+	Restore {name}	Pulihkan {name}
+	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	“{name}” dipulihkan sebagai dokumen baru (berkas di disk lebih baru). Simpan untuk menyimpannya.
+	Restored “{name}”. It isn't saved yet: Save to keep it.	“{name}” dipulihkan. Belum disimpan: Simpan untuk menyimpannya.
+	Result {n} of {total}	Hasil {n} dari {total}
+	Right 9-slice guide	Panduan 9-slice kanan
+	Right channel	Kanal kanan
+	Right channel volume	Volume kanal kanan
+	Right-click	Klik kanan
+	Rises from silence to full volume while it plays	Naik dari senyap ke volume penuh saat diputar
+	Roadmap	Peta jalan
+	Rotate 90° CCW	Putar 90° berlawanan jarum jam
+	Rotate 90° CW	Putar 90° searah jarum jam
+	Rotate Camera	Putar Kamera
+	Rough edge	Tepi kasar
+	Round	Bulat
+	Round Taper	Penyempitan Bulat
+	Round dots spaced along the stroke.	Titik bulat berjarak di sepanjang goresan.
+	Rulers, Grid and Guides	Penggaris, Kisi, dan Panduan
+	Run	Jalankan
+	Run Plug-in	Jalankan Plug-in
+	Run the text along the path the other way, on its other side	Jalankan teks di sepanjang jalur ke arah sebaliknya, di sisi lainnya
+	Runs in Test Movie and the HTML canvas export	Berjalan di Uji Film dan ekspor HTML canvas
+	Run…	Jalankan…
+	Rust crates: licence inventory	Crate Rust: inventaris lisensi
+	SVG image	Gambar SVG
+	Safety	Keamanan
+	Same for all	Sama untuk semua
+	Sample animation	Animasi contoh
+	Sample rate	Laju sampel
+	Save Brush	Simpan Kuas
+	Save Ease	Simpan Easing
+	Save Filter Preset	Simpan Preset Filter
+	Save Preset	Simpan Preset
+	Save Template	Simpan Templat
+	Save Workspace	Simpan Ruang Kerja
+	Save Workspace…	Simpan Ruang Kerja…
+	Save as	Simpan sebagai
+	Save as Preset…	Simpan sebagai Preset…
+	Save changes to “{name}” before closing?	Simpan perubahan pada “{name}” sebelum menutup?
+	Save document as	Simpan dokumen sebagai
+	Save it in this category	Simpan di kategori ini
+	Save the document first: Publish writes its files beside it.	Simpan dokumen terlebih dahulu: Publikasikan menulis berkasnya di sampingnya.
+	Save the document first: files go beside it.	Simpan dokumen terlebih dahulu: berkas akan disimpan di sampingnya.
+	Save these swatches as a swatch file (.json) for other documents	Simpan swatch ini sebagai berkas swatch (.json) untuk dokumen lain
+	Save your work and stop running tasks before installing an update.	Simpan pekerjaan Anda dan hentikan tugas yang berjalan sebelum memasang pembaruan.
+	Saved documents and exports go where you type in the save box; a plain name lands in the folder Ánima was started from.	Dokumen dan ekspor yang disimpan masuk ke tempat yang Anda ketik di kotak simpan; nama biasa masuk ke folder tempat Ánima dijalankan.
+	Saved ease name	Nama easing tersimpan
+	Saved ease “{name}”	Easing tersimpan “{name}”
+	Saved eases	Easing tersimpan
+	Saved the brush “{name}” to your brushes.	Kuas “{name}” disimpan ke kuas Anda.
+	Saved the preset “{name}”	Preset “{name}” disimpan
+	Saved the template “{name}”. File › New from Template starts a document from it.	Templat “{name}” disimpan. Berkas › Baru dari Templat memulai dokumen darinya.
+	Saved {path}	{path} disimpan
+	Saved {path} to your downloads	{path} disimpan ke unduhan Anda
+	Saved:	Disimpan:
+	Saves the brush in hand as one of yours (one with that name is replaced)	Menyimpan kuas yang dipegang sebagai salah satu kuas Anda (yang bernama sama akan diganti)
+	Scale X	Skala X
+	Scale Y	Skala Y
+	Scale height	Skala tinggi
+	Scale to the browser window	Skala ke jendela browser
+	Scale width	Skala lebar
+	Scale, turn and skew it with the Gradient Transform tool (F).	Skalakan, putar, dan miringkan dengan alat Transformasi Gradien (F).
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	Instance yang diskalakan membiarkan sudut di luar panduan tidak berubah skala, meregangkan tepi satu arah dan tengah dua arah (untuk tombol dan panel). Edit simbol untuk menyeret panduan
+	Scanning installed fonts…	Memindai font yang terpasang…
+	Scatter	Sebar
+	Scene	Adegan
+	Screenshots	Tangkapan layar
+	Script	Skrip
+	Script language	Bahasa skrip
+	Scroll the timeline	Gulir linimasa
+	Scroll the timeline (or Shift+wheel anywhere over it)	Gulir linimasa (atau Shift+roda di mana saja di atasnya)
+	Search for	Cari
+	Search the Library	Cari di Pustaka
+	Search the Movie Explorer	Cari di Movie Explorer
+	Seconds	Detik
+	Select All Frames	Pilih Semua Bingkai
+	Select Connected	Pilih yang Terhubung
+	Select Elements	Pilih Elemen
+	Select Layer	Pilih Lapisan
+	Select Parts	Pilih Bagian
+	Select Unused Items	Pilih Item Tidak Terpakai
+	Select a keyframe with a sound to edit its envelope	Pilih keyframe dengan suara untuk mengedit envelope-nya
+	Select a tweened span to edit its ease	Pilih rentang tween untuk mengedit easing-nya
+	Select an item to preview it	Pilih item untuk melihat pratinjaunya
+	Select at Point	Pilih pada Titik
+	Select one button or movie clip instance on the stage	Pilih satu instance tombol atau klip film di panggung
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	Pilih satu instance tombol atau klip film di panggung untuk memberinya peristiwa (grafis tidak bisa memilikinya: atur Jenis simbolnya di Properti).
+	Select some artwork first	Pilih gambar terlebih dahulu
+	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	Pilih objek untuk melihat jalurnya di panggung. Seret jalur untuk membengkokkannya dan ujungnya untuk memindahkannya; {drag} jalur atau objek untuk memindahkan seluruh jalur. Dengan alat Subseleksi (A), seret titik dan pegangan, klik ganda jalur untuk menambah titik (atau Alt-klik dengan Pena), Delete menghapus titik, dan klik kanan membuatnya halus atau sudut.
+	Selectable	Dapat dipilih
+	Selected {name}	Memilih {name}
+	Selection Tool Target	Target Alat Pilih
+	Set Actions	Atur Aksi
+	Set Ease	Atur Easing
+	Set Frame Script	Atur Skrip Bingkai
+	Set Point Weight	Atur Bobot Titik
+	Set Script Class	Atur Kelas Skrip
+	Set Tween Easing	Atur Easing Tween
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	Atur di pemilih warna atau ambil dengan Pipet. Pilih Padat di pemilih untuk mengisi dengan warna lagi.
+	Set property	Atur properti
+	Shadow offset	Offset bayangan
+	Shadow options	Opsi bayangan
+	Shape Hints	Petunjuk Bentuk
+	Shape the curve point by point, save it, copy it to other tweens	Bentuk kurva titik demi titik, simpan, salin ke tween lain
+	Shape tween	Tween bentuk
+	Short	Pendek
+	Show Folder	Tampilkan Folder
+	Show all again	Tampilkan semua lagi
+	Show another bitmap from the Library here, keeping its position and transform	Tampilkan bitmap lain dari Pustaka di sini, dengan mempertahankan posisi dan transformasinya
+	Show another symbol here, keeping position, colour effect, filters and name	Tampilkan simbol lain di sini, dengan mempertahankan posisi, efek warna, filter, dan nama
+	Show border	Tampilkan batas
+	Show grid	Tampilkan kisi
+	Show guides	Tampilkan panduan
+	Show hit areas	Tampilkan area hit
+	Show in the Movie Explorer	Tampilkan di Movie Explorer
+	Show only the effect, not the artwork	Tampilkan hanya efeknya, bukan gambarnya
+	Show over objects	Tampilkan di atas objek
+	Show the keyframes between the markers at full strength, and select and move their artwork together	Tampilkan keyframe di antara penanda dengan kekuatan penuh, dan pilih serta pindahkan gambarnya bersama-sama
+	Show the loading banner	Tampilkan banner pemuatan
+	Show the markers on the frame ruler even when onion skin is off	Tampilkan penanda pada penggaris bingkai meskipun onion skin nonaktif
+	Show the stage as the movie shows it (View › Preview Through Camera)	Tampilkan panggung seperti yang ditampilkan film (Tampilan › Pratinjau Melalui Kamera)
+	Show the start screen	Tampilkan layar awal
+	Show the whole sound	Tampilkan seluruh suara
+	Show this layer's frames around the playhead while onion skin is on	Tampilkan bingkai lapisan ini di sekitar kepala putar saat onion skin aktif
+	Show this line in the script	Tampilkan baris ini dalam skrip
+	Show this screen when Ánima starts	Tampilkan layar ini saat Ánima dimulai
+	Show {name}	Tampilkan {name}
+	Show/Hide Layer	Tampilkan/Sembunyikan Lapisan
+	Shown	Ditampilkan
+	Shows its Up frame	Menampilkan bingkai Up-nya
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	Menampilkan titik bentuk dengan tulang: kotak mengikuti satu tulang, segitiga beberapa tulang. Klik tulang untuk melihat titik yang digerakkannya (terisi). Klik titik, atau seret kotak di sekitar titik, agar mereka hanya mengikuti tulang itu; Shift membagi tulang dengan yang mereka ikuti, Ctrl mengambilnya dari tulang itu. Aktifkan Lukis Bobot di Properti untuk menyapukan pengaruh tulang: aktif, nonaktif, atau halus, ditampilkan sebagai peta panas.
+	Side	Sisi
+	Sides	Sisi
+	Silence this layer's sounds while you work and in every export	Bisukan suara lapisan ini saat Anda bekerja dan dalam setiap ekspor
+	Sine	Sinus
+	Single frame	Bingkai tunggal
+	Single line	Satu baris
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	Enam panel 2 detik pada 1920 × 1080, diberi label Panel 1 sampai 6, dengan area aman aksi dan judul
+	Skipped	Dilewati
+	Slide X	Geser X
+	Slide Y	Geser Y
+	Smooth	Halus
+	Smooth (bezier)	Halus (bezier)
+	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	Halus saat diskalakan atau diputar; nonaktif mempertahankan tepi piksel tajam, untuk pixel art
+	Smoothing	Penghalusan
+	Snap Point	Titik Tempel
+	Snap accuracy	Akurasi tempel
+	Snap to Guides	Tempel ke Panduan
+	Snap to Objects	Tempel ke Objek
+	Snap to Pixels	Tempel ke Piksel
+	Snap to grid	Tempel ke kisi
+	Snap to guides	Tempel ke panduan
+	Snap to objects	Tempel ke objek
+	Snapping	Penempelan
+	Social	Sosial
+	Social square	Persegi sosial
+	Solid	Padat
+	Solid colour	Warna padat
+	Solid, dashed or dotted	Padat, putus-putus, atau titik-titik
+	Some plug-ins could not be loaded: {list}	Beberapa plug-in tidak bisa dimuat: {list}
+	Sound	Suara
+	Sound Settings	Pengaturan Suara
+	Sound effect	Efek suara
+	Sound repeat	Ulangi suara
+	Sound sync	Sinkronisasi suara
+	Sound · {seconds} s	Suara · {seconds} s
+	Sound, image or drawing	Suara, gambar, atau gambar vektor
+	Sounds	Suara
+	Sounds and bitmaps	Suara dan bitmap
+	Sounds on keyframes, and bitmaps	Suara pada keyframe, dan bitmap
+	Space between the dots	Jarak antar titik
+	Spacing ↔	Jarak ↔
+	Spacing ↕	Jarak ↕
+	Span Length	Panjang Rentang
+	Speed as pressure	Kecepatan sebagai tekanan
+	Split Motion	Pisahkan Gerak
+	Split the motion tween in two at frame {frame} — {undo} to undo	Pisahkan tween gerak menjadi dua pada bingkai {frame} — {undo} untuk mengurungkan
+	Spring	Pegas
+	Spring damping	Redaman pegas
+	Spring strength	Kekuatan pegas
+	Springs	Pegas
+	Sprite sheet	Sprite sheet
+	Square post	Kiriman persegi
+	Stack With	Tumpuk dengan
+	Stage	Panggung
+	Stage Rendering	Rendering Panggung
+	Stage colour	Warna panggung
+	Stage colour as background	Warna panggung sebagai latar belakang
+	Stage height	Tinggi panggung
+	Stage size	Ukuran panggung
+	Stage width	Lebar panggung
+	Stage · previewing through the camera · {tool} tool · frame {frame}	Panggung · pratinjau melalui kamera · alat {tool} · bingkai {frame}
+	Stage · {tool} tool · frame {frame}	Panggung · alat {tool} · bingkai {frame}
+	Stamp the tip as separate dabs along the stroke	Cap ujung sebagai tutul terpisah di sepanjang goresan
+	Star point size	Ukuran titik bintang
+	Start	Mulai
+	Start Screen	Layar Awal
+	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Mulai tulang di dalam bentuk, atau pada instance simbol dan seret ke instance yang digerakkannya.
+	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Jalankan dari menu seperti aplikasi lain, dan buka berkas .anima, .fla, dan .xfl dengan klik ganda. Hanya folder data Anda yang berubah; Preferensi › Tentang akan menghapusnya lagi.
+	Starting the graphics card…	Memulai kartu grafis…
+	Starting…	Memulai…
+	Startup	Startup
+	Static text	Teks statis
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	Teks statis digambar sesuai tata letak. Skrip mengatur teks dinamis saat film diputar; penonton mengetik di teks masukan.
+	Step one frame	Langkah satu bingkai
+	Stereo	Stereo
+	Stop after the frame being made; formats not started don't run	Berhenti setelah bingkai yang sedang dibuat; format yang belum dimulai tidak akan berjalan
+	Stop colour (this stop stays transparent)	Warna berhenti (titik berhenti ini tetap transparan)
+	Stop the export; nothing is written	Hentikan ekspor; tidak ada yang ditulis
+	Stop the preview	Hentikan pratinjau
+	Stop {stop} at	Titik {stop} pada
+	Stopping…	Menghentikan…
+	Stops this sound	Menghentikan suara ini
+	Story 9:16	Story 9:16
+	Storyboard	Papan cerita
+	Storyboard 16:9	Papan cerita 16:9
+	Straight	Lurus
+	Straighten	Luruskan
+	Straighten Path	Luruskan Jalur
+	Straighten motion path	Luruskan jalur gerak
+	Stream	Stream
+	Stroke Style	Gaya Goresan
+	Stroke cap	Ujung goresan
+	Stroke colour	Warna goresan
+	Stroke colour: click to pick the colour of lines and outlines	Warna goresan: klik untuk memilih warna garis dan garis tepi
+	Stroke join	Sambungan goresan
+	Stroke on/off	Goresan aktif/nonaktif
+	Stroke style	Gaya goresan
+	Stroke width	Lebar goresan
+	Stroke width profile	Profil lebar goresan
+	Strokes	Goresan
+	Strokes are one colour	Goresan berwarna satu
+	Subselect	Subseleksi
+	Subselect Rectangle	Subseleksi Persegi Panjang
+	Subselection	Subseleksi
+	Swap	Tukar
+	Swap Bitmap	Tukar Bitmap
+	Swap Colours	Tukar Warna
+	Swap Symbol	Tukar Simbol
+	Swap the stroke and fill colours	Tukar warna goresan dan warna isian
+	Swap…	Tukar…
+	Swatch clicks set the fill: a colour or a gradient	Klik swatch mengatur isian: warna atau gradien
+	Swatch clicks set the stroke colour (gradients still go to the fill)	Klik swatch mengatur warna goresan (gradien tetap masuk ke isian)
+	Swatch file	Berkas swatch
+	Swatch file or GIMP palette	Berkas swatch atau palet GIMP
+	Swatch name	Nama swatch
+	Swatch options: import, export, defaults	Opsi swatch: impor, ekspor, default
+	Swatch {n}: {name}	Swatch {n}: {name}
+	Swatches set the	Swatch mengatur
+	Symbol Type	Jenis Simbol
+	Symbol definitions	Definisi simbol
+	Symbol instance	Instance simbol
+	Symbol name	Nama simbol
+	Symbol type	Jenis simbol
+	Symbol: {name}	Simbol: {name}
+	Sync	Sinkron
+	System language ({name})	Bahasa sistem ({name})
+	Take it off the list	Hapus dari daftar
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	Melepas jaring dan pin-nya dari gambar pada setiap keyframe: gambar tampil seperti digambar ulang
+	Taper at the end	Penyempitan di ujung
+	Taper at the start	Penyempitan di awal
+	Taper both ends	Sempitkan kedua ujung
+	Taper end	Ujung penyempitan
+	Taper start	Awal penyempitan
+	Template category	Kategori templat
+	Template deleted	Templat dihapus
+	Template name	Nama templat
+	Test Movie	Uji Film
+	Test Movie — {name}	Uji Film — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	Uji film ({key}): aksi trace, log skrip bingkai, dan apa pun yang tidak bisa berjalan akan muncul di sini.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	Uji film: aksi trace, log skrip bingkai, dan apa pun yang tidak bisa berjalan akan muncul di sini.
+	Text Type	Jenis Teks
+	Text alignment	Perataan teks
+	Text colour	Warna teks
+	Text field	Bidang teks
+	Text fields	Bidang teks
+	Text on Path	Teks pada Jalur
+	Text to find	Teks yang dicari
+	Text type	Jenis teks
+	Text width	Lebar teks
+	Text: {text}	Teks: {text}
+	That autosaved copy is gone	Salinan simpan otomatis itu sudah hilang
+	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	Tulang itu disematkan (atau menggantung dari tulang yang disematkan): lepas sematannya di Properti untuk menyeretnya.
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	Isian itu berupa warna padat. Klik swatch Isian dan pilih Linear, Radial, atau Bitmap untuk memberinya gradien.
+	That name belongs to a built-in workspace	Nama itu milik ruang kerja bawaan
+	That name is too long	Nama itu terlalu panjang
+	The GPU stage drew a picture the window can't show.	Panggung GPU menggambar gambar yang tidak bisa ditampilkan jendela.
+	The HTML page on, every other format off	Halaman HTML aktif, semua format lain nonaktif
+	The Library folder the new symbol goes into (the next conversion offers it again)	Folder Pustaka tempat simbol baru dimasukkan (konversi berikutnya akan menawarkannya lagi)
+	The Library has none	Pustaka tidak punya apa pun
+	The Mac's own graphics.	Grafis bawaan Mac.
+	The applications menu belongs to an AppImage on Linux: use the desktop app	Menu aplikasi milik AppImage di Linux: gunakan aplikasi desktop
+	The applications menu now starts this copy of Ánima	Menu aplikasi sekarang memulai salinan Ánima ini
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	Gambar memiliki jaring lengkung. Tambahkan lebih banyak pin, lalu seret satu untuk membengkokkannya di sekitar yang lain.
+	The bones that move the point, and their shares	Tulang yang menggerakkan titik ini, dan bagiannya
+	The brush's radius on the stage ({keys})	Radius kuas di panggung ({keys})
+	The camera layer is hidden: the movie shows the stage as it is.	Lapisan kamera disembunyikan: film menampilkan panggung apa adanya.
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	Skrip kelas membuat simbol ini dengan (tautannya), memperluas {base}. Disimpan bersama dokumen; skrip belum berjalan
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	Skrip kelas membuat simbol ini dengan (tautannya). Disimpan bersama dokumen; skrip belum berjalan
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	Skrip kelas menjalankan linimasa utama sebagai (kelas dokumen). Disimpan bersama dokumen; skrip belum berjalan
+	The colour of the layer's outlines and of its bar on the timeline	Warna garis tepi lapisan dan batangnya di linimasa
+	The current scene and every symbol in it	Adegan saat ini dan setiap simbol di dalamnya
+	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	Font data menampilkan angka, kode waktu, penggaris, dan pintasan; hanya keluarga monospasi yang didaftarkan agar digit tetap rata.
+	The direction the shadow falls (the light comes from the opposite side)	Arah jatuhnya bayangan (cahaya datang dari sisi yang berlawanan)
+	The distance between dabs, as a part of the size	Jarak antar tutul, sebagai bagian dari ukuran
+	The document that is open stays as it is	Dokumen yang terbuka tetap apa adanya
+	The ends of a motion path are always pinned, to the first and last position keys	Ujung jalur gerak selalu disematkan, ke kunci posisi pertama dan terakhir
+	The ends of a motion path are where the motion starts and ends: drag them to move them	Ujung jalur gerak adalah tempat gerakan dimulai dan berakhir: seret untuk memindahkannya
+	The export stopped unexpectedly	Ekspor berhenti secara tidak terduga
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	Berkas disimpan setelah salinan ini, jadi dibuka sebagai dokumen baru dan Simpan akan meminta nama.
+	The file's name	Nama berkas
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	Laju bingkai berlaku untuk setiap dokumen baru yang dibuat di sini. Ubah ukuran nanti di Ubah › Pengaturan Dokumen.
+	The frame the playhead is on	Bingkai tempat kepala putar berada
+	The graphics card can't draw the stage, so the CPU does: {why}	Kartu grafis tidak bisa menggambar panggung, jadi CPU yang melakukannya: {why}
+	The graphics card draws the stage again.	Kartu grafis menggambar panggung lagi.
+	The graphics card stopped drawing the stage, so the CPU does for now; Ánima tries the graphics card again soon. It said: {why}	Kartu grafis berhenti menggambar panggung, jadi CPU yang melakukannya untuk sementara; Ánima akan mencoba kartu grafis lagi segera. Pesannya: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	Kartu grafis berhenti menggambar panggung, jadi CPU yang melakukannya untuk sisa sesi ini. Pesannya: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	Kartu grafis berhenti menggambar panggung, jadi CPU menggambarnya untuk sisa sesi ini.
+	The graphics card stopped drawing the stage, so the CPU draws it now; Ánima tries the graphics card again in {seconds} s.	Kartu grafis berhenti menggambar panggung, jadi CPU menggambarnya sekarang; Ánima akan mencoba kartu grafis lagi dalam {seconds} detik.
+	The graphics driver reported a problem; Ánima carried on and autosaved your work (the details are in anima.log).	Driver grafis melaporkan masalah; Ánima tetap berjalan dan menyimpan otomatis pekerjaan Anda (rinciannya ada di anima.log).
+	The joint's turn from where the bone was drawn, measured from the bone it hangs from	Putaran sendi dari tempat tulang digambar, diukur dari tulang tempat ia menggantung
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	Lapisan tetap di posisinya di layar saat kamera bergerak: untuk judul dan HUD
+	The mask's brightness reveals: white shows, black hides, greys show partly	Kecerahan masker menampakkan: putih tampak, hitam menyembunyikan, abu-abu tampak sebagian
+	The mask's fills reveal fully, whatever their colour or opacity	Isian masker menampakkan sepenuhnya, apa pun warna atau opasitasnya
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	Opasitas masker menampakkan: gradien ke transparan dan bentuk memudar memberikan tepi lembut
+	The menu starts another AppImage: {path}	Menu memulai AppImage lain: {path}
+	The movie has no sounds yet, so Publish skips the audio.	Film belum memiliki suara, jadi Publikasikan melewati audio.
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	Film menampilkan apa yang ditampilkan bingkai di panggung. Lapisan yang lebih dalam (Jendela › Kedalaman Lapisan) bergerak dan di-zoom lebih sedikit.
+	The movie's sounds play in the page	Suara film diputar di halaman
+	The movie's sounds: Opus in WebM, AAC in MP4	Suara film: Opus di WebM, AAC di MP4
+	The movie's soundtrack as a WAV file.	Soundtrack film sebagai berkas WAV.
+	The movie: point, click and type to play it	Film: arahkan, klik, dan ketik untuk memainkannya
+	The name actions use to address it (letters, digits and _)	Nama yang digunakan aksi untuk memanggilnya (huruf, angka, dan _)
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	Nama yang digunakan skrip untuk bidang, seperti pada score_txt.text = "10" (huruf, angka, dan _)
+	The object doesn't move yet	Objek belum bergerak
+	The object passes this point exactly on frame {frame}	Objek melewati titik ini tepat pada bingkai {frame}
+	The object stays as it is on the span's first frame	Objek tetap apa adanya pada bingkai pertama rentang
+	The object stays as it is on the span's first frame ({undo} to undo)	Objek tetap apa adanya pada bingkai pertama rentang ({undo} untuk mengurungkan)
+	The output is a folder; the frames in it are frame_00001.png and on.	Keluarannya berupa folder; bingkai di dalamnya adalah frame_00001.png dan seterusnya.
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	Kemiringan pena memutar ujung: cara ia miring menambah sudut kuas
+	The playhead is on an empty frame of this layer.	Kepala putar berada pada bingkai kosong pada lapisan ini.
+	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	Plug-in berjalan setiap kali kepala putar masuk ke keyframe ini, membaca posisi film, dan mengirim aksi kembali. Ia tidak bisa mengubah dokumen.
+	The plug-in “{id}” is no longer installed	Plug-in “{id}” tidak lagi terpasang
+	The point shapes the path only; its frame's X and Y keyframes go	Titik hanya membentuk jalur; keyframe X dan Y pada bingkainya dihapus
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	Titik yang bobotnya ditampilkan di bawah (dilingkari di panggung). Klik satu dengan alat Ikat, atau ketik nomornya
+	The pointer comes up over it	Penunjuk naik di atasnya
+	The pointer goes down on it	Penunjuk turun di atasnya
+	The pointer moves off it	Penunjuk bergerak keluar darinya
+	The pointer moves onto it	Penunjuk bergerak masuk ke atasnya
+	The reference renderer: slower on large stages. Exports always use it.	Renderer referensi: lebih lambat pada panggung besar. Ekspor selalu memakainya.
+	The selected elements differ here; it shows the first one's. A change applies to all of them	Elemen yang dipilih berbeda di sini; yang ditampilkan adalah milik yang pertama. Perubahan berlaku untuk semuanya
+	The standard dark look: graphite panels, colour where it means something.	Tampilan gelap standar: panel grafit, warna hanya jika bermakna.
+	The template keeps the document as it is now. The open document doesn't change.	Templat menyimpan dokumen seperti sekarang. Dokumen yang terbuka tidak berubah.
+	The text follows the shape's outline. {undo} to undo.	Teks mengikuti garis tepi bentuk. {undo} untuk mengurungkan.
+	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	Linimasa selalu menyisakan ruang sebelum bingkai 1 untuk kepala putar; ini menambah lebih banyak. Tetap sama pada setiap tingkat zoom.
+	The update was cancelled. Nothing was changed.	Pembaruan dibatalkan. Tidak ada yang berubah.
+	The update was not installed. The installed version still works; download the new one from Releases.	Pembaruan tidak terpasang. Versi yang terpasang masih berfungsi; unduh yang baru dari Rilis.
+	The update was not installed: Ánima did not close in time.	Pembaruan tidak terpasang: Ánima tidak tertutup tepat waktu.
+	The update worker stopped unexpectedly. Try checking again.	Proses pembaruan berhenti tiba-tiba. Coba periksa lagi.
+	The volume of this layer's sounds, and of the sounds in the symbols on it	Volume suara lapisan ini, dan suara dalam simbol di atasnya
+	The web-safe palette and the colours used lately	Palet aman web dan warna yang baru digunakan
+	The whole document	Seluruh dokumen
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	Lalu klik bentuk di panggung: teks mengikuti garis tepinya (Esc membatalkan)
+	There are too many workspaces; replace one of yours	Terlalu banyak ruang kerja; ganti salah satu milik Anda
+	There is already a workspace of that name	Sudah ada ruang kerja dengan nama itu
+	There is no settings folder to keep templates in on this system	Tidak ada folder pengaturan untuk menyimpan templat di sistem ini
+	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	Ini berjalan saat kepala putar masuk ke bingkai {keyframe} (keyframe). Untuk bingkai {frame}, tambahkan keyframe di sana ({key}).
+	This build has the interface in English only. Builds with translations list their languages here.	Build ini hanya memiliki antarmuka bahasa Inggris. Build dengan terjemahan mencantumkan bahasanya di sini.
+	This cannot be undone.	Ini tidak bisa diurungkan.
+	This copy	Salinan ini
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	Salinan ini portabel, tetapi {path} tidak bisa ditulis ({error}), jadi folder pengguna Anda dipakai sebagai gantinya.
+	This pattern has more dashes and gaps than these two; they stay as they are	Pola ini memiliki lebih banyak strip dan celah daripada dua ini; keduanya tetap apa adanya
+	This scene	Adegan ini
+	This span has no motion tween. Create one to animate its object property by property.	Rentang ini tidak memiliki tween gerak. Buat satu untuk menganimasikan properti objeknya satu per satu.
+	This span has no tween: create a classic or motion tween to ease it	Rentang ini tidak memiliki tween: buat tween klasik atau tween gerak untuk memberinya easing
+	This span is empty. Draw or place an object, then create a motion tween.	Rentang ini kosong. Gambar atau tempatkan objek, lalu buat tween gerak.
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	Melempar tutul ke kedua sisi goresan, sejauh bagian ukuran ini, dan memvariasikan ukurannya: cipratan dan titik-titik
+	Tied to the frames: plays over this span and follows the playhead (lip sync)	Terikat pada bingkai: diputar di rentang ini dan mengikuti kepala putar (sinkronisasi bibir)
+	Time at the playhead	Waktu di kepala putar
+	Times it plays	Jumlah pemutaran
+	Times it plays in a row	Jumlah pemutaran berturut-turut
+	Tint amount	Jumlah tint
+	Tint blue	Tint biru
+	Tint colour	Warna tint
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	Beri tint bingkai sebelum dan sesudah kepala putar dengan warnanya; nonaktif, mereka mempertahankan warnanya sendiri
+	Tint green	Tint hijau
+	Tint red	Tint merah
+	Tiny	Sangat kecil
+	Title card	Kartu judul
+	To stage	Ke panggung
+	Tools panel menu	Menu panel alat
+	Top 9-slice guide	Panduan 9-slice atas
+	Trace	Trace
+	Trace actions, frame-script logs and anything that couldn't run appear here.	Aksi trace, log skrip bingkai, dan apa pun yang tidak bisa berjalan akan muncul di sini.
+	Trace message	Pesan trace
+	Transform on Multiple Frames	Transformasi pada Banyak Bingkai
+	Transformed the fill. {undo} to undo.	Mentransformasi isian. {undo} untuk mengurungkan.
+	Try this if the window flickers or goes black with another choice.	Coba ini jika jendela berkedip atau menjadi hitam dengan pilihan lain.
+	Turn Off	Matikan
+	Turn On	Nyalakan
+	Turn a format on first	Aktifkan satu format terlebih dahulu
+	Turn off on Linux desktops without an XDG desktop portal; Ánima then asks for a path instead.	Matikan di desktop Linux tanpa XDG desktop portal; Ánima kemudian akan meminta jalur sebagai gantinya.
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	Matikan untuk melihat dan memposisikan pose berkunci kerangka tanpa ayunan pegas; setiap ekspor memutarnya
+	Turn the object as its motion path turns	Putar objek mengikuti putaran jalur geraknya
+	Turn with the motion guide as it bends	Putar mengikuti panduan gerak saat ia melengkung
+	Turn {filter} off (it keeps its settings)	Matikan {filter} (pengaturannya tetap)
+	Turn {filter} on	Nyalakan {filter}
+	Turns a flattened tip (clockwise)	Memutar ujung yang rata (searah jarum jam)
+	Turns the stroke into straight segments.	Mengubah goresan menjadi segmen lurus.
+	Tween	Tween
+	Tween kind	Jenis tween
+	Tween on {layer}, frames {a}–{b}	Tween pada {layer}, bingkai {a}–{b}
+	Tween to the next keyframe	Tween ke keyframe berikutnya
+	Tween to the next keyframe instead	Tween ke keyframe berikutnya sebagai gantinya
+	Tweens using it keep their curves ({undo} to undo)	Tween yang memakainya mempertahankan kurvanya ({undo} untuk mengurungkan)
+	Type a command, tool or setting…	Ketik perintah, alat, atau pengaturan…
+	Type on the stage (or double-click the text)	Ketik di panggung (atau klik ganda teks)
+	Type what to find in Find and Replace	Ketik apa yang dicari di Cari dan Ganti
+	Type what to find: results show as you type.	Ketik apa yang dicari: hasil muncul saat Anda mengetik.
+	Typefaces: {fonts}	Tipografi: {fonts}
+	Ubuntu (fallback) + JetBrains Mono	Ubuntu (cadangan) + JetBrains Mono
+	Ubuntu + Hack (built-in defaults; build with NODALIA_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack (default bawaan; bangun dengan NODALIA_FONTS_DIR untuk Inter + JetBrains Mono)
+	Undid {action}	Mengurungkan {action}
+	Unfold Group	Buka Grup
+	Unfold this panel group	Buka grup panel ini
+	Unmute sounds	Batalkan bisu suara
+	Unmute this layer's sounds	Batalkan bisu suara lapisan ini
+	Unpin	Lepas Pin
+	Unpin Motion Path Point	Lepas Pin Titik Jalur Gerak
+	Unpin from Frame {frame}	Lepas Pin dari Bingkai {frame}
+	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	Lepas pin titik {anchor} jalur gerak dari bingkai {frame}: keyframe X dan Y-nya dihapus
+	Unpin the motion path point at this frame	Lepas pin titik jalur gerak pada bingkai ini
+	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	Titik {anchor} dilepas dari bingkai {frame}: ia hanya membentuk jalur. {undo} untuk mengurungkan.
+	Up/Down choose · Enter run · Esc close	Atas/Bawah pilih · Enter jalankan · Esc tutup
+	Up: the button as it first shows	Up: tombol seperti saat pertama kali ditampilkan
+	Update and restart	Perbarui dan mulai ulang
+	Update ready. Restarting…	Pembaruan siap. Memulai ulang…
+	Updated the preset “{name}”	Preset “{name}” diperbarui
+	Updated {name} {version} — find it in Commands › Plug-ins	{name} {version} diperbarui — temukan di Perintah › Plug-in
+	Use	Gunakan
+	Use Releases or your package manager to update this installation.	Gunakan Rilis atau manajer paket Anda untuk memperbarui instalasi ini.
+	Use This Copy	Gunakan Salinan Ini
+	Use count	Jumlah pemakaian
+	Use it for {action}	Gunakan untuk {action}
+	Use the format's usual name: {name}	Gunakan nama umum format: {name}
+	Use the system's open and save dialogs	Gunakan dialog buka dan simpan sistem
+	User Guide	Panduan Pengguna
+	User guide	Panduan pengguna
+	Uses	Menggunakan
+	Variable	Variabel
+	Version {version} · {stage}	Versi {version} · {stage}
+	Vertical Center	Pusat Vertikal
+	Vertical ruler	Penggaris vertikal
+	Vertical spacing	Jarak vertikal
+	Vertical story	Story vertikal
+	Video (WebM or MP4)	Video (WebM atau MP4)
+	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	Ekspor video menjalankan ffmpeg, yang tidak bisa dijalankan browser web: gunakan aplikasi desktop, atau ekspor GIF animasi atau urutan PNG
+	Video title card	Kartu judul video
+	View action	Aksi tampilan
+	View as outlines in the layer's colour (on the stage only)	Lihat sebagai garis tepi dengan warna lapisan (hanya di panggung)
+	View layer as outlines	Lihat lapisan sebagai garis tepi
+	Viewers can select the text while the movie plays	Penonton dapat memilih teks saat film diputar
+	Visible	Terlihat
+	Volume	Volume
+	Volume points of your own, per channel (Edit Envelope)	Titik volume milik Anda sendiri, per kanal (Edit Envelope)
+	Vulkan	Vulkan
+	WAV	WAV
+	WAV sound	Suara WAV
+	Waiting	Menunggu
+	Walk cycle	Siklus berjalan
+	Warp Mesh	Jaring Lengkung
+	Warp Mesh Resolution	Resolusi Jaring Lengkung
+	Wears the edge in by up to this part of the size, like chalk. The same every time	Mengikis tepi ke dalam hingga bagian ukuran ini, seperti kapur. Sama setiap kali
+	Web page	Halaman web
+	WebAssembly plug-in	Plug-in WebAssembly
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	Video WebM atau MP4, dibuat dengan ffmpeg Anda (ffmpeg.org).
+	Weight brush size	Ukuran kuas bobot
+	Weight brush strength	Kekuatan kuas bobot
+	Weights	Bobot
+	Welcome to Ánima. Press Enter to play the sample animation.	Selamat datang di Ánima. Tekan Enter untuk memutar animasi contoh.
+	Went to {row}	Pergi ke {row}
+	What runs when the playhead enters a keyframe	Apa yang dijalankan saat kepala putar masuk ke keyframe
+	What runs when the playhead enters this keyframe ({key})	Apa yang dijalankan saat kepala putar masuk ke keyframe ini ({key})
+	What the Movie Explorer shows	Yang ditampilkan Movie Explorer
+	What the selected button or movie clip does on clicks and the pointer	Apa yang dilakukan tombol atau klip film yang dipilih saat diklik dan oleh penunjuk
+	What to search for	Yang akan dicari
+	Wheel	Roda
+	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	Tempat gerakan dimulai. Mengubahnya memindahkan seluruh jalur, dan objek ikut bergerak; waktunya tetap.
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	Tempat rampa dimulai, dari pusat sepanjang sumbu gradien (seret segitiga dengan alat Transformasi Gradien)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	Letak teks sepanjang jalur: perataannya menentukan apakah teks dimulai, di tengah, atau berakhir di situ
+	Where to search	Tempat mencari
+	Where Ánima's documents and files are on this computer	Tempat dokumen dan berkas Ánima di komputer ini
+	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	Mana pun yang lebih dulu. 0 berarti: hanya berdasarkan waktu. Salinan ditulis di latar belakang, jadi menggambar tidak pernah menunggu.
+	White text on black, a yellow focus and selection colour, outlined controls.	Teks putih di atas hitam, warna fokus dan pilihan kuning, kontrol berbingkai.
+	Whole word	Seluruh kata
+	Width Profile	Profil Lebar
+	Width at Point	Lebar pada Titik
+	Window controls	Kontrol jendela
+	Window graphics	Grafis jendela
+	Window grip: drag to dock this window	Pegangan jendela: seret untuk menempatkan jendela ini
+	Window › Brush Library: every brush with a preview, and your own	Jendela › Pustaka Kuas: setiap kuas dengan pratinjau, dan kuas Anda sendiri
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Grafis bawaan Windows: coba ini jika jendela berkedip atau menjadi hitam dengan pilihan lain.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	Tanpa pena: menggambar lebih cepat membuat goresan lebih tipis, seperti pena yang ditekan ringan
+	Working…	Sedang bekerja…
+	Workspace “{name}” deleted	Ruang kerja “{name}” dihapus
+	Workspace “{name}” reset	Ruang kerja “{name}” diatur ulang
+	Workspace “{name}” saved	Ruang kerja “{name}” disimpan
+	Workspace “{old}” renamed “{new}”	Ruang kerja “{old}” diganti namanya menjadi “{new}”
+	Wrap	Bungkus
+	Wrap lines at a fixed width; off, each paragraph stays on one line	Bungkus baris pada lebar tetap; nonaktif, setiap paragraf tetap dalam satu baris
+	Write your filter presets to a file, to use on another computer	Tulis preset filter Anda ke sebuah berkas, untuk dipakai di komputer lain
+	Writes your brushes to a brush set file, to use on another computer	Menulis kuas Anda ke berkas set kuas, untuk dipakai di komputer lain
+	X translation	Translasi X
+	Y translation	Translasi Y
+	You can add Ánima to the applications menu any time in Preferences › About.	Anda dapat menambahkan Ánima ke menu aplikasi kapan saja di Preferensi › Tentang.
+	You have unsaved changes.	Anda punya perubahan yang belum disimpan.
+	You have {n} presets, the most there can be: delete one first	Anda punya {n} preset, jumlah maksimum: hapus satu terlebih dahulu
+	You're up to date.	Anda sudah menggunakan versi terbaru.
+	Your brush. Right-click to rename, export or delete it.	Kuas Anda. Klik kanan untuk mengganti nama, mengekspor, atau menghapusnya.
+	Your brushes	Kuas Anda
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	Templat Anda sendiri disimpan dalam sebuah folder di komputer Anda: simpan di aplikasi desktop.
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	Templat Anda disimpan dalam sebuah folder di komputer Anda: gunakan aplikasi desktop (templat bawaan tetap berfungsi di sini)
+	Zoom Camera	Zoom Kamera
+	Zoom at the cursor	Zoom pada kursor
+	Zoom in / out	Perbesar / perkecil
+	Zoom to fit	Zoom agar pas
+	actions	aksi
+	autosaved {when}	disimpan otomatis {when}
+	blank keyframe	keyframe kosong
+	broken tween	tween rusak
+	built in	bawaan
+	by {author} · {id} · {size} KB	oleh {author} · {id} · {size} KB
+	cache {frames} fr · {size} MB · {hit}% hit	cache {frames} bingkai · {size} MB · {hit}% hit
+	cancelling	membatalkan
+	changes	perubahan
+	classic tween	tween klasik
+	could not open {path}: {e}	tidak dapat membuka {path}: {e}
+	could not start sound ({error})	tidak dapat memulai suara ({error})
+	could not write the user guide to {path}: {e}	tidak dapat menulis panduan pengguna ke {path}: {e}
+	dots are round	titik-titik berbentuk bulat
+	early alpha	alfa awal
+	fixed	tetap
+	frame {number}	bingkai {number}
+	in	dalam
+	in use	sedang dipakai
+	instance name	nama instance
+	it is larger than {size} MB	ukurannya lebih dari {size} MB
+	keyed	diberi kunci
+	keyframe	keyframe
+	keys stay (Shift)	kunci tetap (Shift)
+	keys stretch	kunci meregang
+	label “{label}”	label “{label}”
+	macOS	macOS
+	macOS did not allow replacing Ánima. Allow it in System Settings › Privacy & Security › App Management, then try again.	macOS tidak mengizinkan penggantian Ánima. Izinkan di Pengaturan Sistem › Privasi & Keamanan › Manajemen Aplikasi, lalu coba lagi.
+	memory only	hanya memori
+	missing bitmap	bitmap hilang
+	mixed	campuran
+	motion tween	tween gerak
+	moving between fields	berpindah antar kolom
+	no frame	tidak ada bingkai
+	no limit	tanpa batas
+	no name	tanpa nama
+	no settings folder on this system	tidak ada folder pengaturan di sistem ini
+	no sound output device	tidak ada perangkat keluaran suara
+	none	tidak ada
+	not saved yet (File › Save)	belum disimpan (Berkas › Simpan)
+	not selected	tidak dipilih
+	not used	tidak dipakai
+	nothing (not a key)	tidak ada (bukan kunci)
+	nothing to erase there	tidak ada yang bisa dihapus di sana
+	of {frames}	dari {frames}
+	other	lainnya
+	panning with any tool	menggeser dengan alat apa pun
+	paused	dijeda
+	play / stop	putar / henti
+	played once	diputar sekali
+	playing	sedang diputar
+	quitting	sedang keluar
+	render {ms} ms · tiles {ready}/{needed}	render {ms} ms · ubin {ready}/{needed}
+	render {ms} ms · {renderer} · tiles {ready}/{needed}	render {ms} ms · {renderer} · ubin {ready}/{needed}
+	selected	dipilih
+	shape tween	tween bentuk
+	sound	suara
+	stopped	dihentikan
+	the browser could not read it	browser tidak dapat membacanya
+	the browser didn't open {url}	browser tidak membuka {url}
+	the browser's storage for this site is full (documents with large images or sounds may not fit)	penyimpanan browser untuk situs ini penuh (dokumen dengan gambar atau suara besar mungkin tidak muat)
+	the command palette	palet perintah
+	the shortcut editor	editor pintasan
+	the sound device has no usable format ({error})	perangkat suara tidak memiliki format yang dapat digunakan ({error})
+	the sound device stopped working	perangkat suara berhenti bekerja
+	the sound device wants {format} samples, which Ánima doesn't write yet	perangkat suara menginginkan sampel {format}, yang belum ditulis Ánima
+	the web version of Ánima has no sound output yet	versi web Ánima belum punya keluaran suara
+	these files	berkas-berkas ini
+	this action	aksi ini
+	this browser keeps no storage for the site (private browsing?)	browser ini tidak menyimpan penyimpanan untuk situs ini (penjelajahan privat?)
+	this browser's storage for this site	penyimpanan browser ini untuk situs ini
+	this build of Ánima has no sound output	build Ánima ini tidak punya keluaran suara
+	this page has no window	halaman ini tidak punya jendela
+	to	ke
+	undo {steps} · {size} MB	urungkan {steps} · {size} MB
+	web browser	browser web
+	written to Output	ditulis ke Keluaran
+	{action} shortcut {key}	pintasan {action} {key}
+	{action}: back to the default	{action}: kembali ke bawaan
+	{action}: key removed	{action}: kunci dihapus
+	{action}: {key}	{action}: {key}
+	{action}: {key} (removed from {other})	{action}: {key} (dihapus dari {other})
+	{axis} guide {n} position	posisi panduan {axis} {n}
+	{bits}-bit	{bits}-bit
+	{channel}: click to add a volume point	{channel}: klik untuk menambah titik volume
+	{command}\nSelect something to align	{command}\nPilih sesuatu untuk diratakan
+	{description} (plug-in · .{ext})	{description} (plug-in · .{ext})
+	{description} · {fps} fps	{description} · {fps} fps
+	{detail} · locked	{detail} · terkunci
+	{done}. Left out {file}: {why}	{done}. Tidak disertakan {file}: {why}
+	{family} {direction}	{family} {direction}
+	{filter} (off)	{filter} (nonaktif)
+	{filter} angle	sudut {filter}
+	{filter} blur X	kabur X {filter}
+	{filter} blur Y	kabur Y {filter}
+	{filter} colour	warna {filter}
+	{filter} colour stop {stop} at {at}%	titik warna {stop} {filter} pada {at}%
+	{filter} colour stop {stop} at {at}% (fixed)	titik warna {stop} {filter} pada {at}% (tetap)
+	{filter} distance	jarak {filter}
+	{filter} gradient: add a colour stop	gradien {filter}: tambah titik warna
+	{filter} highlight colour	warna sorotan {filter}
+	{filter} knockout	knockout {filter}
+	{filter} quality {quality}	kualitas {filter} {quality}
+	{filter} shadow colour	warna bayangan {filter}
+	{filter} stop colour	warna titik henti {filter}
+	{filter} stop position	posisi titik henti {filter}
+	{filter} strength	kekuatan {filter}
+	{filter} type {kind}	jenis {filter} {kind}
+	{filter}: {property}	{filter}: {property}
+	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} sudah memiliki “{name}”; simbol baru akan menjadi “{becomes}”.
+	{format} output name	nama keluaran {format}
+	{fps} fps	{fps} fps
+	{frames}: {what}	{frames}: {what}
+	{hex}, a document swatch	{hex}, swatch dokumen
+	{instance} ({bitmap})	{instance} ({bitmap})
+	{instance} ({symbol})	{instance} ({symbol})
+	{key} could not be moved.	{key} tidak dapat dipindahkan.
+	{key} is already used by {action}.	{key} sudah dipakai oleh {action}.
+	{key} is kept for {purpose}; choose another key.	{key} disimpan untuk {purpose}; pilih kunci lain.
+	{kind} · {frames}	{kind} · {frames}
+	{kind}: {row}	{kind}: {row}
+	{kind}: {row}, closed	{kind}: {row}, tertutup
+	{kind}: {row}, open	{kind}: {row}, terbuka
+	{kind}: {symbol}	{kind}: {symbol}
+	{layer} holds an armature: drop on another layer	{layer} memuat kerangka: lepaskan di lapisan lain
+	{layer} is a folder: drop on one of its layers	{layer} adalah folder: lepaskan di salah satu lapisannya
+	{layer} is locked: unlock it to drop onto it	{layer} terkunci: buka kuncinya untuk melepaskan ke sana
+	{layer} is the camera layer: drop on a layer below it	{layer} adalah lapisan kamera: lepaskan di lapisan di bawahnya
+	{level} % at {time} · drag to move, right-click to delete	{level} % pada {time} · seret untuk memindahkan, klik kanan untuk menghapus
+	{name} (button)	{name} (tombol)
+	{name} (graphic)	{name} (grafis)
+	{name} (main timeline)	{name} (linimasa utama)
+	{name} (missing)	{name} (hilang)
+	{name} (movie clip)	{name} (klip film)
+	{name} (scene {number} of {count})	{name} (adegan {number} dari {count})
+	{name} ({hex}), a document swatch	{name} ({hex}), swatch dokumen
+	{name} ({kind})	{name} ({kind})
+	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name} ({secs} s) ada di Pustaka. Pilih keyframe dan pilih di bawah Suara pada Properti.
+	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name} ({secs} s) ada di lapisan baru mulai dari bingkai {frame}. Atur sinkronisasinya di Properti. {undo} untuk mengurungkan.
+	{name} brush	kuas {name}
+	{name} folder row	baris folder {name}
+	{name} · armature layer	{name} · lapisan kerangka
+	{name} · camera layer	{name} · lapisan kamera
+	{name} · folder	{name} · folder
+	{name} · guide layer	{name} · lapisan panduan
+	{name} · layer	{name} · lapisan
+	{name} · mask layer	{name} · lapisan masker
+	{name} · masked layer	{name} · lapisan bertopeng
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter memilih, Esc kembali ke panggung
+	{name} · {what}	{name} · {what}
+	{name} — {undo} to undo	{name} — {undo} untuk mengurungkan
+	{name}, missing	{name}, hilang
+	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: nonaktif\nTitik dan pilihan yang diseret akan menempel ke titik, garis, dan tepi isian dalam jarak 10 piksel.
+	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: aktif\nTitik dan pilihan yang diseret akan menempel ke titik, garis, dan tepi isian dalam jarak 10 piksel.
+	{name}: {message} — {undo} to undo	{name}: {message} — {undo} untuk mengurungkan
+	{os} · settings stored in {place}	{os} · pengaturan disimpan di {place}
+	{panel} (floating)	{panel} (mengambang)
+	{panel} panel menu	menu panel {panel}
+	{panel} · {next} for the next panel	{panel} · {next} untuk panel berikutnya
+	{path} is no longer there	{path} sudah tidak ada
+	{path} · button	{path} · tombol
+	{path} · movie clip	{path} · klip film
+	{path}, beside the document once it is saved	{path}, di samping dokumen setelah disimpan
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}, bingkai {frame}
+	{plugin}: {reason}	{plugin}: {reason}
+	{property} curve: Left and Right move the picked keys a frame	kurva {property}: Kiri dan Kanan memindahkan kunci yang dipilih satu bingkai
+	{property} ease	easing {property}
+	{property} has no keyframes: it stays {value}. Click ◇ or drag its value to key it here.	{property} tidak punya keyframe: tetap {value}. Klik ◇ atau seret nilainya untuk memberi kunci di sini.
+	{property} keyframe at frame {frame}	keyframe {property} pada bingkai {frame}
+	{property} · keyed	{property} · diberi kunci
+	{report} Save to keep it as an Ánima document.	{report} Simpan untuk menyimpannya sebagai dokumen Ánima.
+	{row}\nDouble-click to go there	{row}\nKlik dua kali untuk pergi ke sana
+	{row} · has selected artwork	{row} · memiliki gambar yang dipilih
+	{seconds} s · {khz} kHz mono · {format}	{seconds} s · {khz} kHz mono · {format}
+	{seconds} s · {khz} kHz stereo · {format}	{seconds} s · {khz} kHz stereo · {format}
+	{shared}; and on a device of its own: {e}	{shared}; dan pada perangkat tersendiri: {e}
+	{shown} of {total}	{shown} dari {total}
+	{tool} tool	alat {tool}
+	{undo} to undo.	{undo} untuk mengurungkan.
+	{version} is available.	{version} tersedia.
+	{what}, {field}, {place}	{what}, {field}, {place}
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	Ánima tidak dapat membuka jendelanya dengan driver grafis komputer ini ({why}). Biasanya memperbarui driver grafis membantu.
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	Ánima tidak dapat membuka jendelanya dengan driver grafis komputer ini ({why}). Biasanya memperbarui driver grafis membantu. Jika tidak, lampirkan berkas ini ke laporan bug: {log}
+	Ánima couldn't start	Ánima tidak dapat dimulai
+	Ánima document	Dokumen Ánima
+	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima adalah aplikasi Nodalia. Perangkat lunak bebas di bawah lisensi MIT atau Apache 2.0.
+	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima adalah perangkat lunak bebas: MIT ATAU Apache-2.0, sesuai pilihan Anda.
+	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima ada di menu aplikasi Anda, dan membuka berkas .anima, .fla, dan .xfl. Preferensi › Tentang akan menghapusnya.
+	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima membuka dokumen .anima, .fla, dan .xfl, serta mengimpor gambar SVG, gambar PNG dan JPEG, serta suara WAV, Ogg, dan MP3
+	Ánima opens one document at a time; drop the others on their own	Ánima membuka satu dokumen dalam satu waktu; lepaskan yang lain di jendelanya sendiri
+	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima mencoba cara terbaik untuk komputer ini terlebih dahulu, dan cara berikutnya jika suatu cara tidak berfungsi.
+	Ánima {version}	Ánima {version}
+	Ánima: Apache License 2.0	Ánima: Lisensi Apache 2.0
+	Ánima: MIT License	Ánima: Lisensi MIT
+	“{id}” isn't installed here: Test Movie says so and plays on.	“{id}” tidak terpasang di sini: Uji Film akan menyebutkannya dan tetap berjalan.
+	… older steps freed (memory budget)	… langkah lama yang lebih tua dibebaskan (anggaran memori)
+button state	Hit	Hit
+button state	Over	Over
+left channel	L	L
+right channel	R	R
+@plural	+{n} more|+{n} more	+{n} lagi
+@plural	Added {n} file to the Library|Added {n} files to the Library	Menambahkan {n} berkas ke Pustaka
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	Menambahkan {n} berkas ke “{folder}” di Pustaka
+@plural	An action can have up to {n} key.|An action can have up to {n} keys.	Satu aksi dapat memiliki hingga {n} kunci.
+@plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	Menerapkan isian bitmap yang dipilih ke {n} bentuk. {undo} untuk mengurungkan.
+@plural	Applied the picked fill {color} to {n} shape. {undo} to undo.|Applied the picked fill {color} to {n} shapes. {undo} to undo.	Menerapkan isian {color} yang dipilih ke {n} bentuk. {undo} untuk mengurungkan.
+@plural	Applied the picked line {color}, {width} px to {n} shape. {undo} to undo.|Applied the picked line {color}, {width} px to {n} shapes. {undo} to undo.	Menerapkan garis {color}, {width} px yang dipilih ke {n} bentuk. {undo} untuk mengurungkan.
+@plural	Applied the picked linear gradient to {n} shape. {undo} to undo.|Applied the picked linear gradient to {n} shapes. {undo} to undo.	Menerapkan gradien linear yang dipilih ke {n} bentuk. {undo} untuk mengurungkan.
+@plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	Menerapkan gradien radial yang dipilih ke {n} bentuk. {undo} untuk mengurungkan.
+@plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	Disimpan otomatis {when} · {n} bingkai
+@plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	Disimpan otomatis {when} · {n} bingkai · {scenes} adegan
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	Menghapus {n} panduan. {undo} untuk mengurungkan.
+@plural	Cleared {n} keyframe — {undo} to undo|Cleared {n} keyframes — {undo} to undo	Menghapus {n} keyframe — {undo} untuk mengurungkan
+@plural	Cleared {n} recent file|Cleared {n} recent files	Menghapus {n} berkas terbaru
+@plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	Klik kanal untuk menambah titik (hingga {max}), seret titik untuk membentuk volume, klik kanan untuk menghapusnya. {n} titik.
+@plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	Menyalin {n} elemen. Tempel di Tempat ({key}) mengembalikan setiap elemen ke keyframe-nya.
+@plural	Copied {n} filter.|Copied {n} filters.	Menyalin {n} filter.
+@plural	Copied {n} frame|Copied {n} frames	Menyalin {n} bingkai
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	Menyalin {n} bingkai — {undo} untuk mengurungkan
+@plural	Curved · {n} segment|Curved · {n} segments	Melengkung · {n} segmen
+@plural	Custom ({n} point)|Custom ({n} points)	Kustom ({n} titik)
+@plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	Memotong {n} elemen dari bingkai di antara penanda. {undo} untuk mengurungkan.
+@plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	Memotong {n} bingkai — {undo} untuk mengurungkan
+@plural	Delete Point|Delete Points	Hapus Titik
+@plural	Deleted {n} element on the frames between the markers. {undo} to undo.|Deleted {n} elements on the frames between the markers. {undo} to undo.	Menghapus {n} elemen pada bingkai di antara penanda. {undo} untuk mengurungkan.
+@plural	Deleted {n} element — {undo} to undo|Deleted {n} elements — {undo} to undo	Menghapus {n} elemen — {undo} untuk mengurungkan
+@plural	Deleted {n} point from the motion path. {undo} to undo.|Deleted {n} points from the motion path. {undo} to undo.	Menghapus {n} titik dari jalur gerak. {undo} untuk mengurungkan.
+@plural	Deleted {n} point from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.|Deleted {n} points from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.	Menghapus {n} titik dari jalur gerak; ujungnya tetap, karena di situlah gerakan dimulai dan berakhir. {undo} untuk mengurungkan.
+@plural	Deleted {n} point. {undo} to undo.|Deleted {n} points. {undo} to undo.	Menghapus {n} titik. {undo} untuk mengurungkan.
+@plural	Deleted {n} point; kept {kept} where three or more lines meet. {undo} to undo.|Deleted {n} points; kept {kept} where three or more lines meet. {undo} to undo.	Menghapus {n} titik; {kept} dipertahankan di tempat tiga garis atau lebih bertemu. {undo} untuk mengurungkan.
+@plural	Doesn't run: {n} problem|Doesn't run: {n} problems	Tidak berjalan: {n} masalah
+@plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	Menghapus semua di bingkai {frame} ({n} elemen). {undo} untuk mengurungkan.
+@plural	Exported {n} frame to {path} ({columns}×{rows} grid) and its frame map {map}|Exported {n} frames to {path} ({columns}×{rows} grid) and its frame map {map}	Mengekspor {n} bingkai ke {path} (kisi {columns}×{rows}) dan peta bingkainya {map}
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	Mengekspor {path} ({n} bingkai, {kb} KB).
+@plural	Exported {path} ({n} frame, {kb} KB): open it in a web browser.|Exported {path} ({n} frames, {kb} KB): open it in a web browser.	Mengekspor {path} ({n} bingkai, {kb} KB): buka di browser web.
+@plural	Exported {path} ({n} frame, {layers} layers).|Exported {path} ({n} frames, {layers} layers).	Mengekspor {path} ({n} bingkai, {layers} lapisan).
+@plural	Folder · {n} item|Folder · {n} items	Folder · {n} item
+@plural	Folder · {n} layer|Folder · {n} layers	Folder · {n} lapisan
+@plural	Group of {n} item|Group of {n} items	Grup {n} item
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	Menggabungkan {n} tween gerak menjadi satu — {undo} untuk mengurungkan
+@plural	Moved {frames} {n} layer down — {undo} to undo|Moved {frames} {n} layers down — {undo} to undo	Memindahkan {frames} {n} lapisan ke bawah — {undo} untuk mengurungkan
+@plural	Moved {frames} {n} layer up — {undo} to undo|Moved {frames} {n} layers up — {undo} to undo	Memindahkan {frames} {n} lapisan ke atas — {undo} untuk mengurungkan
+@plural	Moved {n} frame by {by} — {undo} to undo|Moved {n} frames by {by} — {undo} to undo	Memindahkan {n} bingkai sebanyak {by} — {undo} untuk mengurungkan
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	Memindahkan {n} keyframe properti sebanyak {by} bingkai — {undo} untuk mengurungkan
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	Memindahkan {n} keyframe properti — {undo} untuk mengurungkan
+@plural	Paste {n} Filter|Paste {n} Filters	Tempel {n} Filter
+@plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	Menempel di tempat ke {n} keyframe. {undo} untuk mengurungkan.
+@plural	Pasted {n} frame — {undo} to undo|Pasted {n} frames — {undo} to undo	Menempel {n} bingkai — {undo} untuk mengurungkan
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	Menempatkan {n} berkas di {layer} pada bingkai {frame} — {undo} untuk mengurungkan
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	Menempatkan {n} berkas di {layer} pada bingkai {frame}, dalam keyframe baru — {undo} untuk mengurungkan
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	Menempatkan {n} berkas di {layer} pada bingkai {frame}, di tengah tampilan — {undo} untuk mengurungkan
+@plural	Plays its {n}-frame timeline on a loop from when it appears.|Plays its {n}-frame timeline on a loop from when it appears.	Memutar linimasa {n} bingkainya secara berulang sejak muncul.
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	Publikasi dibatalkan setelah {n} format
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	Publikasikan {n} format yang aktif
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	Mempublikasikan {n} format ({files} berkas)
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	Mempublikasikan {n} format; {failed} gagal. Laporan menjelaskan alasannya.
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	Mempublikasikan {n} format; {skipped} dilewati (lihat laporan)
+@plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	Menghapus {n} bingkai — {undo} untuk mengurungkan
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	Mengganti {n} tempat — {undo} untuk mengurungkan
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	Mengganti {n} tempat, {skipped} dibiarkan seperti semula — {undo} untuk mengurungkan
+@plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	Atur ulang {n} pintasan yang diubah ke bawaan?
+@plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	Memilih {n} elemen pada bingkai di antara penanda
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	Panggung · alat {tool} · bingkai {frame} · {n} elemen dipilih
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	Panggung · alat {tool} · bingkai {frame} · {n} elemen dipilih {on_layers}
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	Meregangkan tween menjadi {n} bingkai, kuncinya proporsional — {undo} untuk mengurungkan
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	Tulang menggerakkan {n} titik. {undo} untuk mengurungkan goresan.
+@plural	The first {n} result|The first {n} results	{n} hasil pertama
+@plural	The first {n} row|The first {n} rows	{n} baris pertama
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	Rentang ini {n} bingkai panjangnya — {undo} untuk mengurungkan
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	Mengambil {n} titik dari tulang; ia mengikuti {bound} titik.
+@plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	aliran yang diulang pada rentang {n} bingkainya
+@plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	aliran, dalam rentang {n} bingkainya
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	diulang sampai akhir film, {n} bingkai aktif
+@plural	on {n} layer|on {n} layers	pada {n} lapisan
+@plural	played {n} time|played {n} times	diputar {n} kali
+@plural	used {n} time|used {n} times	dipakai {n} kali
+@plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{first}–{last} dari {n} lapisan
+@plural	{name} and {n} more|{name} and {n} more	{name} dan {n} lainnya
+@plural	{n} command is scriptable with anima-cli|{n} commands are scriptable with anima-cli	{n} perintah dapat ditulis skripnya dengan anima-cli
+@plural	{n} day ago|{n} days ago	{n} hari lalu
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} easing, di menu easing
+@plural	{n} element|{n} elements	{n} elemen
+@plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	{n} elemen dalam folder baru dengan {layers} lapisan dan satu masker.
+@plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	{n} elemen dalam folder baru dengan {layers} lapisan dan {masks} masker.
+@plural	{n} element on a new layer.|{n} elements on a new layer.	{n} elemen pada lapisan baru.
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	{n} elemen pada bingkai {frame}
+@plural	{n} element {on_layers}|{n} elements {on_layers}	{n} elemen {on_layers}
+@plural	{n} engine command — all available headless via anima-cli.|{n} engine commands — all available headless via anima-cli.	{n} perintah mesin — semuanya tersedia tanpa antarmuka melalui anima-cli.
+@plural	{n} file|{n} files	{n} berkas
+@plural	{n} format on|{n} formats on	{n} format aktif
+@plural	{n} frame|{n} frames	{n} bingkai
+@plural	{n} frame before and after the playhead|{n} frames before and after the playhead	{n} bingkai sebelum dan sesudah kepala putar
+@plural	{n} frame script doesn't run|{n} frame scripts don't run	{n} skrip bingkai tidak berjalan
+@plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} bingkai · {secs} s
+@plural	{n} h ago|{n} h ago	{n} j lalu
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} kunci · {by} bingkai → bingkai {frame}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	{n} rentang keyframe pada {name}
+@plural	{n} line|{n} lines	{n} baris
+@plural	{n} min ago|{n} min ago	{n} mnt lalu
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	{n} elemen lainnya tidak tercantum: pilih di panggung, atau gunakan Pilih Semua atau Cari
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	{n} rentang lainnya tidak tercantum: pergi ke sana dengan , dan . atau Home dan End
+@plural	{n} plug-in installed|{n} plug-ins installed	{n} plug-in terpasang
+@plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	{n} plug-in terpasang; {failed} tidak dapat dimuat
+@plural	{n} point|{n} points	{n} titik
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} titik kini hanya mengikuti tulang ini; ia menggerakkan {bound} titik.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} titik kini berbagi tulang; ia menggerakkan {bound} titik.
+@plural	{n} result|{n} results	{n} hasil
+@plural	{n} row|{n} rows	{n} baris
+@plural	{n} second|{n} seconds	{n} detik
+@plural	{n} silenced this session|{n} silenced this session	{n} dibisukan pada sesi ini
+@plural	{n} unused item selected|{n} unused items selected	{n} item tidak terpakai dipilih
+@plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} bingkai kunci
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · {n} elemen dipilih
+@plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Ánima tidak tertutup dengan benar terakhir kali. Dokumen ini memiliki perubahan yang belum disimpan:
+	? Help for {panel}	? Bantuan untuk {panel}
+	A bone ends on another symbol instance or a shape: release over the one it should move.	Sebuah tulang berakhir pada instance simbol atau bentuk lain: lepaskan di atas yang seharusnya digerakkan.
+	A solid colour, from clear to opaque	Warna padat, dari bening hingga buram
+	Add from File…	Tambah dari Berkas…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	Menambah tulang dari bentuk ke instance: ia mengikuti tulang bentuk. Seret tulang atau instance dengan alat Seleksi untuk mengatur pose bersama. {undo} untuk mengurungkan.
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	Menambah tulang ke bentuk: ia bergerak sebagai satu kesatuan. Seret dari ujung tulang ini di dalam bentuk untuk memberinya tulang sendiri. {undo} untuk mengurungkan.
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	Menambah tulang. Seret tulang atau instance dengan alat Seleksi untuk mengatur pose kerangka. {undo} untuk mengurungkan.
+	Added “{name}” to your commands	Menambahkan “{name}” ke perintah Anda
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	Asisten dapat mengedit dokumen ini lewat port kontrol di komputer ini. Suntingannya langsung muncul di sini dan dapat diurungkan seperti milik Anda. Dimulai dengan --control; tutup Ánima untuk mematikannya.
+	Built on AniCraft, by the ArtCraft Team and its contributors.	Dibangun di atas AniCraft, oleh ArtCraft Team dan para kontributornya.
+	Built-in Presets	Preset Bawaan
+	Character position	Posisi karakter
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	Klik untuk kembali ke langkah ini · Ctrl+klik memilihnya untuk Simpan sebagai Perintah, Shift+klik untuk rentang
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	Titik warna {stop} dari {count} pada {at}%, alfa {alpha}%
+	Command {n}	Perintah {n}
+	Copied from Ánima	Disalin dari Ánima
+	Copy a saved command someone shared into your commands	Salin perintah tersimpan yang dibagikan seseorang ke perintah Anda
+	Ctrl+click steps to save them as a command	Ctrl+klik langkah untuk menyimpannya sebagai perintah
+	Delete this saved command's file (asks first)	Hapus berkas perintah tersimpan ini (akan bertanya dulu)
+	Deleted “{name}”	Menghapus “{name}”
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	Menyeret memilih bingkai. Untuk memindahkan keyframe, klik dulu, lalu seret.
+	Each object's centre	Pusat tiap objek
+	Each object's own point	Titik tiap objek sendiri
+	Each selected object turns, scales and skews about the centre of its own box	Tiap objek yang dipilih berputar, diskalakan, dan dimiringkan terhadap pusat kotaknya sendiri
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	Tiap objek yang dipilih berputar, diskalakan, dan dimiringkan di tempatnya: simbol atau grup terhadap titik registrasinya, yang lain terhadap pusatnya
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	Setiap langkah adalah pita warna isian, makin jauh makin pudar. Paling baik pada isian tanpa garis tepi.
+	Expand Fill	Perluas Isian
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	Warna isian: klik untuk memilih warna dan kejernihannya. Setiap titik gradien punya warnanya sendiri.
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	Isian: klik untuk warna dan kejernihannya, atau isian gradien atau bitmap
+	First-line indent	Indentasi baris pertama
+	Give it a key in Keyboard Shortcuts	Beri kunci di Pintasan Keyboard
+	Help for This	Bantuan untuk Ini
+	Hide all layers	Sembunyikan semua lapisan
+	Holds each key until the next one (no ease)	Menahan setiap kunci sampai kunci berikutnya (tanpa easing)
+	How far the fill's edge moves, in stage pixels	Seberapa jauh tepi isian bergerak, dalam piksel panggung
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	Tepi lembut terdiri dari berapa pita: makin banyak makin halus, tetapi makin banyak bentuk yang harus digambar
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	Seberapa kuat lapisan ini tampil, di film dan setiap ekspor. Gambarnya memudar bersamaan, sehingga bagian yang tumpang tindih tidak tembus satu sama lain; folder memudarkan lapisan di dalamnya
+	How wide the soft edge is, in stage pixels	Seberapa lebar tepi lembut, dalam piksel panggung
+	Indent	Indentasi
+	Inset	Sisipan
+	It runs on whatever is selected when you choose it in the Commands menu.	Ia berjalan pada apa pun yang dipilih saat Anda memilihnya di menu Perintah.
+	Keep the picked steps as a command in the Commands menu, to run on any selection	Simpan langkah yang dipilih sebagai perintah di menu Perintah, untuk dijalankan pada pilihan apa pun
+	Layer opacity	Opasitas lapisan
+	Layer opacity (percent)	Opasitas lapisan (persen)
+	Left margin	Margin kiri
+	Lock all layers	Kunci semua lapisan
+	Lock scale	Kunci skala
+	Main menu	Menu utama
+	Manage Saved Commands	Kelola Perintah Tersimpan
+	Move “{name}” down	Pindahkan “{name}” ke bawah
+	Move “{name}” up	Pindahkan “{name}” ke atas
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	Belum ada perintah tersimpan. Pilih langkah di panel Riwayat (Ctrl+klik), lalu Simpan sebagai Perintah: langkah itu akan dijalankan lagi pada pilihan sebagai satu langkah urung.
+	No saved commands yet: pick steps in the History panel and Save As Command	Belum ada perintah tersimpan: pilih langkah di panel Riwayat lalu Simpan sebagai Perintah
+	Number of steps	Jumlah langkah
+	Opened the user guide at “{section}”	Membuka panduan pengguna di “{section}”
+	Opened the user guide's search in your browser	Membuka pencarian panduan pengguna di browser Anda
+	Or click anything on the stage to take its colour.	Atau klik apa pun di panggung untuk mengambil warnanya.
+	Pasted image	Gambar ditempel
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	Menempel gambar yang disalin ({w} × {h} px) — {undo} untuk mengurungkan
+	Pick for Save As Command	Pilih untuk Simpan sebagai Perintah
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	Pilih langkah yang akan disimpan terlebih dahulu: Ctrl+klik di panel Riwayat (Shift+klik untuk memilih rentang).
+	Picked {colour} from the stage.	Mengambil {colour} dari panggung.
+	Pivot	Poros
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	Pratinjau melalui kamera aktif, tetapi lapisan kamera tersembunyi. Tampilkan lapisannya untuk melihat melaluinya.
+	Put the transformation point back at the centre	Kembalikan titik transformasi ke pusat
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	Kontrol jarak jauh nonaktif: port {port} sedang dipakai atau tidak diizinkan ({reason}). Apakah ada Ánima lain yang sudah terbuka dengan kontrol jarak jauh?
+	Remote control is off: {reason}	Kontrol jarak jauh nonaktif: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	Kontrol jarak jauh aktif, tetapi tokennya tidak dapat disimpan ({reason}); atur ANIMA_CONTROL_TOKEN untuk asisten.
+	Remote control on (port {port})	Kontrol jarak jauh aktif (port {port})
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	Menghapus tulang ini dan tulang di bawahnya; apa yang mereka gerakkan tetap di tempatnya, pada lapisan tersendiri
+	Rename “{name}”	Ganti nama “{name}”
+	Reset Workspace	Atur Ulang Ruang Kerja
+	Reset transformation point	Atur ulang titik transformasi
+	Resize the layer names and the frames	Ubah ukuran nama lapisan dan bingkai
+	Right margin	Margin kanan
+	Run it on the selection (one undo step)	Jalankan pada pilihan (satu langkah urung)
+	Run “{name}”	Jalankan “{name}”
+	Save As Command	Simpan sebagai Perintah
+	Save As Command…	Simpan sebagai Perintah…
+	Saved command name	Nama perintah tersimpan
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	Perintah tersimpan disimpan dalam sebuah folder di komputer Anda: simpan di aplikasi desktop.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	Perintah tersimpan adalah berkas JSON kecil: bagikan dengan mengirimkannya; Perintah › Jalankan Perintah… menjalankan berkas tanpa menambahkannya.
+	Saved “{name}”: find it at the end of the Commands menu	Tersimpan “{name}”: temukan di akhir menu Perintah
+	Search the User Guide	Cari di Panduan Pengguna
+	Shortcut for “{name}”	Pintasan untuk “{name}”
+	Shortcut…	Pintasan…
+	Show all layers	Tampilkan semua lapisan
+	Show all layers as artwork	Tampilkan semua lapisan sebagai gambar
+	Show all layers as outlines	Tampilkan semua lapisan sebagai garis tepi
+	Show the built-in preset {name}	Tampilkan preset bawaan {name}
+	Soften Fill Edges	Lembutkan Tepi Isian
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	Mulai tulang di dalam bentuk, atau pada instance simbol dan seret ke instance atau bentuk yang digerakkannya.
+	Steps	Langkah
+	Stop {n}	Titik henti {n}
+	Stroke colour: click to pick the colour and how clear it is	Warna goresan: klik untuk memilih warna dan kejernihannya
+	Stroke width: drag all the way down for a hairline	Lebar goresan: seret sampai paling bawah untuk garis tipis
+	Text: at the caret	Teks: pada kursor
+	The characters differ here; it shows the first one's. A change applies to all of them	Karakter di sini berbeda; yang ditampilkan adalah milik yang pertama. Perubahan berlaku untuk semuanya
+	The copied picture could not be pasted: {error}	Gambar yang disalin tidak dapat ditempel: {error}
+	The fill grows by the distance; its corners round	Isian membesar sejauh jarak itu; sudutnya membulat
+	The fill shrinks by the distance; its corners stay sharp	Isian menyusut sejauh jarak itu; sudutnya tetap tajam
+	The selected objects turn, scale and skew together, as one arrangement	Objek yang dipilih berputar, diskalakan, dan dimiringkan bersama, sebagai satu susunan
+	The soft edge is added round the fill	Tepi lembut ditambahkan di sekeliling isian
+	The soft edge is taken from the fill, which keeps its size	Tepi lembut diambil dari isian, yang tetap ukurannya
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	Titik transformasi (lingkaran putih yang ditampilkan Transformasi Bebas): tempat instance ini berputar, diskalakan, dan dimiringkan di panggung, di sini dan dalam tween. Seret lingkaran dengan Transformasi Bebas, atau atur di sini
+	The whole selection	Seluruh pilihan
+	Transform about	Transformasi terhadap
+	Transformation origin: {mode}.	Asal transformasi: {mode}.
+	Transformation point X	Titik transformasi X
+	Transformation point Y	Titik transformasi Y
+	Type on the stage (or double-click the text); select characters to style them on their own	Ketik di panggung (atau klik dua kali teks); pilih karakter untuk memberi gaya secara terpisah
+	Unlock all layers	Buka kunci semua lapisan
+	Unpick Step	Batalkan Pilihan Langkah
+	Unpick every step	Batalkan pilihan setiap langkah
+	Untick one to hide it from this menu	Hapus centang untuk menyembunyikannya dari menu ini
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	Terhadap apa beberapa objek yang dipilih ditransformasi. Beri Ubah › Transformasi › Asal Transformasi Berikutnya sebuah kunci di editor pintasan untuk mengubahnya dari keyboard.
+	What several selected objects are transformed about. {key} moves to the next choice.	Terhadap apa beberapa objek yang dipilih ditransformasi. {key} berpindah ke pilihan berikutnya.
+	Where the characters link to in SVG and other exports; empty for no link	Tautan karakter di SVG dan ekspor lain; kosongkan jika tidak ada tautan
+	Yours	Milik Anda
+	Zoom presets	Preset zoom
+	can't be kept: {why}	tidak dapat disimpan: {why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file} bukan perintah tersimpan: {why}
+	{filter}: {colour}	{filter}: {colour}
+	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
+	{name} — Edited	{name} — Disunting
+	{row} · {percent} % opacity	{row} · opasitas {percent} %
+	…	…

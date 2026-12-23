@@ -369,3 +369,8 @@ Letra (`es`): the accessibility checker's findings and advice added on 2026-12-2
 Letra (`es`): sixteen rows for proofing, fonts, Markdown, bullets and dialogs added on 2026-12-22, AI-assisted, not reviewed by a native speaker.
 
 Papel (22 locales): sentences left in English (folder search, large files, recent files) translated on 2026-12-22, AI-assisted, not reviewed by native speakers.
+
+## Ánima: new interface languages
+
+The `anima.tsv` catalogs in every language but Spanish listed for Ánima (28 of them) were written from the plain meaning of the English with Claude
+(Anthropic), AI-assisted. No native speaker has reviewed them yet.

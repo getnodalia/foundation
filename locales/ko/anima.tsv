@@ -1,0 +1,2502 @@
+# Korean (ko) interface catalog for Ánima.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+# See docs/catalog-format.md.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	$1 puts back a group	$1: 그룹 되돌리기
+	// Type or paste a frame script	// 프레임 스크립트를 입력하거나 붙여 넣기
+	1 minute	1분
+	10 minutes	10분
+	100 %: as wide as it is tall. Less flattens the tip, for calligraphic strokes	100 %: 높이와 같은 너비. 값을 낮추면 끝이 납작해져 캘리그래피 선에 적합합니다
+	2 minutes	2분
+	30 seconds	30초
+	32-bit float	32비트 부동 소수점
+	5 minutes	5분
+	9-Slice Scaling	9-슬라이스 크기 조정
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	30 fps, 15초 길이의 1080 × 1080 게시물. 세이프 마진과 삼분할선을 가이드 레이어에 배치
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	30 fps, 15초 길이의 1080 × 1920 스토리. 앱이 가리는 영역을 가이드 레이어에 표시
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	24 fps, 10초 길이의 1920 × 1080 타이틀 카드. 타이틀 세이프 영역과 하단 띠를 가이드 레이어에 배치
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	24 fps, 15초 길이의 300 × 250 웹 배너. 세이프 영역을 가이드 레이어에 배치
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	24 fps, 15초 길이의 728 × 90 웹 배너. 세이프 영역을 가이드 레이어에 배치
+	A Lottie animation (JSON) for web and apps.	웹과 앱용 Lottie 애니메이션(JSON)입니다.
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	얼굴 가이드에 배치되는, 다시 그릴 수 있도록 라벨이 붙은 입 모양 10가지의 입 그래픽 심볼
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	24 fps, 24프레임 동안 튀는 공. 바닥선과 높이선 위에 최고점, 접촉, 찌그러짐, 반동, 정점 키프레임
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	비트맵 채우기는 스와치가 될 수 없습니다. 스와치에는 색과 그라데이션만 저장됩니다.
+	A black stroke and a white fill	검은색 선과 흰색 채우기
+	A bone ends on another symbol instance: release over the instance it should move.	본의 끝을 다른 심볼 인스턴스에 연결합니다. 움직일 인스턴스 위에서 마우스를 놓으세요.
+	A broad stroke with a ragged, worn edge.	거칠고 닳은 가장자리의 굵은 선.
+	A change takes effect the next time Ánima starts.	변경 사항은 Ánima를 다음에 시작할 때 적용됩니다.
+	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	변경 사항은 Ánima를 다음에 시작할 때 적용됩니다. 방식이 작동하지 않으면 Ánima는 다음 방식으로 시작합니다.
+	A chisel-tipped marker of one width, whatever the pressure.	압력과 관계없이 일정한 너비로 그리는 끌 모양 마커.
+	A file with this name is already there. Replace it? This can't be undone.	같은 이름의 파일이 이미 있습니다. 바꾸시겠습니까? 이 작업은 되돌릴 수 없습니다.
+	A flat nib at 45°: thick and thin strokes by direction.	45° 평평한 펜촉. 방향에 따라 굵고 가는 선이 됩니다.
+	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	프레임 스크립트: 무비가 재생되는 동안 실행됩니다. 액션 패널(F9)에서 키프레임에 대해 선택하세요
+	A leaning pen paints wider, up to twice as wide lying flat	펜을 기울이면 더 넓게 그려지며, 눕히면 최대 두 배 너비가 됩니다
+	A light touch already paints wide	가볍게 대도 이미 넓게 그려집니다
+	A line whose width you can shape with the Width tool.	너비 도구로 두께를 조절할 수 있는 선.
+	A list of actions, in order	순서대로 실행되는 액션 목록
+	A menu entry of Ánima's name that Ánima didn't add is there; it is left as it is	Ánima가 추가하지 않은 Ánima 이름의 메뉴 항목이 있습니다. 그대로 둡니다
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	거친 종이 위의 숯처럼 종이 결이 물감을 통해 비칩니다. 결은 스테이지에 고정되어 겹친 선들이 같은 결을 공유합니다
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	h.llo 또는 \\d+ 같은 패턴(Rust 정규식 문법, 선형 시간에 실행)
+	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	고정된 본과 그 본이 매달린 상위 본은 아래 본을 드래그해도 제자리에 머뭅니다
+	A recovery copy of your unsaved work. If Ánima closes unexpectedly, the next start offers it back.	저장되지 않은 작업의 복구용 사본입니다. Ánima가 예기치 않게 종료되면 다음 시작 때 복구를 제안합니다.
+	A round brush that swells from a point and thins back to one.	한 점에서 부풀었다가 다른 점에서 가늘어지는 둥근 브러시.
+	A round eraser	둥근 지우개
+	A round or oval tip	둥근 또는 타원형 끝
+	A script runs only when all of it is in the ActionScript 3.0 subset Ánima runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	스크립트는 전체가 Ánima가 실행하는 ActionScript 3.0 하위 집합에 포함될 때만 실행됩니다: 타임라인 제어(stop, play, 프레임 또는 라벨로 이동), 마우스 리스너, trace, 이름이 지정된 인스턴스의 x, y, alpha, visible, rotation, scale 설정. 그 전까지는 작성된 그대로 보관되며 실행되지 않습니다.
+	A short animation to look at and take apart	살펴보고 분해해 볼 수 있는 짧은 애니메이션
+	A smooth inking line that follows a light touch and tapers at both ends.	가벼운 터치를 따르고 양 끝이 가늘어지는 부드러운 잉크 선.
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	종이 결이 비치는 부드럽고 넓은 선. 펜의 기울기를 따릅니다.
+	A sound keeps at least one point	사운드에는 최소 한 개의 점이 남습니다
+	A square eraser	사각 지우개
+	A square or flat tip	사각형 또는 평평한 끝
+	A template called “{name}” is in this category already: saving asks to replace it.	이 범주에 이미 “{name}” 템플릿이 있습니다. 저장하면 바꿀지 묻습니다.
+	A thin line with short tapered ends; it takes a firm press to paint wide.	짧게 가늘어지는 끝을 가진 가는 선. 넓게 그리려면 세게 눌러야 합니다.
+	ANIMA_STAGE_RENDERER is set, and it takes precedence over this choice.	ANIMA_STAGE_RENDERER가 설정되어 있으며 이 선택보다 우선합니다.
+	About Ánima	Ánima 정보
+	ActionScript 1.0 & 2.0	ActionScript 1.0 & 2.0
+	ActionScript 3.0	ActionScript 3.0
+	Actions Panel	액션 패널
+	Actions…	액션…
+	Actual size (100%)	실제 크기(100%)
+	Add Anchor Point	앵커 포인트 추가
+	Add Bone	본 추가
+	Add Bone in Shape	셰이프에 본 추가
+	Add Camera	카메라 추가
+	Add Classic Motion Guide	클래식 모션 가이드 추가
+	Add Colour Effect	색 효과 추가
+	Add Corner Point	코너 포인트 추가
+	Add Ease Point	이즈 포인트 추가
+	Add Envelope Point	엔벨로프 포인트 추가
+	Add Guide…	가이드 추가…
+	Add Motion Path Point	모션 경로 포인트 추가
+	Add Shape Hint	셰이프 힌트 추가
+	Add Swatch	스와치 추가
+	Add Warp Mesh	워프 메시 추가
+	Add Warp Pin	워프 핀 추가
+	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	프레임 {frame}에서 오브젝트가 있는 위치에 포인트를 추가하고 고정합니다. 지금은 아무것도 움직이지 않으며, 경로를 어떻게 편집하든 오브젝트는 그 시점에 이 포인트를 통과합니다
+	Add a shortcut	단축키 추가
+	Add a shortcut for {action}	{action}의 단축키 추가
+	Add a {property} keyframe at frame {frame}	프레임 {frame}에 {property} 키프레임 추가
+	Add action	액션 추가
+	Add another shortcut	다른 단축키 추가
+	Add another shortcut for {action}	{action}의 다른 단축키 추가
+	Add camera	카메라 추가
+	Add colour stop	색 정지점 추가
+	Add event	이벤트 추가
+	Add filter	필터 추가
+	Add guide	가이드 추가
+	Add the copied filters after these	복사한 필터를 이 필터 뒤에 추가
+	Add the fill as a swatch	채우기를 스와치로 추가
+	Add the presets in a filter preset file (.json)	필터 프리셋 파일(.json)의 프리셋 추가
+	Add the stroke colour as a swatch	선 색을 스와치로 추가
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	스와치 파일(.json) 또는 GIMP 팔레트(.gpl)의 스와치 추가
+	Add to / remove from selection	선택에 추가/선택에서 제거
+	Add to Applications Menu	애플리케이션 메뉴에 추가
+	Add to Menu	메뉴에 추가
+	Add {what} to the Library	{what}을(를) 라이브러리에 추가
+	Add {what} to “{folder}”	{what}을(를) “{folder}”에 추가
+	Add Ánima to your applications menu?	Ánima를 애플리케이션 메뉴에 추가하시겠습니까?
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	셰이프 안에 본을 추가했습니다. 점들은 가장 가까운 본을 따릅니다. 선택 도구로 본을 드래그해 구부리거나 바인드 도구로 점을 조정하세요. {undo}로 실행 취소.
+	Added a camera. Drag on the stage to pan it, turn it with the round handle, zoom with the wheel. {undo} to undo.	카메라를 추가했습니다. 스테이지에서 드래그해 이동하고, 둥근 핸들로 회전하며, 휠로 확대/축소하세요. {undo}로 실행 취소.
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	가이드를 추가했습니다. 선택 도구로 드래그해 이동하거나 눈금자 위로 다시 끌면 삭제됩니다. {undo}로 실행 취소.
+	Added a point to the motion path. {undo} to undo.	모션 경로에 포인트를 추가했습니다. {undo}로 실행 취소.
+	Added a point. {undo} to undo.	포인트를 추가했습니다. {undo}로 실행 취소.
+	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	셰이프 힌트 {letter}를 추가했습니다. 여기 가장자리로 드래그한 다음, 트윈의 마지막 키프레임에서 대응하는 가장자리로 드래그하세요.
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	그래픽 심볼 “{name}”을(를) 라이브러리에 추가했습니다. 스테이지로 드래그해 배치하세요.
+	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	추가됨: 메뉴에서 이 AppImage를 실행하며 .anima, .fla, .xfl 파일을 엽니다
+	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	활성 레이어의 보기 중앙에 추가합니다(Enter 또는 스테이지로 드래그)
+	Adds the brushes in a brush set file to yours	브러시 세트 파일의 브러시를 내 브러시에 추가합니다
+	Adjust Color	색 조정
+	Adjust colour	색 조정
+	Advertising	광고
+	After	이후
+	After colour	이후 색
+	Agent / contributor guide	에이전트/기여자 가이드
+	Align centre	가운데 맞춤
+	Align on Multiple Frames	여러 프레임에서 정렬
+	Align to Stage On / Off	스테이지에 맞춤 켜기/끄기
+	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	선택 영역의 경계 대신 스테이지에 맞춰 정렬합니다(단일 셰이프는 항상 스테이지에 정렬됩니다)
+	Align: to stage	정렬: 스테이지 기준
+	Align: to the selection	정렬: 선택 영역 기준
+	All scenes	모든 씬
+	Allow Smoothing	스무딩 허용
+	Allow smoothing	스무딩 허용
+	Alpha multiplier	알파 배율
+	Alpha offset	알파 오프셋
+	Alpha: 0 % is clear, 100 % opaque	알파: 0 %는 투명, 100 %는 불투명
+	Also morphs one shape into another	셰이프를 다른 셰이프로 모프할 수도 있습니다
+	Always Show Markers	마커 항상 표시
+	Always render off the UI thread. The window never waits; the picture can trail by a frame.	항상 UI 스레드 밖에서 렌더링합니다. 창은 기다리지 않으며, 화면은 한 프레임 늦게 따라올 수 있습니다.
+	Always snap	항상 스냅
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	24 fps, 2초 길이의 800 × 800 루프. 첫 프레임, 중간 프레임, 마지막 프레임에 표시를 하고 중앙에 십자선 표시
+	An animated GIF, with exact frame timing.	정확한 프레임 타이밍의 애니메이션 GIF.
+	An animated PNG: full colour and real transparency, for the web and chat apps.	애니메이션 PNG: 전체 색상과 실제 투명도를 지원하며 웹과 채팅 앱용입니다.
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	애니메이션 WebP(무손실): 전체 색상과 실제 투명도를 지원하며 PNG보다 작습니다.
+	An entry point of a frame-script plug-in (WebAssembly)	프레임 스크립트 플러그인의 진입점(WebAssembly)
+	An export format: find it in File › Export	내보내기 형식: 파일 › 내보내기에서 찾을 수 있습니다
+	An Ánima document, or an Animate .fla or .xfl	Ánima 문서 또는 Animate의 .fla 또는 .xfl
+	Anchor Markers	앵커 마커
+	Animate each property on its own curve	각 속성을 개별 곡선으로 애니메이션
+	Animate this span's object property by property	이 구간의 오브젝트를 속성별로 애니메이션
+	Animate this span's object property by property (edit the curves in the Motion Editor)	이 구간의 오브젝트를 속성별로 애니메이션(곡선은 모션 에디터에서 편집)
+	Animated GIF	애니메이션 GIF
+	Animated PNG	애니메이션 PNG
+	Animated WebP	애니메이션 WebP
+	Animator	애니메이터
+	Any colour: hue, saturation and brightness	임의의 색: 색상, 채도, 명도
+	Applications Menu Status	애플리케이션 메뉴 상태
+	Applications menu	애플리케이션 메뉴
+	Applied the preset “{name}” — {undo} to undo	프리셋 “{name}”을(를) 적용했습니다 — {undo}로 실행 취소
+	Apply Filter Preset	필터 프리셋 적용
+	Apply Style	스타일 적용
+	Apply Swatch	스와치 적용
+	Apply a preset	프리셋 적용
+	Apply to Fill	채우기에 적용
+	Apply to Stroke	선에 적용
+	Apply: {filters} (replaces the filters)	적용: {filters}(필터를 대체)
+	Architecture philosophy	아키텍처 철학
+	Armature	아마추어
+	Armature layer	아마추어 레이어
+	Armatures	아마추어
+	Arrow keys	화살표 키
+	Artwork on Multiple Frames	여러 프레임의 아트워크
+	Ascending: click for descending	오름차순: 클릭하면 내림차순
+	Asset Warp	에셋 워프
+	At the centre of the view, on the active layer (Enter; or drag onto the stage)	활성 레이어의 보기 중앙에(Enter 또는 스테이지로 드래그)
+	Attach	연결
+	Attach Layer to Camera	레이어를 카메라에 연결
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	레이어를 카메라에 연결: 카메라가 움직여도 레이어는 화면상의 위치에 그대로 있습니다
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	레이어를 카메라에 연결: 카메라가 움직여도 레이어는 화면상의 위치에 그대로 있습니다(타이틀, HUD)
+	Attach Text to Path	텍스트를 경로에 연결
+	Attach layer to camera	레이어를 카메라에 연결
+	Attach to Path	경로에 연결
+	Attach to Path cancelled.	경로 연결이 취소되었습니다.
+	Attach {layer} to camera	{layer}을(를) 카메라에 연결
+	Attach {name} to camera	{name}을(를) 카메라에 연결
+	Audio Scrubbing	오디오 스크럽
+	Audio scrubbing	오디오 스크럽
+	Autosave	자동 저장
+	Autosave Now	지금 자동 저장
+	Autosave after this many changes	이 횟수만큼 변경된 후 자동 저장
+	Autosave every	자동 저장 간격
+	Autosave failed: {error}. Save your work to be safe; Ánima will keep trying.	자동 저장 실패: {error}. 안전을 위해 작업을 저장하세요. Ánima는 계속 시도합니다.
+	Autosave is off on this system, so there is nothing to recover	이 시스템에서는 자동 저장이 꺼져 있어 복구할 것이 없습니다
+	Autosave is off: this system has no settings folder	자동 저장이 꺼져 있습니다: 이 시스템에는 설정 폴더가 없습니다
+	Autosave is off: {error}	자동 저장이 꺼져 있습니다: {error}
+	Back	뒤로
+	Back to lines of text, where the text starts	텍스트가 시작되는 위치에 맞춰 줄 단위 보기로 되돌리기
+	Back to the default ({keys})	기본값으로 되돌리기({keys})
+	Back to the document	문서로 돌아가기
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	스테이지를 원래 상태로 되돌리기: 가운데, 100 %, 회전 없음, 색 효과 없음
+	Back to the straight path the X and Y curves trace	X와 Y 곡선이 따라가는 직선 경로로 되돌리기
+	Back to the theme's colours	테마 색으로 되돌리기
+	Back to the workspace as built or saved	만들었거나 저장했을 때의 작업 공간으로 되돌리기
+	Back to this symbol	이 심볼로 돌아가기
+	Before	이전
+	Before colour	이전 색
+	Bend	구부리기
+	Bend Segment	세그먼트 구부리기
+	Bevel	베벨
+	Bevel highlight colour	베벨 하이라이트 색
+	Bevel offset	베벨 오프셋
+	Bevel shadow colour	베벨 그림자 색
+	Bind	바인드
+	Bind Points	포인트 바인드
+	Bind Tool	바인드 도구
+	Bind tool	바인드 도구
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	셰이프의 모든 점을 가장 가까운 본에 다시 바인드하고, 바인드 도구로 한 변경은 취소합니다
+	Bit depth	비트 심도
+	Bitmap fill	비트맵 채우기
+	Bitmap fill: a Library image, tiled	비트맵 채우기: 라이브러리 이미지를 타일로 채움
+	Bitmap · {width}×{height}	비트맵 · {width}×{height}
+	Black and White	흑백
+	Blank Keyframe	빈 키프레임
+	Blending	블렌드
+	Blue keys are pinned motion path points: drag one to move its point	파란색 키는 고정된 모션 경로 포인트입니다. 드래그해 해당 포인트를 이동하세요
+	Blue multiplier	파랑 배율
+	Blue offset	파랑 오프셋
+	Blur X	X 흐림
+	Blur Y	Y 흐림
+	Bone	본
+	Bone Spring	본 스프링
+	Bone angle	본 각도
+	Bone weight at the point	포인트에서의 본 가중치
+	Bone: {name}	본: {name}
+	Bottom 9-slice guide	하단 9-슬라이스 가이드
+	Bounce	바운스
+	Bouncing ball	튀는 공
+	Box	상자
+	Break Apart	분리
+	Brush	브러시
+	Brush Library	브러시 라이브러리
+	Brush Presets	브러시 프리셋
+	Brush Size Down	브러시 크기 줄이기
+	Brush Size Up	브러시 크기 키우기
+	Brush Stroke	브러시 선
+	Brush angle	브러시 각도
+	Brush name	브러시 이름
+	Brush preset	브러시 프리셋
+	Brush roundness	브러시 둥근 정도
+	Brush set	브러시 세트
+	Brush size	브러시 크기
+	Brush size ({keys})	브러시 크기({keys})
+	Brush size {size} px	브러시 크기 {size} px
+	Brush smoothing	브러시 스무딩
+	Built on Ánima, by the ArtCraft Team and its contributors.	Ánima 기반, ArtCraft Team 및 기여자들이 제작했습니다.
+	Built-in	기본 제공
+	Built-in workspaces can be reset but not deleted	기본 제공 작업 공간은 초기화할 수 있지만 삭제할 수는 없습니다
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	기본 제공 작업 공간은 초기화할 수 있지만 삭제할 수는 없습니다. 작업 공간 저장…으로 나만의 작업 공간을 추가할 수 있습니다.
+	Button	버튼
+	Button (unnamed)	버튼(이름 없음)
+	Button “{name}”	버튼 “{name}”
+	Button: {name}	버튼: {name}
+	Buttons, movie clips and graphics	버튼, 무비 클립, 그래픽
+	CPU (GPU stopped)	CPU(GPU 중지됨)
+	CPU (GPU stopped; trying again soon)	CPU(GPU 중지됨; 곧 다시 시도)
+	CPU (GPU unavailable)	CPU(GPU 사용 불가)
+	CPU (reference)	CPU(기준)
+	CPU for {reason}	CPU 사용: {reason}
+	Camera	카메라
+	Camera Colour Effect	카메라 색 효과
+	Camera Info	카메라 정보
+	Camera X	카메라 X
+	Camera Y	카메라 Y
+	Camera colour effect style	카메라 색 효과 스타일
+	Camera layer	카메라 레이어
+	Camera rotation	카메라 회전
+	Camera view	카메라 보기
+	Camera zoom	카메라 확대/축소
+	Can be distant	멀리 떨어진 곳에도 둘 수 있음
+	Can't import {file}: {why}	{file}을(를) 가져올 수 없습니다: {why}
+	Can't open {file}: {why}	{file}을(를) 열 수 없습니다: {why}
+	Cancelled	취소됨
+	Cap	캡
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	아트워크의 긴 변을 따라 나뉘는 셀 수. 많을수록 더 부드럽게 구부러지고, 적을수록 빠릅니다
+	Centre	가운데
+	Chalk	분필
+	Changed the stroke's width. {undo} to undo.	선의 너비를 변경했습니다. {undo}로 실행 취소.
+	Changes apply to the selection and to new drawing.	변경 사항은 선택 영역과 새로 그리는 내용에 적용됩니다.
+	Change…	변경…
+	Character turnaround	캐릭터 턴어라운드
+	Charcoal	숯
+	Check Frame Script	프레임 스크립트 확인
+	Check again	다시 확인
+	Check for Updates…	업데이트 확인…
+	Checking for updates…	업데이트를 확인하는 중…
+	Choose a Library item.	라이브러리 항목을 선택하세요.
+	Choose a font	글꼴 선택
+	Choose a font the document's text uses.	문서의 텍스트가 사용할 글꼴을 선택하세요.
+	Choose a preset	프리셋 선택
+	Choose from the Library	라이브러리에서 선택
+	Choose which points of the shape follow this bone	이 본을 따를 셰이프의 점 선택
+	Circ	원형
+	Class	클래스
+	Classic Ease	클래식 이즈
+	Classic Ease {strength}	클래식 이즈 {strength}
+	Classic ease strength	클래식 이즈 강도
+	Classic tween	클래식 트윈
+	Clear Actions	액션 지우기
+	Clear Frame Script	프레임 스크립트 지우기
+	Clear Keyframe	키프레임 지우기
+	Clear Swatches	스와치 지우기
+	Clear on Multiple Frames	여러 프레임에서 지우기
+	Cleared keyframe — {undo} to undo	키프레임을 지웠습니다 — {undo}로 실행 취소
+	Clears every visible, unlocked layer at this frame, as double-clicking the Eraser tool does. You can undo it	지우개 도구를 더블 클릭했을 때처럼 이 프레임에서 보이고 잠기지 않은 모든 레이어를 지웁니다. 실행 취소할 수 있습니다
+	Click	클릭
+	Click a brush to draw with it in the Paint Brush.	브러시를 클릭하면 페인트 브러시로 그릴 수 있습니다.
+	Click a brush to paint with it in the Brush.	브러시를 클릭하면 그 브러시로 칠할 수 있습니다.
+	Click a fill or an enclosed area to pour it.	채우기 또는 닫힌 영역을 클릭해 채웁니다.
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	채우기를 클릭하면 색, 그라데이션, 비트맵을 가져옵니다(이후 페인트 버킷으로 칠함). 선을 클릭하면 색, 너비, 프로파일을 가져옵니다(이후 잉크 병으로 적용). 셰이프를 선택한 상태에서는 가져온 스타일이 적용됩니다. Shift+클릭은 다른 스와치에만 가져옵니다.
+	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	키를 클릭해 변경하거나 +를 눌러 추가하세요. 키를 우클릭하면 삭제됩니다. 변경 사항은 즉시 저장됩니다.
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	셰이프나 비트맵을 클릭해 핀을 꽂으세요(첫 핀은 워프 메시로 덮습니다). 핀을 드래그하면 다른 핀을 기준으로 아트워크가 구부러지며, 핀이 하나뿐이면 이동합니다. 핀을 클릭하고 Delete를 누르면 제거됩니다. 다른 프레임에서 옮긴 핀은 키가 되고, 핀은 트윈됩니다.
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	에셋 워프 도구로 셰이프나 비트맵을 클릭해 핀을 꽂으세요. 핀을 드래그해 다른 핀을 기준으로 구부립니다.
+	Click a shape to give it the current stroke colour and width.	셰이프를 클릭하면 현재 선 색과 너비가 적용됩니다.
+	Click a shape to give it this line.	셰이프를 클릭하면 이 선이 적용됩니다.
+	Click a shape to set the text along its outline. Esc cancels.	셰이프를 클릭하면 그 윤곽을 따라 텍스트가 배치됩니다. Esc로 취소.
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	셰이프를 클릭하면 점이 표시됩니다. 병합된 그림에서는 연결된 모든 것의 점이 표시됩니다. 점이나 핸들을 드래그해 모양을 바꾸세요(공유 점은 그 점을 가진 모든 셰이프를 움직이고, 부드러운 점의 핸들은 일직선을 유지하며, Alt는 하나만 움직입니다). 선이나 채우기를 드래그하면 연결된 모든 것이 움직입니다. Shift는 점 선택에 추가하고, 빈 공간에서 드래그하면 영역으로 점을 선택하며, 화살표 키로 미세 이동합니다. 가장자리를 더블 클릭하면 점을 추가하고, Delete는 점을 삭제하며, 우클릭으로 부드러운 점 또는 코너 점으로 바꿉니다. 모션 경로의 점도 같은 방식으로 편집합니다(끝점은 유지).
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	그라데이션 또는 비트맵 채우기가 있는 셰이프를 클릭하면 핸들이 표시됩니다. 중앙을 드래그해 채우기를 이동하고, 사각형으로 너비, 원으로 크기, 손잡이로 회전(Shift: 15° 단위)을 바꾸며, 방사형 그라데이션에서는 삼각형으로 초점을 옮깁니다. 비트맵 채우기에는 높이용 사각형과 기울이기용 마름모도 있습니다. 드래그 한 번이 실행 취소 한 단계입니다.
+	Click a shape…	셰이프를 클릭…
+	Click again to delete it; this can't be undone	다시 클릭하면 삭제됩니다. 이 작업은 되돌릴 수 없습니다
+	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	윤곽 안쪽을 클릭해 채웁니다(레이어의 선 위). 채우기 위를 클릭하면 색을 바꿀 수 있습니다. 간격 크기로 작은 틈을 닫습니다.
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	곡선을 클릭해 점을 추가하세요. 점이나 핸들을 드래그합니다. 점을 더블 클릭하면 부드러운 점 또는 코너 점으로 바뀌고, 우클릭하면 삭제됩니다.
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	곡선을 클릭해 점을 추가하세요. 점과 핸들을 드래그합니다. 키: [ ]로 점 선택, 화살표로 이동, S로 부드러운 점/코너 전환, +로 추가, Delete로 삭제.
+	Click the movie to give it the keyboard	무비를 클릭하면 키보드 입력을 받습니다
+	Click to add a colour stop	클릭해 색 정지점 추가
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	클릭해 색 정지점을 추가하세요. 정지점을 드래그해 옮기거나 바 밖으로 끌어내면 삭제됩니다. 정지점에 포커스가 있을 때 화살표 키로 옮기고 Delete로 삭제합니다.
+	Click to apply; drag to move; right-click for more.	클릭하면 적용, 드래그하면 이동, 우클릭하면 더 많은 옵션.
+	Click to change · right-click to remove	클릭하면 변경 · 우클릭하면 제거
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle). Click the first point to close; Enter, Esc or a click on the last point finishes. Backspace removes the last point. Alt-click a selected shape, a merged drawing's line or a motion path to add a point to it. Points snap to points and lines while Snap to Objects is on.	클릭해 코너 점을 찍고, 드래그하면 부드러운 핸들이 나옵니다(Alt는 한쪽 핸들만 움직임). 첫 점을 클릭하면 닫히며, Enter, Esc 또는 마지막 점 클릭으로 끝냅니다. Backspace는 마지막 점을 삭제합니다. 선택한 셰이프, 병합된 그림의 선, 모션 경로를 Alt+클릭하면 점을 추가합니다. 오브젝트에 스냅이 켜져 있으면 점은 점과 선에 스냅됩니다.
+	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	클릭하면 선택, 드래그하면 이동, 빈 공간에서 드래그하면 영역 선택. Shift는 선택에 추가합니다.
+	Click to set the fill	클릭해 채우기 설정
+	Click to set the stroke	클릭해 선 설정
+	Click to type new text, or click text to edit it. Esc or a click elsewhere finishes. The options set the font, size and colour; double-click text with the Selection tool to edit it too.	클릭해 새 텍스트를 입력하거나 텍스트를 클릭해 편집하세요. Esc 또는 다른 곳을 클릭하면 끝납니다. 옵션으로 글꼴, 크기, 색을 설정하며, 선택 도구로 텍스트를 더블 클릭해도 편집할 수 있습니다.
+	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	클릭하면 확대, Alt+클릭하면 축소. Ctrl+휠은 어디서나 확대/축소합니다.
+	Clip Content Outside the Stage	스테이지 밖 콘텐츠 자르기
+	Clip content outside the stage	스테이지 밖 콘텐츠 자르기
+	Close Envelope	엔벨로프 닫기
+	Close Tab Group	탭 그룹 닫기
+	Close Window	창 닫기
+	Close folder	폴더 닫기
+	Close large gaps	큰 간격 닫기
+	Close medium gaps	중간 간격 닫기
+	Close small gaps	작은 간격 닫기
+	Close {panel}	{panel} 닫기
+	Code in a scripting language (such as an Animate document's ActionScript), kept with the document. ActionScript 3.0 runs when it uses only timeline control, mouse listeners, trace and instance properties	스크립팅 언어 코드(Animate 문서의 ActionScript 등)로, 문서와 함께 보관됩니다. ActionScript 3.0은 타임라인 제어, 마우스 리스너, trace, 인스턴스 속성만 사용할 때 실행됩니다
+	Collapse All Folders	모든 폴더 접기
+	Collapse the Dock to Icons	도크를 아이콘으로 접기
+	Collapse to icons	아이콘으로 접기
+	Colour Effect	색 효과
+	Colour effect	색 효과
+	Colour effect style	색 효과 스타일
+	Colour of the frames after the playhead	재생 헤드 이후 프레임의 색
+	Colour of the frames before the playhead	재생 헤드 이전 프레임의 색
+	Colour of {name}	{name}의 색
+	Colour picker	색 선택기
+	Colour stop	색 정지점
+	Colour stop position	색 정지점 위치
+	Colour stop {stop} of {count} at {at}%	색 정지점 {stop}/{count} ({at}%)
+	Colour swatches	색 스와치
+	Colour swatches and the document's swatches	색 스와치와 문서의 스와치
+	Colour to find	찾을 색
+	Colour to replace with	바꿀 색
+	Colours	색
+	Colours you mix or type show here	섞거나 입력한 색이 여기에 표시됩니다
+	Combine Objects	오브젝트 결합
+	Command Palette…	명령 팔레트…
+	Command palette	명령 팔레트
+	Commands	명령
+	Confirmations	확인
+	Constrain	제한
+	Constrain rotation	회전 제한
+	Constrain shape / 45° line	셰이프/45° 선 제한
+	Context actions	상황별 액션
+	Control	제어
+	Convert Anchor Point	앵커 포인트 변환
+	Convert Anchor Points	앵커 포인트 변환
+	Convert Ease Point	이즈 포인트 변환
+	Convert Motion Path Point	모션 경로 포인트 변환
+	Convert to Symbol	심볼로 변환
+	Convert to Symbol…	심볼로 변환…
+	Copy All Filters	모든 필터 복사
+	Copy Ease	이즈 복사
+	Copy Filter	필터 복사
+	Copy Filters	필터 복사
+	Copy Frames	프레임 복사
+	Copy on Multiple Frames	여러 프레임에서 복사
+	Corner radius	모서리 반경
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	이보다 날카로운 모서리는 베벨 처리됩니다. 점이 닿을 수 있는 거리를 선 두께 단위로 지정합니다
+	Could not make the archive: {e}	아카이브를 만들 수 없습니다: {e}
+	Could not open {name}: {e}	{name}을(를) 열 수 없습니다: {e}
+	Could not restore {name}: {error}	{name}을(를) 복원할 수 없습니다: {error}
+	Could not save preferences: {e}	환경설정을 저장할 수 없습니다: {e}
+	Couldn't check for updates: {error}	업데이트를 확인할 수 없습니다: {error}
+	Create Classic Tween	클래식 트윈 만들기
+	Create Motion Tween	모션 트윈 만들기
+	Create Shape Tween	셰이프 트윈 만들기
+	Create new	새로 만들기
+	Create tween	트윈 만들기
+	Credits	크레딧
+	Cubic	3차
+	Current document	현재 문서
+	Current frame	현재 프레임
+	Custom Ease	사용자 지정 이즈
+	Custom height	사용자 지정 높이
+	Custom size	사용자 지정 크기
+	Custom width	사용자 지정 너비
+	Cut Frames	프레임 잘라내기
+	Cut on Multiple Frames	여러 프레임에서 잘라내기
+	Dab spacing	점 간격
+	Dabs	점찍기
+	Damping	감쇠
+	Dark (Graphite)	다크(흑연)
+	Dash	대시
+	Dash length	대시 길이
+	Data font	데이터 글꼴
+	Date added	추가한 날짜
+	Decision records (ADRs)	결정 기록(ADR)
+	Default (bundled: {font})	기본값(번들: {font})
+	Default ({font})	기본값({font})
+	Default Swatches	기본 스와치
+	Delete Anchor Points	앵커 포인트 삭제
+	Delete Ease Point	이즈 포인트 삭제
+	Delete Envelope Point	엔벨로프 포인트 삭제
+	Delete Filter Preset	필터 프리셋 삭제
+	Delete Guide	가이드 삭제
+	Delete Motion Path Points	모션 경로 포인트 삭제
+	Delete Point	포인트 삭제
+	Delete Points	포인트 삭제
+	Delete Preset	프리셋 삭제
+	Delete Saved Ease	저장된 이즈 삭제
+	Delete Scene	씬 삭제
+	Delete Sound	사운드 삭제
+	Delete Swatch	스와치 삭제
+	Delete Template	템플릿 삭제
+	Delete Unused Items	사용하지 않는 항목 삭제
+	Delete Unused Items…	사용하지 않는 항목 삭제…
+	Delete Width Point	너비 포인트 삭제
+	Delete for Good	영구 삭제
+	Delete layer	레이어 삭제
+	Delete or right-click; the ends stay	Delete 또는 우클릭. 끝점은 유지됩니다
+	Delete template {name}	템플릿 {name} 삭제
+	Delete the preset “{name}” (asks once more)	프리셋 “{name}” 삭제(한 번 더 확인합니다)
+	Delete the selected swatch	선택한 스와치 삭제
+	Delete this autosaved copy	이 자동 저장 사본 삭제
+	Delete this guide	이 가이드 삭제
+	Delete this keyframe's script	이 키프레임의 스크립트 삭제
+	Delete this template and its picture (asks first)	이 템플릿과 그 그림 삭제(먼저 확인합니다)
+	Delete this workspace (asks with a second click)	이 작업 공간 삭제(두 번 클릭해 확인)
+	Delete whole fills and lines	채우기와 선 전체 삭제
+	Delete {axis} guide {n}	{axis} 가이드 {n} 삭제
+	Delete “{name}”	“{name}” 삭제
+	Deleted layer — {undo} to undo	레이어를 삭제했습니다 — {undo}로 실행 취소
+	Deleted scene — {undo} to undo	씬을 삭제했습니다 — {undo}로 실행 취소
+	Deleted sound — {undo} to undo	사운드를 삭제했습니다 — {undo}로 실행 취소
+	Deleted the fill. {undo} to undo.	채우기를 삭제했습니다. {undo}로 실행 취소.
+	Deleted the guide. {undo} to undo.	가이드를 삭제했습니다. {undo}로 실행 취소.
+	Deleted the line. {undo} to undo.	선을 삭제했습니다. {undo}로 실행 취소.
+	Deleted the preset “{name}”	프리셋 “{name}”을(를) 삭제했습니다
+	Deletes the selected items and folders (Delete)	선택한 항목과 폴더를 삭제합니다(Delete)
+	Deleting a preset can't be undone	프리셋 삭제는 되돌릴 수 없습니다
+	Depth key	깊이 키
+	Depth of {layer}	{layer}의 깊이
+	Depth works through the camera: deeper layers move and zoom less as it moves.	깊이는 카메라를 통해 작동합니다. 더 깊은 레이어일수록 카메라가 움직일 때 덜 움직이고 덜 확대/축소됩니다.
+	Descending: click for ascending	내림차순: 클릭하면 오름차순
+	Deselected {name}	{name} 선택 해제
+	Designer	디자이너
+	Desktop app (source)	데스크톱 앱(소스)
+	DirectX 12	DirectX 12
+	Disable All	모두 끄기
+	Discard Autosaved Document	자동 저장된 문서 버리기
+	Discard {name}…	{name} 버리기…
+	Discarded the autosaved copy	자동 저장 사본을 버렸습니다
+	Discarding deletes this work for good. This cannot be undone.	버리면 이 작업이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.
+	Discard…	버리기…
+	Distribute Horizontal Centers	가로 중심 균등 분배
+	Distribute Vertical Centers	세로 중심 균등 분배
+	Dock	도크
+	Dock Above the Stage	스테이지 위에 도크
+	Dock Below the Stage	스테이지 아래에 도크
+	Dock Left	왼쪽에 도크
+	Dock Right	오른쪽에 도크
+	Dock, float or close this panel	이 패널을 도크, 플로팅 또는 닫기
+	Document Info	문서 정보
+	Document Settings	문서 설정
+	Document class	문서 클래스
+	Document swatches (Window › Swatches)	문서 스와치(창 › 스와치)
+	Documents you open or save show here, with a picture of their first frame.	열거나 저장한 문서가 첫 프레임 그림과 함께 여기에 표시됩니다.
+	Don't ask again this session	이번 세션에서 다시 묻지 않기
+	Don't close gaps	간격을 닫지 않기
+	Dot spacing	점 간격
+	Down: the button while it is pressed	눌렀을 때: 눌린 동안의 버튼
+	Downloading and verifying the update…	업데이트를 다운로드하고 확인하는 중…
+	Drag	드래그
+	Drag Bone	본 드래그
+	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	모서리나 가장자리를 드래그해 크기를 조절합니다(Shift는 비율 유지, Alt는 중심에서 조절). 모서리 바로 바깥을 드래그하면 회전(Shift는 15° 단위), 안쪽을 드래그하면 이동합니다.
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	키를 옆으로 드래그하면 시간상 위치가 바뀌고, 위아래로 드래그하면 값이 바뀝니다. 핸들을 드래그해 이즈를 조정하세요. Shift+클릭으로 키를 더 선택하고, 왼쪽/오른쪽 키로 한 프레임씩 옮깁니다. 더블 클릭하면 키를 추가합니다.
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	레이어를 트랙을 따라 드래그하거나 깊이 값을 입력하세요. 다이아몬드는 이 프레임의 깊이를 키로 지정합니다.
+	Drag a panel's tab to dock it on any side, stack it with others or float it	패널의 탭을 드래그해 어느 쪽이든 도크하거나, 다른 패널과 쌓거나, 플로팅할 수 있습니다
+	Drag bones or instances with the Selection tool to pose; a pose at another frame keys it, and poses tween.	선택 도구로 본이나 인스턴스를 드래그해 포즈를 잡으세요. 다른 프레임의 포즈는 키가 되며, 포즈는 트윈됩니다.
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	선택 도구로 본을 드래그해 셰이프를 구부리세요. 다른 프레임의 포즈는 키가 되며, 포즈는 트윈됩니다.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	한 심볼 인스턴스에서 다른 인스턴스로 드래그하면 본으로 연결됩니다(아마추어 레이어로 이동). 셰이프 안에서 드래그하면 그 안에 본을 그릴 수 있습니다(셰이프는 본에 맞춰 구부러집니다). 본의 끝에서 시작하면 연결을 이어 갑니다. 본을 클릭하면 선택됩니다. 선택 도구로 본이나 인스턴스를 드래그해 아마추어의 포즈를 잡으세요.
+	Drag from the centre to draw a star or a polygon (Shape in the options).	중앙에서 드래그해 별이나 다각형을 그립니다(옵션의 셰이프에서 선택).
+	Drag on the stage to pan the camera, drag the round handle to turn it, and use the wheel to zoom (each drag is one undo step). Picking the tool adds a camera if the scene has none.	스테이지에서 드래그해 카메라를 이동하고, 둥근 핸들을 드래그해 회전하며, 휠로 확대/축소합니다(드래그 한 번이 실행 취소 한 단계). 씬에 카메라가 없으면 이 도구를 선택할 때 카메라가 추가됩니다.
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	스테이지로 드래그해 가이드를 추가합니다(보기 › 가이드 › 가이드 편집에서 위치로 추가할 수 있습니다)
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	셰이프 위를 드래그해 이 본의 영향을 점에 칠합니다. 히트맵으로 표시됩니다: 파랑은 없음, 빨강은 전체. 끄면 점을 클릭하거나 상자로 선택해 바인드합니다
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	에셋 워프 도구로 핀을 드래그해 아트워크를 구부리세요. 다른 프레임에서 옮긴 핀은 키가 되며, 핀은 트윈됩니다.
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	핸들을 드래그해 셰이프를 구부리세요. 사각형은 모서리를, 원은 한 변을 구부립니다.
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	탭을 드래그해 패널을 다른 곳에 도크하거나, 다른 패널과 쌓거나, 플로팅하세요
+	Drag to change the order (filters apply from the top down)	드래그해 순서를 바꾸세요(필터는 위에서 아래로 적용됩니다)
+	Drag to choose how many frames onion skin shows before and after the playhead	드래그해 재생 헤드 앞뒤로 어니언 스킨에 표시할 프레임 수를 고르세요
+	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	드래그해 어니언 스킨에 표시할 프레임을 고르세요(고정: 재생 헤드가 움직여도 위치가 유지됨)
+	Drag to dock the whole window; drag a tab to move one panel	드래그해 창 전체를 도크하세요. 탭을 드래그하면 패널 하나를 옮깁니다
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	선 색으로 선을 그립니다. 너비는 펜의 압력과 브러시의 끝 가늘기에 따릅니다. 나중에 너비 도구로 다듬을 수 있습니다. [ 와 ] 로 크기를 바꾸며, 옵션에서 브러시와 압력 곡선을 설정합니다.
+	Drag to draw a line. Shift snaps to 45°.	드래그해 선을 그리세요. Shift는 45°에 맞춥니다.
+	Drag to draw a rectangle. Shift draws a square.	드래그해 사각형을 그리세요. Shift는 정사각형을 그립니다.
+	Drag to draw an oval. Shift draws a circle.	드래그해 타원을 그리세요. Shift는 원을 그립니다.
+	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	드래그해 자유롭게 그리세요. 옵션 막대에서 스무스, 직선화, 잉크를 설정합니다.
+	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	오브젝트 그리기를 끄고 그린 선과 채우기를 드래그해 지웁니다(그리기 오브젝트와 심볼은 유지됩니다). [ 와 ] 로 크기를 바꾸며, 옵션에서 모양과 지우기 모드를 설정합니다. 수도꼭지 도구는 클릭 한 번으로 채우기나 선 전체를 삭제합니다. 도구를 더블 클릭하면 스테이지의 모든 것을 지웁니다.
+	Drag to move the tools; click for more	드래그해 도구를 옮기세요. 클릭하면 더 많은 도구가 있습니다
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	채우기 색으로 채워진 셰이프를 칠하려면 드래그하세요(클릭하면 점이 찍힙니다). [ 와 ] 로 크기를 바꾸며, 옵션에서 브러시, 모양, 압력, 스무딩, 칠하기 모드를 설정합니다.
+	Drag to pan the stage. Space works with any tool.	드래그해 스테이지를 이동하세요. 스페이스바는 모든 도구와 함께 작동합니다.
+	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	드래그하는 점과 선택 영역은 10픽셀 이내의 점, 선, 채우기 가장자리에 스냅됩니다(도구 아래의 자석)
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	재생 헤드를 드래그하면 그 아래의 스트림 사운드가 짧게 재생됩니다. 볼륨과 음소거는 재생에만 적용되며, 내보내기에는 소리가 유지됩니다.
+	Draw a line round the field and fill its box	필드 둘레에 선을 그리고 그 상자를 채우기
+	Draw onion frames as outlines only	어니언 프레임을 윤곽선으로만 그리기
+	Draw the grid over the artwork; off, it shows under it, on the stage	아트워크 위에 그리드를 그리기. 끄면 스테이지에서 아트워크 아래에 표시됩니다
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	레이어의 아트워크를 레이어 색의 윤곽선으로 스테이지에만 그립니다(무비나 내보내기에는 절대 포함되지 않음)
+	Draw where each button answers the pointer (its Hit frame) over the movie	각 버튼이 포인터에 반응하는 영역(히트 프레임)을 무비 위에 표시
+	Draw without this colour	이 색을 제외하고 그리기
+	Drawing	그리기
+	Drawing Object	그리기 오브젝트
+	Drawing on {adapter}, straight into the window.	{adapter}에서 그리며, 창에 바로 표시합니다.
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	{adapter}에서 그린 뒤 창에 복사합니다(더 느림: 창의 그래픽 장치를 공유할 수 없음).
+	Drawing, image or sound	그림, 이미지 또는 사운드
+	Draws a regular polygon.	정다각형을 그립니다.
+	Draws a star.	별을 그립니다.
+	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	스테이지를 그래픽 카드에서 그리며, 이를 지원하는 카드가 없으면 CPU에서 그립니다. 어느 쪽이든 화면은 같습니다.
+	Drop	놓기
+	Drop at most {n} files at once	한 번에 최대 {n}개의 파일을 놓을 수 있습니다
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	그림, 이미지, 사운드를 스테이지나 레이어의 프레임에 놓아 배치하거나, 라이브러리에 놓아 추가하세요
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	{what}을(를) 스테이지나 레이어의 프레임에 놓아 배치하거나, 라이브러리에 놓아 추가하세요
+	Drops of paint thrown either side of the stroke.	선의 양옆으로 튀는 물감 방울.
+	Duplicate Scene	씬 복제
+	Duplicate Swatch	스와치 복제
+	Duplicate Symbol	심볼 복제
+	Duplicate the selected swatch	선택한 스와치 복제
+	Dynamic text	동적 텍스트
+	Ease	이즈
+	Ease Properties Separately	속성별로 이즈 적용
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	이즈 곡선, {count}개 점. [ 와 ] 로 점을 선택하고, 화살표로 이동하며, S로 부드러운 점 또는 코너로 바꾸고, +로 추가하고, Delete로 제거합니다
+	Ease each property separately	각 속성을 따로 이즈 적용
+	Ease point	이즈 점
+	Eased separately: {groups}	속성별 이즈 적용: {groups}
+	Eases	이즈
+	Eases: pick them in a tween's ease menu	이즈: 트윈의 이즈 메뉴에서 선택하세요
+	Easing	이즈 적용
+	Edit Document	문서 편집
+	Edit Ease…	이즈 편집…
+	Edit Envelope — {name}	엔벨로프 편집 — {name}
+	Edit Envelope: the volume of each channel over the sound's time	엔벨로프 편집: 사운드 시간에 따른 각 채널의 볼륨
+	Edit Grid	그리드 편집
+	Edit Grid…	그리드 편집…
+	Edit Guides	가이드 편집
+	Edit Guides…	가이드 편집…
+	Edit Motion Path	모션 경로 편집
+	Edit Multiple Frames	여러 프레임 편집
+	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	여러 프레임 편집은 여러 키프레임에 걸쳐 아트워크를 이동, 변형, 정렬, 삭제, 복사, 붙여넣기 합니다. 이 기능을 쓰지 않으려면 끄고 프레임별로 작업하세요.
+	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	여러 프레임 편집: 어니언 마커 사이의 키프레임이 최대 농도로 표시됩니다. 아트워크를 선택해 드래그하면 모든 프레임에서 함께 움직입니다. 프레임 눈금자의 마커를 드래그해 프레임을 고르세요.
+	Edit Multiple Frames: {first}–{last}	여러 프레임 편집: {first}–{last}
+	Edit Symbol	심볼 편집
+	Edit Symbols	심볼 편집
+	Edit Text	텍스트 편집
+	Edit actions	액션 편집
+	Edit event	이벤트 편집
+	Edit script	스크립트 편집
+	Edit sound envelope	사운드 엔벨로프 편집
+	Edit the ease: drag its points and handles	이즈 편집: 점과 핸들을 드래그하세요
+	Edit the property curves	속성 곡선 편집
+	Edit the property curves and eases	속성 곡선과 이즈 편집
+	Edit this saved ease	이 저장된 이즈 편집
+	Edit what it does on clicks and the pointer ({key})	클릭과 포인터에 대한 동작 편집({key})
+	Edits show immediately; heavy scenes render in the background with an outline preview.	편집 내용은 바로 표시됩니다. 무거운 씬은 윤곽선 미리보기와 함께 백그라운드에서 렌더링됩니다.
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	24 fps, 24프레임에 걸친 라벨이 붙은 8개의 포즈. 바닥, 엉덩이, 머리 선 위에 배치
+	Elastic	탄성
+	Empty frame — press F7 for a blank keyframe	빈 프레임 — F7을 눌러 빈 키프레임을 만드세요
+	Empty text	빈 텍스트
+	Enable All	모두 켜기
+	Enable Filter	필터 켜기
+	Enable Springs	스프링 켜기
+	Enable guides for 9-slice scaling	9-슬라이스 크기 조정 가이드 켜기
+	Enable springs	스프링 켜기
+	End the name in .webm (VP9) or .mp4 (H.264). Ánima uses the ffmpeg on this computer.	이름을 .webm(VP9) 또는 .mp4(H.264)로 끝내세요. Ánima는 이 컴퓨터의 ffmpeg를 사용합니다.
+	Engine crates (source)	엔진 크레이트(소스)
+	Enter applies · Esc cancels · one undo step	Enter 적용 · Esc 취소 · 실행 취소 한 단계
+	Enter confirms · Esc cancels	Enter 확인 · Esc 취소
+	Enter saves · Esc cancels	Enter 저장 · Esc 취소
+	Entry	항목
+	Entry point	진입점
+	Envelope	엔벨로프
+	Envelope Point	엔벨로프 포인트
+	Erase Everything	모두 지우기
+	Erase Everything…	모두 지우기…
+	Erase Fills	채우기 지우기
+	Erase Inside	내부 지우기
+	Erase Lines	선 지우기
+	Erase Normal	일반 지우기
+	Erase Selected Fills	선택한 채우기 지우기
+	Erase mode	지우기 모드
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	선과 채우기를 지웠습니다. {undo}로 실행 취소. 심볼과 그리기 오브젝트는 유지됩니다. 선택 도구로 하나를 더블 클릭하면 그 내부를 지울 수 있습니다.
+	Erased. {undo} to undo.	지웠습니다. {undo}로 실행 취소.
+	Eraser size	지우개 크기
+	Eraser size ({keys})	지우개 크기({keys})
+	Eraser size {size} px	지우개 크기 {size} px
+	Erases fills only, leaving lines alone.	채우기만 지우고 선은 그대로 둡니다.
+	Erases lines and fills on the layer.	레이어의 선과 채우기를 지웁니다.
+	Erases lines only, leaving fills alone.	선만 지우고 채우기는 그대로 둡니다.
+	Erases only inside the fill where the stroke starts.	선이 시작되는 채우기 내부만 지웁니다.
+	Erases only the selected fills.	선택한 채우기만 지웁니다.
+	Esc cancels · click the red button to proceed	Esc 취소 · 진행하려면 빨간 버튼을 클릭
+	Essentials	필수 기능
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	브러시 아래 점들 전반에 걸쳐 본의 영향을 고르게 나누어, 본 사이의 뚜렷한 경계를 부드럽게 합니다
+	Event	이벤트
+	Events	이벤트
+	Every	매
+	Every edit renders before the next frame. Lowest latency; can stutter on very heavy scenes.	모든 편집을 다음 프레임 전에 렌더링합니다. 지연이 가장 적지만, 매우 무거운 씬에서는 끊길 수 있습니다.
+	Every frame of every scene, in order	모든 씬의 모든 프레임을 순서대로
+	Every frame of the movie	무비의 모든 프레임
+	Every frame of the timeline	타임라인의 모든 프레임
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	프레임 {frame}의 모든 속성 키: 클릭하여 선택하고, 드래그하여 시간상으로 옮기세요
+	Every scene, and every symbol in the Library	모든 씬과 라이브러리의 모든 심볼
+	Every shortcut is back to the defaults.	모든 단축키를 기본값으로 되돌렸습니다.
+	Every symbol in the Library, with what is inside it	라이브러리의 모든 심볼과 그 안의 내용
+	Exercise	연습
+	Expand All Folders	모든 폴더 펼치기
+	Expand the Dock	도크 펼치기
+	Expand the dock	도크 펼치기
+	Export Animated GIF…	애니메이션 GIF 내보내기…
+	Export Animated PNG…	애니메이션 PNG 내보내기…
+	Export Animated WebP…	애니메이션 WebP 내보내기…
+	Export Audio…	오디오 내보내기…
+	Export Brushes	브러시 내보내기
+	Export Filter Presets	필터 프리셋 내보내기
+	Export Formats	내보내기 형식
+	Export Frame as PNG…	프레임을 PNG로 내보내기…
+	Export Frame as SVG…	프레임을 SVG로 내보내기…
+	Export HTML Canvas…	HTML 캔버스 내보내기…
+	Export HTML canvas (one web page)	HTML 캔버스 내보내기(웹 페이지 1개)
+	Export Lottie Animation…	Lottie 애니메이션 내보내기…
+	Export Lottie animation (JSON, for web and apps)	Lottie 애니메이션 내보내기(JSON, 웹과 앱용)
+	Export PNG Sequence…	PNG 시퀀스 내보내기…
+	Export PNG sequence to folder	PNG 시퀀스를 폴더로 내보내기
+	Export Presets…	프리셋 내보내기…
+	Export Sprite Sheet…	스프라이트 시트 내보내기…
+	Export Swatches	스와치 내보내기
+	Export Swatches…	스와치 내보내기…
+	Export Video…	비디오 내보내기…
+	Export animated GIF	애니메이션 GIF 내보내기
+	Export animated PNG (full colour, transparent)	애니메이션 PNG 내보내기(전체 색상, 투명)
+	Export animated WebP (lossless, transparent)	애니메이션 WebP 내보내기(무손실, 투명)
+	Export audio (the movie's soundtrack as a WAV)	오디오 내보내기(무비의 사운드트랙을 WAV로)
+	Export cancelled: nothing was written	내보내기가 취소되었습니다: 아무것도 기록되지 않았습니다
+	Export frame as PNG	프레임을 PNG로 내보내기
+	Export frame as SVG	프레임을 SVG로 내보내기
+	Export sprite sheet (PNG + JSON frame map)	스프라이트 시트 내보내기(PNG + JSON 프레임 맵)
+	Export swatches (a swatch file)	스와치 내보내기(스와치 파일)
+	Export the movie in this format	이 형식으로 무비 내보내기
+	Export video (.webm or .mp4, made with your ffmpeg)	비디오 내보내기(.webm 또는 .mp4, 사용자의 ffmpeg 사용)
+	Export with Plug-in…	플러그인으로 내보내기…
+	Export your brushes (a brush set file)	브러시 내보내기(브러시 세트 파일)
+	Export your filter presets (a preset file)	필터 프리셋 내보내기(프리셋 파일)
+	Export {format}	{format} 내보내기
+	Exported {path} ({secs} s).	{path}을(를) 내보냈습니다({secs}초).
+	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	{path}을(를) 내보냈습니다({secs}초). 이 구간에는 재생되는 사운드가 없어 파일이 무음입니다.
+	Exported {path} ({size} KB)	{path}을(를) 내보냈습니다({size} KB)
+	Extend	확장
+	Extra start gap	시작 간격 추가
+	Fade by Distance	거리에 따라 페이드
+	Fade in	페이드 인
+	Fade left to right	왼쪽에서 오른쪽으로 페이드
+	Fade out	페이드 아웃
+	Fade right to left	오른쪽에서 왼쪽으로 페이드
+	Failed	실패
+	Falls from full volume to silence while it plays	재생되는 동안 최대 볼륨에서 무음으로 줄어듭니다
+	Farther	더 멀리
+	Faucet	수도꼭지
+	Field height	필드 높이
+	Field size	필드 크기
+	Field width	필드 너비
+	File dialogs	파일 대화상자
+	File › Save as Template keeps the open document here, with a picture, to start from again.	파일 › 템플릿으로 저장하면 열린 문서가 그림과 함께 여기에 보관되어 다시 시작할 수 있습니다.
+	File › Start Screen brings it back	파일 › 시작 화면에서 다시 표시할 수 있습니다
+	Files go beside the document, in {folder}	파일은 문서 옆 {folder}에 저장됩니다
+	Files go to your downloads (several as one ZIP).	파일은 다운로드 폴더에 저장됩니다(여러 개는 하나의 ZIP으로 묶음).
+	Fill Colour	채우기 색
+	Fill bitmap	비트맵 채우기
+	Fill colour	채우기 색
+	Fill colour picker	채우기 색 선택기
+	Fill colour: click to pick the colour shapes are filled with	채우기 색: 클릭해 셰이프를 채울 색을 선택
+	Fill on/off	채우기 켜기/끄기
+	Fill type: {kind}	채우기 종류: {kind}
+	Fill: click for its colour, or a gradient or bitmap fill	채우기: 클릭해 색을 고르거나, 그라데이션 또는 비트맵 채우기
+	Filled the area. {undo} to undo.	영역을 채웠습니다. {undo}로 실행 취소.
+	Fills	채우기
+	Filter Presets	필터 프리셋
+	Filter blur	필터 흐림
+	Filter by name or key…	이름 또는 키로 필터…
+	Filter colour	필터 색
+	Filter fonts	글꼴 필터
+	Filter fonts…	글꼴 필터…
+	Filter offset	필터 오프셋
+	Filter options	필터 옵션
+	Filter options: copy, paste, enable, disable, remove	필터 옵션: 복사, 붙여넣기, 켜기, 끄기, 제거
+	Filter preset file	필터 프리셋 파일
+	Filter preset name	필터 프리셋 이름
+	Filter presets: apply, save, rename, delete, import, export	필터 프리셋: 적용, 저장, 이름 바꾸기, 삭제, 가져오기, 내보내기
+	Filter quality	필터 품질
+	Filter shortcuts	필터 단축키
+	Filter strength	필터 강도
+	Filter type	필터 종류
+	Filters	필터
+	Find Previous	이전 찾기
+	Firm	단단하게
+	First frame	첫 프레임
+	Fit Stage in Window	스테이지를 창에 맞추기
+	Fit in Window	창에 맞추기
+	Fit in window	창에 맞추기
+	Fit stage in window	스테이지를 창에 맞추기
+	Fits smooth curves to the stroke, keeping sharp corners.	날카로운 모서리는 유지하면서 선에 부드러운 곡선을 맞춥니다.
+	Flat Calligraphy	평평한 캘리그래피
+	Float in a Window	창에서 플로팅
+	Focal point	초점
+	Focused point	포커스된 점
+	Fold Group	그룹 접기
+	Fold this panel group	이 패널 그룹 접기
+	Folders and guide layers don't run actions. Pick another layer in the timeline.	폴더와 가이드 레이어에서는 액션이 실행되지 않습니다. 타임라인에서 다른 레이어를 선택하세요.
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	폴더는 프레임이 아니라 레이어를 담습니다. 폴더를 숨기거나 잠그면 그 안의 모든 항목이 숨겨지거나 잠깁니다. 위/아래 키로 레이어를 폴더 아래로 옮기세요.
+	Follow system	시스템 설정 따르기
+	Follows	따름
+	Follows the hand closely with little smoothing.	스무딩을 적게 하여 손의 움직임을 충실히 따릅니다.
+	Font to find	찾을 글꼴
+	Font to replace with	바꿀 글꼴
+	Font “{name}” is not installed; using the bundled font	글꼴 “{name}”이(가) 설치되어 있지 않아 기본 제공 글꼴을 사용합니다
+	Font: Hack (MIT, Bitstream Vera)	글꼴: Hack (MIT, Bitstream Vera)
+	Font: Noto Emoji (SIL OFL 1.1)	글꼴: Noto Emoji (SIL OFL 1.1)
+	Font: Ubuntu Light (Ubuntu Font Licence 1.0)	글꼴: Ubuntu Light (Ubuntu Font Licence 1.0)
+	Font: emoji-icon-font (MIT)	글꼴: emoji-icon-font (MIT)
+	Formats	형식
+	Frame Label	프레임 라벨
+	Frame label	프레임 라벨
+	Frame labels	프레임 라벨
+	Frame labels survive frames being added or moved	프레임 라벨은 프레임을 추가하거나 옮겨도 유지됩니다
+	Frame number	프레임 번호
+	Frame rate	프레임 속도
+	Frame rate, and the time the last picture took to draw	프레임 속도와 마지막 화면을 그리는 데 걸린 시간
+	Frame script	프레임 스크립트
+	Frame script set — {undo} to undo	프레임 스크립트를 설정했습니다 — {undo}로 실행 취소
+	Frame scripts and instance actions	프레임 스크립트와 인스턴스 액션
+	Frame to publish	게시할 프레임
+	Frame view	프레임 보기
+	Frame view: frame width and row height	프레임 보기: 프레임 너비와 행 높이
+	Frame zoom	프레임 확대/축소
+	Frame zoom: frame width (Ctrl+wheel over the frames)	프레임 확대/축소: 프레임 너비(프레임 위에서 Ctrl+휠)
+	Frame {a}	프레임 {a}
+	Frame {done} of {total}	프레임 {done}/{total}
+	Frame {frame}	프레임 {frame}
+	Frame {frame} is empty on this layer. Add a blank keyframe ({key}) to give it actions.	이 레이어의 프레임 {frame}은(는) 비어 있습니다. 빈 키프레임({key})을 추가하면 액션을 지정할 수 있습니다.
+	Frame {frame} · point {anchor} of the motion path: drag to move the point	프레임 {frame} · 모션 경로의 점 {anchor}: 드래그해 점을 이동
+	Frame {frame} · {layer} · {what}	프레임 {frame} · {layer} · {what}
+	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	프레임 {frame} · {seconds}초 · X {x} Y {y} · {keys}
+	Frame {frame}: {label}	프레임 {frame}: {label}
+	Frames	프레임
+	Frames farther from the playhead are fainter	재생 헤드에서 멀리 있는 프레임일수록 흐리게 표시됩니다
+	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	여기의 프레임은 실행되지 않습니다(그래픽 및 버튼 타임라인, 가이드 레이어). 스크립트는 문서와 함께 보관됩니다.
+	Frames in a grid on one PNG, with a JSON frame map beside it.	하나의 PNG에 격자로 배열된 프레임. 옆에 JSON 프레임 맵도 함께 저장됩니다.
+	Frames of {name}	{name}의 프레임
+	Frames that repeat the one before are stored once, shown longer.	바로 앞 프레임과 같은 프레임은 한 번만 저장되며, 더 길게 표시됩니다.
+	Frames {a}–{b}	프레임 {a}–{b}
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	정면, 3/4, 측면, 후면 뷰를 나란히, 머리 높이 가이드 8등신에 맞춰 배치
+	Full HD video	풀 HD 비디오
+	Full volume on both channels	양쪽 채널 모두 최대 볼륨
+	GPU starting	GPU 시작 중
+	Gap length	간격 길이
+	Gap size	간격 크기
+	Get Layer Properties	레이어 속성 가져오기
+	Give every property's segment at this frame this ease	이 프레임의 모든 속성 구간에 이 이즈를 적용
+	Give the workspace a name	작업 공간에 이름 지정
+	Glow options	글로우 옵션
+	Go to	이동
+	Go to First Frame	첫 프레임으로 이동
+	Go to Found Item	찾은 항목으로 이동
+	Go to Frame	프레임으로 이동
+	Go to Last Frame	마지막 프레임으로 이동
+	Go to Scene	씬으로 이동
+	Go to and play	이동 후 재생
+	Go to and stop	이동 후 정지
+	Go to the next result	다음 결과로 이동
+	Go to the previous result	이전 결과로 이동
+	Gradient Bevel	그라데이션 베벨
+	Gradient Glow	그라데이션 글로우
+	Gradient Transform	그라데이션 변형
+	Gradient swatch: {name}	그라데이션 스와치: {name}
+	Gradient swatches	그라데이션 스와치
+	Gradient: add a colour stop	그라데이션: 색 정지점 추가
+	Graphic: missing	그래픽: 없음
+	Graphic: {name}	그래픽: {name}
+	Graphics card (GPU)	그래픽 카드(GPU)
+	Green multiplier	초록 배율
+	Green offset	초록 오프셋
+	Grid colour	그리드 색
+	Guide	가이드
+	Guide colour	가이드 색
+	Guide layer	가이드 레이어
+	Guided	가이드 적용됨
+	Guides in this scene	이 씬의 가이드
+	Guides x	가이드 X
+	Guides y	가이드 Y
+	HD video	HD 비디오
+	HTML canvas	HTML 캔버스
+	Handles in line (S); off: a corner	핸들을 일직선으로(S). 끄면 모서리
+	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	{time} 동안 들림({why}). 프리셋은 이 시간에 맞춰 만들어졌으며, 편집하면 사용자 지정이 됩니다.
+	Hex colour	16진수 색
+	Hex colour: #rrggbb	16진수 색: #rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	16진수 색: #rrggbb 또는 알파가 있는 #rrggbbaa
+	Hide object	오브젝트 숨기기
+	High contrast	고대비
+	Highlight	하이라이트
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	히트: 포인터에 반응하는 영역이며 표시되지 않음(편집할 때는 다른 상태 위에 그려집니다)
+	Horizontal Center	가로 가운데
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	가로 가이드는 y, 세로 가이드는 x 위치에 있으며, 스테이지 왼쪽 위 모서리에서부터의 픽셀 단위입니다
+	Horizontal ruler	가로 눈금자
+	Horizontal spacing	가로 간격
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	선 위에 포인터를 올리면 너비 점이 보입니다. 점의 핸들을 드래그하면 그 자리에서 선을 넓히거나 좁힐 수 있고(Alt: 한쪽만), 점을 드래그하면 따라 움직이며, 선의 아무 곳이나 드래그하면 점이 추가됩니다. 점을 클릭하고 Delete를 누르면 제거됩니다.
+	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	모서리 처리: 날카롭게(마이터), 둥글게, 또는 비스듬히 자르기(베벨)
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	점의 깊이: 0에 가까우면 가는 가시가 되고, 1이면 별이 끝점을 지나는 다각형이 됩니다.
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	이 레이어가 스테이지에서 얼마나 뒤에 있는지: 카메라를 통해 더 깊은 레이어는 덜 움직이고 덜 확대되며, 가까운 레이어 뒤에 그려집니다. 음수는 앞쪽입니다.
+	How far the joint has slid at the playhead, from where it was drawn	재생 헤드 위치에서 그렸던 위치로부터 관절이 미끄러진 정도
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	이 본이 움직이는 셰이프 점의 수. 바인드 도구로 조정하세요
+	How much of the stroke swells from a point at its start	선의 시작 지점에서 얼마나 부풀어 오르는지
+	How much of the stroke thins to a point at its end	선의 끝 지점에서 얼마나 가늘어져 점이 되는지
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	브러시 중심에서 점 하나가 가중치를 얼마나 바꾸는지(1~100). 가장자리로 갈수록 사라집니다
+	How much the stroke is smoothed: 0 follows the hand closely	선을 얼마나 부드럽게 할지: 0은 손의 움직임을 충실히 따릅니다
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	이 본이 점을 움직이는 정도(0~100 %). 나머지는 그 점의 다른 본들이 나눠 맡습니다
+	How open ends finish: flat at the end (None), rounded, or squared off past it	열린 끝의 마무리: 끝에서 평평하게(없음), 둥글게, 또는 끝을 넘어 사각형으로
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	스프링의 흔들림이 얼마나 빨리 가라앉는지(0~100): 0은 계속 흔들리고, 100은 모두 흡수합니다
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	본 스프링의 강도(0~100): 0은 스프링 없음. 강할수록 더 빨리 흔들리고 덜 지연됩니다
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	선의 너비가 선을 따라 어떻게 변하는지. 너비 도구(U)로 직접 다듬을 수 있습니다.
+	Icons: Lucide (ISC)	아이콘: Lucide (ISC)
+	If you don't save, your changes since the last save will be lost.	저장하지 않으면 마지막 저장 이후의 변경 사항이 손실됩니다.
+	If Ánima closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	Ánima가 예기치 않게 종료되면 다음 시작 때 복원을 제안합니다. 사본은 설정 폴더에 보관되며 파일을 덮어쓰지 않고, 저장하면 사라집니다.
+	If Ánima has trouble starting, this start-up log says why (attach it to a bug report):	Ánima가 시작되지 않으면 이 시작 로그에 원인이 기록됩니다(버그 보고 시 첨부하세요):
+	Image added to the Library	이미지를 라이브러리에 추가했습니다
+	Immediate	즉시
+	Import Brushes	브러시 가져오기
+	Import Dropped Files	놓은 파일 가져오기
+	Import Filter Presets	필터 프리셋 가져오기
+	Import Presets…	프리셋 가져오기…
+	Import Swatches	스와치 가져오기
+	Import Swatches…	스와치 가져오기…
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	먼저 이미지를 라이브러리로 가져온 다음(파일 › 가져오기 › 라이브러리로 가져오기), 그 이미지로 채우세요.
+	Import brushes (a brush set file)	브러시 가져오기(브러시 세트 파일)
+	Import filter presets (a preset file)	필터 프리셋 가져오기(프리셋 파일)
+	Import swatches (a swatch file or a GIMP palette)	스와치 가져오기(스와치 파일 또는 GIMP 팔레트)
+	Import to Library…	라이브러리로 가져오기…
+	Import to Stage…	스테이지로 가져오기…
+	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	라이브러리로 가져오기(WAV, OGG 또는 MP3 사운드, PNG 또는 JPEG 이미지)
+	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	스테이지로 가져오기(SVG, PNG 또는 JPEG; WAV, OGG 또는 MP3는 새 레이어에)
+	In	인
+	In Out	인 아웃
+	In the browser: settings are kept in this site's storage	브라우저에서: 설정은 이 사이트의 저장소에 보관됩니다
+	In {folder}	{folder} 안
+	Include sound	사운드 포함
+	Include sounds	사운드 포함
+	Ink	잉크
+	Ink Bottle	잉크 병
+	Ink Pen	잉크 펜
+	Inner	안쪽
+	Input text	입력 텍스트
+	Insert blank keyframe	빈 키프레임 삽입
+	Insert frame	프레임 삽입
+	Insert keyframe	키프레임 삽입
+	Inside and outside the edge	가장자리 안팎
+	Inside the artwork's edge	아트워크 가장자리 안쪽
+	Inside the editor: a web page can't open a window of its own	편집기 안에서: 웹 페이지는 자체 창을 열 수 없습니다
+	Inside the editor: this system can't open another window for it	편집기 안에서: 이 시스템에서는 이를 위한 별도 창을 열 수 없습니다
+	Install plug-in (.wasm file)	플러그인 설치(.wasm 파일)
+	Installed {name} {version} — find it in Commands › Plug-ins	{name} {version}을(를) 설치했습니다 — 명령 › 플러그인에서 찾을 수 있습니다
+	Installed: settings are kept in your user folder	설치됨: 설정은 사용자 폴더에 보관됩니다
+	Instance	인스턴스
+	Instance Name	인스턴스 이름
+	Instance name	인스턴스 이름
+	Instance names	인스턴스 이름
+	Inter + Hack (fallback)	Inter + Hack(대체)
+	Inter + JetBrains Mono (nodalia-fonts, {size} KB)	Inter + JetBrains Mono (nodalia-fonts, {size} KB)
+	Interface font	인터페이스 글꼴
+	Interface scale	인터페이스 배율
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	이 프로젝트는 독립적이며 Adobe와 제휴하거나 Adobe의 승인을 받지 않았습니다. 번들 글꼴과 Rust 크레이트는 각자의 허용적 라이선스를 유지하며, 아래에 나열되어 있습니다.
+	It takes a firm press to paint wide	넓게 그리려면 세게 눌러야 합니다
+	Item to find	찾을 항목
+	Item to replace with	바꿀 항목
+	Its actions run on the timeline it is on: “this” is the main timeline.	액션은 해당 항목이 있는 타임라인에서 실행됩니다: “this”는 메인 타임라인입니다.
+	Join Motion	모션 결합
+	Joint Limits	관절 제한
+	Joint Translation	관절 이동
+	Joint X translation	관절 X 이동
+	Joint X translation maximum	관절 X 이동 최대값
+	Joint X translation minimum	관절 X 이동 최소값
+	Joint Y translation	관절 Y 이동
+	Joint Y translation maximum	관절 Y 이동 최대값
+	Joint Y translation minimum	관절 Y 이동 최소값
+	Joint maximum angle	관절 최대 각도
+	Joint minimum angle	관절 최소 각도
+	Joint slide X	관절 X 슬라이드
+	Joint slide Y	관절 Y 슬라이드
+	Keep	유지
+	Keep a recovery copy of unsaved work	저장되지 않은 작업의 복구용 사본 유지
+	Keep it at the top of the list	목록의 맨 위에 유지
+	Keep the markers on their frames instead of moving them with the playhead	재생 헤드와 함께 움직이지 않고 마커를 프레임에 고정합니다
+	Keep these filters under a name, for any document	이 필터들을 이름을 붙여 보관하여 어떤 문서에서든 사용하세요
+	Keep these settings as a preset you can apply to any document	이 설정을 프리셋으로 보관하여 어떤 문서에든 적용할 수 있게 하세요
+	Keep this ease in the document, with the presets, for any tween	이 이즈를 프리셋과 함께 문서에 보관하여 어떤 트윈에서든 사용하세요
+	Keeps step with the timeline it is on (looping options below)	있는 타임라인과 단계를 맞춥니다(아래 반복 옵션)
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	Animate 문서에서 유지됨: ActionScript 1.0 또는 2.0 변수이며, 여기서는 실행되지 않습니다
+	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	자동 저장된 작업을 보관했습니다. 파일 › 자동 저장된 문서 복구…로 되돌릴 수 있습니다.
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	작성된 그대로 문서에 보관됩니다. 타임라인을 제어하는 ActionScript 3.0은 무비 테스트와 HTML 캔버스 내보내기에서 실행됩니다.
+	Kept with the document, but outside the ActionScript 3.0 subset Ánima runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	문서에 보관되지만 Ánima가 실행하는 ActionScript 3.0 하위 집합에 포함되지 않거나(또는 스크립트를 실행하지 않는 타임라인에 있음), 첫 출력 줄에 이유가 나오고 액션 패널에 각 문제가 해당 위치에 표시됩니다.
+	Key the depth on this frame: the depth then tweens between keys	이 프레임에서 깊이를 키로 지정합니다. 그러면 깊이는 키 사이에서 트윈됩니다
+	Keyboard shortcuts (this editor)	키보드 단축키(이 편집기)
+	Keyframe	키프레임
+	Keyframe at {frame} · {frames} · {elements}	키프레임 {frame} · {frames} · {elements}
+	Keyframes Only	키프레임만
+	Keys go to the movie	키 입력은 무비로 전달됩니다
+	Knockout	녹아웃
+	Last frame	마지막 프레임
+	Later keeps them: File › Recover Autosaved Documents… brings this back.	나중에 보관하려면: 파일 › 자동 저장된 문서 복구…로 되돌릴 수 있습니다.
+	Layer Colour	레이어 색
+	Layer Depth	레이어 깊이
+	Layer Depths	레이어 깊이
+	Layer Height	레이어 높이
+	Layer Properties	레이어 속성
+	Layer Type	레이어 종류
+	Layer Volume	레이어 볼륨
+	Layer colour	레이어 색
+	Layer colour as hex	16진수 레이어 색
+	Layer colour {hex}	레이어 색 {hex}
+	Layer colour: its outlines and its bar on the timeline	레이어 색: 윤곽선과 타임라인의 막대
+	Layer depth	레이어 깊이
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	레이어 깊이는 씬의 레이어에 속합니다. 설정하려면 문서를 편집하세요(편집 › 문서 편집).
+	Layer height	레이어 높이
+	Layer name	레이어 이름
+	Layer names	레이어 이름
+	Layer names, menus and dialog text read like this.	레이어 이름, 메뉴, 대화 상자 텍스트가 이런 식으로 표시됩니다.
+	Layer volume	레이어 볼륨
+	Layer {layer}	레이어 {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	레이어 {layer} · x {x}, y {y} · {w} × {h} px
+	Layers and frames	레이어와 프레임
+	Leaderboard banner	리더보드 배너
+	Left 9-slice guide	왼쪽 9-슬라이스 가이드
+	Left channel	왼쪽 채널
+	Left channel volume	왼쪽 채널 볼륨
+	Left out {files}: {why}	제외됨 {files}: {why}
+	Legal compliance	법적 준수
+	Length of each dash	각 대시의 길이
+	Length of each gap	각 간격의 길이
+	Let it move down the list again	다시 목록 아래로 내려갈 수 있게 하세요
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	관절이 본이 시작되는 지점의 X축을 따라 미끄러질 수 있게 하여, 본이 그곳에서 늘어날 수 있게 합니다. 포즈를 잡을 때는 회전으로 닿지 않는 경우에만 미끄러집니다
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	관절이 본이 시작되는 지점의 Y축을 따라 미끄러질 수 있게 하여, 본이 그곳에서 늘어날 수 있게 합니다. 포즈를 잡을 때는 회전으로 닿지 않는 경우에만 미끄러집니다
+	Letter spacing	글자 간격
+	Letters	글자
+	Library (top level)	라이브러리(최상위)
+	Library folder	라이브러리 폴더
+	Library name	라이브러리 이름
+	Library options	라이브러리 옵션
+	Library: drop here for the top level	라이브러리: 최상위로 보내려면 여기에 놓으세요
+	Library…	라이브러리…
+	Licenses & Notices	라이선스 및 고지
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	밝은 회색 패널과 어두운 텍스트. 밝은 방이나 어두운 인터페이스가 불편한 눈에 적합합니다.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	시스템 앱과 같이 밝거나 어둡게, 시스템이 대비 강화를 요청하면 고대비로 표시됩니다. 현재 요청되어 있으므로 고대비입니다.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	시스템 앱과 같이 밝거나 어둡게, 시스템이 대비 강화를 요청하면 고대비로 표시됩니다. 이 시스템은 밝은지 어두운지 알려주지 않으므로 어둡게 표시됩니다.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	시스템 앱과 같이 밝거나 어둡게, 시스템이 대비 강화를 요청하면 고대비로 표시됩니다. 현재 시스템은 어두운 상태입니다.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	시스템 앱과 같이 밝거나 어둡게, 시스템이 대비 강화를 요청하면 고대비로 표시됩니다. 현재 시스템은 밝은 상태입니다.
+	Like Event, but not if the sound is already playing	이벤트와 같지만, 사운드가 이미 재생 중이면 재생하지 않습니다
+	Limit how far the joint slides, in every pose	모든 포즈에서 관절이 미끄러지는 범위를 제한합니다
+	Limit how far the joint turns, in every pose	모든 포즈에서 관절이 회전하는 범위를 제한합니다
+	Limits	제한
+	Limits X	X 제한
+	Limits Y	Y 제한
+	Line type	선 종류
+	Line {line}, column {column}: {message}	{line}행, {column}열: {message}
+	Linear RGB	선형 RGB
+	Linear gradient	선형 그라데이션
+	Linear gradient, {n} colours	선형 그라데이션, 색 {n}개
+	Linear gradient: colours along a line	선형 그라데이션: 직선을 따라 색 변화
+	Lines written	기록된 줄
+	Linkage class	연결 클래스
+	Linux / BSD	Linux / BSD
+	Lip-sync mouth chart	립싱크 입 모양 차트
+	List Actions	액션 목록
+	List Frame Scripts	프레임 스크립트 목록
+	List Library	라이브러리 목록
+	List Templates	템플릿 목록
+	List a colour effect style's properties here; keying one adds it to the tween	색 효과 스타일의 속성을 여기에 나열합니다. 하나를 키로 지정하면 트윈에 추가됩니다
+	Load Default Swatches	기본 스와치 불러오기
+	Lock Fill	채우기 잠금
+	Lock fill	채우기 잠금
+	Lock guides	가이드 잠금
+	Lock {name}	{name} 잠금
+	Lock/Unlock Layer	레이어 잠금/잠금 해제
+	Locked guides can't be dragged; new ones can still be added	잠긴 가이드는 드래그할 수 없지만, 새 가이드는 추가할 수 있습니다
+	Logs	로그
+	Look in	찾는 위치
+	Loop	반복
+	Loop Playback	반복 재생
+	Loop forever	무한 반복
+	Loop playback	반복 재생
+	Looping	반복
+	Looping animation	반복 애니메이션
+	Lottie	Lottie
+	Lottie animation	Lottie 애니메이션
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	브러시 아래 점을 본이 움직이는 정도를 낮춥니다. 나머지는 다른 본들이 맡습니다
+	MP3	MP3
+	Main timeline frame	메인 타임라인 프레임
+	Make Corner	모서리로 만들기
+	Make Smooth	부드럽게 만들기
+	Manage Plug-ins…	플러그인 관리…
+	Manage Workspaces	작업 공간 관리
+	Manage Workspaces…	작업 공간 관리…
+	Marker	마커
+	Markers	마커
+	Mask Type	마스크 종류
+	Mask layer	마스크 레이어
+	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	마스크 레이어: 채우기가 아래의 마스크된 레이어를 드러냅니다. 윤곽선을 숨기려면 잠그세요.
+	Mask type	마스크 종류
+	Masked	마스크됨
+	Match case	대/소문자 구분
+	Max characters	최대 글자 수
+	Menus, panels and dialogs. Your documents, layer names and the command line stay as they are.	메뉴, 패널, 대화 상자. 문서, 레이어 이름, 명령줄은 그대로 유지됩니다.
+	Merge Shapes	셰이프 병합
+	Merge on Multiple Frames	여러 프레임에서 병합
+	Mesh resolution	메시 해상도
+	Message	메시지
+	Metal	Metal
+	Middle-drag	가운데 버튼 드래그
+	Miter	마이터
+	Miter limit	마이터 한계
+	Mix the colours in linear light: brighter, more even blends	선형 광에서 색을 섞습니다. 더 밝고 고르게 혼합됩니다
+	Mixer	믹서
+	More…	더 보기…
+	Morph this keyframe's shapes into the next keyframe's	이 키프레임의 셰이프를 다음 키프레임의 셰이프로 모프
+	Morphs one shape into another	셰이프를 다른 셰이프로 모프
+	Most characters a viewer may type (0: no limit)	시청자가 입력할 수 있는 최대 글자 수(0: 제한 없음)
+	Motion Editor	모션 에디터
+	Motion Tween	모션 트윈
+	Motion path start X	모션 경로 시작 X
+	Motion path start Y	모션 경로 시작 Y
+	Motion tween	모션 트윈
+	Motion tween: {property} at frame {frame}	모션 트윈: 프레임 {frame}의 {property}
+	Mouse	마우스
+	Move 9-Slice Guide	9-슬라이스 가이드 이동
+	Move Armature	아마추어 이동
+	Move Camera	카메라 이동
+	Move Ease Handle	이즈 핸들 이동
+	Move Ease Point	이즈 포인트 이동
+	Move Envelope Point	엔벨로프 포인트 이동
+	Move Filter	필터 이동
+	Move Guide	가이드 이동
+	Move Handle	핸들 이동
+	Move Keyframes	키프레임 이동
+	Move Layer Down	레이어 아래로 이동
+	Move Layer Up	레이어 위로 이동
+	Move Motion Path	모션 경로 이동
+	Move Point	점 이동
+	Move Points	점 이동
+	Move Property Keyframes	속성 키프레임 이동
+	Move Scene Earlier	씬을 앞으로 이동
+	Move Scene Later	씬을 뒤로 이동
+	Move Shape Hint	셰이프 힌트 이동
+	Move Spans	구간 이동
+	Move Swatch	스와치 이동
+	Move Warp Pin	워프 핀 이동
+	Move colour stop	색 정지점 이동
+	Move down	아래로 이동
+	Move layer down	레이어 아래로 이동
+	Move layer up	레이어 위로 이동
+	Move on Multiple Frames	여러 프레임에서 이동
+	Move property keyframes	속성 키프레임 이동
+	Move the playhead between frames {first} and {last}, where the object moves along the path	오브젝트가 경로를 따라 움직이는 {first}에서 {last} 사이 프레임으로 재생 헤드를 옮기세요
+	Move to	이동 위치
+	Move to Folder	폴더로 이동
+	Move up	위로 이동
+	Move {filter}: drag, or {up} and {down}	{filter} 이동: 드래그하거나 {up}과 {down} 사용
+	Moves from the left channel to the right while it plays	재생되는 동안 왼쪽 채널에서 오른쪽 채널로 이동합니다
+	Moves from the right channel to the left while it plays	재생되는 동안 오른쪽 채널에서 왼쪽 채널로 이동합니다
+	Moves, scales, rotates and recolours	이동, 크기 조정, 회전, 색 변경
+	Movie Explorer	무비 탐색기
+	Movie clip	무비 클립
+	Movie clip (unnamed)	무비 클립(이름 없음)
+	Movie clip “{name}”	무비 클립 “{name}”
+	Movie clip: {name}	무비 클립: {name}
+	Moving the object on the stage inside the span adds keys here	구간 안에서 스테이지의 오브젝트를 움직이면 여기에 키가 추가됩니다
+	Multiline	여러 줄
+	Multiline no wrap	여러 줄(줄 바꿈 없음)
+	Must be close	가까이 있어야 합니다
+	Mute	음소거
+	Mute Sounds	사운드 음소거
+	Mute layer	레이어 음소거
+	Mute sounds	사운드 음소거
+	Mute sounds (while you work; exports keep their sound)	사운드 음소거(작업 중에만 적용. 내보내기에는 소리가 유지됩니다)
+	Mute this layer's sounds (in playback and every export)	이 레이어의 사운드를 음소거(재생 및 모든 내보내기에 적용)
+	Mute {name}	{name} 음소거
+	Mute/Unmute Layer	레이어 음소거/음소거 해제
+	My Templates	내 템플릿
+	My templates	내 템플릿
+	NOTICE	NOTICE
+	Name for the brush	브러시 이름
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	액션에서 참조하려면 이름을 지정하세요(문자, 숫자, _). 이름이 없어도 이벤트는 작동합니다.
+	Nearer	더 가까이
+	Never saved	저장된 적 없음
+	New Folder	새 폴더
+	New Text	새 텍스트
+	New document from the template “{name}”	템플릿 “{name}”으로 새 문서
+	New file	새 파일
+	New folder above the active layer (move layers in under it with Up and Down)	활성 레이어 위에 새 폴더(위/아래 키로 레이어를 폴더 안으로 옮기세요)
+	New from Sample	샘플에서 새로 만들기
+	New from Template…	템플릿에서 새로 만들기…
+	New from template {name}	템플릿 {name}에서 새로 만들기
+	New guide direction	새 가이드 방향
+	New guide position	새 가이드 위치
+	New layer	새 레이어
+	New name for “{name}”	“{name}”의 새 이름
+	New preset name	새 프리셋 이름
+	New shapes and text use these colours.	새 셰이프와 텍스트는 이 색을 사용합니다.
+	New {name}, {size}	새 {name}, {size}
+	Next Frame	다음 프레임
+	Next Panel	다음 패널
+	Next Scene	다음 씬
+	Next frame	다음 프레임
+	Next scene	다음 씬
+	No Ease	이즈 없음
+	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	아직 액션이 없습니다. 예: 프레임에서 정지를 추가하면 무비가 그곳에서 멈추고, 그다음 버튼 클릭으로 계속할 수 있습니다.
+	No autosaved work to recover	복구할 자동 저장 작업이 없습니다
+	No bone: the point stays where it was drawn	본이 없음: 점은 그려진 위치에 그대로 있습니다
+	No colour	색 없음
+	No ease: a steady speed	이즈 없음: 일정한 속도
+	No fill	채우기 없음
+	No fill. Choose a type above to fill again.	채우기 없음. 다시 채우려면 위에서 종류를 선택하세요.
+	No fonts found on this computer	이 컴퓨터에서 글꼴을 찾을 수 없습니다
+	No format is on in Publish Settings: turn one on first.	게시 설정에서 켜진 형식이 없습니다. 먼저 하나를 켜세요.
+	No frame labels yet: name a keyframe in Properties › Label	아직 프레임 라벨이 없습니다: 속성 › 라벨에서 키프레임의 이름을 지정하세요
+	No frame-script plug-ins are installed (Commands › Install Plug-in…)	설치된 프레임 스크립트 플러그인이 없습니다(명령 › 플러그인 설치…)
+	No panel to move to yet	아직 이동할 패널이 없습니다
+	No plug-ins installed yet	아직 설치된 플러그인이 없습니다
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	아직 설치된 플러그인이 없습니다. 플러그인은 명령(생성기, 선택 효과), 내보내기 형식, 이즈를 추가하는 WebAssembly(.wasm) 파일입니다.
+	No points of the bone's shape inside the box.	상자 안에 본 셰이프의 점이 없습니다.
+	No presets yet. Set up filters, then Save as Preset.	아직 프리셋이 없습니다. 필터를 설정한 다음 프리셋으로 저장하세요.
+	No property keyframes yet: move or change the object at a later frame to add some.	아직 속성 키프레임이 없습니다. 나중 프레임에서 오브젝트를 옮기거나 바꾸면 추가됩니다.
+	No recent files yet. Documents you open or save show here.	아직 최근 파일이 없습니다. 열거나 저장한 문서가 여기에 표시됩니다.
+	No sound: {error}	사운드 없음: {error}
+	No swatches. Add the current colour with +, or load the defaults from the menu.	스와치가 없습니다. +로 현재 색을 추가하거나 메뉴에서 기본값을 불러오세요.
+	No symbols, images or sounds yet. Select artwork and press {convert} to make a symbol, or import an image or a sound with {import}.	아직 심볼, 이미지, 사운드가 없습니다. 아트워크를 선택하고 {convert}를 눌러 심볼을 만들거나, {import}로 이미지나 사운드를 가져오세요.
+	No text uses a font yet	아직 글꼴을 사용하는 텍스트가 없습니다
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	아직 없습니다. 아래에서 추가하거나 눈금자에서 드래그하세요(보기 › 눈금자).
+	None yet. Set up a brush in Properties, then save it below.	아직 없습니다. 속성에서 브러시를 설정한 다음 아래에 저장하세요.
+	Not Now	나중에
+	Not added: this AppImage is not in your applications menu	추가되지 않음: 이 AppImage는 애플리케이션 메뉴에 없습니다
+	Not made yet	아직 만들지 않음
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	지워진 것이 없습니다: 스테이지에서 지우개는 심볼을 보존합니다. 선택 도구로 심볼을 더블 클릭하면 내부를 지울 수 있습니다.
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	지워진 것이 없습니다: 지우개는 그리기 오브젝트를 보존합니다. 선택 도구로 더블 클릭하면 내부를 지울 수 있습니다.
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	지워진 것이 없습니다: 지우개는 심볼과 그리기 오브젝트를 보존합니다. 선택 도구로 더블 클릭하면 내부를 지울 수 있습니다.
+	Nothing erased: {why}. The eraser works on lines and fills drawn with Object Drawing off; drawing objects and symbols are kept.	지워진 것이 없습니다: {why}. 지우개는 오브젝트 그리기를 끄고 그린 선과 채우기에 작동하며, 그리기 오브젝트와 심볼은 보존됩니다.
+	Nothing found	찾은 항목 없음
+	Nothing matches the search.	검색과 일치하는 항목이 없습니다.
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	칠해진 것이 없습니다: 내부 칠하기는 선이 시작되는 채우기 내부에만 칠합니다.
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	칠해진 것이 없습니다: 선택 영역 칠하기는 선택한 채우기 내부에만 칠합니다. 먼저 선택 도구로 선택하세요.
+	Nothing to erase: the visible, unlocked layers are empty at this frame.	지울 것이 없습니다: 보이고 잠기지 않은 레이어가 이 프레임에서 비어 있습니다.
+	Nothing to paint behind there: Paint Behind only paints empty areas.	그 뒤에 칠할 것이 없습니다: 뒤에 칠하기는 빈 영역에만 칠합니다.
+	Nothing to show: turn on more Show buttons.	표시할 것이 없습니다. 표시 버튼을 더 켜세요.
+	Nudge selection 1 px	선택 영역 1px 이동
+	Nudge selection 10 px	선택 영역 10px 이동
+	Number of points	점의 수
+	Number of sides	변의 수
+	Object Drawing	오브젝트 그리기
+	Object drawing	오브젝트 그리기
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	끄면: 편집기 안에 떠 있습니다. Wayland에서는 데스크톱이 창을 배치하므로 마지막 위치에 열 수 없습니다.
+	Off: it floats inside the editor. The window opens where it was last.	끄면: 편집기 안에 떠 있습니다. 창은 마지막 위치에 열립니다.
+	Off: it plays once and stops on the last frame	끄면: 한 번 재생하고 마지막 프레임에서 멈춥니다
+	Off: it plays the number of times you set, then stops on the last frame	끄면: 설정한 횟수만큼 재생하고 마지막 프레임에서 멈춥니다
+	Off: the movie shows at its stage size	끄면: 무비가 스테이지 크기로 표시됩니다
+	Off: transparent	끄면: 투명
+	Off: what is on them, straight under the scene	끄면: 그 위에 있는 것을 씬 바로 아래에 표시
+	Offset along the path	경로를 따라 오프셋
+	Ogg Vorbis	Ogg Vorbis
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	오래되고 느리지만 대부분의 그래픽 드라이버에서 작동합니다. 스테이지는 CPU 또는 자체 그래픽 장치에서 그려집니다.
+	On click	클릭 시
+	On pointer out	포인터가 벗어날 때
+	On pointer over	포인터가 올라갈 때
+	On press	누를 때
+	On release	뗄 때
+	On {event}: {actions}	{event} 시: {actions}
+	On: a click deletes the whole fill or line under it. Off: drag to erase	켜기: 클릭하면 그 아래의 채우기나 선 전체가 삭제됩니다. 끄기: 드래그하여 지우기
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	켜기: 그라데이션이나 비트맵은 스테이지에 놓인 위치에 채워져 셰이프를 가로질러 이어집니다. 끄기: 각 셰이프가 자체 경계에 맞게 채워집니다.
+	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	켜기: 각 셰이프는 독립된 오브젝트입니다. 끄기: 셰이프는 닿은 셰이프와 잘리고 병합됩니다({key})
+	One PNG per frame, in a folder.	프레임마다 하나의 PNG를 폴더에 저장합니다.
+	One frame as a PNG image.	한 프레임을 PNG 이미지로.
+	One frame as an SVG drawing.	한 프레임을 SVG 도면으로.
+	One strength: −100 eases in, +100 eases out	강도는 하나: −100이면 이즈 인, +100이면 이즈 아웃
+	One web page that plays the movie, buttons and actions included.	버튼과 액션을 포함해 무비를 재생하는 하나의 웹 페이지.
+	Onion All	어니언 전체
+	Onion Skin	어니언 스킨
+	Onion Skin Layer	어니언 스킨 레이어
+	Onion Skin On / Off	어니언 스킨 켜기/끄기
+	Onion Skin Options	어니언 스킨 옵션
+	Onion end marker	어니언 끝 마커
+	Onion skin	어니언 스킨
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	어니언 스킨이 꺼져 있습니다. 재생 헤드 주변 프레임을 보려면 타임라인 헤더에서 켜세요
+	Onion skin on every layer again	모든 레이어에서 다시 어니언 스킨 켜기
+	Onion skin on {name} only (Alt-click it again for every layer)	{name}에만 어니언 스킨 켜기(모든 레이어에 적용하려면 다시 Alt+클릭)
+	Onion skin options	어니언 스킨 옵션
+	Onion skin options: markers, outlines, colours	어니언 스킨 옵션: 마커, 윤곽선, 색
+	Onion skin this layer	이 레이어에 어니언 스킨
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	이 레이어에 어니언 스킨(Alt+클릭: 이 레이어만, 다시: 모든 레이어)
+	Onion skin {name}	{name} 어니언 스킨
+	Onion start marker	어니언 시작 마커
+	Onion {n}	어니언 {n}
+	Onion-skin only the frames where a keyframe starts	키프레임이 시작되는 프레임만 어니언 스킨으로 표시
+	Only a layer right under a mask layer can be masked	마스크 레이어 바로 아래의 레이어만 마스크할 수 있습니다
+	Only a layer right under a motion guide can be guided	모션 가이드 바로 아래의 레이어만 가이드할 수 있습니다
+	Only workspaces of your own can be renamed	직접 만든 작업 공간만 이름을 바꿀 수 있습니다
+	Open document	문서 열기
+	Open folder	폴더 열기
+	Open it as unsaved work	저장되지 않은 작업으로 열기
+	Open or create a document first, then drop drawings, images and sounds on its stage	먼저 문서를 열거나 만든 다음, 그림, 이미지, 사운드를 그 스테이지에 놓으세요
+	Open {label}	{label} 열기
+	Open {name}	{name} 열기
+	Open {name} (you'll be asked about unsaved changes)	{name} 열기(저장되지 않은 변경 사항에 대해 확인합니다)
+	Open {name}, pinned	{name} 열기(고정됨)
+	Open-source 2D vector animation studio, written in Rust.	Rust로 작성된 오픈 소스 2D 벡터 애니메이션 스튜디오입니다.
+	OpenGL	OpenGL
+	Opened	열림
+	Opened document	열린 문서
+	Opened in your system's file viewer	시스템의 파일 보기 앱에서 열었습니다
+	Opened the plug-ins folder	플러그인 폴더를 열었습니다
+	Opened the user guide in your browser	브라우저에서 사용자 가이드를 열었습니다
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	열기…에서는 Animate의 .fla 및 .xfl 파일도 열 수 있습니다. 또는 이 창 어디에든 문서를 놓으세요.
+	Or after	또는 이후
+	Or drop a document anywhere on this window.	또는 이 창 어디에든 문서를 놓으세요.
+	Orient to Path	경로에 방향 맞추기
+	Orient to path	경로에 방향 맞추기
+	Other language	다른 언어
+	Out	아웃
+	Outer	바깥쪽
+	Outline Layer	윤곽선 레이어
+	Outline colour	윤곽선 색
+	Outline {name}	{name} 윤곽선
+	Outlines	윤곽선
+	Outside the artwork's edge	아트워크 가장자리 바깥쪽
+	Over: the button with the pointer over it	오버: 포인터가 올라간 버튼
+	Overflow	오버플로
+	PNG image	PNG 이미지
+	PNG sequence	PNG 시퀀스
+	PNG sprite sheet	PNG 스프라이트 시트
+	Padding	패딩
+	Page title	페이지 제목
+	Paint Behind	뒤에 칠하기
+	Paint Brush	브러시로 칠하기
+	Paint Bucket	페인트 통
+	Paint Fills	채우기 칠하기
+	Paint Inside	내부 칠하기
+	Paint Normal	일반 칠하기
+	Paint Selection	선택 영역 칠하기
+	Paint Weights	가중치 칠하기
+	Paint mode	칠하기 모드
+	Paints only empty areas, behind the lines and fills on the layer.	레이어의 선과 채우기 뒤에 있는 빈 영역만 칠합니다.
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	선은 건드리지 않고, 선이 시작되는 채우기 내부만 칠합니다. 빈 스테이지에서 시작하면 그곳의 빈 영역만 칠합니다.
+	Paints only inside the selected fills, leaving lines alone.	선은 건드리지 않고, 선택한 채우기 내부만 칠합니다.
+	Paints over fills and empty areas, leaving lines alone.	선은 건드리지 않고, 채우기와 빈 영역 위에 칠합니다.
+	Paints over lines and fills on the layer.	레이어의 선과 채우기 위에 칠합니다.
+	Pan with any tool	모든 도구로 이동
+	Past its ends the gradient keeps its end colours	끝을 넘으면 그라데이션은 끝 색을 유지합니다
+	Past its ends the gradient mirrors back and forth	끝을 넘으면 그라데이션은 앞뒤로 반전되며 반복됩니다
+	Past its ends the gradient starts again	끝을 넘으면 그라데이션은 다시 처음부터 시작합니다
+	Paste Ease	이즈 붙여넣기
+	Paste Filters	필터 붙여넣기
+	Paste Frames	프레임 붙여넣기
+	Paste in Center	가운데에 붙여넣기
+	Paste in Place	제자리에 붙여넣기
+	Paste in Place on Multiple Frames	여러 프레임에 제자리 붙여넣기
+	Path start	경로 시작
+	Pen Path	펜 경로
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	펜 압력(가로)은 브러시 크기나 불투명도(세로)에 적용됩니다. 점을 드래그하면 이동하고, 다른 곳을 드래그하면 추가되며, 점을 더블 클릭하면 삭제됩니다
+	Pen pressure sets the stroke's opacity (its average over the stroke)	펜 압력으로 선의 불투명도를 설정합니다(선 전체의 평균)
+	Pen pressure varies the size, from 10 % to the full size	펜 압력으로 크기가 10%에서 최대 크기까지 달라집니다
+	Pencil Stroke	연필 선
+	Performance & budgets	성능 및 예산
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	먼저 셰이프의 본을 선택(클릭)한 다음, 움직일 점을 감싸도록 상자를 드래그하세요.
+	Pick a bone of a shape first (click it), then paint its weights.	먼저 셰이프의 본을 선택(클릭)한 다음, 가중치를 칠하세요.
+	Pick a bone of this shape first (click it), then click the points it should move.	먼저 이 셰이프의 본을 선택(클릭)한 다음, 움직일 점을 클릭하세요.
+	Pick a key that has another key after it	뒤에 다른 키가 있는 키를 선택하세요
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	크기를 선택해 새 애니메이션을 시작하거나 만든 애니메이션을 여세요. Esc를 누르면 문서로 돌아갑니다.
+	Pick a template to start a new document from. Esc goes back to the document.	템플릿을 선택해 새 문서를 시작하세요. Esc를 누르면 문서로 돌아갑니다.
+	Pick any colour in Layer Properties	레이어 속성에서 원하는 색 선택
+	Picked the bitmap fill.	비트맵 채우기를 스포이트로 가져왔습니다.
+	Picked the fill {color}.	채우기 {color}를 스포이트로 가져왔습니다.
+	Picked the line {color}, {width} px.	선 {color}, {width}px를 스포이트로 가져왔습니다.
+	Picked the linear gradient.	선형 그라데이션을 스포이트로 가져왔습니다.
+	Picked the radial gradient.	방사형 그라데이션을 스포이트로 가져왔습니다.
+	Picked {color} into the fill colour.	{color}를 채우기 색으로 가져왔습니다.
+	Picked {color} into the stroke colour.	{color}를 선 색으로 가져왔습니다.
+	Pin	고정
+	Pin Bone	본 고정
+	Pin Here	여기에 고정
+	Pin Motion Path Point	모션 경로 점 고정
+	Pin removed. {undo} to undo.	고정을 해제했습니다. {undo}로 실행 취소.
+	Pin the motion path at this frame	이 프레임에서 모션 경로 고정
+	Pin to Frame {frame}	프레임 {frame}에 고정
+	Pin to Recent Files	최근 파일에 고정
+	Pinch	핀치
+	Pinned	고정됨
+	Pinned files stay	고정한 파일은 유지됩니다
+	Pinned point {anchor} to frame {frame}: the object passes it then. {undo} to undo.	점 {anchor}을(를) 프레임 {frame}에 고정했습니다. 그때 오브젝트가 이 점을 통과합니다. {undo}로 실행 취소.
+	Pinned to Frame {frame}	프레임 {frame}에 고정됨
+	Pins	고정
+	Place Sound	사운드 배치
+	Place on Stage	스테이지에 배치
+	Place on Timeline	타임라인에 배치
+	Place on stage	스테이지에 배치
+	Place on timeline	타임라인에 배치
+	Place on {layer}	{layer}에 배치
+	Place {what} on {layer} at frame {frame}	{what}을(를) {layer}의 프레임 {frame}에 배치
+	Play / Stop	재생/정지
+	Play Test Movie in a window of its own	테스트 무비를 별도 창에서 재생
+	Play once	한 번 재생
+	Play the sound	사운드 재생
+	Play the sound with this envelope	이 엔벨로프로 사운드 재생
+	Playback	재생
+	Playback volume	재생 볼륨
+	Playback volume: {pct} %	재생 볼륨: {pct}%
+	Playhead	재생 헤드
+	Playhead (frame ruler)	재생 헤드(프레임 눈금자)
+	Playing without sound: {e}	사운드 없이 재생 중: {e}
+	Plays	재생
+	Plays again and again: to the end of the movie (event) or of this span (stream)	반복 재생합니다: 무비 끝까지(이벤트) 또는 이 구간 끝까지(스트림)
+	Plays in full from this keyframe, independent of the timeline	이 키프레임부터 타임라인과 관계없이 끝까지 재생합니다
+	Plays its own timeline on a loop, from when it appears	나타난 시점부터 자신의 타임라인을 반복 재생합니다
+	Plays on the left channel only	왼쪽 채널에서만 재생
+	Plays on the right channel only	오른쪽 채널에서만 재생
+	Plays the sound on its own	사운드를 단독으로 재생
+	Plug-in	플러그인
+	Plug-in eases	플러그인 이즈
+	Plug-in · .{ext}	플러그인 · .{ext}
+	Plug-in · {by}	플러그인 · {by}
+	Plug-ins are installed into a folder on your computer: use the desktop app	플러그인은 컴퓨터의 폴더에 설치됩니다. 데스크톱 앱을 사용하세요
+	Plug-ins run sandboxed: they can change the open document through Ánima's commands, never your files. An export format only reads the frames; Ánima writes its file.	플러그인은 샌드박스에서 실행됩니다. 열린 문서는 Ánima의 명령을 통해서만 바꿀 수 있으며, 사용자의 파일은 직접 바꿀 수 없습니다. 내보내기 형식은 프레임을 읽기만 하고, 파일은 Ánima가 씁니다.
+	Plug-ins: {error}	플러그인: {error}
+	Point size	점 크기
+	Point time	점 시간
+	Point value	점 값
+	Point {anchor} is pinned to frame {frame}: pins keep the path's order	점 {anchor}은(는) 프레임 {frame}에 고정되어 있습니다. 고정은 경로의 순서를 유지합니다
+	Point {anchor} shapes the path only again; the X and Y keyframes of frame {frame} go	점 {anchor}은(는) 다시 경로의 모양만 결정합니다. 프레임 {frame}의 X 및 Y 키프레임은 제거됩니다
+	Point {index} of {count}	점 {index} / {count}
+	Point {index} of {count}, {channel}: {level} % at {time}	점 {index} / {count}, {channel}: {time}에서 {level}%
+	Pointer out	포인터 벗어남
+	Pointer over	포인터 올라감
+	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	프레임에 고정된 모션 경로의 점: 오브젝트는 그 프레임에 각 점을 정확히 통과하며, 그곳의 X 및 Y 키프레임이 위치가 됩니다. 양 끝은 항상 고정되어 있습니다. 프레임에서 스테이지의 오브젝트를 옮기면 그곳에 점이 고정됩니다. 부분 선택 도구(A)로 점을 마우스 오른쪽 버튼으로 클릭하면 고정 또는 해제할 수 있습니다.
+	PolyStar	폴리스타
+	Portable: everything is kept in the data folder beside Ánima	휴대용: 모든 것을 Ánima 옆의 데이터 폴더에 보관합니다
+	Pose Armature	아마추어 포즈
+	Pose Bone	본 포즈
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	본으로 포즈를 정합니다. 선택 도구로 드래그하세요. 색 효과, 블렌딩, 필터는 아마추어의 모든 포즈에 적용됩니다.
+	Position X	위치 X
+	Position Y	위치 Y
+	Position, rotation, scale, colour and filters each with their own ease	위치, 회전, 크기, 색, 필터마다 각각 고유한 이즈를 설정합니다
+	Press	누르기
+	Press the new keys for {action}. Esc cancels.	{action}의 새 키를 누르세요. Esc를 누르면 취소됩니다.
+	Pressed and released on it	그 위에서 누르고 뗌
+	Pressure as the pen measures it	펜이 측정한 그대로의 압력
+	Pressure curve	압력 곡선
+	Preview Through Camera	카메라를 통해 미리보기
+	Preview on the stage	스테이지에서 미리보기
+	Preview through camera	카메라를 통해 미리보기
+	Preview through camera is on; add a camera (the camera button on the timeline, or the Camera tool) to look through it.	카메라를 통해 미리보기가 켜져 있습니다. 보려면 카메라를 추가하세요(타임라인의 카메라 버튼 또는 카메라 도구).
+	Previewing through the camera: artwork edits are paused. Turn off View › Preview Through Camera to edit.	카메라를 통해 미리보기 중: 아트워크 편집이 일시 중지되었습니다. 편집하려면 보기 › 카메라를 통해 미리보기를 끄세요.
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	카메라를 통해 미리보기 중: 여기서는 선택 도구만 아트워크를 선택하고 이동할 수 있으며, 다른 도구는 대기합니다. 그리려면 보기 › 카메라를 통해 미리보기를 끄세요.
+	Previous Frame	이전 프레임
+	Previous Panel	이전 패널
+	Previous Scene	이전 씬
+	Previous frame	이전 프레임
+	Previous scene	이전 씬
+	Project Files	프로젝트 파일
+	Project Files & Docs	프로젝트 파일 및 문서
+	Project Files & Docs…	프로젝트 파일 및 문서…
+	Project folder	프로젝트 폴더
+	Properties…	속성…
+	Property	속성
+	Property Ease	속성 이즈
+	Property Keyframe	속성 키프레임
+	Property curves of the motion tween at the playhead (double-click a motion span)	재생 헤드 위치의 모션 트윈 속성 곡선(모션 구간을 더블 클릭)
+	Property ease	속성 이즈
+	Property keyframe	속성 키프레임
+	Publish	게시
+	Publish Settings	게시 설정
+	Publish Settings…	게시 설정…
+	Publish report	게시 보고서
+	Publish {format}	{format} 게시
+	Published	게시됨
+	Publishing	게시 중
+	Publishing is already running	게시가 이미 실행 중입니다
+	Publishing is running	게시를 실행하는 중입니다
+	Punch	펀치
+	Put every shortcut back to the defaults	모든 단축키를 기본값으로 되돌리기
+	Put on {layer} at frame {frame}	{layer}의 프레임 {frame}에 놓기
+	Put the panel back in the dock it came from	패널을 원래 도크로 되돌리기
+	Put the panels back in the docks they came from	패널을 원래 도크로 되돌리기
+	Put {what} on {layer}'s keyframe at frame {frame}	{what}을(를) {layer}의 프레임 {frame} 키프레임에 놓기
+	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	재생 헤드 위치의 활성 레이어 키프레임에 놓습니다(Enter 또는 스테이지로 드래그)
+	Quad	쿼드
+	Quart	쿼트
+	Quickly start a new animation	새 애니메이션을 빠르게 시작
+	Quint	퀸트
+	Quit	종료
+	Quit Ánima	Ánima 종료
+	Radial gradient	방사형 그라데이션
+	Radial gradient, {n} colours	방사형 그라데이션, 색 {n}개
+	Radial gradient: colours out from a centre	방사형 그라데이션: 중심에서 바깥으로 색이 퍼집니다
+	Raises how much the bone moves the points under the brush	본이 브러시 아래의 점을 얼마나 움직이는지 높입니다
+	Raw Points	원시 점
+	Read times in frames	시간을 프레임으로 표시
+	Read times in seconds	시간을 초로 표시
+	Reading the sound…	사운드를 읽는 중…
+	Rebind All	모두 다시 지정
+	Rebind all points	모든 점 다시 지정
+	Recent files	최근 파일
+	Recoloured the fill. {undo} to undo.	채우기 색을 바꿨습니다. {undo}로 실행 취소.
+	Recover Autosaved Documents…	자동 저장된 문서 복구…
+	Recover unsaved work	저장되지 않은 작업 복구
+	Rectangle banner	사각형 배너
+	Red multiplier	빨강 곱하기
+	Red offset	빨강 오프셋
+	Redid {action}	{action}을(를) 다시 실행했습니다
+	Reflect	반사
+	Regular expression	정규 표현식
+	Release	떼기
+	Release Text from Path	경로에서 텍스트 해제
+	Releases	릴리스
+	Reload Plug-ins	플러그인 다시 불러오기
+	Remove All	모두 제거
+	Remove All Hints	모든 힌트 제거
+	Remove Bone	본 제거
+	Remove Camera	카메라 제거
+	Remove Depth Key	깊이 키 제거
+	Remove Filter	필터 제거
+	Remove Frame	프레임 제거
+	Remove Hint {letter}	힌트 {letter} 제거
+	Remove Motion Path	모션 경로 제거
+	Remove Pin	고정 제거
+	Remove Plug-in	플러그인 제거
+	Remove Property Keyframe	속성 키프레임 제거
+	Remove Shape Hint	셰이프 힌트 제거
+	Remove Sound	사운드 제거
+	Remove Transform	변형 제거
+	Remove Tween	트윈 제거
+	Remove Warp	워프 제거
+	Remove Warp Pin	워프 핀 제거
+	Remove bone	본 제거
+	Remove camera	카메라 제거
+	Remove colour stop	색 정지점 제거
+	Remove event	이벤트 제거
+	Remove every swatch but black and white	검정과 흰색을 제외한 모든 스와치 제거
+	Remove from Applications Menu	애플리케이션 메뉴에서 제거
+	Remove from Recent Files	최근 파일에서 제거
+	Remove script	스크립트 제거
+	Remove the depth key on this frame	이 프레임의 깊이 키 제거
+	Remove the {property} keyframe at frame {frame}	프레임 {frame}의 {property} 키프레임 제거
+	Remove this action	이 액션 제거
+	Remove this colour stop	이 색 정지점 제거
+	Remove this colour stop (or drag it off the bar)	이 색 정지점 제거(또는 막대 밖으로 드래그)
+	Remove tween	트윈 제거
+	Remove warp	워프 제거
+	Remove warp pin	워프 핀 제거
+	Remove {filter}	{filter} 제거
+	Remove {filter} colour stop	{filter} 색 정지점 제거
+	Removed frame — {undo} to undo	프레임을 제거했습니다 — {undo}로 실행 취소
+	Removed shape hint {letter}. {undo} to undo.	셰이프 힌트 {letter}을(를) 제거했습니다. {undo}로 실행 취소.
+	Removed the actions — {undo} to undo	액션을 제거했습니다 — {undo}로 실행 취소
+	Removed the click event — {undo} to undo	클릭 이벤트를 제거했습니다 — {undo}로 실행 취소
+	Removed the plug-in	플러그인을 제거했습니다
+	Removed the plug-in frame script — {undo} to undo	플러그인 프레임 스크립트를 제거했습니다 — {undo}로 실행 취소
+	Removed the pointer out event — {undo} to undo	포인터 벗어남 이벤트를 제거했습니다 — {undo}로 실행 취소
+	Removed the pointer over event — {undo} to undo	포인터 올라감 이벤트를 제거했습니다 — {undo}로 실행 취소
+	Removed the press event — {undo} to undo	누르기 이벤트를 제거했습니다 — {undo}로 실행 취소
+	Removed the release event — {undo} to undo	떼기 이벤트를 제거했습니다 — {undo}로 실행 취소
+	Removed the script — {undo} to undo	스크립트를 제거했습니다 — {undo}로 실행 취소
+	Removed the width point. {undo} to undo.	너비 점을 제거했습니다. {undo}로 실행 취소.
+	Removed {name}	{name}을(를) 제거했습니다
+	Removed Ánima from the applications menu. Add it again here any time.	애플리케이션 메뉴에서 Ánima를 제거했습니다. 언제든지 여기에서 다시 추가할 수 있습니다.
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	본과 그 아래의 본들을 제거합니다. 셰이프의 점은 남은 본을 따릅니다
+	Removes the bone and the bones below it; their instances stay where they are, on a layer of their own	본과 그 아래의 본들을 제거합니다. 그 인스턴스는 자체 레이어에서 원래 위치에 남습니다
+	Removes the picked pin from every keyframe (Delete)	선택한 고정을 모든 키프레임에서 제거합니다(Delete)
+	Remove…	제거…
+	Rename Brush	브러시 이름 바꾸기
+	Rename Filter Preset	필터 프리셋 이름 바꾸기
+	Rename Layer	레이어 이름 바꾸기
+	Rename Preset	프리셋 이름 바꾸기
+	Rename Saved Ease	저장된 이즈 이름 바꾸기
+	Rename Scene	씬 이름 바꾸기
+	Rename Sound	사운드 이름 바꾸기
+	Rename Swatch	스와치 이름 바꾸기
+	Rename layer	레이어 이름 바꾸기
+	Rename scene	씬 이름 바꾸기
+	Renderer	렌더러
+	Rendering	렌더링
+	Repeat or loop	반복 또는 루프
+	Replace All	모두 바꾸기
+	Replace every result, as one step you can undo	모든 결과를 실행 취소할 수 있는 한 단계로 바꾸기
+	Replace the current result, then go to the next	현재 결과를 바꾸고 다음으로 이동
+	Replace these swatches with a new document's set	이 스와치를 새 문서의 세트로 바꾸기
+	Replace with	바꿀 내용
+	Replacement text	바꿀 텍스트
+	Requirements & technology	요구 사항 및 기술
+	Reset all	모두 재설정
+	Reset all…	모두 재설정…
+	Reset camera	카메라 재설정
+	Reset {action}	{action} 재설정
+	Reset “{name}”	“{name}” 재설정
+	Resize the dock above the stage	스테이지 위 도크 크기 조정
+	Resize the dock below the stage	스테이지 아래 도크 크기 조정
+	Resize the left dock	왼쪽 도크 크기 조정
+	Resize the right-hand panels	오른쪽 패널 크기 조정
+	Resize {first} and {second}	{first}과(와) {second} 크기 조정
+	Restart from frame 1 with the document as it is now ({key})	현재 상태의 문서로 프레임 1부터 다시 시작({key})
+	Restore Autosaved Document	자동 저장된 문서 복구
+	Restore {name}	{name} 복구
+	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	“{name}”을(를) 새 문서로 복구했습니다(디스크의 파일이 더 최신입니다). 유지하려면 저장하세요.
+	Restored “{name}”. It isn't saved yet: Save to keep it.	“{name}”을(를) 복구했습니다. 아직 저장되지 않았습니다. 유지하려면 저장하세요.
+	Result {n} of {total}	결과 {n} / {total}
+	Right 9-slice guide	오른쪽 9분할 가이드
+	Right channel	오른쪽 채널
+	Right channel volume	오른쪽 채널 볼륨
+	Right-click	마우스 오른쪽 버튼 클릭
+	Rises from silence to full volume while it plays	재생되는 동안 무음에서 최대 볼륨까지 올라갑니다
+	Roadmap	로드맵
+	Rotate 90° CCW	90° 반시계 방향 회전
+	Rotate 90° CW	90° 시계 방향 회전
+	Rotate Camera	카메라 회전
+	Rough edge	거친 가장자리
+	Round	둥근
+	Round Taper	둥근 테이퍼
+	Round dots spaced along the stroke.	선을 따라 간격을 두고 배치된 둥근 점.
+	Rulers, Grid and Guides	눈금자, 격자 및 가이드
+	Run	실행
+	Run Plug-in	플러그인 실행
+	Run the text along the path the other way, on its other side	텍스트를 경로를 따라 반대 방향, 반대쪽으로 배치합니다
+	Runs in Test Movie and the HTML canvas export	테스트 무비 및 HTML 캔버스 내보내기에서 실행됩니다
+	Run…	실행…
+	Rust crates: licence inventory	Rust 크레이트: 라이선스 목록
+	SVG image	SVG 이미지
+	Safety	안전
+	Same for all	모두 동일
+	Sample animation	샘플 애니메이션
+	Sample rate	샘플 레이트
+	Save Brush	브러시 저장
+	Save Ease	이즈 저장
+	Save Filter Preset	필터 프리셋 저장
+	Save Preset	프리셋 저장
+	Save Template	템플릿 저장
+	Save Workspace	작업 공간 저장
+	Save Workspace…	작업 공간 저장…
+	Save as	다른 이름으로 저장
+	Save as Preset…	프리셋으로 저장…
+	Save changes to “{name}” before closing?	닫기 전에 “{name}”의 변경 사항을 저장하시겠습니까?
+	Save document as	문서를 다른 이름으로 저장
+	Save it in this category	이 범주에 저장
+	Save the document first: Publish writes its files beside it.	먼저 문서를 저장하세요. 게시하면 파일이 문서 옆에 기록됩니다.
+	Save the document first: files go beside it.	먼저 문서를 저장하세요. 파일은 문서 옆에 저장됩니다.
+	Save these swatches as a swatch file (.json) for other documents	다른 문서에서 쓸 수 있도록 이 스와치를 스와치 파일(.json)로 저장합니다
+	Save your work and stop running tasks before installing an update.	업데이트를 설치하기 전에 작업을 저장하고 실행 중인 작업을 중지하세요.
+	Saved documents and exports go where you type in the save box; a plain name lands in the folder Ánima was started from.	저장한 문서와 내보내기 결과는 저장 상자에 입력한 위치에 저장됩니다. 이름만 입력하면 Ánima를 시작한 폴더에 저장됩니다.
+	Saved ease name	저장된 이즈 이름
+	Saved ease “{name}”	저장된 이즈 “{name}”
+	Saved eases	저장된 이즈
+	Saved the brush “{name}” to your brushes.	브러시 “{name}”을(를) 내 브러시에 저장했습니다.
+	Saved the preset “{name}”	프리셋 “{name}”을(를) 저장했습니다
+	Saved the template “{name}”. File › New from Template starts a document from it.	템플릿 “{name}”을(를) 저장했습니다. 파일 › 템플릿에서 새로 만들기로 이 템플릿의 문서를 시작할 수 있습니다.
+	Saved {path}	{path}에 저장했습니다
+	Saved {path} to your downloads	{path}을(를) 다운로드 폴더에 저장했습니다
+	Saved:	저장됨:
+	Saves the brush in hand as one of yours (one with that name is replaced)	현재 브러시를 내 브러시 중 하나로 저장합니다(같은 이름의 브러시는 대체됩니다)
+	Scale X	배율 X
+	Scale Y	배율 Y
+	Scale height	높이 배율
+	Scale to the browser window	브라우저 창에 맞게 배율 조정
+	Scale width	너비 배율
+	Scale, turn and skew it with the Gradient Transform tool (F).	그라데이션 변형 도구(F)로 배율 조정, 회전, 기울이기를 합니다.
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	배율 조정된 인스턴스는 가이드 바깥쪽 모서리의 크기를 유지하고, 가장자리는 한 방향으로, 가운데는 양방향으로 늘어납니다(버튼과 패널용). 가이드를 드래그하려면 심볼을 편집하세요
+	Scanning installed fonts…	설치된 글꼴을 검색하는 중…
+	Scatter	산포
+	Scene	씬
+	Screenshots	스크린샷
+	Script	스크립트
+	Script language	스크립트 언어
+	Scroll the timeline	타임라인 스크롤
+	Scroll the timeline (or Shift+wheel anywhere over it)	타임라인 스크롤(또는 타임라인 위 아무 곳에서나 Shift+휠)
+	Search for	검색어
+	Search the Library	라이브러리 검색
+	Search the Movie Explorer	무비 탐색기 검색
+	Seconds	초
+	Select All Frames	모든 프레임 선택
+	Select Connected	연결된 항목 선택
+	Select Elements	요소 선택
+	Select Layer	레이어 선택
+	Select Parts	부분 선택
+	Select Unused Items	사용하지 않는 항목 선택
+	Select a keyframe with a sound to edit its envelope	엔벨로프를 편집하려면 사운드가 있는 키프레임을 선택하세요
+	Select a tweened span to edit its ease	이즈를 편집하려면 트윈 구간을 선택하세요
+	Select an item to preview it	항목을 선택하면 미리볼 수 있습니다
+	Select at Point	지점에서 선택
+	Select one button or movie clip instance on the stage	스테이지에서 버튼 또는 무비 클립 인스턴스 하나를 선택
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	이벤트를 지정하려면 스테이지에서 버튼 또는 무비 클립 인스턴스 하나를 선택하세요(그래픽에는 이벤트를 지정할 수 없습니다. 속성에서 심볼의 종류를 설정하세요).
+	Select some artwork first	먼저 아트워크를 선택하세요
+	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	오브젝트를 선택하면 스테이지에서 해당 경로를 볼 수 있습니다. 경로를 드래그하면 구부러지고, 끝점을 드래그하면 이동합니다. {drag}로 경로나 오브젝트를 드래그하면 경로 전체가 이동합니다. 부분 선택 도구(A)로 점과 핸들을 드래그하고, 경로를 더블 클릭하면 점이 추가됩니다(펜 도구로는 Alt+클릭). Delete로 점을 삭제하고, 마우스 오른쪽 버튼으로 클릭하면 부드러운 점 또는 모서리 점으로 바뀝니다.
+	Selectable	선택 가능
+	Selected {name}	{name} 선택됨
+	Selection Tool Target	선택 도구 대상
+	Set Actions	액션 설정
+	Set Ease	이즈 설정
+	Set Frame Script	프레임 스크립트 설정
+	Set Point Weight	점 가중치 설정
+	Set Script Class	스크립트 클래스 설정
+	Set Tween Easing	트윈 이징 설정
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	색상 선택기에서 설정하거나 스포이트로 가져옵니다. 선택기에서 단색을 선택하면 다시 색으로 채울 수 있습니다.
+	Set property	속성 설정
+	Shadow offset	그림자 오프셋
+	Shadow options	그림자 옵션
+	Shape Hints	셰이프 힌트
+	Shape the curve point by point, save it, copy it to other tweens	곡선을 점 단위로 다듬고, 저장한 다음 다른 트윈에 복사합니다
+	Shape tween	셰이프 트윈
+	Short	짧게
+	Show Folder	폴더 보기
+	Show all again	모두 다시 표시
+	Show another bitmap from the Library here, keeping its position and transform	라이브러리의 다른 비트맵을 여기에 표시합니다. 위치와 변형은 유지됩니다
+	Show another symbol here, keeping position, colour effect, filters and name	여기에 다른 심볼을 표시합니다. 위치, 색 효과, 필터, 이름은 유지됩니다
+	Show border	테두리 표시
+	Show grid	격자 표시
+	Show guides	가이드 표시
+	Show hit areas	히트 영역 표시
+	Show in the Movie Explorer	무비 탐색기에 표시
+	Show only the effect, not the artwork	아트워크 없이 효과만 표시
+	Show over objects	오브젝트 위에 표시
+	Show the keyframes between the markers at full strength, and select and move their artwork together	마커 사이의 키프레임을 최대 강도로 표시하고, 그 아트워크를 함께 선택하고 이동합니다
+	Show the loading banner	로딩 배너 표시
+	Show the markers on the frame ruler even when onion skin is off	어니언 스킨이 꺼져 있어도 프레임 눈금자에 마커를 표시
+	Show the stage as the movie shows it (View › Preview Through Camera)	무비에 보이는 그대로 스테이지를 표시(보기 › 카메라를 통해 미리보기)
+	Show the start screen	시작 화면 표시
+	Show the whole sound	사운드 전체 표시
+	Show this layer's frames around the playhead while onion skin is on	어니언 스킨이 켜져 있을 때 재생 헤드 주변의 이 레이어 프레임을 표시
+	Show this line in the script	스크립트에서 이 줄 표시
+	Show this screen when Ánima starts	Ánima 시작 시 이 화면 표시
+	Show {name}	{name} 표시
+	Show/Hide Layer	레이어 표시/숨기기
+	Shown	표시됨
+	Shows its Up frame	업 프레임을 표시합니다
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	본이 있는 셰이프의 점을 표시합니다. 사각형은 본 하나를, 삼각형은 여러 본을 따릅니다. 본을 클릭하면 그 본이 움직이는 점이 채워져 표시됩니다. 점을 클릭하거나 점 주위를 상자로 드래그하면 그 점이 해당 본만 따르게 됩니다. Shift 키는 따르는 다른 점과 본을 공유하고, Ctrl 키는 본에서 점을 분리합니다. 속성에서 가중치 칠하기를 켜면 본의 영향을 켜기, 끄기, 부드럽게 칠할 수 있으며, 히트맵으로 표시됩니다.
+	Side	측면
+	Sides	변
+	Silence this layer's sounds while you work and in every export	작업하는 동안과 모든 내보내기에서 이 레이어의 사운드를 무음 처리
+	Sine	사인
+	Single frame	단일 프레임
+	Single line	단일 줄
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	1920 × 1080, 2초짜리 패널 6개. 패널 1부터 6까지 표시되며, 액션 세이프 및 타이틀 세이프 영역이 있습니다
+	Skipped	건너뜀
+	Slide X	슬라이드 X
+	Slide Y	슬라이드 Y
+	Smooth	부드럽게
+	Smooth (bezier)	부드럽게(베지어)
+	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	배율 조정하거나 회전할 때 부드럽게 처리합니다. 끄면 픽셀 아트를 위해 픽셀 가장자리를 유지합니다
+	Smoothing	스무딩
+	Snap Point	스냅 점
+	Snap accuracy	스냅 정확도
+	Snap to Guides	가이드에 스냅
+	Snap to Objects	오브젝트에 스냅
+	Snap to Pixels	픽셀에 스냅
+	Snap to grid	격자에 스냅
+	Snap to guides	가이드에 스냅
+	Snap to objects	오브젝트에 스냅
+	Snapping	스냅
+	Social	소셜
+	Social square	소셜 정사각형
+	Solid	단색
+	Solid colour	단색
+	Solid, dashed or dotted	실선, 파선 또는 점선
+	Some plug-ins could not be loaded: {list}	일부 플러그인을 불러올 수 없습니다: {list}
+	Sound	사운드
+	Sound Settings	사운드 설정
+	Sound effect	사운드 효과
+	Sound repeat	사운드 반복
+	Sound sync	사운드 동기화
+	Sound · {seconds} s	사운드 · {seconds}초
+	Sound, image or drawing	사운드, 이미지 또는 그림
+	Sounds	사운드
+	Sounds and bitmaps	사운드 및 비트맵
+	Sounds on keyframes, and bitmaps	키프레임의 사운드와 비트맵
+	Space between the dots	점 사이의 간격
+	Spacing ↔	간격 ↔
+	Spacing ↕	간격 ↕
+	Span Length	구간 길이
+	Speed as pressure	속도를 압력으로 사용
+	Split Motion	모션 나누기
+	Split the motion tween in two at frame {frame} — {undo} to undo	프레임 {frame}에서 모션 트윈을 둘로 나눴습니다 — {undo}로 실행 취소
+	Spring	스프링
+	Spring damping	스프링 감쇠
+	Spring strength	스프링 강도
+	Springs	스프링
+	Sprite sheet	스프라이트 시트
+	Square post	사각 기둥
+	Stack With	쌓을 대상
+	Stage	스테이지
+	Stage Rendering	스테이지 렌더링
+	Stage colour	스테이지 색
+	Stage colour as background	스테이지 색을 배경으로 사용
+	Stage height	스테이지 높이
+	Stage size	스테이지 크기
+	Stage width	스테이지 너비
+	Stage · previewing through the camera · {tool} tool · frame {frame}	스테이지 · 카메라를 통해 미리보기 중 · {tool} 도구 · 프레임 {frame}
+	Stage · {tool} tool · frame {frame}	스테이지 · {tool} 도구 · 프레임 {frame}
+	Stamp the tip as separate dabs along the stroke	선을 따라 끝부분을 별도의 찍힘으로 찍습니다
+	Star point size	별 꼭짓점 크기
+	Start	시작
+	Start Screen	시작 화면
+	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	셰이프 안이나 심볼 인스턴스 위에서 본을 시작한 다음, 움직일 인스턴스까지 드래그하세요.
+	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	다른 앱처럼 메뉴에서 실행하고, .anima, .fla, .xfl 파일을 더블 클릭해 열 수 있습니다. 변경되는 것은 사용자 데이터 폴더뿐이며, 환경설정 › 정보에서 다시 제거할 수 있습니다.
+	Starting the graphics card…	그래픽 카드를 시작하는 중…
+	Starting…	시작하는 중…
+	Startup	시작
+	Static text	정적 텍스트
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	정적 텍스트는 배치된 그대로 그려집니다. 동적 텍스트는 무비가 재생되는 동안 스크립트로 설정되며, 입력 텍스트에는 시청자가 입력합니다.
+	Step one frame	한 프레임 이동
+	Stereo	스테레오
+	Stop after the frame being made; formats not started don't run	만들고 있는 프레임 이후에 중지합니다. 시작하지 않은 형식은 실행되지 않습니다
+	Stop colour (this stop stays transparent)	정지 색(이 정지점은 투명하게 유지됨)
+	Stop the export; nothing is written	내보내기를 중지합니다. 아무것도 기록되지 않습니다
+	Stop the preview	미리보기 중지
+	Stop {stop} at	{stop} 정지 위치
+	Stopping…	중지하는 중…
+	Stops this sound	이 사운드를 중지합니다
+	Story 9:16	스토리 9:16
+	Storyboard	스토리보드
+	Storyboard 16:9	스토리보드 16:9
+	Straight	직선
+	Straighten	곧게 펴기
+	Straighten Path	경로 곧게 펴기
+	Straighten motion path	모션 경로 곧게 펴기
+	Stream	스트림
+	Stroke Style	선 스타일
+	Stroke cap	선 끝 모양
+	Stroke colour	선 색
+	Stroke colour: click to pick the colour of lines and outlines	선 색: 클릭하여 선과 윤곽선의 색을 선택
+	Stroke join	선 결합
+	Stroke on/off	선 켜기/끄기
+	Stroke style	선 스타일
+	Stroke width	선 너비
+	Stroke width profile	선 너비 프로필
+	Strokes	선
+	Strokes are one colour	선은 단일 색입니다
+	Subselect	부분 선택
+	Subselect Rectangle	부분 선택 사각형
+	Subselection	부분 선택
+	Swap	교체
+	Swap Bitmap	비트맵 교체
+	Swap Colours	색 바꾸기
+	Swap Symbol	심볼 교체
+	Swap the stroke and fill colours	선 색과 채우기 색을 바꿉니다
+	Swap…	교체…
+	Swatch clicks set the fill: a colour or a gradient	스와치를 클릭하면 채우기가 설정됩니다(색 또는 그라데이션)
+	Swatch clicks set the stroke colour (gradients still go to the fill)	스와치를 클릭하면 선 색이 설정됩니다(그라데이션은 여전히 채우기로 적용됨)
+	Swatch file	스와치 파일
+	Swatch file or GIMP palette	스와치 파일 또는 GIMP 팔레트
+	Swatch name	스와치 이름
+	Swatch options: import, export, defaults	스와치 옵션: 가져오기, 내보내기, 기본값
+	Swatch {n}: {name}	스와치 {n}: {name}
+	Swatches set the	스와치가 설정하는 대상
+	Symbol Type	심볼 유형
+	Symbol definitions	심볼 정의
+	Symbol instance	심볼 인스턴스
+	Symbol name	심볼 이름
+	Symbol type	심볼 유형
+	Symbol: {name}	심볼: {name}
+	Sync	동기화
+	System language ({name})	시스템 언어({name})
+	Take it off the list	목록에서 제거
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	모든 키프레임에서 아트워크의 메시와 핀을 제거합니다. 처음 그린 그대로 다시 표시됩니다
+	Taper at the end	끝 테이퍼
+	Taper at the start	시작 테이퍼
+	Taper both ends	양끝 테이퍼
+	Taper end	끝 테이퍼
+	Taper start	시작 테이퍼
+	Template category	템플릿 범주
+	Template deleted	템플릿을 삭제했습니다
+	Template name	템플릿 이름
+	Test Movie	테스트 무비
+	Test Movie — {name}	테스트 무비 — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	무비 테스트({key}): 트레이스 액션, 프레임 스크립트 로그, 실행되지 못한 항목이 여기에 표시됩니다.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	무비 테스트: 트레이스 액션, 프레임 스크립트 로그, 실행되지 못한 항목이 여기에 표시됩니다.
+	Text Type	텍스트 유형
+	Text alignment	텍스트 정렬
+	Text colour	텍스트 색
+	Text field	텍스트 필드
+	Text fields	텍스트 필드
+	Text on Path	경로 텍스트
+	Text to find	찾을 텍스트
+	Text type	텍스트 유형
+	Text width	텍스트 너비
+	Text: {text}	텍스트: {text}
+	That autosaved copy is gone	해당 자동 저장 사본이 없어졌습니다
+	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	이 본은 고정되어 있거나(고정된 본에 매달려 있음) 드래그하려면 속성에서 고정을 해제하세요.
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	이 채우기는 단색입니다. 채우기 스와치를 클릭하고 선형, 방사형 또는 비트맵을 선택하면 그라데이션을 적용할 수 있습니다.
+	That name belongs to a built-in workspace	그 이름은 기본 제공 작업 공간에 속해 있습니다
+	That name is too long	그 이름은 너무 깁니다
+	The GPU stage drew a picture the window can't show.	GPU 스테이지가 창에 표시할 수 없는 그림을 그렸습니다.
+	The HTML page on, every other format off	HTML 페이지는 켜고, 다른 모든 형식은 끔
+	The Library folder the new symbol goes into (the next conversion offers it again)	새 심볼이 들어갈 라이브러리 폴더(다음 변환 때 다시 제안됨)
+	The Library has none	라이브러리에 없습니다
+	The Mac's own graphics.	Mac 고유의 그래픽.
+	The applications menu belongs to an AppImage on Linux: use the desktop app	Linux에서 애플리케이션 메뉴는 AppImage에 속합니다. 데스크톱 앱을 사용하세요
+	The applications menu now starts this copy of Ánima	이제 애플리케이션 메뉴에서 이 Ánima 사본을 시작합니다
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	아트워크에 워프 메시가 있습니다. 핀을 더 추가한 다음, 하나를 드래그하여 다른 핀 주위를 구부리세요.
+	The bones that move the point, and their shares	이 점을 움직이는 본과 그 비율
+	The brush's radius on the stage ({keys})	스테이지에서 브러시의 반경({keys})
+	The camera layer is hidden: the movie shows the stage as it is.	카메라 레이어가 숨겨져 있습니다. 무비는 스테이지를 그대로 보여 줍니다.
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	클래스 스크립트는 (연결 이름으로) 이 심볼을 {base}을(를) 확장하여 만듭니다. 문서와 함께 보관되며, 스크립트는 아직 실행되지 않습니다
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	클래스 스크립트는 (연결 이름으로) 이 심볼을 만듭니다. 문서와 함께 보관되며, 스크립트는 아직 실행되지 않습니다
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	클래스 스크립트는 메인 타임라인을 (문서 클래스로) 실행합니다. 문서와 함께 보관되며, 스크립트는 아직 실행되지 않습니다
+	The colour of the layer's outlines and of its bar on the timeline	레이어 윤곽선과 타임라인의 레이어 막대 색
+	The current scene and every symbol in it	현재 씬과 그 안의 모든 심볼
+	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	데이터 글꼴은 숫자, 타임코드, 눈금자, 단축키에 쓰입니다. 숫자 정렬을 유지하도록 고정 폭 글꼴만 표시됩니다.
+	The direction the shadow falls (the light comes from the opposite side)	그림자가 떨어지는 방향(빛은 반대쪽에서 옵니다)
+	The distance between dabs, as a part of the size	찍힘 사이의 간격(크기에 대한 비율)
+	The document that is open stays as it is	열려 있는 문서는 그대로 유지됩니다
+	The ends of a motion path are always pinned, to the first and last position keys	모션 경로의 끝은 항상 첫 번째와 마지막 위치 키에 고정됩니다
+	The ends of a motion path are where the motion starts and ends: drag them to move them	모션 경로의 끝은 모션이 시작하고 끝나는 지점입니다. 드래그하여 이동하세요
+	The export stopped unexpectedly	내보내기가 예기치 않게 중지되었습니다
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	이 사본 이후에 파일이 저장되었으므로 새 문서로 열리며, 저장할 때 이름을 묻습니다.
+	The file's name	파일 이름
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	프레임 속도는 여기서 만드는 모든 새 문서에 적용됩니다. 크기는 나중에 수정 › 문서 설정에서 바꿀 수 있습니다.
+	The frame the playhead is on	재생 헤드가 있는 프레임
+	The graphics card can't draw the stage, so the CPU does: {why}	그래픽 카드가 스테이지를 그릴 수 없어 CPU가 그립니다: {why}
+	The graphics card draws the stage again.	그래픽 카드가 다시 스테이지를 그립니다.
+	The graphics card stopped drawing the stage, so the CPU does for now; Ánima tries the graphics card again soon. It said: {why}	그래픽 카드가 스테이지 그리기를 중단하여 당분간 CPU가 그립니다. Ánima는 곧 그래픽 카드를 다시 시도합니다. 보고 내용: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	그래픽 카드가 스테이지 그리기를 중단하여 이번 세션 동안 CPU가 그립니다. 보고 내용: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	그래픽 카드가 스테이지 그리기를 중단하여 이번 세션 동안 CPU가 그립니다.
+	The graphics card stopped drawing the stage, so the CPU draws it now; Ánima tries the graphics card again in {seconds} s.	그래픽 카드가 스테이지 그리기를 중단하여 지금은 CPU가 그립니다. Ánima는 {seconds}초 후 그래픽 카드를 다시 시도합니다.
+	The graphics driver reported a problem; Ánima carried on and autosaved your work (the details are in anima.log).	그래픽 드라이버가 문제를 보고했습니다. Ánima는 계속 실행하고 작업을 자동 저장했습니다(자세한 내용은 anima.log에 있습니다).
+	The joint's turn from where the bone was drawn, measured from the bone it hangs from	본이 그려진 위치에서의 관절 회전. 매달려 있는 본을 기준으로 측정합니다
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	카메라가 움직여도 레이어는 화면에서 제자리에 머뭅니다. 제목과 HUD용
+	The mask's brightness reveals: white shows, black hides, greys show partly	마스크의 밝기로 보이는 범위가 정해집니다: 흰색은 보이고, 검은색은 숨겨지며, 회색은 일부만 보입니다
+	The mask's fills reveal fully, whatever their colour or opacity	마스크의 채우기는 색이나 불투명도와 관계없이 완전히 드러납니다
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	마스크의 불투명도로 보이는 범위가 정해집니다. 투명으로 가는 그라데이션과 흐린 셰이프는 부드러운 가장자리를 만듭니다
+	The menu starts another AppImage: {path}	메뉴가 다른 AppImage를 시작합니다: {path}
+	The movie has no sounds yet, so Publish skips the audio.	무비에 아직 사운드가 없어 게시에서 오디오를 건너뜁니다.
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	무비는 스테이지의 프레임이 보여 주는 것을 표시합니다. 더 깊은 레이어(창 › 레이어 깊이)는 움직임과 확대/축소가 적습니다.
+	The movie's sounds play in the page	무비의 사운드는 페이지 안에서 재생됩니다
+	The movie's sounds: Opus in WebM, AAC in MP4	무비의 사운드: WebM은 Opus, MP4는 AAC
+	The movie's soundtrack as a WAV file.	무비의 사운드트랙을 WAV 파일로.
+	The movie: point, click and type to play it	무비: 가리키고, 클릭하고, 입력하여 재생합니다
+	The name actions use to address it (letters, digits and _)	액션이 이를 가리킬 때 사용하는 이름(문자, 숫자, _)
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	스크립트가 필드에 사용하는 이름(예: score_txt.text = "10")(문자, 숫자, _)
+	The object doesn't move yet	오브젝트가 아직 움직이지 않습니다
+	The object passes this point exactly on frame {frame}	오브젝트는 프레임 {frame}에서 이 점을 정확히 통과합니다
+	The object stays as it is on the span's first frame	오브젝트는 구간의 첫 프레임에서의 상태 그대로 유지됩니다
+	The object stays as it is on the span's first frame ({undo} to undo)	오브젝트는 구간의 첫 프레임에서의 상태 그대로 유지됩니다({undo}로 실행 취소)
+	The output is a folder; the frames in it are frame_00001.png and on.	출력은 폴더입니다. 안의 프레임은 frame_00001.png부터 이어집니다.
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	펜의 기울기로 끝부분이 회전합니다. 기울인 방향이 브러시 각도에 더해집니다
+	The playhead is on an empty frame of this layer.	재생 헤드가 이 레이어의 빈 프레임에 있습니다.
+	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	플러그인은 재생 헤드가 이 키프레임에 들어올 때마다 실행되며, 무비의 현재 위치를 읽고 액션을 돌려보냅니다. 문서는 변경할 수 없습니다.
+	The plug-in “{id}” is no longer installed	플러그인 “{id}”은(는) 더 이상 설치되어 있지 않습니다
+	The point shapes the path only; its frame's X and Y keyframes go	이 점은 경로의 모양만 결정합니다. 해당 프레임의 X 및 Y 키프레임은 제거됩니다
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	아래에 가중치가 표시된 점(스테이지에서 원으로 표시됨). 바인드 도구로 클릭하거나 번호를 입력하세요
+	The pointer comes up over it	포인터가 그 위로 올라올 때
+	The pointer goes down on it	포인터가 그 위에서 누를 때
+	The pointer moves off it	포인터가 그 위에서 벗어날 때
+	The pointer moves onto it	포인터가 그 위로 움직일 때
+	The reference renderer: slower on large stages. Exports always use it.	기준 렌더러: 큰 스테이지에서는 느립니다. 내보내기에서는 항상 이것을 사용합니다.
+	The selected elements differ here; it shows the first one's. A change applies to all of them	선택한 요소들의 값이 여기서 다릅니다. 첫 번째 요소의 값이 표시됩니다. 변경 사항은 모든 요소에 적용됩니다
+	The standard dark look: graphite panels, colour where it means something.	기본 어두운 모양: 흑연 색 패널이며, 의미가 있는 곳에만 색을 사용합니다.
+	The template keeps the document as it is now. The open document doesn't change.	템플릿은 현재 문서의 상태를 유지합니다. 열려 있는 문서는 바뀌지 않습니다.
+	The text follows the shape's outline. {undo} to undo.	텍스트가 셰이프의 윤곽선을 따릅니다. {undo}로 실행 취소.
+	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	타임라인은 항상 프레임 1 앞에 재생 헤드를 위한 여백을 남겨 둡니다. 여기서는 여백을 더 추가합니다. 모든 확대 수준에서 동일하게 유지됩니다.
+	The update was cancelled. Nothing was changed.	업데이트를 취소했습니다. 아무것도 변경되지 않았습니다.
+	The update was not installed. The installed version still works; download the new one from Releases.	업데이트가 설치되지 않았습니다. 설치된 버전은 계속 작동합니다. 릴리스에서 새 버전을 다운로드하세요.
+	The update was not installed: Ánima did not close in time.	업데이트가 설치되지 않았습니다: Ánima가 제시간에 종료되지 않았습니다.
+	The update worker stopped unexpectedly. Try checking again.	업데이트 작업이 예기치 않게 중지되었습니다. 다시 확인해 보세요.
+	The volume of this layer's sounds, and of the sounds in the symbols on it	이 레이어의 사운드와 그 안의 심볼에 있는 사운드의 볼륨
+	The web-safe palette and the colours used lately	웹 안전 팔레트와 최근 사용한 색
+	The whole document	문서 전체
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	그다음 스테이지에서 셰이프를 클릭하세요. 텍스트가 그 윤곽선을 따릅니다(Esc로 취소)
+	There are too many workspaces; replace one of yours	작업 공간이 너무 많습니다. 내 작업 공간 중 하나를 바꾸세요
+	There is already a workspace of that name	그 이름의 작업 공간이 이미 있습니다
+	There is no settings folder to keep templates in on this system	이 시스템에는 템플릿을 보관할 설정 폴더가 없습니다
+	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	이것들은 재생 헤드가 프레임 {keyframe}(키프레임)에 들어갈 때 실행됩니다. 프레임 {frame}에는 거기에 키프레임을 추가하세요({key}).
+	This build has the interface in English only. Builds with translations list their languages here.	이 빌드는 영어 인터페이스만 제공합니다. 번역이 포함된 빌드는 여기에 지원 언어를 표시합니다.
+	This cannot be undone.	이 작업은 되돌릴 수 없습니다.
+	This copy	이 사본
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	이 사본은 휴대용이지만 {path}에 쓸 수 없어({error}) 대신 사용자 폴더를 사용합니다.
+	This pattern has more dashes and gaps than these two; they stay as they are	이 패턴은 이 두 개보다 대시와 간격이 많습니다. 그대로 둡니다
+	This scene	이 씬
+	This span has no motion tween. Create one to animate its object property by property.	이 구간에는 모션 트윈이 없습니다. 만들면 오브젝트의 속성별로 애니메이션을 적용할 수 있습니다.
+	This span has no tween: create a classic or motion tween to ease it	이 구간에는 트윈이 없습니다. 이즈를 적용하려면 클래식 트윈 또는 모션 트윈을 만드세요
+	This span is empty. Draw or place an object, then create a motion tween.	이 구간은 비어 있습니다. 오브젝트를 그리거나 배치한 다음 모션 트윈을 만드세요.
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	선의 양쪽에 크기의 이 비율까지 떨어진 거리에 찍힘을 흩뿌리고 크기를 다양하게 합니다: 튀김과 점묘
+	Tied to the frames: plays over this span and follows the playhead (lip sync)	프레임에 연결: 이 구간에서 재생되며 재생 헤드를 따릅니다(립싱크)
+	Time at the playhead	재생 헤드의 시간
+	Times it plays	재생 횟수
+	Times it plays in a row	연속 재생 횟수
+	Tint amount	틴트 양
+	Tint blue	틴트 파랑
+	Tint colour	틴트 색
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	재생 헤드 앞뒤의 프레임을 각자의 색으로 틴트합니다. 끄면 각 프레임의 고유 색을 유지합니다
+	Tint green	틴트 초록
+	Tint red	틴트 빨강
+	Tiny	아주 작게
+	Title card	타이틀 카드
+	To stage	스테이지로
+	Tools panel menu	도구 패널 메뉴
+	Top 9-slice guide	위쪽 9분할 가이드
+	Trace	추적
+	Trace actions, frame-script logs and anything that couldn't run appear here.	추적 액션, 프레임 스크립트 로그, 실행하지 못한 항목이 여기에 표시됩니다.
+	Trace message	추적 메시지
+	Transform on Multiple Frames	여러 프레임에서 변형
+	Transformed the fill. {undo} to undo.	채우기를 변형했습니다. {undo}로 실행 취소.
+	Try this if the window flickers or goes black with another choice.	창이 깜박이거나 검게 변하면 다른 설정을 시도해 보세요.
+	Turn Off	끄기
+	Turn On	켜기
+	Turn a format on first	먼저 형식을 하나 켜세요
+	Turn off on Linux desktops without an XDG desktop portal; Ánima then asks for a path instead.	XDG 데스크톱 포털이 없는 Linux 데스크톱에서는 끄세요. 그러면 Ánima가 대신 경로를 묻습니다.
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	끄면 스프링의 흔들림 없이 아마추어의 키 포즈를 보고 설정할 수 있습니다. 모든 내보내기는 흔들림을 적용하여 재생합니다
+	Turn the object as its motion path turns	모션 경로가 회전하면 오브젝트도 회전합니다
+	Turn with the motion guide as it bends	모션 가이드가 휘면 함께 회전합니다
+	Turn {filter} off (it keeps its settings)	{filter} 끄기(설정은 유지됨)
+	Turn {filter} on	{filter} 켜기
+	Turns a flattened tip (clockwise)	납작한 끝을 회전합니다(시계 방향)
+	Turns the stroke into straight segments.	선을 직선 구간으로 바꿉니다.
+	Tween	트윈
+	Tween kind	트윈 종류
+	Tween on {layer}, frames {a}–{b}	{layer}의 트윈, 프레임 {a}–{b}
+	Tween to the next keyframe	다음 키프레임까지 트윈
+	Tween to the next keyframe instead	대신 다음 키프레임까지 트윈
+	Tweens using it keep their curves ({undo} to undo)	이를 사용하는 트윈은 곡선을 유지합니다({undo}로 실행 취소)
+	Type a command, tool or setting…	명령, 도구 또는 설정 입력…
+	Type on the stage (or double-click the text)	스테이지에서 입력(또는 텍스트를 더블 클릭)
+	Type what to find in Find and Replace	찾기 및 바꾸기에서 찾을 내용을 입력
+	Type what to find: results show as you type.	찾을 내용을 입력하세요. 입력하는 동안 결과가 표시됩니다.
+	Typefaces: {fonts}	서체: {fonts}
+	Ubuntu (fallback) + JetBrains Mono	Ubuntu(대체) + JetBrains Mono
+	Ubuntu + Hack (built-in defaults; build with NODALIA_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack(기본 제공 기본값. Inter + JetBrains Mono를 사용하려면 NODALIA_FONTS_DIR로 빌드하세요)
+	Undid {action}	{action}을(를) 실행 취소했습니다
+	Unfold Group	그룹 펼치기
+	Unfold this panel group	이 패널 그룹 펼치기
+	Unmute sounds	사운드 음소거 해제
+	Unmute this layer's sounds	이 레이어의 사운드 음소거 해제
+	Unpin	고정 해제
+	Unpin Motion Path Point	모션 경로 점 고정 해제
+	Unpin from Frame {frame}	프레임 {frame}에서 고정 해제
+	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	프레임 {frame}에서 모션 경로의 점 {anchor} 고정을 해제합니다. 그 X 및 Y 키프레임은 제거됩니다
+	Unpin the motion path point at this frame	이 프레임에서 모션 경로 점 고정 해제
+	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	프레임 {frame}에서 점 {anchor}의 고정을 해제했습니다. 이제 경로의 모양만 결정합니다. {undo}로 실행 취소.
+	Up/Down choose · Enter run · Esc close	위/아래로 선택 · Enter 실행 · Esc 닫기
+	Up: the button as it first shows	업: 처음 표시되는 버튼
+	Update and restart	업데이트 후 다시 시작
+	Update ready. Restarting…	업데이트 준비 완료. 다시 시작하는 중…
+	Updated the preset “{name}”	프리셋 “{name}”을(를) 업데이트했습니다
+	Updated {name} {version} — find it in Commands › Plug-ins	{name} {version}(으)로 업데이트했습니다 — 명령 › 플러그인에서 찾을 수 있습니다
+	Use	사용
+	Use Releases or your package manager to update this installation.	이 설치본을 업데이트하려면 릴리스 또는 패키지 관리자를 사용하세요.
+	Use This Copy	이 사본 사용
+	Use count	사용 횟수
+	Use it for {action}	{action}에 사용
+	Use the format's usual name: {name}	형식의 일반 이름 사용: {name}
+	Use the system's open and save dialogs	시스템의 열기 및 저장 대화상자 사용
+	User Guide	사용자 가이드
+	User guide	사용자 가이드
+	Uses	사용처
+	Variable	가변
+	Version {version} · {stage}	버전 {version} · {stage}
+	Vertical Center	세로 가운데
+	Vertical ruler	세로 눈금자
+	Vertical spacing	세로 간격
+	Vertical story	세로 스토리
+	Video (WebM or MP4)	비디오(WebM 또는 MP4)
+	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	비디오 내보내기는 웹 브라우저에서 시작할 수 없는 ffmpeg를 사용합니다. 데스크톱 앱을 사용하거나 애니메이션 GIF 또는 PNG 시퀀스로 내보내세요
+	Video title card	비디오 타이틀 카드
+	View action	보기 액션
+	View as outlines in the layer's colour (on the stage only)	레이어 색의 윤곽선으로 보기(스테이지에서만)
+	View layer as outlines	레이어를 윤곽선으로 보기
+	Viewers can select the text while the movie plays	무비가 재생되는 동안 시청자가 텍스트를 선택할 수 있습니다
+	Visible	표시
+	Volume	볼륨
+	Volume points of your own, per channel (Edit Envelope)	채널별로 직접 설정한 볼륨 점(엔벨로프 편집)
+	Vulkan	Vulkan
+	WAV	WAV
+	WAV sound	WAV 사운드
+	Waiting	대기 중
+	Walk cycle	걷기 사이클
+	Warp Mesh	워프 메시
+	Warp Mesh Resolution	워프 메시 해상도
+	Wears the edge in by up to this part of the size, like chalk. The same every time	분필처럼 크기의 이 비율까지 가장자리를 깎아 냅니다. 매번 같습니다
+	Web page	웹 페이지
+	WebAssembly plug-in	WebAssembly 플러그인
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	WebM 또는 MP4 비디오, 사용자의 ffmpeg로 만들었습니다(ffmpeg.org).
+	Weight brush size	가중치 브러시 크기
+	Weight brush strength	가중치 브러시 강도
+	Weights	가중치
+	Welcome to Ánima. Press Enter to play the sample animation.	Ánima에 오신 것을 환영합니다. Enter를 누르면 샘플 애니메이션을 재생합니다.
+	Went to {row}	{row}(으)로 이동했습니다
+	What runs when the playhead enters a keyframe	재생 헤드가 키프레임에 들어갈 때 실행되는 항목
+	What runs when the playhead enters this keyframe ({key})	재생 헤드가 이 키프레임에 들어갈 때 실행되는 항목({key})
+	What the Movie Explorer shows	무비 탐색기에 표시되는 내용
+	What the selected button or movie clip does on clicks and the pointer	선택한 버튼이나 무비 클립이 클릭과 포인터에 반응하는 방식
+	What to search for	검색할 내용
+	Wheel	휠
+	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	모션이 시작하는 위치. 바꾸면 경로 전체와 오브젝트가 함께 이동하며, 타이밍은 그대로 유지됩니다.
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	그라데이션 축을 따라 중심에서 램프가 시작하는 위치(그라데이션 변형 도구로 삼각형을 드래그)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	경로를 따라 텍스트가 놓이는 위치. 정렬에 따라 그 지점에서 시작하거나, 가운데에 오거나, 끝납니다
+	Where to search	검색 위치
+	Where Ánima's documents and files are on this computer	이 컴퓨터에서 Ánima의 문서와 파일이 있는 위치
+	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	먼저 도달하는 쪽. 0은 변경 없음: 시간 기준만 사용. 사본은 백그라운드에서 기록되므로 그리기가 기다리지 않습니다.
+	White text on black, a yellow focus and selection colour, outlined controls.	검은 바탕의 흰색 텍스트, 노란색 포커스 및 선택 색, 윤곽선이 있는 컨트롤.
+	Whole word	전체 단어
+	Width Profile	너비 프로필
+	Width at Point	점에서의 너비
+	Window controls	창 컨트롤
+	Window graphics	창 그래픽
+	Window grip: drag to dock this window	창 그립: 드래그하여 이 창을 도크에 고정
+	Window › Brush Library: every brush with a preview, and your own	창 › 브러시 라이브러리: 미리보기가 있는 모든 브러시와 내 브러시
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Windows 자체 그래픽. 창이 깜박이거나 검게 변하면 다른 설정을 시도해 보세요.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	펜이 없을 때: 빠르게 그릴수록 선이 가늘어집니다. 가볍게 누른 펜과 같습니다
+	Working…	작업 중…
+	Workspace “{name}” deleted	작업 공간 “{name}”을(를) 삭제했습니다
+	Workspace “{name}” reset	작업 공간 “{name}”을(를) 재설정했습니다
+	Workspace “{name}” saved	작업 공간 “{name}”을(를) 저장했습니다
+	Workspace “{old}” renamed “{new}”	작업 공간 “{old}”의 이름을 “{new}”(으)로 바꿨습니다
+	Wrap	줄 바꿈
+	Wrap lines at a fixed width; off, each paragraph stays on one line	고정된 너비에서 줄을 바꿉니다. 끄면 각 단락이 한 줄로 유지됩니다
+	Write your filter presets to a file, to use on another computer	다른 컴퓨터에서 쓸 수 있도록 필터 프리셋을 파일로 기록합니다
+	Writes your brushes to a brush set file, to use on another computer	다른 컴퓨터에서 쓸 수 있도록 브러시를 브러시 세트 파일로 기록합니다
+	X translation	X 이동
+	Y translation	Y 이동
+	You can add Ánima to the applications menu any time in Preferences › About.	환경설정 › 정보에서 언제든지 Ánima를 애플리케이션 메뉴에 추가할 수 있습니다.
+	You have unsaved changes.	저장하지 않은 변경 사항이 있습니다.
+	You have {n} presets, the most there can be: delete one first	프리셋이 {n}개로 최대 개수입니다. 먼저 하나를 삭제하세요
+	You're up to date.	최신 상태입니다.
+	Your brush. Right-click to rename, export or delete it.	내 브러시입니다. 마우스 오른쪽 버튼으로 클릭하여 이름 바꾸기, 내보내기 또는 삭제할 수 있습니다.
+	Your brushes	내 브러시
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	내 템플릿은 컴퓨터의 폴더에 보관됩니다. 데스크톱 앱에서 저장하세요.
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	템플릿은 컴퓨터의 폴더에 보관됩니다. 데스크톱 앱을 사용하세요(기본 제공 템플릿은 여기서도 작동합니다)
+	Zoom Camera	카메라 확대/축소
+	Zoom at the cursor	커서 위치에서 확대/축소
+	Zoom in / out	확대/축소
+	Zoom to fit	맞춤 확대/축소
+	actions	액션
+	autosaved {when}	{when}에 자동 저장됨
+	blank keyframe	빈 키프레임
+	broken tween	깨진 트윈
+	built in	기본 제공
+	by {author} · {id} · {size} KB	작성자 {author} · {id} · {size} KB
+	cache {frames} fr · {size} MB · {hit}% hit	캐시 {frames} 프레임 · {size} MB · 적중률 {hit}%
+	cancelling	취소하는 중
+	changes	변경 사항
+	classic tween	클래식 트윈
+	could not open {path}: {e}	{path}을(를) 열 수 없습니다: {e}
+	could not start sound ({error})	사운드를 시작할 수 없습니다({error})
+	could not write the user guide to {path}: {e}	{path}에 사용자 가이드를 기록할 수 없습니다: {e}
+	dots are round	점이 둥근 모양
+	early alpha	초기 알파
+	fixed	고정
+	frame {number}	프레임 {number}
+	in	인
+	in use	사용 중
+	instance name	인스턴스 이름
+	it is larger than {size} MB	{size} MB보다 큽니다
+	keyed	키 설정됨
+	keyframe	키프레임
+	keys stay (Shift)	키 유지(Shift)
+	keys stretch	키 늘이기
+	label “{label}”	라벨 “{label}”
+	macOS	macOS
+	macOS did not allow replacing Ánima. Allow it in System Settings › Privacy & Security › App Management, then try again.	macOS가 Ánima 교체를 허용하지 않았습니다. 시스템 설정 › 개인 정보 보호 및 보안 › 앱 관리에서 허용한 다음 다시 시도하세요.
+	memory only	메모리 전용
+	missing bitmap	누락된 비트맵
+	mixed	혼합
+	motion tween	모션 트윈
+	moving between fields	필드 사이 이동 중
+	no frame	프레임 없음
+	no limit	제한 없음
+	no name	이름 없음
+	no settings folder on this system	이 시스템에 설정 폴더가 없습니다
+	no sound output device	사운드 출력 장치가 없습니다
+	none	없음
+	not saved yet (File › Save)	아직 저장되지 않음(파일 › 저장)
+	not selected	선택되지 않음
+	not used	사용되지 않음
+	nothing (not a key)	없음(키 아님)
+	nothing to erase there	거기에는 지울 것이 없습니다
+	of {frames}	{frames} 중
+	other	기타
+	panning with any tool	모든 도구로 이동 중
+	paused	일시 정지됨
+	play / stop	재생/정지
+	played once	한 번 재생됨
+	playing	재생 중
+	quitting	종료하는 중
+	render {ms} ms · tiles {ready}/{needed}	렌더링 {ms} ms · 타일 {ready}/{needed}
+	render {ms} ms · {renderer} · tiles {ready}/{needed}	렌더링 {ms} ms · {renderer} · 타일 {ready}/{needed}
+	selected	선택됨
+	shape tween	셰이프 트윈
+	sound	사운드
+	stopped	정지됨
+	the browser could not read it	브라우저가 읽을 수 없었습니다
+	the browser didn't open {url}	브라우저에서 {url}을(를) 열지 못했습니다
+	the browser's storage for this site is full (documents with large images or sounds may not fit)	이 사이트의 브라우저 저장 공간이 가득 찼습니다(큰 이미지나 사운드가 있는 문서는 들어가지 않을 수 있습니다)
+	the command palette	명령 팔레트
+	the shortcut editor	단축키 편집기
+	the sound device has no usable format ({error})	사운드 장치에 사용할 수 있는 형식이 없습니다({error})
+	the sound device stopped working	사운드 장치가 작동을 멈췄습니다
+	the sound device wants {format} samples, which Ánima doesn't write yet	사운드 장치가 {format} 샘플을 요구하지만 Ánima는 아직 이 형식으로 기록하지 않습니다
+	the web version of Ánima has no sound output yet	Ánima의 웹 버전에는 아직 사운드 출력이 없습니다
+	these files	이 파일들
+	this action	이 액션
+	this browser keeps no storage for the site (private browsing?)	이 브라우저는 이 사이트의 저장 공간을 유지하지 않습니다(사생활 보호 모드?)
+	this browser's storage for this site	이 사이트에 대한 이 브라우저의 저장 공간
+	this build of Ánima has no sound output	이 Ánima 빌드에는 사운드 출력이 없습니다
+	this page has no window	이 페이지에는 창이 없습니다
+	to	~로
+	undo {steps} · {size} MB	실행 취소 {steps} · {size} MB
+	web browser	웹 브라우저
+	written to Output	출력에 기록됨
+	{action} shortcut {key}	{action} 단축키 {key}
+	{action}: back to the default	{action}: 기본값으로 되돌림
+	{action}: key removed	{action}: 키 제거됨
+	{action}: {key}	{action}: {key}
+	{action}: {key} (removed from {other})	{action}: {key}({other}에서 제거됨)
+	{axis} guide {n} position	{axis} 가이드 {n} 위치
+	{bits}-bit	{bits}비트
+	{channel}: click to add a volume point	{channel}: 클릭하여 볼륨 점 추가
+	{command}\nSelect something to align	{command}\n정렬할 항목을 선택하세요
+	{description} (plug-in · .{ext})	{description}(플러그인 · .{ext})
+	{description} · {fps} fps	{description} · {fps} fps
+	{detail} · locked	{detail} · 잠김
+	{done}. Left out {file}: {why}	{done}. {file}은(는) 제외했습니다: {why}
+	{family} {direction}	{family} {direction}
+	{filter} (off)	{filter}(끔)
+	{filter} angle	{filter} 각도
+	{filter} blur X	{filter} 흐림 X
+	{filter} blur Y	{filter} 흐림 Y
+	{filter} colour	{filter} 색
+	{filter} colour stop {stop} at {at}%	{filter} 색 정지점 {stop}, 위치 {at}%
+	{filter} colour stop {stop} at {at}% (fixed)	{filter} 색 정지점 {stop}, 위치 {at}%(고정)
+	{filter} distance	{filter} 거리
+	{filter} gradient: add a colour stop	{filter} 그라데이션: 색 정지점 추가
+	{filter} highlight colour	{filter} 하이라이트 색
+	{filter} knockout	{filter} 녹아웃
+	{filter} quality {quality}	{filter} 품질 {quality}
+	{filter} shadow colour	{filter} 그림자 색
+	{filter} stop colour	{filter} 정지점 색
+	{filter} stop position	{filter} 정지점 위치
+	{filter} strength	{filter} 강도
+	{filter} type {kind}	{filter} 유형 {kind}
+	{filter}: {property}	{filter}: {property}
+	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder}에 이미 “{name}”이(가) 있습니다. 새 심볼은 “{becomes}”이(가) 됩니다.
+	{format} output name	{format} 출력 이름
+	{fps} fps	{fps} fps
+	{frames}: {what}	{frames}: {what}
+	{hex}, a document swatch	{hex}, 문서 스와치
+	{instance} ({bitmap})	{instance}({bitmap})
+	{instance} ({symbol})	{instance}({symbol})
+	{key} could not be moved.	{key}을(를) 옮길 수 없습니다.
+	{key} is already used by {action}.	{key}은(는) 이미 {action}에서 사용 중입니다.
+	{key} is kept for {purpose}; choose another key.	{key}은(는) {purpose}용으로 예약되어 있습니다. 다른 키를 선택하세요.
+	{kind} · {frames}	{kind} · {frames}
+	{kind}: {row}	{kind}: {row}
+	{kind}: {row}, closed	{kind}: {row}, 닫힘
+	{kind}: {row}, open	{kind}: {row}, 열림
+	{kind}: {symbol}	{kind}: {symbol}
+	{layer} holds an armature: drop on another layer	{layer}에 아마추어가 있습니다. 다른 레이어에 놓으세요
+	{layer} is a folder: drop on one of its layers	{layer}은(는) 폴더입니다. 그 안의 레이어 중 하나에 놓으세요
+	{layer} is locked: unlock it to drop onto it	{layer}이(가) 잠겨 있습니다. 놓으려면 잠금을 해제하세요
+	{layer} is the camera layer: drop on a layer below it	{layer}은(는) 카메라 레이어입니다. 그 아래 레이어에 놓으세요
+	{level} % at {time} · drag to move, right-click to delete	{time}에서 {level}% · 드래그하여 이동, 마우스 오른쪽 버튼으로 클릭하여 삭제
+	{name} (button)	{name}(버튼)
+	{name} (graphic)	{name}(그래픽)
+	{name} (main timeline)	{name}(메인 타임라인)
+	{name} (missing)	{name}(누락됨)
+	{name} (movie clip)	{name}(무비 클립)
+	{name} (scene {number} of {count})	{name}(씬 {number}/{count})
+	{name} ({hex}), a document swatch	{name}({hex}), 문서 스와치
+	{name} ({kind})	{name}({kind})
+	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name}({secs}초)은(는) 라이브러리에 있습니다. 키프레임을 선택하고 속성의 사운드에서 고르세요.
+	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name}({secs}초)은(는) 프레임 {frame}부터 새 레이어에 있습니다. 속성에서 동기화를 설정하세요. {undo}로 실행 취소.
+	{name} brush	{name} 브러시
+	{name} folder row	{name} 폴더 행
+	{name} · armature layer	{name} · 아마추어 레이어
+	{name} · camera layer	{name} · 카메라 레이어
+	{name} · folder	{name} · 폴더
+	{name} · guide layer	{name} · 가이드 레이어
+	{name} · layer	{name} · 레이어
+	{name} · mask layer	{name} · 마스크 레이어
+	{name} · masked layer	{name} · 마스크된 레이어
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter로 선택, Esc로 스테이지로 돌아갑니다
+	{name} · {what}	{name} · {what}
+	{name} — {undo} to undo	{name} — {undo}로 실행 취소
+	{name}, missing	{name}, 누락됨
+	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: 끔\n드래그한 점과 선택 영역은 10픽셀 이내의 점, 선, 채우기 가장자리에 스냅됩니다.
+	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: 켬\n드래그한 점과 선택 영역은 10픽셀 이내의 점, 선, 채우기 가장자리에 스냅됩니다.
+	{name}: {message} — {undo} to undo	{name}: {message} — {undo}로 실행 취소
+	{os} · settings stored in {place}	{os} · 설정 저장 위치: {place}
+	{panel} (floating)	{panel}(떠 있음)
+	{panel} panel menu	{panel} 패널 메뉴
+	{panel} · {next} for the next panel	{panel} · 다음 패널은 {next}
+	{path} is no longer there	{path}이(가) 더 이상 없습니다
+	{path} · button	{path} · 버튼
+	{path} · movie clip	{path} · 무비 클립
+	{path}, beside the document once it is saved	{path}, 저장되면 문서 옆에 생성됨
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}, 프레임 {frame}
+	{plugin}: {reason}	{plugin}: {reason}
+	{property} curve: Left and Right move the picked keys a frame	{property} 곡선: 왼쪽과 오른쪽 키로 선택한 키를 한 프레임씩 이동
+	{property} ease	{property} 이즈
+	{property} has no keyframes: it stays {value}. Click ◇ or drag its value to key it here.	{property}에는 키프레임이 없어 {value}로 유지됩니다. ◇를 클릭하거나 값을 드래그하여 여기에 키를 설정하세요.
+	{property} keyframe at frame {frame}	프레임 {frame}의 {property} 키프레임
+	{property} · keyed	{property} · 키 설정됨
+	{report} Save to keep it as an Ánima document.	{report} 저장하면 Ánima 문서로 유지됩니다.
+	{row}\nDouble-click to go there	{row}\n더블 클릭하여 이동
+	{row} · has selected artwork	{row} · 선택된 아트워크 있음
+	{seconds} s · {khz} kHz mono · {format}	{seconds}초 · {khz} kHz 모노 · {format}
+	{seconds} s · {khz} kHz stereo · {format}	{seconds}초 · {khz} kHz 스테레오 · {format}
+	{shared}; and on a device of its own: {e}	{shared}. 그리고 자체 장치에서는: {e}
+	{shown} of {total}	{total}개 중 {shown}개
+	{tool} tool	{tool} 도구
+	{undo} to undo.	{undo}로 실행 취소.
+	{version} is available.	{version} 버전을 사용할 수 있습니다.
+	{what}, {field}, {place}	{what}, {field}, {place}
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	이 컴퓨터의 그래픽 드라이버로 Ánima 창을 열 수 없었습니다({why}). 보통 그래픽 드라이버를 업데이트하면 해결됩니다.
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	이 컴퓨터의 그래픽 드라이버로 Ánima 창을 열 수 없었습니다({why}). 보통 그래픽 드라이버를 업데이트하면 해결됩니다. 해결되지 않으면 이 파일을 버그 보고서에 첨부해 주세요: {log}
+	Ánima couldn't start	Ánima를 시작할 수 없습니다
+	Ánima document	Ánima 문서
+	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima는 Nodalia 앱입니다. MIT 또는 Apache 2.0 라이선스의 자유 소프트웨어입니다.
+	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima는 자유 소프트웨어입니다: MIT 또는 Apache-2.0 중 선택.
+	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima는 애플리케이션 메뉴에 있으며 .anima, .fla, .xfl 파일을 엽니다. 환경설정 › 정보에서 제거할 수 있습니다.
+	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima는 .anima, .fla, .xfl 문서를 열고, SVG 도면, PNG 및 JPEG 이미지, WAV, Ogg, MP3 사운드를 가져옵니다
+	Ánima opens one document at a time; drop the others on their own	Ánima는 한 번에 문서 하나를 엽니다. 나머지는 각각 따로 놓으세요
+	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima는 먼저 이 컴퓨터에 가장 적합한 방법을 시도하고, 작동하지 않으면 다음 방법을 시도합니다.
+	Ánima {version}	Ánima {version}
+	Ánima: Apache License 2.0	Ánima: Apache License 2.0
+	Ánima: MIT License	Ánima: MIT License
+	“{id}” isn't installed here: Test Movie says so and plays on.	“{id}”은(는) 여기에 설치되어 있지 않습니다. 테스트 무비가 이를 알리고 계속 재생합니다.
+	… older steps freed (memory budget)	… 오래된 단계를 해제했습니다(메모리 예산)
+button state	Hit	히트
+button state	Over	오버
+left channel	L	L
+right channel	R	R
+@plural	+{n} more|+{n} more	+{n}개 더
+@plural	Added {n} file to the Library|Added {n} files to the Library	라이브러리에 파일 {n}개를 추가했습니다
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	라이브러리의 “{folder}”에 파일 {n}개를 추가했습니다
+@plural	An action can have up to {n} key.|An action can have up to {n} keys.	액션에는 최대 키 {n}개를 지정할 수 있습니다.
+@plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	스포이트로 가져온 비트맵 채우기를 셰이프 {n}개에 적용했습니다. {undo}로 실행 취소.
+@plural	Applied the picked fill {color} to {n} shape. {undo} to undo.|Applied the picked fill {color} to {n} shapes. {undo} to undo.	스포이트로 가져온 채우기 {color}를 셰이프 {n}개에 적용했습니다. {undo}로 실행 취소.
+@plural	Applied the picked line {color}, {width} px to {n} shape. {undo} to undo.|Applied the picked line {color}, {width} px to {n} shapes. {undo} to undo.	스포이트로 가져온 선 {color}, {width}px를 셰이프 {n}개에 적용했습니다. {undo}로 실행 취소.
+@plural	Applied the picked linear gradient to {n} shape. {undo} to undo.|Applied the picked linear gradient to {n} shapes. {undo} to undo.	스포이트로 가져온 선형 그라데이션을 셰이프 {n}개에 적용했습니다. {undo}로 실행 취소.
+@plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	스포이트로 가져온 방사형 그라데이션을 셰이프 {n}개에 적용했습니다. {undo}로 실행 취소.
+@plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	{when}에 자동 저장 · 프레임 {n}개
+@plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	{when}에 자동 저장 · 프레임 {n}개 · 씬 {scenes}개
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	가이드 {n}개를 지웠습니다. {undo}로 실행 취소.
+@plural	Cleared {n} keyframe — {undo} to undo|Cleared {n} keyframes — {undo} to undo	키프레임 {n}개를 지웠습니다 — {undo}로 실행 취소
+@plural	Cleared {n} recent file|Cleared {n} recent files	최근 파일 {n}개를 지웠습니다
+@plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	채널을 클릭하면 점을 추가합니다(최대 {max}개). 점을 드래그하여 볼륨을 조절하고, 마우스 오른쪽 버튼으로 클릭하여 삭제합니다. 점 {n}개.
+@plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	요소 {n}개를 복사했습니다. 제자리에 붙여넣기({key})를 사용하면 각각 원래 키프레임에 되돌려집니다.
+@plural	Copied {n} filter.|Copied {n} filters.	필터 {n}개를 복사했습니다.
+@plural	Copied {n} frame|Copied {n} frames	프레임 {n}개를 복사했습니다
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	프레임 {n}개를 복사했습니다 — {undo}로 실행 취소
+@plural	Curved · {n} segment|Curved · {n} segments	곡선 · 구간 {n}개
+@plural	Custom ({n} point)|Custom ({n} points)	사용자 지정(점 {n}개)
+@plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	마커 사이의 프레임에서 요소 {n}개를 잘라냈습니다. {undo}로 실행 취소.
+@plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	프레임 {n}개를 잘라냈습니다 — {undo}로 실행 취소
+@plural	Delete Point|Delete Points	점 삭제
+@plural	Deleted {n} element on the frames between the markers. {undo} to undo.|Deleted {n} elements on the frames between the markers. {undo} to undo.	마커 사이의 프레임에서 요소 {n}개를 삭제했습니다. {undo}로 실행 취소.
+@plural	Deleted {n} element — {undo} to undo|Deleted {n} elements — {undo} to undo	요소 {n}개를 삭제했습니다 — {undo}로 실행 취소
+@plural	Deleted {n} point from the motion path. {undo} to undo.|Deleted {n} points from the motion path. {undo} to undo.	모션 경로에서 점 {n}개를 삭제했습니다. {undo}로 실행 취소.
+@plural	Deleted {n} point from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.|Deleted {n} points from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.	모션 경로에서 점 {n}개를 삭제했습니다. 끝점은 모션이 시작하고 끝나는 위치이므로 그대로 남습니다. {undo}로 실행 취소.
+@plural	Deleted {n} point. {undo} to undo.|Deleted {n} points. {undo} to undo.	점 {n}개를 삭제했습니다. {undo}로 실행 취소.
+@plural	Deleted {n} point; kept {kept} where three or more lines meet. {undo} to undo.|Deleted {n} points; kept {kept} where three or more lines meet. {undo} to undo.	점 {n}개를 삭제했습니다. 선 3개 이상이 만나는 {kept}개는 유지했습니다. {undo}로 실행 취소.
+@plural	Doesn't run: {n} problem|Doesn't run: {n} problems	실행되지 않음: 문제 {n}개
+@plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	프레임 {frame}의 모든 항목을 지웠습니다(요소 {n}개). {undo}로 실행 취소.
+@plural	Exported {n} frame to {path} ({columns}×{rows} grid) and its frame map {map}|Exported {n} frames to {path} ({columns}×{rows} grid) and its frame map {map}	프레임 {n}개를 {path}({columns}×{rows} 격자)과 프레임 맵 {map}으로 내보냈습니다
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	{path}을(를) 내보냈습니다(프레임 {n}개, {kb} KB).
+@plural	Exported {path} ({n} frame, {kb} KB): open it in a web browser.|Exported {path} ({n} frames, {kb} KB): open it in a web browser.	{path}을(를) 내보냈습니다(프레임 {n}개, {kb} KB): 웹 브라우저에서 여세요.
+@plural	Exported {path} ({n} frame, {layers} layers).|Exported {path} ({n} frames, {layers} layers).	{path}을(를) 내보냈습니다(프레임 {n}개, 레이어 {layers}개).
+@plural	Folder · {n} item|Folder · {n} items	폴더 · 항목 {n}개
+@plural	Folder · {n} layer|Folder · {n} layers	폴더 · 레이어 {n}개
+@plural	Group of {n} item|Group of {n} items	항목 {n}개 그룹
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	모션 트윈 {n}개를 하나로 합쳤습니다 — {undo}로 실행 취소
+@plural	Moved {frames} {n} layer down — {undo} to undo|Moved {frames} {n} layers down — {undo} to undo	{frames} 레이어 {n}개를 아래로 이동했습니다 — {undo}로 실행 취소
+@plural	Moved {frames} {n} layer up — {undo} to undo|Moved {frames} {n} layers up — {undo} to undo	{frames} 레이어 {n}개를 위로 이동했습니다 — {undo}로 실행 취소
+@plural	Moved {n} frame by {by} — {undo} to undo|Moved {n} frames by {by} — {undo} to undo	프레임 {n}개를 {by}만큼 이동했습니다 — {undo}로 실행 취소
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	속성 키프레임 {n}개를 {by}프레임 이동했습니다 — {undo}로 실행 취소
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	속성 키프레임 {n}개를 이동했습니다 — {undo}로 실행 취소
+@plural	Paste {n} Filter|Paste {n} Filters	필터 {n}개 붙여넣기
+@plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	키프레임 {n}개에 제자리 붙여넣기 했습니다. {undo}로 실행 취소.
+@plural	Pasted {n} frame — {undo} to undo|Pasted {n} frames — {undo} to undo	프레임 {n}개를 붙여넣었습니다 — {undo}로 실행 취소
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	프레임 {frame}의 {layer}에 파일 {n}개를 배치했습니다 — {undo}로 실행 취소
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	프레임 {frame}의 {layer}에 새 키프레임으로 파일 {n}개를 배치했습니다 — {undo}로 실행 취소
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	프레임 {frame}의 {layer}에 보기 중앙으로 파일 {n}개를 배치했습니다 — {undo}로 실행 취소
+@plural	Plays its {n}-frame timeline on a loop from when it appears.|Plays its {n}-frame timeline on a loop from when it appears.	나타난 시점부터 {n}프레임 타임라인을 반복 재생합니다.
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	형식 {n}개 이후 게시가 취소되었습니다
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	켜진 형식 {n}개를 게시
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	형식 {n}개를 게시했습니다(파일 {files}개)
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	형식 {n}개를 게시했습니다. {failed}개는 실패했습니다. 이유는 보고서에 있습니다.
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	형식 {n}개를 게시했습니다. {skipped}개는 건너뛰었습니다(보고서 참고)
+@plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	프레임 {n}개를 제거했습니다 — {undo}로 실행 취소
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	위치 {n}곳을 바꿨습니다 — {undo}로 실행 취소
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	위치 {n}곳을 바꾸고, {skipped}곳은 그대로 두었습니다 — {undo}로 실행 취소
+@plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	변경한 단축키 {n}개를 기본값으로 재설정할까요?
+@plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	마커 사이의 프레임에서 요소 {n}개를 선택했습니다
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	스테이지 · {tool} 도구 · 프레임 {frame} · 선택한 요소 {n}개
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	스테이지 · {tool} 도구 · 프레임 {frame} · 선택한 요소 {n}개 {on_layers}
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	트윈을 프레임 {n}개로 늘이고 키는 비율대로 조정했습니다 — {undo}로 실행 취소
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	이 본은 점 {n}개를 움직입니다. {undo}로 선 작업을 실행 취소.
+@plural	The first {n} result|The first {n} results	처음 결과 {n}개
+@plural	The first {n} row|The first {n} rows	처음 행 {n}개
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	이 구간의 길이는 프레임 {n}개입니다 — {undo}로 실행 취소
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	본에서 점 {n}개를 가져왔습니다. 이 본은 점 {bound}개를 따릅니다.
+@plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	구간 {n}프레임에 걸쳐 반복되는 스트림
+@plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	구간 {n}프레임 안의 스트림
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	무비 끝까지 반복, 프레임 {n}개 켜짐
+@plural	on {n} layer|on {n} layers	레이어 {n}개 위
+@plural	played {n} time|played {n} times	{n}회 재생됨
+@plural	used {n} time|used {n} times	{n}회 사용됨
+@plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	레이어 {n}개 중 {first}–{last}
+@plural	{name} and {n} more|{name} and {n} more	{name} 외 {n}개
+@plural	{n} command is scriptable with anima-cli|{n} commands are scriptable with anima-cli	명령 {n}개는 anima-cli로 스크립트에서 쓸 수 있습니다
+@plural	{n} day ago|{n} days ago	{n}일 전
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	이즈 {n}개(이즈 메뉴에 있음)
+@plural	{n} element|{n} elements	요소 {n}개
+@plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	마스크가 있는 레이어 {layers}개를 담은 새 폴더의 요소 {n}개
+@plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	마스크 {masks}개가 있는 레이어 {layers}개를 담은 새 폴더의 요소 {n}개
+@plural	{n} element on a new layer.|{n} elements on a new layer.	새 레이어의 요소 {n}개.
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	프레임 {frame}의 요소 {n}개
+@plural	{n} element {on_layers}|{n} elements {on_layers}	요소 {n}개 {on_layers}
+@plural	{n} engine command — all available headless via anima-cli.|{n} engine commands — all available headless via anima-cli.	엔진 명령 {n}개 — 모두 anima-cli로 헤드리스 사용 가능.
+@plural	{n} file|{n} files	파일 {n}개
+@plural	{n} format on|{n} formats on	형식 {n}개 켜짐
+@plural	{n} frame|{n} frames	프레임 {n}개
+@plural	{n} frame before and after the playhead|{n} frames before and after the playhead	재생 헤드 앞뒤 프레임 {n}개
+@plural	{n} frame script doesn't run|{n} frame scripts don't run	프레임 스크립트 {n}개가 실행되지 않습니다
+@plural	{n} frame · {secs} s|{n} frames · {secs} s	프레임 {n}개 · {secs}초
+@plural	{n} h ago|{n} h ago	{n}시간 전
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	키 {n}개 · {by}프레임 → 프레임 {frame}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	{name}의 키프레임 구간 {n}개
+@plural	{n} line|{n} lines	줄 {n}개
+@plural	{n} min ago|{n} min ago	{n}분 전
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	요소 {n}개가 더 있지만 목록에 없습니다. 스테이지에서 고르거나 모두 선택 또는 찾기를 사용하세요
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	구간 {n}개가 더 있지만 목록에 없습니다. , 및 . 또는 Home 및 End로 이동하세요
+@plural	{n} plug-in installed|{n} plug-ins installed	플러그인 {n}개 설치됨
+@plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	플러그인 {n}개 설치됨. {failed}개는 불러올 수 없었습니다
+@plural	{n} point|{n} points	점 {n}개
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	점 {n}개가 이제 이 본만 따릅니다. 점 {bound}개를 움직입니다.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	점 {n}개가 이제 이 본을 공유합니다. 점 {bound}개를 움직입니다.
+@plural	{n} result|{n} results	결과 {n}개
+@plural	{n} row|{n} rows	행 {n}개
+@plural	{n} second|{n} seconds	{n}초
+@plural	{n} silenced this session|{n} silenced this session	이번 세션에서 {n}개 음소거됨
+@plural	{n} unused item selected|{n} unused items selected	미사용 항목 {n}개 선택됨
+@plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · 키프레임 {n}개
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · 선택한 요소 {n}개
+@plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Ánima가 지난번에 제대로 종료되지 않았습니다. 저장되지 않은 변경 사항이 있었습니다:
+	? Help for {panel}	? {panel} 도움말
+	A bone ends on another symbol instance or a shape: release over the one it should move.	본의 끝은 다른 심볼 인스턴스나 셰이프에 놓입니다. 움직일 대상 위에서 떼세요.
+	A solid colour, from clear to opaque	투명에서 불투명까지의 단색
+	Add from File…	파일에서 추가…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	셰이프에서 인스턴스로 본을 추가했습니다: 셰이프의 본을 따릅니다. 선택 도구로 본이나 인스턴스를 드래그하면 함께 포즈를 잡을 수 있습니다. {undo}로 실행 취소.
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	셰이프에 본을 추가했습니다: 전체가 함께 움직입니다. 셰이프 안에서 이 본의 끝을 드래그하면 고유한 본을 추가할 수 있습니다. {undo}로 실행 취소.
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	본을 추가했습니다. 선택 도구로 본이나 인스턴스를 드래그하여 아마추어의 포즈를 잡으세요. {undo}로 실행 취소.
+	Added “{name}” to your commands	“{name}”을(를) 명령에 추가했습니다
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	어시스턴트가 이 컴퓨터의 제어 포트를 통해 이 문서를 편집할 수 있습니다. 편집 내용은 바로 여기에 나타나며 직접 한 편집처럼 실행 취소할 수 있습니다. --control로 시작되었습니다. 끄려면 Ánima를 닫으세요.
+	Built on AniCraft, by the ArtCraft Team and its contributors.	AniCraft를 기반으로 ArtCraft Team과 기여자들이 만들었습니다.
+	Built-in Presets	기본 제공 프리셋
+	Character position	문자 위치
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	클릭하면 이 단계로 돌아갑니다 · Ctrl+클릭은 다른 이름으로 명령 저장용으로 선택, Shift+클릭은 범위 선택
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	색 정지점 {stop}/{count}, 위치 {at}%, 알파 {alpha}%
+	Command {n}	명령 {n}
+	Copied from Ánima	Ánima에서 복사됨
+	Copy a saved command someone shared into your commands	누군가 공유한 저장된 명령을 내 명령으로 복사
+	Ctrl+click steps to save them as a command	Ctrl+클릭으로 단계를 선택해 명령으로 저장
+	Delete this saved command's file (asks first)	이 저장된 명령의 파일 삭제(먼저 확인)
+	Deleted “{name}”	“{name}”을(를) 삭제했습니다
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	드래그하면 프레임이 선택됩니다. 키프레임을 옮기려면 먼저 클릭한 다음 드래그하세요.
+	Each object's centre	각 오브젝트의 중심
+	Each object's own point	각 오브젝트 고유의 점
+	Each selected object turns, scales and skews about the centre of its own box	선택한 각 오브젝트는 자신의 상자 중심을 기준으로 회전, 배율 조정, 기울이기를 합니다
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	선택한 각 오브젝트는 제자리에서 회전, 배율 조정, 기울이기를 합니다. 심볼이나 그룹은 등록점을, 그 밖의 것은 중심을 기준으로 합니다
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	각 단계는 채우기 색의 띠이며, 바깥쪽일수록 흐려집니다. 윤곽선이 없는 채우기에서 가장 잘 작동합니다.
+	Expand Fill	채우기 확장
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	채우기 색: 클릭하여 색과 투명도를 선택합니다. 그라데이션의 각 정지점마다 따로 있습니다.
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	채우기: 클릭하여 색과 투명도를 설정하거나 그라데이션 또는 비트맵 채우기를 선택
+	First-line indent	첫 줄 들여쓰기
+	Give it a key in Keyboard Shortcuts	단축키 설정에서 키를 지정하세요
+	Help for This	이 항목 도움말
+	Hide all layers	모든 레이어 숨기기
+	Holds each key until the next one (no ease)	다음 키까지 각 키의 값을 유지합니다(이즈 없음)
+	How far the fill's edge moves, in stage pixels	채우기 가장자리가 스테이지 픽셀 단위로 얼마나 이동하는지
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	부드러운 가장자리를 구성하는 띠의 수. 많을수록 매끄럽지만 그릴 셰이프도 늘어납니다
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	무비와 모든 내보내기에서 레이어가 얼마나 진하게 보이는지. 아트워크가 함께 페이드되므로 겹치는 부분이 서로 비치지 않습니다. 폴더는 그 안의 레이어를 페이드합니다
+	How wide the soft edge is, in stage pixels	부드러운 가장자리의 너비(스테이지 픽셀 단위)
+	Indent	들여쓰기
+	Inset	안쪽으로
+	It runs on whatever is selected when you choose it in the Commands menu.	명령 메뉴에서 선택하면 현재 선택된 항목에 대해 실행됩니다.
+	Keep the picked steps as a command in the Commands menu, to run on any selection	선택한 단계를 명령 메뉴의 명령으로 보관하여 어떤 선택 영역에서든 실행할 수 있게 합니다
+	Layer opacity	레이어 불투명도
+	Layer opacity (percent)	레이어 불투명도(퍼센트)
+	Left margin	왼쪽 여백
+	Lock all layers	모든 레이어 잠그기
+	Lock scale	배율 잠금
+	Main menu	기본 메뉴
+	Manage Saved Commands	저장된 명령 관리
+	Move “{name}” down	“{name}”을(를) 아래로 이동
+	Move “{name}” up	“{name}”을(를) 위로 이동
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	아직 저장된 명령이 없습니다. 기록 패널에서 단계를 선택(Ctrl+클릭)한 다음 다른 이름으로 명령 저장을 사용하면, 선택 영역에 대해 한 번의 실행 취소 단위로 다시 실행됩니다.
+	No saved commands yet: pick steps in the History panel and Save As Command	아직 저장된 명령이 없습니다: 기록 패널에서 단계를 선택하고 다른 이름으로 명령 저장을 사용하세요
+	Number of steps	단계 수
+	Opened the user guide at “{section}”	사용자 가이드의 “{section}”을(를) 열었습니다
+	Opened the user guide's search in your browser	브라우저에서 사용자 가이드 검색을 열었습니다
+	Or click anything on the stage to take its colour.	또는 스테이지의 아무 곳이나 클릭해 색을 가져오세요.
+	Pasted image	붙여넣은 이미지
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	복사한 그림({w} × {h} px)을 붙여넣었습니다 — {undo}로 실행 취소
+	Pick for Save As Command	다른 이름으로 명령 저장용으로 선택
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	먼저 저장할 단계를 선택하세요: 기록 패널에서 Ctrl+클릭하세요(Shift+클릭은 범위 선택).
+	Picked {colour} from the stage.	스테이지에서 {colour}을(를) 가져왔습니다.
+	Pivot	피벗
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	카메라를 통해 미리보기는 켜져 있지만 카메라 레이어가 숨겨져 있습니다. 보려면 레이어를 표시하세요.
+	Put the transformation point back at the centre	변형 기준점을 다시 가운데로 되돌리기
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	원격 제어가 꺼져 있습니다: 포트 {port}이(가) 사용 중이거나 허용되지 않습니다({reason}). 원격 제어가 켜진 다른 Ánima가 이미 열려 있나요?
+	Remote control is off: {reason}	원격 제어가 꺼져 있습니다: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	원격 제어는 켜져 있지만 토큰을 저장할 수 없습니다({reason}). 어시스턴트를 위해 ANIMA_CONTROL_TOKEN을 설정하세요.
+	Remote control on (port {port})	원격 제어 켜짐(포트 {port})
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	본과 그 아래의 본들을 제거합니다. 그 본들이 움직이던 것은 자체 레이어에서 현재 위치에 남습니다
+	Rename “{name}”	“{name}” 이름 바꾸기
+	Reset Workspace	작업 공간 재설정
+	Reset transformation point	변형 기준점 재설정
+	Resize the layer names and the frames	레이어 이름과 프레임 크기 조정
+	Right margin	오른쪽 여백
+	Run it on the selection (one undo step)	선택 영역에 실행(실행 취소 한 단계)
+	Run “{name}”	“{name}” 실행
+	Save As Command	다른 이름으로 명령 저장
+	Save As Command…	다른 이름으로 명령 저장…
+	Saved command name	저장된 명령 이름
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	저장된 명령은 컴퓨터의 폴더에 보관됩니다. 데스크톱 앱에서 저장하세요.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	저장된 명령은 작은 JSON 파일입니다. 하나를 보내서 공유할 수 있습니다. 명령 › 명령 실행…은 추가하지 않고 파일을 실행합니다.
+	Saved “{name}”: find it at the end of the Commands menu	“{name}”을(를) 저장했습니다: 명령 메뉴의 맨 아래에서 찾을 수 있습니다
+	Search the User Guide	사용자 가이드 검색
+	Shortcut for “{name}”	“{name}”의 단축키
+	Shortcut…	단축키…
+	Show all layers	모든 레이어 표시
+	Show all layers as artwork	모든 레이어를 아트워크로 표시
+	Show all layers as outlines	모든 레이어를 윤곽선으로 표시
+	Show the built-in preset {name}	기본 제공 프리셋 {name} 표시
+	Soften Fill Edges	채우기 가장자리 부드럽게
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	셰이프 안이나 심볼 인스턴스 위에서 본을 시작하고, 움직일 인스턴스나 셰이프까지 드래그하세요.
+	Steps	단계
+	Stop {n}	정지점 {n}
+	Stroke colour: click to pick the colour and how clear it is	선 색: 클릭하여 색과 투명도를 선택
+	Stroke width: drag all the way down for a hairline	선 너비: 끝까지 아래로 드래그하면 가는 선이 됩니다
+	Text: at the caret	텍스트: 캐럿 위치에
+	The characters differ here; it shows the first one's. A change applies to all of them	여기서는 문자가 다릅니다. 첫 번째 문자의 값을 표시합니다. 변경 사항은 모든 문자에 적용됩니다
+	The copied picture could not be pasted: {error}	복사한 그림을 붙여넣을 수 없습니다: {error}
+	The fill grows by the distance; its corners round	채우기가 이 거리만큼 커지며, 모서리는 둥글어집니다
+	The fill shrinks by the distance; its corners stay sharp	채우기가 이 거리만큼 줄어들며, 모서리는 뾰족하게 유지됩니다
+	The selected objects turn, scale and skew together, as one arrangement	선택한 오브젝트는 하나의 배치로 함께 회전, 배율 조정, 기울이기를 합니다
+	The soft edge is added round the fill	부드러운 가장자리가 채우기 바깥쪽에 추가됩니다
+	The soft edge is taken from the fill, which keeps its size	부드러운 가장자리는 채우기 안쪽에서 만들어지며, 채우기의 크기는 유지됩니다
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	변형 기준점(자유 변형에 표시되는 흰색 원): 이 인스턴스가 스테이지, 여기, 그리고 트윈에서 어느 점을 기준으로 회전, 배율 조정, 기울이기를 하는지 나타냅니다. 자유 변형으로 원을 드래그하거나 여기서 설정하세요
+	The whole selection	선택 영역 전체
+	Transform about	변형 기준
+	Transformation origin: {mode}.	변형 기준: {mode}.
+	Transformation point X	변형 기준점 X
+	Transformation point Y	변형 기준점 Y
+	Type on the stage (or double-click the text); select characters to style them on their own	스테이지에서 입력(또는 텍스트를 더블 클릭). 문자를 선택하면 그 문자만 따로 스타일을 지정할 수 있습니다
+	Unlock all layers	모든 레이어 잠금 해제
+	Unpick Step	단계 선택 해제
+	Unpick every step	모든 단계 선택 해제
+	Untick one to hide it from this menu	이 메뉴에서 숨기려면 체크를 해제하세요
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	여러 선택 오브젝트를 변형하는 기준. 단축키 편집기에서 수정 › 변형 › 다음 변형 기준에 키를 지정하면 키보드로 바꿀 수 있습니다.
+	What several selected objects are transformed about. {key} moves to the next choice.	여러 선택 오브젝트를 변형하는 기준. {key}를 누르면 다음 선택지로 이동합니다.
+	Where the characters link to in SVG and other exports; empty for no link	SVG 및 기타 내보내기에서 문자가 연결되는 대상. 링크가 없으면 비워 두세요
+	Yours	내 것
+	Zoom presets	확대/축소 프리셋
+	can't be kept: {why}	보관할 수 없습니다: {why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file}은(는) 저장된 명령이 아닙니다: {why}
+	{filter}: {colour}	{filter}: {colour}
+	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
+	{name} — Edited	{name} — 편집됨
+	{row} · {percent} % opacity	{row} · 불투명도 {percent}%
+	…	…

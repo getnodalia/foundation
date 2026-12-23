@@ -1,0 +1,2502 @@
+# Danish (da) interface catalog for Ánima.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+# See docs/catalog-format.md.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	$1 puts back a group	$1 lægger en gruppe tilbage
+	// Type or paste a frame script	// Skriv eller indsæt et billedscript
+	1 minute	1 minut
+	10 minutes	10 minutter
+	100 %: as wide as it is tall. Less flattens the tip, for calligraphic strokes	100 %: lige så bred som høj. Mindre gør spidsen fladere, til kalligrafiske streger
+	2 minutes	2 minutter
+	30 seconds	30 sekunder
+	32-bit float	32-bit flydende komma
+	5 minutes	5 minutter
+	9-Slice Scaling	9-Slice-skalering
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	Et 1080 × 1080-opslag med 30 b/s, 15 sekunder langt, med sikker margen og tredjedele på et hjælpelag
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	Et 1080 × 1920-storyformat med 30 b/s, 15 sekunder langt, med de områder appen dækker markeret på et hjælpelag
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	Et 1920 × 1080-titelkort med 24 b/s, 10 sekunder langt, med titelsikre områder og et nedre tredjedelsbånd på et hjælpelag
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Et 300 × 250 webbanner med 24 b/s, 15 sekunder langt, med sit sikre område på et hjælpelag
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Et 728 × 90 webbanner med 24 b/s, 15 sekunder langt, med sit sikre område på et hjælpelag
+	A Lottie animation (JSON) for web and apps.	En Lottie-animation (JSON) til web og apps.
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	Et grafisk mundsymbol med ti mærkede mundformer at tegne om, placeret på en ansigtshjælpelinje
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	En bold, der hopper over 24 billeder med 24 b/s: top-, kontakt-, sammenpresnings-, tilbagesprætte- og toppunkts-nøglebilleder på grund- og højdelinjer
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	En bitmap-fyldning kan ikke være en farveprøve: farveprøver indeholder farver og gradienter.
+	A black stroke and a white fill	En sort streg og en hvid fyld
+	A bone ends on another symbol instance: release over the instance it should move.	Et ben slutter på en anden symbolinstans: slip over den instans, det skal flytte.
+	A broad stroke with a ragged, worn edge.	En bred streg med en takket, slidt kant.
+	A change takes effect the next time Ánima starts.	En ændring træder i kraft, næste gang Ánima starter.
+	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	En ændring træder i kraft, næste gang Ánima starter. Hvis en metode ikke virker, starter Ánima med den næste.
+	A chisel-tipped marker of one width, whatever the pressure.	En mejselspidset markør i én bredde, uanset trykket.
+	A file with this name is already there. Replace it? This can't be undone.	Der findes allerede en fil med dette navn. Erstat den? Dette kan ikke fortrydes.
+	A flat nib at 45°: thick and thin strokes by direction.	En flad spids i 45°: tykke og tynde streger efter retning.
+	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	Et billedscript: det kører, mens filmen afspilles. Vælg det for et nøglebillede i panelet Handlinger (F9)
+	A leaning pen paints wider, up to twice as wide lying flat	En pen, der hælder, maler bredere, op til dobbelt så bred når den ligger fladt
+	A light touch already paints wide	Et let tryk maler allerede bredt
+	A line whose width you can shape with the Width tool.	En linje, hvis bredde du kan forme med Bredde-værktøjet.
+	A list of actions, in order	En liste over handlinger, i rækkefølge
+	A menu entry of Ánima's name that Ánima didn't add is there; it is left as it is	Der findes en menupost med Ánimas navn, som Ánima ikke tilføjede; den lades være, som den er
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	Et papirkorn skinner igennem malingen, som kul på ru papir. Kornet bliver på lærredet, så streger over hinanden deler det
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	Et mønster som h.llo eller \\d+ (Rust-regex-syntaks; kører i lineær tid)
+	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	Et fastgjort ben og de ben, det hænger fra, bliver stående, mens du trækker i benene under det
+	A recovery copy of your unsaved work. If Ánima closes unexpectedly, the next start offers it back.	En gendannelseskopi af dit ikke-gemte arbejde. Hvis Ánima lukker uventet, tilbydes den igen ved næste start.
+	A round brush that swells from a point and thins back to one.	En rund pensel, der svulmer op fra et punkt og tynder ud igen til ét.
+	A round eraser	Et rundt viskelæder
+	A round or oval tip	En rund eller oval spids
+	A script runs only when all of it is in the ActionScript 3.0 subset Ánima runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	Et script kører kun, når hele det er i den ActionScript 3.0-delmængde, Ánima kører: tidslinjestyring (stop, afspil, gå til et billede eller en etiket), musepåhørere, trace og indstilling af x, y, alpha, visible, rotation og scale på navngivne instanser. Indtil da gemmes det som skrevet og kører ikke.
+	A short animation to look at and take apart	En kort animation at kigge på og skille ad
+	A smooth inking line that follows a light touch and tapers at both ends.	En glat tuscheline, der følger et let tryk og smalner af i begge ender.
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	En blød, bred streg med papirkornet synligt; den følger pennens hældning.
+	A sound keeps at least one point	En lyd beholder mindst ét punkt
+	A square eraser	Et firkantet viskelæder
+	A square or flat tip	En firkantet eller flad spids
+	A template called “{name}” is in this category already: saving asks to replace it.	En skabelon ved navn “{name}” findes allerede i denne kategori: gem spørger, om den skal erstattes.
+	A thin line with short tapered ends; it takes a firm press to paint wide.	En tynd linje med korte, smalnende ender; det kræver et fast tryk at male bredt.
+	ANIMA_STAGE_RENDERER is set, and it takes precedence over this choice.	ANIMA_STAGE_RENDERER er sat, og den har forrang over dette valg.
+	About Ánima	Om Ánima
+	ActionScript 1.0 & 2.0	ActionScript 1.0 og 2.0
+	ActionScript 3.0	ActionScript 3.0
+	Actions Panel	Panelet Handlinger
+	Actions…	Handlinger…
+	Actual size (100%)	Faktisk størrelse (100 %)
+	Add Anchor Point	Tilføj ankerpunkt
+	Add Bone	Tilføj ben
+	Add Bone in Shape	Tilføj ben i form
+	Add Camera	Tilføj kamera
+	Add Classic Motion Guide	Tilføj klassisk bevægelseshjælpelinje
+	Add Colour Effect	Tilføj farveeffekt
+	Add Corner Point	Tilføj hjørnepunkt
+	Add Ease Point	Tilføj udjævningspunkt
+	Add Envelope Point	Tilføj konvolutpunkt
+	Add Guide…	Tilføj hjælpelinje…
+	Add Motion Path Point	Tilføj punkt på bevægelsesbane
+	Add Shape Hint	Tilføj formhint
+	Add Swatch	Tilføj farveprøve
+	Add Warp Mesh	Tilføj forvrængningsnet
+	Add Warp Pin	Tilføj forvrængningsnål
+	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	Tilføj et punkt, hvor objektet er på billede {frame}, fastgjort dertil: intet flytter sig nu, og objektet passerer punktet dér, uanset hvordan banen redigeres
+	Add a shortcut	Tilføj en genvej
+	Add a shortcut for {action}	Tilføj en genvej til {action}
+	Add a {property} keyframe at frame {frame}	Tilføj et nøglebillede for {property} på billede {frame}
+	Add action	Tilføj handling
+	Add another shortcut	Tilføj endnu en genvej
+	Add another shortcut for {action}	Tilføj endnu en genvej til {action}
+	Add camera	Tilføj kamera
+	Add colour stop	Tilføj farvestop
+	Add event	Tilføj hændelse
+	Add filter	Tilføj filter
+	Add guide	Tilføj hjælpelinje
+	Add the copied filters after these	Tilføj de kopierede filtre efter disse
+	Add the fill as a swatch	Tilføj fyldet som farveprøve
+	Add the presets in a filter preset file (.json)	Tilføj forudindstillingerne fra en filterforudindstillingsfil (.json)
+	Add the stroke colour as a swatch	Tilføj stregfarven som farveprøve
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	Tilføj farveprøverne fra en farveprøvefil (.json) eller en GIMP-palet (.gpl)
+	Add to / remove from selection	Tilføj til / fjern fra markering
+	Add to Applications Menu	Føj til programmenuen
+	Add to Menu	Føj til menu
+	Add {what} to the Library	Føj {what} til biblioteket
+	Add {what} to “{folder}”	Føj {what} til “{folder}”
+	Add Ánima to your applications menu?	Føje Ánima til din programmenu?
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	Tilføjede et ben i formen; dens punkter følger de nærmeste ben. Træk i et ben med Markeringsværktøjet for at bøje det, eller juster punkterne med Bind-værktøjet. {undo} for at fortryde.
+	Added a camera. Drag on the stage to pan it, turn it with the round handle, zoom with the wheel. {undo} to undo.	Tilføjede et kamera. Træk på lærredet for at panorere, drej det med det runde håndtag, zoom med hjulet. {undo} for at fortryde.
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	Tilføjede en hjælpelinje. Træk den med Markeringsværktøjet for at flytte den, eller tilbage på en lineal for at slette den. {undo} for at fortryde.
+	Added a point to the motion path. {undo} to undo.	Tilføjede et punkt til bevægelsesbanen. {undo} for at fortryde.
+	Added a point. {undo} to undo.	Tilføjede et punkt. {undo} for at fortryde.
+	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Tilføjede formhint {letter}: træk det hen på en kant her og derefter hen på den tilsvarende kant på mellemtoningens sidste nøglebillede.
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Føjede det grafiske symbol “{name}” til biblioteket. Træk det til lærredet for at placere det.
+	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Tilføjet: menuen starter denne AppImage, og den åbner dine .anima-, .fla- og .xfl-filer
+	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Tilføjer det i midten af visningen, på det aktive lag (Enter, eller træk det hen på lærredet)
+	Adds the brushes in a brush set file to yours	Føjer penselsætfilens pensler til dine
+	Adjust Color	Juster farve
+	Adjust colour	Juster farve
+	Advertising	Reklame
+	After	Efter
+	After colour	Efter farve
+	Agent / contributor guide	Vejledning for agenter og bidragydere
+	Align centre	Justér centrum
+	Align on Multiple Frames	Justér over flere billeder
+	Align to Stage On / Off	Justér til lærred til/fra
+	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	Justér til lærredet i stedet for markeringens kanter (en enkelt form justeres altid til lærredet)
+	Align: to stage	Justér: til lærred
+	Align: to the selection	Justér: til markeringen
+	All scenes	Alle scener
+	Allow Smoothing	Tillad udglatning
+	Allow smoothing	Tillad udglatning
+	Alpha multiplier	Alfa-multiplikator
+	Alpha offset	Alfa-forskydning
+	Alpha: 0 % is clear, 100 % opaque	Alfa: 0 % er klar, 100 % uigennemsigtig
+	Also morphs one shape into another	Morpher også en form til en anden
+	Always Show Markers	Vis altid markører
+	Always render off the UI thread. The window never waits; the picture can trail by a frame.	Gengiv altid uden for UI-tråden. Vinduet venter aldrig; billedet kan halte et billede efter.
+	Always snap	Snap altid
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	En 800 × 800-løkke med 24 b/s, 2 sekunder lang, med første, midterste og sidste billede markeret og et midterkryds
+	An animated GIF, with exact frame timing.	En animeret GIF med nøjagtig billedtiming.
+	An animated PNG: full colour and real transparency, for the web and chat apps.	En animeret PNG: fulde farver og ægte gennemsigtighed, til web og chat-apps.
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	En animeret WebP, tabsfri: fulde farver og ægte gennemsigtighed, mindre end PNG.
+	An entry point of a frame-script plug-in (WebAssembly)	Et indgangspunkt for et billedscript-plugin (WebAssembly)
+	An export format: find it in File › Export	Et eksportformat: find det under Fil › Eksportér
+	An Ánima document, or an Animate .fla or .xfl	Et Ánima-dokument eller en Animate .fla- eller .xfl-fil
+	Anchor Markers	Ankermarkører
+	Animate each property on its own curve	Animér hver egenskab på sin egen kurve
+	Animate this span's object property by property	Animér dette spændets objekt egenskab for egenskab
+	Animate this span's object property by property (edit the curves in the Motion Editor)	Animér dette spændets objekt egenskab for egenskab (rediger kurverne i Bevægelseseditor)
+	Animated GIF	Animeret GIF
+	Animated PNG	Animeret PNG
+	Animated WebP	Animeret WebP
+	Animator	Animator
+	Any colour: hue, saturation and brightness	Enhver farve: nuance, mætning og lysstyrke
+	Applications Menu Status	Status for programmenuen
+	Applications menu	Programmenu
+	Applied the preset “{name}” — {undo} to undo	Anvendte forudindstillingen “{name}” — {undo} for at fortryde
+	Apply Filter Preset	Anvend filterforudindstilling
+	Apply Style	Anvend stil
+	Apply Swatch	Anvend farveprøve
+	Apply a preset	Anvend en forudindstilling
+	Apply to Fill	Anvend på fyld
+	Apply to Stroke	Anvend på streg
+	Apply: {filters} (replaces the filters)	Anvend: {filters} (erstatter filtrene)
+	Architecture philosophy	Arkitekturfilosofi
+	Armature	Armatur
+	Armature layer	Armaturlag
+	Armatures	Armaturer
+	Arrow keys	Piletaster
+	Artwork on Multiple Frames	Tegning over flere billeder
+	Ascending: click for descending	Stigende: klik for faldende
+	Asset Warp	Aktivforvrængning
+	At the centre of the view, on the active layer (Enter; or drag onto the stage)	Midt i visningen, på det aktive lag (Enter; eller træk hen på lærredet)
+	Attach	Fastgør
+	Attach Layer to Camera	Fastgør lag til kamera
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	Fastgør lag til kamera: laget bliver, hvor det er på skærmen, mens kameraet bevæger sig
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	Fastgør lag til kamera: laget bliver, hvor det er på skærmen, mens kameraet bevæger sig (titler, HUD'er)
+	Attach Text to Path	Fastgør tekst til bane
+	Attach layer to camera	Fastgør lag til kamera
+	Attach to Path	Fastgør til bane
+	Attach to Path cancelled.	Fastgørelse til bane annulleret.
+	Attach {layer} to camera	Fastgør {layer} til kamera
+	Attach {name} to camera	Fastgør {name} til kamera
+	Audio Scrubbing	Lydscrubbing
+	Audio scrubbing	Lydscrubbing
+	Autosave	Autogem
+	Autosave Now	Autogem nu
+	Autosave after this many changes	Autogem efter så mange ændringer
+	Autosave every	Autogem hver
+	Autosave failed: {error}. Save your work to be safe; Ánima will keep trying.	Autogem mislykkedes: {error}. Gem dit arbejde for en sikkerheds skyld; Ánima prøver igen.
+	Autosave is off on this system, so there is nothing to recover	Autogem er slået fra på dette system, så der er intet at gendanne
+	Autosave is off: this system has no settings folder	Autogem er slået fra: dette system har ingen indstillingsmappe
+	Autosave is off: {error}	Autogem er slået fra: {error}
+	Back	Tilbage
+	Back to lines of text, where the text starts	Tilbage til tekstlinjer, hvor teksten begynder
+	Back to the default ({keys})	Tilbage til standard ({keys})
+	Back to the document	Tilbage til dokumentet
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	Tilbage til lærredet som det er: centreret, 100 %, ingen drejning, ingen farveeffekt
+	Back to the straight path the X and Y curves trace	Tilbage til den lige bane, som X- og Y-kurverne følger
+	Back to the theme's colours	Tilbage til temaets farver
+	Back to the workspace as built or saved	Tilbage til arbejdsområdet, som det blev bygget eller gemt
+	Back to this symbol	Tilbage til dette symbol
+	Before	Før
+	Before colour	Før farve
+	Bend	Bøj
+	Bend Segment	Bøj segment
+	Bevel	Facet
+	Bevel highlight colour	Facetlysfarve
+	Bevel offset	Facetforskydning
+	Bevel shadow colour	Facetskyggefarve
+	Bind	Bind
+	Bind Points	Bind punkter
+	Bind Tool	Bind-værktøj
+	Bind tool	Bind-værktøj
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	Binder alle punkter i formen til deres nærmeste ben igen og fjerner ændringer lavet med Bind-værktøjet
+	Bit depth	Bitdybde
+	Bitmap fill	Bitmap-fyld
+	Bitmap fill: a Library image, tiled	Bitmap-fyld: et billede fra biblioteket, flisemønstret
+	Bitmap · {width}×{height}	Bitmap · {width}×{height}
+	Black and White	Sort og hvid
+	Blank Keyframe	Tomt nøglebillede
+	Blending	Blanding
+	Blue keys are pinned motion path points: drag one to move its point	Blå taster er fastgjorte punkter på bevægelsesbanen: træk et for at flytte dets punkt
+	Blue multiplier	Blå multiplikator
+	Blue offset	Blå forskydning
+	Blur X	Sløring X
+	Blur Y	Sløring Y
+	Bone	Ben
+	Bone Spring	Benfjeder
+	Bone angle	Benvinkel
+	Bone weight at the point	Vægt for ben ved punktet
+	Bone: {name}	Ben: {name}
+	Bottom 9-slice guide	Nederste 9-Slice-hjælpelinje
+	Bounce	Hop
+	Bouncing ball	Hoppende bold
+	Box	Boks
+	Break Apart	Opdel
+	Brush	Pensel
+	Brush Library	Penselbibliotek
+	Brush Presets	Penselforudindstillinger
+	Brush Size Down	Penselstørrelse ned
+	Brush Size Up	Penselstørrelse op
+	Brush Stroke	Penselstreg
+	Brush angle	Penselvinkel
+	Brush name	Penselnavn
+	Brush preset	Penselforudindstilling
+	Brush roundness	Penselrundhed
+	Brush set	Penselsæt
+	Brush size	Penselstørrelse
+	Brush size ({keys})	Penselstørrelse ({keys})
+	Brush size {size} px	Penselstørrelse {size} px
+	Brush smoothing	Penseludglatning
+	Built on Ánima, by the ArtCraft Team and its contributors.	Bygget på Ánima af ArtCraft-teamet og dets bidragydere.
+	Built-in	Indbygget
+	Built-in workspaces can be reset but not deleted	Indbyggede arbejdsområder kan nulstilles, men ikke slettes
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	Indbyggede arbejdsområder kan nulstilles, men ikke slettes. Gem arbejdsområde… tilføjer et af dine egne.
+	Button	Knap
+	Button (unnamed)	Knap (unavngivet)
+	Button “{name}”	Knappen “{name}”
+	Button: {name}	Knap: {name}
+	Buttons, movie clips and graphics	Knapper, filmklip og grafik
+	CPU (GPU stopped)	CPU (GPU stoppet)
+	CPU (GPU stopped; trying again soon)	CPU (GPU stoppet; prøver igen snart)
+	CPU (GPU unavailable)	CPU (GPU ikke tilgængelig)
+	CPU (reference)	CPU (reference)
+	CPU for {reason}	CPU til {reason}
+	Camera	Kamera
+	Camera Colour Effect	Kameraets farveeffekt
+	Camera Info	Kamerainfo
+	Camera X	Kamera X
+	Camera Y	Kamera Y
+	Camera colour effect style	Kameraets farveeffektstil
+	Camera layer	Kameralag
+	Camera rotation	Kameradrejning
+	Camera view	Kameravisning
+	Camera zoom	Kamerazoom
+	Can be distant	Kan være fjern
+	Can't import {file}: {why}	Kan ikke importere {file}: {why}
+	Can't open {file}: {why}	Kan ikke åbne {file}: {why}
+	Cancelled	Annulleret
+	Cap	Ende
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	Celler langs tegningens længste side: flere bøjer glattere, færre er hurtigere
+	Centre	Centrum
+	Chalk	Kridt
+	Changed the stroke's width. {undo} to undo.	Ændrede stregens bredde. {undo} for at fortryde.
+	Changes apply to the selection and to new drawing.	Ændringer gælder markeringen og ny tegning.
+	Change…	Ændr…
+	Character turnaround	Figurmodelark
+	Charcoal	Kul
+	Check Frame Script	Kontrollér billedscript
+	Check again	Kontrollér igen
+	Check for Updates…	Søg efter opdateringer…
+	Checking for updates…	Søger efter opdateringer…
+	Choose a Library item.	Vælg et biblioteksemne.
+	Choose a font	Vælg en skrifttype
+	Choose a font the document's text uses.	Vælg en skrifttype, som dokumentets tekst bruger.
+	Choose a preset	Vælg en forudindstilling
+	Choose from the Library	Vælg fra biblioteket
+	Choose which points of the shape follow this bone	Vælg hvilke punkter i formen, der følger dette ben
+	Circ	Cirk
+	Class	Klasse
+	Classic Ease	Klassisk udjævning
+	Classic Ease {strength}	Klassisk udjævning {strength}
+	Classic ease strength	Klassisk udjævningsstyrke
+	Classic tween	Klassisk mellemtoning
+	Clear Actions	Ryd handlinger
+	Clear Frame Script	Ryd billedscript
+	Clear Keyframe	Ryd nøglebillede
+	Clear Swatches	Ryd farveprøver
+	Clear on Multiple Frames	Ryd over flere billeder
+	Cleared keyframe — {undo} to undo	Ryddede nøglebillede — {undo} for at fortryde
+	Clears every visible, unlocked layer at this frame, as double-clicking the Eraser tool does. You can undo it	Rydder alle synlige, ulåste lag på dette billede, ligesom et dobbeltklik på Viskelæder-værktøjet gør. Du kan fortryde det
+	Click	Klik
+	Click a brush to draw with it in the Paint Brush.	Klik på en pensel for at tegne med den i Malepensel.
+	Click a brush to paint with it in the Brush.	Klik på en pensel for at male med den i Pensel.
+	Click a fill or an enclosed area to pour it.	Klik på et fyld eller et lukket område for at hælde det.
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	Klik på et fyld for at vælge dets farve, gradient eller bitmap (og hæld det derefter med Malingsspand), eller på en linje for at vælge dens farve, bredde og profil (og anvend den derefter med Blækflaske). Med markerede former anvendes den valgte stil på dem. Shift-klik vælger kun til den anden farveprøve.
+	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	Klik på en tast for at ændre den, eller + for at tilføje en; højreklik på en tast for at fjerne den. Ændringer gemmes løbende.
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	Klik på en form eller et bitmap for at fastgøre det (den første nål dækker det med et forvrængningsnet). Træk en nål for at bøje tegningen om de andre nåle; med én nål flyttes den. Klik på en nål og tryk Slet for at fjerne den. En nål, der flyttes på et andet billede, laver et nøglebillede, og nåle mellemtones.
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	Klik på en form eller et bitmap med Aktivforvrængning-værktøjet for at fastgøre det; træk en nål for at bøje det om de andre.
+	Click a shape to give it the current stroke colour and width.	Klik på en form for at give den den aktuelle stregfarve og -bredde.
+	Click a shape to give it this line.	Klik på en form for at give den denne linje.
+	Click a shape to set the text along its outline. Esc cancels.	Klik på en form for at sætte teksten langs dens kontur. Esc annullerer.
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	Klik på en form for at vise dens punkter; på en sammenflettet tegning vises punkterne for alt, der hænger sammen med den. Træk punkter eller håndtag for at omforme (et delt punkt flytter hver form, der har det; et glat punkts håndtag holdes på linje, Alt flytter kun ét alene); træk en linje eller et fyld for at flytte alt, der hænger sammen. Shift føjer til punktmarkeringen, træk på tomt område for at markere punkter med en ramme, piletaster skubber dem. Dobbeltklik på en kant for at tilføje et punkt, Slet fjerner punkter, og højreklik gør et punkt glat eller til et hjørne. Et bevægelsesbanes punkter redigeres på samme måde (dens ender bliver).
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	Klik på en form med en gradient- eller bitmap-fyld for at vise dets håndtag. Træk i midten for at flytte fyldet, i firkanten for at ændre bredden, i cirklen for at ændre størrelsen, i knappen for at dreje det (Shift: trin på 15°) og, ved en radial gradient, i trekanten for at flytte dens fokuspunkt. Et bitmap-fyld har også en firkant for højden og diamanter for at skæve det. Hvert træk er ét fortrydelsestrin.
+	Click a shape…	Klik på en form…
+	Click again to delete it; this can't be undone	Klik igen for at slette den; dette kan ikke fortrydes
+	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	Klik inde i en kontur for at udfylde den (på lagets linjer), eller på et fyld for at farvelægge det igen. Mellemrumsstørrelsen lukker små åbninger.
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	Klik på kurven for at tilføje et punkt. Træk et punkt eller håndtag; dobbeltklik på et punkt for glat eller hjørne, højreklik for at slette det.
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	Klik på kurven for at tilføje et punkt; træk punkter og håndtag. Taster: [ ] vælger et punkt, piletaster flytter det, S glat eller hjørne, + tilføj, Slet fjern.
+	Click the movie to give it the keyboard	Klik på filmen for at give den tastaturet
+	Click to add a colour stop	Klik for at tilføje en farvestop
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	Klik for at tilføje en farvestop. Træk en stop for at flytte den, eller væk fra linjen for at fjerne den. Når en stop er valgt, flytter piletasterne den, og Slet fjerner den.
+	Click to apply; drag to move; right-click for more.	Klik for at anvende; træk for at flytte; højreklik for mere.
+	Click to change · right-click to remove	Klik for at ændre · højreklik for at fjerne
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle). Click the first point to close; Enter, Esc or a click on the last point finishes. Backspace removes the last point. Alt-click a selected shape, a merged drawing's line or a motion path to add a point to it. Points snap to points and lines while Snap to Objects is on.	Klik for at placere hjørnepunkter, træk for at trække glatte håndtag ud (Alt flytter ét håndtag). Klik på det første punkt for at lukke; Enter, Esc eller et klik på det sidste punkt afslutter. Backspace fjerner det sidste punkt. Alt-klik på en markeret form, en sammenflettet tegnings linje eller en bevægelsesbane for at tilføje et punkt til den. Punkter fastgør til punkter og linjer, mens Fastgør til objekter er slået til.
+	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	Klik for at markere, træk for at flytte, træk på tomt område for at markere med en ramme. Shift føjer til markeringen.
+	Click to set the fill	Klik for at vælge fyldet
+	Click to set the stroke	Klik for at vælge stregen
+	Click to type new text, or click text to edit it. Esc or a click elsewhere finishes. The options set the font, size and colour; double-click text with the Selection tool to edit it too.	Klik for at skrive ny tekst, eller klik på tekst for at redigere den. Esc eller et klik andetsteds afslutter. Indstillingerne sætter skrifttype, størrelse og farve; dobbeltklik på tekst med Markeringsværktøjet for også at redigere den.
+	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	Klik for at zoome ind, Alt-klik for at zoome ud. Ctrl+hjul zoomer hvor som helst.
+	Clip Content Outside the Stage	Klip indhold uden for lærredet
+	Clip content outside the stage	Klip indhold uden for lærredet
+	Close Envelope	Luk konvolut
+	Close Tab Group	Luk fanegruppe
+	Close Window	Luk vindue
+	Close folder	Luk mappe
+	Close large gaps	Luk store huller
+	Close medium gaps	Luk mellemstore huller
+	Close small gaps	Luk små huller
+	Close {panel}	Luk {panel}
+	Code in a scripting language (such as an Animate document's ActionScript), kept with the document. ActionScript 3.0 runs when it uses only timeline control, mouse listeners, trace and instance properties	Kode i et skriptsprog (som et Animate-dokuments ActionScript), gemt sammen med dokumentet. ActionScript 3.0 kører, når det kun bruger tidslinjestyring, musepåhørere, trace og instansegenskaber
+	Collapse All Folders	Skjul alle mapper
+	Collapse the Dock to Icons	Skjul forankringen til ikoner
+	Collapse to icons	Skjul til ikoner
+	Colour Effect	Farveeffekt
+	Colour effect	Farveeffekt
+	Colour effect style	Farveeffektstil
+	Colour of the frames after the playhead	Farve på billederne efter afspilningshovedet
+	Colour of the frames before the playhead	Farve på billederne før afspilningshovedet
+	Colour of {name}	Farve på {name}
+	Colour picker	Farvevælger
+	Colour stop	Farvestop
+	Colour stop position	Farvestoppets position
+	Colour stop {stop} of {count} at {at}%	Farvestop {stop} af {count} ved {at} %
+	Colour swatches	Farveprøver
+	Colour swatches and the document's swatches	Farveprøver og dokumentets farveprøver
+	Colour to find	Farve at finde
+	Colour to replace with	Farve at erstatte med
+	Colours	Farver
+	Colours you mix or type show here	Farver, du blander eller skriver, vises her
+	Combine Objects	Kombiner objekter
+	Command Palette…	Kommandopalet…
+	Command palette	Kommandopalet
+	Commands	Kommandoer
+	Confirmations	Bekræftelser
+	Constrain	Begræns
+	Constrain rotation	Begræns drejning
+	Constrain shape / 45° line	Begræns form / 45°-linje
+	Context actions	Kontekst-handlinger
+	Control	Styring
+	Convert Anchor Point	Konvertér ankerpunkt
+	Convert Anchor Points	Konvertér ankerpunkter
+	Convert Ease Point	Konvertér udjævningspunkt
+	Convert Motion Path Point	Konvertér punkt på bevægelsesbane
+	Convert to Symbol	Konvertér til symbol
+	Convert to Symbol…	Konvertér til symbol…
+	Copy All Filters	Kopiér alle filtre
+	Copy Ease	Kopiér udjævning
+	Copy Filter	Kopiér filter
+	Copy Filters	Kopiér filtre
+	Copy Frames	Kopiér billeder
+	Copy on Multiple Frames	Kopiér over flere billeder
+	Corner radius	Hjørneradius
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	Hjørner skarpere end dette facetteres: hvor langt et punkt må nå, i stregbredder
+	Could not make the archive: {e}	Kunne ikke oprette arkivet: {e}
+	Could not open {name}: {e}	Kunne ikke åbne {name}: {e}
+	Could not restore {name}: {error}	Kunne ikke gendanne {name}: {error}
+	Could not save preferences: {e}	Kunne ikke gemme indstillinger: {e}
+	Couldn't check for updates: {error}	Kunne ikke søge efter opdateringer: {error}
+	Create Classic Tween	Opret klassisk mellemtoning
+	Create Motion Tween	Opret bevægelsesmellemtoning
+	Create Shape Tween	Opret formmellemtoning
+	Create new	Opret ny
+	Create tween	Opret mellemtoning
+	Credits	Medvirkende
+	Cubic	Kubisk
+	Current document	Aktuelt dokument
+	Current frame	Aktuelt billede
+	Custom Ease	Brugerdefineret udjævning
+	Custom height	Brugerdefineret højde
+	Custom size	Brugerdefineret størrelse
+	Custom width	Brugerdefineret bredde
+	Cut Frames	Klip billeder
+	Cut on Multiple Frames	Klip over flere billeder
+	Dab spacing	Prikafstand
+	Dabs	Prikker
+	Damping	Dæmpning
+	Dark (Graphite)	Mørk (grafit)
+	Dash	Stiplet
+	Dash length	Stiplængde
+	Data font	Datatypeskrift
+	Date added	Dato tilføjet
+	Decision records (ADRs)	Beslutningsregistre (ADR'er)
+	Default (bundled: {font})	Standard (medfølgende: {font})
+	Default ({font})	Standard ({font})
+	Default Swatches	Standardfarveprøver
+	Delete Anchor Points	Slet ankerpunkter
+	Delete Ease Point	Slet udjævningspunkt
+	Delete Envelope Point	Slet konvolutpunkt
+	Delete Filter Preset	Slet filterforudindstilling
+	Delete Guide	Slet hjælpelinje
+	Delete Motion Path Points	Slet punkter på bevægelsesbane
+	Delete Point	Slet punkt
+	Delete Points	Slet punkter
+	Delete Preset	Slet forudindstilling
+	Delete Saved Ease	Slet gemt udjævning
+	Delete Scene	Slet scene
+	Delete Sound	Slet lyd
+	Delete Swatch	Slet farveprøve
+	Delete Template	Slet skabelon
+	Delete Unused Items	Slet ubrugte emner
+	Delete Unused Items…	Slet ubrugte emner…
+	Delete Width Point	Slet bredde-punkt
+	Delete for Good	Slet for altid
+	Delete layer	Slet lag
+	Delete or right-click; the ends stay	Slet eller højreklik; enderne bliver
+	Delete template {name}	Slet skabelonen {name}
+	Delete the preset “{name}” (asks once more)	Slet forudindstillingen “{name}” (spørger én gang til)
+	Delete the selected swatch	Slet den valgte farveprøve
+	Delete this autosaved copy	Slet denne autogemte kopi
+	Delete this guide	Slet denne hjælpelinje
+	Delete this keyframe's script	Slet dette nøglebilleds script
+	Delete this template and its picture (asks first)	Slet denne skabelon og dens billede (spørger først)
+	Delete this workspace (asks with a second click)	Slet dette arbejdsområde (spørger med et ekstra klik)
+	Delete whole fills and lines	Slet hele fyld og linjer
+	Delete {axis} guide {n}	Slet {axis}-hjælpelinje {n}
+	Delete “{name}”	Slet “{name}”
+	Deleted layer — {undo} to undo	Slettede lag — {undo} for at fortryde
+	Deleted scene — {undo} to undo	Slettede scene — {undo} for at fortryde
+	Deleted sound — {undo} to undo	Slettede lyd — {undo} for at fortryde
+	Deleted the fill. {undo} to undo.	Slettede fyldet. {undo} for at fortryde.
+	Deleted the guide. {undo} to undo.	Slettede hjælpelinjen. {undo} for at fortryde.
+	Deleted the line. {undo} to undo.	Slettede linjen. {undo} for at fortryde.
+	Deleted the preset “{name}”	Slettede forudindstillingen “{name}”
+	Deletes the selected items and folders (Delete)	Sletter de valgte emner og mapper (Slet)
+	Deleting a preset can't be undone	Sletning af en forudindstilling kan ikke fortrydes
+	Depth key	Dybdetast
+	Depth of {layer}	Dybde af {layer}
+	Depth works through the camera: deeper layers move and zoom less as it moves.	Dybde virker gennem kameraet: dybere lag flytter sig og zoomer mindre, når det bevæger sig.
+	Descending: click for ascending	Faldende: klik for stigende
+	Deselected {name}	Fravalgte {name}
+	Designer	Designer
+	Desktop app (source)	Desktop-app (kilde)
+	DirectX 12	DirectX 12
+	Disable All	Deaktivér alle
+	Discard Autosaved Document	Kassér autogemt dokument
+	Discard {name}…	Kassér {name}…
+	Discarded the autosaved copy	Kasserede den autogemte kopi
+	Discarding deletes this work for good. This cannot be undone.	Kassering sletter dette arbejde for altid. Dette kan ikke fortrydes.
+	Discard…	Kassér…
+	Distribute Horizontal Centers	Fordel vandrette centre
+	Distribute Vertical Centers	Fordel lodrette centre
+	Dock	Forankring
+	Dock Above the Stage	Forankr over lærredet
+	Dock Below the Stage	Forankr under lærredet
+	Dock Left	Forankr til venstre
+	Dock Right	Forankr til højre
+	Dock, float or close this panel	Forankr, flyd eller luk dette panel
+	Document Info	Dokumentinfo
+	Document Settings	Dokumentindstillinger
+	Document class	Dokumentklasse
+	Document swatches (Window › Swatches)	Dokumentets farveprøver (Vindue › Farveprøver)
+	Documents you open or save show here, with a picture of their first frame.	Dokumenter, du åbner eller gemmer, vises her med et billede af deres første billede.
+	Don't ask again this session	Spørg ikke igen i denne session
+	Don't close gaps	Luk ikke huller
+	Dot spacing	Prikafstand
+	Down: the button while it is pressed	Ned: knappen, mens den trykkes
+	Downloading and verifying the update…	Henter og verificerer opdateringen…
+	Drag	Træk
+	Drag Bone	Træk ben
+	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Træk i et hjørne eller en kant for at skalere (Shift bevarer proportioner, Alt skalerer fra midten), lige uden for et hjørne for at dreje (Shift snapper i 15°-trin), inde i for at flytte.
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	Træk en tast sidelæns for at flytte den i tid, eller op eller ned for at ændre den; træk et håndtag for at forme udjævningen. Shift-klik vælger flere taster, venstre og højre piletast flytter dem et billede. Dobbeltklik for at tilføje en tast.
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	Træk et lag langs dets spor, eller skriv dets dybde. Diamanten laver et dybdenøglebillede på dette billede.
+	Drag a panel's tab to dock it on any side, stack it with others or float it	Træk et panels fane for at forankre det på en side, stable det med andre eller lade det flyde
+	Drag bones or instances with the Selection tool to pose; a pose at another frame keys it, and poses tween.	Træk ben eller instanser med Markeringsværktøjet for at posere; en pose på et andet billede laver en nøgle, og poser mellemtones.
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	Træk ben med Markeringsværktøjet for at bøje formen; en pose på et andet billede laver en nøgle, og poser mellemtones.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Træk fra én symbolinstans til en anden for at forbinde dem med et ben (de flyttes til et armaturlag), eller træk inde i en form for at tegne et ben i den (formen bøjer sig med sine ben); start på et bens ende for at fortsætte kæden. Klik på et ben for at markere det. Pos armaturen ved at trække i ben eller instanser med Markeringsværktøjet.
+	Drag from the centre to draw a star or a polygon (Shape in the options).	Træk fra midten for at tegne en stjerne eller en polygon (Form i indstillingerne).
+	Drag on the stage to pan the camera, drag the round handle to turn it, and use the wheel to zoom (each drag is one undo step). Picking the tool adds a camera if the scene has none.	Træk på lærredet for at panorere kameraet, træk det runde håndtag for at dreje det, og brug hjulet til at zoome (hvert træk er ét fortrydelsestrin). Når værktøjet vælges, tilføjes et kamera, hvis scenen ikke har et.
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	Træk hen på lærredet for at tilføje en hjælpelinje (Vis › Hjælpelinjer › Rediger hjælpelinjer tilføjer en efter position)
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	Træk over formen for at male dette bens indflydelse ind på dets punkter, vist som et varmekort: blå ingen, rød alle. Fra: klik eller markér punkter med en ramme for at binde dem
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	Træk nåle med Aktivforvrængning-værktøjet for at bøje tegningen; en nål, der flyttes på et andet billede, laver et nøglebillede, og nåle mellemtones.
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	Træk håndtagene for at bøje formerne. Firkanter flytter et hjørne, cirkler bøjer en side.
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	Træk fanen for at forankre panelet et andet sted, stable det med andre eller lade det flyde
+	Drag to change the order (filters apply from the top down)	Træk for at ændre rækkefølgen (filtre anvendes oppefra og ned)
+	Drag to choose how many frames onion skin shows before and after the playhead	Træk for at vælge, hvor mange billeder løgskal viser før og efter afspilningshovedet
+	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	Træk for at vælge de billeder, løgskal viser (forankrede: de bliver, når afspilningshovedet flyttes)
+	Drag to dock the whole window; drag a tab to move one panel	Træk for at forankre hele vinduet; træk en fane for at flytte ét panel
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	Træk for at tegne en linje i stregfarven, hvis bredde følger pennens tryk og pennens afsmalninger. Form den bagefter med Bredde-værktøjet. [ og ] ændrer størrelsen; indstillingerne sætter penslen og dens trykkurve.
+	Drag to draw a line. Shift snaps to 45°.	Træk for at tegne en linje. Shift snapper til 45°.
+	Drag to draw a rectangle. Shift draws a square.	Træk for at tegne et rektangel. Shift tegner en firkant.
+	Drag to draw an oval. Shift draws a circle.	Træk for at tegne en oval. Shift tegner en cirkel.
+	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	Træk for at tegne frihånd. Indstillingslinjen sætter Glat, Ret ud eller Tusche.
+	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	Træk for at viske linjer og fyld, der er tegnet med objekttegning slået fra (tegneobjekter og symboler bliver). [ og ] ændrer størrelsen; indstillingerne sætter formen og viskemåden, og Vandhanen sletter et helt fyld eller en hel linje med et klik. Dobbeltklik på værktøjet for at viske alt på lærredet.
+	Drag to move the tools; click for more	Træk for at flytte værktøjerne; klik for mere
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	Træk for at male udfyldte former i fyldfarven (et klik maler en prik). [ og ] ændrer størrelsen; indstillingerne sætter penslen, dens form, tryk, udglatning og maletilstand.
+	Drag to pan the stage. Space works with any tool.	Træk for at panorere lærredet. Mellemrum virker med alle værktøjer.
+	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	Trukne punkter og markeringer snapper til punkter, linjer og fyldkanter inden for 10 pixels (magneten under værktøjerne)
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	Når afspilningshovedet trækkes, afspilles et kort stykke af strømmens lyde under det. Lydstyrke og lydløs er kun til afspilning: eksporter beholder lyden.
+	Draw a line round the field and fill its box	Tegn en linje rundt om feltet og fyld dets boks
+	Draw onion frames as outlines only	Tegn løgskalbilleder kun som konturer
+	Draw the grid over the artwork; off, it shows under it, on the stage	Tegn gitteret over tegningen; slået fra vises det under den, på lærredet
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	Tegn lagets tegning som konturer i dets farve, kun på lærredet (aldrig i filmen eller en eksport)
+	Draw where each button answers the pointer (its Hit frame) over the movie	Tegn, hvor hver knap reagerer på markøren (dens Træf-billede), over filmen
+	Draw without this colour	Tegn uden denne farve
+	Drawing	Tegning
+	Drawing Object	Tegneobjekt
+	Drawing on {adapter}, straight into the window.	Tegner på {adapter} direkte i vinduet.
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	Tegner på {adapter} og kopieres derefter til vinduet (langsommere: vinduets grafikenhed kan ikke deles).
+	Drawing, image or sound	Tegning, billede eller lyd
+	Draws a regular polygon.	Tegner en regulær polygon.
+	Draws a star.	Tegner en stjerne.
+	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	Tegner lærredet på grafikkortet, og på CPU'en når der ikke er et kort, der kan. Billedet er det samme i begge tilfælde.
+	Drop	Slip
+	Drop at most {n} files at once	Slip højst {n} filer ad gangen
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	Slip tegninger, billeder og lyde på lærredet eller et lags billede for at placere dem, eller på biblioteket for at føje dem til
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	Slip {what} på lærredet eller et lags billede for at placere den, eller på biblioteket for at føje den til
+	Drops of paint thrown either side of the stroke.	Dryp af maling kastet til hver side af streken.
+	Duplicate Scene	Dupliker scene
+	Duplicate Swatch	Dupliker farveprøve
+	Duplicate Symbol	Dupliker symbol
+	Duplicate the selected swatch	Dupliker den valgte farveprøve
+	Dynamic text	Dynamisk tekst
+	Ease	Udjævning
+	Ease Properties Separately	Udjævn hver egenskab for sig
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	Udjævningskurve, {count} punkter. [ og ] vælger et punkt, piletaster flytter det, S gør det glat eller til et hjørne, + tilføjer et, Slet fjerner det
+	Ease each property separately	Udjævn hver egenskab for sig
+	Ease point	Udjævningspunkt
+	Eased separately: {groups}	Udjævnet for sig: {groups}
+	Eases	Udjævninger
+	Eases: pick them in a tween's ease menu	Udjævninger: vælg dem i en mellemtonings udjævningsmenu
+	Easing	Udjævning
+	Edit Document	Rediger dokument
+	Edit Ease…	Rediger udjævning…
+	Edit Envelope — {name}	Rediger konvolut — {name}
+	Edit Envelope: the volume of each channel over the sound's time	Rediger konvolut: lydstyrken for hver kanal over lydens tid
+	Edit Grid	Rediger gitter
+	Edit Grid…	Rediger gitter…
+	Edit Guides	Rediger hjælpelinjer
+	Edit Guides…	Rediger hjælpelinjer…
+	Edit Motion Path	Rediger bevægelsesbane
+	Edit Multiple Frames	Rediger flere billeder
+	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	Rediger flere billeder flytter, transformerer, justerer, sletter, kopierer og indsætter tegninger på flere nøglebilleder; slå det fra og arbejd billede for billede.
+	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	Rediger flere billeder: nøglebillederne mellem løgmarkørerne vises med fuld styrke. Markér og træk tegninger for at flytte dem på alle; træk markørerne på billedlinealen for at vælge billederne.
+	Edit Multiple Frames: {first}–{last}	Rediger flere billeder: {first}–{last}
+	Edit Symbol	Rediger symbol
+	Edit Symbols	Rediger symboler
+	Edit Text	Rediger tekst
+	Edit actions	Rediger handlinger
+	Edit event	Rediger hændelse
+	Edit script	Rediger script
+	Edit sound envelope	Rediger lydkonvolut
+	Edit the ease: drag its points and handles	Rediger udjævningen: træk dens punkter og håndtag
+	Edit the property curves	Rediger egenskabskurverne
+	Edit the property curves and eases	Rediger egenskabskurverne og udjævningerne
+	Edit this saved ease	Rediger denne gemte udjævning
+	Edit what it does on clicks and the pointer ({key})	Rediger, hvad den gør ved klik og markøren ({key})
+	Edits show immediately; heavy scenes render in the background with an outline preview.	Ændringer vises med det samme; tunge scener gengives i baggrunden med en konturforhåndsvisning.
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	Otte mærkede poser over 24 billeder med 24 b/s, på grund-, hofte- og hovedlinjer
+	Elastic	Elastisk
+	Empty frame — press F7 for a blank keyframe	Tomt billede — tryk F7 for et tomt nøglebillede
+	Empty text	Tom tekst
+	Enable All	Aktivér alle
+	Enable Filter	Aktivér filter
+	Enable Springs	Aktivér fjedre
+	Enable guides for 9-slice scaling	Aktivér hjælpelinjer til 9-Slice-skalering
+	Enable springs	Aktivér fjedre
+	End the name in .webm (VP9) or .mp4 (H.264). Ánima uses the ffmpeg on this computer.	Slut navnet med .webm (VP9) eller .mp4 (H.264). Ánima bruger ffmpeg på denne computer.
+	Engine crates (source)	Motorkasser (kilde)
+	Enter applies · Esc cancels · one undo step	Enter anvender · Esc annullerer · ét fortrydelsestrin
+	Enter confirms · Esc cancels	Enter bekræfter · Esc annullerer
+	Enter saves · Esc cancels	Enter gemmer · Esc annullerer
+	Entry	Indgang
+	Entry point	Indgangspunkt
+	Envelope	Konvolut
+	Envelope Point	Konvolutpunkt
+	Erase Everything	Slet alt
+	Erase Everything…	Slet alt…
+	Erase Fills	Slet fyld
+	Erase Inside	Slet indvendigt
+	Erase Lines	Slet linjer
+	Erase Normal	Slet normalt
+	Erase Selected Fills	Slet valgte fyld
+	Erase mode	Viskemetode
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	Viskede linjerne og fyldene. {undo} for at fortryde. Symboler og tegneobjekter bliver: dobbeltklik på et med Markeringsværktøjet for at viske inde i det.
+	Erased. {undo} to undo.	Viskede. {undo} for at fortryde.
+	Eraser size	Viskelæderstørrelse
+	Eraser size ({keys})	Viskelæderstørrelse ({keys})
+	Eraser size {size} px	Viskelæderstørrelse {size} px
+	Erases fills only, leaving lines alone.	Sletter kun fyld og lader linjerne være.
+	Erases lines and fills on the layer.	Sletter linjer og fyld på laget.
+	Erases lines only, leaving fills alone.	Sletter kun linjer og lader fyldene være.
+	Erases only inside the fill where the stroke starts.	Sletter kun inde i det fyld, hvor stregen starter.
+	Erases only the selected fills.	Sletter kun de valgte fyld.
+	Esc cancels · click the red button to proceed	Esc annullerer · klik på den røde knap for at fortsætte
+	Essentials	Det vigtigste
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	Udjævner knoglens andel af punkterne under penslen og blødgør en hård kant mellem ben
+	Event	Hændelse
+	Events	Hændelser
+	Every	Hver
+	Every edit renders before the next frame. Lowest latency; can stutter on very heavy scenes.	Hver redigering gengives før næste billede. Lavest forsinkelse; kan hakke på meget tunge scener.
+	Every frame of every scene, in order	Hvert billede i hver scene, i rækkefølge
+	Every frame of the movie	Hvert billede i filmen
+	Every frame of the timeline	Hvert billede på tidslinjen
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	Hver egenskabs taster på billede {frame}: klik for at vælge dem, træk for at flytte dem i tid
+	Every scene, and every symbol in the Library	Hver scene og hvert symbol i biblioteket
+	Every shortcut is back to the defaults.	Hver genvej er tilbage ved standardindstillingerne.
+	Every symbol in the Library, with what is inside it	Hvert symbol i biblioteket, med det, der er indeni
+	Exercise	Øvelse
+	Expand All Folders	Udvid alle mapper
+	Expand the Dock	Udvid forankringen
+	Expand the dock	Udvid forankringen
+	Export Animated GIF…	Eksportér animeret GIF…
+	Export Animated PNG…	Eksportér animeret PNG…
+	Export Animated WebP…	Eksportér animeret WebP…
+	Export Audio…	Eksportér lyd…
+	Export Brushes	Eksportér pensler
+	Export Filter Presets	Eksportér filterforudindstillinger
+	Export Formats	Eksportformater
+	Export Frame as PNG…	Eksportér billede som PNG…
+	Export Frame as SVG…	Eksportér billede som SVG…
+	Export HTML Canvas…	Eksportér HTML-canvas…
+	Export HTML canvas (one web page)	Eksportér HTML-canvas (én webside)
+	Export Lottie Animation…	Eksportér Lottie-animation…
+	Export Lottie animation (JSON, for web and apps)	Eksportér Lottie-animation (JSON, til web og apps)
+	Export PNG Sequence…	Eksportér PNG-sekvens…
+	Export PNG sequence to folder	Eksportér PNG-sekvens til mappe
+	Export Presets…	Eksportér forudindstillinger…
+	Export Sprite Sheet…	Eksportér sprite-ark…
+	Export Swatches	Eksportér farveprøver
+	Export Swatches…	Eksportér farveprøver…
+	Export Video…	Eksportér video…
+	Export animated GIF	Eksportér animeret GIF
+	Export animated PNG (full colour, transparent)	Eksportér animeret PNG (fulde farver, gennemsigtig)
+	Export animated WebP (lossless, transparent)	Eksportér animeret WebP (tabsfri, gennemsigtig)
+	Export audio (the movie's soundtrack as a WAV)	Eksportér lyd (filmens lydspor som en WAV)
+	Export cancelled: nothing was written	Eksport annulleret: der blev intet skrevet
+	Export frame as PNG	Eksportér billede som PNG
+	Export frame as SVG	Eksportér billede som SVG
+	Export sprite sheet (PNG + JSON frame map)	Eksportér sprite-ark (PNG + JSON-billedkort)
+	Export swatches (a swatch file)	Eksportér farveprøver (en farveprøvefil)
+	Export the movie in this format	Eksportér filmen i dette format
+	Export video (.webm or .mp4, made with your ffmpeg)	Eksportér video (.webm eller .mp4, lavet med din ffmpeg)
+	Export with Plug-in…	Eksportér med plugin…
+	Export your brushes (a brush set file)	Eksportér dine pensler (en penselsætfil)
+	Export your filter presets (a preset file)	Eksportér dine filterforudindstillinger (en forudindstillingsfil)
+	Export {format}	Eksportér {format}
+	Exported {path} ({secs} s).	Eksporterede {path} ({secs} s).
+	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	Eksporterede {path} ({secs} s). Ingen lyde spilles i det område, så filen er stille.
+	Exported {path} ({size} KB)	Eksporterede {path} ({size} KB)
+	Extend	Udvid
+	Extra start gap	Ekstra startmellemrum
+	Fade by Distance	Udtoning efter afstand
+	Fade in	Tone ind
+	Fade left to right	Tone fra venstre mod højre
+	Fade out	Tone ud
+	Fade right to left	Tone fra højre mod venstre
+	Failed	Mislykkedes
+	Falls from full volume to silence while it plays	Falder fra fuld lydstyrke til stilhed, mens den spiller
+	Farther	Længere væk
+	Faucet	Vandhane
+	Field height	Feltets højde
+	Field size	Feltets størrelse
+	Field width	Feltets bredde
+	File dialogs	Fildialoger
+	File › Save as Template keeps the open document here, with a picture, to start from again.	Fil › Gem som skabelon beholder det åbne dokument her, med et billede, så du kan starte forfra.
+	File › Start Screen brings it back	Fil › Startskærm henter det tilbage
+	Files go beside the document, in {folder}	Filer lægges ved siden af dokumentet, i {folder}
+	Files go to your downloads (several as one ZIP).	Filer går til dine downloads (flere som ét ZIP-arkiv).
+	Fill Colour	Fyldfarve
+	Fill bitmap	Bitmap-fyld
+	Fill colour	Fyldfarve
+	Fill colour picker	Fyldfarvevælger
+	Fill colour: click to pick the colour shapes are filled with	Fyldfarve: klik for at vælge den farve, former udfyldes med
+	Fill on/off	Fyld til/fra
+	Fill type: {kind}	Fyldtype: {kind}
+	Fill: click for its colour, or a gradient or bitmap fill	Fyld: klik for dens farve, eller en gradient- eller bitmap-fyld
+	Filled the area. {undo} to undo.	Udfyldte området. {undo} for at fortryde.
+	Fills	Fyld
+	Filter Presets	Filterforudindstillinger
+	Filter blur	Filterslør
+	Filter by name or key…	Filtrer efter navn eller tast…
+	Filter colour	Filterfarve
+	Filter fonts	Filtrer skrifttyper
+	Filter fonts…	Filtrer skrifttyper…
+	Filter offset	Filterforskydning
+	Filter options	Filterindstillinger
+	Filter options: copy, paste, enable, disable, remove	Filterindstillinger: kopiér, indsæt, aktivér, deaktivér, fjern
+	Filter preset file	Filterforudindstillingsfil
+	Filter preset name	Navn på filterforudindstilling
+	Filter presets: apply, save, rename, delete, import, export	Filterforudindstillinger: anvend, gem, omdøb, slet, importér, eksportér
+	Filter quality	Filterkvalitet
+	Filter shortcuts	Filtergenveje
+	Filter strength	Filterstyrke
+	Filter type	Filtertype
+	Filters	Filtre
+	Find Previous	Find forrige
+	Firm	Fast
+	First frame	Første billede
+	Fit Stage in Window	Tilpas lærred i vindue
+	Fit in Window	Tilpas i vindue
+	Fit in window	Tilpas i vindue
+	Fit stage in window	Tilpas lærred i vindue
+	Fits smooth curves to the stroke, keeping sharp corners.	Tilpasser glatte kurver til stregen og bevarer skarpe hjørner.
+	Flat Calligraphy	Flad kalligrafi
+	Float in a Window	Svæv i et vindue
+	Focal point	Brændpunkt
+	Focused point	Fokuseret punkt
+	Fold Group	Fold gruppe sammen
+	Fold this panel group	Fold dette panelgruppe sammen
+	Folders and guide layers don't run actions. Pick another layer in the timeline.	Mapper og hjælpelag kører ikke handlinger. Vælg et andet lag på tidslinjen.
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	Mapper indeholder lag, ikke billeder. Skjul eller lås mappen for at skjule eller låse alt i den; flyt lag ind under den med Op og Ned.
+	Follow system	Følg system
+	Follows	Følger
+	Follows the hand closely with little smoothing.	Følger hånden tæt med lidt udglatning.
+	Font to find	Skrifttype at finde
+	Font to replace with	Skrifttype at erstatte med
+	Font “{name}” is not installed; using the bundled font	Skrifttypen “{name}” er ikke installeret; bruger den medfølgende
+	Font: Hack (MIT, Bitstream Vera)	Skrifttype: Hack (MIT, Bitstream Vera)
+	Font: Noto Emoji (SIL OFL 1.1)	Skrifttype: Noto Emoji (SIL OFL 1.1)
+	Font: Ubuntu Light (Ubuntu Font Licence 1.0)	Skrifttype: Ubuntu Light (Ubuntu Font Licence 1.0)
+	Font: emoji-icon-font (MIT)	Skrifttype: emoji-icon-font (MIT)
+	Formats	Formater
+	Frame Label	Billedetiket
+	Frame label	Billedetiket
+	Frame labels	Billedetiketter
+	Frame labels survive frames being added or moved	Billedetiketter bliver, når billeder tilføjes eller flyttes
+	Frame number	Billednummer
+	Frame rate	Billedfrekvens
+	Frame rate, and the time the last picture took to draw	Billedfrekvens og den tid, det sidste billede tog at tegne
+	Frame script	Billedscript
+	Frame script set — {undo} to undo	Billedscript sat — {undo} for at fortryde
+	Frame scripts and instance actions	Billedscripts og instanshandlinger
+	Frame to publish	Billede der skal udgives
+	Frame view	Billedvisning
+	Frame view: frame width and row height	Billedvisning: billedbredde og rækkehøjde
+	Frame zoom	Billedzoom
+	Frame zoom: frame width (Ctrl+wheel over the frames)	Billedzoom: billedbredde (Ctrl+hjul over billederne)
+	Frame {a}	Billede {a}
+	Frame {done} of {total}	Billede {done} af {total}
+	Frame {frame}	Billede {frame}
+	Frame {frame} is empty on this layer. Add a blank keyframe ({key}) to give it actions.	Billede {frame} er tomt på dette lag. Tilføj et tomt nøglebillede ({key}) for at give det handlinger.
+	Frame {frame} · point {anchor} of the motion path: drag to move the point	Billede {frame} · punkt {anchor} på bevægelsesbanen: træk for at flytte punktet
+	Frame {frame} · {layer} · {what}	Billede {frame} · {layer} · {what}
+	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	Billede {frame} · {seconds} s · X {x} Y {y} · {keys}
+	Frame {frame}: {label}	Billede {frame}: {label}
+	Frames	Billeder
+	Frames farther from the playhead are fainter	Billeder længere fra afspilningshovedet er svagere
+	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	Billeder her kører ikke (grafik- og knaptidslinjer, hjælpelag); scriptet gemmes med dokumentet.
+	Frames in a grid on one PNG, with a JSON frame map beside it.	Billeder i et gitter på ét PNG, med et JSON-billedkort ved siden af.
+	Frames of {name}	Billeder af {name}
+	Frames that repeat the one before are stored once, shown longer.	Billeder, der gentager det foregående, gemmes én gang og vises længere.
+	Frames {a}–{b}	Billeder {a}–{b}
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	Forside, trekvart, side og bagside ved siden af hinanden, på hovedhøjdelinjer otte hoveder høj
+	Full HD video	Fuld HD-video
+	Full volume on both channels	Fuld lydstyrke på begge kanaler
+	GPU starting	GPU starter
+	Gap length	Mellemrumslængde
+	Gap size	Hulstørrelse
+	Get Layer Properties	Hent layoutegenskaber
+	Give every property's segment at this frame this ease	Giv hver egenskabs segment på dette billede denne udjævning
+	Give the workspace a name	Giv arbejdsområdet et navn
+	Glow options	Glødindstillinger
+	Go to	Gå til
+	Go to First Frame	Gå til første billede
+	Go to Found Item	Gå til fundet emne
+	Go to Frame	Gå til billede
+	Go to Last Frame	Gå til sidste billede
+	Go to Scene	Gå til scene
+	Go to and play	Gå til og afspil
+	Go to and stop	Gå til og stop
+	Go to the next result	Gå til næste resultat
+	Go to the previous result	Gå til forrige resultat
+	Gradient Bevel	Gradientfacet
+	Gradient Glow	Gradientglød
+	Gradient Transform	Gradienttransformation
+	Gradient swatch: {name}	Gradientfarveprøve: {name}
+	Gradient swatches	Gradientfarveprøver
+	Gradient: add a colour stop	Gradient: tilføj en farvestop
+	Graphic: missing	Grafik: mangler
+	Graphic: {name}	Grafik: {name}
+	Graphics card (GPU)	Grafikkort (GPU)
+	Green multiplier	Grøn multiplikator
+	Green offset	Grøn forskydning
+	Grid colour	Gitterfarve
+	Guide	Hjælpelinje
+	Guide colour	Hjælpelinjefarve
+	Guide layer	Hjælpelag
+	Guided	Styret
+	Guides in this scene	Hjælpelinjer i denne scene
+	Guides x	Hjælpelinjer x
+	Guides y	Hjælpelinjer y
+	HD video	HD-video
+	HTML canvas	HTML-canvas
+	Handles in line (S); off: a corner	Håndtag på linje (S); fra: et hjørne
+	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	Hørt i {time} ({why}). Forudindstillinger formes over denne tid; redigeres en, bliver den Brugerdefineret.
+	Hex colour	Hex-farve
+	Hex colour: #rrggbb	Hex-farve: #rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	Hex-farve: #rrggbb eller #rrggbbaa med alfa
+	Hide object	Skjul objekt
+	High contrast	Høj kontrast
+	Highlight	Fremhævning
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	Træf: området, der svarer på markøren, vises aldrig (tegnes over de andre tilstande, mens du redigerer dem)
+	Horizontal Center	Vandret centrum
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	Vandrette hjælpelinjer er ved y, lodrette ved x, i lærredspixels fra dets øverste venstre hjørne
+	Horizontal ruler	Vandret lineal
+	Horizontal spacing	Vandret afstand
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	Hold markøren over en streg for at se dens bredde-punkter. Træk et punkts håndtag for at gøre stregen bredere eller smallere der (Alt: kun den ene side), træk dens prik for at glide langs den, eller træk et sted på stregen for at tilføje et punkt. Klik på et punkt og tryk Slet for at fjerne det.
+	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	Hvordan hjørner drejer: skarpe (Miter), runde eller skåret over (Facet)
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	Hvor dybe punkterne er: nær 0 er de tynde spidser, ved 1 er stjernen polygonen gennem sine spidser.
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	Hvor langt bag lærredet dette lag ligger: gennem kameraet bevæger et dybere lag sig og zoomer mindre, og tegnes bag nærmere lag. Negativt er foran.
+	How far the joint has slid at the playhead, from where it was drawn	Hvor langt leddet har glidet ved afspilningshovedet, fra hvor det blev tegnet
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	Hvor mange af formens punkter dette ben flytter. Juster dem med Bind-værktøjet
+	How much of the stroke swells from a point at its start	Hvor meget af stregen der svulmer op fra et punkt ved dens start
+	How much of the stroke thins to a point at its end	Hvor meget af stregen der tynder ud til et punkt ved dens slutning
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	Hvor meget en prik ændrer vægtene i penslens centrum, 1 til 100; den toner ud til ingenting ved kanten
+	How much the stroke is smoothed: 0 follows the hand closely	Hvor meget stregen udglattes: 0 følger hånden tæt
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	Hvor meget dette ben flytter punktet, 0 til 100 %; punktets andre ben deler resten
+	How open ends finish: flat at the end (None), rounded, or squared off past it	Hvordan åbne ender afsluttes: fladt ved enden (Ingen), runde eller kantede forbi den
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	Hvor hurtigt fjederens sving dæmpes, 0 til 100: 0 svinger frit, 100 absorberer det hele
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	Hvor stiv benets fjeder er, 0 til 100: 0 er ingen fjeder; en stivere fjeder svinger hurtigere og halter mindre
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	Hvordan stregens bredde varierer langs den. Form den i hånden med Bredde-værktøjet (U).
+	Icons: Lucide (ISC)	Ikoner: Lucide (ISC)
+	If you don't save, your changes since the last save will be lost.	Hvis du ikke gemmer, går dine ændringer siden sidste gem tabt.
+	If Ánima closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	Hvis Ánima lukker uventet, tilbyder næste start at gendanne det. Kopier bliver i indstillingsmappen, skrives aldrig over dine filer og forsvinder, når du gemmer.
+	If Ánima has trouble starting, this start-up log says why (attach it to a bug report):	Hvis Ánima har svært ved at starte, forklarer denne opstartslog hvorfor (vedhæft den til en fejlrapport):
+	Image added to the Library	Billede tilføjet til biblioteket
+	Immediate	Øjeblikkelig
+	Import Brushes	Importér pensler
+	Import Dropped Files	Importér slippede filer
+	Import Filter Presets	Importér filterforudindstillinger
+	Import Presets…	Importér forudindstillinger…
+	Import Swatches	Importér farveprøver
+	Import Swatches…	Importér farveprøver…
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	Importér først et billede i biblioteket (Fil › Importér › Importér til bibliotek), og udfyld derefter med det.
+	Import brushes (a brush set file)	Importér pensler (en penselsætfil)
+	Import filter presets (a preset file)	Importér filterforudindstillinger (en forudindstillingsfil)
+	Import swatches (a swatch file or a GIMP palette)	Importér farveprøver (en farveprøvefil eller en GIMP-palet)
+	Import to Library…	Importér til bibliotek…
+	Import to Stage…	Importér til lærred…
+	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	Importér til bibliotek (WAV-, OGG- eller MP3-lyd; PNG- eller JPEG-billede)
+	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	Importér til lærred (SVG, PNG eller JPEG; WAV, OGG eller MP3 på et nyt lag)
+	In	Ind
+	In Out	Ind og ud
+	In the browser: settings are kept in this site's storage	I browseren: indstillinger gemmes i dette websteds lager
+	In {folder}	I {folder}
+	Include sound	Medtag lyd
+	Include sounds	Medtag lyde
+	Ink	Blæk
+	Ink Bottle	Blækflaske
+	Ink Pen	Blækpen
+	Inner	Indre
+	Input text	Inputtekst
+	Insert blank keyframe	Indsæt tomt nøglebillede
+	Insert frame	Indsæt billede
+	Insert keyframe	Indsæt nøglebillede
+	Inside and outside the edge	Inden for og uden for kanten
+	Inside the artwork's edge	Inden for tegningens kant
+	Inside the editor: a web page can't open a window of its own	Inde i editoren: en webside kan ikke åbne et vindue for sig selv
+	Inside the editor: this system can't open another window for it	Inde i editoren: dette system kan ikke åbne endnu et vindue til den
+	Install plug-in (.wasm file)	Installér plugin (.wasm-fil)
+	Installed {name} {version} — find it in Commands › Plug-ins	Installeret {name} {version} — find det under Kommandoer › Plugins
+	Installed: settings are kept in your user folder	Installeret: indstillinger gemmes i din brugermappe
+	Instance	Instans
+	Instance Name	Instansnavn
+	Instance name	Instansnavn
+	Instance names	Instansnavne
+	Inter + Hack (fallback)	Inter + Hack (reserve)
+	Inter + JetBrains Mono (nodalia-fonts, {size} KB)	Inter + JetBrains Mono (nodalia-fonts, {size} KB)
+	Interface font	Grænsefladeskrift
+	Interface scale	Grænsefladeskala
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	Det er et uafhængigt projekt, der ikke er tilknyttet eller godkendt af Adobe. Medfølgende skrifttyper og Rust-kasser beholder deres egne tilladelige licenser, listet nedenfor.
+	It takes a firm press to paint wide	Det tager et fast tryk at male bredt
+	Item to find	Emne at finde
+	Item to replace with	Emne at erstatte med
+	Its actions run on the timeline it is on: “this” is the main timeline.	Dets handlinger kører på den tidslinje, det ligger på: “denne” er hovedtidslinjen.
+	Join Motion	Sammenføj bevægelse
+	Joint Limits	Ledgrænser
+	Joint Translation	Ledforskydning
+	Joint X translation	Ledets X-forskydning
+	Joint X translation maximum	Ledets maksimale X-forskydning
+	Joint X translation minimum	Ledets minimale X-forskydning
+	Joint Y translation	Ledets Y-forskydning
+	Joint Y translation maximum	Ledets maksimale Y-forskydning
+	Joint Y translation minimum	Ledets minimale Y-forskydning
+	Joint maximum angle	Leddets maksimale vinkel
+	Joint minimum angle	Leddets minimale vinkel
+	Joint slide X	Leddets glid X
+	Joint slide Y	Leddets glid Y
+	Keep	Behold
+	Keep a recovery copy of unsaved work	Behold en gendannelseskopi af ikke-gemt arbejde
+	Keep it at the top of the list	Hold den øverst på listen
+	Keep the markers on their frames instead of moving them with the playhead	Hold markørerne på deres billeder i stedet for at flytte dem med afspilningshovedet
+	Keep these filters under a name, for any document	Behold disse filtre under et navn, til ethvert dokument
+	Keep these settings as a preset you can apply to any document	Behold disse indstillinger som en forudindstilling, du kan anvende på ethvert dokument
+	Keep this ease in the document, with the presets, for any tween	Behold denne udjævning i dokumentet, sammen med forudindstillingerne, til enhver mellemtoning
+	Keeps step with the timeline it is on (looping options below)	Følger tidslinjen, den ligger på (løkkeindstillinger nedenfor)
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	Stammer fra Animate-dokumentet: en ActionScript 1.0- eller 2.0-variabel, som ikke kører her
+	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	Det autogemte arbejde er bevaret. Fil › Gendan autogemte dokumenter… henter det tilbage.
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	Bevaret med dokumentet som skrevet. ActionScript 3.0, der styrer tidslinjen, kører i Test film og HTML-canvas-eksporten.
+	Kept with the document, but outside the ActionScript 3.0 subset Ánima runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	Bevaret med dokumentet, men uden for den ActionScript 3.0-delmængde Ánima kører (eller på en tidslinje, der ikke kører scripts). De første Output-linjer forklarer hvorfor; panelet Handlinger viser hvert problem på stedet.
+	Key the depth on this frame: the depth then tweens between keys	Nøglen for dybden på dette billede: dybden mellemtones derefter mellem nøgler
+	Keyboard shortcuts (this editor)	Genveje til tastatur (denne editor)
+	Keyframe	Nøglebillede
+	Keyframe at {frame} · {frames} · {elements}	Nøglebillede ved {frame} · {frames} · {elements}
+	Keyframes Only	Kun nøglebilleder
+	Keys go to the movie	Taster går til filmen
+	Knockout	Udslettelse
+	Last frame	Sidste billede
+	Later keeps them: File › Recover Autosaved Documents… brings this back.	Senere beholder dem: Fil › Gendan autogemte dokumenter… henter dette tilbage.
+	Layer Colour	Lagfarve
+	Layer Depth	Lagdybde
+	Layer Depths	Lagdybder
+	Layer Height	Lagshøjde
+	Layer Properties	Lagegenskaber
+	Layer Type	Lagtype
+	Layer Volume	Lagvolumen
+	Layer colour	Lagfarve
+	Layer colour as hex	Lagfarve som hex
+	Layer colour {hex}	Lagfarve {hex}
+	Layer colour: its outlines and its bar on the timeline	Lagfarve: dens konturer og dens bjælke på tidslinjen
+	Layer depth	Lagdybde
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	Lagdybde hører til en scenes lag. Rediger dokumentet (Rediger › Rediger dokument) for at sætte den.
+	Layer height	Lagshøjde
+	Layer name	Lagnavn
+	Layer names	Lagnavne
+	Layer names, menus and dialog text read like this.	Lagnavne, menuer og dialogtekst læses sådan her.
+	Layer volume	Lagvolumen
+	Layer {layer}	Lag {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	Lag {layer} · x {x}, y {y} · {w} × {h} px
+	Layers and frames	Lag og billeder
+	Leaderboard banner	Plakat til ranglisten
+	Left 9-slice guide	Venstre 9-Slice-hjælpelinje
+	Left channel	Venstre kanal
+	Left channel volume	Venstre kanals lydstyrke
+	Left out {files}: {why}	{files} udeladt: {why}
+	Legal compliance	Juridisk overholdelse
+	Length of each dash	Længde på hver streg
+	Length of each gap	Længde på hvert mellemrum
+	Let it move down the list again	Lad den bevæge sig ned på listen igen
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	Lader leddet glide langs x-aksen for det, benet starter på, så benet kan strække sig væk fra det. Posering glider det kun, hvor drejning ikke kan nå
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	Lader leddet glide langs y-aksen for det, benet starter på, så benet kan strække sig væk fra det. Posering glider det kun, hvor drejning ikke kan nå
+	Letter spacing	Bogstavafstand
+	Letters	Bogstaver
+	Library (top level)	Bibliotek (øverste niveau)
+	Library folder	Bibliotekets mappe
+	Library name	Bibliotekets navn
+	Library options	Bibliotekets indstillinger
+	Library: drop here for the top level	Bibliotek: slip her for øverste niveau
+	Library…	Bibliotek…
+	Licenses & Notices	Licenser og bemærkninger
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	Lyse gråe paneler og mørk tekst, til lyse rum og øjne, der finder mørke grænseflader svære
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	Lys eller mørk, som dit systems apps er, og høj kontrast, når det beder om mere kontrast. Det gør det nu, så det er høj kontrast.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	Lys eller mørk, som dit systems apps er, og høj kontrast, når det beder om mere kontrast. Dette system siger ikke, om det er lyst, så det er mørkt.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	Lys eller mørk, som dit systems apps er, og høj kontrast, når det beder om mere kontrast. Dit system er mørkt nu.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	Lys eller mørk, som dit systems apps er, og høj kontrast, når det beder om mere kontrast. Dit system er lyst nu.
+	Like Event, but not if the sound is already playing	Som Hændelse, men ikke hvis lyden allerede spiller
+	Limit how far the joint slides, in every pose	Begræns hvor langt leddet glider, i alle positurer
+	Limit how far the joint turns, in every pose	Begræns hvor langt leddet drejer, i alle positurer
+	Limits	Grænser
+	Limits X	Grænser X
+	Limits Y	Grænser Y
+	Line type	Linjetype
+	Line {line}, column {column}: {message}	Linje {line}, kolonne {column}: {message}
+	Linear RGB	Lineær RGB
+	Linear gradient	Lineær gradient
+	Linear gradient, {n} colours	Lineær gradient, {n} farver
+	Linear gradient: colours along a line	Lineær gradient: farver langs en linje
+	Lines written	Linjer skrevet
+	Linkage class	Klasse for link
+	Linux / BSD	Linux / BSD
+	Lip-sync mouth chart	Læbesynkroniseringsdiagram for munden
+	List Actions	Vis handlinger
+	List Frame Scripts	Vis billedscripts
+	List Library	Vis bibliotek
+	List Templates	Vis skabeloner
+	List a colour effect style's properties here; keying one adds it to the tween	Vis farveeffektstilens egenskaber her; når en nøgle sættes, tilføjes den til mellemtoningen
+	Load Default Swatches	Indlæs standardfarveprøver
+	Lock Fill	Lås fyld
+	Lock fill	Lås fyld
+	Lock guides	Lås hjælpelinjer
+	Lock {name}	Lås {name}
+	Lock/Unlock Layer	Lås/lås op lag
+	Locked guides can't be dragged; new ones can still be added	Låste hjælpelinjer kan ikke trækkes; nye kan stadig tilføjes
+	Logs	Logs
+	Look in	Kig i
+	Loop	Gentag
+	Loop Playback	Gentag afspilning
+	Loop forever	Gentag for evigt
+	Loop playback	Gentag afspilning
+	Looping	Gentagelse
+	Looping animation	Gentagen animation
+	Lottie	Lottie
+	Lottie animation	Lottie-animation
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	Sænker, hvor meget benet flytter punkterne under penslen; deres andre ben tager resten
+	MP3	MP3
+	Main timeline frame	Billede på hovedtidslinjen
+	Make Corner	Lav hjørne
+	Make Smooth	Gør glat
+	Manage Plug-ins…	Administrér plugins…
+	Manage Workspaces	Administrér arbejdsområder
+	Manage Workspaces…	Administrér arbejdsområder…
+	Marker	Markør
+	Markers	Markører
+	Mask Type	Masketype
+	Mask layer	Maskelag
+	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	Maskelag: dets fyld afslører de maskerede lag under det. Lås det for at skjule dets kontur.
+	Mask type	Masketype
+	Masked	Maskeret
+	Match case	Forskel på store og små bogstaver
+	Max characters	Højst antal tegn
+	Menus, panels and dialogs. Your documents, layer names and the command line stay as they are.	Menuer, paneler og dialoger. Dine dokumenter, lagnavne og kommandolinjen bliver, som de er.
+	Merge Shapes	Flet former
+	Merge on Multiple Frames	Flet over flere billeder
+	Mesh resolution	Nætopløsning
+	Message	Besked
+	Metal	Metal
+	Middle-drag	Træk med midterknap
+	Miter	Miter
+	Miter limit	Miter-grænse
+	Mix the colours in linear light: brighter, more even blends	Bland farverne i lineært lys: lysere, jævnere blandinger
+	Mixer	Mixer
+	More…	Mere…
+	Morph this keyframe's shapes into the next keyframe's	Morpher dette nøglebilledes former til det næste nøglebilledes
+	Morphs one shape into another	Morpher en form til en anden
+	Most characters a viewer may type (0: no limit)	Det højeste antal tegn en seer må skrive (0: ingen grænse)
+	Motion Editor	Bevægelseseditor
+	Motion Tween	Bevægelsesmellemtoning
+	Motion path start X	Bevægelsesbanens start X
+	Motion path start Y	Bevægelsesbanens start Y
+	Motion tween	Bevægelsesmellemtoning
+	Motion tween: {property} at frame {frame}	Bevægelsesmellemtoning: {property} på billede {frame}
+	Mouse	Mus
+	Move 9-Slice Guide	Flyt 9-Slice-hjælpelinje
+	Move Armature	Flyt armatur
+	Move Camera	Flyt kamera
+	Move Ease Handle	Flyt udjævningshåndtag
+	Move Ease Point	Flyt udjævningspunkt
+	Move Envelope Point	Flyt konvolutpunkt
+	Move Filter	Flyt filter
+	Move Guide	Flyt hjælpelinje
+	Move Handle	Flyt håndtag
+	Move Keyframes	Flyt nøglebilleder
+	Move Layer Down	Flyt lag ned
+	Move Layer Up	Flyt lag op
+	Move Motion Path	Flyt bevægelsesbane
+	Move Point	Flyt punkt
+	Move Points	Flyt punkter
+	Move Property Keyframes	Flyt egenskabsnøglebilleder
+	Move Scene Earlier	Flyt scene tidligere
+	Move Scene Later	Flyt scene senere
+	Move Shape Hint	Flyt formhint
+	Move Spans	Flyt spænd
+	Move Swatch	Flyt farveprøve
+	Move Warp Pin	Flyt forvrængningsnål
+	Move colour stop	Flyt farvestop
+	Move down	Flyt ned
+	Move layer down	Flyt lag ned
+	Move layer up	Flyt lag op
+	Move on Multiple Frames	Flyt over flere billeder
+	Move property keyframes	Flyt egenskabsnøglebilleder
+	Move the playhead between frames {first} and {last}, where the object moves along the path	Flyt afspilningshovedet mellem billederne {first} og {last}, hvor objektet bevæger sig langs banen
+	Move to	Flyt til
+	Move to Folder	Flyt til mappe
+	Move up	Flyt op
+	Move {filter}: drag, or {up} and {down}	Flyt {filter}: træk, eller {up} og {down}
+	Moves from the left channel to the right while it plays	Flytter sig fra venstre kanal til højre, mens den spiller
+	Moves from the right channel to the left while it plays	Flytter sig fra højre kanal til venstre, mens den spiller
+	Moves, scales, rotates and recolours	Flytter, skalerer, drejer og farver om
+	Movie Explorer	Filmudforsker
+	Movie clip	Filmklip
+	Movie clip (unnamed)	Filmklip (unavngivet)
+	Movie clip “{name}”	Filmklip “{name}”
+	Movie clip: {name}	Filmklip: {name}
+	Moving the object on the stage inside the span adds keys here	Flytning af objektet på lærredet inden for spændet tilføjer nøgler her
+	Multiline	Flere linjer
+	Multiline no wrap	Flere linjer uden ombrydning
+	Must be close	Skal være tæt på
+	Mute	Slå lyd fra
+	Mute Sounds	Slå lyde fra
+	Mute layer	Slå lag fra
+	Mute sounds	Slå lyde fra
+	Mute sounds (while you work; exports keep their sound)	Slå lyde fra (mens du arbejder; eksporter beholder lyden)
+	Mute this layer's sounds (in playback and every export)	Slå dette lags lyde fra (ved afspilning og i hver eksport)
+	Mute {name}	Slå {name} fra
+	Mute/Unmute Layer	Slå lag fra/til
+	My Templates	Mine skabeloner
+	My templates	Mine skabeloner
+	NOTICE	NOTICE
+	Name for the brush	Navn til penslen
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	Giv den et navn for at adressere den fra handlinger (bogstaver, cifre og _). Dens hændelser virker uden navn.
+	Nearer	Tættere på
+	Never saved	Aldrig gemt
+	New Folder	Ny mappe
+	New Text	Ny tekst
+	New document from the template “{name}”	Nyt dokument fra skabelonen “{name}”
+	New file	Ny fil
+	New folder above the active layer (move layers in under it with Up and Down)	Ny mappe over det aktive lag (flyt lag ind under den med Op og Ned)
+	New from Sample	Ny fra eksempel
+	New from Template…	Ny fra skabelon…
+	New from template {name}	Ny fra skabelon {name}
+	New guide direction	Ny hjælpelinjeretning
+	New guide position	Ny hjælpelinjeposition
+	New layer	Nyt lag
+	New name for “{name}”	Nyt navn til “{name}”
+	New preset name	Nyt navn til forudindstilling
+	New shapes and text use these colours.	Nye former og tekst bruger disse farver.
+	New {name}, {size}	Ny {name}, {size}
+	Next Frame	Næste billede
+	Next Panel	Næste panel
+	Next Scene	Næste scene
+	Next frame	Næste billede
+	Next scene	Næste scene
+	No Ease	Ingen udjævning
+	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	Ingen handlinger endnu. Tilføj en: Stop på et billede holder filmen der; en knaps Klik kan så fortsætte.
+	No autosaved work to recover	Ingen autogemt arbejde at gendanne
+	No bone: the point stays where it was drawn	Intet ben: punktet bliver, hvor det blev tegnet
+	No colour	Ingen farve
+	No ease: a steady speed	Ingen udjævning: en jævn hastighed
+	No fill	Intet fyld
+	No fill. Choose a type above to fill again.	Intet fyld. Vælg en type ovenfor for at fylde igen.
+	No fonts found on this computer	Ingen skrifttyper fundet på denne computer
+	No format is on in Publish Settings: turn one on first.	Intet format er slået til i Udgivelsesindstillinger: slå et til først.
+	No frame labels yet: name a keyframe in Properties › Label	Ingen billedetiketter endnu: navngiv et nøglebillede i Egenskaber › Etiket
+	No frame-script plug-ins are installed (Commands › Install Plug-in…)	Ingen billedscript-plugins er installeret (Kommandoer › Installér plugin…)
+	No panel to move to yet	Intet panel at flytte til endnu
+	No plug-ins installed yet	Ingen plugins installeret endnu
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	Ingen plugins installeret endnu. Plugins er WebAssembly-filer (.wasm), der tilføjer kommandoer (generatorer, markeringseffekter), eksportformater og udjævninger.
+	No points of the bone's shape inside the box.	Ingen punkter i benets form inden for boksen.
+	No presets yet. Set up filters, then Save as Preset.	Ingen forudindstillinger endnu. Opsæt filtre, og gem derefter som forudindstilling.
+	No property keyframes yet: move or change the object at a later frame to add some.	Ingen egenskabsnøglebilleder endnu: flyt eller ændr objektet på et senere billede for at tilføje nogle.
+	No recent files yet. Documents you open or save show here.	Ingen seneste filer endnu. Dokumenter, du åbner eller gemmer, vises her.
+	No sound: {error}	Ingen lyd: {error}
+	No swatches. Add the current colour with +, or load the defaults from the menu.	Ingen farveprøver. Tilføj den aktuelle farve med +, eller indlæs standardsættet fra menuen.
+	No symbols, images or sounds yet. Select artwork and press {convert} to make a symbol, or import an image or a sound with {import}.	Ingen symboler, billeder eller lyde endnu. Markér tegninger og tryk {convert} for at lave et symbol, eller importér et billede eller en lyd med {import}.
+	No text uses a font yet	Ingen tekst bruger en skrifttype endnu
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	Ingen endnu. Tilføj en nedenfor, eller træk en fra en lineal (Vis › Linealer).
+	None yet. Set up a brush in Properties, then save it below.	Ingen endnu. Opsæt en pensel under Egenskaber, og gem den nedenfor.
+	Not Now	Ikke nu
+	Not added: this AppImage is not in your applications menu	Ikke tilføjet: denne AppImage er ikke i din programmenu
+	Not made yet	Ikke lavet endnu
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	Intet slettet: på lærredet beholder Viskelæder symboler. Dobbeltklik på et med Markeringsværktøjet for at viske inde i det.
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	Intet slettet: Viskelæder beholder tegneobjekter. Dobbeltklik på et med Markeringsværktøjet for at viske inde i det.
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	Intet slettet: Viskelæder beholder symboler og tegneobjekter. Dobbeltklik på et med Markeringsværktøjet for at viske inde i det.
+	Nothing erased: {why}. The eraser works on lines and fills drawn with Object Drawing off; drawing objects and symbols are kept.	Intet slettet: {why}. Viskelæderet virker på linjer og fyld tegnet med Objekttegning slået fra; tegneobjekter og symboler bevares.
+	Nothing found	Intet fundet
+	Nothing matches the search.	Intet matcher søgningen.
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	Intet malet: Mal inde i maler kun inde i det fyld, hvor stregen starter.
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	Intet malet: Mal markering maler kun inde i de valgte fyld. Vælg dem først med Markeringsværktøjet.
+	Nothing to erase: the visible, unlocked layers are empty at this frame.	Intet at slette: de synlige, ulåste lag er tomme på dette billede.
+	Nothing to paint behind there: Paint Behind only paints empty areas.	Intet at male bagved der: Mal bagved maler kun tomme områder.
+	Nothing to show: turn on more Show buttons.	Intet at vise: slå flere Vis-knapper til.
+	Nudge selection 1 px	Flyt markeringen 1 px
+	Nudge selection 10 px	Flyt markeringen 10 px
+	Number of points	Antal punkter
+	Number of sides	Antal sider
+	Object Drawing	Objekttegning
+	Object drawing	Objekttegning
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	Fra: den svæver inde i editoren. På Wayland placerer skrivebordet vinduet, så det ikke kan åbne, hvor det sidst var.
+	Off: it floats inside the editor. The window opens where it was last.	Fra: den svæver inde i editoren. Vinduet åbnes, hvor det sidst var.
+	Off: it plays once and stops on the last frame	Fra: den afspilles én gang og stopper på sidste billede
+	Off: it plays the number of times you set, then stops on the last frame	Fra: den afspilles det antal gange, du har sat, og stopper derefter på sidste billede
+	Off: the movie shows at its stage size	Fra: filmen vises i lærredsstørrelse
+	Off: transparent	Fra: gennemsigtig
+	Off: what is on them, straight under the scene	Fra: det, der er på dem, lige under scenen
+	Offset along the path	Forskydning langs banen
+	Ogg Vorbis	Ogg Vorbis
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	Ældre og langsommere, men virker med de fleste grafikdrivere. Lærredet tegnes på CPU'en eller på en grafikenhed for sig selv.
+	On click	Ved klik
+	On pointer out	Ved markør ud
+	On pointer over	Ved markør over
+	On press	Ved tryk
+	On release	Ved slip
+	On {event}: {actions}	Ved {event}: {actions}
+	On: a click deletes the whole fill or line under it. Off: drag to erase	Til: et klik sletter hele fyldet eller linjen under det. Fra: træk for at viske
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	Til: en gradient eller bitmap hældes der, hvor den ligger på lærredet, så den løber videre over former. Fra: hver form får den tilpasset til sine egne grænser.
+	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	Til: hver form er et objekt for sig. Fra: former skærer og flettes med de former, de rører ({key})
+	One PNG per frame, in a folder.	Ét PNG per billede, i en mappe.
+	One frame as a PNG image.	Ét billede som et PNG-billede.
+	One frame as an SVG drawing.	Ét billede som en SVG-tegning.
+	One strength: −100 eases in, +100 eases out	Én styrke: −100 udjævner ind, +100 udjævner ud
+	One web page that plays the movie, buttons and actions included.	Én webside, der afspiller filmen, med knapper og handlinger inkluderet.
+	Onion All	Løgskal alle
+	Onion Skin	Løgskal
+	Onion Skin Layer	Løgskallag
+	Onion Skin On / Off	Løgskal til/fra
+	Onion Skin Options	Løgskalindstillinger
+	Onion end marker	Løgskal slutmarkør
+	Onion skin	Løgskal
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	Løgskal er fra: slå det til i tidslinjehovedet for at se billederne omkring afspilningshovedet
+	Onion skin on every layer again	Løgskal på alle lag igen
+	Onion skin on {name} only (Alt-click it again for every layer)	Løgskal på {name} alene (Alt-klik igen for alle lag)
+	Onion skin options	Løgskalindstillinger
+	Onion skin options: markers, outlines, colours	Løgskalindstillinger: markører, konturer, farver
+	Onion skin this layer	Løgskal dette lag
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	Løgskal dette lag (Alt-klik: kun dette lag, igen: alle lag)
+	Onion skin {name}	Løgskal {name}
+	Onion start marker	Løgskal startmarkør
+	Onion {n}	Løgskal {n}
+	Onion-skin only the frames where a keyframe starts	Løgskal kun de billeder, hvor et nøglebillede starter
+	Only a layer right under a mask layer can be masked	Kun et lag lige under et maskelag kan maskeres
+	Only a layer right under a motion guide can be guided	Kun et lag lige under en bevægelseshjælpelinje kan styres
+	Only workspaces of your own can be renamed	Kun dine egne arbejdsområder kan omdøbes
+	Open document	Åbn dokument
+	Open folder	Åbn mappe
+	Open it as unsaved work	Åbn det som ikke-gemt arbejde
+	Open or create a document first, then drop drawings, images and sounds on its stage	Åbn eller opret først et dokument, og slip derefter tegninger, billeder og lyde på dets lærred
+	Open {label}	Åbn {label}
+	Open {name}	Åbn {name}
+	Open {name} (you'll be asked about unsaved changes)	Åbn {name} (du bliver spurgt om ikke-gemte ændringer)
+	Open {name}, pinned	Åbn {name}, fastgjort
+	Open-source 2D vector animation studio, written in Rust.	Åbent 2D-vektoranimationsstudie, skrevet i Rust.
+	OpenGL	OpenGL
+	Opened	Åbnede
+	Opened document	Åbnet dokument
+	Opened in your system's file viewer	Åbnet i dit systems filfremviser
+	Opened the plug-ins folder	Åbnede plugin-mappen
+	Opened the user guide in your browser	Åbnede brugervejledningen i din browser
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	Åbn… åbner også Animate .fla- og .xfl-filer. Eller slip et dokument hvor som helst på dette vindue.
+	Or after	Eller efter
+	Or drop a document anywhere on this window.	Eller slip et dokument hvor som helst på dette vindue.
+	Orient to Path	Orientér til bane
+	Orient to path	Orientér til bane
+	Other language	Andet sprog
+	Out	Ud
+	Outer	Ydre
+	Outline Layer	Konturlag
+	Outline colour	Konturfarve
+	Outline {name}	Kontur {name}
+	Outlines	Konturer
+	Outside the artwork's edge	Uden for tegningens kant
+	Over: the button with the pointer over it	Over: knappen med markøren over sig
+	Overflow	Overløb
+	PNG image	PNG-billede
+	PNG sequence	PNG-sekvens
+	PNG sprite sheet	PNG-sprite-ark
+	Padding	Udfyldning
+	Page title	Sidetitel
+	Paint Behind	Mal bagved
+	Paint Brush	Malepensel
+	Paint Bucket	Malingsspand
+	Paint Fills	Mal fyld
+	Paint Inside	Mal inde i
+	Paint Normal	Mal normal
+	Paint Selection	Mal markering
+	Paint Weights	Mal vægte
+	Paint mode	Maletilstand
+	Paints only empty areas, behind the lines and fills on the layer.	Maler kun tomme områder, bag linjerne og fyldene på laget.
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	Maler kun inde i det fyld, hvor stregen starter, og lader linjerne være. Startet på et tomt lærred maler det kun det tomme område dér.
+	Paints only inside the selected fills, leaving lines alone.	Maler kun inde i de valgte fyld og lader linjerne være.
+	Paints over fills and empty areas, leaving lines alone.	Maler over fyld og tomme områder og lader linjerne være.
+	Paints over lines and fills on the layer.	Maler over linjer og fyld på laget.
+	Pan with any tool	Panorer med alle værktøjer
+	Past its ends the gradient keeps its end colours	Ud over sine ender beholder gradienten sine slutfarver
+	Past its ends the gradient mirrors back and forth	Ud over sine ender spejler gradienten frem og tilbage
+	Past its ends the gradient starts again	Ud over sine ender starter gradienten igen
+	Paste Ease	Indsæt udjævning
+	Paste Filters	Indsæt filtre
+	Paste Frames	Indsæt billeder
+	Paste in Center	Indsæt i midten
+	Paste in Place	Indsæt på plads
+	Paste in Place on Multiple Frames	Indsæt på plads over flere billeder
+	Path start	Banestart
+	Pen Path	Pen-bane
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	Pennetryk (på tværs) til penslens størrelse eller uigennemsigtighed (op). Træk et punkt for at flytte det, træk et andet sted for at tilføje et, dobbeltklik på et punkt for at fjerne det
+	Pen pressure sets the stroke's opacity (its average over the stroke)	Pennetryk sætter stregens uigennemsigtighed (dens gennemsnit over stregen)
+	Pen pressure varies the size, from 10 % to the full size	Pennetryk varierer størrelsen fra 10 % til fuld størrelse
+	Pencil Stroke	Blyantstreg
+	Performance & budgets	Ydeevne og budgetter
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	Vælg først et ben i en form (klik på det), og træk derefter en boks om de punkter, det skal flytte.
+	Pick a bone of a shape first (click it), then paint its weights.	Vælg først et ben i en form (klik på det), og mal derefter dets vægte.
+	Pick a bone of this shape first (click it), then click the points it should move.	Vælg først et ben i denne form (klik på det), og klik derefter på de punkter, det skal flytte.
+	Pick a key that has another key after it	Vælg en nøgle, der har en anden nøgle efter sig
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	Vælg en størrelse for at starte en ny animation, eller åbn en, du lavede. Esc går tilbage til dokumentet.
+	Pick a template to start a new document from. Esc goes back to the document.	Vælg en skabelon at starte et nyt dokument fra. Esc går tilbage til dokumentet.
+	Pick any colour in Layer Properties	Vælg en vilkårlig farve i Lagegenskaber
+	Picked the bitmap fill.	Valgte bitmap-fyldet.
+	Picked the fill {color}.	Valgte fyldet {color}.
+	Picked the line {color}, {width} px.	Valgte linjen {color}, {width} px.
+	Picked the linear gradient.	Valgte den lineære gradient.
+	Picked the radial gradient.	Valgte den radiale gradient.
+	Picked {color} into the fill colour.	Valgte {color} til fyldfarven.
+	Picked {color} into the stroke colour.	Valgte {color} til stregfarven.
+	Pin	Fastgør
+	Pin Bone	Fastgør ben
+	Pin Here	Fastgør her
+	Pin Motion Path Point	Fastgør bevægelsesbanens punkt
+	Pin removed. {undo} to undo.	Nål fjernet. {undo} for at fortryde.
+	Pin the motion path at this frame	Fastgør bevægelsesbanen på dette billede
+	Pin to Frame {frame}	Fastgør til billede {frame}
+	Pin to Recent Files	Fastgør til seneste filer
+	Pinch	Klem
+	Pinned	Fastgjort
+	Pinned files stay	Fastgjorte filer bliver
+	Pinned point {anchor} to frame {frame}: the object passes it then. {undo} to undo.	Fastgjort punkt {anchor} til billede {frame}: objektet passerer det dengang. {undo} for at fortryde.
+	Pinned to Frame {frame}	Fastgjort til billede {frame}
+	Pins	Nåle
+	Place Sound	Placér lyd
+	Place on Stage	Placér på lærred
+	Place on Timeline	Placér på tidslinje
+	Place on stage	Placér på lærred
+	Place on timeline	Placér på tidslinje
+	Place on {layer}	Placér på {layer}
+	Place {what} on {layer} at frame {frame}	Placér {what} på {layer} ved billede {frame}
+	Play / Stop	Afspil / stop
+	Play Test Movie in a window of its own	Afspil testfilm i et vindue for sig
+	Play once	Afspil én gang
+	Play the sound	Afspil lyden
+	Play the sound with this envelope	Afspil lyden med denne konvolut
+	Playback	Afspilning
+	Playback volume	Afspilningslydstyrke
+	Playback volume: {pct} %	Afspilningslydstyrke: {pct} %
+	Playhead	Afspilningshoved
+	Playhead (frame ruler)	Afspilningshoved (billedlineal)
+	Playing without sound: {e}	Afspiller uden lyd: {e}
+	Plays	Afspiller
+	Plays again and again: to the end of the movie (event) or of this span (stream)	Afspiller igen og igen: til filmens slutning (hændelse) eller dette spænds (strøm)
+	Plays in full from this keyframe, independent of the timeline	Afspiller hele vejen fra dette nøglebillede, uafhængigt af tidslinjen
+	Plays its own timeline on a loop, from when it appears	Afspiller sin egen tidslinje i løkke fra det øjeblik, den dukker op
+	Plays on the left channel only	Afspiller kun på venstre kanal
+	Plays on the right channel only	Afspiller kun på højre kanal
+	Plays the sound on its own	Afspiller lyden alene
+	Plug-in	Plugin
+	Plug-in eases	Plugin-udjævninger
+	Plug-in · .{ext}	Plugin · .{ext}
+	Plug-in · {by}	Plugin · {by}
+	Plug-ins are installed into a folder on your computer: use the desktop app	Plugins installeres i en mappe på din computer: brug desktop-appen
+	Plug-ins run sandboxed: they can change the open document through Ánima's commands, never your files. An export format only reads the frames; Ánima writes its file.	Plugins kører i sandkasse: de kan ændre det åbne dokument gennem Ánimas kommandoer, aldrig dine filer. Et eksportformat læser kun billederne; Ánima skriver filen.
+	Plug-ins: {error}	Plugins: {error}
+	Point size	Punktstørrelse
+	Point time	Punkttid
+	Point value	Punktværdi
+	Point {anchor} is pinned to frame {frame}: pins keep the path's order	Punkt {anchor} er fastgjort til billede {frame}: nåle bevarer banens rækkefølge
+	Point {anchor} shapes the path only again; the X and Y keyframes of frame {frame} go	Punkt {anchor} former kun banen igen; X- og Y-nøglebillederne på billede {frame} forsvinder
+	Point {index} of {count}	Punkt {index} af {count}
+	Point {index} of {count}, {channel}: {level} % at {time}	Punkt {index} af {count}, {channel}: {level} % ved {time}
+	Pointer out	Markør ud
+	Pointer over	Markør over
+	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	Punkter på bevægelsesbanen fastgjort til billeder: objektet passerer hvert af dem præcis dengang, og X- og Y-nøglebillederne dér er dets plads. Enderne er altid fastgjort. Flytning af objektet på lærredet på et billede fastgør et punkt der; med Delmarkering-værktøjet (A) højreklikker du på et punkt for at fastgøre eller løsne det.
+	PolyStar	PolyStar
+	Portable: everything is kept in the data folder beside Ánima	Bærbar: alt gemmes i datamappen ved siden af Ánima
+	Pose Armature	Posér armatur
+	Pose Bone	Posér ben
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	Posét af sit ben: træk det med Markeringsværktøjet. Farveeffekt, blanding og filtre gælder på hver pose i armaturet.
+	Position X	Position X
+	Position Y	Position Y
+	Position, rotation, scale, colour and filters each with their own ease	Position, rotation, skala, farve og filtre hver med sin egen udjævning
+	Press	Tryk
+	Press the new keys for {action}. Esc cancels.	Tryk de nye taster for {action}. Esc annullerer.
+	Pressed and released on it	Trykket og sluppet på det
+	Pressure as the pen measures it	Tryk, som pennen måler det
+	Pressure curve	Trykkurve
+	Preview Through Camera	Forhåndsvisning gennem kamera
+	Preview on the stage	Forhåndsvisning på lærredet
+	Preview through camera	Forhåndsvisning gennem kamera
+	Preview through camera is on; add a camera (the camera button on the timeline, or the Camera tool) to look through it.	Forhåndsvisning gennem kamera er til; tilføj et kamera (kameraknappen på tidslinjen eller Kamera-værktøjet) for at kigge gennem det.
+	Previewing through the camera: artwork edits are paused. Turn off View › Preview Through Camera to edit.	Forhåndsviser gennem kameraet: tegningsredigering er sat på pause. Slå Vis › Forhåndsvisning gennem kamera fra for at redigere.
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	Forhåndsviser gennem kameraet: Markeringsværktøjet vælger og flytter tegninger her; andre værktøjer venter. Slå Vis › Forhåndsvisning gennem kamera fra for at tegne.
+	Previous Frame	Forrige billede
+	Previous Panel	Forrige panel
+	Previous Scene	Forrige scene
+	Previous frame	Forrige billede
+	Previous scene	Forrige scene
+	Project Files	Projektfiler
+	Project Files & Docs	Projektfiler og dokumenter
+	Project Files & Docs…	Projektfiler og dokumenter…
+	Project folder	Projektmappe
+	Properties…	Egenskaber…
+	Property	Egenskab
+	Property Ease	Egenskabsudjævning
+	Property Keyframe	Egenskabsnøgleramme
+	Property curves of the motion tween at the playhead (double-click a motion span)	Egenskabskurver for bevægelsesmellemtoningen ved afspilningshovedet (dobbeltklik på et bevægelsesspænd)
+	Property ease	Egenskabsudjævning
+	Property keyframe	Egenskabsnøgleramme
+	Publish	Udgiv
+	Publish Settings	Udgivelsesindstillinger
+	Publish Settings…	Udgivelsesindstillinger…
+	Publish report	Udgivelsesrapport
+	Publish {format}	Udgiv {format}
+	Published	Udgivet
+	Publishing	Udgiver
+	Publishing is already running	Udgivelse kører allerede
+	Publishing is running	Udgivelse kører
+	Punch	Stans
+	Put every shortcut back to the defaults	Sæt alle genveje tilbage til standard
+	Put on {layer} at frame {frame}	Læg på {layer} ved billede {frame}
+	Put the panel back in the dock it came from	Læg panelet tilbage i den forankring, det kom fra
+	Put the panels back in the docks they came from	Læg panelerne tilbage i de forankringer, de kom fra
+	Put {what} on {layer}'s keyframe at frame {frame}	Læg {what} på {layer}s nøglebillede ved billede {frame}
+	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	Lægger den på det aktive lags nøglebillede ved afspilningshovedet (Enter, eller træk den hen på lærredet)
+	Quad	Kvadratisk
+	Quart	Kvartisk
+	Quickly start a new animation	Start hurtigt en ny animation
+	Quint	Kvintisk
+	Quit	Afslut
+	Quit Ánima	Afslut Ánima
+	Radial gradient	Radial gradient
+	Radial gradient, {n} colours	Radial gradient, {n} farver
+	Radial gradient: colours out from a centre	Radial gradient: farver ud fra et centrum
+	Raises how much the bone moves the points under the brush	Øger, hvor meget benet flytter punkterne under penslen
+	Raw Points	Rå punkter
+	Read times in frames	Læs tider i billeder
+	Read times in seconds	Læs tider i sekunder
+	Reading the sound…	Læser lyden…
+	Rebind All	Tildel alle igen
+	Rebind all points	Tildel alle punkter igen
+	Recent files	Seneste filer
+	Recoloured the fill. {undo} to undo.	Ændrede fyldets farve. {undo} for at fortryde.
+	Recover Autosaved Documents…	Gendan autogemte dokumenter…
+	Recover unsaved work	Gendan ikke-gemt arbejde
+	Rectangle banner	Rektangulært banner
+	Red multiplier	Rød multiplikator
+	Red offset	Rød forskydning
+	Redid {action}	Gentog {action}
+	Reflect	Spejl
+	Regular expression	Regulært udtryk
+	Release	Slip
+	Release Text from Path	Frigiv tekst fra bane
+	Releases	Udgivelser
+	Reload Plug-ins	Genindlæs plugins
+	Remove All	Fjern alle
+	Remove All Hints	Fjern alle hints
+	Remove Bone	Fjern ben
+	Remove Camera	Fjern kamera
+	Remove Depth Key	Fjern dybdetast
+	Remove Filter	Fjern filter
+	Remove Frame	Fjern billede
+	Remove Hint {letter}	Fjern hint {letter}
+	Remove Motion Path	Fjern bevægelsesbane
+	Remove Pin	Fjern nål
+	Remove Plug-in	Fjern plugin
+	Remove Property Keyframe	Fjern egenskabsnøgleramme
+	Remove Shape Hint	Fjern formhint
+	Remove Sound	Fjern lyd
+	Remove Transform	Fjern transformation
+	Remove Tween	Fjern mellemtoning
+	Remove Warp	Fjern forvrængning
+	Remove Warp Pin	Fjern forvrængningsnål
+	Remove bone	Fjern ben
+	Remove camera	Fjern kamera
+	Remove colour stop	Fjern farvestop
+	Remove event	Fjern hændelse
+	Remove every swatch but black and white	Fjern alle farveprøver undtagen sort og hvid
+	Remove from Applications Menu	Fjern fra programmenuen
+	Remove from Recent Files	Fjern fra seneste filer
+	Remove script	Fjern script
+	Remove the depth key on this frame	Fjern dybdetasten på dette billede
+	Remove the {property} keyframe at frame {frame}	Fjern {property}-nøglebilledet på billede {frame}
+	Remove this action	Fjern denne handling
+	Remove this colour stop	Fjern denne farvestop
+	Remove this colour stop (or drag it off the bar)	Fjern denne farvestop (eller træk den væk fra linjen)
+	Remove tween	Fjern mellemtoning
+	Remove warp	Fjern forvrængning
+	Remove warp pin	Fjern forvrængningsnål
+	Remove {filter}	Fjern {filter}
+	Remove {filter} colour stop	Fjern {filter}-farvestop
+	Removed frame — {undo} to undo	Billede fjernet — {undo} for at fortryde
+	Removed shape hint {letter}. {undo} to undo.	Formhint {letter} fjernet. {undo} for at fortryde.
+	Removed the actions — {undo} to undo	Handlingerne er fjernet — {undo} for at fortryde
+	Removed the click event — {undo} to undo	Klikhændelsen er fjernet — {undo} for at fortryde
+	Removed the plug-in	Plugin fjernet
+	Removed the plug-in frame script — {undo} to undo	Plugin-billedscriptet er fjernet — {undo} for at fortryde
+	Removed the pointer out event — {undo} to undo	Markør ud-hændelsen er fjernet — {undo} for at fortryde
+	Removed the pointer over event — {undo} to undo	Markør over-hændelsen er fjernet — {undo} for at fortryde
+	Removed the press event — {undo} to undo	Tryk-hændelsen er fjernet — {undo} for at fortryde
+	Removed the release event — {undo} to undo	Slip-hændelsen er fjernet — {undo} for at fortryde
+	Removed the script — {undo} to undo	Scriptet er fjernet — {undo} for at fortryde
+	Removed the width point. {undo} to undo.	Bredde-punktet er fjernet. {undo} for at fortryde.
+	Removed {name}	{name} fjernet
+	Removed Ánima from the applications menu. Add it again here any time.	Ánima er fjernet fra programmenuen. Tilføj den igen her når som helst.
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	Fjerner benet og benene under det; formens punkter følger de ben, der er tilbage
+	Removes the bone and the bones below it; their instances stay where they are, on a layer of their own	Fjerner benet og benene under det; deres instanser bliver, hvor de er, på et lag for sig
+	Removes the picked pin from every keyframe (Delete)	Fjerner den valgte nål fra hvert nøglebillede (Slet)
+	Remove…	Fjern…
+	Rename Brush	Omdøb pensel
+	Rename Filter Preset	Omdøb filterforudindstilling
+	Rename Layer	Omdøb lag
+	Rename Preset	Omdøb forudindstilling
+	Rename Saved Ease	Omdøb gemt udjævning
+	Rename Scene	Omdøb scene
+	Rename Sound	Omdøb lyd
+	Rename Swatch	Omdøb farveprøve
+	Rename layer	Omdøb lag
+	Rename scene	Omdøb scene
+	Renderer	Renderer
+	Rendering	Gengivelse
+	Repeat or loop	Gentag eller løkke
+	Replace All	Erstat alle
+	Replace every result, as one step you can undo	Erstat hvert resultat, som ét trin du kan fortryde
+	Replace the current result, then go to the next	Erstat det aktuelle resultat, og gå derefter til det næste
+	Replace these swatches with a new document's set	Erstat disse farveprøver med en ny dokuments sæt
+	Replace with	Erstat med
+	Replacement text	Erstatningstekst
+	Requirements & technology	Krav og teknologi
+	Reset all	Nulstil alle
+	Reset all…	Nulstil alle…
+	Reset camera	Nulstil kamera
+	Reset {action}	Nulstil {action}
+	Reset “{name}”	Nulstil “{name}”
+	Resize the dock above the stage	Ændr størrelsen på forankringen over lærredet
+	Resize the dock below the stage	Ændr størrelsen på forankringen under lærredet
+	Resize the left dock	Ændr størrelsen på venstre forankring
+	Resize the right-hand panels	Ændr størrelsen på panelerne til højre
+	Resize {first} and {second}	Ændr størrelse på {first} og {second}
+	Restart from frame 1 with the document as it is now ({key})	Start forfra fra billede 1 med dokumentet, som det er nu ({key})
+	Restore Autosaved Document	Gendan autogemt dokument
+	Restore {name}	Gendan {name}
+	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	Gendannede “{name}” som et nyt dokument (filen på disken er nyere). Gem for at beholde det.
+	Restored “{name}”. It isn't saved yet: Save to keep it.	Gendannede “{name}”. Det er ikke gemt endnu: Gem for at beholde det.
+	Result {n} of {total}	Resultat {n} af {total}
+	Right 9-slice guide	Højre 9-Slice-hjælpelinje
+	Right channel	Højre kanal
+	Right channel volume	Højre kanals lydstyrke
+	Right-click	Højreklik
+	Rises from silence to full volume while it plays	Stiger fra stilhed til fuld lydstyrke, mens den spiller
+	Roadmap	Køreplan
+	Rotate 90° CCW	Drej 90° mod uret
+	Rotate 90° CW	Drej 90° med uret
+	Rotate Camera	Drej kamera
+	Rough edge	Ru kant
+	Round	Rund
+	Round Taper	Rund afsmalning
+	Round dots spaced along the stroke.	Runde prikker fordelt langs stregen.
+	Rulers, Grid and Guides	Linealer, gitter og hjælpelinjer
+	Run	Kør
+	Run Plug-in	Kør plugin
+	Run the text along the path the other way, on its other side	Kør teksten langs banen den anden vej, på dens anden side
+	Runs in Test Movie and the HTML canvas export	Kører i Test film og HTML-canvas-eksporten
+	Run…	Kør…
+	Rust crates: licence inventory	Rust-kasser: licensoversigt
+	SVG image	SVG-billede
+	Safety	Sikkerhed
+	Same for all	Samme for alle
+	Sample animation	Eksempelanimation
+	Sample rate	Samplingsfrekvens
+	Save Brush	Gem pensel
+	Save Ease	Gem udjævning
+	Save Filter Preset	Gem filterforudindstilling
+	Save Preset	Gem forudindstilling
+	Save Template	Gem skabelon
+	Save Workspace	Gem arbejdsområde
+	Save Workspace…	Gem arbejdsområde…
+	Save as	Gem som
+	Save as Preset…	Gem som forudindstilling…
+	Save changes to “{name}” before closing?	Gem ændringer i “{name}” før lukning?
+	Save document as	Gem dokument som
+	Save it in this category	Gem den i denne kategori
+	Save the document first: Publish writes its files beside it.	Gem dokumentet først: Udgiv skriver dets filer ved siden af det.
+	Save the document first: files go beside it.	Gem dokumentet først: filer lægges ved siden af det.
+	Save these swatches as a swatch file (.json) for other documents	Gem disse farveprøver som en farveprøvefil (.json) til andre dokumenter
+	Save your work and stop running tasks before installing an update.	Gem dit arbejde og stop kørende opgaver, før en opdatering installeres.
+	Saved documents and exports go where you type in the save box; a plain name lands in the folder Ánima was started from.	Gemte dokumenter og eksporter går der, hvor du skriver i gemfeltet; et simpelt navn havner i den mappe, Ánima blev startet fra.
+	Saved ease name	Navn på gemt udjævning
+	Saved ease “{name}”	Gemt udjævning “{name}”
+	Saved eases	Gemte udjævninger
+	Saved the brush “{name}” to your brushes.	Gemte penslen “{name}” i dine pensler.
+	Saved the preset “{name}”	Gemte forudindstillingen “{name}”
+	Saved the template “{name}”. File › New from Template starts a document from it.	Gemte skabelonen “{name}”. Fil › Ny fra skabelon starter et dokument ud fra den.
+	Saved {path}	Gemte {path}
+	Saved {path} to your downloads	Gemte {path} i dine downloads
+	Saved:	Gemt:
+	Saves the brush in hand as one of yours (one with that name is replaced)	Gemmer den pensel i hånden som en af dine (en med det navn erstattes)
+	Scale X	Skala X
+	Scale Y	Skala Y
+	Scale height	Skalér højde
+	Scale to the browser window	Tilpas til browservinduet
+	Scale width	Skalér bredde
+	Scale, turn and skew it with the Gradient Transform tool (F).	Skalér, drej og skæv den med Gradienttransformation-værktøjet (F).
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	Skalerede instanser beholder hjørnerne uden for hjælpelinjerne uskaleret, strækker kanterne i én retning og midten i begge (til knapper og paneler). Rediger symbolet for at trække hjælpelinjerne
+	Scanning installed fonts…	Skanner installerede skrifttyper…
+	Scatter	Spredning
+	Scene	Scene
+	Screenshots	Skærmbilleder
+	Script	Script
+	Script language	Scriptsprog
+	Scroll the timeline	Rul tidslinjen
+	Scroll the timeline (or Shift+wheel anywhere over it)	Rul tidslinjen (eller Shift+hjul hvor som helst over den)
+	Search for	Søg efter
+	Search the Library	Søg i biblioteket
+	Search the Movie Explorer	Søg i filmudforskeren
+	Seconds	Sekunder
+	Select All Frames	Vælg alle billeder
+	Select Connected	Vælg forbundne
+	Select Elements	Vælg elementer
+	Select Layer	Vælg lag
+	Select Parts	Vælg dele
+	Select Unused Items	Vælg ubrugte emner
+	Select a keyframe with a sound to edit its envelope	Vælg et nøglebillede med en lyd for at redigere dens konvolut
+	Select a tweened span to edit its ease	Vælg et mellemtonet spænd for at redigere dets udjævning
+	Select an item to preview it	Vælg et emne for at se en forhåndsvisning
+	Select at Point	Vælg ved punkt
+	Select one button or movie clip instance on the stage	Vælg én knap- eller filmklipsinstans på lærredet
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	Vælg én knap- eller filmklipsinstans på lærredet for at give den hændelser (en grafik kan ikke have dem: sæt dens symboltype under Egenskaber).
+	Select some artwork first	Vælg først noget tegning
+	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	Vælg objektet for at se dets bane på lærredet. Træk banen for at bøje den og dens ender for at flytte dem; {drag} banen eller objektet for at flytte hele banen. Med Delmarkering-værktøjet (A) trækker du punkter og håndtag, dobbeltklikker på banen for at tilføje et punkt (eller Alt-klikker med Pennen), Slet fjerner punkter, og højreklik gør dem glatte eller til hjørner.
+	Selectable	Markerbar
+	Selected {name}	Markerede {name}
+	Selection Tool Target	Mål for markeringsværktøj
+	Set Actions	Sæt handlinger
+	Set Ease	Sæt udjævning
+	Set Frame Script	Sæt billedscript
+	Set Point Weight	Sæt punktvægt
+	Set Script Class	Sæt script-klasse
+	Set Tween Easing	Sæt mellemtoningens udjævning
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	Sæt i farvevælgeren eller vælg med Pipette. Vælg Ensfarvet i vælgeren for at udfylde med en farve igen.
+	Set property	Sæt egenskab
+	Shadow offset	Skyggeforskydning
+	Shadow options	Skyggeindstillinger
+	Shape Hints	Formhints
+	Shape the curve point by point, save it, copy it to other tweens	Form kurven punkt for punkt, gem den, og kopiér den til andre mellemtoninger
+	Shape tween	Formmellemtoning
+	Short	Kort
+	Show Folder	Vis mappe
+	Show all again	Vis alle igen
+	Show another bitmap from the Library here, keeping its position and transform	Vis et andet bitmap fra biblioteket her, med dets position og transformation bevaret
+	Show another symbol here, keeping position, colour effect, filters and name	Vis et andet symbol her, med position, farveeffekt, filtre og navn bevaret
+	Show border	Vis kant
+	Show grid	Vis gitter
+	Show guides	Vis hjælpelinjer
+	Show hit areas	Vis træfområder
+	Show in the Movie Explorer	Vis i filmudforskeren
+	Show only the effect, not the artwork	Vis kun effekten, ikke tegningen
+	Show over objects	Vis over objekter
+	Show the keyframes between the markers at full strength, and select and move their artwork together	Vis nøglebillederne mellem markørerne i fuld styrke, og markér og flyt deres tegninger sammen
+	Show the loading banner	Vis indlæsningsbanneret
+	Show the markers on the frame ruler even when onion skin is off	Vis markørerne på billedlinealen, selv når løgskal er fra
+	Show the stage as the movie shows it (View › Preview Through Camera)	Vis lærredet, som filmen viser det (Vis › Forhåndsvisning gennem kamera)
+	Show the start screen	Vis startskærmen
+	Show the whole sound	Vis hele lyden
+	Show this layer's frames around the playhead while onion skin is on	Vis dette lags billeder omkring afspilningshovedet, mens løgskal er til
+	Show this line in the script	Vis denne linje i scriptet
+	Show this screen when Ánima starts	Vis denne skærm, når Ánima starter
+	Show {name}	Vis {name}
+	Show/Hide Layer	Vis/skjul lag
+	Shown	Vist
+	Shows its Up frame	Viser sit Op-billede
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	Viser punkterne for former med ben: en firkant følger ét ben, en trekant flere. Klik på et ben for at se de punkter, det flytter (udfyldt). Klik på et punkt, eller træk en boks om punkter, for kun at få dem til at følge det ben; Shift deler benet med dem, de følger, Ctrl tager dem fra det. Slå Mal vægte til under Egenskaber for at male benets indflydelse til, fra eller blød, vist som et varmekort.
+	Side	Side
+	Sides	Sider
+	Silence this layer's sounds while you work and in every export	Gør dette lags lyde tavse, mens du arbejder, og i hver eksport
+	Sine	Sinus
+	Single frame	Enkelt billede
+	Single line	Enkelt linje
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	Seks 2-sekunders paneler i 1920 × 1080, mærket Panel 1 til 6, med handlings- og titelsikre områder
+	Skipped	Sprunget over
+	Slide X	Forskyd X
+	Slide Y	Forskyd Y
+	Smooth	Glat
+	Smooth (bezier)	Glat (bezier)
+	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	Glat ved skalering eller drejning; fra beholder hårde pixelkanter, til pixelkunst
+	Smoothing	Udglatning
+	Snap Point	Snap-punkt
+	Snap accuracy	Snap-præcision
+	Snap to Guides	Snap til hjælpelinjer
+	Snap to Objects	Snap til objekter
+	Snap to Pixels	Snap til pixels
+	Snap to grid	Snap til gitter
+	Snap to guides	Snap til hjælpelinjer
+	Snap to objects	Snap til objekter
+	Snapping	Snapping
+	Social	Sociale medier
+	Social square	Socialt kvadrat
+	Solid	Ensfarvet
+	Solid colour	Ensfarvet farve
+	Solid, dashed or dotted	Ensfarvet, stiplet eller prikket
+	Some plug-ins could not be loaded: {list}	Nogle plugins kunne ikke indlæses: {list}
+	Sound	Lyd
+	Sound Settings	Lydindstillinger
+	Sound effect	Lydeffekt
+	Sound repeat	Lydgentagelse
+	Sound sync	Lydsynkronisering
+	Sound · {seconds} s	Lyd · {seconds} s
+	Sound, image or drawing	Lyd, billede eller tegning
+	Sounds	Lyde
+	Sounds and bitmaps	Lyde og bitmaps
+	Sounds on keyframes, and bitmaps	Lyde på nøglebilleder og bitmaps
+	Space between the dots	Mellemrum mellem prikkerne
+	Spacing ↔	Afstand ↔
+	Spacing ↕	Afstand ↕
+	Span Length	Spændlængde
+	Speed as pressure	Hastighed som tryk
+	Split Motion	Del bevægelse
+	Split the motion tween in two at frame {frame} — {undo} to undo	Del mellemtoningen i to på billede {frame} — {undo} for at fortryde
+	Spring	Fjeder
+	Spring damping	Fjederdæmpning
+	Spring strength	Fjederstyrke
+	Springs	Fjedre
+	Sprite sheet	Sprite-ark
+	Square post	Firkantet stolpe
+	Stack With	Stak med
+	Stage	Lærred
+	Stage Rendering	Lærredsgengivelse
+	Stage colour	Lærredsfarve
+	Stage colour as background	Lærredsfarve som baggrund
+	Stage height	Lærredshøjde
+	Stage size	Lærredsstørrelse
+	Stage width	Lærredsbredde
+	Stage · previewing through the camera · {tool} tool · frame {frame}	Lærred · forhåndsviser gennem kameraet · {tool}-værktøj · billede {frame}
+	Stage · {tool} tool · frame {frame}	Lærred · {tool}-værktøj · billede {frame}
+	Stamp the tip as separate dabs along the stroke	Stempl spidsen som separate prikker langs stregen
+	Star point size	Stjernepunktstørrelse
+	Start	Start
+	Start Screen	Startskærm
+	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Start et ben inde i en form, eller på en symbolinstans, og træk til den instans, det flytter.
+	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Start den fra menuen som enhver app, og åbn .anima-, .fla- og .xfl-filer ved at dobbeltklikke på dem. Kun din egen datamappe ændres; Præferencer › Om fjerner den igen.
+	Starting the graphics card…	Starter grafikkortet…
+	Starting…	Starter…
+	Startup	Opstart
+	Static text	Statisk tekst
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	Statisk tekst tegnes som layoutet. Scripts sætter dynamisk tekst, mens filmen afspilles; seere skriver i inputtekst.
+	Step one frame	Gå ét billede frem
+	Stereo	Stereo
+	Stop after the frame being made; formats not started don't run	Stop efter billedet, der laves; formater der ikke er startet, kører ikke
+	Stop colour (this stop stays transparent)	Stopfarve (denne stop forbliver gennemsigtig)
+	Stop the export; nothing is written	Stop eksporten; intet skrives
+	Stop the preview	Stop forhåndsvisningen
+	Stop {stop} at	Stop {stop} ved
+	Stopping…	Stopper…
+	Stops this sound	Stopper denne lyd
+	Story 9:16	Historie 9:16
+	Storyboard	Storyboard
+	Storyboard 16:9	Storyboard 16:9
+	Straight	Lige
+	Straighten	Ret ud
+	Straighten Path	Ret bane ud
+	Straighten motion path	Ret bevægelsesbane ud
+	Stream	Strøm
+	Stroke Style	Stregstil
+	Stroke cap	Stregende
+	Stroke colour	Stregfarve
+	Stroke colour: click to pick the colour of lines and outlines	Stregfarve: klik for at vælge farven på linjer og konturer
+	Stroke join	Stregsammenføjning
+	Stroke on/off	Streg til/fra
+	Stroke style	Stregstil
+	Stroke width	Stregbredde
+	Stroke width profile	Stregbreddeprofil
+	Strokes	Streger
+	Strokes are one colour	Streger har én farve
+	Subselect	Delvalg
+	Subselect Rectangle	Delvalgsrektangel
+	Subselection	Delmarkering
+	Swap	Byt
+	Swap Bitmap	Byt bitmap
+	Swap Colours	Byt farver
+	Swap Symbol	Byt symbol
+	Swap the stroke and fill colours	Byt streg- og fyldfarve
+	Swap…	Byt…
+	Swatch clicks set the fill: a colour or a gradient	Farveprøve-klik sætter fyldet: en farve eller en gradient
+	Swatch clicks set the stroke colour (gradients still go to the fill)	Farveprøve-klik sætter stregfarven (gradienter går stadig til fyldet)
+	Swatch file	Farveprøvefil
+	Swatch file or GIMP palette	Farveprøvefil eller GIMP-palet
+	Swatch name	Farveprøvenavn
+	Swatch options: import, export, defaults	Farveprøvemuligheder: importér, eksportér, standarder
+	Swatch {n}: {name}	Farveprøve {n}: {name}
+	Swatches set the	Farveprøver sætter
+	Symbol Type	Symboltype
+	Symbol definitions	Symboldefinitioner
+	Symbol instance	Symbolinstans
+	Symbol name	Symbolnavn
+	Symbol type	Symboltype
+	Symbol: {name}	Symbol: {name}
+	Sync	Synk
+	System language ({name})	Systemsprog ({name})
+	Take it off the list	Fjern den fra listen
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	Tager nettet og dets nåle af tegningen på hvert nøglebillede: den vises igen som tegnet
+	Taper at the end	Smalner af ved enden
+	Taper at the start	Smalner af ved starten
+	Taper both ends	Smalner af i begge ender
+	Taper end	Afsmalning, ende
+	Taper start	Afsmalning, start
+	Template category	Skabelonkategori
+	Template deleted	Skabelon slettet
+	Template name	Skabelonnavn
+	Test Movie	Test film
+	Test Movie — {name}	Test film — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	Test filmen ({key}): dens trace-handlinger, billedscript-logs og alt, der ikke kunne køre, vises her.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	Test filmen: dens trace-handlinger, billedscript-logs og alt, der ikke kunne køre, vises her.
+	Text Type	Tekst-type
+	Text alignment	Tekstjustering
+	Text colour	Tekstfarve
+	Text field	Tekstfelt
+	Text fields	Tekstfelter
+	Text on Path	Tekst på bane
+	Text to find	Tekst at finde
+	Text type	Tekst-type
+	Text width	Tekstbredde
+	Text: {text}	Tekst: {text}
+	That autosaved copy is gone	Den autogemte kopi er væk
+	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	Det ben er fastgjort (eller hænger fra et fastgjort ben): frigør det i Egenskaber for at trække det.
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	Det fyld er en ensfarvet farve. Klik på dets fyldfarveprøve og vælg Lineær, Radial eller Bitmap for at give det en gradient.
+	That name belongs to a built-in workspace	Det navn hører til et indbygget arbejdsområde
+	That name is too long	Det navn er for langt
+	The GPU stage drew a picture the window can't show.	Lærredets GPU tegnede et billede, som vinduet ikke kan vise.
+	The HTML page on, every other format off	Den HTML-side til, alle andre formater fra
+	The Library folder the new symbol goes into (the next conversion offers it again)	Biblioteksmappen den nye symbol lægges i (næste konvertering tilbyder den igen)
+	The Library has none	Biblioteket har ingen
+	The Mac's own graphics.	Macs egen grafik.
+	The applications menu belongs to an AppImage on Linux: use the desktop app	Programmenuen hører til en AppImage på Linux: brug desktop-appen
+	The applications menu now starts this copy of Ánima	Programmenuen starter nu denne kopi af Ánima
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	Tegningen har et forvrængningsnet. Tilføj flere nåle, og træk derefter en for at bøje den om de andre.
+	The bones that move the point, and their shares	Benene, der flytter punktet, og deres andele
+	The brush's radius on the stage ({keys})	Penslens radius på lærredet ({keys})
+	The camera layer is hidden: the movie shows the stage as it is.	Kameralaget er skjult: filmen viser lærredet, som det er.
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	Klasse-scripts opretter dette symbol som (dets linkage), der udvider {base}. Gemmes med dokumentet; scripts kører endnu ikke
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	Klasse-scripts opretter dette symbol som (dets linkage). Gemmes med dokumentet; scripts kører endnu ikke
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	Klasse-scripts kører hovedtidslinjen som (dokumentklassen). Gemmes med dokumentet; scripts kører endnu ikke
+	The colour of the layer's outlines and of its bar on the timeline	Lagets konturer og bjælke på tidslinjen har denne farve
+	The current scene and every symbol in it	Den aktuelle scene og hvert symbol i den
+	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	Datafonten viser tal, tidskode, linealer og genveje; kun monospacede familier vises, så cifrene holder linje.
+	The direction the shadow falls (the light comes from the opposite side)	Retningen skyggen falder i (lyset kommer fra den modsatte side)
+	The distance between dabs, as a part of the size	Afstanden mellem prikker, som en del af størrelsen
+	The document that is open stays as it is	Det åbne dokument bliver, som det er
+	The ends of a motion path are always pinned, to the first and last position keys	Enderne af en bevægelsesbane er altid fastgjort, til de første og sidste positionsnøgler
+	The ends of a motion path are where the motion starts and ends: drag them to move them	Enderne af en bevægelsesbane er, hvor bevægelsen starter og slutter: træk dem for at flytte dem
+	The export stopped unexpectedly	Eksporten stoppede uventet
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	Filen blev gemt efter denne kopi, så den åbnes som et nyt dokument, og Gem spørger om et navn
+	The file's name	Filens navn
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	Billedfrekvensen gælder for hvert nyt dokument, der laves her. Skift størrelsen senere under Rediger › Dokumentindstillinger.
+	The frame the playhead is on	Billedet playhead står på
+	The graphics card can't draw the stage, so the CPU does: {why}	Grafikkortet kan ikke tegne lærredet, så CPU'en gør det: {why}
+	The graphics card draws the stage again.	Grafikkortet tegner lærredet igen.
+	The graphics card stopped drawing the stage, so the CPU does for now; Ánima tries the graphics card again soon. It said: {why}	Grafikkortet holdt op med at tegne lærredet, så CPU'en gør det nu; Ánima prøver grafikkortet igen snart. Det sagde: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	Grafikkortet holdt op med at tegne lærredet, så CPU'en gør det resten af denne session. Det sagde: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	Grafikkortet holdt op med at tegne lærredet, så CPU'en tegner det resten af denne session.
+	The graphics card stopped drawing the stage, so the CPU draws it now; Ánima tries the graphics card again in {seconds} s.	Grafikkortet holdt op med at tegne lærredet, så CPU'en tegner det nu; Ánima prøver grafikkortet igen om {seconds} s.
+	The graphics driver reported a problem; Ánima carried on and autosaved your work (the details are in anima.log).	Grafikdriveren meldte et problem; Ánima fortsatte og gemte automatisk dit arbejde (detaljerne står i anima.log).
+	The joint's turn from where the bone was drawn, measured from the bone it hangs from	Ledets drejning fra der, hvor benet blev tegnet, målt fra det ben, det hænger fra
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	Laget bliver, hvor det er på skærmen, mens kameraet bevæger sig: til titler og HUD'er
+	The mask's brightness reveals: white shows, black hides, greys show partly	Maskens lysstyrke afslører: hvid vises, sort skjules, gråtoner viser delvist
+	The mask's fills reveal fully, whatever their colour or opacity	Maskens fyld afslører fuldt, uanset farve eller uigennemsigtighed
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	Maskens uigennemsigtighed afslører: gradienter til gennemsigtig og tonede former giver bløde kanter
+	The menu starts another AppImage: {path}	Menuen starter en anden AppImage: {path}
+	The movie has no sounds yet, so Publish skips the audio.	Filmen har endnu ingen lyde, så Udgiv springer lyden over.
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	Filmen viser det, billedet på lærredet viser. Dybere lag (Vindue › Lagdybde) flytter sig og zoomer mindre.
+	The movie's sounds play in the page	Filmens lyde afspilles på siden
+	The movie's sounds: Opus in WebM, AAC in MP4	Filmens lyde: Opus i WebM, AAC i MP4
+	The movie's soundtrack as a WAV file.	Filmens lydspor som en WAV-fil.
+	The movie: point, click and type to play it	Filmen: peg, klik og skriv for at afspille den
+	The name actions use to address it (letters, digits and _)	Navnet handlinger bruger til at adressere den (bogstaver, cifre og _)
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	Navnet scripts bruger til feltet, som i score_txt.text = "10" (bogstaver, cifre og _)
+	The object doesn't move yet	Objektet flytter sig endnu ikke
+	The object passes this point exactly on frame {frame}	Objektet passerer præcis dette punkt på billede {frame}
+	The object stays as it is on the span's first frame	Objektet bliver, som det er, på spændets første billede
+	The object stays as it is on the span's first frame ({undo} to undo)	Objektet bliver, som det er, på spændets første billede ({undo} for at fortryde)
+	The output is a folder; the frames in it are frame_00001.png and on.	Resultatet er en mappe; billederne i den hedder frame_00001.png og videre.
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	Pennens hældning drejer spidsen: måden den læner sig på lægges til penslens vinkel
+	The playhead is on an empty frame of this layer.	Afspilningshovedet står på et tomt billede på dette lag.
+	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	Plugin'et kører, hver gang afspilningshovedet går ind i dette nøglebillede, læser hvor filmen er, og sender handlinger tilbage. Det kan ikke ændre dokumentet.
+	The plug-in “{id}” is no longer installed	Plugin “{id}” er ikke længere installeret
+	The point shapes the path only; its frame's X and Y keyframes go	Punktet former kun banen; billedets X- og Y-nøglebilleder forsvinder
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	Punktet, hvis vægte vises nedenfor (markeret på lærredet). Klik på et med Bind-værktøjet, eller skriv dets nummer
+	The pointer comes up over it	Markøren kommer op over den
+	The pointer goes down on it	Markøren går ned på den
+	The pointer moves off it	Markøren flytter sig væk fra den
+	The pointer moves onto it	Markøren flytter sig hen på den
+	The reference renderer: slower on large stages. Exports always use it.	Referencegengiveren: langsommere på store lærreder. Eksporter bruger altid den.
+	The selected elements differ here; it shows the first one's. A change applies to all of them	De valgte elementer er forskellige her; den viser den første. En ændring gælder for alle
+	The standard dark look: graphite panels, colour where it means something.	Det standardmørke look: grafitpaneler, farve hvor den betyder noget.
+	The template keeps the document as it is now. The open document doesn't change.	Skabelonen beholder dokumentet, som det er nu. Det åbne dokument ændres ikke.
+	The text follows the shape's outline. {undo} to undo.	Teksten følger formens kontur. {undo} for at fortryde.
+	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	Tidslinjen lader altid plads før billede 1 til afspilningshovedet; dette tilføjer mere. Den forbliver den samme ved hver zoom.
+	The update was cancelled. Nothing was changed.	Opdateringen blev annulleret. Intet blev ændret.
+	The update was not installed. The installed version still works; download the new one from Releases.	Opdateringen blev ikke installeret. Den installerede version virker stadig; hent den nye fra Udgivelser.
+	The update was not installed: Ánima did not close in time.	Opdateringen blev ikke installeret: Ánima lukkede ikke i tide.
+	The update worker stopped unexpectedly. Try checking again.	Opdateringsprocessen stoppede uventet. Prøv at søge igen.
+	The volume of this layer's sounds, and of the sounds in the symbols on it	Lydstyrken for dette lags lyde og for lydene i symbolerne på det
+	The web-safe palette and the colours used lately	Den websikre palet og de farver, der for nylig er brugt
+	The whole document	Hele dokumentet
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	Klik derefter på en form på lærredet: teksten følger dens kontur (Esc annullerer)
+	There are too many workspaces; replace one of yours	Der er for mange arbejdsområder; erstat et af dine
+	There is already a workspace of that name	Der findes allerede et arbejdsområde med det navn
+	There is no settings folder to keep templates in on this system	Der er ingen indstillingsmappe til at gemme skabeloner i på dette system
+	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	Disse kører, når afspilningshovedet går ind i nøglebilledet {keyframe}. For billede {frame}, tilføj et nøglebillede der ({key}).
+	This build has the interface in English only. Builds with translations list their languages here.	Denne build har grænsefladen kun på engelsk. Builds med oversættelser viser deres sprog her.
+	This cannot be undone.	Dette kan ikke fortrydes.
+	This copy	Denne kopi
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	Denne kopi er bærbar, men {path} kan ikke skrives ({error}), så din brugermappe bruges i stedet.
+	This pattern has more dashes and gaps than these two; they stay as they are	Dette mønster har flere bindestreger og mellemrum end disse to; de bliver, som de er
+	This scene	Denne scene
+	This span has no motion tween. Create one to animate its object property by property.	Dette spænd har ingen mellemtoning. Opret en for at animere dets objektegenskab for egenskab.
+	This span has no tween: create a classic or motion tween to ease it	Dette spænd har ingen mellemtoning: opret en klassisk eller bevægelsesmellemtoning for at udglatte den
+	This span is empty. Draw or place an object, then create a motion tween.	Dette spænd er tomt. Tegn eller placér et objekt, og opret derefter en bevægelsesmellemtoning.
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	Kaster prikker til hver side af stregen, op til denne del af størrelsen væk, og varierer deres størrelse: sprøjt og stippling
+	Tied to the frames: plays over this span and follows the playhead (lip sync)	Bundet til billederne: afspilles over dette spænd og følger afspilningshovedet (læbesynk)
+	Time at the playhead	Tid ved afspilningshovedet
+	Times it plays	Gange den afspilles
+	Times it plays in a row	Gange den afspilles i træk
+	Tint amount	Farvetonens mængde
+	Tint blue	Farvetone blå
+	Tint colour	Farvetone
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	Farv billeder før afspilningshovedet og efter det i deres farver; fra beholder de deres egne farver
+	Tint green	Farvetone grøn
+	Tint red	Farvetone rød
+	Tiny	Lille
+	Title card	Titelkort
+	To stage	Til lærred
+	Tools panel menu	Menu for værktøjspanelet
+	Top 9-slice guide	Øverste 9-Slice-hjælpelinje
+	Trace	Spor
+	Trace actions, frame-script logs and anything that couldn't run appear here.	Spor-handlinger, billedscript-logs og alt, der ikke kunne køre, vises her.
+	Trace message	Spor-besked
+	Transform on Multiple Frames	Transformér på flere billeder
+	Transformed the fill. {undo} to undo.	Transformerede fyldet. {undo} for at fortryde.
+	Try this if the window flickers or goes black with another choice.	Prøv dette, hvis vinduet flimrer eller bliver sort med et andet valg.
+	Turn Off	Slå fra
+	Turn On	Slå til
+	Turn a format on first	Slå et format til først
+	Turn off on Linux desktops without an XDG desktop portal; Ánima then asks for a path instead.	Slå fra på Linux-skriveborde uden en XDG-skrivebordsportal; Ánima beder så om en sti i stedet.
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	Slå fra for at se og posere armaturens nøglede positurer uden fjedrenes sving; hver eksport afspiller dem uden
+	Turn the object as its motion path turns	Drej objektet, som dets bevægelsesbane drejer
+	Turn with the motion guide as it bends	Drej med bevægelseshjælpelinjen, mens den bøjer
+	Turn {filter} off (it keeps its settings)	Slå {filter} fra (den beholder sine indstillinger)
+	Turn {filter} on	Slå {filter} til
+	Turns a flattened tip (clockwise)	Drejer en fladtrykt spids (med uret)
+	Turns the stroke into straight segments.	Drejer streg til lige segmenter.
+	Tween	Mellemtoning
+	Tween kind	Mellemtoningstype
+	Tween on {layer}, frames {a}–{b}	Mellemtoning på {layer}, billeder {a}–{b}
+	Tween to the next keyframe	Mellemtoning til næste nøglebillede
+	Tween to the next keyframe instead	Mellemtoning til næste nøglebillede i stedet
+	Tweens using it keep their curves ({undo} to undo)	Mellemtoninger, der bruger den, beholder deres kurver ({undo} for at fortryde)
+	Type a command, tool or setting…	Skriv en kommando, et værktøj eller en indstilling…
+	Type on the stage (or double-click the text)	Skriv på lærredet (eller dobbeltklik på teksten)
+	Type what to find in Find and Replace	Skriv hvad der skal findes i Find og erstat
+	Type what to find: results show as you type.	Skriv hvad der skal findes: resultater vises, mens du skriver.
+	Typefaces: {fonts}	Skrifttyper: {fonts}
+	Ubuntu (fallback) + JetBrains Mono	Ubuntu (reserve) + JetBrains Mono
+	Ubuntu + Hack (built-in defaults; build with NODALIA_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack (indbyggede standarder; byg med NODALIA_FONTS_DIR for Inter + JetBrains Mono)
+	Undid {action}	Fortrød {action}
+	Unfold Group	Fold gruppe ud
+	Unfold this panel group	Fold dette panelgruppe ud
+	Unmute sounds	Slå lyde til
+	Unmute this layer's sounds	Slå dette lags lyde til
+	Unpin	Frigør
+	Unpin Motion Path Point	Frigør bevægelsesbanens punkt
+	Unpin from Frame {frame}	Frigør fra billede {frame}
+	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	Frigør punktet {anchor} på bevægelsesbanen fra billede {frame}: dets X- og Y-nøglebilleder forsvinder
+	Unpin the motion path point at this frame	Frigør bevægelsesbanens punkt på dette billede
+	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	Frigjorde punkt {anchor} fra billede {frame}: det former kun banen. {undo} for at fortryde.
+	Up/Down choose · Enter run · Esc close	Op/ned vælger · Enter kører · Esc lukker
+	Up: the button as it first shows	Op: knappen, som den først vises
+	Update and restart	Opdatér og genstart
+	Update ready. Restarting…	Opdatering klar. Genstarter…
+	Updated the preset “{name}”	Opdaterede forudindstillingen “{name}”
+	Updated {name} {version} — find it in Commands › Plug-ins	Opdateret {name} {version} — find den under Kommandoer › Plugins
+	Use	Brug
+	Use Releases or your package manager to update this installation.	Brug Udgivelser eller din pakkehåndtering til at opdatere denne installation.
+	Use This Copy	Brug denne kopi
+	Use count	Brugstal
+	Use it for {action}	Brug den til {action}
+	Use the format's usual name: {name}	Brug formatets sædvanlige navn: {name}
+	Use the system's open and save dialogs	Brug systemets åbn- og gem-dialoger
+	User Guide	Brugervejledning
+	User guide	Brugervejledning
+	Uses	Bruges
+	Variable	Variabel
+	Version {version} · {stage}	Version {version} · {stage}
+	Vertical Center	Lodret centrum
+	Vertical ruler	Lodret lineal
+	Vertical spacing	Lodret afstand
+	Vertical story	Lodret historie
+	Video (WebM or MP4)	Video (WebM eller MP4)
+	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	Videoeksport kører ffmpeg, som en webbrowser ikke kan starte: brug desktop-appen, eller eksportér en animeret GIF eller en PNG-sekvens
+	Video title card	Videotitelkort
+	View action	Visningshandling
+	View as outlines in the layer's colour (on the stage only)	Vis lagets farve som konturer (kun på lærredet)
+	View layer as outlines	Vis lag som konturer
+	Viewers can select the text while the movie plays	Seere kan markere teksten, mens filmen afspilles
+	Visible	Synlig
+	Volume	Lydstyrke
+	Volume points of your own, per channel (Edit Envelope)	Lydstyrkepunkter, dine egne pr. kanal (Rediger konvolut)
+	Vulkan	Vulkan
+	WAV	WAV
+	WAV sound	WAV-lyd
+	Waiting	Venter
+	Walk cycle	Gangcyklus
+	Warp Mesh	Forvrængningsnet
+	Warp Mesh Resolution	Forvrængningsnetopløsning
+	Wears the edge in by up to this part of the size, like chalk. The same every time	Skærer kanten ind med op til denne del af størrelsen, som kridt. Det samme hver gang
+	Web page	Webside
+	WebAssembly plug-in	WebAssembly-plugin
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	WebM- eller MP4-video, lavet med din ffmpeg (ffmpeg.org).
+	Weight brush size	Vægtpensel-størrelse
+	Weight brush strength	Vægtpensel-styrke
+	Weights	Vægte
+	Welcome to Ánima. Press Enter to play the sample animation.	Velkommen til Ánima. Tryk på Enter for at afspille eksempelanimationen.
+	Went to {row}	Gik til {row}
+	What runs when the playhead enters a keyframe	Hvad der kører, når afspilningshovedet går ind i et nøglebillede
+	What runs when the playhead enters this keyframe ({key})	Hvad der kører, når afspilningshovedet går ind i dette nøglebillede ({key})
+	What the Movie Explorer shows	Hvad filmudforskeren viser
+	What the selected button or movie clip does on clicks and the pointer	Hvad den valgte knap eller det valgte filmklip gør ved klik og markøren
+	What to search for	Hvad der skal søges efter
+	Wheel	Hjul
+	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	Hvor bevægelsen starter. Ændring flytter hele banen og objektet med den; timingen bliver.
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	Hvor rampen starter, fra midten langs gradientens akse (træk trekanten med Gradienttransformation-værktøjet)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	Hvor teksten sidder langs banen: dens justering afgør, om den starter, centreres eller slutter der
+	Where to search	Hvor der skal søges
+	Where Ánima's documents and files are on this computer	Hvor Ánimas dokumenter og filer er på denne computer
+	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	Den der kommer først. 0 ændringer: kun efter tid. Kopier skrives i baggrunden, så tegning aldrig venter.
+	White text on black, a yellow focus and selection colour, outlined controls.	Hvid tekst på sort, en gul fokus- og markeringsfarve, konturerede kontroller.
+	Whole word	Hele ord
+	Width Profile	Bredde-profil
+	Width at Point	Bredde ved punkt
+	Window controls	Vinduesknapper
+	Window graphics	Vindues grafik
+	Window grip: drag to dock this window	Vinduesgreb: træk for at forankre dette vindue
+	Window › Brush Library: every brush with a preview, and your own	Vindue › Penselbibliotek: hver pensel med et eksempel, og dine egne
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Vinduernes egen grafik: prøv dette, hvis vinduet flimrer eller bliver sort med et andet valg.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	Uden pen: hurtigere tegning gør stregen tyndere, som en pen tegnet let ville
+	Working…	Arbejder…
+	Workspace “{name}” deleted	Arbejdsområdet “{name}” er slettet
+	Workspace “{name}” reset	Arbejdsområdet “{name}” er nulstillet
+	Workspace “{name}” saved	Arbejdsområdet “{name}” er gemt
+	Workspace “{old}” renamed “{new}”	Arbejdsområdet “{old}” er omdøbt til “{new}”
+	Wrap	Ombryd
+	Wrap lines at a fixed width; off, each paragraph stays on one line	Ombryd linjer ved en fast bredde; fra bliver hvert afsnit på én linje
+	Write your filter presets to a file, to use on another computer	Skriv dine filterforudindstillinger til en fil, så de kan bruges på en anden computer
+	Writes your brushes to a brush set file, to use on another computer	Skriver dine pensler til en penselsætfil, så de kan bruges på en anden computer
+	X translation	X-forskydning
+	Y translation	Y-forskydning
+	You can add Ánima to the applications menu any time in Preferences › About.	Du kan føje Ánima til programmenuen når som helst under Indstillinger › Om.
+	You have unsaved changes.	Du har ikke-gemte ændringer.
+	You have {n} presets, the most there can be: delete one first	Du har {n} forudindstillinger, det højeste antal der kan være: slet én først
+	You're up to date.	Du er opdateret.
+	Your brush. Right-click to rename, export or delete it.	Din pensel. Højreklik for at omdøbe, eksportere eller slette den.
+	Your brushes	Dine pensler
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	Dine egne skabeloner gemmes i en mappe på din computer: gem dem i desktop-appen.
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	Dine skabeloner gemmes i en mappe på din computer: brug desktop-appen (de indbyggede skabeloner virker her)
+	Zoom Camera	Zoom kamera
+	Zoom at the cursor	Zoom ved markøren
+	Zoom in / out	Zoom ind / ud
+	Zoom to fit	Zoom til tilpasning
+	actions	handlinger
+	autosaved {when}	autogemt {when}
+	blank keyframe	tomt nøglebillede
+	broken tween	brudt mellemtoning
+	built in	indbygget
+	by {author} · {id} · {size} KB	efter {author} · {id} · {size} KB
+	cache {frames} fr · {size} MB · {hit}% hit	cache {frames} billeder · {size} MB · {hit} % træf
+	cancelling	annullerer
+	changes	ændringer
+	classic tween	klassisk mellemtoning
+	could not open {path}: {e}	kunne ikke åbne {path}: {e}
+	could not start sound ({error})	kunne ikke starte lyden ({error})
+	could not write the user guide to {path}: {e}	kunne ikke skrive brugervejledningen til {path}: {e}
+	dots are round	prikkerne er runde
+	early alpha	tidlig alfa
+	fixed	fast
+	frame {number}	billede {number}
+	in	i
+	in use	i brug
+	instance name	instansnavn
+	it is larger than {size} MB	den er større end {size} MB
+	keyed	med nøgler
+	keyframe	nøglebillede
+	keys stay (Shift)	nøgler bliver (Shift)
+	keys stretch	nøgler strækkes
+	label “{label}”	etiket “{label}”
+	macOS	macOS
+	macOS did not allow replacing Ánima. Allow it in System Settings › Privacy & Security › App Management, then try again.	macOS tillod ikke at erstatte Ánima. Tillad det under Systemindstillinger › Anonymitet og sikkerhed › App-håndtering, og prøv igen.
+	memory only	kun hukommelse
+	missing bitmap	manglende bitmap
+	mixed	blandet
+	motion tween	bevægelsesmellemtoning
+	moving between fields	flytter mellem felter
+	no frame	intet billede
+	no limit	ingen grænse
+	no name	intet navn
+	no settings folder on this system	ingen indstillingsmappe på dette system
+	no sound output device	ingen lydudgangsenhed
+	none	ingen
+	not saved yet (File › Save)	ikke gemt endnu (Fil › Gem)
+	not selected	ikke valgt
+	not used	ikke brugt
+	nothing (not a key)	intet (ikke en nøgle)
+	nothing to erase there	intet at slette der
+	of {frames}	af {frames}
+	other	andet
+	panning with any tool	panorering med alle værktøjer
+	paused	sat på pause
+	play / stop	afspil / stop
+	played once	afspillet én gang
+	playing	afspiller
+	quitting	afsluttes
+	render {ms} ms · tiles {ready}/{needed}	gengivelse {ms} ms · fliser {ready}/{needed}
+	render {ms} ms · {renderer} · tiles {ready}/{needed}	gengivelse {ms} ms · {renderer} · fliser {ready}/{needed}
+	selected	valgt
+	shape tween	formmellemtoning
+	sound	lyd
+	stopped	stoppet
+	the browser could not read it	browseren kunne ikke læse den
+	the browser didn't open {url}	browseren åbnede ikke {url}
+	the browser's storage for this site is full (documents with large images or sounds may not fit)	browserens lager for dette websted er fuldt (dokumenter med store billeder eller lyde kan måske ikke være der)
+	the command palette	kommandopaletten
+	the shortcut editor	genvejseditoren
+	the sound device has no usable format ({error})	lydenheden har ikke et brugbart format ({error})
+	the sound device stopped working	lydenheden holdt op med at virke
+	the sound device wants {format} samples, which Ánima doesn't write yet	lydenheden vil have {format}-samples, som Ánima endnu ikke skriver
+	the web version of Ánima has no sound output yet	webversionen af Ánima har endnu ingen lydudgang
+	these files	disse filer
+	this action	denne handling
+	this browser keeps no storage for the site (private browsing?)	browseren gemmer ingen data for webstedet (privat browsing?)
+	this browser's storage for this site	browserens lager for dette websted
+	this build of Ánima has no sound output	denne build af Ánima har ingen lydudgang
+	this page has no window	denne side har intet vindue
+	to	til
+	undo {steps} · {size} MB	fortryd {steps} · {size} MB
+	web browser	webbrowser
+	written to Output	skrevet til Output
+	{action} shortcut {key}	genvej {action} {key}
+	{action}: back to the default	{action}: tilbage til standard
+	{action}: key removed	{action}: tasten er fjernet
+	{action}: {key}	{action}: {key}
+	{action}: {key} (removed from {other})	{action}: {key} (fjernet fra {other})
+	{axis} guide {n} position	{axis}-hjælpelinje {n} position
+	{bits}-bit	{bits}-bit
+	{channel}: click to add a volume point	{channel}: klik for at tilføje et lydstyrkepunkt
+	{command}\nSelect something to align	{command}\nVælg noget at justere
+	{description} (plug-in · .{ext})	{description} (plugin · .{ext})
+	{description} · {fps} fps	{description} · {fps} b/s
+	{detail} · locked	{detail} · låst
+	{done}. Left out {file}: {why}	{done}. Udeladt {file}: {why}
+	{family} {direction}	{family} {direction}
+	{filter} (off)	{filter} (fra)
+	{filter} angle	{filter}-vinkel
+	{filter} blur X	{filter} sløring X
+	{filter} blur Y	{filter} sløring Y
+	{filter} colour	{filter}-farve
+	{filter} colour stop {stop} at {at}%	{filter} farvestop {stop} ved {at} %
+	{filter} colour stop {stop} at {at}% (fixed)	{filter} farvestop {stop} ved {at} % (fast)
+	{filter} distance	{filter}-afstand
+	{filter} gradient: add a colour stop	{filter}-gradient: tilføj en farvestop
+	{filter} highlight colour	{filter} højlysfarve
+	{filter} knockout	{filter} udhulning
+	{filter} quality {quality}	{filter}-kvalitet {quality}
+	{filter} shadow colour	{filter} skyggefarve
+	{filter} stop colour	{filter} stopfarve
+	{filter} stop position	{filter} stopposition
+	{filter} strength	{filter}-styrke
+	{filter} type {kind}	{filter}-type {kind}
+	{filter}: {property}	{filter}: {property}
+	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} har allerede “{name}”; det nye symbol bliver “{becomes}”.
+	{format} output name	{format}-outputnavn
+	{fps} fps	{fps} b/s
+	{frames}: {what}	{frames}: {what}
+	{hex}, a document swatch	{hex}, en dokumentfarveprøve
+	{instance} ({bitmap})	{instance} ({bitmap})
+	{instance} ({symbol})	{instance} ({symbol})
+	{key} could not be moved.	{key} kunne ikke flyttes.
+	{key} is already used by {action}.	{key} bruges allerede af {action}.
+	{key} is kept for {purpose}; choose another key.	{key} er reserveret til {purpose}; vælg en anden tast.
+	{kind} · {frames}	{kind} · {frames}
+	{kind}: {row}	{kind}: {row}
+	{kind}: {row}, closed	{kind}: {row}, lukket
+	{kind}: {row}, open	{kind}: {row}, åben
+	{kind}: {symbol}	{kind}: {symbol}
+	{layer} holds an armature: drop on another layer	{layer} indeholder et armatur: slip på et andet lag
+	{layer} is a folder: drop on one of its layers	{layer} er en mappe: slip på et af dets lag
+	{layer} is locked: unlock it to drop onto it	{layer} er låst: lås det op for at slippe på det
+	{layer} is the camera layer: drop on a layer below it	{layer} er kameralaget: slip på et lag under det
+	{level} % at {time} · drag to move, right-click to delete	{level} % ved {time} · træk for at flytte, højreklik for at slette
+	{name} (button)	{name} (knap)
+	{name} (graphic)	{name} (grafik)
+	{name} (main timeline)	{name} (hovedtidslinje)
+	{name} (missing)	{name} (mangler)
+	{name} (movie clip)	{name} (filmklip)
+	{name} (scene {number} of {count})	{name} (scene {number} af {count})
+	{name} ({hex}), a document swatch	{name} ({hex}), en dokumentfarveprøve
+	{name} ({kind})	{name} ({kind})
+	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name} ({secs} s) er i biblioteket. Vælg et nøglebillede, og vælg det under Lyd i Egenskaber.
+	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name} ({secs} s) ligger på et nyt lag fra billede {frame}. Sæt dens synk i Egenskaber. {undo} for at fortryde.
+	{name} brush	{name}-pensel
+	{name} folder row	{name} mappe-række
+	{name} · armature layer	{name} · armaturlag
+	{name} · camera layer	{name} · kameralag
+	{name} · folder	{name} · mappe
+	{name} · guide layer	{name} · hjælpelag
+	{name} · layer	{name} · lag
+	{name} · mask layer	{name} · maskelag
+	{name} · masked layer	{name} · maskeret lag
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter vælger, Esc går tilbage til lærredet
+	{name} · {what}	{name} · {what}
+	{name} — {undo} to undo	{name} — {undo} for at fortryde
+	{name}, missing	{name}, mangler
+	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: fra\nTrukne punkter og markeringer snapper til punkter, linjer og fyldkanter inden for 10 pixels.
+	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: til\nTrukne punkter og markeringer snapper til punkter, linjer og fyldkanter inden for 10 pixels.
+	{name}: {message} — {undo} to undo	{name}: {message} — {undo} for at fortryde
+	{os} · settings stored in {place}	{os} · indstillinger gemt i {place}
+	{panel} (floating)	{panel} (flydende)
+	{panel} panel menu	{panel}-panelmenu
+	{panel} · {next} for the next panel	{panel} · {next} for næste panel
+	{path} is no longer there	{path} er ikke længere der
+	{path} · button	{path} · knap
+	{path} · movie clip	{path} · filmklip
+	{path}, beside the document once it is saved	{path}, ved siden af dokumentet når det er gemt
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}, billede {frame}
+	{plugin}: {reason}	{plugin}: {reason}
+	{property} curve: Left and Right move the picked keys a frame	{property}-kurve: Venstre og Højre flytter de valgte nøgler et billede
+	{property} ease	{property}-udjævning
+	{property} has no keyframes: it stays {value}. Click ◇ or drag its value to key it here.	{property} har ingen nøglebilleder: den bliver {value}. Klik på ◇ eller træk i dens værdi for at lave en nøgle her.
+	{property} keyframe at frame {frame}	{property}-nøglebillede på billede {frame}
+	{property} · keyed	{property} · med nøgle
+	{report} Save to keep it as an Ánima document.	{report} Gem for at beholde det som et Ánima-dokument.
+	{row}\nDouble-click to go there	{row}\nDobbeltklik for at gå derhen
+	{row} · has selected artwork	{row} · har valgt tegning
+	{seconds} s · {khz} kHz mono · {format}	{seconds} s · {khz} kHz mono · {format}
+	{seconds} s · {khz} kHz stereo · {format}	{seconds} s · {khz} kHz stereo · {format}
+	{shared}; and on a device of its own: {e}	{shared}; og på en enhed for sig: {e}
+	{shown} of {total}	{shown} af {total}
+	{tool} tool	{tool}-værktøj
+	{undo} to undo.	{undo} for at fortryde.
+	{version} is available.	{version} er tilgængelig.
+	{what}, {field}, {place}	{what}, {field}, {place}
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	Ánima kunne ikke åbne sit vindue med denne computers grafikdriver ({why}). Opdatering af grafikdriveren hjælper som regel.
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	Ánima kunne ikke åbne sit vindue med denne computers grafikdriver ({why}). Opdatering af grafikdriveren hjælper som regel. Hvis det ikke gør, så vedhæft venligst denne fil til en fejlrapport: {log}
+	Ánima couldn't start	Ánima kunne ikke starte
+	Ánima document	Ánima-dokument
+	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima er en Nodalia-app. Fri software under MIT- eller Apache 2.0-licensen.
+	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima er fri software: MIT OR Apache-2.0, efter eget valg.
+	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima er i din programmenu og åbner .anima-, .fla- og .xfl-filer. Indstillinger › Om fjerner den.
+	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima åbner .anima-, .fla- og .xfl-dokumenter og importerer SVG-tegninger, PNG- og JPEG-billeder samt WAV-, Ogg- og MP3-lyde
+	Ánima opens one document at a time; drop the others on their own	Ánima åbner ét dokument ad gangen; slip de andre hver for sig
+	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima prøver først den bedste metode til denne computer og derefter den næste, hvis en metode ikke virker.
+	Ánima {version}	Ánima {version}
+	Ánima: Apache License 2.0	Ánima: Apache License 2.0
+	Ánima: MIT License	Ánima: MIT License
+	“{id}” isn't installed here: Test Movie says so and plays on.	“{id}” er ikke installeret her: Test film siger det og fortsætter.
+	… older steps freed (memory budget)	… ældre trin frigjort (hukommelsesbudget)
+button state	Hit	Træf
+button state	Over	Over
+left channel	L	V
+right channel	R	H
+@plural	+{n} more|+{n} more	+{n} mere|+{n} mere
+@plural	Added {n} file to the Library|Added {n} files to the Library	Tilføjede {n} fil til biblioteket|Tilføjede {n} filer til biblioteket
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	Tilføjede {n} fil til “{folder}” i biblioteket|Tilføjede {n} filer til “{folder}” i biblioteket
+@plural	An action can have up to {n} key.|An action can have up to {n} keys.	En handling kan have op til {n} tast.|En handling kan have op til {n} taster.
+@plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	Anvendte den valgte bitmap-fyldning på {n} form. {undo} for at fortryde.|Anvendte den valgte bitmap-fyldning på {n} former. {undo} for at fortryde.
+@plural	Applied the picked fill {color} to {n} shape. {undo} to undo.|Applied the picked fill {color} to {n} shapes. {undo} to undo.	Anvendte den valgte fyldning {color} på {n} form. {undo} for at fortryde.|Anvendte den valgte fyldning {color} på {n} former. {undo} for at fortryde.
+@plural	Applied the picked line {color}, {width} px to {n} shape. {undo} to undo.|Applied the picked line {color}, {width} px to {n} shapes. {undo} to undo.	Anvendte den valgte linje {color}, {width} px på {n} form. {undo} for at fortryde.|Anvendte den valgte linje {color}, {width} px på {n} former. {undo} for at fortryde.
+@plural	Applied the picked linear gradient to {n} shape. {undo} to undo.|Applied the picked linear gradient to {n} shapes. {undo} to undo.	Anvendte den valgte lineære gradient på {n} form. {undo} for at fortryde.|Anvendte den valgte lineære gradient på {n} former. {undo} for at fortryde.
+@plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	Anvendte den valgte radiale gradient på {n} form. {undo} for at fortryde.|Anvendte den valgte radiale gradient på {n} former. {undo} for at fortryde.
+@plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	Autogemt {when} · {n} billede|Autogemt {when} · {n} billeder
+@plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	Autogemt {when} · {n} billede · {scenes} scener|Autogemt {when} · {n} billeder · {scenes} scener
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	Ryddede {n} hjælpelinje. {undo} for at fortryde.|Ryddede {n} hjælpelinjer. {undo} for at fortryde.
+@plural	Cleared {n} keyframe — {undo} to undo|Cleared {n} keyframes — {undo} to undo	Ryddede {n} nøglebillede — {undo} for at fortryde|Ryddede {n} nøglebilleder — {undo} for at fortryde
+@plural	Cleared {n} recent file|Cleared {n} recent files	Ryddede {n} nyligt åbnet fil|Ryddede {n} nyligt åbnede filer
+@plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	Klik på en kanal for at tilføje et punkt (op til {max}), træk et punkt for at forme lydstyrken, højreklik for at slette det. {n} punkt.|Klik på en kanal for at tilføje et punkt (op til {max}), træk et punkt for at forme lydstyrken, højreklik for at slette det. {n} punkter.
+@plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	Kopierede {n} element. Indsæt på plads ({key}) lægger hvert tilbage på sit nøglebillede.|Kopierede {n} elementer. Indsæt på plads ({key}) lægger hvert tilbage på sit nøglebillede.
+@plural	Copied {n} filter.|Copied {n} filters.	Kopierede {n} filter.|Kopierede {n} filtre.
+@plural	Copied {n} frame|Copied {n} frames	Kopierede {n} billede|Kopierede {n} billeder
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	Kopierede {n} billede — {undo} for at fortryde|Kopierede {n} billeder — {undo} for at fortryde
+@plural	Curved · {n} segment|Curved · {n} segments	Buet · {n} segment|Buet · {n} segmenter
+@plural	Custom ({n} point)|Custom ({n} points)	Brugerdefineret ({n} punkt)|Brugerdefineret ({n} punkter)
+@plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	Klippede {n} element fra billederne mellem markørerne. {undo} for at fortryde.|Klippede {n} elementer fra billederne mellem markørerne. {undo} for at fortryde.
+@plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	Klippede {n} billede — {undo} for at fortryde|Klippede {n} billeder — {undo} for at fortryde
+@plural	Delete Point|Delete Points	Slet punkt|Slet punkter
+@plural	Deleted {n} element on the frames between the markers. {undo} to undo.|Deleted {n} elements on the frames between the markers. {undo} to undo.	Slettede {n} element på billederne mellem markørerne. {undo} for at fortryde.|Slettede {n} elementer på billederne mellem markørerne. {undo} for at fortryde.
+@plural	Deleted {n} element — {undo} to undo|Deleted {n} elements — {undo} to undo	Slettede {n} element — {undo} for at fortryde|Slettede {n} elementer — {undo} for at fortryde
+@plural	Deleted {n} point from the motion path. {undo} to undo.|Deleted {n} points from the motion path. {undo} to undo.	Slettede {n} punkt fra bevægelsesbanen. {undo} for at fortryde.|Slettede {n} punkter fra bevægelsesbanen. {undo} for at fortryde.
+@plural	Deleted {n} point from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.|Deleted {n} points from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.	Slettede {n} punkt fra bevægelsesbanen; dets ender bliver, hvor bevægelsen starter og slutter. {undo} for at fortryde.|Slettede {n} punkter fra bevægelsesbanen; dens ender bliver, hvor bevægelsen starter og slutter. {undo} for at fortryde.
+@plural	Deleted {n} point. {undo} to undo.|Deleted {n} points. {undo} to undo.	Slettede {n} punkt. {undo} for at fortryde.|Slettede {n} punkter. {undo} for at fortryde.
+@plural	Deleted {n} point; kept {kept} where three or more lines meet. {undo} to undo.|Deleted {n} points; kept {kept} where three or more lines meet. {undo} to undo.	Slettede {n} punkt; beholdt {kept} hvor tre eller flere linjer mødes. {undo} for at fortryde.|Slettede {n} punkter; beholdt {kept} hvor tre eller flere linjer mødes. {undo} for at fortryde.
+@plural	Doesn't run: {n} problem|Doesn't run: {n} problems	Kører ikke: {n} problem|Kører ikke: {n} problemer
+@plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	Slettede alt på billede {frame} ({n} element). {undo} for at fortryde.|Slettede alt på billede {frame} ({n} elementer). {undo} for at fortryde.
+@plural	Exported {n} frame to {path} ({columns}×{rows} grid) and its frame map {map}|Exported {n} frames to {path} ({columns}×{rows} grid) and its frame map {map}	Eksporterede {n} billede til {path} ({columns}×{rows} gitter) og dets billedkort {map}|Eksporterede {n} billeder til {path} ({columns}×{rows} gitter) og dets billedkort {map}
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	Eksporterede {path} ({n} billede, {kb} KB).|Eksporterede {path} ({n} billeder, {kb} KB).
+@plural	Exported {path} ({n} frame, {kb} KB): open it in a web browser.|Exported {path} ({n} frames, {kb} KB): open it in a web browser.	Eksporterede {path} ({n} billede, {kb} KB): åbn den i en webbrowser.|Eksporterede {path} ({n} billeder, {kb} KB): åbn den i en webbrowser.
+@plural	Exported {path} ({n} frame, {layers} layers).|Exported {path} ({n} frames, {layers} layers).	Eksporterede {path} ({n} billede, {layers} lag).|Eksporterede {path} ({n} billeder, {layers} lag).
+@plural	Folder · {n} item|Folder · {n} items	Mappe · {n} emne|Mappe · {n} emner
+@plural	Folder · {n} layer|Folder · {n} layers	Mappe · {n} lag|Mappe · {n} lag
+@plural	Group of {n} item|Group of {n} items	Gruppe med {n} emne|Gruppe med {n} emner
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	Samlede {n} bevægelsesmellemtoning til én — {undo} for at fortryde|Samlede {n} bevægelsesmellemtoninger til én — {undo} for at fortryde
+@plural	Moved {frames} {n} layer down — {undo} to undo|Moved {frames} {n} layers down — {undo} to undo	Flyttede {frames} {n} lag ned — {undo} for at fortryde|Flyttede {frames} {n} lag ned — {undo} for at fortryde
+@plural	Moved {frames} {n} layer up — {undo} to undo|Moved {frames} {n} layers up — {undo} to undo	Flyttede {frames} {n} lag op — {undo} for at fortryde|Flyttede {frames} {n} lag op — {undo} for at fortryde
+@plural	Moved {n} frame by {by} — {undo} to undo|Moved {n} frames by {by} — {undo} to undo	Flyttede {n} billede med {by} — {undo} for at fortryde|Flyttede {n} billeder med {by} — {undo} for at fortryde
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	Flyttede {n} egenskabsnøgleramme med {by} billeder — {undo} for at fortryde|Flyttede {n} egenskabsnøglerammer med {by} billeder — {undo} for at fortryde
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	Flyttede {n} egenskabsnøgleramme — {undo} for at fortryde|Flyttede {n} egenskabsnøglerammer — {undo} for at fortryde
+@plural	Paste {n} Filter|Paste {n} Filters	Indsæt {n} filter|Indsæt {n} filtre
+@plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	Indsat på plads på {n} nøglebillede. {undo} for at fortryde.|Indsat på plads på {n} nøglebilleder. {undo} for at fortryde.
+@plural	Pasted {n} frame — {undo} to undo|Pasted {n} frames — {undo} to undo	Indsatte {n} billede — {undo} for at fortryde|Indsatte {n} billeder — {undo} for at fortryde
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	Placerede {n} fil på {layer} ved billede {frame} — {undo} for at fortryde|Placerede {n} filer på {layer} ved billede {frame} — {undo} for at fortryde
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	Placerede {n} fil på {layer} ved billede {frame}, på et nyt nøglebillede — {undo} for at fortryde|Placerede {n} filer på {layer} ved billede {frame}, på et nyt nøglebillede — {undo} for at fortryde
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	Placerede {n} fil på {layer} ved billede {frame}, midt i visningen — {undo} for at fortryde|Placerede {n} filer på {layer} ved billede {frame}, midt i visningen — {undo} for at fortryde
+@plural	Plays its {n}-frame timeline on a loop from when it appears.|Plays its {n}-frame timeline on a loop from when it appears.	Afspiller sin {n}-billedtidslinje i løkke fra det øjeblik, den dukker op.|Afspiller sin {n}-billedtidslinje i løkke fra det øjeblik, den dukker op.
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	Udgivelse annulleret efter {n} format|Udgivelse annulleret efter {n} formater
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	Udgiv det {n} format, der er slået til|Udgiv de {n} formater, der er slået til
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	Udgav {n} format ({files} filer)|Udgav {n} formater ({files} filer)
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	Udgav {n} format; {failed} mislykkedes. Rapporten forklarer hvorfor.|Udgav {n} formater; {failed} mislykkedes. Rapporten forklarer hvorfor.
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	Udgav {n} format; {skipped} sprunget over (se rapporten)|Udgav {n} formater; {skipped} sprunget over (se rapporten)
+@plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	Fjernede {n} billede — {undo} for at fortryde|Fjernede {n} billeder — {undo} for at fortryde
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	Erstattede {n} sted — {undo} for at fortryde|Erstattede {n} steder — {undo} for at fortryde
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	Erstattede {n} sted, lod {skipped} være, som det var — {undo} for at fortryde|Erstattede {n} steder, lod {skipped} være, som de var — {undo} for at fortryde
+@plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	Nulstil {n} ændret genvej til standard?|Nulstil {n} ændrede genveje til standard?
+@plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	Valgte {n} element på billederne mellem markørerne|Valgte {n} elementer på billederne mellem markørerne
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	Lærred · {tool}-værktøj · billede {frame} · {n} element valgt|Lærred · {tool}-værktøj · billede {frame} · {n} elementer valgt
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	Lærred · {tool}-værktøj · billede {frame} · {n} element valgt {on_layers}|Lærred · {tool}-værktøj · billede {frame} · {n} elementer valgt {on_layers}
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	Strakte mellemtoningen til {n} billede, med dens nøgler i forhold — {undo} for at fortryde|Strakte mellemtoningen til {n} billeder, med dens nøgler i forhold — {undo} for at fortryde
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	Benet flytter {n} punkt. {undo} for at fortryde striben.|Benet flytter {n} punkter. {undo} for at fortryde striben.
+@plural	The first {n} result|The first {n} results	Det første {n} resultat|De første {n} resultater
+@plural	The first {n} row|The first {n} rows	Den første {n} række|De første {n} rækker
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	Spændet er {n} billede langt — {undo} for at fortryde|Spændet er {n} billeder langt — {undo} for at fortryde
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	Tog {n} punkt fra benet; det følger {bound} punkter.|Tog {n} punkter fra benet; det følger {bound} punkter.
+@plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	en strøm, der kører i løkke over sit {n}-billedspænd|en strøm, der kører i løkke over sit {n}-billedspænd
+@plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	en strøm, inden for sit {n}-billedspænd|en strøm, inden for sit {n}-billedspænd
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	kører i løkke til filmens slutning, {n} billede til|kører i løkke til filmens slutning, {n} billeder til
+@plural	on {n} layer|on {n} layers	på {n} lag|på {n} lag
+@plural	played {n} time|played {n} times	afspillet {n} gang|afspillet {n} gange
+@plural	used {n} time|used {n} times	brugt {n} gang|brugt {n} gange
+@plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{first}–{last} af {n} lag|{first}–{last} af {n} lag
+@plural	{name} and {n} more|{name} and {n} more	{name} og {n} mere|{name} og {n} mere
+@plural	{n} command is scriptable with anima-cli|{n} commands are scriptable with anima-cli	{n} kommando kan scriptes med anima-cli|{n} kommandoer kan scriptes med anima-cli
+@plural	{n} day ago|{n} days ago	{n} dag siden|{n} dage siden
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} ease, i udjævningsmenuerne|{n} udjævninger, i udjævningsmenuerne
+@plural	{n} element|{n} elements	{n} element|{n} elementer
+@plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	{n} element i en ny mappe med {layers} lag med en maske.|{n} elementer i en ny mappe med {layers} lag med en maske.
+@plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	{n} element i en ny mappe med {layers} lag med {masks} masker.|{n} elementer i en ny mappe med {layers} lag med {masks} masker.
+@plural	{n} element on a new layer.|{n} elements on a new layer.	{n} element på et nyt lag.|{n} elementer på et nyt lag.
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	{n} element på billede {frame}|{n} elementer på billede {frame}
+@plural	{n} element {on_layers}|{n} elements {on_layers}	{n} element {on_layers}|{n} elementer {on_layers}
+@plural	{n} engine command — all available headless via anima-cli.|{n} engine commands — all available headless via anima-cli.	{n} motorkommando — alle tilgængelige uden grafik via anima-cli.|{n} motorkommandoer — alle tilgængelige uden grafik via anima-cli.
+@plural	{n} file|{n} files	{n} fil|{n} filer
+@plural	{n} format on|{n} formats on	{n} format til|{n} formater til
+@plural	{n} frame|{n} frames	{n} billede|{n} billeder
+@plural	{n} frame before and after the playhead|{n} frames before and after the playhead	{n} billede før og efter afspilningshovedet|{n} billeder før og efter afspilningshovedet
+@plural	{n} frame script doesn't run|{n} frame scripts don't run	{n} billedscript kører ikke|{n} billedscripts kører ikke
+@plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} billede · {secs} s|{n} billeder · {secs} s
+@plural	{n} h ago|{n} h ago	{n} t siden|{n} t siden
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} nøgle · {by} billeder → billede {frame}|{n} nøgler · {by} billeder → billede {frame}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	{n} nøglebillede-spænd på {name}|{n} nøglebillede-spænd på {name}
+@plural	{n} line|{n} lines	{n} linje|{n} linjer
+@plural	{n} min ago|{n} min ago	{n} min siden|{n} min siden
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	Yderligere {n} element vises ikke: vælg det på lærredet, eller brug Markér alt eller Find|Yderligere {n} elementer vises ikke: vælg dem på lærredet, eller brug Markér alt eller Find
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	Yderligere {n} spænd vises ikke: gå derhen med , og . eller Home og End|Yderligere {n} spænd vises ikke: gå derhen med , og . eller Home og End
+@plural	{n} plug-in installed|{n} plug-ins installed	{n} plugin installeret|{n} plugins installeret
+@plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	{n} plugin installeret; {failed} kunne ikke indlæses|{n} plugins installeret; {failed} kunne ikke indlæses
+@plural	{n} point|{n} points	{n} punkt|{n} punkter
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} punkt følger nu kun dette ben; det flytter {bound} punkter.|{n} punkter følger nu kun dette ben; det flytter {bound} punkter.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} punkt deler nu benet; det flytter {bound} punkter.|{n} punkter deler nu benet; det flytter {bound} punkter.
+@plural	{n} result|{n} results	{n} resultat|{n} resultater
+@plural	{n} row|{n} rows	{n} række|{n} rækker
+@plural	{n} second|{n} seconds	{n} sekund|{n} sekunder
+@plural	{n} silenced this session|{n} silenced this session	{n} tavs i denne session|{n} tavse i denne session
+@plural	{n} unused item selected|{n} unused items selected	{n} ubrugt emne valgt|{n} ubrugte emner valgt
+@plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} nøgleramme|{properties} · {n} nøglebilleder
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · {n} element valgt|{what} · {n} elementer valgt
+@plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Ánima lukkede ikke ordentligt sidst. Dette dokument havde ikke-gemte ændringer:|Ánima lukkede ikke ordentligt sidst. Disse dokumenter havde ikke-gemte ændringer:
+	? Help for {panel}	? Hjælp til {panel}
+	A bone ends on another symbol instance or a shape: release over the one it should move.	Et ben slutter på en anden symbolinstans eller en form: slip over den, det skal flytte.
+	A solid colour, from clear to opaque	En ensfarvet farve, fra gennemsigtig til uigennemsigtig
+	Add from File…	Tilføj fra fil…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	Tilføjede et ben fra formen til instansen: det følger formens ben. Træk ben eller instansen med Markeringsværktøjet for at posere dem sammen. {undo} for at fortryde.
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	Tilføjede et ben til formen: det flytter sig som en helhed. Træk fra dette bens ende inde i formen for at give det egne ben. {undo} for at fortryde.
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	Tilføjede et ben. Træk et ben eller en instans med Markeringsværktøjet for at posere armaturet. {undo} for at fortryde.
+	Added “{name}” to your commands	Tilføjede “{name}” til dine kommandoer
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	En assistent kan redigere dette dokument gennem en styreport på denne computer. Dens ændringer vises her med det samme og kan fortrydes som dine egne. Startet med --control; luk Ánima for at slå det fra.
+	Built on AniCraft, by the ArtCraft Team and its contributors.	Bygget på AniCraft af ArtCraft-teamet og dets bidragydere.
+	Built-in Presets	Indbyggede forudindstillinger
+	Character position	Tegnposition
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	Klik for at gå tilbage til dette trin · Ctrl+klik vælger det til Gem som kommando, Shift+klik et interval
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	Farvestop {stop} af {count} ved {at} %, alfa {alpha} %
+	Command {n}	Kommando {n}
+	Copied from Ánima	Kopieret fra Ánima
+	Copy a saved command someone shared into your commands	Kopiér en gemt kommando, som nogen har delt, til dine kommandoer
+	Ctrl+click steps to save them as a command	Ctrl+klik på trin for at gemme dem som en kommando
+	Delete this saved command's file (asks first)	Slet denne gemte kommandos fil (spørger først)
+	Deleted “{name}”	Slettede “{name}”
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	Træk vælger billeder. For at flytte et nøglebillede, klik på det først, og træk derefter.
+	Each object's centre	Hvert objekts centrum
+	Each object's own point	Hvert objekts eget punkt
+	Each selected object turns, scales and skews about the centre of its own box	Hvert valgt objekt drejer, skalerer og skæver om midten af sin egen boks
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	Hvert valgt objekt drejer, skalerer og skæver, hvor det står: et symbol eller en gruppe om sit registreringspunkt, alt andet om sit centrum
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	Hvert trin er et bånd i fyldets farve, svagere jo længere ude. Virker bedst på et fyld uden kontur.
+	Expand Fill	Udvid fyld
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	Fyldfarve: klik for at vælge farven og hvor klar den er. Hvert stop i en gradient har sin egen.
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	Fyld: klik for dens farve og hvor klar den er, eller en gradient- eller bitmap-fyld
+	First-line indent	Første linjes indrykning
+	Give it a key in Keyboard Shortcuts	Giv den en tast i Tastaturgenveje
+	Help for This	Hjælp til dette
+	Hide all layers	Skjul alle lag
+	Holds each key until the next one (no ease)	Holder hver nøgle indtil den næste (ingen udjævning)
+	How far the fill's edge moves, in stage pixels	Hvor langt fyldets kant flytter sig, i lærredspixels
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	Hvor mange bånd den bløde kant består af: flere er glattere, men der skal tegnes flere former
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	Hvor stærkt laget vises, i filmen og hver eksport. Dets tegning tones ud sammen, så overlappende dele ikke skinner igennem hinanden; en mappe toner lagene i den ud
+	How wide the soft edge is, in stage pixels	Hvor bred den bløde kant er, i lærredspixels
+	Indent	Indrykning
+	Inset	Indlæg
+	It runs on whatever is selected when you choose it in the Commands menu.	Det kører på det, der er valgt, når du vælger det i menuen Kommandoer.
+	Keep the picked steps as a command in the Commands menu, to run on any selection	Hold de valgte trin som en kommando i menuen Kommandoer, til at køre på ethvert valg
+	Layer opacity	Lagets uigennemsigtighed
+	Layer opacity (percent)	Lagets uigennemsigtighed (procent)
+	Left margin	Venstre margen
+	Lock all layers	Lås alle lag
+	Lock scale	Lås skala
+	Main menu	Hovedmenu
+	Manage Saved Commands	Administrér gemte kommandoer
+	Move “{name}” down	Flyt “{name}” ned
+	Move “{name}” up	Flyt “{name}” op
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	Ingen gemte kommandoer endnu. Vælg trin i panelet Historik (Ctrl+klik), og gem derefter Som kommando: de kører igen på valget som ét fortrydelsestrin.
+	No saved commands yet: pick steps in the History panel and Save As Command	Ingen gemte kommandoer endnu: vælg trin i panelet Historik og brug Gem som kommando
+	Number of steps	Antal trin
+	Opened the user guide at “{section}”	Åbnede brugervejledningen ved “{section}”
+	Opened the user guide's search in your browser	Åbnede brugervejledningens søgning i din browser
+	Or click anything on the stage to take its colour.	Eller klik på noget som helst på lærredet for at tage dets farve.
+	Pasted image	Indsat billede
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	Indsatte det kopierede billede ({w} × {h} px) — {undo} for at fortryde
+	Pick for Save As Command	Vælg for Gem som kommando
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	Vælg først de trin, der skal gemmes: Ctrl+klik dem i panelet Historik (Shift+klik vælger et interval).
+	Picked {colour} from the stage.	Valgte {colour} fra lærredet.
+	Pivot	Omdrejningspunkt
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	Forhåndsvisning gennem kamera er til, men kameralaget er skjult. Vis laget for at kigge igennem det.
+	Put the transformation point back at the centre	Læg transformationspunktet tilbage i midten
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	Fjernstyring er fra: port {port} er i brug eller ikke tilladt ({reason}). Er en anden Ánima allerede åben med fjernstyring?
+	Remote control is off: {reason}	Fjernstyring er fra: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	Fjernstyring er til, men dens token kunne ikke gemmes ({reason}); sæt ANIMA_CONTROL_TOKEN for assistenten.
+	Remote control on (port {port})	Fjernstyring til (port {port})
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	Fjerner benet og benene under det; det de flyttede, bliver, hvor det er, på et lag for sig
+	Rename “{name}”	Omdøb “{name}”
+	Reset Workspace	Nulstil arbejdsområde
+	Reset transformation point	Nulstil transformationspunkt
+	Resize the layer names and the frames	Ændr størrelsen på lagnavnene og billederne
+	Right margin	Højre margen
+	Run it on the selection (one undo step)	Kør den på markeringen (ét fortrydelsestrin)
+	Run “{name}”	Kør “{name}”
+	Save As Command	Gem som kommando
+	Save As Command…	Gem som kommando…
+	Saved command name	Navn på gemt kommando
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	Gemte kommandoer gemmes i en mappe på din computer: gem dem i desktop-appen.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	Gemte kommandoer er små JSON-filer: del en ved at sende den; Kommandoer › Kør kommando… kører en fil uden at tilføje den.
+	Saved “{name}”: find it at the end of the Commands menu	Gemte “{name}”: find den nederst i menuen Kommandoer
+	Search the User Guide	Søg i brugervejledningen
+	Shortcut for “{name}”	Genvej til “{name}”
+	Shortcut…	Genvej…
+	Show all layers	Vis alle lag
+	Show all layers as artwork	Vis alle lag som tegning
+	Show all layers as outlines	Vis alle lag som konturer
+	Show the built-in preset {name}	Vis den indbyggede forudindstilling {name}
+	Soften Fill Edges	Blød fyldkanter
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	Start et ben inde i en form, eller på en symbolinstans, og træk til den instans eller form, det flytter.
+	Steps	Trin
+	Stop {n}	Stop {n}
+	Stroke colour: click to pick the colour and how clear it is	Stregfarve: klik for at vælge farven og hvor klar den er
+	Stroke width: drag all the way down for a hairline	Stregbredde: træk helt ned for en hårlinje
+	Text: at the caret	Tekst: ved markøren
+	The characters differ here; it shows the first one's. A change applies to all of them	Tegnene er forskellige her; den viser det første. En ændring gælder for alle
+	The copied picture could not be pasted: {error}	Det kopierede billede kunne ikke indsættes: {error}
+	The fill grows by the distance; its corners round	Fyldet vokser med afstanden; dets hjørner runder af
+	The fill shrinks by the distance; its corners stay sharp	Fyldet skrumper med afstanden; dets hjørner bliver skarpe
+	The selected objects turn, scale and skew together, as one arrangement	De valgte objekter drejer, skalerer og skæver sammen, som ét arrangement
+	The soft edge is added round the fill	Den bløde kant tilføjes rundt om fyldet
+	The soft edge is taken from the fill, which keeps its size	Den bløde kant tages fra fyldet, som beholder sin størrelse
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	Transformationspunktet (den hvide cirkel, Fri transformation viser): det, denne instans drejer, skalerer og skæver om, på lærredet, her og i mellemtoninger. Træk cirklen med Fri transformation, eller sæt den her
+	The whole selection	Hele markeringen
+	Transform about	Transformér om
+	Transformation origin: {mode}.	Transformationsoprindelse: {mode}.
+	Transformation point X	Transformationspunkt X
+	Transformation point Y	Transformationspunkt Y
+	Type on the stage (or double-click the text); select characters to style them on their own	Skriv på lærredet (eller dobbeltklik på teksten); markér tegn for at give dem stil hver for sig
+	Unlock all layers	Lås alle lag op
+	Unpick Step	Fravælg trin
+	Unpick every step	Fravælg alle trin
+	Untick one to hide it from this menu	Fjern markeringen for at skjule den fra denne menu
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	Det, flere valgte objekter transformeres om, er. Giv Ændre › Transformér › Næste transformationsoprindelse en tast i genvejseditoren for at ændre det fra tastaturet.
+	What several selected objects are transformed about. {key} moves to the next choice.	Det, flere valgte objekter transformeres om. {key} flytter til det næste valg.
+	Where the characters link to in SVG and other exports; empty for no link	Hvor tegnene linker hen til i SVG og andre eksporter; tom for intet link
+	Yours	Dine
+	Zoom presets	Zoomforvalg
+	can't be kept: {why}	kan ikke beholdes: {why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file} er ikke en gemt kommando: {why}
+	{filter}: {colour}	{filter}: {colour}
+	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
+	{name} — Edited	{name} — redigeret
+	{row} · {percent} % opacity	{row} · {percent} % uigennemsigtighed
+	…	…

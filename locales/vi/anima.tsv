@@ -1,0 +1,2502 @@
+# Vietnamese (vi) interface catalog for Ánima.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+# See docs/catalog-format.md.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	$1 puts back a group	$1 đặt lại nhóm
+	// Type or paste a frame script	// Nhập hoặc dán skript khung hình
+	1 minute	1 phút
+	10 minutes	10 phút
+	100 %: as wide as it is tall. Less flattens the tip, for calligraphic strokes	100 %: rộng bằng cao. Thấp hơn sẽ làm phẳng đầu nét, dùng cho nét thư pháp
+	2 minutes	2 phút
+	30 seconds	30 giây
+	32-bit float	Số thực 32-bit
+	5 minutes	5 phút
+	9-Slice Scaling	Co giãn 9 lát (9-Slice)
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	Bài đăng 1080 × 1080 ở 30 khung/giây, dài 15 giây, có lề an toàn và đường chia ba trên lớp hướng dẫn
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	Story 1080 × 1920 ở 30 khung/giây, dài 15 giây, đánh dấu các vùng ứng dụng che phủ trên lớp hướng dẫn
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	Thẻ tiêu đề 1920 × 1080 ở 24 khung/giây, dài 10 giây, có vùng an toàn tiêu đề và dải phụ đề dưới trên lớp hướng dẫn
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Banner web 300 × 250 ở 24 khung/giây, dài 15 giây, vùng an toàn trên lớp hướng dẫn
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	Banner web 728 × 90 ở 24 khung/giây, dài 15 giây, vùng an toàn trên lớp hướng dẫn
+	A Lottie animation (JSON) for web and apps.	Hoạt ảnh Lottie (JSON) cho web và ứng dụng.
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	Ký hiệu đồ họa Miệng với mười hình miệng có nhãn để vẽ lại, đặt trên đường dẫn khuôn mặt
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	Quả bóng nảy trong 24 khung ở 24 khung/giây: các khung khóa đỉnh, chạm, méo, bật lại và cao nhất trên đường mặt đất và đường chiều cao
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	Tô bitmap không thể là bảng màu: bảng màu chỉ chứa màu và gradient.
+	A black stroke and a white fill	Nét đen và tô trắng
+	A bone ends on another symbol instance: release over the instance it should move.	Đầu xương nối vào thể hiện ký hiệu khác: thả chuột trên thể hiện mà nó cần di chuyển.
+	A broad stroke with a ragged, worn edge.	Nét rộng với mép sờn, nham nhám.
+	A change takes effect the next time Ánima starts.	Thay đổi sẽ có hiệu lực lần khởi động Ánima tiếp theo.
+	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	Thay đổi sẽ có hiệu lực lần khởi động Ánima tiếp theo. Nếu một cách không chạy được, Ánima sẽ thử cách tiếp theo.
+	A chisel-tipped marker of one width, whatever the pressure.	Bút dạ đầu vát có một độ rộng, bất kể áp lực.
+	A file with this name is already there. Replace it? This can't be undone.	Đã có tệp cùng tên. Thay thế? Thao tác này không thể hoàn tác.
+	A flat nib at 45°: thick and thin strokes by direction.	Ngòi phẳng 45°: nét dày và mỏng theo hướng.
+	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	Skript khung hình: chạy khi phim đang phát. Chọn cho một khung khóa trong bảng Hành động (F9)
+	A leaning pen paints wider, up to twice as wide lying flat	Bút nghiêng vẽ rộng hơn, tới gấp đôi khi nằm phẳng
+	A light touch already paints wide	Chạm nhẹ đã vẽ rộng
+	A line whose width you can shape with the Width tool.	Đường có độ rộng bạn có thể tạo hình bằng công cụ Độ rộng.
+	A list of actions, in order	Danh sách hành động, theo thứ tự
+	A menu entry of Ánima's name that Ánima didn't add is there; it is left as it is	Có một mục menu mang tên Ánima mà Ánima không thêm vào; mục này được giữ nguyên
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	Hạt giấy hiện qua lớp màu, như than trên giấy nhám. Hạt giấy đứng yên trên sân khấu nên các nét chồng lên nhau dùng chung nó
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	Mẫu như h.llo hoặc \\d+ (cú pháp regex của Rust; chạy theo thời gian tuyến tính)
+	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	Xương được ghim, và các xương mà nó treo vào, giữ nguyên khi bạn kéo các xương bên dưới
+	A recovery copy of your unsaved work. If Ánima closes unexpectedly, the next start offers it back.	Bản sao khôi phục công việc chưa lưu. Nếu Ánima đóng bất ngờ, lần khởi động tiếp theo sẽ đề nghị khôi phục.
+	A round brush that swells from a point and thins back to one.	Cọ tròn phình từ một điểm rồi thon lại.
+	A round eraser	Tẩy tròn
+	A round or oval tip	Đầu tròn hoặc bầu dục
+	A script runs only when all of it is in the ActionScript 3.0 subset Ánima runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	Skript chỉ chạy khi toàn bộ nằm trong tập con ActionScript 3.0 mà Ánima hỗ trợ: điều khiển dòng thời gian (stop, play, chuyển tới khung hoặc nhãn), trình lắng nghe chuột, trace, và đặt x, y, alpha, visible, rotation và scale trên các thể hiện có tên. Cho đến lúc đó, nó được giữ nguyên như đã viết và không chạy.
+	A short animation to look at and take apart	Hoạt ảnh ngắn để xem và mổ xẻ
+	A smooth inking line that follows a light touch and tapers at both ends.	Nét mực mượt theo cảm ứng nhẹ và thon ở hai đầu.
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	Nét mềm, rộng, hiện hạt giấy; theo độ nghiêng của bút.
+	A sound keeps at least one point	Âm thanh giữ ít nhất một điểm
+	A square eraser	Tẩy vuông
+	A square or flat tip	Đầu vuông hoặc phẳng
+	A template called “{name}” is in this category already: saving asks to replace it.	Mẫu tên “{name}” đã có trong danh mục này: lưu sẽ hỏi có thay thế không.
+	A thin line with short tapered ends; it takes a firm press to paint wide.	Nét mảnh có đầu thon ngắn; cần ấn mạnh để vẽ rộng.
+	ANIMA_STAGE_RENDERER is set, and it takes precedence over this choice.	ANIMA_STAGE_RENDERER đã được đặt, và được ưu tiên hơn lựa chọn này.
+	About Ánima	Giới thiệu về Ánima
+	ActionScript 1.0 & 2.0	ActionScript 1.0 & 2.0
+	ActionScript 3.0	ActionScript 3.0
+	Actions Panel	Bảng Hành động
+	Actions…	Hành động…
+	Actual size (100%)	Kích thước thực (100%)
+	Add Anchor Point	Thêm điểm neo
+	Add Bone	Thêm xương
+	Add Bone in Shape	Thêm xương trong hình
+	Add Camera	Thêm camera
+	Add Classic Motion Guide	Thêm đường dẫn chuyển động cổ điển
+	Add Colour Effect	Thêm hiệu ứng màu
+	Add Corner Point	Thêm điểm góc
+	Add Ease Point	Thêm điểm easing
+	Add Envelope Point	Thêm điểm đường bao
+	Add Guide…	Thêm đường dẫn…
+	Add Motion Path Point	Thêm điểm đường chuyển động
+	Add Shape Hint	Thêm gợi ý hình dạng
+	Add Swatch	Thêm bảng màu
+	Add Warp Mesh	Thêm lưới biến dạng
+	Add Warp Pin	Thêm ghim biến dạng
+	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	Thêm một điểm tại vị trí đối tượng ở khung {frame}, ghim vào đó: lúc này không có gì di chuyển, và đối tượng sẽ đi qua điểm đó bất kể đường dẫn được chỉnh thế nào
+	Add a shortcut	Thêm phím tắt
+	Add a shortcut for {action}	Thêm phím tắt cho {action}
+	Add a {property} keyframe at frame {frame}	Thêm khung khóa {property} tại khung {frame}
+	Add action	Thêm hành động
+	Add another shortcut	Thêm phím tắt khác
+	Add another shortcut for {action}	Thêm phím tắt khác cho {action}
+	Add camera	Thêm camera
+	Add colour stop	Thêm điểm màu
+	Add event	Thêm sự kiện
+	Add filter	Thêm bộ lọc
+	Add guide	Thêm đường dẫn
+	Add the copied filters after these	Thêm các bộ lọc đã sao chép sau những bộ này
+	Add the fill as a swatch	Thêm màu tô làm bảng màu
+	Add the presets in a filter preset file (.json)	Thêm các mẫu cài sẵn từ tệp mẫu bộ lọc (.json)
+	Add the stroke colour as a swatch	Thêm màu nét làm bảng màu
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	Thêm bảng màu từ tệp swatch (.json) hoặc bảng màu GIMP (.gpl)
+	Add to / remove from selection	Thêm vào / bỏ khỏi vùng chọn
+	Add to Applications Menu	Thêm vào menu ứng dụng
+	Add to Menu	Thêm vào menu
+	Add {what} to the Library	Thêm {what} vào Thư viện
+	Add {what} to “{folder}”	Thêm {what} vào “{folder}”
+	Add Ánima to your applications menu?	Thêm Ánima vào menu ứng dụng của bạn?
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	Đã thêm xương bên trong hình; các điểm của nó theo xương gần nhất. Kéo xương bằng công cụ Chọn để uốn, hoặc chỉnh điểm bằng công cụ Ràng buộc. {undo} để hoàn tác.
+	Added a camera. Drag on the stage to pan it, turn it with the round handle, zoom with the wheel. {undo} to undo.	Đã thêm camera. Kéo trên sân khấu để di chuyển, xoay bằng tay cầm tròn, phóng to bằng bánh xe. {undo} để hoàn tác.
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	Đã thêm đường dẫn. Kéo bằng công cụ Chọn để di chuyển, hoặc kéo trở lại thước để xóa. {undo} để hoàn tác.
+	Added a point to the motion path. {undo} to undo.	Đã thêm một điểm vào đường chuyển động. {undo} để hoàn tác.
+	Added a point. {undo} to undo.	Đã thêm một điểm. {undo} để hoàn tác.
+	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Đã thêm gợi ý hình dạng {letter}: kéo nó lên một cạnh ở đây, rồi lên cạnh tương ứng ở khung khóa cuối của tween.
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Đã thêm ký hiệu đồ họa “{name}” vào Thư viện. Kéo lên sân khấu để đặt.
+	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Đã thêm: menu sẽ khởi động AppImage này và mở các tệp .anima, .fla và .xfl của bạn
+	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Thêm vào giữa khung nhìn, trên lớp đang hoạt động (Enter, hoặc kéo lên sân khấu)
+	Adds the brushes in a brush set file to yours	Thêm các cọ trong tệp bộ cọ vào của bạn
+	Adjust Color	Điều chỉnh màu
+	Adjust colour	Điều chỉnh màu
+	Advertising	Quảng cáo
+	After	Sau
+	After colour	Màu sau
+	Agent / contributor guide	Hướng dẫn cho tác nhân / người đóng góp
+	Align centre	Căn giữa
+	Align on Multiple Frames	Căn chỉnh trên nhiều khung
+	Align to Stage On / Off	Căn theo sân khấu Bật / Tắt
+	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	Căn theo sân khấu thay vì khung bao của vùng chọn (một hình luôn căn theo sân khấu)
+	Align: to stage	Căn: theo sân khấu
+	Align: to the selection	Căn: theo vùng chọn
+	All scenes	Tất cả cảnh
+	Allow Smoothing	Cho phép làm mượt
+	Allow smoothing	Cho phép làm mượt
+	Alpha multiplier	Hệ số nhân alpha
+	Alpha offset	Độ lệch alpha
+	Alpha: 0 % is clear, 100 % opaque	Alpha: 0 % là trong suốt, 100 % là đục
+	Also morphs one shape into another	Đồng thời biến đổi hình này thành hình khác
+	Always Show Markers	Luôn hiện dấu đánh dấu
+	Always render off the UI thread. The window never waits; the picture can trail by a frame.	Luôn dựng hình ngoài luồng giao diện. Cửa sổ không bao giờ phải chờ; hình có thể chậm một khung.
+	Always snap	Luôn bắt dính
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	Vòng lặp 800 × 800 ở 24 khung/giây, dài 2 giây, đánh dấu khung đầu, giữa và cuối, cùng dấu chữ thập ở tâm
+	An animated GIF, with exact frame timing.	Ảnh GIF động, với thời gian khung chính xác.
+	An animated PNG: full colour and real transparency, for the web and chat apps.	PNG động: đủ màu và trong suốt thực, dùng cho web và ứng dụng chat.
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	WebP động, không mất dữ liệu: đủ màu và trong suốt thực, nhỏ hơn PNG.
+	An entry point of a frame-script plug-in (WebAssembly)	Điểm vào của plug-in skript khung hình (WebAssembly)
+	An export format: find it in File › Export	Một định dạng xuất: tìm trong Tệp › Xuất
+	An Ánima document, or an Animate .fla or .xfl	Tài liệu Ánima, hoặc tệp Animate .fla hoặc .xfl
+	Anchor Markers	Dấu neo
+	Animate each property on its own curve	Tạo hoạt ảnh từng thuộc tính trên đường cong riêng
+	Animate this span's object property by property	Tạo hoạt ảnh thuộc tính của đối tượng trong đoạn này theo từng thuộc tính
+	Animate this span's object property by property (edit the curves in the Motion Editor)	Tạo hoạt ảnh thuộc tính của đối tượng trong đoạn này theo từng thuộc tính (chỉnh đường cong trong Trình chỉnh chuyển động)
+	Animated GIF	GIF động
+	Animated PNG	PNG động
+	Animated WebP	WebP động
+	Animator	Trình tạo hoạt ảnh
+	Any colour: hue, saturation and brightness	Mọi màu: sắc độ, độ bão hòa và độ sáng
+	Applications Menu Status	Trạng thái menu ứng dụng
+	Applications menu	Menu ứng dụng
+	Applied the preset “{name}” — {undo} to undo	Đã áp dụng mẫu “{name}” — {undo} để hoàn tác
+	Apply Filter Preset	Áp dụng mẫu bộ lọc
+	Apply Style	Áp dụng kiểu
+	Apply Swatch	Áp dụng bảng màu
+	Apply a preset	Áp dụng mẫu cài sẵn
+	Apply to Fill	Áp dụng cho tô
+	Apply to Stroke	Áp dụng cho nét
+	Apply: {filters} (replaces the filters)	Áp dụng: {filters} (thay thế các bộ lọc)
+	Architecture philosophy	Triết lý kiến trúc
+	Armature	Khung xương
+	Armature layer	Lớp khung xương
+	Armatures	Khung xương
+	Arrow keys	Phím mũi tên
+	Artwork on Multiple Frames	Hình vẽ trên nhiều khung
+	Ascending: click for descending	Tăng dần: nhấp để giảm dần
+	Asset Warp	Biến dạng tài sản
+	At the centre of the view, on the active layer (Enter; or drag onto the stage)	Ở giữa khung nhìn, trên lớp đang hoạt động (Enter; hoặc kéo lên sân khấu)
+	Attach	Gắn
+	Attach Layer to Camera	Gắn lớp vào camera
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	Gắn lớp vào camera: lớp giữ nguyên vị trí trên màn hình khi camera di chuyển
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	Gắn lớp vào camera: lớp giữ nguyên vị trí trên màn hình khi camera di chuyển (tiêu đề, HUD)
+	Attach Text to Path	Gắn văn bản vào đường dẫn
+	Attach layer to camera	Gắn lớp vào camera
+	Attach to Path	Gắn vào đường dẫn
+	Attach to Path cancelled.	Đã hủy gắn vào đường dẫn.
+	Attach {layer} to camera	Gắn {layer} vào camera
+	Attach {name} to camera	Gắn {name} vào camera
+	Audio Scrubbing	Tua âm thanh
+	Audio scrubbing	Tua âm thanh
+	Autosave	Tự động lưu
+	Autosave Now	Tự động lưu ngay
+	Autosave after this many changes	Tự động lưu sau số thay đổi này
+	Autosave every	Tự động lưu mỗi
+	Autosave failed: {error}. Save your work to be safe; Ánima will keep trying.	Tự động lưu thất bại: {error}. Hãy lưu công việc để an toàn; Ánima sẽ tiếp tục thử.
+	Autosave is off on this system, so there is nothing to recover	Tự động lưu đang tắt trên hệ thống này, nên không có gì để khôi phục
+	Autosave is off: this system has no settings folder	Tự động lưu đang tắt: hệ thống này không có thư mục cài đặt
+	Autosave is off: {error}	Tự động lưu đang tắt: {error}
+	Back	Quay lại
+	Back to lines of text, where the text starts	Quay lại dòng văn bản, nơi văn bản bắt đầu
+	Back to the default ({keys})	Về mặc định ({keys})
+	Back to the document	Quay lại tài liệu
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	Về sân khấu như cũ: căn giữa, 100 %, không xoay, không hiệu ứng màu
+	Back to the straight path the X and Y curves trace	Về đường thẳng mà các đường cong X và Y vạch ra
+	Back to the theme's colours	Về màu của chủ đề
+	Back to the workspace as built or saved	Về không gian làm việc như khi dựng hoặc đã lưu
+	Back to this symbol	Quay lại ký hiệu này
+	Before	Trước
+	Before colour	Màu trước
+	Bend	Uốn
+	Bend Segment	Uốn đoạn
+	Bevel	Vát cạnh
+	Bevel highlight colour	Màu sáng của vát cạnh
+	Bevel offset	Độ lệch vát cạnh
+	Bevel shadow colour	Màu bóng của vát cạnh
+	Bind	Ràng buộc
+	Bind Points	Ràng buộc điểm
+	Bind Tool	Công cụ ràng buộc
+	Bind tool	Công cụ ràng buộc
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	Ràng buộc lại mọi điểm của hình với xương gần nhất, bỏ các thay đổi đã làm bằng công cụ Ràng buộc
+	Bit depth	Độ sâu bit
+	Bitmap fill	Tô bitmap
+	Bitmap fill: a Library image, tiled	Tô bitmap: ảnh trong Thư viện, lát gạch
+	Bitmap · {width}×{height}	Bitmap · {width}×{height}
+	Black and White	Đen và trắng
+	Blank Keyframe	Khung khóa trống
+	Blending	Pha trộn
+	Blue keys are pinned motion path points: drag one to move its point	Các khóa màu xanh là điểm đường chuyển động đã ghim: kéo một điểm để di chuyển nó
+	Blue multiplier	Hệ số nhân xanh dương
+	Blue offset	Độ lệch xanh dương
+	Blur X	Mờ X
+	Blur Y	Mờ Y
+	Bone	Xương
+	Bone Spring	Lò xo xương
+	Bone angle	Góc xương
+	Bone weight at the point	Trọng số xương tại điểm
+	Bone: {name}	Xương: {name}
+	Bottom 9-slice guide	Đường dẫn 9 lát dưới
+	Bounce	Nảy
+	Bouncing ball	Quả bóng nảy
+	Box	Hộp
+	Break Apart	Tách rời
+	Brush	Cọ
+	Brush Library	Thư viện cọ
+	Brush Presets	Mẫu cọ
+	Brush Size Down	Giảm kích thước cọ
+	Brush Size Up	Tăng kích thước cọ
+	Brush Stroke	Nét cọ
+	Brush angle	Góc cọ
+	Brush name	Tên cọ
+	Brush preset	Mẫu cọ
+	Brush roundness	Độ tròn cọ
+	Brush set	Bộ cọ
+	Brush size	Kích thước cọ
+	Brush size ({keys})	Kích thước cọ ({keys})
+	Brush size {size} px	Kích thước cọ {size} px
+	Brush smoothing	Làm mượt cọ
+	Built on Ánima, by the ArtCraft Team and its contributors.	Được xây dựng trên Ánima, bởi Nhóm ArtCraft và những người đóng góp.
+	Built-in	Có sẵn
+	Built-in workspaces can be reset but not deleted	Không gian làm việc có sẵn có thể đặt lại nhưng không thể xóa
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	Không gian làm việc có sẵn có thể đặt lại nhưng không thể xóa. Lưu không gian làm việc… sẽ thêm một cái của riêng bạn.
+	Button	Nút
+	Button (unnamed)	Nút (chưa đặt tên)
+	Button “{name}”	Nút “{name}”
+	Button: {name}	Nút: {name}
+	Buttons, movie clips and graphics	Nút, đoạn phim và đồ họa
+	CPU (GPU stopped)	CPU (GPU đã dừng)
+	CPU (GPU stopped; trying again soon)	CPU (GPU đã dừng; sẽ thử lại sớm)
+	CPU (GPU unavailable)	CPU (GPU không khả dụng)
+	CPU (reference)	CPU (tham chiếu)
+	CPU for {reason}	CPU cho {reason}
+	Camera	Camera
+	Camera Colour Effect	Hiệu ứng màu camera
+	Camera Info	Thông tin camera
+	Camera X	Camera X
+	Camera Y	Camera Y
+	Camera colour effect style	Kiểu hiệu ứng màu camera
+	Camera layer	Lớp camera
+	Camera rotation	Xoay camera
+	Camera view	Khung nhìn camera
+	Camera zoom	Phóng to camera
+	Can be distant	Có thể ở xa
+	Can't import {file}: {why}	Không thể nhập {file}: {why}
+	Can't open {file}: {why}	Không thể mở {file}: {why}
+	Cancelled	Đã hủy
+	Cap	Đầu nét
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	Số ô theo cạnh dài hơn của hình vẽ: nhiều hơn thì uốn mượt hơn, ít hơn thì nhanh hơn
+	Centre	Giữa
+	Chalk	Phấn
+	Changed the stroke's width. {undo} to undo.	Đã đổi độ rộng nét. {undo} để hoàn tác.
+	Changes apply to the selection and to new drawing.	Thay đổi áp dụng cho vùng chọn và nét vẽ mới.
+	Change…	Thay đổi…
+	Character turnaround	Xoay vòng nhân vật
+	Charcoal	Than củi
+	Check Frame Script	Kiểm tra skript khung hình
+	Check again	Kiểm tra lại
+	Check for Updates…	Kiểm tra cập nhật…
+	Checking for updates…	Đang kiểm tra cập nhật…
+	Choose a Library item.	Chọn một mục trong Thư viện.
+	Choose a font	Chọn phông chữ
+	Choose a font the document's text uses.	Chọn phông chữ mà văn bản trong tài liệu đang dùng.
+	Choose a preset	Chọn mẫu cài sẵn
+	Choose from the Library	Chọn từ Thư viện
+	Choose which points of the shape follow this bone	Chọn những điểm nào của hình sẽ theo xương này
+	Circ	Tròn
+	Class	Lớp
+	Classic Ease	Easing cổ điển
+	Classic Ease {strength}	Easing cổ điển {strength}
+	Classic ease strength	Độ mạnh easing cổ điển
+	Classic tween	Tween cổ điển
+	Clear Actions	Xóa hành động
+	Clear Frame Script	Xóa skript khung hình
+	Clear Keyframe	Xóa khung khóa
+	Clear Swatches	Xóa bảng màu
+	Clear on Multiple Frames	Xóa trên nhiều khung
+	Cleared keyframe — {undo} to undo	Đã xóa khung khóa — {undo} để hoàn tác
+	Clears every visible, unlocked layer at this frame, as double-clicking the Eraser tool does. You can undo it	Xóa mọi lớp hiển thị, không khóa tại khung này, giống như nhấp đúp công cụ Tẩy. Bạn có thể hoàn tác.
+	Click	Nhấp
+	Click a brush to draw with it in the Paint Brush.	Nhấp một cọ để vẽ bằng nó trong Cọ vẽ.
+	Click a brush to paint with it in the Brush.	Nhấp một cọ để sơn bằng nó trong Cọ.
+	Click a fill or an enclosed area to pour it.	Nhấp một vùng tô hoặc khu vực kín để đổ màu.
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	Nhấp vùng tô để lấy màu, gradient hoặc bitmap (rồi đổ bằng Xô sơn), hoặc đường để lấy màu, độ rộng và dạng (rồi áp dụng bằng Lọ mực). Khi đã chọn hình, kiểu vừa lấy sẽ áp lên chúng. Shift-nhấp chỉ lấy vào bảng màu còn lại.
+	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	Nhấp một khóa để đổi hoặc + để thêm; nhấp phải khóa để xóa. Thay đổi được lưu khi bạn làm.
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	Nhấp một hình hoặc bitmap để ghim (ghim đầu tiên phủ lên một lưới biến dạng). Kéo ghim để uốn hình quanh các ghim khác; chỉ có một ghim thì nó di chuyển. Nhấp ghim và nhấn Delete để xóa. Ghim được di chuyển ở khung khác sẽ tạo khóa, và các ghim tween.
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	Nhấp một hình hoặc bitmap bằng công cụ Biến dạng tài sản để ghim; kéo ghim để uốn quanh các ghim khác.
+	Click a shape to give it the current stroke colour and width.	Nhấp một hình để áp màu và độ rộng nét hiện tại cho nó.
+	Click a shape to give it this line.	Nhấp một hình để áp đường này cho nó.
+	Click a shape to set the text along its outline. Esc cancels.	Nhấp một hình để đặt văn bản dọc theo đường viền. Esc để hủy.
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	Nhấp một hình để hiện các điểm; trên bản vẽ đã gộp, hiện các điểm của mọi thứ nối với nó. Kéo điểm hoặc tay cầm để tạo hình lại (điểm chung di chuyển mọi hình có nó; tay cầm của điểm mượt vẫn thẳng hàng, Alt chỉ di chuyển một tay cầm); kéo đường hoặc vùng tô để di chuyển mọi thứ được nối. Shift thêm vào vùng chọn điểm, kéo trên khoảng trống để chọn điểm bằng khung, phím mũi tên đẩy nhẹ chúng. Nhấp đúp cạnh để thêm điểm, Delete xóa điểm, nhấp phải để biến điểm thành mượt hoặc góc. Các điểm của đường chuyển động được chỉnh tương tự (hai đầu vẫn giữ nguyên).
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	Nhấp một hình có tô gradient hoặc bitmap để hiện tay cầm. Kéo tâm để di chuyển vùng tô, hình vuông để đổi chiều rộng, hình tròn để đổi kích thước, núm để xoay (Shift: bước 15°) và, với gradient tròn, tam giác để di chuyển điểm tiêu. Tô bitmap còn có hình vuông cho chiều cao và hình thoi để nghiêng. Mỗi lần kéo là một bước hoàn tác.
+	Click a shape…	Nhấp một hình…
+	Click again to delete it; this can't be undone	Nhấp lần nữa để xóa; thao tác này không thể hoàn tác
+	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	Nhấp bên trong đường viền để tô (trên các đường của lớp), hoặc trên vùng tô để đổi màu. Kích thước khe hở đóng các lỗ nhỏ.
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	Nhấp đường cong để thêm điểm. Kéo điểm hoặc tay cầm; nhấp đúp điểm để chọn mượt hoặc góc, nhấp phải để xóa.
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	Nhấp đường cong để thêm điểm; kéo điểm và tay cầm. Phím: [ ] chọn điểm, mũi tên di chuyển, S mượt hoặc góc, + thêm, Delete xóa.
+	Click the movie to give it the keyboard	Nhấp vào phim để chuyển bàn phím cho nó
+	Click to add a colour stop	Nhấp để thêm điểm màu
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	Nhấp để thêm điểm màu. Kéo điểm để di chuyển, hoặc kéo ra khỏi thanh để xóa. Khi điểm đang được chọn, phím mũi tên di chuyển nó và Delete xóa.
+	Click to apply; drag to move; right-click for more.	Nhấp để áp dụng; kéo để di chuyển; nhấp phải để xem thêm.
+	Click to change · right-click to remove	Nhấp để đổi · nhấp phải để xóa
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle). Click the first point to close; Enter, Esc or a click on the last point finishes. Backspace removes the last point. Alt-click a selected shape, a merged drawing's line or a motion path to add a point to it. Points snap to points and lines while Snap to Objects is on.	Nhấp để đặt điểm góc, kéo để kéo tay cầm mượt (Alt di chuyển một tay cầm). Nhấp điểm đầu để đóng; Enter, Esc hoặc nhấp điểm cuối để kết thúc. Backspace xóa điểm cuối. Alt-nhấp một hình đã chọn, đường của bản vẽ gộp hoặc đường chuyển động để thêm điểm vào đó. Điểm bắt vào điểm và đường khi Bắt vào đối tượng đang bật.
+	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	Nhấp để chọn, kéo để di chuyển, kéo trên khoảng trống để chọn khung. Shift thêm vào vùng chọn.
+	Click to set the fill	Nhấp để đặt màu tô
+	Click to set the stroke	Nhấp để đặt nét
+	Click to type new text, or click text to edit it. Esc or a click elsewhere finishes. The options set the font, size and colour; double-click text with the Selection tool to edit it too.	Nhấp để gõ văn bản mới, hoặc nhấp văn bản để sửa. Esc hoặc nhấp chỗ khác để kết thúc. Các tùy chọn đặt phông, cỡ và màu; nhấp đúp văn bản bằng công cụ Chọn cũng để sửa.
+	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	Nhấp để phóng to, Alt-nhấp để thu nhỏ. Ctrl+bánh xe phóng ở bất kỳ đâu.
+	Clip Content Outside the Stage	Cắt nội dung ngoài sân khấu
+	Clip content outside the stage	Cắt nội dung ngoài sân khấu
+	Close Envelope	Đóng đường bao
+	Close Tab Group	Đóng nhóm thẻ
+	Close Window	Đóng cửa sổ
+	Close folder	Đóng thư mục
+	Close large gaps	Lấp khe hở lớn
+	Close medium gaps	Lấp khe hở vừa
+	Close small gaps	Lấp khe hở nhỏ
+	Close {panel}	Đóng {panel}
+	Code in a scripting language (such as an Animate document's ActionScript), kept with the document. ActionScript 3.0 runs when it uses only timeline control, mouse listeners, trace and instance properties	Mã bằng ngôn ngữ kịch bản (như ActionScript của tài liệu Animate), được giữ cùng tài liệu. ActionScript 3.0 chạy khi chỉ dùng điều khiển dòng thời gian, trình lắng nghe chuột, trace và thuộc tính thể hiện
+	Collapse All Folders	Thu gọn mọi thư mục
+	Collapse the Dock to Icons	Thu gọn thanh dock thành biểu tượng
+	Collapse to icons	Thu gọn thành biểu tượng
+	Colour Effect	Hiệu ứng màu
+	Colour effect	Hiệu ứng màu
+	Colour effect style	Kiểu hiệu ứng màu
+	Colour of the frames after the playhead	Màu của các khung sau đầu phát
+	Colour of the frames before the playhead	Màu của các khung trước đầu phát
+	Colour of {name}	Màu của {name}
+	Colour picker	Bộ chọn màu
+	Colour stop	Điểm màu
+	Colour stop position	Vị trí điểm màu
+	Colour stop {stop} of {count} at {at}%	Điểm màu {stop} trên {count} tại {at}%
+	Colour swatches	Bảng màu
+	Colour swatches and the document's swatches	Bảng màu và bảng màu của tài liệu
+	Colour to find	Màu cần tìm
+	Colour to replace with	Màu để thay thế
+	Colours	Màu sắc
+	Colours you mix or type show here	Màu bạn pha hoặc nhập sẽ hiện ở đây
+	Combine Objects	Kết hợp đối tượng
+	Command Palette…	Bảng lệnh…
+	Command palette	Bảng lệnh
+	Commands	Lệnh
+	Confirmations	Xác nhận
+	Constrain	Ràng buộc
+	Constrain rotation	Ràng buộc xoay
+	Constrain shape / 45° line	Ràng buộc hình / đường 45°
+	Context actions	Hành động ngữ cảnh
+	Control	Điều khiển
+	Convert Anchor Point	Chuyển điểm neo
+	Convert Anchor Points	Chuyển các điểm neo
+	Convert Ease Point	Chuyển điểm easing
+	Convert Motion Path Point	Chuyển điểm đường chuyển động
+	Convert to Symbol	Chuyển thành ký hiệu
+	Convert to Symbol…	Chuyển thành ký hiệu…
+	Copy All Filters	Sao chép mọi bộ lọc
+	Copy Ease	Sao chép easing
+	Copy Filter	Sao chép bộ lọc
+	Copy Filters	Sao chép các bộ lọc
+	Copy Frames	Sao chép khung
+	Copy on Multiple Frames	Sao chép trên nhiều khung
+	Corner radius	Bán kính góc
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	Góc sắc hơn mức này sẽ được vát: một điểm được vươn xa bao nhiêu, theo độ rộng nét
+	Could not make the archive: {e}	Không thể tạo kho nén: {e}
+	Could not open {name}: {e}	Không thể mở {name}: {e}
+	Could not restore {name}: {error}	Không thể khôi phục {name}: {error}
+	Could not save preferences: {e}	Không thể lưu tùy chọn: {e}
+	Couldn't check for updates: {error}	Không thể kiểm tra cập nhật: {error}
+	Create Classic Tween	Tạo tween cổ điển
+	Create Motion Tween	Tạo tween chuyển động
+	Create Shape Tween	Tạo tween hình dạng
+	Create new	Tạo mới
+	Create tween	Tạo tween
+	Credits	Ghi công
+	Cubic	Bậc ba
+	Current document	Tài liệu hiện tại
+	Current frame	Khung hiện tại
+	Custom Ease	Easing tùy chỉnh
+	Custom height	Chiều cao tùy chỉnh
+	Custom size	Kích thước tùy chỉnh
+	Custom width	Chiều rộng tùy chỉnh
+	Cut Frames	Cắt khung
+	Cut on Multiple Frames	Cắt trên nhiều khung
+	Dab spacing	Khoảng cách chấm
+	Dabs	Chấm
+	Damping	Giảm chấn
+	Dark (Graphite)	Tối (Than chì)
+	Dash	Nét đứt
+	Dash length	Độ dài nét đứt
+	Data font	Phông dữ liệu
+	Date added	Ngày thêm
+	Decision records (ADRs)	Bản ghi quyết định (ADR)
+	Default (bundled: {font})	Mặc định (đi kèm: {font})
+	Default ({font})	Mặc định ({font})
+	Default Swatches	Bảng màu mặc định
+	Delete Anchor Points	Xóa các điểm neo
+	Delete Ease Point	Xóa điểm easing
+	Delete Envelope Point	Xóa điểm đường bao
+	Delete Filter Preset	Xóa mẫu bộ lọc
+	Delete Guide	Xóa đường dẫn
+	Delete Motion Path Points	Xóa các điểm đường chuyển động
+	Delete Point	Xóa điểm
+	Delete Points	Xóa các điểm
+	Delete Preset	Xóa mẫu cài sẵn
+	Delete Saved Ease	Xóa easing đã lưu
+	Delete Scene	Xóa cảnh
+	Delete Sound	Xóa âm thanh
+	Delete Swatch	Xóa bảng màu
+	Delete Template	Xóa mẫu
+	Delete Unused Items	Xóa mục không dùng
+	Delete Unused Items…	Xóa mục không dùng…
+	Delete Width Point	Xóa điểm độ rộng
+	Delete for Good	Xóa vĩnh viễn
+	Delete layer	Xóa lớp
+	Delete or right-click; the ends stay	Nhấn Delete hoặc nhấp phải; hai đầu vẫn giữ nguyên
+	Delete template {name}	Xóa mẫu {name}
+	Delete the preset “{name}” (asks once more)	Xóa mẫu “{name}” (sẽ hỏi thêm một lần)
+	Delete the selected swatch	Xóa bảng màu đã chọn
+	Delete this autosaved copy	Xóa bản sao tự động lưu này
+	Delete this guide	Xóa đường dẫn này
+	Delete this keyframe's script	Xóa skript của khung khóa này
+	Delete this template and its picture (asks first)	Xóa mẫu này và ảnh của nó (sẽ hỏi trước)
+	Delete this workspace (asks with a second click)	Xóa không gian làm việc này (sẽ hỏi bằng lần nhấp thứ hai)
+	Delete whole fills and lines	Xóa nguyên các vùng tô và đường
+	Delete {axis} guide {n}	Xóa đường dẫn {axis} {n}
+	Delete “{name}”	Xóa “{name}”
+	Deleted layer — {undo} to undo	Đã xóa lớp — {undo} để hoàn tác
+	Deleted scene — {undo} to undo	Đã xóa cảnh — {undo} để hoàn tác
+	Deleted sound — {undo} to undo	Đã xóa âm thanh — {undo} để hoàn tác
+	Deleted the fill. {undo} to undo.	Đã xóa vùng tô. {undo} để hoàn tác.
+	Deleted the guide. {undo} to undo.	Đã xóa đường dẫn. {undo} để hoàn tác.
+	Deleted the line. {undo} to undo.	Đã xóa đường. {undo} để hoàn tác.
+	Deleted the preset “{name}”	Đã xóa mẫu “{name}”
+	Deletes the selected items and folders (Delete)	Xóa các mục và thư mục đã chọn (Delete)
+	Deleting a preset can't be undone	Xóa mẫu cài sẵn không thể hoàn tác
+	Depth key	Khóa độ sâu
+	Depth of {layer}	Độ sâu của {layer}
+	Depth works through the camera: deeper layers move and zoom less as it moves.	Độ sâu hoạt động qua camera: lớp sâu hơn di chuyển và phóng ít hơn khi camera di chuyển.
+	Descending: click for ascending	Giảm dần: nhấp để tăng dần
+	Deselected {name}	Đã bỏ chọn {name}
+	Designer	Nhà thiết kế
+	Desktop app (source)	Ứng dụng máy tính (mã nguồn)
+	DirectX 12	DirectX 12
+	Disable All	Tắt tất cả
+	Discard Autosaved Document	Bỏ tài liệu tự động lưu
+	Discard {name}…	Bỏ {name}…
+	Discarded the autosaved copy	Đã bỏ bản sao tự động lưu
+	Discarding deletes this work for good. This cannot be undone.	Bỏ sẽ xóa công việc này vĩnh viễn. Không thể hoàn tác.
+	Discard…	Bỏ…
+	Distribute Horizontal Centers	Phân bố tâm ngang
+	Distribute Vertical Centers	Phân bố tâm dọc
+	Dock	Gắn vào thanh
+	Dock Above the Stage	Gắn phía trên sân khấu
+	Dock Below the Stage	Gắn phía dưới sân khấu
+	Dock Left	Gắn bên trái
+	Dock Right	Gắn bên phải
+	Dock, float or close this panel	Gắn, thả nổi hoặc đóng bảng này
+	Document Info	Thông tin tài liệu
+	Document Settings	Cài đặt tài liệu
+	Document class	Lớp tài liệu
+	Document swatches (Window › Swatches)	Bảng màu tài liệu (Cửa sổ › Bảng màu)
+	Documents you open or save show here, with a picture of their first frame.	Tài liệu bạn mở hoặc lưu sẽ hiện ở đây, kèm ảnh khung đầu tiên.
+	Don't ask again this session	Không hỏi lại trong phiên này
+	Don't close gaps	Không lấp khe hở
+	Dot spacing	Khoảng cách chấm
+	Down: the button while it is pressed	Xuống: nút khi đang được nhấn
+	Downloading and verifying the update…	Đang tải và xác minh bản cập nhật…
+	Drag	Kéo
+	Drag Bone	Kéo xương
+	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Kéo góc hoặc cạnh để co giãn (Shift giữ tỉ lệ, Alt co giãn từ tâm), ngay ngoài góc để xoay (Shift bắt bước 15°), bên trong để di chuyển.
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	Kéo một khóa ngang để di chuyển theo thời gian, hoặc lên xuống để đổi giá trị; kéo tay cầm để tạo hình easing. Shift-nhấp chọn thêm khóa, Trái và Phải dịch chuyển mỗi khung. Nhấp đúp để thêm khóa.
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	Kéo lớp dọc đường ray, hoặc gõ độ sâu. Hình thoi tạo khóa độ sâu tại khung này.
+	Drag a panel's tab to dock it on any side, stack it with others or float it	Kéo thẻ bảng để gắn vào bất kỳ cạnh nào, xếp chồng với bảng khác hoặc thả nổi
+	Drag bones or instances with the Selection tool to pose; a pose at another frame keys it, and poses tween.	Kéo xương hoặc thể hiện bằng công cụ Chọn để tạo dáng; dáng ở khung khác sẽ tạo khóa, và các dáng tween.
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	Kéo xương bằng công cụ Chọn để uốn hình; dáng ở khung khác sẽ tạo khóa, và các dáng tween.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Kéo từ thể hiện ký hiệu này sang thể hiện khác để nối bằng xương (chúng chuyển sang lớp khung xương), hoặc kéo bên trong hình để vẽ xương trong đó (hình uốn theo xương); bắt đầu từ đầu xương để nối tiếp chuỗi. Nhấp xương để chọn. Tạo dáng khung xương bằng cách kéo xương hoặc thể hiện bằng công cụ Chọn.
+	Drag from the centre to draw a star or a polygon (Shape in the options).	Kéo từ tâm để vẽ ngôi sao hoặc đa giác (Hình dạng trong tùy chọn).
+	Drag on the stage to pan the camera, drag the round handle to turn it, and use the wheel to zoom (each drag is one undo step). Picking the tool adds a camera if the scene has none.	Kéo trên sân khấu để di chuyển camera, kéo tay cầm tròn để xoay, và dùng bánh xe để phóng (mỗi lần kéo là một bước hoàn tác). Chọn công cụ này sẽ thêm camera nếu cảnh chưa có.
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	Kéo lên sân khấu để thêm đường dẫn (Xem › Đường dẫn › Sửa đường dẫn để thêm theo vị trí)
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	Kéo trên hình để tô ảnh hưởng của xương này lên các điểm, hiển thị dạng bản đồ nhiệt: xanh là không, đỏ là toàn bộ. Tắt: nhấp hoặc chọn khung các điểm để ràng buộc
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	Kéo ghim bằng công cụ Biến dạng tài sản để uốn hình; ghim được di chuyển ở khung khác sẽ tạo khóa, và các ghim tween.
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	Kéo các tay cầm để uốn hình. Hình vuông di chuyển một góc, hình tròn uốn một cạnh.
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	Kéo thẻ để gắn bảng sang nơi khác, xếp chồng với bảng khác hoặc thả nổi
+	Drag to change the order (filters apply from the top down)	Kéo để đổi thứ tự (bộ lọc áp dụng từ trên xuống dưới)
+	Drag to choose how many frames onion skin shows before and after the playhead	Kéo để chọn số khung lớp khung mờ hiện trước và sau đầu phát
+	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	Kéo để chọn các khung lớp khung mờ hiển thị (cố định: chúng giữ nguyên khi đầu phát di chuyển)
+	Drag to dock the whole window; drag a tab to move one panel	Kéo để gắn cả cửa sổ; kéo thẻ để di chuyển một bảng
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	Kéo để vẽ đường bằng màu nét, có độ rộng theo áp lực bút và độ thon của cọ. Tạo hình sau đó bằng công cụ Độ rộng. [ và ] đổi kích thước; các tùy chọn đặt cọ và đường cong áp lực.
+	Drag to draw a line. Shift snaps to 45°.	Kéo để vẽ đường. Shift bắt theo 45°.
+	Drag to draw a rectangle. Shift draws a square.	Kéo để vẽ hình chữ nhật. Shift vẽ hình vuông.
+	Drag to draw an oval. Shift draws a circle.	Kéo để vẽ hình bầu dục. Shift vẽ hình tròn.
+	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	Kéo để vẽ tự do. Thanh tùy chọn đặt Làm mượt, Thẳng hóa hoặc Mực.
+	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	Kéo để tẩy đường và vùng tô vẽ khi tắt Vẽ đối tượng (đối tượng vẽ và ký hiệu được giữ lại). [ và ] đổi kích thước; các tùy chọn đặt hình dạng và chế độ tẩy, và Vòi xóa toàn bộ vùng tô hoặc đường bằng một cú nhấp. Nhấp đúp công cụ để tẩy mọi thứ trên sân khấu.
+	Drag to move the tools; click for more	Kéo để di chuyển các công cụ; nhấp để xem thêm
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	Kéo để sơn hình có tô bằng màu tô (một lần nhấp sơn một chấm). [ và ] đổi kích thước; các tùy chọn đặt cọ, hình dạng, áp lực, làm mượt và chế độ sơn.
+	Drag to pan the stage. Space works with any tool.	Kéo để di chuyển sân khấu. Phím Space hoạt động với mọi công cụ.
+	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	Điểm và vùng chọn được kéo sẽ bắt vào điểm, đường và cạnh vùng tô trong phạm vi 10 pixel (nam châm dưới các công cụ)
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	Kéo đầu phát sẽ phát một đoạn ngắn của âm thanh stream bên dưới. Âm lượng và tắt tiếng chỉ dùng khi phát: bản xuất giữ nguyên âm thanh.
+	Draw a line round the field and fill its box	Vẽ một đường quanh trường và tô hộp của nó
+	Draw onion frames as outlines only	Chỉ vẽ khung lớp khung mờ dưới dạng đường viền
+	Draw the grid over the artwork; off, it shows under it, on the stage	Vẽ lưới phía trên hình; tắt thì lưới hiện bên dưới, trên sân khấu
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	Vẽ hình của lớp dưới dạng đường viền theo màu của lớp, chỉ trên sân khấu (không bao giờ trong phim hoặc bản xuất)
+	Draw where each button answers the pointer (its Hit frame) over the movie	Vẽ vùng mà mỗi nút phản hồi con trỏ (khung Hit) lên trên phim
+	Draw without this colour	Vẽ mà không dùng màu này
+	Drawing	Vẽ
+	Drawing Object	Đối tượng vẽ
+	Drawing on {adapter}, straight into the window.	Đang vẽ trên {adapter}, trực tiếp vào cửa sổ.
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	Đang vẽ trên {adapter}, rồi sao chép vào cửa sổ (chậm hơn: thiết bị đồ họa của cửa sổ không thể chia sẻ).
+	Drawing, image or sound	Bản vẽ, ảnh hoặc âm thanh
+	Draws a regular polygon.	Vẽ một đa giác đều.
+	Draws a star.	Vẽ một ngôi sao.
+	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	Vẽ sân khấu bằng card đồ họa, và bằng CPU khi không có card nào làm được. Hình ảnh giống nhau trong cả hai trường hợp.
+	Drop	Thả
+	Drop at most {n} files at once	Thả tối đa {n} tệp cùng lúc
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	Thả bản vẽ, ảnh và âm thanh lên sân khấu hoặc khung của lớp để đặt, hoặc lên Thư viện để thêm
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	Thả {what} lên sân khấu hoặc khung của lớp để đặt, hoặc lên Thư viện để thêm
+	Drops of paint thrown either side of the stroke.	Các giọt sơn bắn ra hai bên nét.
+	Duplicate Scene	Nhân bản cảnh
+	Duplicate Swatch	Nhân bản bảng màu
+	Duplicate Symbol	Nhân bản ký hiệu
+	Duplicate the selected swatch	Nhân bản bảng màu đã chọn
+	Dynamic text	Văn bản động
+	Ease	Easing
+	Ease Properties Separately	Easing riêng từng thuộc tính
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	Đường cong easing, {count} điểm. [ và ] chọn điểm, mũi tên di chuyển, S làm mượt hoặc góc, + thêm một điểm, Delete xóa
+	Ease each property separately	Easing từng thuộc tính riêng
+	Ease point	Điểm easing
+	Eased separately: {groups}	Easing riêng: {groups}
+	Eases	Easing
+	Eases: pick them in a tween's ease menu	Easing: chọn trong menu easing của tween
+	Easing	Easing
+	Edit Document	Sửa tài liệu
+	Edit Ease…	Sửa easing…
+	Edit Envelope — {name}	Sửa đường bao — {name}
+	Edit Envelope: the volume of each channel over the sound's time	Sửa đường bao: âm lượng của từng kênh theo thời gian âm thanh
+	Edit Grid	Sửa lưới
+	Edit Grid…	Sửa lưới…
+	Edit Guides	Sửa đường dẫn
+	Edit Guides…	Sửa đường dẫn…
+	Edit Motion Path	Sửa đường chuyển động
+	Edit Multiple Frames	Sửa nhiều khung
+	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	Sửa nhiều khung di chuyển, biến đổi, căn chỉnh, xóa, sao chép và dán hình trên nhiều khung khóa; để làm việc này, hãy tắt nó và làm việc từng khung.
+	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	Sửa nhiều khung: các khung khóa nằm giữa dấu lớp khung mờ hiện đậm đầy đủ. Chọn và kéo hình để di chuyển trên tất cả; kéo dấu trên thước khung để chọn khung.
+	Edit Multiple Frames: {first}–{last}	Sửa nhiều khung: {first}–{last}
+	Edit Symbol	Sửa ký hiệu
+	Edit Symbols	Sửa ký hiệu
+	Edit Text	Sửa văn bản
+	Edit actions	Sửa hành động
+	Edit event	Sửa sự kiện
+	Edit script	Sửa skript
+	Edit sound envelope	Sửa đường bao âm thanh
+	Edit the ease: drag its points and handles	Sửa easing: kéo các điểm và tay cầm của nó
+	Edit the property curves	Sửa các đường cong thuộc tính
+	Edit the property curves and eases	Sửa các đường cong và easing của thuộc tính
+	Edit this saved ease	Sửa easing đã lưu này
+	Edit what it does on clicks and the pointer ({key})	Sửa hành động khi nhấp và con trỏ ({key})
+	Edits show immediately; heavy scenes render in the background with an outline preview.	Thay đổi hiện ngay; cảnh nặng được dựng ở nền với bản xem trước đường viền.
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	Tám dáng có nhãn trong 24 khung ở 24 khung/giây, trên đường mặt đất, hông và đầu
+	Elastic	Đàn hồi
+	Empty frame — press F7 for a blank keyframe	Khung trống — nhấn F7 để tạo khung khóa trống
+	Empty text	Văn bản trống
+	Enable All	Bật tất cả
+	Enable Filter	Bật bộ lọc
+	Enable Springs	Bật lò xo
+	Enable guides for 9-slice scaling	Bật đường dẫn cho co giãn 9 lát
+	Enable springs	Bật lò xo
+	End the name in .webm (VP9) or .mp4 (H.264). Ánima uses the ffmpeg on this computer.	Đặt tên kết thúc bằng .webm (VP9) hoặc .mp4 (H.264). Ánima dùng ffmpeg trên máy tính này.
+	Engine crates (source)	Các crate của engine (mã nguồn)
+	Enter applies · Esc cancels · one undo step	Enter áp dụng · Esc hủy · một bước hoàn tác
+	Enter confirms · Esc cancels	Enter xác nhận · Esc hủy
+	Enter saves · Esc cancels	Enter lưu · Esc hủy
+	Entry	Mục
+	Entry point	Điểm vào
+	Envelope	Đường bao
+	Envelope Point	Điểm đường bao
+	Erase Everything	Tẩy mọi thứ
+	Erase Everything…	Tẩy mọi thứ…
+	Erase Fills	Tẩy vùng tô
+	Erase Inside	Tẩy bên trong
+	Erase Lines	Tẩy đường
+	Erase Normal	Tẩy thường
+	Erase Selected Fills	Tẩy các vùng tô đã chọn
+	Erase mode	Chế độ tẩy
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	Đã tẩy đường và vùng tô. {undo} để hoàn tác. Ký hiệu và đối tượng vẽ được giữ lại: nhấp đúp một cái bằng công cụ Chọn để tẩy bên trong nó.
+	Erased. {undo} to undo.	Đã tẩy. {undo} để hoàn tác.
+	Eraser size	Kích thước tẩy
+	Eraser size ({keys})	Kích thước tẩy ({keys})
+	Eraser size {size} px	Kích thước tẩy {size} px
+	Erases fills only, leaving lines alone.	Chỉ tẩy vùng tô, giữ nguyên đường.
+	Erases lines and fills on the layer.	Tẩy đường và vùng tô trên lớp.
+	Erases lines only, leaving fills alone.	Chỉ tẩy đường, giữ nguyên vùng tô.
+	Erases only inside the fill where the stroke starts.	Chỉ tẩy bên trong vùng tô nơi nét bắt đầu.
+	Erases only the selected fills.	Chỉ tẩy các vùng tô đã chọn.
+	Esc cancels · click the red button to proceed	Esc hủy · nhấp nút đỏ để tiếp tục
+	Essentials	Thiết yếu
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	Làm đều phần ảnh hưởng của xương trên các điểm dưới cọ, làm dịu cạnh cứng giữa các xương
+	Event	Sự kiện
+	Events	Sự kiện
+	Every	Mỗi
+	Every edit renders before the next frame. Lowest latency; can stutter on very heavy scenes.	Mỗi thay đổi được dựng trước khung tiếp theo. Độ trễ thấp nhất; có thể giật ở cảnh rất nặng.
+	Every frame of every scene, in order	Mọi khung của mọi cảnh, theo thứ tự
+	Every frame of the movie	Mọi khung của phim
+	Every frame of the timeline	Mọi khung của dòng thời gian
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	Các khóa của mọi thuộc tính tại khung {frame}: nhấp để chọn, kéo để di chuyển theo thời gian
+	Every scene, and every symbol in the Library	Mọi cảnh, và mọi ký hiệu trong Thư viện
+	Every shortcut is back to the defaults.	Mọi phím tắt đã trở về mặc định.
+	Every symbol in the Library, with what is inside it	Mọi ký hiệu trong Thư viện, cùng nội dung bên trong
+	Exercise	Bài tập
+	Expand All Folders	Mở rộng mọi thư mục
+	Expand the Dock	Mở rộng thanh dock
+	Expand the dock	Mở rộng thanh dock
+	Export Animated GIF…	Xuất GIF động…
+	Export Animated PNG…	Xuất PNG động…
+	Export Animated WebP…	Xuất WebP động…
+	Export Audio…	Xuất âm thanh…
+	Export Brushes	Xuất cọ
+	Export Filter Presets	Xuất mẫu bộ lọc
+	Export Formats	Định dạng xuất
+	Export Frame as PNG…	Xuất khung dưới dạng PNG…
+	Export Frame as SVG…	Xuất khung dưới dạng SVG…
+	Export HTML Canvas…	Xuất HTML Canvas…
+	Export HTML canvas (one web page)	Xuất HTML canvas (một trang web)
+	Export Lottie Animation…	Xuất hoạt ảnh Lottie…
+	Export Lottie animation (JSON, for web and apps)	Xuất hoạt ảnh Lottie (JSON, cho web và ứng dụng)
+	Export PNG Sequence…	Xuất chuỗi PNG…
+	Export PNG sequence to folder	Xuất chuỗi PNG ra thư mục
+	Export Presets…	Xuất mẫu cài sẵn…
+	Export Sprite Sheet…	Xuất sprite sheet…
+	Export Swatches	Xuất bảng màu
+	Export Swatches…	Xuất bảng màu…
+	Export Video…	Xuất video…
+	Export animated GIF	Xuất GIF động
+	Export animated PNG (full colour, transparent)	Xuất PNG động (đủ màu, trong suốt)
+	Export animated WebP (lossless, transparent)	Xuất WebP động (không mất dữ liệu, trong suốt)
+	Export audio (the movie's soundtrack as a WAV)	Xuất âm thanh (nhạc nền của phim dưới dạng WAV)
+	Export cancelled: nothing was written	Đã hủy xuất: không ghi gì cả
+	Export frame as PNG	Xuất khung dưới dạng PNG
+	Export frame as SVG	Xuất khung dưới dạng SVG
+	Export sprite sheet (PNG + JSON frame map)	Xuất sprite sheet (PNG + bản đồ khung JSON)
+	Export swatches (a swatch file)	Xuất bảng màu (một tệp swatch)
+	Export the movie in this format	Xuất phim theo định dạng này
+	Export video (.webm or .mp4, made with your ffmpeg)	Xuất video (.webm hoặc .mp4, dùng ffmpeg của bạn)
+	Export with Plug-in…	Xuất với plug-in…
+	Export your brushes (a brush set file)	Xuất cọ của bạn (một tệp bộ cọ)
+	Export your filter presets (a preset file)	Xuất mẫu bộ lọc của bạn (một tệp mẫu)
+	Export {format}	Xuất {format}
+	Exported {path} ({secs} s).	Đã xuất {path} ({secs} s).
+	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	Đã xuất {path} ({secs} s). Không có âm thanh nào trong phạm vi đó, nên tệp không có tiếng.
+	Exported {path} ({size} KB)	Đã xuất {path} ({size} KB)
+	Extend	Mở rộng
+	Extra start gap	Khoảng trống bắt đầu thêm
+	Fade by Distance	Mờ dần theo khoảng cách
+	Fade in	Hiện dần
+	Fade left to right	Mờ dần từ trái sang phải
+	Fade out	Mờ dần
+	Fade right to left	Mờ dần từ phải sang trái
+	Failed	Thất bại
+	Falls from full volume to silence while it plays	Giảm từ âm lượng đầy đủ xuống im lặng khi đang phát
+	Farther	Xa hơn
+	Faucet	Vòi
+	Field height	Chiều cao trường
+	Field size	Kích thước trường
+	Field width	Chiều rộng trường
+	File dialogs	Hộp thoại tệp
+	File › Save as Template keeps the open document here, with a picture, to start from again.	Tệp › Lưu làm mẫu sẽ giữ tài liệu đang mở tại đây, kèm ảnh, để bắt đầu lại.
+	File › Start Screen brings it back	Tệp › Màn hình khởi động sẽ đưa nó trở lại
+	Files go beside the document, in {folder}	Tệp được lưu cạnh tài liệu, trong {folder}
+	Files go to your downloads (several as one ZIP).	Tệp được lưu vào thư mục tải xuống của bạn (nhiều tệp dưới dạng một ZIP).
+	Fill Colour	Màu tô
+	Fill bitmap	Tô bitmap
+	Fill colour	Màu tô
+	Fill colour picker	Bộ chọn màu tô
+	Fill colour: click to pick the colour shapes are filled with	Màu tô: nhấp để chọn màu tô cho hình
+	Fill on/off	Tô bật/tắt
+	Fill type: {kind}	Kiểu tô: {kind}
+	Fill: click for its colour, or a gradient or bitmap fill	Tô: nhấp để chọn màu, hoặc tô gradient hoặc bitmap
+	Filled the area. {undo} to undo.	Đã tô khu vực. {undo} để hoàn tác.
+	Fills	Vùng tô
+	Filter Presets	Mẫu bộ lọc
+	Filter blur	Làm mờ bộ lọc
+	Filter by name or key…	Lọc theo tên hoặc phím…
+	Filter colour	Màu bộ lọc
+	Filter fonts	Lọc phông
+	Filter fonts…	Lọc phông…
+	Filter offset	Độ lệch bộ lọc
+	Filter options	Tùy chọn bộ lọc
+	Filter options: copy, paste, enable, disable, remove	Tùy chọn bộ lọc: sao chép, dán, bật, tắt, xóa
+	Filter preset file	Tệp mẫu bộ lọc
+	Filter preset name	Tên mẫu bộ lọc
+	Filter presets: apply, save, rename, delete, import, export	Mẫu bộ lọc: áp dụng, lưu, đổi tên, xóa, nhập, xuất
+	Filter quality	Chất lượng bộ lọc
+	Filter shortcuts	Phím tắt bộ lọc
+	Filter strength	Cường độ bộ lọc
+	Filter type	Loại bộ lọc
+	Filters	Bộ lọc
+	Find Previous	Tìm trước
+	Firm	Chắc
+	First frame	Khung đầu
+	Fit Stage in Window	Vừa sân khấu vào cửa sổ
+	Fit in Window	Vừa cửa sổ
+	Fit in window	Vừa cửa sổ
+	Fit stage in window	Vừa sân khấu vào cửa sổ
+	Fits smooth curves to the stroke, keeping sharp corners.	Khớp đường cong mượt với nét, giữ các góc sắc.
+	Flat Calligraphy	Thư pháp phẳng
+	Float in a Window	Thả nổi trong cửa sổ
+	Focal point	Điểm tiêu
+	Focused point	Điểm được chọn
+	Fold Group	Thu gọn nhóm
+	Fold this panel group	Thu gọn nhóm bảng này
+	Folders and guide layers don't run actions. Pick another layer in the timeline.	Thư mục và lớp hướng dẫn không chạy hành động. Chọn lớp khác trên dòng thời gian.
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	Thư mục chứa lớp, không chứa khung. Ẩn hoặc khóa thư mục sẽ ẩn hoặc khóa mọi thứ bên trong; di chuyển lớp vào dưới nó bằng Lên và Xuống.
+	Follow system	Theo hệ thống
+	Follows	Theo sau
+	Follows the hand closely with little smoothing.	Theo sát tay với ít làm mượt.
+	Font to find	Phông cần tìm
+	Font to replace with	Phông để thay thế
+	Font “{name}” is not installed; using the bundled font	Phông “{name}” chưa được cài; đang dùng phông đi kèm
+	Font: Hack (MIT, Bitstream Vera)	Phông: Hack (MIT, Bitstream Vera)
+	Font: Noto Emoji (SIL OFL 1.1)	Phông: Noto Emoji (SIL OFL 1.1)
+	Font: Ubuntu Light (Ubuntu Font Licence 1.0)	Phông: Ubuntu Light (Ubuntu Font Licence 1.0)
+	Font: emoji-icon-font (MIT)	Phông: emoji-icon-font (MIT)
+	Formats	Định dạng
+	Frame Label	Nhãn khung
+	Frame label	Nhãn khung
+	Frame labels	Nhãn khung
+	Frame labels survive frames being added or moved	Nhãn khung được giữ lại khi thêm hoặc di chuyển khung
+	Frame number	Số khung
+	Frame rate	Tốc độ khung hình
+	Frame rate, and the time the last picture took to draw	Tốc độ khung hình và thời gian vẽ hình cuối cùng
+	Frame script	Skript khung hình
+	Frame script set — {undo} to undo	Đã đặt skript khung hình — {undo} để hoàn tác
+	Frame scripts and instance actions	Skript khung hình và hành động thể hiện
+	Frame to publish	Khung để xuất bản
+	Frame view	Chế độ xem khung
+	Frame view: frame width and row height	Chế độ xem khung: chiều rộng khung và chiều cao hàng
+	Frame zoom	Phóng khung
+	Frame zoom: frame width (Ctrl+wheel over the frames)	Phóng khung: chiều rộng khung (Ctrl+bánh xe trên các khung)
+	Frame {a}	Khung {a}
+	Frame {done} of {total}	Khung {done} trên {total}
+	Frame {frame}	Khung {frame}
+	Frame {frame} is empty on this layer. Add a blank keyframe ({key}) to give it actions.	Khung {frame} trống trên lớp này. Thêm khung khóa trống ({key}) để gán hành động.
+	Frame {frame} · point {anchor} of the motion path: drag to move the point	Khung {frame} · điểm {anchor} của đường chuyển động: kéo để di chuyển điểm
+	Frame {frame} · {layer} · {what}	Khung {frame} · {layer} · {what}
+	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	Khung {frame} · {seconds} s · X {x} Y {y} · {keys}
+	Frame {frame}: {label}	Khung {frame}: {label}
+	Frames	Khung
+	Frames farther from the playhead are fainter	Các khung xa đầu phát sẽ nhạt hơn
+	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	Các khung ở đây không chạy (dòng thời gian đồ họa và nút, lớp hướng dẫn); skript được giữ cùng tài liệu.
+	Frames in a grid on one PNG, with a JSON frame map beside it.	Các khung xếp lưới trên một PNG, kèm bản đồ khung JSON bên cạnh.
+	Frames of {name}	Các khung của {name}
+	Frames that repeat the one before are stored once, shown longer.	Các khung lặp lại khung trước được lưu một lần, hiển thị lâu hơn.
+	Frames {a}–{b}	Các khung {a}–{b}
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	Các góc nhìn trước, ba phần tư, bên và sau cạnh nhau, trên đường dẫn chiều cao đầu với tám đầu cao
+	Full HD video	Video Full HD
+	Full volume on both channels	Âm lượng tối đa trên cả hai kênh
+	GPU starting	GPU đang khởi động
+	Gap length	Độ dài khoảng trống
+	Gap size	Kích thước khe hở
+	Get Layer Properties	Lấy thuộc tính lớp
+	Give every property's segment at this frame this ease	Gán easing này cho đoạn của mọi thuộc tính tại khung này
+	Give the workspace a name	Đặt tên cho không gian làm việc
+	Glow options	Tùy chọn phát sáng
+	Go to	Đi tới
+	Go to First Frame	Đi tới khung đầu
+	Go to Found Item	Đi tới mục tìm được
+	Go to Frame	Đi tới khung
+	Go to Last Frame	Đi tới khung cuối
+	Go to Scene	Đi tới cảnh
+	Go to and play	Đi tới và phát
+	Go to and stop	Đi tới và dừng
+	Go to the next result	Đi tới kết quả tiếp theo
+	Go to the previous result	Đi tới kết quả trước
+	Gradient Bevel	Vát cạnh gradient
+	Gradient Glow	Phát sáng gradient
+	Gradient Transform	Biến đổi gradient
+	Gradient swatch: {name}	Bảng màu gradient: {name}
+	Gradient swatches	Bảng màu gradient
+	Gradient: add a colour stop	Gradient: thêm điểm màu
+	Graphic: missing	Đồ họa: bị thiếu
+	Graphic: {name}	Đồ họa: {name}
+	Graphics card (GPU)	Card đồ họa (GPU)
+	Green multiplier	Hệ số nhân xanh lá
+	Green offset	Độ lệch xanh lá
+	Grid colour	Màu lưới
+	Guide	Đường dẫn
+	Guide colour	Màu đường dẫn
+	Guide layer	Lớp hướng dẫn
+	Guided	Có hướng dẫn
+	Guides in this scene	Đường dẫn trong cảnh này
+	Guides x	Đường dẫn x
+	Guides y	Đường dẫn y
+	HD video	Video HD
+	HTML canvas	HTML canvas
+	Handles in line (S); off: a corner	Tay cầm thẳng hàng (S); tắt: góc
+	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	Nghe trong {time} ({why}). Mẫu được tạo hình theo thời gian này; sửa một mẫu sẽ chuyển nó sang Tùy chỉnh.
+	Hex colour	Mã màu hex
+	Hex colour: #rrggbb	Mã màu hex: #rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	Mã màu hex: #rrggbb, hoặc #rrggbbaa có alpha
+	Hide object	Ẩn đối tượng
+	High contrast	Tương phản cao
+	Highlight	Sáng
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	Hit: vùng phản hồi con trỏ, không bao giờ hiện (được vẽ đè lên các trạng thái khác khi bạn sửa chúng)
+	Horizontal Center	Tâm ngang
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	Đường dẫn ngang nằm ở y, đường dọc ở x, tính bằng pixel sân khấu từ góc trên trái
+	Horizontal ruler	Thước ngang
+	Horizontal spacing	Khoảng cách ngang
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	Di chuột qua nét để xem các điểm độ rộng. Kéo tay cầm của điểm để làm nét rộng hơn hoặc hẹp hơn tại đó (Alt: chỉ một bên), kéo chấm để trượt dọc theo, hoặc kéo bất kỳ đâu trên nét để thêm điểm. Nhấp một điểm và nhấn Delete để xóa.
+	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	Cách góc được nối: nhọn (Miter), bo tròn, hoặc cắt xéo (Bevel)
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	Các điểm sâu đến mức nào: gần 0 chúng là gai mảnh, ở 1 ngôi sao là đa giác đi qua các đầu nhọn.
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	Lớp này nằm sau sân khấu bao xa: qua camera, lớp sâu hơn di chuyển và phóng ít hơn, và vẽ phía sau các lớp gần hơn. Số âm là phía trước.
+	How far the joint has slid at the playhead, from where it was drawn	Khớp đã trượt bao xa tại đầu phát, tính từ vị trí ban đầu
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	Xương này di chuyển bao nhiêu điểm của hình. Chỉnh chúng bằng công cụ Ràng buộc
+	How much of the stroke swells from a point at its start	Nét phình ra từ một điểm ở đầu bao nhiêu
+	How much of the stroke thins to a point at its end	Nét thon lại thành một điểm ở cuối bao nhiêu
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	Mỗi chấm thay đổi trọng số ở tâm cọ bao nhiêu, từ 1 đến 100; mờ dần về không ở mép
+	How much the stroke is smoothed: 0 follows the hand closely	Nét được làm mượt bao nhiêu: 0 theo sát tay
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	Xương này di chuyển điểm bao nhiêu, 0 đến 100 %; các xương khác của điểm chia phần còn lại
+	How open ends finish: flat at the end (None), rounded, or squared off past it	Đầu mở kết thúc thế nào: phẳng ở cuối (None), bo tròn, hoặc vuông qua điểm cuối
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	Dao động của lò xo tắt nhanh thế nào, 0 đến 100: 0 dao động mãi, 100 hấp thụ hết
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	Lò xo của xương cứng đến mức nào, 0 đến 100: 0 là không có lò xo; lò xo cứng hơn dao động nhanh hơn và trễ ít hơn
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	Độ rộng nét thay đổi dọc theo nét thế nào. Tạo hình bằng tay với công cụ Độ rộng (U).
+	Icons: Lucide (ISC)	Biểu tượng: Lucide (ISC)
+	If you don't save, your changes since the last save will be lost.	Nếu không lưu, các thay đổi từ lần lưu cuối sẽ bị mất.
+	If Ánima closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	Nếu Ánima đóng bất ngờ, lần khởi động tiếp theo sẽ đề nghị khôi phục. Bản sao nằm trong thư mục cài đặt, không bao giờ ghi đè tệp của bạn, và sẽ biến mất khi bạn lưu.
+	If Ánima has trouble starting, this start-up log says why (attach it to a bug report):	Nếu Ánima gặp sự cố khi khởi động, nhật ký khởi động này cho biết lý do (đính kèm vào báo lỗi):
+	Image added to the Library	Đã thêm ảnh vào Thư viện
+	Immediate	Ngay lập tức
+	Import Brushes	Nhập cọ
+	Import Dropped Files	Nhập các tệp đã thả
+	Import Filter Presets	Nhập mẫu bộ lọc
+	Import Presets…	Nhập mẫu cài sẵn…
+	Import Swatches	Nhập bảng màu
+	Import Swatches…	Nhập bảng màu…
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	Nhập một ảnh vào Thư viện trước (Tệp › Nhập › Nhập vào Thư viện), rồi tô bằng nó.
+	Import brushes (a brush set file)	Nhập cọ (một tệp bộ cọ)
+	Import filter presets (a preset file)	Nhập mẫu bộ lọc (một tệp mẫu)
+	Import swatches (a swatch file or a GIMP palette)	Nhập bảng màu (một tệp swatch hoặc bảng màu GIMP)
+	Import to Library…	Nhập vào Thư viện…
+	Import to Stage…	Nhập lên sân khấu…
+	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	Nhập vào thư viện (âm thanh WAV, OGG hoặc MP3; ảnh PNG hoặc JPEG)
+	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	Nhập lên sân khấu (SVG, PNG hoặc JPEG; WAV, OGG hoặc MP3 lên một lớp mới)
+	In	Vào
+	In Out	Vào Ra
+	In the browser: settings are kept in this site's storage	Trong trình duyệt: cài đặt được lưu trong bộ nhớ của trang này
+	In {folder}	Trong {folder}
+	Include sound	Bao gồm âm thanh
+	Include sounds	Bao gồm âm thanh
+	Ink	Mực
+	Ink Bottle	Lọ mực
+	Ink Pen	Bút mực
+	Inner	Trong
+	Input text	Văn bản nhập
+	Insert blank keyframe	Chèn khung khóa trống
+	Insert frame	Chèn khung
+	Insert keyframe	Chèn khung khóa
+	Inside and outside the edge	Trong và ngoài mép
+	Inside the artwork's edge	Bên trong mép hình
+	Inside the editor: a web page can't open a window of its own	Trong trình chỉnh sửa: trang web không thể mở cửa sổ riêng
+	Inside the editor: this system can't open another window for it	Trong trình chỉnh sửa: hệ thống này không thể mở cửa sổ khác cho nó
+	Install plug-in (.wasm file)	Cài plug-in (tệp .wasm)
+	Installed {name} {version} — find it in Commands › Plug-ins	Đã cài {name} {version} — tìm trong Lệnh › Plug-in
+	Installed: settings are kept in your user folder	Đã cài: cài đặt được giữ trong thư mục người dùng của bạn
+	Instance	Thể hiện
+	Instance Name	Tên thể hiện
+	Instance name	Tên thể hiện
+	Instance names	Tên thể hiện
+	Inter + Hack (fallback)	Inter + Hack (dự phòng)
+	Inter + JetBrains Mono (nodalia-fonts, {size} KB)	Inter + JetBrains Mono (nodalia-fonts, {size} KB)
+	Interface font	Phông giao diện
+	Interface scale	Tỉ lệ giao diện
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	Đây là dự án độc lập, không liên kết với hay được Adobe chứng thực. Phông và crate Rust đi kèm giữ giấy phép dễ dãi riêng, liệt kê bên dưới.
+	It takes a firm press to paint wide	Cần ấn mạnh để vẽ rộng
+	Item to find	Mục cần tìm
+	Item to replace with	Mục để thay thế
+	Its actions run on the timeline it is on: “this” is the main timeline.	Hành động của nó chạy trên dòng thời gian nơi nó đặt: “this” là dòng thời gian chính.
+	Join Motion	Nối chuyển động
+	Joint Limits	Giới hạn khớp
+	Joint Translation	Dịch chuyển khớp
+	Joint X translation	Dịch chuyển khớp X
+	Joint X translation maximum	Dịch chuyển khớp X tối đa
+	Joint X translation minimum	Dịch chuyển khớp X tối thiểu
+	Joint Y translation	Dịch chuyển khớp Y
+	Joint Y translation maximum	Dịch chuyển khớp Y tối đa
+	Joint Y translation minimum	Dịch chuyển khớp Y tối thiểu
+	Joint maximum angle	Góc khớp tối đa
+	Joint minimum angle	Góc khớp tối thiểu
+	Joint slide X	Trượt khớp X
+	Joint slide Y	Trượt khớp Y
+	Keep	Giữ
+	Keep a recovery copy of unsaved work	Giữ bản sao khôi phục công việc chưa lưu
+	Keep it at the top of the list	Giữ ở đầu danh sách
+	Keep the markers on their frames instead of moving them with the playhead	Giữ dấu trên khung của chúng thay vì di chuyển cùng đầu phát
+	Keep these filters under a name, for any document	Lưu các bộ lọc này dưới một tên, dùng cho mọi tài liệu
+	Keep these settings as a preset you can apply to any document	Lưu các cài đặt này thành mẫu để áp dụng cho mọi tài liệu
+	Keep this ease in the document, with the presets, for any tween	Giữ easing này trong tài liệu, cùng các mẫu, dùng cho mọi tween
+	Keeps step with the timeline it is on (looping options below)	Chạy theo dòng thời gian nơi nó đặt (các tùy chọn lặp bên dưới)
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	Giữ lại từ tài liệu Animate: một biến ActionScript 1.0 hoặc 2.0, không chạy ở đây
+	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	Đã giữ công việc tự động lưu. Tệp › Khôi phục tài liệu tự động lưu… sẽ đưa nó trở lại.
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	Được giữ nguyên như đã viết trong tài liệu. ActionScript 3.0 điều khiển dòng thời gian chạy trong Thử phim và khi xuất HTML canvas.
+	Kept with the document, but outside the ActionScript 3.0 subset Ánima runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	Được giữ cùng tài liệu, nhưng nằm ngoài tập con ActionScript 3.0 mà Ánima chạy (hoặc trên dòng thời gian không chạy skript). Các dòng Đầu ra đầu tiên cho biết lý do; bảng Hành động hiển thị từng lỗi tại chỗ.
+	Key the depth on this frame: the depth then tweens between keys	Tạo khóa độ sâu tại khung này: độ sâu sau đó được tween giữa các khóa
+	Keyboard shortcuts (this editor)	Phím tắt (trình chỉnh sửa này)
+	Keyframe	Khung khóa
+	Keyframe at {frame} · {frames} · {elements}	Khung khóa tại {frame} · {frames} · {elements}
+	Keyframes Only	Chỉ khung khóa
+	Keys go to the movie	Phím được gửi tới phim
+	Knockout	Cắt rỗng
+	Last frame	Khung cuối
+	Later keeps them: File › Recover Autosaved Documents… brings this back.	Để sau sẽ giữ chúng: Tệp › Khôi phục tài liệu tự động lưu… sẽ đưa lại.
+	Layer Colour	Màu lớp
+	Layer Depth	Độ sâu lớp
+	Layer Depths	Độ sâu lớp
+	Layer Height	Chiều cao lớp
+	Layer Properties	Thuộc tính lớp
+	Layer Type	Loại lớp
+	Layer Volume	Âm lượng lớp
+	Layer colour	Màu lớp
+	Layer colour as hex	Màu lớp dạng hex
+	Layer colour {hex}	Màu lớp {hex}
+	Layer colour: its outlines and its bar on the timeline	Màu lớp: đường viền và thanh của nó trên dòng thời gian
+	Layer depth	Độ sâu lớp
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	Độ sâu lớp thuộc các lớp của cảnh. Sửa tài liệu (Sửa › Sửa tài liệu) để đặt.
+	Layer height	Chiều cao lớp
+	Layer name	Tên lớp
+	Layer names	Tên lớp
+	Layer names, menus and dialog text read like this.	Tên lớp, menu và văn bản hộp thoại được hiển thị như thế này.
+	Layer volume	Âm lượng lớp
+	Layer {layer}	Lớp {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	Lớp {layer} · x {x}, y {y} · {w} × {h} px
+	Layers and frames	Lớp và khung
+	Leaderboard banner	Banner bảng xếp hạng
+	Left 9-slice guide	Đường dẫn 9 lát trái
+	Left channel	Kênh trái
+	Left channel volume	Âm lượng kênh trái
+	Left out {files}: {why}	Đã bỏ qua {files}: {why}
+	Legal compliance	Tuân thủ pháp lý
+	Length of each dash	Độ dài mỗi nét đứt
+	Length of each gap	Độ dài mỗi khoảng trống
+	Let it move down the list again	Cho phép nó di chuyển xuống danh sách lần nữa
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	Cho phép khớp trượt dọc trục x của thứ mà xương bắt đầu từ đó, để xương có thể kéo giãn ra khỏi nó. Khi tạo dáng, khớp chỉ trượt ở nơi việc xoay không tới được
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	Cho phép khớp trượt dọc trục y của thứ mà xương bắt đầu từ đó, để xương có thể kéo giãn ra khỏi nó. Khi tạo dáng, khớp chỉ trượt ở nơi việc xoay không tới được
+	Letter spacing	Khoảng cách chữ
+	Letters	Chữ
+	Library (top level)	Thư viện (cấp cao nhất)
+	Library folder	Thư mục Thư viện
+	Library name	Tên Thư viện
+	Library options	Tùy chọn Thư viện
+	Library: drop here for the top level	Thư viện: thả vào đây để đưa lên cấp cao nhất
+	Library…	Thư viện…
+	Licenses & Notices	Giấy phép và thông báo
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	Bảng xám nhạt và chữ tối, cho phòng sáng và mắt khó chịu với giao diện tối.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	Sáng hoặc tối giống các ứng dụng của hệ thống, và tương phản cao khi hệ thống yêu cầu tương phản cao hơn. Hiện tại nó đang yêu cầu, nên là tương phản cao.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	Sáng hoặc tối giống các ứng dụng của hệ thống, và tương phản cao khi hệ thống yêu cầu tương phản cao hơn. Hệ thống này không cho biết là sáng hay tối, nên dùng tối.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	Sáng hoặc tối giống các ứng dụng của hệ thống, và tương phản cao khi hệ thống yêu cầu tương phản cao hơn. Hệ thống của bạn hiện đang tối.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	Sáng hoặc tối giống các ứng dụng của hệ thống, và tương phản cao khi hệ thống yêu cầu tương phản cao hơn. Hệ thống của bạn hiện đang sáng.
+	Like Event, but not if the sound is already playing	Giống Sự kiện, nhưng không phát nếu âm thanh đang phát
+	Limit how far the joint slides, in every pose	Giới hạn khớp trượt bao xa, trong mọi dáng
+	Limit how far the joint turns, in every pose	Giới hạn khớp xoay bao xa, trong mọi dáng
+	Limits	Giới hạn
+	Limits X	Giới hạn X
+	Limits Y	Giới hạn Y
+	Line type	Kiểu đường
+	Line {line}, column {column}: {message}	Dòng {line}, cột {column}: {message}
+	Linear RGB	RGB tuyến tính
+	Linear gradient	Gradient tuyến tính
+	Linear gradient, {n} colours	Gradient tuyến tính, {n} màu
+	Linear gradient: colours along a line	Gradient tuyến tính: các màu dọc theo một đường
+	Lines written	Dòng đã ghi
+	Linkage class	Lớp liên kết
+	Linux / BSD	Linux / BSD
+	Lip-sync mouth chart	Bảng miệng đồng bộ môi
+	List Actions	Liệt kê hành động
+	List Frame Scripts	Liệt kê skript khung hình
+	List Library	Liệt kê Thư viện
+	List Templates	Liệt kê mẫu
+	List a colour effect style's properties here; keying one adds it to the tween	Liệt kê thuộc tính của kiểu hiệu ứng màu tại đây; tạo khóa một thuộc tính sẽ thêm nó vào tween
+	Load Default Swatches	Tải bảng màu mặc định
+	Lock Fill	Khóa tô
+	Lock fill	Khóa tô
+	Lock guides	Khóa đường dẫn
+	Lock {name}	Khóa {name}
+	Lock/Unlock Layer	Khóa/Mở khóa lớp
+	Locked guides can't be dragged; new ones can still be added	Đường dẫn bị khóa không thể kéo; vẫn có thể thêm đường dẫn mới
+	Logs	Nhật ký
+	Look in	Tìm trong
+	Loop	Lặp
+	Loop Playback	Phát lặp
+	Loop forever	Lặp mãi
+	Loop playback	Phát lặp
+	Looping	Lặp
+	Looping animation	Hoạt ảnh lặp
+	Lottie	Lottie
+	Lottie animation	Hoạt ảnh Lottie
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	Giảm mức xương di chuyển các điểm dưới cọ; các xương khác của chúng nhận phần còn lại
+	MP3	MP3
+	Main timeline frame	Khung dòng thời gian chính
+	Make Corner	Tạo góc
+	Make Smooth	Tạo mượt
+	Manage Plug-ins…	Quản lý plug-in…
+	Manage Workspaces	Quản lý không gian làm việc
+	Manage Workspaces…	Quản lý không gian làm việc…
+	Marker	Dấu
+	Markers	Dấu đánh dấu
+	Mask Type	Kiểu mặt nạ
+	Mask layer	Lớp mặt nạ
+	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	Lớp mặt nạ: các vùng tô của nó hiện các lớp bị che bên dưới. Khóa nó để ẩn đường viền.
+	Mask type	Kiểu mặt nạ
+	Masked	Bị che
+	Match case	Khớp chữ hoa/thường
+	Max characters	Số ký tự tối đa
+	Menus, panels and dialogs. Your documents, layer names and the command line stay as they are.	Menu, bảng và hộp thoại. Tài liệu, tên lớp và dòng lệnh của bạn giữ nguyên.
+	Merge Shapes	Gộp hình
+	Merge on Multiple Frames	Gộp trên nhiều khung
+	Mesh resolution	Độ phân giải lưới
+	Message	Thông báo
+	Metal	Kim loại
+	Middle-drag	Kéo bằng nút giữa
+	Miter	Miter
+	Miter limit	Giới hạn miter
+	Mix the colours in linear light: brighter, more even blends	Pha màu theo ánh sáng tuyến tính: pha trộn sáng hơn và đều hơn
+	Mixer	Bộ trộn
+	More…	Thêm…
+	Morph this keyframe's shapes into the next keyframe's	Biến đổi hình của khung khóa này thành hình của khung khóa kế tiếp
+	Morphs one shape into another	Biến đổi hình này thành hình khác
+	Most characters a viewer may type (0: no limit)	Số ký tự tối đa người xem có thể nhập (0: không giới hạn)
+	Motion Editor	Trình chỉnh chuyển động
+	Motion Tween	Tween chuyển động
+	Motion path start X	Điểm bắt đầu đường chuyển động X
+	Motion path start Y	Điểm bắt đầu đường chuyển động Y
+	Motion tween	Tween chuyển động
+	Motion tween: {property} at frame {frame}	Tween chuyển động: {property} tại khung {frame}
+	Mouse	Chuột
+	Move 9-Slice Guide	Di chuyển đường dẫn 9 lát
+	Move Armature	Di chuyển khung xương
+	Move Camera	Di chuyển camera
+	Move Ease Handle	Di chuyển tay cầm easing
+	Move Ease Point	Di chuyển điểm easing
+	Move Envelope Point	Di chuyển điểm đường bao
+	Move Filter	Di chuyển bộ lọc
+	Move Guide	Di chuyển đường dẫn
+	Move Handle	Di chuyển tay cầm
+	Move Keyframes	Di chuyển khung khóa
+	Move Layer Down	Chuyển lớp xuống
+	Move Layer Up	Chuyển lớp lên
+	Move Motion Path	Di chuyển đường chuyển động
+	Move Point	Di chuyển điểm
+	Move Points	Di chuyển các điểm
+	Move Property Keyframes	Di chuyển khung khóa thuộc tính
+	Move Scene Earlier	Chuyển cảnh lên trước
+	Move Scene Later	Chuyển cảnh ra sau
+	Move Shape Hint	Di chuyển gợi ý hình dạng
+	Move Spans	Di chuyển các đoạn
+	Move Swatch	Di chuyển bảng màu
+	Move Warp Pin	Di chuyển ghim biến dạng
+	Move colour stop	Di chuyển điểm màu
+	Move down	Di chuyển xuống
+	Move layer down	Chuyển lớp xuống
+	Move layer up	Chuyển lớp lên
+	Move on Multiple Frames	Di chuyển trên nhiều khung
+	Move property keyframes	Di chuyển khung khóa thuộc tính
+	Move the playhead between frames {first} and {last}, where the object moves along the path	Di chuyển đầu phát giữa khung {first} và {last}, nơi đối tượng di chuyển dọc theo đường dẫn
+	Move to	Chuyển đến
+	Move to Folder	Chuyển đến thư mục
+	Move up	Di chuyển lên
+	Move {filter}: drag, or {up} and {down}	Di chuyển {filter}: kéo, hoặc {up} và {down}
+	Moves from the left channel to the right while it plays	Chuyển từ kênh trái sang kênh phải khi đang phát
+	Moves from the right channel to the left while it plays	Chuyển từ kênh phải sang kênh trái khi đang phát
+	Moves, scales, rotates and recolours	Di chuyển, co giãn, xoay và đổi màu
+	Movie Explorer	Trình khám phá phim
+	Movie clip	Đoạn phim
+	Movie clip (unnamed)	Đoạn phim (chưa đặt tên)
+	Movie clip “{name}”	Đoạn phim “{name}”
+	Movie clip: {name}	Đoạn phim: {name}
+	Moving the object on the stage inside the span adds keys here	Di chuyển đối tượng trên sân khấu trong đoạn này sẽ thêm khóa tại đây
+	Multiline	Nhiều dòng
+	Multiline no wrap	Nhiều dòng không xuống dòng
+	Must be close	Phải gần
+	Mute	Tắt tiếng
+	Mute Sounds	Tắt tiếng âm thanh
+	Mute layer	Tắt tiếng lớp
+	Mute sounds	Tắt tiếng âm thanh
+	Mute sounds (while you work; exports keep their sound)	Tắt tiếng âm thanh (khi bạn làm việc; bản xuất vẫn giữ âm thanh)
+	Mute this layer's sounds (in playback and every export)	Tắt tiếng âm thanh của lớp này (khi phát và trong mọi bản xuất)
+	Mute {name}	Tắt tiếng {name}
+	Mute/Unmute Layer	Tắt/Bật tiếng lớp
+	My Templates	Mẫu của tôi
+	My templates	Mẫu của tôi
+	NOTICE	THÔNG BÁO
+	Name for the brush	Tên cho cọ
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	Đặt tên để gọi nó từ hành động (chữ, số và _). Các sự kiện của nó hoạt động mà không cần tên.
+	Nearer	Gần hơn
+	Never saved	Chưa từng lưu
+	New Folder	Thư mục mới
+	New Text	Văn bản mới
+	New document from the template “{name}”	Tài liệu mới từ mẫu “{name}”
+	New file	Tệp mới
+	New folder above the active layer (move layers in under it with Up and Down)	Thư mục mới phía trên lớp đang hoạt động (chuyển lớp vào dưới nó bằng Lên và Xuống)
+	New from Sample	Mới từ mẫu
+	New from Template…	Mới từ mẫu…
+	New from template {name}	Mới từ mẫu {name}
+	New guide direction	Hướng đường dẫn mới
+	New guide position	Vị trí đường dẫn mới
+	New layer	Lớp mới
+	New name for “{name}”	Tên mới cho “{name}”
+	New preset name	Tên mẫu mới
+	New shapes and text use these colours.	Hình và văn bản mới dùng các màu này.
+	New {name}, {size}	{name} mới, {size}
+	Next Frame	Khung tiếp theo
+	Next Panel	Bảng tiếp theo
+	Next Scene	Cảnh tiếp theo
+	Next frame	Khung tiếp theo
+	Next scene	Cảnh tiếp theo
+	No Ease	Không easing
+	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	Chưa có hành động nào. Thêm một hành động: Dừng tại khung sẽ giữ phim ở đó; khi nhấp nút thì có thể tiếp tục.
+	No autosaved work to recover	Không có công việc tự động lưu nào để khôi phục
+	No bone: the point stays where it was drawn	Không có xương: điểm giữ nguyên vị trí đã vẽ
+	No colour	Không màu
+	No ease: a steady speed	Không easing: tốc độ đều
+	No fill	Không tô
+	No fill. Choose a type above to fill again.	Không tô. Chọn một kiểu ở trên để tô lại.
+	No fonts found on this computer	Không tìm thấy phông nào trên máy tính này
+	No format is on in Publish Settings: turn one on first.	Không có định dạng nào được bật trong Cài đặt xuất bản: hãy bật một định dạng trước.
+	No frame labels yet: name a keyframe in Properties › Label	Chưa có nhãn khung: đặt tên cho một khung khóa trong Thuộc tính › Nhãn
+	No frame-script plug-ins are installed (Commands › Install Plug-in…)	Chưa cài plug-in skript khung hình nào (Lệnh › Cài plug-in…)
+	No panel to move to yet	Chưa có bảng nào để chuyển đến
+	No plug-ins installed yet	Chưa cài plug-in nào
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	Chưa cài plug-in nào. Plug-in là tệp WebAssembly (.wasm) thêm lệnh (bộ tạo, hiệu ứng vùng chọn), định dạng xuất và easing.
+	No points of the bone's shape inside the box.	Không có điểm nào của hình xương nằm trong khung.
+	No presets yet. Set up filters, then Save as Preset.	Chưa có mẫu nào. Thiết lập bộ lọc, rồi Lưu làm mẫu.
+	No property keyframes yet: move or change the object at a later frame to add some.	Chưa có khung khóa thuộc tính nào: di chuyển hoặc đổi đối tượng ở khung sau để thêm.
+	No recent files yet. Documents you open or save show here.	Chưa có tệp gần đây. Tài liệu bạn mở hoặc lưu sẽ hiện ở đây.
+	No sound: {error}	Không có âm thanh: {error}
+	No swatches. Add the current colour with +, or load the defaults from the menu.	Không có bảng màu. Thêm màu hiện tại bằng +, hoặc tải mặc định từ menu.
+	No symbols, images or sounds yet. Select artwork and press {convert} to make a symbol, or import an image or a sound with {import}.	Chưa có ký hiệu, ảnh hay âm thanh nào. Chọn hình vẽ và nhấn {convert} để tạo ký hiệu, hoặc nhập ảnh hay âm thanh bằng {import}.
+	No text uses a font yet	Chưa có văn bản nào dùng phông
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	Chưa có. Thêm một cái bên dưới, hoặc kéo từ thước (Xem › Thước).
+	None yet. Set up a brush in Properties, then save it below.	Chưa có. Thiết lập cọ trong Thuộc tính, rồi lưu bên dưới.
+	Not Now	Để sau
+	Not added: this AppImage is not in your applications menu	Chưa thêm: AppImage này không có trong menu ứng dụng
+	Not made yet	Chưa tạo
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	Không tẩy gì: trên sân khấu, Tẩy giữ lại ký hiệu. Nhấp đúp một ký hiệu bằng công cụ Chọn để tẩy bên trong nó.
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	Không tẩy gì: Tẩy giữ lại đối tượng vẽ. Nhấp đúp một đối tượng bằng công cụ Chọn để tẩy bên trong nó.
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	Không tẩy gì: Tẩy giữ lại ký hiệu và đối tượng vẽ. Nhấp đúp một cái bằng công cụ Chọn để tẩy bên trong nó.
+	Nothing erased: {why}. The eraser works on lines and fills drawn with Object Drawing off; drawing objects and symbols are kept.	Không tẩy gì: {why}. Tẩy hoạt động trên đường và vùng tô vẽ khi tắt Vẽ đối tượng; đối tượng vẽ và ký hiệu được giữ lại.
+	Nothing found	Không tìm thấy gì
+	Nothing matches the search.	Không có gì khớp với tìm kiếm.
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	Không sơn gì: Sơn bên trong chỉ sơn bên trong vùng tô nơi nét bắt đầu.
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	Không sơn gì: Sơn vùng chọn chỉ sơn bên trong các vùng tô đã chọn. Hãy chọn chúng bằng công cụ Chọn trước.
+	Nothing to erase: the visible, unlocked layers are empty at this frame.	Không có gì để tẩy: các lớp hiển thị, không khóa đều trống tại khung này.
+	Nothing to paint behind there: Paint Behind only paints empty areas.	Không có gì để sơn phía sau: Sơn phía sau chỉ sơn các vùng trống.
+	Nothing to show: turn on more Show buttons.	Không có gì để hiển thị: bật thêm các nút Hiện.
+	Nudge selection 1 px	Đẩy vùng chọn 1 px
+	Nudge selection 10 px	Đẩy vùng chọn 10 px
+	Number of points	Số điểm
+	Number of sides	Số cạnh
+	Object Drawing	Vẽ đối tượng
+	Object drawing	Vẽ đối tượng
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	Tắt: nó nổi bên trong trình chỉnh sửa. Trên Wayland, màn hình đặt cửa sổ, nên không thể mở ở vị trí cuối.
+	Off: it floats inside the editor. The window opens where it was last.	Tắt: nó nổi bên trong trình chỉnh sửa. Cửa sổ mở ở vị trí lần cuối.
+	Off: it plays once and stops on the last frame	Tắt: phát một lần rồi dừng ở khung cuối
+	Off: it plays the number of times you set, then stops on the last frame	Tắt: phát đủ số lần bạn đặt, rồi dừng ở khung cuối
+	Off: the movie shows at its stage size	Tắt: phim hiển thị ở kích thước sân khấu
+	Off: transparent	Tắt: trong suốt
+	Off: what is on them, straight under the scene	Tắt: nội dung nằm trên chúng, ngay dưới cảnh
+	Offset along the path	Độ lệch dọc theo đường dẫn
+	Ogg Vorbis	Ogg Vorbis
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	Cũ hơn và chậm hơn, nhưng hoạt động với hầu hết driver đồ họa. Sân khấu được vẽ bằng CPU hoặc bằng thiết bị đồ họa riêng.
+	On click	Khi nhấp
+	On pointer out	Khi con trỏ rời khỏi
+	On pointer over	Khi con trỏ di vào
+	On press	Khi nhấn
+	On release	Khi thả
+	On {event}: {actions}	Khi {event}: {actions}
+	On: a click deletes the whole fill or line under it. Off: drag to erase	Bật: một lần nhấp xóa toàn bộ vùng tô hoặc đường bên dưới. Tắt: kéo để tẩy
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	Bật: gradient hoặc bitmap được đổ theo vị trí nằm trên sân khấu, nên chạy xuyên qua các hình. Tắt: mỗi hình nhận nó vừa với khung riêng.
+	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	Bật: mỗi hình là một đối tượng riêng. Tắt: các hình cắt và gộp với những hình chúng chạm vào ({key})
+	One PNG per frame, in a folder.	Một PNG cho mỗi khung, trong một thư mục.
+	One frame as a PNG image.	Một khung dưới dạng ảnh PNG.
+	One frame as an SVG drawing.	Một khung dưới dạng bản vẽ SVG.
+	One strength: −100 eases in, +100 eases out	Một cường độ: −100 easing vào, +100 easing ra
+	One web page that plays the movie, buttons and actions included.	Một trang web phát phim, kèm nút và hành động.
+	Onion All	Lớp khung mờ tất cả
+	Onion Skin	Lớp khung mờ
+	Onion Skin Layer	Lớp khung mờ của lớp
+	Onion Skin On / Off	Lớp khung mờ Bật / Tắt
+	Onion Skin Options	Tùy chọn lớp khung mờ
+	Onion end marker	Dấu kết thúc lớp khung mờ
+	Onion skin	Lớp khung mờ
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	Lớp khung mờ đang tắt: bật ở tiêu đề dòng thời gian để xem các khung quanh đầu phát
+	Onion skin on every layer again	Lớp khung mờ trên mọi lớp trở lại
+	Onion skin on {name} only (Alt-click it again for every layer)	Lớp khung mờ chỉ trên {name} (Alt-nhấp lần nữa để áp dụng cho mọi lớp)
+	Onion skin options	Tùy chọn lớp khung mờ
+	Onion skin options: markers, outlines, colours	Tùy chọn lớp khung mờ: dấu, đường viền, màu
+	Onion skin this layer	Lớp khung mờ lớp này
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	Lớp khung mờ lớp này (Alt-nhấp: chỉ lớp này, nhấp lại: mọi lớp)
+	Onion skin {name}	Lớp khung mờ {name}
+	Onion start marker	Dấu bắt đầu lớp khung mờ
+	Onion {n}	Lớp khung mờ {n}
+	Onion-skin only the frames where a keyframe starts	Chỉ lớp khung mờ các khung nơi một khung khóa bắt đầu
+	Only a layer right under a mask layer can be masked	Chỉ lớp ngay dưới lớp mặt nạ mới có thể bị che
+	Only a layer right under a motion guide can be guided	Chỉ lớp ngay dưới đường dẫn chuyển động mới có thể được dẫn hướng
+	Only workspaces of your own can be renamed	Chỉ không gian làm việc của riêng bạn mới có thể đổi tên
+	Open document	Mở tài liệu
+	Open folder	Mở thư mục
+	Open it as unsaved work	Mở như công việc chưa lưu
+	Open or create a document first, then drop drawings, images and sounds on its stage	Hãy mở hoặc tạo tài liệu trước, rồi thả bản vẽ, ảnh và âm thanh lên sân khấu của nó
+	Open {label}	Mở {label}
+	Open {name}	Mở {name}
+	Open {name} (you'll be asked about unsaved changes)	Mở {name} (bạn sẽ được hỏi về thay đổi chưa lưu)
+	Open {name}, pinned	Mở {name}, đã ghim
+	Open-source 2D vector animation studio, written in Rust.	Xưởng hoạt ảnh vector 2D mã nguồn mở, viết bằng Rust.
+	OpenGL	OpenGL
+	Opened	Đã mở
+	Opened document	Tài liệu đã mở
+	Opened in your system's file viewer	Đã mở trong trình xem tệp của hệ thống
+	Opened the plug-ins folder	Đã mở thư mục plug-in
+	Opened the user guide in your browser	Đã mở hướng dẫn sử dụng trên trình duyệt
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	Mở… cũng mở các tệp Animate .fla và .xfl. Hoặc thả tài liệu vào bất kỳ đâu trên cửa sổ này.
+	Or after	Hoặc sau
+	Or drop a document anywhere on this window.	Hoặc thả tài liệu vào bất kỳ đâu trên cửa sổ này.
+	Orient to Path	Hướng theo đường dẫn
+	Orient to path	Hướng theo đường dẫn
+	Other language	Ngôn ngữ khác
+	Out	Ra
+	Outer	Ngoài
+	Outline Layer	Lớp đường viền
+	Outline colour	Màu đường viền
+	Outline {name}	Đường viền {name}
+	Outlines	Đường viền
+	Outside the artwork's edge	Bên ngoài mép hình
+	Over: the button with the pointer over it	Over: nút khi con trỏ nằm trên nó
+	Overflow	Tràn
+	PNG image	Ảnh PNG
+	PNG sequence	Chuỗi PNG
+	PNG sprite sheet	Sprite sheet PNG
+	Padding	Đệm
+	Page title	Tiêu đề trang
+	Paint Behind	Sơn phía sau
+	Paint Brush	Cọ vẽ
+	Paint Bucket	Xô sơn
+	Paint Fills	Sơn vùng tô
+	Paint Inside	Sơn bên trong
+	Paint Normal	Sơn thường
+	Paint Selection	Sơn vùng chọn
+	Paint Weights	Sơn trọng số
+	Paint mode	Chế độ sơn
+	Paints only empty areas, behind the lines and fills on the layer.	Chỉ sơn các vùng trống, phía sau đường và vùng tô trên lớp.
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	Chỉ sơn bên trong vùng tô nơi nét bắt đầu, giữ nguyên đường. Bắt đầu trên sân khấu trống, nó chỉ sơn vùng trống ở đó.
+	Paints only inside the selected fills, leaving lines alone.	Chỉ sơn bên trong các vùng tô đã chọn, giữ nguyên đường.
+	Paints over fills and empty areas, leaving lines alone.	Sơn đè lên vùng tô và vùng trống, giữ nguyên đường.
+	Paints over lines and fills on the layer.	Sơn đè lên đường và vùng tô trên lớp.
+	Pan with any tool	Di chuyển bằng mọi công cụ
+	Past its ends the gradient keeps its end colours	Vượt quá các đầu, gradient giữ màu đầu cuối của nó
+	Past its ends the gradient mirrors back and forth	Vượt quá các đầu, gradient phản chiếu qua lại
+	Past its ends the gradient starts again	Vượt quá các đầu, gradient bắt đầu lại
+	Paste Ease	Dán easing
+	Paste Filters	Dán bộ lọc
+	Paste Frames	Dán khung
+	Paste in Center	Dán vào giữa
+	Paste in Place	Dán tại chỗ
+	Paste in Place on Multiple Frames	Dán tại chỗ trên nhiều khung
+	Path start	Điểm bắt đầu đường dẫn
+	Pen Path	Đường bút
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	Áp lực bút (ngang) sang kích thước hoặc độ mờ của cọ (lên). Kéo một điểm để di chuyển, kéo chỗ khác để thêm, nhấp đúp điểm để xóa
+	Pen pressure sets the stroke's opacity (its average over the stroke)	Áp lực bút đặt độ mờ của nét (trung bình trên nét)
+	Pen pressure varies the size, from 10 % to the full size	Áp lực bút thay đổi kích thước, từ 10 % đến kích thước đầy đủ
+	Pencil Stroke	Nét bút chì
+	Performance & budgets	Hiệu năng & ngân sách
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	Chọn trước một xương của hình (nhấp vào), rồi kéo khung quanh các điểm cần di chuyển.
+	Pick a bone of a shape first (click it), then paint its weights.	Chọn trước một xương của hình (nhấp vào), rồi sơn trọng số của nó.
+	Pick a bone of this shape first (click it), then click the points it should move.	Chọn trước một xương của hình này (nhấp vào), rồi nhấp các điểm cần di chuyển.
+	Pick a key that has another key after it	Chọn một khóa có khóa khác phía sau
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	Chọn kích thước để bắt đầu hoạt ảnh mới, hoặc mở một hoạt ảnh bạn đã làm. Esc quay lại tài liệu.
+	Pick a template to start a new document from. Esc goes back to the document.	Chọn một mẫu để bắt đầu tài liệu mới. Esc quay lại tài liệu.
+	Pick any colour in Layer Properties	Chọn bất kỳ màu nào trong Thuộc tính lớp
+	Picked the bitmap fill.	Đã lấy tô bitmap.
+	Picked the fill {color}.	Đã lấy vùng tô {color}.
+	Picked the line {color}, {width} px.	Đã lấy đường {color}, {width} px.
+	Picked the linear gradient.	Đã lấy gradient tuyến tính.
+	Picked the radial gradient.	Đã lấy gradient tròn.
+	Picked {color} into the fill colour.	Đã lấy {color} vào màu tô.
+	Picked {color} into the stroke colour.	Đã lấy {color} vào màu nét.
+	Pin	Ghim
+	Pin Bone	Ghim xương
+	Pin Here	Ghim tại đây
+	Pin Motion Path Point	Ghim điểm đường chuyển động
+	Pin removed. {undo} to undo.	Đã xóa ghim. {undo} để hoàn tác.
+	Pin the motion path at this frame	Ghim đường chuyển động tại khung này
+	Pin to Frame {frame}	Ghim vào khung {frame}
+	Pin to Recent Files	Ghim vào tệp gần đây
+	Pinch	Bóp
+	Pinned	Đã ghim
+	Pinned files stay	Tệp đã ghim được giữ lại
+	Pinned point {anchor} to frame {frame}: the object passes it then. {undo} to undo.	Đã ghim điểm {anchor} vào khung {frame}: lúc đó đối tượng đi qua nó. {undo} để hoàn tác.
+	Pinned to Frame {frame}	Đã ghim vào khung {frame}
+	Pins	Ghim
+	Place Sound	Đặt âm thanh
+	Place on Stage	Đặt lên sân khấu
+	Place on Timeline	Đặt lên dòng thời gian
+	Place on stage	Đặt lên sân khấu
+	Place on timeline	Đặt lên dòng thời gian
+	Place on {layer}	Đặt lên {layer}
+	Place {what} on {layer} at frame {frame}	Đặt {what} lên {layer} tại khung {frame}
+	Play / Stop	Phát / Dừng
+	Play Test Movie in a window of its own	Phát Thử phim trong cửa sổ riêng
+	Play once	Phát một lần
+	Play the sound	Phát âm thanh
+	Play the sound with this envelope	Phát âm thanh với đường bao này
+	Playback	Phát lại
+	Playback volume	Âm lượng phát lại
+	Playback volume: {pct} %	Âm lượng phát lại: {pct} %
+	Playhead	Đầu phát
+	Playhead (frame ruler)	Đầu phát (thước khung)
+	Playing without sound: {e}	Đang phát không có âm thanh: {e}
+	Plays	Phát
+	Plays again and again: to the end of the movie (event) or of this span (stream)	Phát lặp đi lặp lại: đến cuối phim (sự kiện) hoặc của đoạn này (stream)
+	Plays in full from this keyframe, independent of the timeline	Phát đầy đủ từ khung khóa này, độc lập với dòng thời gian
+	Plays its own timeline on a loop, from when it appears	Phát dòng thời gian riêng theo vòng lặp, từ lúc nó xuất hiện
+	Plays on the left channel only	Chỉ phát trên kênh trái
+	Plays on the right channel only	Chỉ phát trên kênh phải
+	Plays the sound on its own	Phát âm thanh riêng
+	Plug-in	Plug-in
+	Plug-in eases	Easing plug-in
+	Plug-in · .{ext}	Plug-in · .{ext}
+	Plug-in · {by}	Plug-in · {by}
+	Plug-ins are installed into a folder on your computer: use the desktop app	Plug-in được cài vào một thư mục trên máy tính của bạn: hãy dùng ứng dụng máy tính
+	Plug-ins run sandboxed: they can change the open document through Ánima's commands, never your files. An export format only reads the frames; Ánima writes its file.	Plug-in chạy trong hộp cát: chúng chỉ có thể thay đổi tài liệu đang mở qua lệnh của Ánima, không bao giờ thay đổi tệp của bạn. Định dạng xuất chỉ đọc các khung; Ánima ghi tệp.
+	Plug-ins: {error}	Plug-in: {error}
+	Point size	Kích thước điểm
+	Point time	Thời gian điểm
+	Point value	Giá trị điểm
+	Point {anchor} is pinned to frame {frame}: pins keep the path's order	Điểm {anchor} được ghim vào khung {frame}: các ghim giữ thứ tự của đường dẫn
+	Point {anchor} shapes the path only again; the X and Y keyframes of frame {frame} go	Điểm {anchor} chỉ định hình đường dẫn trở lại; các khung khóa X và Y của khung {frame} sẽ bị bỏ
+	Point {index} of {count}	Điểm {index} trên {count}
+	Point {index} of {count}, {channel}: {level} % at {time}	Điểm {index} trên {count}, {channel}: {level} % tại {time}
+	Pointer out	Con trỏ rời khỏi
+	Pointer over	Con trỏ ở trên
+	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	Các điểm của đường chuyển động được ghim vào khung: đối tượng đi qua mỗi điểm đúng vào lúc đó, và các khung khóa X và Y tại đó là vị trí của nó. Hai đầu luôn được ghim. Di chuyển đối tượng trên sân khấu tại một khung sẽ ghim một điểm ở đó; với công cụ Chọn con (A), nhấp phải một điểm để ghim hoặc bỏ ghim.
+	PolyStar	Đa sao
+	Portable: everything is kept in the data folder beside Ánima	Di động: mọi thứ được giữ trong thư mục dữ liệu cạnh Ánima
+	Pose Armature	Tạo dáng khung xương
+	Pose Bone	Tạo dáng xương
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	Được tạo dáng bởi xương của nó: kéo bằng công cụ Chọn. Hiệu ứng màu, pha trộn và bộ lọc áp dụng cho mọi dáng của khung xương.
+	Position X	Vị trí X
+	Position Y	Vị trí Y
+	Position, rotation, scale, colour and filters each with their own ease	Vị trí, xoay, tỉ lệ, màu và bộ lọc, mỗi cái có easing riêng
+	Press	Nhấn
+	Press the new keys for {action}. Esc cancels.	Nhấn các phím mới cho {action}. Esc để hủy.
+	Pressed and released on it	Được nhấn và thả trên nó
+	Pressure as the pen measures it	Áp lực như bút đo được
+	Pressure curve	Đường cong áp lực
+	Preview Through Camera	Xem trước qua camera
+	Preview on the stage	Xem trước trên sân khấu
+	Preview through camera	Xem trước qua camera
+	Preview through camera is on; add a camera (the camera button on the timeline, or the Camera tool) to look through it.	Xem trước qua camera đang bật; thêm camera (nút camera trên dòng thời gian, hoặc công cụ Camera) để nhìn qua nó.
+	Previewing through the camera: artwork edits are paused. Turn off View › Preview Through Camera to edit.	Đang xem trước qua camera: chỉnh sửa hình vẽ bị tạm dừng. Tắt Xem › Xem trước qua camera để chỉnh sửa.
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	Đang xem trước qua camera: công cụ Chọn chọn và di chuyển hình vẽ ở đây; các công cụ khác phải chờ. Tắt Xem › Xem trước qua camera để vẽ.
+	Previous Frame	Khung trước
+	Previous Panel	Bảng trước
+	Previous Scene	Cảnh trước
+	Previous frame	Khung trước
+	Previous scene	Cảnh trước
+	Project Files	Tệp dự án
+	Project Files & Docs	Tệp dự án & Tài liệu
+	Project Files & Docs…	Tệp dự án & Tài liệu…
+	Project folder	Thư mục dự án
+	Properties…	Thuộc tính…
+	Property	Thuộc tính
+	Property Ease	Easing thuộc tính
+	Property Keyframe	Khung khóa thuộc tính
+	Property curves of the motion tween at the playhead (double-click a motion span)	Các đường cong thuộc tính của tween chuyển động tại đầu phát (nhấp đúp một đoạn chuyển động)
+	Property ease	Easing thuộc tính
+	Property keyframe	Khung khóa thuộc tính
+	Publish	Xuất bản
+	Publish Settings	Cài đặt xuất bản
+	Publish Settings…	Cài đặt xuất bản…
+	Publish report	Báo cáo xuất bản
+	Publish {format}	Xuất bản {format}
+	Published	Đã xuất bản
+	Publishing	Đang xuất bản
+	Publishing is already running	Đang xuất bản rồi
+	Publishing is running	Đang xuất bản
+	Punch	Đục lỗ
+	Put every shortcut back to the defaults	Đưa mọi phím tắt về mặc định
+	Put on {layer} at frame {frame}	Đặt lên {layer} tại khung {frame}
+	Put the panel back in the dock it came from	Đưa bảng về thanh dock nơi nó xuất phát
+	Put the panels back in the docks they came from	Đưa các bảng về thanh dock nơi chúng xuất phát
+	Put {what} on {layer}'s keyframe at frame {frame}	Đặt {what} lên khung khóa của {layer} tại khung {frame}
+	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	Đặt nó lên khung khóa của lớp đang hoạt động tại đầu phát (Enter, hoặc kéo lên sân khấu)
+	Quad	Bậc hai
+	Quart	Bậc bốn
+	Quickly start a new animation	Nhanh chóng bắt đầu hoạt ảnh mới
+	Quint	Bậc năm
+	Quit	Thoát
+	Quit Ánima	Thoát Ánima
+	Radial gradient	Gradient tròn
+	Radial gradient, {n} colours	Gradient tròn, {n} màu
+	Radial gradient: colours out from a centre	Gradient tròn: các màu tỏa ra từ tâm
+	Raises how much the bone moves the points under the brush	Tăng mức xương di chuyển các điểm dưới cọ
+	Raw Points	Điểm thô
+	Read times in frames	Đọc thời gian theo khung
+	Read times in seconds	Đọc thời gian theo giây
+	Reading the sound…	Đang đọc âm thanh…
+	Rebind All	Gán lại tất cả
+	Rebind all points	Gán lại tất cả điểm
+	Recent files	Tệp gần đây
+	Recoloured the fill. {undo} to undo.	Đã đổi màu vùng tô. {undo} để hoàn tác.
+	Recover Autosaved Documents…	Khôi phục tài liệu tự động lưu…
+	Recover unsaved work	Khôi phục công việc chưa lưu
+	Rectangle banner	Banner hình chữ nhật
+	Red multiplier	Hệ số nhân đỏ
+	Red offset	Độ lệch đỏ
+	Redid {action}	Đã làm lại {action}
+	Reflect	Phản chiếu
+	Regular expression	Biểu thức chính quy
+	Release	Thả
+	Release Text from Path	Gỡ văn bản khỏi đường dẫn
+	Releases	Bản phát hành
+	Reload Plug-ins	Tải lại plug-in
+	Remove All	Xóa tất cả
+	Remove All Hints	Xóa mọi gợi ý
+	Remove Bone	Xóa xương
+	Remove Camera	Xóa camera
+	Remove Depth Key	Xóa khóa độ sâu
+	Remove Filter	Xóa bộ lọc
+	Remove Frame	Xóa khung
+	Remove Hint {letter}	Xóa gợi ý {letter}
+	Remove Motion Path	Xóa đường chuyển động
+	Remove Pin	Xóa ghim
+	Remove Plug-in	Xóa plug-in
+	Remove Property Keyframe	Xóa khung khóa thuộc tính
+	Remove Shape Hint	Xóa gợi ý hình dạng
+	Remove Sound	Xóa âm thanh
+	Remove Transform	Xóa biến đổi
+	Remove Tween	Xóa tween
+	Remove Warp	Xóa biến dạng
+	Remove Warp Pin	Xóa ghim biến dạng
+	Remove bone	Xóa xương
+	Remove camera	Xóa camera
+	Remove colour stop	Xóa điểm màu
+	Remove event	Xóa sự kiện
+	Remove every swatch but black and white	Xóa mọi bảng màu trừ đen và trắng
+	Remove from Applications Menu	Xóa khỏi menu ứng dụng
+	Remove from Recent Files	Xóa khỏi tệp gần đây
+	Remove script	Xóa skript
+	Remove the depth key on this frame	Xóa khóa độ sâu tại khung này
+	Remove the {property} keyframe at frame {frame}	Xóa khung khóa {property} tại khung {frame}
+	Remove this action	Xóa hành động này
+	Remove this colour stop	Xóa điểm màu này
+	Remove this colour stop (or drag it off the bar)	Xóa điểm màu này (hoặc kéo ra khỏi thanh)
+	Remove tween	Xóa tween
+	Remove warp	Xóa biến dạng
+	Remove warp pin	Xóa ghim biến dạng
+	Remove {filter}	Xóa {filter}
+	Remove {filter} colour stop	Xóa điểm màu {filter}
+	Removed frame — {undo} to undo	Đã xóa khung — {undo} để hoàn tác
+	Removed shape hint {letter}. {undo} to undo.	Đã xóa gợi ý hình dạng {letter}. {undo} để hoàn tác.
+	Removed the actions — {undo} to undo	Đã xóa các hành động — {undo} để hoàn tác
+	Removed the click event — {undo} to undo	Đã xóa sự kiện nhấp — {undo} để hoàn tác
+	Removed the plug-in	Đã xóa plug-in
+	Removed the plug-in frame script — {undo} to undo	Đã xóa skript khung của plug-in — {undo} để hoàn tác
+	Removed the pointer out event — {undo} to undo	Đã xóa sự kiện con trỏ rời khỏi — {undo} để hoàn tác
+	Removed the pointer over event — {undo} to undo	Đã xóa sự kiện con trỏ ở trên — {undo} để hoàn tác
+	Removed the press event — {undo} to undo	Đã xóa sự kiện nhấn — {undo} để hoàn tác
+	Removed the release event — {undo} to undo	Đã xóa sự kiện thả — {undo} để hoàn tác
+	Removed the script — {undo} to undo	Đã xóa skript — {undo} để hoàn tác
+	Removed the width point. {undo} to undo.	Đã xóa điểm độ rộng. {undo} để hoàn tác.
+	Removed {name}	Đã xóa {name}
+	Removed Ánima from the applications menu. Add it again here any time.	Đã xóa Ánima khỏi menu ứng dụng. Bạn có thể thêm lại ở đây bất kỳ lúc nào.
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	Xóa xương và các xương bên dưới nó; các điểm của hình sẽ theo các xương còn lại
+	Removes the bone and the bones below it; their instances stay where they are, on a layer of their own	Xóa xương và các xương bên dưới nó; các thể hiện của chúng giữ nguyên vị trí, trên một lớp riêng
+	Removes the picked pin from every keyframe (Delete)	Xóa ghim đã chọn khỏi mọi khung khóa (Delete)
+	Remove…	Xóa…
+	Rename Brush	Đổi tên cọ
+	Rename Filter Preset	Đổi tên mẫu bộ lọc
+	Rename Layer	Đổi tên lớp
+	Rename Preset	Đổi tên mẫu
+	Rename Saved Ease	Đổi tên easing đã lưu
+	Rename Scene	Đổi tên cảnh
+	Rename Sound	Đổi tên âm thanh
+	Rename Swatch	Đổi tên bảng màu
+	Rename layer	Đổi tên lớp
+	Rename scene	Đổi tên cảnh
+	Renderer	Bộ dựng hình
+	Rendering	Dựng hình
+	Repeat or loop	Lặp lại hoặc vòng lặp
+	Replace All	Thay thế tất cả
+	Replace every result, as one step you can undo	Thay thế mọi kết quả, như một bước bạn có thể hoàn tác
+	Replace the current result, then go to the next	Thay thế kết quả hiện tại, rồi chuyển sang kết quả tiếp theo
+	Replace these swatches with a new document's set	Thay các bảng màu này bằng bộ của tài liệu mới
+	Replace with	Thay bằng
+	Replacement text	Văn bản thay thế
+	Requirements & technology	Yêu cầu & công nghệ
+	Reset all	Đặt lại tất cả
+	Reset all…	Đặt lại tất cả…
+	Reset camera	Đặt lại camera
+	Reset {action}	Đặt lại {action}
+	Reset “{name}”	Đặt lại “{name}”
+	Resize the dock above the stage	Đổi kích thước thanh dock phía trên sân khấu
+	Resize the dock below the stage	Đổi kích thước thanh dock phía dưới sân khấu
+	Resize the left dock	Đổi kích thước thanh dock bên trái
+	Resize the right-hand panels	Đổi kích thước các bảng bên phải
+	Resize {first} and {second}	Đổi kích thước {first} và {second}
+	Restart from frame 1 with the document as it is now ({key})	Bắt đầu lại từ khung 1 với tài liệu như hiện tại ({key})
+	Restore Autosaved Document	Khôi phục tài liệu tự động lưu
+	Restore {name}	Khôi phục {name}
+	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	Đã khôi phục “{name}” thành tài liệu mới (tệp trên đĩa mới hơn). Lưu để giữ lại.
+	Restored “{name}”. It isn't saved yet: Save to keep it.	Đã khôi phục “{name}”. Chưa được lưu: hãy Lưu để giữ lại.
+	Result {n} of {total}	Kết quả {n} trên {total}
+	Right 9-slice guide	Đường dẫn 9 lát phải
+	Right channel	Kênh phải
+	Right channel volume	Âm lượng kênh phải
+	Right-click	Nhấp phải
+	Rises from silence to full volume while it plays	Tăng từ im lặng đến âm lượng đầy đủ khi đang phát
+	Roadmap	Lộ trình
+	Rotate 90° CCW	Xoay 90° ngược chiều kim đồng hồ
+	Rotate 90° CW	Xoay 90° theo chiều kim đồng hồ
+	Rotate Camera	Xoay camera
+	Rough edge	Mép nhám
+	Round	Tròn
+	Round Taper	Thon tròn
+	Round dots spaced along the stroke.	Các chấm tròn cách đều dọc theo nét.
+	Rulers, Grid and Guides	Thước, lưới và đường dẫn
+	Run	Chạy
+	Run Plug-in	Chạy plug-in
+	Run the text along the path the other way, on its other side	Chạy văn bản dọc theo đường dẫn theo hướng ngược lại, ở phía bên kia
+	Runs in Test Movie and the HTML canvas export	Chạy trong Thử phim và khi xuất HTML canvas
+	Run…	Chạy…
+	Rust crates: licence inventory	Các crate Rust: danh mục giấy phép
+	SVG image	Ảnh SVG
+	Safety	An toàn
+	Same for all	Giống nhau cho tất cả
+	Sample animation	Hoạt ảnh mẫu
+	Sample rate	Tần số lấy mẫu
+	Save Brush	Lưu cọ
+	Save Ease	Lưu easing
+	Save Filter Preset	Lưu mẫu bộ lọc
+	Save Preset	Lưu mẫu cài sẵn
+	Save Template	Lưu mẫu
+	Save Workspace	Lưu không gian làm việc
+	Save Workspace…	Lưu không gian làm việc…
+	Save as	Lưu thành
+	Save as Preset…	Lưu thành mẫu cài sẵn…
+	Save changes to “{name}” before closing?	Lưu các thay đổi trong “{name}” trước khi đóng?
+	Save document as	Lưu tài liệu thành
+	Save it in this category	Lưu vào danh mục này
+	Save the document first: Publish writes its files beside it.	Hãy lưu tài liệu trước: Xuất bản sẽ ghi các tệp của nó bên cạnh.
+	Save the document first: files go beside it.	Hãy lưu tài liệu trước: các tệp sẽ được lưu bên cạnh nó.
+	Save these swatches as a swatch file (.json) for other documents	Lưu các bảng màu này thành tệp swatch (.json) để dùng cho tài liệu khác
+	Save your work and stop running tasks before installing an update.	Lưu công việc và dừng các tác vụ đang chạy trước khi cài bản cập nhật.
+	Saved documents and exports go where you type in the save box; a plain name lands in the folder Ánima was started from.	Tài liệu đã lưu và bản xuất được ghi vào nơi bạn nhập trong hộp lưu; tên đơn giản sẽ nằm trong thư mục Ánima được khởi động từ đó.
+	Saved ease name	Tên easing đã lưu
+	Saved ease “{name}”	Easing đã lưu “{name}”
+	Saved eases	Easing đã lưu
+	Saved the brush “{name}” to your brushes.	Đã lưu cọ “{name}” vào cọ của bạn.
+	Saved the preset “{name}”	Đã lưu mẫu “{name}”
+	Saved the template “{name}”. File › New from Template starts a document from it.	Đã lưu mẫu “{name}”. Tệp › Mới từ mẫu sẽ tạo tài liệu từ nó.
+	Saved {path}	Đã lưu {path}
+	Saved {path} to your downloads	Đã lưu {path} vào thư mục tải xuống
+	Saved:	Đã lưu:
+	Saves the brush in hand as one of yours (one with that name is replaced)	Lưu cọ đang dùng thành cọ của bạn (cọ cùng tên sẽ bị thay thế)
+	Scale X	Tỉ lệ X
+	Scale Y	Tỉ lệ Y
+	Scale height	Tỉ lệ chiều cao
+	Scale to the browser window	Co theo cửa sổ trình duyệt
+	Scale width	Tỉ lệ chiều rộng
+	Scale, turn and skew it with the Gradient Transform tool (F).	Co giãn, xoay và nghiêng bằng công cụ Biến đổi gradient (F).
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	Các thể hiện được co giữ nguyên các góc nằm ngoài đường dẫn, kéo giãn cạnh theo một chiều và phần giữa theo cả hai chiều (cho nút và bảng). Sửa ký hiệu để kéo các đường dẫn
+	Scanning installed fonts…	Đang quét các font đã cài…
+	Scatter	Rải
+	Scene	Cảnh
+	Screenshots	Ảnh chụp màn hình
+	Script	Skript
+	Script language	Ngôn ngữ skript
+	Scroll the timeline	Cuộn dòng thời gian
+	Scroll the timeline (or Shift+wheel anywhere over it)	Cuộn dòng thời gian (hoặc Shift+bánh xe ở bất kỳ đâu trên đó)
+	Search for	Tìm kiếm
+	Search the Library	Tìm trong Thư viện
+	Search the Movie Explorer	Tìm trong Trình khám phá phim
+	Seconds	Giây
+	Select All Frames	Chọn tất cả khung
+	Select Connected	Chọn các mục liên kết
+	Select Elements	Chọn phần tử
+	Select Layer	Chọn lớp
+	Select Parts	Chọn các phần
+	Select Unused Items	Chọn mục không dùng
+	Select a keyframe with a sound to edit its envelope	Chọn một khung khóa có âm thanh để sửa đường bao của nó
+	Select a tweened span to edit its ease	Chọn một đoạn tween để sửa easing của nó
+	Select an item to preview it	Chọn một mục để xem trước
+	Select at Point	Chọn tại điểm
+	Select one button or movie clip instance on the stage	Chọn một thể hiện nút hoặc đoạn phim trên sân khấu
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	Chọn một thể hiện nút hoặc đoạn phim trên sân khấu để gán sự kiện (đồ họa không thể có sự kiện: đặt Kiểu ký hiệu trong Thuộc tính).
+	Select some artwork first	Hãy chọn hình vẽ trước
+	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	Chọn đối tượng để xem đường dẫn của nó trên sân khấu. Kéo đường dẫn để uốn và kéo hai đầu để di chuyển chúng; {drag} đường dẫn hoặc đối tượng để di chuyển toàn bộ đường dẫn. Với công cụ Chọn con (A), kéo điểm và tay cầm, nhấp đúp đường dẫn để thêm điểm (hoặc Alt-nhấp bằng Bút), Delete xóa điểm, và nhấp phải để tạo mượt hoặc góc.
+	Selectable	Có thể chọn
+	Selected {name}	Đã chọn {name}
+	Selection Tool Target	Đối tượng của công cụ Chọn
+	Set Actions	Đặt hành động
+	Set Ease	Đặt easing
+	Set Frame Script	Đặt skript khung hình
+	Set Point Weight	Đặt trọng số điểm
+	Set Script Class	Đặt lớp skript
+	Set Tween Easing	Đặt easing cho tween
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	Đặt trong bộ chọn màu hoặc lấy bằng Ống hút. Chọn Đặc trong bộ chọn để tô lại bằng một màu.
+	Set property	Đặt thuộc tính
+	Shadow offset	Độ lệch bóng
+	Shadow options	Tùy chọn bóng
+	Shape Hints	Gợi ý hình dạng
+	Shape the curve point by point, save it, copy it to other tweens	Tạo hình đường cong từng điểm, lưu lại, sao chép sang các tween khác
+	Shape tween	Tween hình dạng
+	Short	Ngắn
+	Show Folder	Hiện thư mục
+	Show all again	Hiện tất cả lại
+	Show another bitmap from the Library here, keeping its position and transform	Hiện một bitmap khác từ Thư viện ở đây, giữ nguyên vị trí và biến đổi
+	Show another symbol here, keeping position, colour effect, filters and name	Hiện một ký hiệu khác ở đây, giữ nguyên vị trí, hiệu ứng màu, bộ lọc và tên
+	Show border	Hiện viền
+	Show grid	Hiện lưới
+	Show guides	Hiện đường dẫn
+	Show hit areas	Hiện vùng Hit
+	Show in the Movie Explorer	Hiện trong Trình khám phá phim
+	Show only the effect, not the artwork	Chỉ hiện hiệu ứng, không hiện hình vẽ
+	Show over objects	Hiện trên đối tượng
+	Show the keyframes between the markers at full strength, and select and move their artwork together	Hiện các khung khóa giữa các dấu với độ đậm đầy đủ, và chọn và di chuyển hình vẽ của chúng cùng lúc
+	Show the loading banner	Hiện banner tải
+	Show the markers on the frame ruler even when onion skin is off	Hiện dấu trên thước khung ngay cả khi lớp khung mờ tắt
+	Show the stage as the movie shows it (View › Preview Through Camera)	Hiện sân khấu như phim hiển thị (Xem › Xem trước qua camera)
+	Show the start screen	Hiện màn hình khởi động
+	Show the whole sound	Hiện toàn bộ âm thanh
+	Show this layer's frames around the playhead while onion skin is on	Hiện các khung của lớp này quanh đầu phát khi lớp khung mờ bật
+	Show this line in the script	Hiện dòng này trong skript
+	Show this screen when Ánima starts	Hiện màn hình này khi Ánima khởi động
+	Show {name}	Hiện {name}
+	Show/Hide Layer	Hiện/Ẩn lớp
+	Shown	Đã hiện
+	Shows its Up frame	Hiện khung Up của nó
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	Hiện các điểm của hình có xương: hình vuông theo một xương, tam giác theo nhiều xương. Nhấp một xương để xem các điểm nó di chuyển (được tô). Nhấp một điểm, hoặc kéo khung quanh các điểm, để chúng chỉ theo xương đó; Shift chia sẻ xương với các xương chúng đang theo, Ctrl lấy chúng khỏi xương đó. Bật Sơn trọng số trong Thuộc tính để sơn ảnh hưởng của xương: bật, tắt hoặc làm mượt, hiển thị dạng bản đồ nhiệt.
+	Side	Cạnh
+	Sides	Các cạnh
+	Silence this layer's sounds while you work and in every export	Làm im lặng âm thanh của lớp này khi bạn làm việc và trong mọi bản xuất
+	Sine	Sin
+	Single frame	Khung đơn
+	Single line	Một dòng
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	Sáu bảng 2 giây ở 1920 × 1080, đánh nhãn Bảng 1 đến 6, có vùng an toàn hành động và tiêu đề
+	Skipped	Đã bỏ qua
+	Slide X	Trượt X
+	Slide Y	Trượt Y
+	Smooth	Mượt
+	Smooth (bezier)	Mượt (bezier)
+	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	Làm mượt khi co giãn hoặc xoay; tắt sẽ giữ cạnh pixel cứng, dùng cho pixel art
+	Smoothing	Làm mượt
+	Snap Point	Điểm bắt dính
+	Snap accuracy	Độ chính xác bắt dính
+	Snap to Guides	Bắt vào đường dẫn
+	Snap to Objects	Bắt vào đối tượng
+	Snap to Pixels	Bắt vào pixel
+	Snap to grid	Bắt vào lưới
+	Snap to guides	Bắt vào đường dẫn
+	Snap to objects	Bắt vào đối tượng
+	Snapping	Bắt dính
+	Social	Mạng xã hội
+	Social square	Vuông mạng xã hội
+	Solid	Đặc
+	Solid colour	Màu đặc
+	Solid, dashed or dotted	Liền, đứt đoạn hoặc chấm
+	Some plug-ins could not be loaded: {list}	Một số plug-in không thể tải: {list}
+	Sound	Âm thanh
+	Sound Settings	Cài đặt âm thanh
+	Sound effect	Hiệu ứng âm thanh
+	Sound repeat	Lặp âm thanh
+	Sound sync	Đồng bộ âm thanh
+	Sound · {seconds} s	Âm thanh · {seconds} s
+	Sound, image or drawing	Âm thanh, ảnh hoặc bản vẽ
+	Sounds	Âm thanh
+	Sounds and bitmaps	Âm thanh và bitmap
+	Sounds on keyframes, and bitmaps	Âm thanh trên khung khóa, và bitmap
+	Space between the dots	Khoảng cách giữa các chấm
+	Spacing ↔	Khoảng cách ↔
+	Spacing ↕	Khoảng cách ↕
+	Span Length	Độ dài đoạn
+	Speed as pressure	Tốc độ như áp lực
+	Split Motion	Tách chuyển động
+	Split the motion tween in two at frame {frame} — {undo} to undo	Tách tween chuyển động thành hai tại khung {frame} — {undo} để hoàn tác
+	Spring	Lò xo
+	Spring damping	Giảm chấn lò xo
+	Spring strength	Độ mạnh lò xo
+	Springs	Lò xo
+	Sprite sheet	Sprite sheet
+	Square post	Bài vuông
+	Stack With	Xếp cùng với
+	Stage	Sân khấu
+	Stage Rendering	Dựng hình sân khấu
+	Stage colour	Màu sân khấu
+	Stage colour as background	Màu sân khấu làm nền
+	Stage height	Chiều cao sân khấu
+	Stage size	Kích thước sân khấu
+	Stage width	Chiều rộng sân khấu
+	Stage · previewing through the camera · {tool} tool · frame {frame}	Sân khấu · xem trước qua camera · công cụ {tool} · khung {frame}
+	Stage · {tool} tool · frame {frame}	Sân khấu · công cụ {tool} · khung {frame}
+	Stamp the tip as separate dabs along the stroke	Đóng đầu cọ thành các chấm rời dọc theo nét
+	Star point size	Kích thước đỉnh sao
+	Start	Bắt đầu
+	Start Screen	Màn hình khởi động
+	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Bắt đầu một xương bên trong hình, hoặc trên một thể hiện ký hiệu và kéo đến thể hiện mà nó di chuyển.
+	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Khởi động từ menu như mọi ứng dụng khác, và mở tệp .anima, .fla và .xfl bằng cách nhấp đúp. Chỉ thư mục dữ liệu của bạn thay đổi; Tùy chọn › Giới thiệu sẽ gỡ bỏ nó.
+	Starting the graphics card…	Đang khởi động card đồ họa…
+	Starting…	Đang khởi động…
+	Startup	Khởi động
+	Static text	Văn bản tĩnh
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	Văn bản tĩnh được vẽ theo bố cục. Skript đặt văn bản động khi phim đang phát; người xem gõ vào văn bản nhập.
+	Step one frame	Bước một khung
+	Stereo	Âm thanh nổi
+	Stop after the frame being made; formats not started don't run	Dừng sau khung đang được tạo; các định dạng chưa bắt đầu sẽ không chạy
+	Stop colour (this stop stays transparent)	Màu điểm dừng (điểm dừng này giữ trong suốt)
+	Stop the export; nothing is written	Dừng xuất; không ghi gì cả
+	Stop the preview	Dừng xem trước
+	Stop {stop} at	Điểm dừng {stop} tại
+	Stopping…	Đang dừng…
+	Stops this sound	Dừng âm thanh này
+	Story 9:16	Story 9:16
+	Storyboard	Bảng phân cảnh
+	Storyboard 16:9	Bảng phân cảnh 16:9
+	Straight	Thẳng
+	Straighten	Thẳng hóa
+	Straighten Path	Thẳng hóa đường dẫn
+	Straighten motion path	Thẳng hóa đường chuyển động
+	Stream	Stream
+	Stroke Style	Kiểu nét
+	Stroke cap	Đầu nét
+	Stroke colour	Màu nét
+	Stroke colour: click to pick the colour of lines and outlines	Màu nét: nhấp để chọn màu của đường và đường viền
+	Stroke join	Nối nét
+	Stroke on/off	Nét bật/tắt
+	Stroke style	Kiểu nét
+	Stroke width	Độ rộng nét
+	Stroke width profile	Dạng độ rộng nét
+	Strokes	Nét
+	Strokes are one colour	Các nét có một màu
+	Subselect	Chọn con
+	Subselect Rectangle	Chọn con hình chữ nhật
+	Subselection	Chọn con
+	Swap	Hoán đổi
+	Swap Bitmap	Hoán đổi bitmap
+	Swap Colours	Hoán đổi màu
+	Swap Symbol	Hoán đổi ký hiệu
+	Swap the stroke and fill colours	Hoán đổi màu nét và màu tô
+	Swap…	Hoán đổi…
+	Swatch clicks set the fill: a colour or a gradient	Nhấp bảng màu đặt màu tô: một màu hoặc một gradient
+	Swatch clicks set the stroke colour (gradients still go to the fill)	Nhấp bảng màu đặt màu nét (gradient vẫn đi vào màu tô)
+	Swatch file	Tệp swatch
+	Swatch file or GIMP palette	Tệp swatch hoặc bảng màu GIMP
+	Swatch name	Tên bảng màu
+	Swatch options: import, export, defaults	Tùy chọn bảng màu: nhập, xuất, mặc định
+	Swatch {n}: {name}	Bảng màu {n}: {name}
+	Swatches set the	Bảng màu đặt
+	Symbol Type	Kiểu ký hiệu
+	Symbol definitions	Định nghĩa ký hiệu
+	Symbol instance	Thể hiện ký hiệu
+	Symbol name	Tên ký hiệu
+	Symbol type	Kiểu ký hiệu
+	Symbol: {name}	Ký hiệu: {name}
+	Sync	Đồng bộ
+	System language ({name})	Ngôn ngữ hệ thống ({name})
+	Take it off the list	Gỡ nó khỏi danh sách
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	Gỡ lưới và các ghim của nó khỏi hình vẽ trên mọi khung khóa: hình hiển thị như đã vẽ lại
+	Taper at the end	Thon ở cuối
+	Taper at the start	Thon ở đầu
+	Taper both ends	Thon hai đầu
+	Taper end	Đầu thon
+	Taper start	Đầu thon
+	Template category	Danh mục mẫu
+	Template deleted	Đã xóa mẫu
+	Template name	Tên mẫu
+	Test Movie	Thử phim
+	Test Movie — {name}	Thử phim — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	Thử phim ({key}): các hành động trace, nhật ký skript khung và mọi thứ không thể chạy sẽ hiện ở đây.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	Thử phim: các hành động trace, nhật ký skript khung và mọi thứ không thể chạy sẽ hiện ở đây.
+	Text Type	Kiểu văn bản
+	Text alignment	Căn lề văn bản
+	Text colour	Màu văn bản
+	Text field	Trường văn bản
+	Text fields	Trường văn bản
+	Text on Path	Văn bản trên đường dẫn
+	Text to find	Văn bản cần tìm
+	Text type	Kiểu văn bản
+	Text width	Chiều rộng văn bản
+	Text: {text}	Văn bản: {text}
+	That autosaved copy is gone	Bản sao tự động lưu đó đã mất
+	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	Xương đó đang được ghim (hoặc treo từ một xương được ghim): bỏ ghim trong Thuộc tính để kéo nó.
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	Vùng tô đó là một màu đặc. Nhấp ô Tô và chọn Tuyến tính, Tròn hoặc Bitmap để gán gradient.
+	That name belongs to a built-in workspace	Tên đó thuộc về một không gian làm việc có sẵn
+	That name is too long	Tên đó quá dài
+	The GPU stage drew a picture the window can't show.	Sân khấu GPU đã vẽ một hình mà cửa sổ không thể hiển thị.
+	The HTML page on, every other format off	Trang HTML bật, mọi định dạng khác tắt
+	The Library folder the new symbol goes into (the next conversion offers it again)	Thư mục Thư viện mà ký hiệu mới sẽ được đưa vào (lần chuyển đổi tiếp theo sẽ đề nghị lại)
+	The Library has none	Thư viện không có gì
+	The Mac's own graphics.	Đồ họa riêng của Mac.
+	The applications menu belongs to an AppImage on Linux: use the desktop app	Menu ứng dụng thuộc về một AppImage trên Linux: hãy dùng ứng dụng máy tính
+	The applications menu now starts this copy of Ánima	Menu ứng dụng giờ khởi động bản Ánima này
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	Hình vẽ có lưới biến dạng. Thêm nhiều ghim hơn, rồi kéo một ghim để uốn quanh các ghim khác.
+	The bones that move the point, and their shares	Các xương di chuyển điểm này, và phần của chúng
+	The brush's radius on the stage ({keys})	Bán kính cọ trên sân khấu ({keys})
+	The camera layer is hidden: the movie shows the stage as it is.	Lớp camera đang ẩn: phim hiển thị sân khấu như hiện tại.
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	Các skript lớp tạo ký hiệu này theo (liên kết của nó), kế thừa {base}. Được giữ cùng tài liệu; skript chưa chạy
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	Các skript lớp tạo ký hiệu này theo (liên kết của nó). Được giữ cùng tài liệu; skript chưa chạy
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	Các skript lớp chạy dòng thời gian chính theo (lớp tài liệu). Được giữ cùng tài liệu; skript chưa chạy
+	The colour of the layer's outlines and of its bar on the timeline	Màu đường viền của lớp và thanh của nó trên dòng thời gian
+	The current scene and every symbol in it	Cảnh hiện tại và mọi ký hiệu trong đó
+	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	Phông dữ liệu hiển thị số, mã thời gian, thước và phím tắt; chỉ liệt kê các họ đơn cách để các chữ số thẳng hàng.
+	The direction the shadow falls (the light comes from the opposite side)	Hướng đổ bóng (ánh sáng đến từ phía đối diện)
+	The distance between dabs, as a part of the size	Khoảng cách giữa các chấm, như một phần của kích thước
+	The document that is open stays as it is	Tài liệu đang mở giữ nguyên như hiện tại
+	The ends of a motion path are always pinned, to the first and last position keys	Hai đầu của đường chuyển động luôn được ghim, vào khóa vị trí đầu và cuối
+	The ends of a motion path are where the motion starts and ends: drag them to move them	Hai đầu của đường chuyển động là nơi chuyển động bắt đầu và kết thúc: kéo chúng để di chuyển
+	The export stopped unexpectedly	Xuất đã dừng bất ngờ
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	Tệp đã được lưu sau bản sao này, nên nó mở thành tài liệu mới và Lưu sẽ hỏi tên.
+	The file's name	Tên tệp
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	Tốc độ khung hình dành cho mọi tài liệu mới tạo ở đây. Đổi kích thước sau trong Chỉnh sửa › Cài đặt tài liệu.
+	The frame the playhead is on	Khung mà đầu phát đang ở
+	The graphics card can't draw the stage, so the CPU does: {why}	Card đồ họa không thể vẽ sân khấu, nên CPU làm việc đó: {why}
+	The graphics card draws the stage again.	Card đồ họa vẽ lại sân khấu.
+	The graphics card stopped drawing the stage, so the CPU does for now; Ánima tries the graphics card again soon. It said: {why}	Card đồ họa đã ngừng vẽ sân khấu, nên CPU làm tạm thời; Ánima sẽ thử lại card đồ họa sớm. Thông báo: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	Card đồ họa đã ngừng vẽ sân khấu, nên CPU làm cho phần còn lại của phiên này. Thông báo: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	Card đồ họa đã ngừng vẽ sân khấu, nên CPU vẽ cho phần còn lại của phiên này.
+	The graphics card stopped drawing the stage, so the CPU draws it now; Ánima tries the graphics card again in {seconds} s.	Card đồ họa đã ngừng vẽ sân khấu, nên CPU vẽ ngay bây giờ; Ánima sẽ thử lại card đồ họa sau {seconds} giây.
+	The graphics driver reported a problem; Ánima carried on and autosaved your work (the details are in anima.log).	Driver đồ họa báo lỗi; Ánima vẫn tiếp tục và tự động lưu công việc của bạn (chi tiết nằm trong anima.log).
+	The joint's turn from where the bone was drawn, measured from the bone it hangs from	Góc xoay của khớp từ nơi xương được vẽ, đo từ xương mà nó treo vào
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	Lớp giữ nguyên vị trí trên màn hình khi camera di chuyển: cho tiêu đề và HUD
+	The mask's brightness reveals: white shows, black hides, greys show partly	Độ sáng của mặt nạ hiện ra: trắng hiện, đen ẩn, xám hiện một phần
+	The mask's fills reveal fully, whatever their colour or opacity	Các vùng tô của mặt nạ hiện đầy đủ, bất kể màu hay độ mờ của chúng
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	Độ mờ của mặt nạ hiện ra: gradient sang trong suốt và các hình mờ dần tạo cạnh mềm
+	The menu starts another AppImage: {path}	Menu khởi động một AppImage khác: {path}
+	The movie has no sounds yet, so Publish skips the audio.	Phim chưa có âm thanh, nên Xuất bản bỏ qua âm thanh.
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	Phim hiển thị những gì khung trên sân khấu hiển thị. Các lớp sâu hơn (Cửa sổ › Độ sâu lớp) di chuyển và phóng ít hơn.
+	The movie's sounds play in the page	Âm thanh của phim được phát trong trang
+	The movie's sounds: Opus in WebM, AAC in MP4	Âm thanh của phim: Opus trong WebM, AAC trong MP4
+	The movie's soundtrack as a WAV file.	Nhạc nền của phim dưới dạng tệp WAV.
+	The movie: point, click and type to play it	Phim: chỉ, nhấp và gõ để chơi
+	The name actions use to address it (letters, digits and _)	Tên mà các hành động dùng để gọi nó (chữ, số và _)
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	Tên mà skript dùng cho trường, như trong score_txt.text = "10" (chữ, số và _)
+	The object doesn't move yet	Đối tượng chưa di chuyển
+	The object passes this point exactly on frame {frame}	Đối tượng đi qua điểm này đúng tại khung {frame}
+	The object stays as it is on the span's first frame	Đối tượng giữ nguyên như hiện tại ở khung đầu của đoạn
+	The object stays as it is on the span's first frame ({undo} to undo)	Đối tượng giữ nguyên như hiện tại ở khung đầu của đoạn ({undo} để hoàn tác)
+	The output is a folder; the frames in it are frame_00001.png and on.	Đầu ra là một thư mục; các khung trong đó là frame_00001.png trở đi.
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	Độ nghiêng của bút xoay đầu cọ: cách nó nghiêng cộng thêm vào góc của cọ
+	The playhead is on an empty frame of this layer.	Đầu phát đang ở một khung trống của lớp này.
+	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	Plug-in chạy mỗi lần đầu phát đi vào khung khóa này, đọc vị trí của phim, và gửi hành động trở lại. Nó không thể thay đổi tài liệu.
+	The plug-in “{id}” is no longer installed	Plug-in “{id}” không còn được cài đặt
+	The point shapes the path only; its frame's X and Y keyframes go	Điểm chỉ định hình đường dẫn; các khung khóa X và Y của khung đó sẽ bị bỏ
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	Điểm có trọng số hiển thị bên dưới (được khoanh tròn trên sân khấu). Nhấp vào một điểm bằng công cụ Liên kết, hoặc nhập số thứ tự của nó
+	The pointer comes up over it	Con trỏ đi lên trên nó
+	The pointer goes down on it	Con trỏ đi xuống trên nó
+	The pointer moves off it	Con trỏ rời khỏi nó
+	The pointer moves onto it	Con trỏ di chuyển vào nó
+	The reference renderer: slower on large stages. Exports always use it.	Bộ dựng hình tham chiếu: chậm hơn trên sân khấu lớn. Bản xuất luôn dùng nó.
+	The selected elements differ here; it shows the first one's. A change applies to all of them	Các phần tử đã chọn khác nhau ở đây; hiển thị của phần tử đầu tiên. Thay đổi áp dụng cho tất cả
+	The standard dark look: graphite panels, colour where it means something.	Giao diện tối tiêu chuẩn: bảng than chì, có màu khi màu có ý nghĩa.
+	The template keeps the document as it is now. The open document doesn't change.	Mẫu giữ tài liệu như hiện tại. Tài liệu đang mở không thay đổi.
+	The text follows the shape's outline. {undo} to undo.	Văn bản theo đường viền của hình. {undo} để hoàn tác.
+	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	Dòng thời gian luôn chừa chỗ trước khung 1 cho đầu phát; tùy chọn này thêm nữa. Giữ nguyên ở mọi mức thu phóng.
+	The update was cancelled. Nothing was changed.	Đã hủy cập nhật. Không có gì thay đổi.
+	The update was not installed. The installed version still works; download the new one from Releases.	Bản cập nhật chưa được cài. Phiên bản đã cài vẫn hoạt động; hãy tải bản mới từ Bản phát hành.
+	The update was not installed: Ánima did not close in time.	Bản cập nhật chưa được cài: Ánima không đóng kịp thời.
+	The update worker stopped unexpectedly. Try checking again.	Tiến trình cập nhật đã dừng bất ngờ. Hãy thử kiểm tra lại.
+	The volume of this layer's sounds, and of the sounds in the symbols on it	Âm lượng của âm thanh lớp này, và của âm thanh trong các ký hiệu trên nó
+	The web-safe palette and the colours used lately	Bảng màu an toàn cho web và các màu đã dùng gần đây
+	The whole document	Toàn bộ tài liệu
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	Sau đó nhấp một hình trên sân khấu: văn bản theo đường viền của nó (Esc để hủy)
+	There are too many workspaces; replace one of yours	Có quá nhiều không gian làm việc; hãy thay một cái của bạn
+	There is already a workspace of that name	Đã có không gian làm việc với tên đó
+	There is no settings folder to keep templates in on this system	Hệ thống này không có thư mục cài đặt để giữ mẫu
+	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	Các skript này chạy khi đầu phát đi vào khung {keyframe} (khung khóa). Với khung {frame}, thêm một khung khóa ở đó ({key}).
+	This build has the interface in English only. Builds with translations list their languages here.	Bản dựng này chỉ có giao diện tiếng Anh. Các bản dựng có bản dịch sẽ liệt kê ngôn ngữ ở đây.
+	This cannot be undone.	Không thể hoàn tác.
+	This copy	Bản sao này
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	Bản sao này là di động, nhưng không thể ghi {path} ({error}), nên thư mục người dùng được dùng thay thế.
+	This pattern has more dashes and gaps than these two; they stay as they are	Mẫu này có nhiều nét đứt và khoảng trống hơn hai mẫu này; chúng giữ nguyên
+	This scene	Cảnh này
+	This span has no motion tween. Create one to animate its object property by property.	Đoạn này không có tween chuyển động. Tạo một cái để tạo hoạt ảnh thuộc tính đối tượng theo từng thuộc tính.
+	This span has no tween: create a classic or motion tween to ease it	Đoạn này không có tween: tạo tween cổ điển hoặc tween chuyển động để làm easing
+	This span is empty. Draw or place an object, then create a motion tween.	Đoạn này trống. Vẽ hoặc đặt một đối tượng, rồi tạo tween chuyển động.
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	Ném các chấm hai bên nét, cách tối đa phần kích thước này, và thay đổi kích thước của chúng: vẩy và chấm bi
+	Tied to the frames: plays over this span and follows the playhead (lip sync)	Gắn với các khung: phát trong đoạn này và theo đầu phát (đồng bộ môi)
+	Time at the playhead	Thời gian tại đầu phát
+	Times it plays	Số lần phát
+	Times it plays in a row	Số lần phát liên tiếp
+	Tint amount	Lượng tô màu
+	Tint blue	Tô màu xanh dương
+	Tint colour	Màu tô
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	Tô màu các khung trước và sau đầu phát theo màu của chúng; tắt thì giữ màu riêng
+	Tint green	Tô màu xanh lá
+	Tint red	Tô màu đỏ
+	Tiny	Rất nhỏ
+	Title card	Thẻ tiêu đề
+	To stage	Đến sân khấu
+	Tools panel menu	Menu bảng công cụ
+	Top 9-slice guide	Đường dẫn 9 lát trên
+	Trace	Trace
+	Trace actions, frame-script logs and anything that couldn't run appear here.	Các hành động trace, nhật ký skript khung và mọi thứ không thể chạy sẽ hiện ở đây.
+	Trace message	Thông báo trace
+	Transform on Multiple Frames	Biến đổi trên nhiều khung
+	Transformed the fill. {undo} to undo.	Đã biến đổi vùng tô. {undo} để hoàn tác.
+	Try this if the window flickers or goes black with another choice.	Hãy thử cái này nếu cửa sổ nhấp nháy hoặc tối đen với lựa chọn khác.
+	Turn Off	Tắt
+	Turn On	Bật
+	Turn a format on first	Hãy bật một định dạng trước
+	Turn off on Linux desktops without an XDG desktop portal; Ánima then asks for a path instead.	Tắt trên máy tính Linux không có XDG desktop portal; khi đó Ánima sẽ hỏi đường dẫn.
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	Tắt để xem và tạo dáng các dáng có khóa của khung xương mà không có dao động của lò xo; mọi bản xuất đều phát chúng
+	Turn the object as its motion path turns	Xoay đối tượng theo cách đường chuyển động của nó xoay
+	Turn with the motion guide as it bends	Xoay theo đường dẫn chuyển động khi nó uốn cong
+	Turn {filter} off (it keeps its settings)	Tắt {filter} (vẫn giữ cài đặt)
+	Turn {filter} on	Bật {filter}
+	Turns a flattened tip (clockwise)	Xoay đầu cọ bị làm phẳng (theo chiều kim đồng hồ)
+	Turns the stroke into straight segments.	Biến nét thành các đoạn thẳng.
+	Tween	Tween
+	Tween kind	Loại tween
+	Tween on {layer}, frames {a}–{b}	Tween trên {layer}, khung {a}–{b}
+	Tween to the next keyframe	Tween đến khung khóa tiếp theo
+	Tween to the next keyframe instead	Thay vào đó tween đến khung khóa tiếp theo
+	Tweens using it keep their curves ({undo} to undo)	Các tween dùng nó giữ đường cong của chúng ({undo} để hoàn tác)
+	Type a command, tool or setting…	Gõ lệnh, công cụ hoặc cài đặt…
+	Type on the stage (or double-click the text)	Gõ trên sân khấu (hoặc nhấp đúp văn bản)
+	Type what to find in Find and Replace	Gõ nội dung cần tìm trong Tìm và thay thế
+	Type what to find: results show as you type.	Gõ nội dung cần tìm: kết quả hiện khi bạn gõ.
+	Typefaces: {fonts}	Kiểu chữ: {fonts}
+	Ubuntu (fallback) + JetBrains Mono	Ubuntu (dự phòng) + JetBrains Mono
+	Ubuntu + Hack (built-in defaults; build with NODALIA_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack (mặc định có sẵn; dựng với NODALIA_FONTS_DIR để có Inter + JetBrains Mono)
+	Undid {action}	Đã hoàn tác {action}
+	Unfold Group	Mở nhóm
+	Unfold this panel group	Mở nhóm bảng này
+	Unmute sounds	Bật tiếng âm thanh
+	Unmute this layer's sounds	Bật tiếng âm thanh của lớp này
+	Unpin	Bỏ ghim
+	Unpin Motion Path Point	Bỏ ghim điểm đường chuyển động
+	Unpin from Frame {frame}	Bỏ ghim khỏi khung {frame}
+	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	Bỏ ghim điểm {anchor} của đường chuyển động khỏi khung {frame}: các khung khóa X và Y của nó sẽ bị bỏ
+	Unpin the motion path point at this frame	Bỏ ghim điểm đường chuyển động tại khung này
+	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	Đã bỏ ghim điểm {anchor} khỏi khung {frame}: nó chỉ định hình đường dẫn. {undo} để hoàn tác.
+	Up/Down choose · Enter run · Esc close	Lên/Xuống chọn · Enter chạy · Esc đóng
+	Up: the button as it first shows	Up: nút như khi hiện lần đầu
+	Update and restart	Cập nhật và khởi động lại
+	Update ready. Restarting…	Cập nhật sẵn sàng. Đang khởi động lại…
+	Updated the preset “{name}”	Đã cập nhật mẫu “{name}”
+	Updated {name} {version} — find it in Commands › Plug-ins	Đã cập nhật {name} {version} — tìm trong Lệnh › Plug-in
+	Use	Dùng
+	Use Releases or your package manager to update this installation.	Dùng Bản phát hành hoặc trình quản lý gói của bạn để cập nhật bản cài đặt này.
+	Use This Copy	Dùng bản sao này
+	Use count	Số lần dùng
+	Use it for {action}	Dùng nó cho {action}
+	Use the format's usual name: {name}	Dùng tên thường gặp của định dạng: {name}
+	Use the system's open and save dialogs	Dùng hộp thoại mở và lưu của hệ thống
+	User Guide	Hướng dẫn sử dụng
+	User guide	Hướng dẫn sử dụng
+	Uses	Dùng
+	Variable	Biến
+	Version {version} · {stage}	Phiên bản {version} · {stage}
+	Vertical Center	Tâm dọc
+	Vertical ruler	Thước dọc
+	Vertical spacing	Khoảng cách dọc
+	Vertical story	Story dọc
+	Video (WebM or MP4)	Video (WebM hoặc MP4)
+	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	Xuất video chạy ffmpeg, thứ mà trình duyệt web không thể khởi động: hãy dùng ứng dụng máy tính, hoặc xuất GIF động hoặc chuỗi PNG
+	Video title card	Thẻ tiêu đề video
+	View action	Hành động xem
+	View as outlines in the layer's colour (on the stage only)	Xem dưới dạng đường viền theo màu của lớp (chỉ trên sân khấu)
+	View layer as outlines	Xem lớp dưới dạng đường viền
+	Viewers can select the text while the movie plays	Người xem có thể chọn văn bản khi phim đang phát
+	Visible	Hiển thị
+	Volume	Âm lượng
+	Volume points of your own, per channel (Edit Envelope)	Các điểm âm lượng riêng của bạn, theo từng kênh (Sửa đường bao)
+	Vulkan	Vulkan
+	WAV	WAV
+	WAV sound	Âm thanh WAV
+	Waiting	Đang chờ
+	Walk cycle	Chu kỳ đi bộ
+	Warp Mesh	Lưới biến dạng
+	Warp Mesh Resolution	Độ phân giải lưới biến dạng
+	Wears the edge in by up to this part of the size, like chalk. The same every time	Mòn mép vào trong tối đa phần kích thước này, như phấn. Giống nhau mỗi lần
+	Web page	Trang web
+	WebAssembly plug-in	Plug-in WebAssembly
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	Video WebM hoặc MP4, được tạo bằng ffmpeg của bạn (ffmpeg.org).
+	Weight brush size	Kích thước cọ trọng số
+	Weight brush strength	Cường độ cọ trọng số
+	Weights	Trọng số
+	Welcome to Ánima. Press Enter to play the sample animation.	Chào mừng bạn đến với Ánima. Nhấn Enter để phát hoạt ảnh mẫu.
+	Went to {row}	Đã chuyển đến {row}
+	What runs when the playhead enters a keyframe	Điều gì chạy khi đầu phát vào một khung khóa
+	What runs when the playhead enters this keyframe ({key})	Điều gì chạy khi đầu phát vào khung khóa này ({key})
+	What the Movie Explorer shows	Movie Explorer hiển thị những gì
+	What the selected button or movie clip does on clicks and the pointer	Nút hoặc đoạn phim được chọn làm gì khi nhấp và khi con trỏ di chuyển
+	What to search for	Cần tìm gì
+	Wheel	Bánh xe
+	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	Nơi chuyển động bắt đầu. Thay đổi nó sẽ di chuyển toàn bộ đường dẫn và đối tượng cùng với nó; thời gian giữ nguyên.
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	Nơi dải chuyển màu bắt đầu, tính từ tâm dọc theo trục của gradient (kéo tam giác bằng công cụ Biến đổi gradient)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	Vị trí văn bản dọc theo đường dẫn: căn lề quyết định văn bản bắt đầu, nằm giữa hay kết thúc tại đó
+	Where to search	Tìm ở đâu
+	Where Ánima's documents and files are on this computer	Tài liệu và tệp của Ánima nằm ở đâu trên máy tính này
+	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	Tùy điều kiện nào đến trước. 0 nghĩa là chỉ theo thời gian. Bản sao được ghi ở nền, nên việc vẽ không bao giờ phải chờ.
+	White text on black, a yellow focus and selection colour, outlined controls.	Chữ trắng trên nền đen, màu tiêu điểm và màu chọn là vàng, các điều khiển có viền.
+	Whole word	Toàn bộ từ
+	Width Profile	Hồ sơ độ rộng
+	Width at Point	Độ rộng tại điểm
+	Window controls	Điều khiển cửa sổ
+	Window graphics	Đồ họa cửa sổ
+	Window grip: drag to dock this window	Tay nắm cửa sổ: kéo để gắn cửa sổ này vào
+	Window › Brush Library: every brush with a preview, and your own	Cửa sổ › Thư viện cọ: mọi cọ có xem trước, và cọ của riêng bạn
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Đồ họa riêng của Windows: thử cách này nếu cửa sổ bị nhấp nháy hoặc tối đen với lựa chọn khác.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	Không dùng bút: vẽ nhanh hơn làm nét mỏng hơn, giống như bút được ấn nhẹ
+	Working…	Đang xử lý…
+	Workspace “{name}” deleted	Đã xóa không gian làm việc “{name}”
+	Workspace “{name}” reset	Đã đặt lại không gian làm việc “{name}”
+	Workspace “{name}” saved	Đã lưu không gian làm việc “{name}”
+	Workspace “{old}” renamed “{new}”	Đã đổi tên không gian làm việc “{old}” thành “{new}”
+	Wrap	Ngắt dòng
+	Wrap lines at a fixed width; off, each paragraph stays on one line	Ngắt dòng ở một độ rộng cố định; tắt thì mỗi đoạn nằm trên một dòng
+	Write your filter presets to a file, to use on another computer	Ghi các preset bộ lọc của bạn vào một tệp, để dùng trên máy tính khác
+	Writes your brushes to a brush set file, to use on another computer	Ghi các cọ của bạn vào một tệp bộ cọ, để dùng trên máy tính khác
+	X translation	Dịch chuyển X
+	Y translation	Dịch chuyển Y
+	You can add Ánima to the applications menu any time in Preferences › About.	Bạn có thể thêm Ánima vào menu ứng dụng bất cứ lúc nào trong Tùy chọn › Giới thiệu.
+	You have unsaved changes.	Bạn có thay đổi chưa được lưu.
+	You have {n} presets, the most there can be: delete one first	Bạn có {n} preset, đây là số tối đa: hãy xóa một preset trước
+	You're up to date.	Bạn đang dùng phiên bản mới nhất.
+	Your brush. Right-click to rename, export or delete it.	Cọ của bạn. Nhấp chuột phải để đổi tên, xuất hoặc xóa.
+	Your brushes	Cọ của bạn
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	Mẫu của riêng bạn được lưu trong một thư mục trên máy tính: hãy lưu chúng trong ứng dụng máy tính.
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	Mẫu của bạn được lưu trong một thư mục trên máy tính: hãy dùng ứng dụng máy tính (các mẫu có sẵn vẫn dùng được ở đây)
+	Zoom Camera	Thu phóng camera
+	Zoom at the cursor	Thu phóng tại con trỏ
+	Zoom in / out	Phóng to / thu nhỏ
+	Zoom to fit	Vừa khung hiển thị
+	actions	hành động
+	autosaved {when}	đã tự động lưu {when}
+	blank keyframe	khung khóa trống
+	broken tween	tween bị hỏng
+	built in	có sẵn
+	by {author} · {id} · {size} KB	bởi {author} · {id} · {size} KB
+	cache {frames} fr · {size} MB · {hit}% hit	bộ nhớ đệm {frames} khung · {size} MB · {hit}% trúng
+	cancelling	đang hủy
+	changes	thay đổi
+	classic tween	tween cổ điển
+	could not open {path}: {e}	không thể mở {path}: {e}
+	could not start sound ({error})	không thể bắt đầu âm thanh ({error})
+	could not write the user guide to {path}: {e}	không thể ghi hướng dẫn sử dụng vào {path}: {e}
+	dots are round	các chấm tròn
+	early alpha	alpha sớm
+	fixed	cố định
+	frame {number}	khung {number}
+	in	trong
+	in use	đang dùng
+	instance name	tên thể hiện
+	it is larger than {size} MB	nó lớn hơn {size} MB
+	keyed	đã đặt khóa
+	keyframe	khung khóa
+	keys stay (Shift)	khóa giữ nguyên (Shift)
+	keys stretch	khóa co giãn
+	label “{label}”	nhãn “{label}”
+	macOS	macOS
+	macOS did not allow replacing Ánima. Allow it in System Settings › Privacy & Security › App Management, then try again.	macOS không cho phép thay thế Ánima. Hãy cho phép trong Cài đặt hệ thống › Quyền riêng tư & Bảo mật › Quản lý ứng dụng, rồi thử lại.
+	memory only	chỉ trong bộ nhớ
+	missing bitmap	thiếu bitmap
+	mixed	hỗn hợp
+	motion tween	tween chuyển động
+	moving between fields	đang di chuyển giữa các ô
+	no frame	không có khung
+	no limit	không giới hạn
+	no name	không có tên
+	no settings folder on this system	không có thư mục cài đặt trên hệ thống này
+	no sound output device	không có thiết bị xuất âm thanh
+	none	không có
+	not saved yet (File › Save)	chưa lưu (Tệp › Lưu)
+	not selected	chưa chọn
+	not used	chưa dùng
+	nothing (not a key)	không có gì (không phải khóa)
+	nothing to erase there	không có gì để xóa ở đó
+	of {frames}	trên {frames}
+	other	khác
+	panning with any tool	di chuyển khung nhìn bằng bất kỳ công cụ nào
+	paused	tạm dừng
+	play / stop	phát / dừng
+	played once	đã phát một lần
+	playing	đang phát
+	quitting	đang thoát
+	render {ms} ms · tiles {ready}/{needed}	dựng hình {ms} ms · ô {ready}/{needed}
+	render {ms} ms · {renderer} · tiles {ready}/{needed}	dựng hình {ms} ms · {renderer} · ô {ready}/{needed}
+	selected	đã chọn
+	shape tween	tween hình dạng
+	sound	âm thanh
+	stopped	đã dừng
+	the browser could not read it	trình duyệt không thể đọc nó
+	the browser didn't open {url}	trình duyệt không mở {url}
+	the browser's storage for this site is full (documents with large images or sounds may not fit)	bộ nhớ của trình duyệt cho trang này đã đầy (tài liệu có hình ảnh hoặc âm thanh lớn có thể không vừa)
+	the command palette	bảng lệnh
+	the shortcut editor	trình chỉnh sửa phím tắt
+	the sound device has no usable format ({error})	thiết bị âm thanh không có định dạng dùng được ({error})
+	the sound device stopped working	thiết bị âm thanh đã ngừng hoạt động
+	the sound device wants {format} samples, which Ánima doesn't write yet	thiết bị âm thanh cần mẫu {format}, mà Ánima chưa hỗ trợ ghi
+	the web version of Ánima has no sound output yet	phiên bản web của Ánima chưa có đầu ra âm thanh
+	these files	các tệp này
+	this action	hành động này
+	this browser keeps no storage for the site (private browsing?)	trình duyệt này không lưu bộ nhớ cho trang này (có phải chế độ riêng tư?)
+	this browser's storage for this site	bộ nhớ của trình duyệt này cho trang này
+	this build of Ánima has no sound output	bản dựng Ánima này không có đầu ra âm thanh
+	this page has no window	trang này không có cửa sổ
+	to	đến
+	undo {steps} · {size} MB	hoàn tác {steps} · {size} MB
+	web browser	trình duyệt web
+	written to Output	đã ghi vào Đầu ra
+	{action} shortcut {key}	phím tắt {action} {key}
+	{action}: back to the default	{action}: về mặc định
+	{action}: key removed	{action}: đã xóa phím
+	{action}: {key}	{action}: {key}
+	{action}: {key} (removed from {other})	{action}: {key} (đã xóa khỏi {other})
+	{axis} guide {n} position	vị trí đường dẫn {axis} {n}
+	{bits}-bit	{bits}-bit
+	{channel}: click to add a volume point	{channel}: nhấp để thêm điểm âm lượng
+	{command}\nSelect something to align	{command}\nChọn thứ gì đó để căn chỉnh
+	{description} (plug-in · .{ext})	{description} (plug-in · .{ext})
+	{description} · {fps} fps	{description} · {fps} fps
+	{detail} · locked	{detail} · đã khóa
+	{done}. Left out {file}: {why}	{done}. Bỏ qua {file}: {why}
+	{family} {direction}	{family} {direction}
+	{filter} (off)	{filter} (tắt)
+	{filter} angle	góc {filter}
+	{filter} blur X	làm mờ X {filter}
+	{filter} blur Y	làm mờ Y {filter}
+	{filter} colour	màu {filter}
+	{filter} colour stop {stop} at {at}%	điểm màu {stop} của {filter} tại {at}%
+	{filter} colour stop {stop} at {at}% (fixed)	điểm màu {stop} của {filter} tại {at}% (cố định)
+	{filter} distance	khoảng cách {filter}
+	{filter} gradient: add a colour stop	gradient {filter}: thêm điểm màu
+	{filter} highlight colour	màu vùng sáng {filter}
+	{filter} knockout	khoét lỗ {filter}
+	{filter} quality {quality}	chất lượng {filter} {quality}
+	{filter} shadow colour	màu bóng {filter}
+	{filter} stop colour	màu điểm dừng {filter}
+	{filter} stop position	vị trí điểm dừng {filter}
+	{filter} strength	cường độ {filter}
+	{filter} type {kind}	loại {filter} {kind}
+	{filter}: {property}	{filter}: {property}
+	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} đã có “{name}”; ký hiệu mới sẽ là “{becomes}”.
+	{format} output name	tên đầu ra {format}
+	{fps} fps	{fps} fps
+	{frames}: {what}	{frames}: {what}
+	{hex}, a document swatch	{hex}, một mẫu màu của tài liệu
+	{instance} ({bitmap})	{instance} ({bitmap})
+	{instance} ({symbol})	{instance} ({symbol})
+	{key} could not be moved.	Không thể di chuyển {key}.
+	{key} is already used by {action}.	{key} đã được {action} sử dụng.
+	{key} is kept for {purpose}; choose another key.	{key} được giữ cho {purpose}; hãy chọn phím khác.
+	{kind} · {frames}	{kind} · {frames}
+	{kind}: {row}	{kind}: {row}
+	{kind}: {row}, closed	{kind}: {row}, đã đóng
+	{kind}: {row}, open	{kind}: {row}, đang mở
+	{kind}: {symbol}	{kind}: {symbol}
+	{layer} holds an armature: drop on another layer	{layer} chứa một khung xương: thả lên lớp khác
+	{layer} is a folder: drop on one of its layers	{layer} là một thư mục: thả lên một trong các lớp của nó
+	{layer} is locked: unlock it to drop onto it	{layer} đã bị khóa: mở khóa để thả vào
+	{layer} is the camera layer: drop on a layer below it	{layer} là lớp camera: thả lên một lớp nằm dưới nó
+	{level} % at {time} · drag to move, right-click to delete	{level} % tại {time} · kéo để di chuyển, nhấp chuột phải để xóa
+	{name} (button)	{name} (nút)
+	{name} (graphic)	{name} (đồ họa)
+	{name} (main timeline)	{name} (dòng thời gian chính)
+	{name} (missing)	{name} (bị thiếu)
+	{name} (movie clip)	{name} (đoạn phim)
+	{name} (scene {number} of {count})	{name} (cảnh {number} trên {count})
+	{name} ({hex}), a document swatch	{name} ({hex}), một mẫu màu của tài liệu
+	{name} ({kind})	{name} ({kind})
+	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name} ({secs} s) đã có trong Thư viện. Chọn một khung khóa và chọn nó trong mục Âm thanh ở Thuộc tính.
+	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name} ({secs} s) nằm trên một lớp mới từ khung {frame}. Đặt đồng bộ trong Thuộc tính. {undo} để hoàn tác.
+	{name} brush	cọ {name}
+	{name} folder row	hàng thư mục {name}
+	{name} · armature layer	{name} · lớp khung xương
+	{name} · camera layer	{name} · lớp camera
+	{name} · folder	{name} · thư mục
+	{name} · guide layer	{name} · lớp đường dẫn
+	{name} · layer	{name} · lớp
+	{name} · mask layer	{name} · lớp mặt nạ
+	{name} · masked layer	{name} · lớp được che
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter để chọn, Esc để quay lại sân khấu
+	{name} · {what}	{name} · {what}
+	{name} — {undo} to undo	{name} — {undo} để hoàn tác
+	{name}, missing	{name}, bị thiếu
+	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: tắt\nCác điểm và vùng chọn được kéo sẽ bắt vào điểm, đường và cạnh vùng tô trong phạm vi 10 pixel.
+	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: bật\nCác điểm và vùng chọn được kéo sẽ bắt vào điểm, đường và cạnh vùng tô trong phạm vi 10 pixel.
+	{name}: {message} — {undo} to undo	{name}: {message} — {undo} để hoàn tác
+	{os} · settings stored in {place}	{os} · cài đặt được lưu trong {place}
+	{panel} (floating)	{panel} (nổi)
+	{panel} panel menu	menu bảng {panel}
+	{panel} · {next} for the next panel	{panel} · {next} để đến bảng tiếp theo
+	{path} is no longer there	{path} không còn ở đó nữa
+	{path} · button	{path} · nút
+	{path} · movie clip	{path} · đoạn phim
+	{path}, beside the document once it is saved	{path}, cạnh tài liệu sau khi được lưu
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}, khung {frame}
+	{plugin}: {reason}	{plugin}: {reason}
+	{property} curve: Left and Right move the picked keys a frame	đường cong {property}: Trái và Phải di chuyển các khóa đã chọn một khung
+	{property} ease	easing {property}
+	{property} has no keyframes: it stays {value}. Click ◇ or drag its value to key it here.	{property} không có khung khóa: nó giữ nguyên {value}. Nhấp ◇ hoặc kéo giá trị để đặt khóa tại đây.
+	{property} keyframe at frame {frame}	khung khóa {property} tại khung {frame}
+	{property} · keyed	{property} · đã đặt khóa
+	{report} Save to keep it as an Ánima document.	{report} Lưu để giữ nó như một tài liệu Ánima.
+	{row}\nDouble-click to go there	{row}\nNhấp đúp để đến đó
+	{row} · has selected artwork	{row} · có hình vẽ đang chọn
+	{seconds} s · {khz} kHz mono · {format}	{seconds} s · {khz} kHz mono · {format}
+	{seconds} s · {khz} kHz stereo · {format}	{seconds} s · {khz} kHz stereo · {format}
+	{shared}; and on a device of its own: {e}	{shared}; và trên một thiết bị riêng: {e}
+	{shown} of {total}	{shown} trên {total}
+	{tool} tool	công cụ {tool}
+	{undo} to undo.	{undo} để hoàn tác.
+	{version} is available.	Có {version}.
+	{what}, {field}, {place}	{what}, {field}, {place}
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	Ánima không thể mở cửa sổ bằng trình điều khiển đồ họa của máy tính này ({why}). Thường thì cập nhật trình điều khiển đồ họa sẽ giúp được.
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	Ánima không thể mở cửa sổ bằng trình điều khiển đồ họa của máy tính này ({why}). Thường thì cập nhật trình điều khiển đồ họa sẽ giúp được. Nếu không, hãy đính kèm tệp này vào báo cáo lỗi: {log}
+	Ánima couldn't start	Ánima không thể khởi động
+	Ánima document	Tài liệu Ánima
+	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima là ứng dụng của Nodalia. Phần mềm tự do theo giấy phép MIT hoặc Apache 2.0.
+	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima là phần mềm tự do: MIT HOẶC Apache-2.0, tùy bạn chọn.
+	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima nằm trong menu ứng dụng của bạn và mở các tệp .anima, .fla và .xfl. Tùy chọn › Giới thiệu sẽ gỡ nó.
+	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima mở các tài liệu .anima, .fla và .xfl, đồng thời nhập bản vẽ SVG, ảnh PNG và JPEG, cùng âm thanh WAV, Ogg và MP3
+	Ánima opens one document at a time; drop the others on their own	Ánima mở một tài liệu tại một thời điểm; hãy thả các tài liệu khác vào cửa sổ riêng
+	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima thử cách tốt nhất cho máy tính này trước, và cách tiếp theo nếu cách đó không hoạt động.
+	Ánima {version}	Ánima {version}
+	Ánima: Apache License 2.0	Ánima: Giấy phép Apache 2.0
+	Ánima: MIT License	Ánima: Giấy phép MIT
+	“{id}” isn't installed here: Test Movie says so and plays on.	“{id}” chưa được cài đặt ở đây: Thử phim sẽ báo và vẫn tiếp tục phát.
+	… older steps freed (memory budget)	… đã giải phóng các bước cũ hơn (ngân sách bộ nhớ)
+button state	Hit	Chạm
+button state	Over	Di chuột
+left channel	L	L
+right channel	R	R
+@plural	+{n} more|+{n} more	+{n} nữa
+@plural	Added {n} file to the Library|Added {n} files to the Library	Đã thêm {n} tệp vào Thư viện
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	Đã thêm {n} tệp vào “{folder}” trong Thư viện
+@plural	An action can have up to {n} key.|An action can have up to {n} keys.	Một hành động có thể có tối đa {n} phím.
+@plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	Đã áp dụng vùng tô bitmap đã chọn cho {n} hình. {undo} để hoàn tác.
+@plural	Applied the picked fill {color} to {n} shape. {undo} to undo.|Applied the picked fill {color} to {n} shapes. {undo} to undo.	Đã áp dụng vùng tô {color} đã chọn cho {n} hình. {undo} để hoàn tác.
+@plural	Applied the picked line {color}, {width} px to {n} shape. {undo} to undo.|Applied the picked line {color}, {width} px to {n} shapes. {undo} to undo.	Đã áp dụng đường {color}, {width} px đã chọn cho {n} hình. {undo} để hoàn tác.
+@plural	Applied the picked linear gradient to {n} shape. {undo} to undo.|Applied the picked linear gradient to {n} shapes. {undo} to undo.	Đã áp dụng gradient tuyến tính đã chọn cho {n} hình. {undo} để hoàn tác.
+@plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	Đã áp dụng gradient tỏa tròn đã chọn cho {n} hình. {undo} để hoàn tác.
+@plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	Đã tự động lưu {when} · {n} khung
+@plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	Đã tự động lưu {when} · {n} khung · {scenes} cảnh
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	Đã xóa {n} đường dẫn. {undo} để hoàn tác.
+@plural	Cleared {n} keyframe — {undo} to undo|Cleared {n} keyframes — {undo} to undo	Đã xóa {n} khung khóa — {undo} để hoàn tác
+@plural	Cleared {n} recent file|Cleared {n} recent files	Đã xóa {n} tệp gần đây
+@plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	Nhấp một kênh để thêm điểm (tối đa {max}), kéo điểm để định hình âm lượng, nhấp chuột phải để xóa. {n} điểm.
+@plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	Đã sao chép {n} phần tử. Dán tại chỗ ({key}) đặt từng phần tử trở lại khung khóa của nó.
+@plural	Copied {n} filter.|Copied {n} filters.	Đã sao chép {n} bộ lọc.
+@plural	Copied {n} frame|Copied {n} frames	Đã sao chép {n} khung
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	Đã sao chép {n} khung — {undo} để hoàn tác
+@plural	Curved · {n} segment|Curved · {n} segments	Cong · {n} đoạn
+@plural	Custom ({n} point)|Custom ({n} points)	Tùy chỉnh ({n} điểm)
+@plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	Đã cắt {n} phần tử từ các khung giữa các điểm đánh dấu. {undo} để hoàn tác.
+@plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	Đã cắt {n} khung — {undo} để hoàn tác
+@plural	Delete Point|Delete Points	Xóa điểm
+@plural	Deleted {n} element on the frames between the markers. {undo} to undo.|Deleted {n} elements on the frames between the markers. {undo} to undo.	Đã xóa {n} phần tử trên các khung giữa các điểm đánh dấu. {undo} để hoàn tác.
+@plural	Deleted {n} element — {undo} to undo|Deleted {n} elements — {undo} to undo	Đã xóa {n} phần tử — {undo} để hoàn tác
+@plural	Deleted {n} point from the motion path. {undo} to undo.|Deleted {n} points from the motion path. {undo} to undo.	Đã xóa {n} điểm khỏi đường dẫn chuyển động. {undo} để hoàn tác.
+@plural	Deleted {n} point from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.|Deleted {n} points from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.	Đã xóa {n} điểm khỏi đường dẫn chuyển động; hai đầu giữ nguyên, vì đó là nơi chuyển động bắt đầu và kết thúc. {undo} để hoàn tác.
+@plural	Deleted {n} point. {undo} to undo.|Deleted {n} points. {undo} to undo.	Đã xóa {n} điểm. {undo} để hoàn tác.
+@plural	Deleted {n} point; kept {kept} where three or more lines meet. {undo} to undo.|Deleted {n} points; kept {kept} where three or more lines meet. {undo} to undo.	Đã xóa {n} điểm; giữ lại {kept} nơi ba đường trở lên gặp nhau. {undo} để hoàn tác.
+@plural	Doesn't run: {n} problem|Doesn't run: {n} problems	Không chạy: {n} vấn đề
+@plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	Đã xóa mọi thứ tại khung {frame} ({n} phần tử). {undo} để hoàn tác.
+@plural	Exported {n} frame to {path} ({columns}×{rows} grid) and its frame map {map}|Exported {n} frames to {path} ({columns}×{rows} grid) and its frame map {map}	Đã xuất {n} khung vào {path} (lưới {columns}×{rows}) và bản đồ khung {map}
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	Đã xuất {path} ({n} khung, {kb} KB).
+@plural	Exported {path} ({n} frame, {kb} KB): open it in a web browser.|Exported {path} ({n} frames, {kb} KB): open it in a web browser.	Đã xuất {path} ({n} khung, {kb} KB): hãy mở bằng trình duyệt web.
+@plural	Exported {path} ({n} frame, {layers} layers).|Exported {path} ({n} frames, {layers} layers).	Đã xuất {path} ({n} khung, {layers} lớp).
+@plural	Folder · {n} item|Folder · {n} items	Thư mục · {n} mục
+@plural	Folder · {n} layer|Folder · {n} layers	Thư mục · {n} lớp
+@plural	Group of {n} item|Group of {n} items	Nhóm {n} mục
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	Đã gộp {n} tween chuyển động thành một — {undo} để hoàn tác
+@plural	Moved {frames} {n} layer down — {undo} to undo|Moved {frames} {n} layers down — {undo} to undo	Đã di chuyển {frames} {n} lớp xuống — {undo} để hoàn tác
+@plural	Moved {frames} {n} layer up — {undo} to undo|Moved {frames} {n} layers up — {undo} to undo	Đã di chuyển {frames} {n} lớp lên — {undo} để hoàn tác
+@plural	Moved {n} frame by {by} — {undo} to undo|Moved {n} frames by {by} — {undo} to undo	Đã di chuyển {n} khung {by} — {undo} để hoàn tác
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	Đã di chuyển {n} khung khóa thuộc tính {by} khung — {undo} để hoàn tác
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	Đã di chuyển {n} khung khóa thuộc tính — {undo} để hoàn tác
+@plural	Paste {n} Filter|Paste {n} Filters	Dán {n} bộ lọc
+@plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	Đã dán tại chỗ lên {n} khung khóa. {undo} để hoàn tác.
+@plural	Pasted {n} frame — {undo} to undo|Pasted {n} frames — {undo} to undo	Đã dán {n} khung — {undo} để hoàn tác
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	Đã đặt {n} tệp lên {layer} tại khung {frame} — {undo} để hoàn tác
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	Đã đặt {n} tệp lên {layer} tại khung {frame}, trong một khung khóa mới — {undo} để hoàn tác
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	Đã đặt {n} tệp lên {layer} tại khung {frame}, ở giữa khung nhìn — {undo} để hoàn tác
+@plural	Plays its {n}-frame timeline on a loop from when it appears.|Plays its {n}-frame timeline on a loop from when it appears.	Phát dòng thời gian {n} khung của nó lặp lại từ lúc xuất hiện.
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	Đã hủy xuất bản sau {n} định dạng
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	Xuất bản {n} định dạng đang bật
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	Đã xuất bản {n} định dạng ({files} tệp)
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	Đã xuất bản {n} định dạng; {failed} thất bại. Báo cáo nêu lý do.
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	Đã xuất bản {n} định dạng; {skipped} bị bỏ qua (xem báo cáo)
+@plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	Đã gỡ {n} khung — {undo} để hoàn tác
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	Đã thay thế {n} vị trí — {undo} để hoàn tác
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	Đã thay thế {n} vị trí, giữ {skipped} như cũ — {undo} để hoàn tác
+@plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	Đặt lại {n} phím tắt đã thay đổi về mặc định?
+@plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	Đã chọn {n} phần tử trên các khung giữa các điểm đánh dấu
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	Sân khấu · công cụ {tool} · khung {frame} · đã chọn {n} phần tử
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	Sân khấu · công cụ {tool} · khung {frame} · đã chọn {n} phần tử {on_layers}
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	Đã kéo giãn tween thành {n} khung, các khóa theo tỉ lệ — {undo} để hoàn tác
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	Xương di chuyển {n} điểm. {undo} để hoàn tác nét vẽ.
+@plural	The first {n} result|The first {n} results	{n} kết quả đầu tiên
+@plural	The first {n} row|The first {n} rows	{n} hàng đầu tiên
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	Rãnh dài {n} khung — {undo} để hoàn tác
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	Đã lấy {n} điểm khỏi xương; nó theo {bound} điểm.
+@plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	một luồng lặp lại trên rãnh {n} khung của nó
+@plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	một luồng, trong rãnh {n} khung của nó
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	lặp đến cuối đoạn phim, {n} khung đang bật
+@plural	on {n} layer|on {n} layers	trên {n} lớp
+@plural	played {n} time|played {n} times	đã phát {n} lần
+@plural	used {n} time|used {n} times	đã dùng {n} lần
+@plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{first}–{last} trên {n} lớp
+@plural	{name} and {n} more|{name} and {n} more	{name} và {n} nữa
+@plural	{n} command is scriptable with anima-cli|{n} commands are scriptable with anima-cli	{n} lệnh có thể viết kịch bản với anima-cli
+@plural	{n} day ago|{n} days ago	{n} ngày trước
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} easing, trong các menu easing
+@plural	{n} element|{n} elements	{n} phần tử
+@plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	{n} phần tử trong một thư mục mới gồm {layers} lớp có mặt nạ.
+@plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	{n} phần tử trong một thư mục mới gồm {layers} lớp với {masks} mặt nạ.
+@plural	{n} element on a new layer.|{n} elements on a new layer.	{n} phần tử trên một lớp mới.
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	{n} phần tử trên khung {frame}
+@plural	{n} element {on_layers}|{n} elements {on_layers}	{n} phần tử {on_layers}
+@plural	{n} engine command — all available headless via anima-cli.|{n} engine commands — all available headless via anima-cli.	{n} lệnh engine — tất cả đều có sẵn không giao diện qua anima-cli.
+@plural	{n} file|{n} files	{n} tệp
+@plural	{n} format on|{n} formats on	{n} định dạng đang bật
+@plural	{n} frame|{n} frames	{n} khung
+@plural	{n} frame before and after the playhead|{n} frames before and after the playhead	{n} khung trước và sau đầu phát
+@plural	{n} frame script doesn't run|{n} frame scripts don't run	{n} kịch bản khung không chạy
+@plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} khung · {secs} s
+@plural	{n} h ago|{n} h ago	{n} giờ trước
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} khóa · {by} khung → khung {frame}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	{n} rãnh khung khóa trên {name}
+@plural	{n} line|{n} lines	{n} dòng
+@plural	{n} min ago|{n} min ago	{n} phút trước
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	Chưa liệt kê {n} phần tử nữa: chọn chúng trên sân khấu, hoặc dùng Chọn tất cả hoặc Tìm
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	Chưa liệt kê {n} rãnh nữa: đến đó bằng , và . hoặc Home và End
+@plural	{n} plug-in installed|{n} plug-ins installed	Đã cài {n} plug-in
+@plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	Đã cài {n} plug-in; {failed} không thể tải
+@plural	{n} point|{n} points	{n} điểm
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} điểm giờ chỉ theo xương này; nó di chuyển {bound} điểm.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} điểm giờ dùng chung xương; nó di chuyển {bound} điểm.
+@plural	{n} result|{n} results	{n} kết quả
+@plural	{n} row|{n} rows	{n} hàng
+@plural	{n} second|{n} seconds	{n} giây
+@plural	{n} silenced this session|{n} silenced this session	{n} đã tắt tiếng trong phiên này
+@plural	{n} unused item selected|{n} unused items selected	Đã chọn {n} mục chưa dùng
+@plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} khung khóa
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · đã chọn {n} phần tử
+@plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Lần trước Ánima không đóng đúng cách. Tài liệu này có thay đổi chưa được lưu:
+	? Help for {panel}	? Trợ giúp cho {panel}
+	A bone ends on another symbol instance or a shape: release over the one it should move.	Một xương kết thúc ở thể hiện ký hiệu hoặc hình khác: thả lên đối tượng mà nó cần di chuyển.
+	A solid colour, from clear to opaque	Một màu đặc, từ trong suốt đến đục hoàn toàn
+	Add from File…	Thêm từ tệp…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	Đã thêm một xương từ hình sang thể hiện: nó theo các xương của hình. Kéo xương hoặc thể hiện bằng công cụ Chọn để tạo dáng cùng nhau. {undo} để hoàn tác.
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	Đã thêm một xương vào hình: nó di chuyển như một khối. Kéo từ đầu xương này bên trong hình để cấp cho nó các xương riêng. {undo} để hoàn tác.
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	Đã thêm một xương. Kéo xương hoặc thể hiện bằng công cụ Chọn để tạo dáng khung xương. {undo} để hoàn tác.
+	Added “{name}” to your commands	Đã thêm “{name}” vào các lệnh của bạn
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	Một trợ lý có thể chỉnh sửa tài liệu này qua một cổng điều khiển trên máy tính này. Các chỉnh sửa của nó hiện ở đây ngay và hoàn tác như của bạn. Được bật bằng --control; đóng Ánima để tắt.
+	Built on AniCraft, by the ArtCraft Team and its contributors.	Được xây dựng trên AniCraft, bởi ArtCraft Team và những người đóng góp.
+	Built-in Presets	Preset có sẵn
+	Character position	Vị trí ký tự
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	Nhấp để quay lại bước này · Ctrl+nhấp để chọn cho Lưu như lệnh, Shift+nhấp để chọn một dải
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	Điểm màu {stop} trên {count} tại {at}%, độ trong suốt {alpha}%
+	Command {n}	Lệnh {n}
+	Copied from Ánima	Đã sao chép từ Ánima
+	Copy a saved command someone shared into your commands	Sao chép một lệnh đã lưu mà ai đó chia sẻ vào các lệnh của bạn
+	Ctrl+click steps to save them as a command	Ctrl+nhấp các bước để lưu chúng thành một lệnh
+	Delete this saved command's file (asks first)	Xóa tệp của lệnh đã lưu này (sẽ hỏi trước)
+	Deleted “{name}”	Đã xóa “{name}”
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	Kéo để chọn khung. Để di chuyển một khung khóa, nhấp vào nó trước, rồi kéo.
+	Each object's centre	Tâm của từng đối tượng
+	Each object's own point	Điểm riêng của từng đối tượng
+	Each selected object turns, scales and skews about the centre of its own box	Mỗi đối tượng được chọn xoay, co giãn và nghiêng quanh tâm của khung riêng của nó
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	Mỗi đối tượng được chọn xoay, co giãn và nghiêng tại vị trí của nó: ký hiệu hoặc nhóm quanh điểm đăng ký, các thứ khác quanh tâm
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	Mỗi bước là một dải màu của vùng tô, càng ra xa càng nhạt. Hoạt động tốt nhất với vùng tô không có viền.
+	Expand Fill	Mở rộng vùng tô
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	Màu tô: nhấp để chọn màu và độ trong suốt. Mỗi điểm dừng của gradient có màu riêng.
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	Tô: nhấp để chọn màu và độ trong suốt, hoặc tô gradient hay bitmap
+	First-line indent	Thụt đầu dòng
+	Give it a key in Keyboard Shortcuts	Gán cho nó một phím trong Phím tắt
+	Help for This	Trợ giúp cho mục này
+	Hide all layers	Ẩn tất cả các lớp
+	Holds each key until the next one (no ease)	Giữ mỗi khóa cho đến khóa tiếp theo (không easing)
+	How far the fill's edge moves, in stage pixels	Cạnh vùng tô di chuyển bao xa, tính bằng pixel sân khấu
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	Cạnh mềm được tạo từ bao nhiêu dải: nhiều dải thì mượt hơn nhưng phải vẽ nhiều hình hơn
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	Lớp hiển thị mạnh đến đâu, trong đoạn phim và mọi bản xuất. Hình vẽ của nó mờ đi cùng nhau, nên các phần chồng lên nhau không lộ qua nhau; thư mục làm mờ các lớp bên trong nó
+	How wide the soft edge is, in stage pixels	Cạnh mềm rộng bao nhiêu, tính bằng pixel sân khấu
+	Indent	Thụt lề
+	Inset	Thu vào
+	It runs on whatever is selected when you choose it in the Commands menu.	Nó chạy trên bất cứ thứ gì đang được chọn khi bạn chọn nó trong menu Lệnh.
+	Keep the picked steps as a command in the Commands menu, to run on any selection	Giữ các bước đã chọn như một lệnh trong menu Lệnh, để chạy trên bất kỳ vùng chọn nào
+	Layer opacity	Độ mờ của lớp
+	Layer opacity (percent)	Độ mờ của lớp (phần trăm)
+	Left margin	Lề trái
+	Lock all layers	Khóa tất cả các lớp
+	Lock scale	Khóa tỉ lệ
+	Main menu	Menu chính
+	Manage Saved Commands	Quản lý các lệnh đã lưu
+	Move “{name}” down	Di chuyển “{name}” xuống
+	Move “{name}” up	Di chuyển “{name}” lên
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	Chưa có lệnh đã lưu nào. Chọn các bước trong bảng Lịch sử (Ctrl+nhấp), rồi Lưu như lệnh: chúng sẽ chạy lại trên vùng chọn như một bước hoàn tác.
+	No saved commands yet: pick steps in the History panel and Save As Command	Chưa có lệnh đã lưu nào: chọn các bước trong bảng Lịch sử và Lưu như lệnh
+	Number of steps	Số bước
+	Opened the user guide at “{section}”	Đã mở hướng dẫn sử dụng tại “{section}”
+	Opened the user guide's search in your browser	Đã mở tìm kiếm của hướng dẫn sử dụng trong trình duyệt của bạn
+	Or click anything on the stage to take its colour.	Hoặc nhấp vào bất cứ thứ gì trên sân khấu để lấy màu của nó.
+	Pasted image	Đã dán hình ảnh
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	Đã dán hình ảnh đã sao chép ({w} × {h} px) — {undo} để hoàn tác
+	Pick for Save As Command	Chọn để Lưu như lệnh
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	Chọn các bước cần lưu trước: Ctrl+nhấp chúng trong bảng Lịch sử (Shift+nhấp để chọn một dải).
+	Picked {colour} from the stage.	Đã lấy {colour} từ sân khấu.
+	Pivot	Trục
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	Xem trước qua camera đang bật, nhưng lớp camera đang ẩn. Hãy hiện lớp để xem qua nó.
+	Put the transformation point back at the centre	Đặt điểm biến đổi trở lại tâm
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	Điều khiển từ xa đang tắt: cổng {port} đang được dùng hoặc không được phép ({reason}). Có Ánima khác đang mở với điều khiển từ xa không?
+	Remote control is off: {reason}	Điều khiển từ xa đang tắt: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	Điều khiển từ xa đang bật, nhưng không thể lưu mã thông báo ({reason}); hãy đặt ANIMA_CONTROL_TOKEN cho trợ lý.
+	Remote control on (port {port})	Điều khiển từ xa đang bật (cổng {port})
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	Gỡ xương này và các xương ở dưới nó; những gì chúng đã di chuyển vẫn ở nguyên vị trí, trên một lớp riêng
+	Rename “{name}”	Đổi tên “{name}”
+	Reset Workspace	Đặt lại không gian làm việc
+	Reset transformation point	Đặt lại điểm biến đổi
+	Resize the layer names and the frames	Đổi kích thước tên lớp và các khung
+	Right margin	Lề phải
+	Run it on the selection (one undo step)	Chạy nó trên vùng chọn (một bước hoàn tác)
+	Run “{name}”	Chạy “{name}”
+	Save As Command	Lưu như lệnh
+	Save As Command…	Lưu như lệnh…
+	Saved command name	Tên lệnh đã lưu
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	Các lệnh đã lưu được giữ trong một thư mục trên máy tính: hãy lưu chúng trong ứng dụng máy tính.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	Các lệnh đã lưu là các tệp JSON nhỏ: chia sẻ một tệp bằng cách gửi nó; Lệnh › Chạy lệnh… chạy một tệp mà không thêm vào.
+	Saved “{name}”: find it at the end of the Commands menu	Đã lưu “{name}”: tìm nó ở cuối menu Lệnh
+	Search the User Guide	Tìm trong hướng dẫn sử dụng
+	Shortcut for “{name}”	Phím tắt cho “{name}”
+	Shortcut…	Phím tắt…
+	Show all layers	Hiện tất cả các lớp
+	Show all layers as artwork	Hiện tất cả các lớp dưới dạng hình vẽ
+	Show all layers as outlines	Hiện tất cả các lớp dưới dạng đường viền
+	Show the built-in preset {name}	Hiện preset có sẵn {name}
+	Soften Fill Edges	Làm mềm cạnh vùng tô
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	Bắt đầu một xương bên trong một hình, hoặc trên một thể hiện ký hiệu và kéo đến thể hiện hoặc hình mà nó di chuyển.
+	Steps	Các bước
+	Stop {n}	Điểm dừng {n}
+	Stroke colour: click to pick the colour and how clear it is	Màu nét: nhấp để chọn màu và độ trong suốt
+	Stroke width: drag all the way down for a hairline	Độ rộng nét: kéo xuống hết để có nét mảnh
+	Text: at the caret	Văn bản: tại con trỏ
+	The characters differ here; it shows the first one's. A change applies to all of them	Các ký tự ở đây khác nhau; hiển thị của ký tự đầu tiên. Thay đổi sẽ áp dụng cho tất cả
+	The copied picture could not be pasted: {error}	Không thể dán hình ảnh đã sao chép: {error}
+	The fill grows by the distance; its corners round	Vùng tô phình ra theo khoảng cách; các góc được bo tròn
+	The fill shrinks by the distance; its corners stay sharp	Vùng tô co lại theo khoảng cách; các góc giữ sắc
+	The selected objects turn, scale and skew together, as one arrangement	Các đối tượng được chọn xoay, co giãn và nghiêng cùng nhau, như một bố cục
+	The soft edge is added round the fill	Cạnh mềm được thêm quanh vùng tô
+	The soft edge is taken from the fill, which keeps its size	Cạnh mềm được lấy từ vùng tô, vùng tô giữ nguyên kích thước
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	Điểm biến đổi (vòng tròn trắng mà Biến đổi tự do hiển thị): thể hiện này xoay, co giãn và nghiêng quanh điểm này trên sân khấu, ở đây và trong tween. Kéo vòng tròn bằng Biến đổi tự do, hoặc đặt tại đây
+	The whole selection	Toàn bộ vùng chọn
+	Transform about	Biến đổi quanh
+	Transformation origin: {mode}.	Gốc biến đổi: {mode}.
+	Transformation point X	Điểm biến đổi X
+	Transformation point Y	Điểm biến đổi Y
+	Type on the stage (or double-click the text); select characters to style them on their own	Gõ trên sân khấu (hoặc nhấp đúp vào văn bản); chọn các ký tự để định dạng riêng chúng
+	Unlock all layers	Mở khóa tất cả các lớp
+	Unpick Step	Bỏ chọn bước
+	Unpick every step	Bỏ chọn mọi bước
+	Untick one to hide it from this menu	Bỏ đánh dấu một mục để ẩn nó khỏi menu này
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	Các đối tượng được chọn sẽ biến đổi quanh điểm nào. Gán cho Sửa › Biến đổi › Gốc biến đổi tiếp theo một phím trong trình chỉnh sửa phím tắt để đổi bằng bàn phím.
+	What several selected objects are transformed about. {key} moves to the next choice.	Các đối tượng được chọn sẽ biến đổi quanh điểm nào. {key} chuyển sang lựa chọn tiếp theo.
+	Where the characters link to in SVG and other exports; empty for no link	Các ký tự liên kết đến đâu trong SVG và các bản xuất khác; để trống nếu không có liên kết
+	Yours	Của bạn
+	Zoom presets	Mức thu phóng đặt sẵn
+	can't be kept: {why}	không thể giữ lại: {why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file} không phải là lệnh đã lưu: {why}
+	{filter}: {colour}	{filter}: {colour}
+	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
+	{name} — Edited	{name} — Đã chỉnh sửa
+	{row} · {percent} % opacity	{row} · độ mờ {percent} %
+	…	…
