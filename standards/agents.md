@@ -34,10 +34,12 @@ Optional: "Known traps", "Upstream" (for inherited code: the mirror branch and r
   pretend to work, no mass changes without tests.
 - Never weaken a check, skip a test or add `continue-on-error` to get green.
 - Report only what ran. Say what could not be run.
-- One topic per PR, small enough to review. The PR title and first sentence make sense to someone
-  who never saw the conversation.
-- Merge your own PR once its required checks pass and reviews are resolved; fix non-required
-  failures afterwards.
+- Work in [batches](release.md#work-in-batches): one `next` branch and one pull request per
+  repository collect the next version. Do not open a pull request or cut a release per feature or
+  fix. The PR title and first sentence make sense to someone who never saw the conversation, and
+  each commit holds one topic.
+- Merge your own PR once the batch is ready, its required checks pass and reviews are resolved; fix
+  non-required failures afterwards.
 - Follow the [maintenance and quality policy](maintenance.md): review levels, P0-P3 severity, release gate. When
   you finish a functional iteration, bump `iterations_since_audit` for the app in
   `status/quality/registry.toml`; when an audit is due (the weekly issue in Foundation says so), do it before
