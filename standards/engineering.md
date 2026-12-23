@@ -53,6 +53,7 @@ Nodalix OS is critical: changes to ISO/kernel/GNOME/NxPM/package repositories, s
 
 ## Pull requests and branch protection
 
+- Changes are [batched](release.md#work-in-batches): one `next` pull request per repository, one release per batch.
 - Protect each repository's actual default branch, not a hard-coded `main`.
 - Require pull requests. Require human approval where there is another maintainer available; never make the author approve their own PR.
 - Initially require only a stable fast CI check after it has passed on a PR. Add security/coverage/Sonar checks only after they are verified and do not make them intermittently skip.
