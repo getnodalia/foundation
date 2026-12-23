@@ -19,15 +19,16 @@ pull request and a version per feature fill the queue and delay everything else.
 
 - Each repository has one `next` branch and one open pull request from it (two only when the pieces
   cannot ship together). Every feature and fix for the next version goes there, also from parallel
-  agents: fetch and merge before pushing, never force-push.
+  agents: fetch and merge before pushing, never force-push. The maintainer has authorised pushing
+  to the shared `next` branch (2026-12-23); it covers no other shared branch.
 - Run the gate locally and push finished work together, not one push per commit.
 - Do not bump the version or add release notes while the batch is open. Both go in the last commit,
   once the batch is worth releasing.
 - Merging that pull request releases the version. Never weaken or skip checks because the batch is
   large.
-- A fix that cannot wait (data loss, a crash, a security issue, a broken install or update) goes in
-  its own pull request and ships at once as a patch release. Then merge the default branch into
-  `next`.
+- An important fix (security, a serious performance problem, a serious bug such as a crash, data
+  loss or a broken install or update) does not wait: it goes in its own pull request and ships
+  quickly as a patch release (`x.y.Z`). Then merge the default branch into `next`.
 
 ## Release pipeline (layer 3 of [ci.md](ci.md))
 
