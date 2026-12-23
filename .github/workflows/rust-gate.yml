@@ -106,8 +106,10 @@ jobs:
       - name: Read translations pin
         id: i18n
         shell: bash
+        env:
+          I18N_REPOSITORY: ${{ inputs.i18n-repository }}
         run: |
-          if [ -n "${{ inputs.i18n-repository }}" ]; then
+          if [ -n "$I18N_REPOSITORY" ]; then
             if [ -f nodalia-i18n.rev ]; then
               echo "rev=$(tr -d '[:space:]' < nodalia-i18n.rev)" >> "$GITHUB_OUTPUT"
             fi
