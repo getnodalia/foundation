@@ -1,0 +1,2502 @@
+# Japanese (ja) interface catalog for Ánima.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+# See docs/catalog-format.md.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	$1 puts back a group	$1 をグループに戻す
+	// Type or paste a frame script	// フレームスクリプトを入力または貼り付け
+	1 minute	1分
+	10 minutes	10分
+	100 %: as wide as it is tall. Less flattens the tip, for calligraphic strokes	100 %: 縦横と同じ幅。値を下げると先端が平らになり、カリグラフィ向きの線になります
+	2 minutes	2分
+	30 seconds	30秒
+	32-bit float	32ビット浮動小数点
+	5 minutes	5分
+	9-Slice Scaling	9スライス拡大縮小
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	30 fps、15秒の1080 × 1080投稿。セーフマージンと三分割線をガイドレイヤーに配置
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	30 fps、15秒の1080 × 1920ストーリー。アプリが覆う領域をガイドレイヤーに表示
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	24 fps、10秒の1920 × 1080タイトルカード。タイトルセーフ領域と下段の帯をガイドレイヤーに配置
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	24 fps、15秒の300 × 250ウェブバナー。セーフ領域をガイドレイヤーに配置
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	24 fps、15秒の728 × 90ウェブバナー。セーフ領域をガイドレイヤーに配置
+	A Lottie animation (JSON) for web and apps.	ウェブとアプリ向けのLottieアニメーション（JSON）。
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	顔のガイドに配置する、描き直し用の口の形10種にラベルを付けたグラフィックシンボル
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	24 fpsの24フレームで跳ねるボール。地面と高さの線上に、頂点・接地・つぶれ・反発・最高点のキーフレーム
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	ビットマップの塗りはスウォッチにできません。スウォッチには色とグラデーションのみ入ります。
+	A black stroke and a white fill	黒い線と白い塗り
+	A bone ends on another symbol instance: release over the instance it should move.	ボーンの端を別のシンボルインスタンスに接続します。動かしたいインスタンスの上で離してください。
+	A broad stroke with a ragged, worn edge.	ぎざぎざで擦れた縁の太い線。
+	A change takes effect the next time Ánima starts.	変更は次回 Ánima の起動時に反映されます。
+	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	変更は次回 Ánima の起動時に反映されます。方法がうまく動かない場合、Ánima は次の方法で起動します。
+	A chisel-tipped marker of one width, whatever the pressure.	筆圧に関係なく一定の幅で描く、のみ型のマーカー。
+	A file with this name is already there. Replace it? This can't be undone.	同じ名前のファイルがすでにあります。置き換えますか？この操作は元に戻せません。
+	A flat nib at 45°: thick and thin strokes by direction.	45°の平らなペン先。線の向きによって太い線と細い線になります。
+	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	フレームスクリプト：ムービーの再生中に実行されます。アクションパネル（F9）でキーフレームに対して選択します
+	A leaning pen paints wider, up to twice as wide lying flat	ペンを傾けるほど太く描け、寝かせると最大で2倍の幅になります
+	A light touch already paints wide	軽いタッチでも幅広く描けます
+	A line whose width you can shape with the Width tool.	幅ツールで太さを調整できる線。
+	A list of actions, in order	実行順のアクションのリスト
+	A menu entry of Ánima's name that Ánima didn't add is there; it is left as it is	Ánima が追加していない、Ánima という名前のメニュー項目があります。そのままにします
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	粗い紙に木炭で描いたように、紙目が塗りを通して見えます。紙目はステージ上に固定されるため、重なったストロークも同じ紙目を共有します
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	h.llo や \\d+ のようなパターン（Rust の正規表現構文。線形時間で実行）
+	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	ピン留めされたボーンと、そこからぶら下がるボーンは、下のボーンをドラッグしても動きません
+	A recovery copy of your unsaved work. If Ánima closes unexpectedly, the next start offers it back.	未保存の作業の復元用コピーです。Ánima が予期せず終了した場合、次回起動時に復元を提案します。
+	A round brush that swells from a point and thins back to one.	一点から膨らみ、もう一点で細くなる丸いブラシ。
+	A round eraser	丸い消しゴム
+	A round or oval tip	丸形または楕円形の先端
+	A script runs only when all of it is in the ActionScript 3.0 subset Ánima runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	スクリプトは、Ánima が実行する ActionScript 3.0 のサブセットだけで書かれている場合にのみ実行されます：タイムライン制御（stop、play、フレームやラベルへの移動）、マウスリスナー、trace、名前付きインスタンスの x、y、alpha、visible、rotation、scale の設定。それ以外は書かれたまま保持され、実行されません。
+	A short animation to look at and take apart	見て分解して学べる短いアニメーション
+	A smooth inking line that follows a light touch and tapers at both ends.	軽いタッチに追従し、両端が細くなる滑らかなインク線。
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	紙目が透ける柔らかく幅広い線。ペンの傾きに従います。
+	A sound keeps at least one point	サウンドは少なくとも1つのポイントを保持します
+	A square eraser	四角い消しゴム
+	A square or flat tip	四角形または平らな先端
+	A template called “{name}” is in this category already: saving asks to replace it.	「{name}」という名前のテンプレートがこのカテゴリにすでにあります。保存すると置き換えるか確認されます。
+	A thin line with short tapered ends; it takes a firm press to paint wide.	短く先細りする端を持つ細い線。幅広く描くには強く押す必要があります。
+	ANIMA_STAGE_RENDERER is set, and it takes precedence over this choice.	ANIMA_STAGE_RENDERER が設定されており、この選択より優先されます。
+	About Ánima	Ánima について
+	ActionScript 1.0 & 2.0	ActionScript 1.0 & 2.0
+	ActionScript 3.0	ActionScript 3.0
+	Actions Panel	アクションパネル
+	Actions…	アクション…
+	Actual size (100%)	実際のサイズ（100%）
+	Add Anchor Point	アンカーポイントを追加
+	Add Bone	ボーンを追加
+	Add Bone in Shape	シェイプ内にボーンを追加
+	Add Camera	カメラを追加
+	Add Classic Motion Guide	クラシックモーションガイドを追加
+	Add Colour Effect	カラー効果を追加
+	Add Corner Point	コーナーポイントを追加
+	Add Ease Point	イージングポイントを追加
+	Add Envelope Point	エンベロープポイントを追加
+	Add Guide…	ガイドを追加…
+	Add Motion Path Point	モーションパスのポイントを追加
+	Add Shape Hint	シェイプヒントを追加
+	Add Swatch	スウォッチを追加
+	Add Warp Mesh	ワープメッシュを追加
+	Add Warp Pin	ワープピンを追加
+	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	フレーム{frame}でオブジェクトがある位置にポイントを追加し、固定します。今は何も動かず、パスをどう編集しても、オブジェクトはその時点でこのポイントを通過します
+	Add a shortcut	ショートカットを追加
+	Add a shortcut for {action}	{action} のショートカットを追加
+	Add a {property} keyframe at frame {frame}	フレーム{frame}に {property} のキーフレームを追加
+	Add action	アクションを追加
+	Add another shortcut	別のショートカットを追加
+	Add another shortcut for {action}	{action} の別のショートカットを追加
+	Add camera	カメラを追加
+	Add colour stop	色のストップを追加
+	Add event	イベントを追加
+	Add filter	フィルターを追加
+	Add guide	ガイドを追加
+	Add the copied filters after these	コピーしたフィルターをこれらの後ろに追加
+	Add the fill as a swatch	塗りをスウォッチとして追加
+	Add the presets in a filter preset file (.json)	フィルタープリセットファイル（.json）のプリセットを追加
+	Add the stroke colour as a swatch	線の色をスウォッチとして追加
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	スウォッチファイル（.json）または GIMP パレット（.gpl）のスウォッチを追加
+	Add to / remove from selection	選択に追加／選択から削除
+	Add to Applications Menu	アプリケーションメニューに追加
+	Add to Menu	メニューに追加
+	Add {what} to the Library	{what} をライブラリに追加
+	Add {what} to “{folder}”	{what} を「{folder}」に追加
+	Add Ánima to your applications menu?	Ánima をアプリケーションメニューに追加しますか？
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	シェイプ内にボーンを追加しました。ポイントは最も近いボーンに追従します。選択ツールでボーンをドラッグして曲げるか、バインドツールでポイントを調整できます。{undo}で元に戻す。
+	Added a camera. Drag on the stage to pan it, turn it with the round handle, zoom with the wheel. {undo} to undo.	カメラを追加しました。ステージ上でドラッグしてパン、丸いハンドルで回転、ホイールでズームできます。{undo}で元に戻す。
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	ガイドを追加しました。選択ツールでドラッグして移動するか、ルーラーの上に戻すと削除されます。{undo}で元に戻す。
+	Added a point to the motion path. {undo} to undo.	モーションパスにポイントを追加しました。{undo}で元に戻す。
+	Added a point. {undo} to undo.	ポイントを追加しました。{undo}で元に戻す。
+	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	シェイプヒント {letter} を追加しました。ここのエッジにドラッグし、次にトゥイーンの最後のキーフレームで対応するエッジへドラッグしてください。
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	グラフィックシンボル「{name}」をライブラリに追加しました。ステージにドラッグして配置します。
+	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	追加済み：このAppImageからメニューで起動し、.anima、.fla、.xfl ファイルを開きます
+	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	アクティブレイヤーの、ビューの中央に追加します（Enter、またはステージへドラッグ）
+	Adds the brushes in a brush set file to yours	ブラシセットファイルのブラシを自分のブラシに追加します
+	Adjust Color	色を調整
+	Adjust colour	色を調整
+	Advertising	広告
+	After	後
+	After colour	後の色
+	Agent / contributor guide	エージェント／コントリビューター向けガイド
+	Align centre	中央揃え
+	Align on Multiple Frames	複数フレームで整列
+	Align to Stage On / Off	ステージに整列 オン／オフ
+	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	選択範囲の境界ではなくステージに整列します（単一のシェイプは常にステージに整列します）
+	Align: to stage	整列: ステージ基準
+	Align: to the selection	整列: 選択範囲基準
+	All scenes	すべてのシーン
+	Allow Smoothing	スムージングを許可
+	Allow smoothing	スムージングを許可
+	Alpha multiplier	アルファ乗数
+	Alpha offset	アルファオフセット
+	Alpha: 0 % is clear, 100 % opaque	アルファ：0 %は透明、100 %は不透明
+	Also morphs one shape into another	シェイプを別のシェイプへモーフィングすることもできます
+	Always Show Markers	マーカーを常に表示
+	Always render off the UI thread. The window never waits; the picture can trail by a frame.	常にUIスレッド以外で描画します。ウィンドウは待たされず、映像は1フレーム遅れることがあります。
+	Always snap	常にスナップ
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	24 fps、2秒の800 × 800ループ。最初、中間、最後のフレームに印を付け、中央に十字を表示
+	An animated GIF, with exact frame timing.	フレームタイミングが正確なアニメーションGIF。
+	An animated PNG: full colour and real transparency, for the web and chat apps.	アニメーションPNG：フルカラーと本物の透過に対応。ウェブやチャットアプリ向け。
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	アニメーションWebP（ロスレス）：フルカラーと本物の透過に対応し、PNGより小さいファイル。
+	An entry point of a frame-script plug-in (WebAssembly)	フレームスクリプトプラグインのエントリポイント（WebAssembly）
+	An export format: find it in File › Export	書き出し形式。ファイル › 書き出し にあります
+	An Ánima document, or an Animate .fla or .xfl	Ánima ドキュメント、または Animate の .fla / .xfl
+	Anchor Markers	アンカーマーカー
+	Animate each property on its own curve	各プロパティを個別のカーブでアニメーション
+	Animate this span's object property by property	このスパンのオブジェクトをプロパティごとにアニメーション
+	Animate this span's object property by property (edit the curves in the Motion Editor)	このスパンのオブジェクトをプロパティごとにアニメーション（カーブはモーションエディターで編集）
+	Animated GIF	アニメーションGIF
+	Animated PNG	アニメーションPNG
+	Animated WebP	アニメーションWebP
+	Animator	アニメーター
+	Any colour: hue, saturation and brightness	任意の色：色相、彩度、明度
+	Applications Menu Status	アプリケーションメニューの状態
+	Applications menu	アプリケーションメニュー
+	Applied the preset “{name}” — {undo} to undo	プリセット「{name}」を適用しました — {undo}で元に戻す
+	Apply Filter Preset	フィルタープリセットを適用
+	Apply Style	スタイルを適用
+	Apply Swatch	スウォッチを適用
+	Apply a preset	プリセットを適用
+	Apply to Fill	塗りに適用
+	Apply to Stroke	線に適用
+	Apply: {filters} (replaces the filters)	適用：{filters}（フィルターを置き換え）
+	Architecture philosophy	アーキテクチャの考え方
+	Armature	アーマチュア
+	Armature layer	アーマチュアレイヤー
+	Armatures	アーマチュア
+	Arrow keys	矢印キー
+	Artwork on Multiple Frames	複数フレームのアートワーク
+	Ascending: click for descending	昇順：クリックで降順
+	Asset Warp	アセットワープ
+	At the centre of the view, on the active layer (Enter; or drag onto the stage)	アクティブレイヤーのビュー中央に（Enter、またはステージへドラッグ）
+	Attach	アタッチ
+	Attach Layer to Camera	レイヤーをカメラに接続
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	レイヤーをカメラに接続：カメラが動いても、レイヤーは画面上の位置に留まります
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	レイヤーをカメラに接続：カメラが動いても、レイヤーは画面上の位置に留まります（タイトル、HUD）
+	Attach Text to Path	テキストをパスに沿わせる
+	Attach layer to camera	レイヤーをカメラに接続
+	Attach to Path	パスに接続
+	Attach to Path cancelled.	パスへの接続をキャンセルしました。
+	Attach {layer} to camera	{layer} をカメラに接続
+	Attach {name} to camera	{name} をカメラに接続
+	Audio Scrubbing	オーディオスクラブ
+	Audio scrubbing	オーディオスクラブ
+	Autosave	自動保存
+	Autosave Now	今すぐ自動保存
+	Autosave after this many changes	この回数の変更後に自動保存
+	Autosave every	自動保存の間隔
+	Autosave failed: {error}. Save your work to be safe; Ánima will keep trying.	自動保存に失敗しました：{error}。念のため作業を保存してください。Ánima は引き続き試行します。
+	Autosave is off on this system, so there is nothing to recover	このシステムでは自動保存がオフのため、復元するものはありません
+	Autosave is off: this system has no settings folder	自動保存はオフです：このシステムには設定フォルダーがありません
+	Autosave is off: {error}	自動保存はオフです：{error}
+	Back	戻る
+	Back to lines of text, where the text starts	テキストの開始位置に合わせて、行の表示に戻す
+	Back to the default ({keys})	初期設定に戻す（{keys}）
+	Back to the document	ドキュメントに戻る
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	ステージを元の状態に戻す：中央、100 %、回転なし、色効果なし
+	Back to the straight path the X and Y curves trace	X と Y のカーブがたどる直線パスに戻す
+	Back to the theme's colours	テーマの色に戻す
+	Back to the workspace as built or saved	作成時または保存時のワークスペースに戻す
+	Back to this symbol	このシンボルに戻る
+	Before	前
+	Before colour	前の色
+	Bend	曲げ
+	Bend Segment	セグメントを曲げる
+	Bevel	ベベル
+	Bevel highlight colour	ベベルのハイライト色
+	Bevel offset	ベベルのオフセット
+	Bevel shadow colour	ベベルの影色
+	Bind	バインド
+	Bind Points	ポイントをバインド
+	Bind Tool	バインドツール
+	Bind tool	バインドツール
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	シェイプのすべてのポイントを最も近いボーンに再バインドし、バインドツールでの変更を破棄します
+	Bit depth	ビット深度
+	Bitmap fill	ビットマップの塗り
+	Bitmap fill: a Library image, tiled	ビットマップの塗り：ライブラリの画像をタイル状に並べる
+	Bitmap · {width}×{height}	ビットマップ · {width}×{height}
+	Black and White	白黒
+	Blank Keyframe	空白のキーフレーム
+	Blending	ブレンド
+	Blue keys are pinned motion path points: drag one to move its point	青いキーはピン留めされたモーションパスのポイントです。ドラッグしてそのポイントを移動します
+	Blue multiplier	青の乗数
+	Blue offset	青のオフセット
+	Blur X	X方向のぼかし
+	Blur Y	Y方向のぼかし
+	Bone	ボーン
+	Bone Spring	ボーンのスプリング
+	Bone angle	ボーンの角度
+	Bone weight at the point	ポイントでのボーンの重み
+	Bone: {name}	ボーン：{name}
+	Bottom 9-slice guide	下の9スライスガイド
+	Bounce	バウンス
+	Bouncing ball	跳ねるボール
+	Box	ボックス
+	Break Apart	分割
+	Brush	ブラシ
+	Brush Library	ブラシライブラリ
+	Brush Presets	ブラシプリセット
+	Brush Size Down	ブラシサイズを小さく
+	Brush Size Up	ブラシサイズを大きく
+	Brush Stroke	ブラシストローク
+	Brush angle	ブラシの角度
+	Brush name	ブラシ名
+	Brush preset	ブラシプリセット
+	Brush roundness	ブラシの丸み
+	Brush set	ブラシセット
+	Brush size	ブラシサイズ
+	Brush size ({keys})	ブラシサイズ（{keys}）
+	Brush size {size} px	ブラシサイズ {size} px
+	Brush smoothing	ブラシのスムージング
+	Built on Ánima, by the ArtCraft Team and its contributors.	Ánima をベースに、ArtCraft Team と貢献者が開発しました。
+	Built-in	内蔵
+	Built-in workspaces can be reset but not deleted	内蔵のワークスペースはリセットできますが、削除はできません
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	内蔵のワークスペースはリセットできますが、削除はできません。ワークスペースを保存…で独自のものを追加できます。
+	Button	ボタン
+	Button (unnamed)	ボタン（名前なし）
+	Button “{name}”	ボタン「{name}」
+	Button: {name}	ボタン：{name}
+	Buttons, movie clips and graphics	ボタン、ムービークリップ、グラフィック
+	CPU (GPU stopped)	CPU（GPU停止中）
+	CPU (GPU stopped; trying again soon)	CPU（GPU停止中。まもなく再試行）
+	CPU (GPU unavailable)	CPU（GPU利用不可）
+	CPU (reference)	CPU（リファレンス）
+	CPU for {reason}	CPU を使用：{reason}
+	Camera	カメラ
+	Camera Colour Effect	カメラのカラー効果
+	Camera Info	カメラ情報
+	Camera X	カメラ X
+	Camera Y	カメラ Y
+	Camera colour effect style	カメラのカラー効果スタイル
+	Camera layer	カメラレイヤー
+	Camera rotation	カメラの回転
+	Camera view	カメラビュー
+	Camera zoom	カメラのズーム
+	Can be distant	遠くにも配置可能
+	Can't import {file}: {why}	{file} をインポートできません：{why}
+	Can't open {file}: {why}	{file} を開けません：{why}
+	Cancelled	キャンセルされました
+	Cap	端の形状
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	アートワークの長い辺に沿ったセル数。多いほど滑らかに曲がり、少ないほど速くなります
+	Centre	中央
+	Chalk	チョーク
+	Changed the stroke's width. {undo} to undo.	線の太さを変更しました。{undo}で元に戻す。
+	Changes apply to the selection and to new drawing.	変更は選択範囲と新しい描画に適用されます。
+	Change…	変更…
+	Character turnaround	キャラクターのターンアラウンド
+	Charcoal	木炭
+	Check Frame Script	フレームスクリプトを確認
+	Check again	再チェック
+	Check for Updates…	アップデートを確認…
+	Checking for updates…	アップデートを確認しています…
+	Choose a Library item.	ライブラリ項目を選択してください。
+	Choose a font	フォントを選択
+	Choose a font the document's text uses.	ドキュメントのテキストで使うフォントを選択してください。
+	Choose a preset	プリセットを選択
+	Choose from the Library	ライブラリから選択
+	Choose which points of the shape follow this bone	このボーンに追従するシェイプのポイントを選択
+	Circ	円形
+	Class	クラス
+	Classic Ease	クラシックイージング
+	Classic Ease {strength}	クラシックイージング {strength}
+	Classic ease strength	クラシックイージングの強さ
+	Classic tween	クラシックトゥイーン
+	Clear Actions	アクションをクリア
+	Clear Frame Script	フレームスクリプトをクリア
+	Clear Keyframe	キーフレームをクリア
+	Clear Swatches	スウォッチをクリア
+	Clear on Multiple Frames	複数フレームでクリア
+	Cleared keyframe — {undo} to undo	キーフレームをクリアしました — {undo}で元に戻す
+	Clears every visible, unlocked layer at this frame, as double-clicking the Eraser tool does. You can undo it	消しゴムツールをダブルクリックしたときと同様に、このフレームで表示中かつロックされていないすべてのレイヤーを消去します。元に戻せます
+	Click	クリック
+	Click a brush to draw with it in the Paint Brush.	ブラシをクリックすると、ペイントブラシでそのブラシを使って描けます。
+	Click a brush to paint with it in the Brush.	ブラシをクリックすると、そのブラシで描画できます。
+	Click a fill or an enclosed area to pour it.	塗りまたは囲まれた領域をクリックして流し込みます。
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	塗りをクリックすると、その色・グラデーション・ビットマップを取得します（その後ペイントバケツで流し込み）。線をクリックすると、色・太さ・プロファイルを取得します（その後インクボトルで適用）。シェイプを選択している場合は、取得したスタイルがそれらに適用されます。Shift+クリックは、もう一方のスウォッチにのみ取得します。
+	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	キーをクリックして変更するか、+で追加します。キーを右クリックすると削除されます。変更は随時保存されます。
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	シェイプまたはビットマップをクリックしてピン留めします（最初のピンはワープメッシュで覆います）。ピンをドラッグすると、他のピンを基準にアートワークが曲がります。ピンが1つだけの場合は移動します。ピンをクリックしてDeleteキーを押すと削除されます。別のフレームで動かしたピンはキーになり、ピンはトゥイーンします。
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	アセットワープツールでシェイプまたはビットマップをクリックしてピン留めします。ピンをドラッグして、他のピンを基準に曲げます。
+	Click a shape to give it the current stroke colour and width.	シェイプをクリックすると、現在の線の色と太さが適用されます。
+	Click a shape to give it this line.	シェイプをクリックすると、この線が適用されます。
+	Click a shape to set the text along its outline. Esc cancels.	シェイプをクリックすると、その輪郭に沿ってテキストを配置します。Esc でキャンセル。
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	シェイプをクリックするとそのポイントを表示します。結合された描画では、接続されたすべてのポイントを表示します。ポイントやハンドルをドラッグして形を変えます（共有ポイントは、それを持つすべてのシェイプを動かします。滑らかなポイントのハンドルは一直線を保ち、Alt で単独で動かせます）。線や塗りをドラッグすると、接続されたものすべてが動きます。Shift で選択に追加、空白部分のドラッグで囲んで選択、矢印キーで微調整。エッジをダブルクリックでポイントを追加、Delete でポイントを削除、右クリックでスムーズまたはコーナーに切り替えます。モーションパスのポイントも同様に編集できます（端は固定）。
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	グラデーションまたはビットマップの塗りを持つシェイプをクリックすると、ハンドルが表示されます。中心をドラッグで塗りを移動、正方形で幅、円で大きさ、ノブで回転（Shift で15°単位）、放射状グラデーションでは三角形で焦点を移動します。ビットマップの塗りには高さ用の正方形と、傾斜用のひし形もあります。ドラッグ1回が元に戻す1手順です。
+	Click a shape…	シェイプをクリック…
+	Click again to delete it; this can't be undone	もう一度クリックすると削除されます。この操作は元に戻せません
+	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	輪郭の内側をクリックして塗りつぶします（レイヤーの線の上）。塗りの上をクリックすると色を変えられます。隙間のサイズで小さな開口部を閉じます。
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	カーブをクリックしてポイントを追加します。ポイントやハンドルをドラッグします。ポイントをダブルクリックでスムーズまたはコーナーに切り替え、右クリックで削除します。
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	カーブをクリックしてポイントを追加します。ポイントやハンドルをドラッグします。キー：[ ] でポイントを選択、矢印で移動、S でスムーズまたはコーナー、+ で追加、Delete で削除。
+	Click the movie to give it the keyboard	ムービーをクリックしてキーボード操作を渡す
+	Click to add a colour stop	クリックして色のストップを追加
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	クリックして色のストップを追加します。ストップをドラッグで移動し、バーの外にドラッグすると削除します。ストップにフォーカスがあるとき、矢印キーで移動し、Delete で削除します。
+	Click to apply; drag to move; right-click for more.	クリックで適用、ドラッグで移動、右クリックでその他の操作。
+	Click to change · right-click to remove	クリックで変更 · 右クリックで削除
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle). Click the first point to close; Enter, Esc or a click on the last point finishes. Backspace removes the last point. Alt-click a selected shape, a merged drawing's line or a motion path to add a point to it. Points snap to points and lines while Snap to Objects is on.	クリックでコーナーポイントを配置し、ドラッグで滑らかなハンドルを引き出します（Alt で片方のハンドルだけ動かせます）。最初のポイントをクリックで閉じます。Enter、Esc、または最後のポイントのクリックで終了します。Backspace で最後のポイントを削除します。選択したシェイプ、結合された描画の線、モーションパスを Alt+クリックすると、そこにポイントを追加します。オブジェクトにスナップがオンのとき、ポイントはポイントや線にスナップします。
+	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	クリックで選択、ドラッグで移動、空白部分のドラッグで囲んで選択。Shift で選択に追加します。
+	Click to set the fill	クリックして塗りを設定
+	Click to set the stroke	クリックして線を設定
+	Click to type new text, or click text to edit it. Esc or a click elsewhere finishes. The options set the font, size and colour; double-click text with the Selection tool to edit it too.	クリックして新しいテキストを入力するか、テキストをクリックして編集します。Esc または他の場所をクリックで終了します。オプションでフォント、サイズ、色を設定します。選択ツールでテキストをダブルクリックしても編集できます。
+	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	クリックで拡大、Alt+クリックで縮小。Ctrl+ホイールでどこでも拡大縮小できます。
+	Clip Content Outside the Stage	ステージ外のコンテンツをクリップ
+	Clip content outside the stage	ステージ外のコンテンツをクリップ
+	Close Envelope	エンベロープを閉じる
+	Close Tab Group	タブグループを閉じる
+	Close Window	ウィンドウを閉じる
+	Close folder	フォルダーを閉じる
+	Close large gaps	大きな隙間を閉じる
+	Close medium gaps	中くらいの隙間を閉じる
+	Close small gaps	小さな隙間を閉じる
+	Close {panel}	{panel} を閉じる
+	Code in a scripting language (such as an Animate document's ActionScript), kept with the document. ActionScript 3.0 runs when it uses only timeline control, mouse listeners, trace and instance properties	スクリプト言語のコード（Animate ドキュメントの ActionScript など）。ドキュメントとともに保存されます。ActionScript 3.0 は、タイムライン制御、マウスリスナー、trace、インスタンスプロパティだけを使う場合に実行されます
+	Collapse All Folders	すべてのフォルダーを折りたたむ
+	Collapse the Dock to Icons	ドックをアイコン表示に折りたたむ
+	Collapse to icons	アイコン表示に折りたたむ
+	Colour Effect	カラー効果
+	Colour effect	カラー効果
+	Colour effect style	カラー効果スタイル
+	Colour of the frames after the playhead	再生ヘッドより後のフレームの色
+	Colour of the frames before the playhead	再生ヘッドより前のフレームの色
+	Colour of {name}	{name} の色
+	Colour picker	カラーピッカー
+	Colour stop	色のストップ
+	Colour stop position	色のストップの位置
+	Colour stop {stop} of {count} at {at}%	色のストップ {stop}/{count}（{at}%）
+	Colour swatches	カラースウォッチ
+	Colour swatches and the document's swatches	カラースウォッチとドキュメントのスウォッチ
+	Colour to find	検索する色
+	Colour to replace with	置き換える色
+	Colours	色
+	Colours you mix or type show here	混色または入力した色がここに表示されます
+	Combine Objects	オブジェクトを結合
+	Command Palette…	コマンドパレット…
+	Command palette	コマンドパレット
+	Commands	コマンド
+	Confirmations	確認
+	Constrain	拘束
+	Constrain rotation	回転を拘束
+	Constrain shape / 45° line	シェイプ／45°線を拘束
+	Context actions	コンテキストアクション
+	Control	コントロール
+	Convert Anchor Point	アンカーポイントを変換
+	Convert Anchor Points	アンカーポイントを変換
+	Convert Ease Point	イージングポイントを変換
+	Convert Motion Path Point	モーションパスのポイントを変換
+	Convert to Symbol	シンボルに変換
+	Convert to Symbol…	シンボルに変換…
+	Copy All Filters	すべてのフィルターをコピー
+	Copy Ease	イージングをコピー
+	Copy Filter	フィルターをコピー
+	Copy Filters	フィルターをコピー
+	Copy Frames	フレームをコピー
+	Copy on Multiple Frames	複数フレームでコピー
+	Corner radius	角の半径
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	これより鋭い角はベベルになります。ポイントが届く範囲を線の太さの単位で指定します
+	Could not make the archive: {e}	アーカイブを作成できませんでした：{e}
+	Could not open {name}: {e}	{name} を開けませんでした：{e}
+	Could not restore {name}: {error}	{name} を復元できませんでした：{error}
+	Could not save preferences: {e}	環境設定を保存できませんでした：{e}
+	Couldn't check for updates: {error}	アップデートを確認できませんでした：{error}
+	Create Classic Tween	クラシックトゥイーンを作成
+	Create Motion Tween	モーショントゥイーンを作成
+	Create Shape Tween	シェイプトゥイーンを作成
+	Create new	新規作成
+	Create tween	トゥイーンを作成
+	Credits	クレジット
+	Cubic	三次
+	Current document	現在のドキュメント
+	Current frame	現在のフレーム
+	Custom Ease	カスタムイージング
+	Custom height	カスタムの高さ
+	Custom size	カスタムサイズ
+	Custom width	カスタムの幅
+	Cut Frames	フレームを切り取り
+	Cut on Multiple Frames	複数フレームで切り取り
+	Dab spacing	ドットの間隔
+	Dabs	ドット
+	Damping	減衰
+	Dark (Graphite)	ダーク（グラファイト）
+	Dash	破線
+	Dash length	破線の長さ
+	Data font	データ用フォント
+	Date added	追加日
+	Decision records (ADRs)	決定記録（ADR）
+	Default (bundled: {font})	デフォルト（同梱：{font}）
+	Default ({font})	デフォルト（{font}）
+	Default Swatches	デフォルトのスウォッチ
+	Delete Anchor Points	アンカーポイントを削除
+	Delete Ease Point	イージングポイントを削除
+	Delete Envelope Point	エンベロープポイントを削除
+	Delete Filter Preset	フィルタープリセットを削除
+	Delete Guide	ガイドを削除
+	Delete Motion Path Points	モーションパスのポイントを削除
+	Delete Point	ポイントを削除
+	Delete Points	ポイントを削除
+	Delete Preset	プリセットを削除
+	Delete Saved Ease	保存したイージングを削除
+	Delete Scene	シーンを削除
+	Delete Sound	サウンドを削除
+	Delete Swatch	スウォッチを削除
+	Delete Template	テンプレートを削除
+	Delete Unused Items	未使用の項目を削除
+	Delete Unused Items…	未使用の項目を削除…
+	Delete Width Point	幅のポイントを削除
+	Delete for Good	完全に削除
+	Delete layer	レイヤーを削除
+	Delete or right-click; the ends stay	Delete または右クリック。端は残ります
+	Delete template {name}	テンプレート {name} を削除
+	Delete the preset “{name}” (asks once more)	プリセット「{name}」を削除（もう一度確認します）
+	Delete the selected swatch	選択中のスウォッチを削除
+	Delete this autosaved copy	この自動保存コピーを削除
+	Delete this guide	このガイドを削除
+	Delete this keyframe's script	このキーフレームのスクリプトを削除
+	Delete this template and its picture (asks first)	このテンプレートとその画像を削除（確認します）
+	Delete this workspace (asks with a second click)	このワークスペースを削除（もう一度クリックで確認）
+	Delete whole fills and lines	塗りと線を丸ごと削除
+	Delete {axis} guide {n}	{axis} ガイド {n} を削除
+	Delete “{name}”	「{name}」を削除
+	Deleted layer — {undo} to undo	レイヤーを削除しました — {undo}で元に戻す
+	Deleted scene — {undo} to undo	シーンを削除しました — {undo}で元に戻す
+	Deleted sound — {undo} to undo	サウンドを削除しました — {undo}で元に戻す
+	Deleted the fill. {undo} to undo.	塗りを削除しました。{undo}で元に戻す。
+	Deleted the guide. {undo} to undo.	ガイドを削除しました。{undo}で元に戻す。
+	Deleted the line. {undo} to undo.	線を削除しました。{undo}で元に戻す。
+	Deleted the preset “{name}”	プリセット「{name}」を削除しました
+	Deletes the selected items and folders (Delete)	選択した項目とフォルダーを削除します（Delete）
+	Deleting a preset can't be undone	プリセットの削除は元に戻せません
+	Depth key	奥行きのキー
+	Depth of {layer}	{layer} の奥行き
+	Depth works through the camera: deeper layers move and zoom less as it moves.	奥行きはカメラを通して働きます。奥にあるレイヤーほど、カメラの動きに対して移動とズームが小さくなります。
+	Descending: click for ascending	降順：クリックで昇順
+	Deselected {name}	{name} の選択を解除しました
+	Designer	デザイナー
+	Desktop app (source)	デスクトップアプリ（ソース）
+	DirectX 12	DirectX 12
+	Disable All	すべて無効
+	Discard Autosaved Document	自動保存したドキュメントを破棄
+	Discard {name}…	{name} を破棄…
+	Discarded the autosaved copy	自動保存のコピーを破棄しました
+	Discarding deletes this work for good. This cannot be undone.	破棄するとこの作業は完全に削除されます。この操作は元に戻せません。
+	Discard…	破棄…
+	Distribute Horizontal Centers	水平方向の中心を整列配置
+	Distribute Vertical Centers	垂直方向の中心を整列配置
+	Dock	ドック
+	Dock Above the Stage	ステージの上にドック
+	Dock Below the Stage	ステージの下にドック
+	Dock Left	左にドック
+	Dock Right	右にドック
+	Dock, float or close this panel	このパネルをドック、フロート、または閉じる
+	Document Info	ドキュメント情報
+	Document Settings	ドキュメント設定
+	Document class	ドキュメントクラス
+	Document swatches (Window › Swatches)	ドキュメントのスウォッチ（ウィンドウ › スウォッチ）
+	Documents you open or save show here, with a picture of their first frame.	開いたり保存したりしたドキュメントが、先頭フレームの画像付きでここに表示されます。
+	Don't ask again this session	このセッションでは再度確認しない
+	Don't close gaps	隙間を閉じない
+	Dot spacing	ドットの間隔
+	Down: the button while it is pressed	下：押されている間のボタン
+	Downloading and verifying the update…	アップデートをダウンロードして検証しています…
+	Drag	ドラッグ
+	Drag Bone	ボーンをドラッグ
+	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	角または辺をドラッグして拡大縮小します（Shift で縦横比を維持、Alt で中心から拡大縮小）。角のすぐ外側で回転（Shift で15°単位）、内側で移動します。
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	キーを横にドラッグするとタイミングを移動し、上下にドラッグすると値を変更します。ハンドルをドラッグしてイージングを整えます。Shift+クリックで複数のキーを選択し、左右キーで1フレームずつ移動します。ダブルクリックでキーを追加します。
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	レイヤーをトラックに沿ってドラッグするか、奥行きの値を入力します。ひし形はこのフレームの奥行きをキーにします。
+	Drag a panel's tab to dock it on any side, stack it with others or float it	パネルのタブをドラッグすると、任意の辺にドックしたり、他のパネルと重ねたり、フロートさせたりできます
+	Drag bones or instances with the Selection tool to pose; a pose at another frame keys it, and poses tween.	選択ツールでボーンやインスタンスをドラッグしてポーズを付けます。別のフレームでのポーズはキーになり、ポーズはトゥイーンします。
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	選択ツールでボーンをドラッグしてシェイプを曲げます。別のフレームでのポーズはキーになり、ポーズはトゥイーンします。
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	あるシンボルインスタンスから別のインスタンスへドラッグすると、ボーンでつなげます（アーマチュアレイヤーに移動）。シェイプの内側でドラッグするとその中にボーンを描けます（シェイプはボーンに合わせて曲がります）。ボーンの端から始めると連鎖を続けられます。ボーンをクリックで選択します。選択ツールでボーンやインスタンスをドラッグしてアーマチュアにポーズを付けます。
+	Drag from the centre to draw a star or a polygon (Shape in the options).	中心からドラッグして星形または多角形を描きます（オプションのシェイプで指定）。
+	Drag on the stage to pan the camera, drag the round handle to turn it, and use the wheel to zoom (each drag is one undo step). Picking the tool adds a camera if the scene has none.	ステージ上でドラッグしてカメラをパン、丸いハンドルをドラッグして回転、ホイールでズームします（ドラッグ1回が元に戻す1手順）。シーンにカメラがない場合、このツールを選ぶとカメラが追加されます。
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	ステージ上にドラッグするとガイドを追加します（表示 › ガイド › ガイドを編集 で位置を指定して追加できます）
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	シェイプの上をドラッグして、このボーンの影響をポイントに塗ります（ヒートマップで表示：青は無し、赤は全体）。オフ：ポイントをクリックまたは囲んでバインドします
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	アセットワープツールでピンをドラッグしてアートワークを曲げます。別のフレームで動かしたピンはキーになり、ピンはトゥイーンします。
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	ハンドルをドラッグしてシェイプを曲げます。四角はコーナーを動かし、円は辺を曲げます。
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	タブをドラッグしてパネルを別の場所にドックしたり、他のパネルと重ねたり、フロートさせたりします
+	Drag to change the order (filters apply from the top down)	ドラッグして順序を変更（フィルターは上から順に適用されます）
+	Drag to choose how many frames onion skin shows before and after the playhead	ドラッグして、再生ヘッドの前後にオニオンスキンで表示するフレーム数を選択
+	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	ドラッグしてオニオンスキンで表示するフレームを選択（固定：再生ヘッドを動かしても位置は変わりません）
+	Drag to dock the whole window; drag a tab to move one panel	ドラッグしてウィンドウ全体をドック。タブをドラッグすると1つのパネルを移動します
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	線の色で線を描きます。太さはペンの筆圧とブラシの先細りに従います。後から幅ツールで整えられます。[ と ] でサイズを変更。オプションでブラシと筆圧カーブを設定します。
+	Drag to draw a line. Shift snaps to 45°.	ドラッグして線を描きます。Shift で45°にスナップします。
+	Drag to draw a rectangle. Shift draws a square.	ドラッグして長方形を描きます。Shift で正方形になります。
+	Drag to draw an oval. Shift draws a circle.	ドラッグして楕円を描きます。Shift で円になります。
+	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	ドラッグして自由に描きます。オプションバーで スムーズ、直線化、インク を設定します。
+	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	オブジェクト描画をオフにして描いた線と塗りをドラッグで消去します（描画オブジェクトとシンボルは残ります）。[ と ] でサイズを変更。オプションで形と消去モードを設定します。蛇口ツールはクリックで塗りや線を丸ごと削除します。ツールをダブルクリックするとステージ上のすべてを消去します。
+	Drag to move the tools; click for more	ドラッグしてツールを移動。クリックでその他の操作
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	塗りの色で塗りつぶしたシェイプをドラッグして描きます（クリックで点を打ちます）。[ と ] でサイズを変更。オプションでブラシ、形、筆圧、スムージング、描画モードを設定します。
+	Drag to pan the stage. Space works with any tool.	ドラッグしてステージをパン。スペースキーはどのツールでも使えます。
+	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	ドラッグしたポイントや選択範囲は、10ピクセル以内のポイント、線、塗りの縁にスナップします（ツールの下にある磁石）
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	再生ヘッドをドラッグすると、その位置のストリームサウンドを短く再生します。音量とミュートは再生時のみ有効で、書き出しには音が残ります。
+	Draw a line round the field and fill its box	フィールドの周囲に線を描き、そのボックスを塗りつぶす
+	Draw onion frames as outlines only	オニオンフレームを輪郭のみで描画
+	Draw the grid over the artwork; off, it shows under it, on the stage	アートワークの上にグリッドを描画。オフにすると、ステージ上でアートワークの下に表示されます
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	レイヤーのアートワークを、そのレイヤーの色の輪郭線で表示します（ステージ上のみ。ムービーや書き出しには含まれません）
+	Draw where each button answers the pointer (its Hit frame) over the movie	各ボタンがポインターに反応する領域（ヒットフレーム）をムービーの上に表示
+	Draw without this colour	この色を使わずに描画
+	Drawing	描画
+	Drawing Object	描画オブジェクト
+	Drawing on {adapter}, straight into the window.	{adapter} で描画し、ウィンドウに直接表示します。
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	{adapter} で描画してから、ウィンドウにコピーします（低速：ウィンドウのグラフィックデバイスを共有できません）。
+	Drawing, image or sound	描画、画像、またはサウンド
+	Draws a regular polygon.	正多角形を描きます。
+	Draws a star.	星形を描きます。
+	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	ステージをグラフィックカードで描画し、対応するカードがない場合は CPU で描画します。どちらでも表示は同じです。
+	Drop	ドロップ
+	Drop at most {n} files at once	一度にドロップできるファイルは最大 {n} 個です
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	描画、画像、サウンドをステージまたはレイヤーのフレームにドロップして配置するか、ライブラリにドロップして追加します
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	{what} をステージまたはレイヤーのフレームにドロップして配置するか、ライブラリにドロップして追加します
+	Drops of paint thrown either side of the stroke.	線の両側に飛び散る絵の具の点。
+	Duplicate Scene	シーンを複製
+	Duplicate Swatch	スウォッチを複製
+	Duplicate Symbol	シンボルを複製
+	Duplicate the selected swatch	選択中のスウォッチを複製
+	Dynamic text	ダイナミックテキスト
+	Ease	イージング
+	Ease Properties Separately	プロパティごとにイージング
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	イージングカーブ、{count} 点。[ と ] でポイントを選択、矢印で移動、S でスムーズまたはコーナー、+ で追加、Delete で削除
+	Ease each property separately	各プロパティを個別にイージング
+	Ease point	イージングポイント
+	Eased separately: {groups}	個別にイージング：{groups}
+	Eases	イージング
+	Eases: pick them in a tween's ease menu	イージング：トゥイーンのイージングメニューから選択します
+	Easing	イージング
+	Edit Document	ドキュメントを編集
+	Edit Ease…	イージングを編集…
+	Edit Envelope — {name}	エンベロープを編集 — {name}
+	Edit Envelope: the volume of each channel over the sound's time	エンベロープを編集：サウンドの時間に沿った各チャンネルの音量
+	Edit Grid	グリッドを編集
+	Edit Grid…	グリッドを編集…
+	Edit Guides	ガイドを編集
+	Edit Guides…	ガイドを編集…
+	Edit Motion Path	モーションパスを編集
+	Edit Multiple Frames	複数フレームを編集
+	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	複数フレームを編集は、複数のキーフレームにまたがってアートワークを移動、変形、整列、削除、コピー、貼り付けします。これを行うには、オフにしてフレームごとに作業してください。
+	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	複数フレームを編集：オニオンマーカーの間のキーフレームが最大の濃さで表示されます。アートワークを選択してドラッグすると、すべてのフレームで移動します。フレームのルーラー上のマーカーをドラッグしてフレームを選択します。
+	Edit Multiple Frames: {first}–{last}	複数フレームを編集：{first}–{last}
+	Edit Symbol	シンボルを編集
+	Edit Symbols	シンボルを編集
+	Edit Text	テキストを編集
+	Edit actions	アクションを編集
+	Edit event	イベントを編集
+	Edit script	スクリプトを編集
+	Edit sound envelope	サウンドのエンベロープを編集
+	Edit the ease: drag its points and handles	イージングを編集：ポイントとハンドルをドラッグします
+	Edit the property curves	プロパティのカーブを編集
+	Edit the property curves and eases	プロパティのカーブとイージングを編集
+	Edit this saved ease	この保存済みイージングを編集
+	Edit what it does on clicks and the pointer ({key})	クリックとポインターに対する動作を編集（{key}）
+	Edits show immediately; heavy scenes render in the background with an outline preview.	編集は即座に表示されます。重いシーンはバックグラウンドで描画され、アウトラインのプレビューを表示します。
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	24 fpsの24フレームにわたる、ラベル付きの8つのポーズ。地面、腰、頭の線上に配置
+	Elastic	エラスティック
+	Empty frame — press F7 for a blank keyframe	空のフレーム — F7 を押すと空白のキーフレームになります
+	Empty text	空のテキスト
+	Enable All	すべて有効
+	Enable Filter	フィルターを有効化
+	Enable Springs	スプリングを有効化
+	Enable guides for 9-slice scaling	9スライス拡大縮小のガイドを有効化
+	Enable springs	スプリングを有効化
+	End the name in .webm (VP9) or .mp4 (H.264). Ánima uses the ffmpeg on this computer.	名前の末尾は .webm（VP9）または .mp4（H.264）にしてください。Ánima はこのコンピューターの ffmpeg を使用します。
+	Engine crates (source)	エンジンクレート（ソース）
+	Enter applies · Esc cancels · one undo step	Enter で適用 · Esc でキャンセル · 元に戻す1手順
+	Enter confirms · Esc cancels	Enter で確定 · Esc でキャンセル
+	Enter saves · Esc cancels	Enter で保存 · Esc でキャンセル
+	Entry	エントリ
+	Entry point	エントリポイント
+	Envelope	エンベロープ
+	Envelope Point	エンベロープポイント
+	Erase Everything	すべて消去
+	Erase Everything…	すべて消去…
+	Erase Fills	塗りを消去
+	Erase Inside	内側を消去
+	Erase Lines	線を消去
+	Erase Normal	通常消去
+	Erase Selected Fills	選択した塗りを消去
+	Erase mode	消去モード
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	線と塗りを消去しました。{undo}で元に戻す。シンボルと描画オブジェクトは残ります。選択ツールでダブルクリックすると、その内側を消去できます。
+	Erased. {undo} to undo.	消去しました。{undo}で元に戻す。
+	Eraser size	消しゴムのサイズ
+	Eraser size ({keys})	消しゴムのサイズ（{keys}）
+	Eraser size {size} px	消しゴムのサイズ {size} px
+	Erases fills only, leaving lines alone.	塗りだけを消去し、線は残します。
+	Erases lines and fills on the layer.	レイヤー上の線と塗りを消去します。
+	Erases lines only, leaving fills alone.	線だけを消去し、塗りは残します。
+	Erases only inside the fill where the stroke starts.	線の開始点がある塗りの内側だけを消去します。
+	Erases only the selected fills.	選択した塗りだけを消去します。
+	Esc cancels · click the red button to proceed	Esc でキャンセル · 赤いボタンをクリックして続行
+	Essentials	基本
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	ブラシの下にあるポイント全体でボーンの分担を均等にし、ボーン間の硬いエッジを和らげます
+	Event	イベント
+	Events	イベント
+	Every	毎
+	Every edit renders before the next frame. Lowest latency; can stutter on very heavy scenes.	すべての編集を次のフレームの前に描画します。遅延が最も少ないですが、非常に重いシーンではカクつくことがあります。
+	Every frame of every scene, in order	すべてのシーンのすべてのフレームを順番に
+	Every frame of the movie	ムービーのすべてのフレーム
+	Every frame of the timeline	タイムラインのすべてのフレーム
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	フレーム {frame} にあるすべてのプロパティのキー：クリックで選択、ドラッグで時間上を移動
+	Every scene, and every symbol in the Library	すべてのシーンと、ライブラリのすべてのシンボル
+	Every shortcut is back to the defaults.	すべてのショートカットを初期設定に戻しました。
+	Every symbol in the Library, with what is inside it	ライブラリのすべてのシンボルと、その中身
+	Exercise	練習
+	Expand All Folders	すべてのフォルダーを展開
+	Expand the Dock	ドックを展開
+	Expand the dock	ドックを展開
+	Export Animated GIF…	アニメーションGIFを書き出し…
+	Export Animated PNG…	アニメーションPNGを書き出し…
+	Export Animated WebP…	アニメーションWebPを書き出し…
+	Export Audio…	オーディオを書き出し…
+	Export Brushes	ブラシを書き出し
+	Export Filter Presets	フィルタープリセットを書き出し
+	Export Formats	書き出し形式
+	Export Frame as PNG…	フレームをPNGで書き出し…
+	Export Frame as SVG…	フレームをSVGで書き出し…
+	Export HTML Canvas…	HTMLキャンバスを書き出し…
+	Export HTML canvas (one web page)	HTMLキャンバスを書き出し（1つのWebページ）
+	Export Lottie Animation…	Lottieアニメーションを書き出し…
+	Export Lottie animation (JSON, for web and apps)	Lottieアニメーションを書き出し（JSON、ウェブとアプリ向け）
+	Export PNG Sequence…	PNG連番を書き出し…
+	Export PNG sequence to folder	PNG連番をフォルダーに書き出し
+	Export Presets…	プリセットを書き出し…
+	Export Sprite Sheet…	スプライトシートを書き出し…
+	Export Swatches	スウォッチを書き出し
+	Export Swatches…	スウォッチを書き出し…
+	Export Video…	ビデオを書き出し…
+	Export animated GIF	アニメーションGIFを書き出す
+	Export animated PNG (full colour, transparent)	アニメーションPNGを書き出す（フルカラー、透過）
+	Export animated WebP (lossless, transparent)	アニメーションWebPを書き出す（ロスレス、透過）
+	Export audio (the movie's soundtrack as a WAV)	オーディオを書き出す（ムービーのサウンドトラックをWAVで）
+	Export cancelled: nothing was written	書き出しをキャンセルしました：何も書き込まれていません
+	Export frame as PNG	フレームをPNGで書き出す
+	Export frame as SVG	フレームをSVGで書き出す
+	Export sprite sheet (PNG + JSON frame map)	スプライトシートを書き出す（PNG + JSONフレームマップ）
+	Export swatches (a swatch file)	スウォッチを書き出す（スウォッチファイル）
+	Export the movie in this format	この形式でムービーを書き出す
+	Export video (.webm or .mp4, made with your ffmpeg)	ビデオを書き出す（.webm または .mp4、お使いの ffmpeg で作成）
+	Export with Plug-in…	プラグインで書き出し…
+	Export your brushes (a brush set file)	ブラシを書き出す（ブラシセットファイル）
+	Export your filter presets (a preset file)	フィルタープリセットを書き出す（プリセットファイル）
+	Export {format}	{format} を書き出し
+	Exported {path} ({secs} s).	{path} を書き出しました（{secs} 秒）。
+	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	{path} を書き出しました（{secs} 秒）。この範囲では音が再生されないため、ファイルは無音です。
+	Exported {path} ({size} KB)	{path} を書き出しました（{size} KB）
+	Extend	延長
+	Extra start gap	開始時の余白
+	Fade by Distance	距離によるフェード
+	Fade in	フェードイン
+	Fade left to right	左から右へフェード
+	Fade out	フェードアウト
+	Fade right to left	右から左へフェード
+	Failed	失敗
+	Falls from full volume to silence while it plays	再生中に最大音量から無音まで下がります
+	Farther	より遠く
+	Faucet	蛇口
+	Field height	フィールドの高さ
+	Field size	フィールドのサイズ
+	Field width	フィールドの幅
+	File dialogs	ファイルダイアログ
+	File › Save as Template keeps the open document here, with a picture, to start from again.	ファイル › テンプレートとして保存 で、開いているドキュメントを画像付きでここに保存し、後から再利用できます。
+	File › Start Screen brings it back	ファイル › スタート画面 で再表示できます
+	Files go beside the document, in {folder}	ファイルはドキュメントの横、{folder} に保存されます
+	Files go to your downloads (several as one ZIP).	ファイルはダウンロードフォルダーに保存されます（複数ファイルは1つのZIPにまとめます）。
+	Fill Colour	塗りの色
+	Fill bitmap	ビットマップの塗り
+	Fill colour	塗りの色
+	Fill colour picker	塗りの色のピッカー
+	Fill colour: click to pick the colour shapes are filled with	塗りの色：クリックしてシェイプを塗る色を選択
+	Fill on/off	塗り オン／オフ
+	Fill type: {kind}	塗りの種類：{kind}
+	Fill: click for its colour, or a gradient or bitmap fill	塗り：クリックで色を選択、またはグラデーションやビットマップの塗り
+	Filled the area. {undo} to undo.	領域を塗りつぶしました。{undo}で元に戻す。
+	Fills	塗り
+	Filter Presets	フィルタープリセット
+	Filter blur	フィルターのぼかし
+	Filter by name or key…	名前またはキーで絞り込み…
+	Filter colour	フィルターの色
+	Filter fonts	フォントを絞り込む
+	Filter fonts…	フォントを絞り込む…
+	Filter offset	フィルターのオフセット
+	Filter options	フィルターのオプション
+	Filter options: copy, paste, enable, disable, remove	フィルターのオプション：コピー、貼り付け、有効化、無効化、削除
+	Filter preset file	フィルタープリセットファイル
+	Filter preset name	フィルタープリセット名
+	Filter presets: apply, save, rename, delete, import, export	フィルタープリセット：適用、保存、名前変更、削除、読み込み、書き出し
+	Filter quality	フィルターの品質
+	Filter shortcuts	フィルターのショートカット
+	Filter strength	フィルターの強さ
+	Filter type	フィルターの種類
+	Filters	フィルター
+	Find Previous	前を検索
+	Firm	しっかり
+	First frame	最初のフレーム
+	Fit Stage in Window	ステージをウィンドウに合わせる
+	Fit in Window	ウィンドウに合わせる
+	Fit in window	ウィンドウに合わせる
+	Fit stage in window	ステージをウィンドウに合わせる
+	Fits smooth curves to the stroke, keeping sharp corners.	鋭い角は保ったまま、線に滑らかな曲線をフィットさせます。
+	Flat Calligraphy	フラットカリグラフィ
+	Float in a Window	ウィンドウでフロート
+	Focal point	焦点
+	Focused point	フォーカスされたポイント
+	Fold Group	グループを折りたたむ
+	Fold this panel group	このパネルグループを折りたたむ
+	Folders and guide layers don't run actions. Pick another layer in the timeline.	フォルダーとガイドレイヤーではアクションは実行されません。タイムラインで別のレイヤーを選択してください。
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	フォルダーはフレームではなくレイヤーを保持します。フォルダーを非表示またはロックすると、その中のすべてが非表示またはロックされます。上下キーでレイヤーをフォルダーの下に移動できます。
+	Follow system	システムに従う
+	Follows	追従
+	Follows the hand closely with little smoothing.	スムージングを少なくして、手の動きに忠実に追従します。
+	Font to find	検索するフォント
+	Font to replace with	置き換えるフォント
+	Font “{name}” is not installed; using the bundled font	フォント「{name}」はインストールされていないため、同梱フォントを使用します
+	Font: Hack (MIT, Bitstream Vera)	フォント：Hack（MIT、Bitstream Vera）
+	Font: Noto Emoji (SIL OFL 1.1)	フォント：Noto Emoji（SIL OFL 1.1）
+	Font: Ubuntu Light (Ubuntu Font Licence 1.0)	フォント：Ubuntu Light（Ubuntu Font Licence 1.0）
+	Font: emoji-icon-font (MIT)	フォント：emoji-icon-font（MIT）
+	Formats	形式
+	Frame Label	フレームラベル
+	Frame label	フレームラベル
+	Frame labels	フレームラベル
+	Frame labels survive frames being added or moved	フレームラベルは、フレームの追加や移動後も保持されます
+	Frame number	フレーム番号
+	Frame rate	フレームレート
+	Frame rate, and the time the last picture took to draw	フレームレートと、直前の画像の描画にかかった時間
+	Frame script	フレームスクリプト
+	Frame script set — {undo} to undo	フレームスクリプトを設定しました — {undo}で元に戻す
+	Frame scripts and instance actions	フレームスクリプトとインスタンスアクション
+	Frame to publish	パブリッシュするフレーム
+	Frame view	フレーム表示
+	Frame view: frame width and row height	フレーム表示：フレームの幅と行の高さ
+	Frame zoom	フレームのズーム
+	Frame zoom: frame width (Ctrl+wheel over the frames)	フレームのズーム：フレームの幅（フレーム上で Ctrl+ホイール）
+	Frame {a}	フレーム {a}
+	Frame {done} of {total}	フレーム {done}/{total}
+	Frame {frame}	フレーム {frame}
+	Frame {frame} is empty on this layer. Add a blank keyframe ({key}) to give it actions.	フレーム {frame} はこのレイヤーでは空です。空白のキーフレーム（{key}）を追加するとアクションを設定できます。
+	Frame {frame} · point {anchor} of the motion path: drag to move the point	フレーム {frame} · モーションパスのポイント {anchor}：ドラッグしてポイントを移動
+	Frame {frame} · {layer} · {what}	フレーム {frame} · {layer} · {what}
+	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	フレーム {frame} · {seconds} 秒 · X {x} Y {y} · {keys}
+	Frame {frame}: {label}	フレーム {frame}：{label}
+	Frames	フレーム
+	Frames farther from the playhead are fainter	再生ヘッドから遠いフレームほど薄く表示されます
+	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	ここのフレームは実行されません（グラフィックとボタンのタイムライン、ガイドレイヤー）。スクリプトはドキュメントとともに保存されます。
+	Frames in a grid on one PNG, with a JSON frame map beside it.	1つのPNGにグリッド状に並べたフレーム。横にJSONフレームマップも書き出します。
+	Frames of {name}	{name} のフレーム
+	Frames that repeat the one before are stored once, shown longer.	直前と同じフレームは1回だけ保存され、長く表示されます。
+	Frames {a}–{b}	フレーム {a}–{b}
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	正面、3/4、側面、背面の図を並べて、頭の高さのガイド（八頭身）上に配置
+	Full HD video	フルHDビデオ
+	Full volume on both channels	両チャンネルとも最大音量
+	GPU starting	GPU を起動中
+	Gap length	隙間の長さ
+	Gap size	隙間のサイズ
+	Get Layer Properties	レイヤーのプロパティを取得
+	Give every property's segment at this frame this ease	このフレームにある各プロパティの区間に、このイージングを適用
+	Give the workspace a name	ワークスペースに名前を付ける
+	Glow options	グロウのオプション
+	Go to	移動
+	Go to First Frame	最初のフレームへ移動
+	Go to Found Item	検索結果の項目へ移動
+	Go to Frame	フレームへ移動
+	Go to Last Frame	最後のフレームへ移動
+	Go to Scene	シーンへ移動
+	Go to and play	移動して再生
+	Go to and stop	移動して停止
+	Go to the next result	次の結果へ移動
+	Go to the previous result	前の結果へ移動
+	Gradient Bevel	グラデーションベベル
+	Gradient Glow	グラデーショングロウ
+	Gradient Transform	グラデーション変形
+	Gradient swatch: {name}	グラデーションのスウォッチ：{name}
+	Gradient swatches	グラデーションのスウォッチ
+	Gradient: add a colour stop	グラデーション：色のストップを追加
+	Graphic: missing	グラフィック：見つかりません
+	Graphic: {name}	グラフィック：{name}
+	Graphics card (GPU)	グラフィックカード（GPU）
+	Green multiplier	緑の乗数
+	Green offset	緑のオフセット
+	Grid colour	グリッドの色
+	Guide	ガイド
+	Guide colour	ガイドの色
+	Guide layer	ガイドレイヤー
+	Guided	ガイド付き
+	Guides in this scene	このシーンのガイド
+	Guides x	ガイド X
+	Guides y	ガイド Y
+	HD video	HDビデオ
+	HTML canvas	HTMLキャンバス
+	Handles in line (S); off: a corner	ハンドルを一直線に（S）。オフ：コーナー
+	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	{time} 聞こえます（{why}）。プリセットはこの時間に合わせて作られています。編集するとカスタムになります。
+	Hex colour	16進数の色
+	Hex colour: #rrggbb	16進数の色：#rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	16進数の色：#rrggbb、またはアルファ付きの #rrggbbaa
+	Hide object	オブジェクトを非表示
+	High contrast	ハイコントラスト
+	Highlight	ハイライト
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	ヒット：ポインターに反応する領域。表示はされません（編集中は他の状態の上に描かれます）
+	Horizontal Center	水平方向の中央
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	水平ガイドは y、垂直ガイドは x の位置にあり、ステージ左上からのピクセル単位で指定します
+	Horizontal ruler	水平ルーラー
+	Horizontal spacing	水平方向の間隔
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	線の上にカーソルを置くと幅のポイントが表示されます。ポイントのハンドルをドラッグすると、その位置で線を太くまたは細くできます（Alt：片側のみ）。ポイントの点をドラッグするとその位置を移動できます。線上のどこかをドラッグするとポイントを追加します。ポイントをクリックして Delete で削除します。
+	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	コーナーの形状：鋭角（マイター）、丸め、または斜めに切る（ベベル）
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	点の深さ：0 に近いと細いトゲになり、1 では星形が先端を通る多角形になります。
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	このレイヤーがステージのどれだけ奥にあるか。カメラを通して、奥のレイヤーほど動きとズームが小さくなり、手前のレイヤーの後ろに描かれます。負の値は手前になります。
+	How far the joint has slid at the playhead, from where it was drawn	再生ヘッドの位置で、描いた位置から関節がどれだけ滑ったか
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	このボーンが動かすシェイプのポイント数。バインドツールで調整します
+	How much of the stroke swells from a point at its start	線の開始点でどれだけ膨らむか
+	How much of the stroke thins to a point at its end	線の終点でどれだけ細くなり一点になるか
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	ブラシの中心で1回の点打ちが重みをどれだけ変えるか（1〜100）。縁に向かって消えていきます
+	How much the stroke is smoothed: 0 follows the hand closely	線のスムージングの度合い：0 は手の動きに忠実に追従します
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	このボーンがポイントを動かす割合（0〜100 %）。残りはそのポイントの他のボーンが分担します
+	How open ends finish: flat at the end (None), rounded, or squared off past it	線の端の仕上げ：端で平ら（なし）、丸め、または端を越えて四角く
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	スプリングの揺れがどれだけ速く収まるか（0〜100）：0 は揺れ続け、100 はすべて吸収します
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	ボーンのスプリングの硬さ（0〜100）：0 はスプリングなし。硬いほど速く揺れ、遅れが少なくなります
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	線の太さが沿ってどう変わるか。幅ツール（U）で手動で整えられます。
+	Icons: Lucide (ISC)	アイコン：Lucide（ISC）
+	If you don't save, your changes since the last save will be lost.	保存しないと、前回の保存以降の変更は失われます。
+	If Ánima closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	Ánima が予期せず終了した場合、次回起動時に復元を提案します。コピーは設定フォルダーに保存され、ファイルを上書きすることはなく、保存すると消えます。
+	If Ánima has trouble starting, this start-up log says why (attach it to a bug report):	Ánima の起動に問題がある場合、この起動ログに原因が記録されています（バグ報告に添付してください）：
+	Image added to the Library	画像をライブラリに追加しました
+	Immediate	即時
+	Import Brushes	ブラシを読み込み
+	Import Dropped Files	ドロップしたファイルを読み込み
+	Import Filter Presets	フィルタープリセットを読み込み
+	Import Presets…	プリセットを読み込み…
+	Import Swatches	スウォッチを読み込み
+	Import Swatches…	スウォッチを読み込み…
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	先に画像をライブラリに読み込んでから（ファイル › 読み込み › ライブラリに読み込み）、その画像で塗りつぶしてください。
+	Import brushes (a brush set file)	ブラシを読み込む（ブラシセットファイル）
+	Import filter presets (a preset file)	フィルタープリセットを読み込む（プリセットファイル）
+	Import swatches (a swatch file or a GIMP palette)	スウォッチを読み込む（スウォッチファイルまたは GIMP パレット）
+	Import to Library…	ライブラリに読み込み…
+	Import to Stage…	ステージに読み込み…
+	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	ライブラリに読み込む（WAV、OGG、MP3 のサウンド、PNG または JPEG の画像）
+	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	ステージに読み込む（SVG、PNG、JPEG。WAV、OGG、MP3 は新しいレイヤーへ）
+	In	イン
+	In Out	イン・アウト
+	In the browser: settings are kept in this site's storage	ブラウザー内：設定はこのサイトのストレージに保存されます
+	In {folder}	{folder} 内
+	Include sound	サウンドを含める
+	Include sounds	サウンドを含める
+	Ink	インク
+	Ink Bottle	インクボトル
+	Ink Pen	インクペン
+	Inner	内側
+	Input text	入力テキスト
+	Insert blank keyframe	空白のキーフレームを挿入
+	Insert frame	フレームを挿入
+	Insert keyframe	キーフレームを挿入
+	Inside and outside the edge	縁の内側と外側
+	Inside the artwork's edge	アートワークの縁の内側
+	Inside the editor: a web page can't open a window of its own	エディター内：ウェブページは独自のウィンドウを開けません
+	Inside the editor: this system can't open another window for it	エディター内：このシステムではこのための別ウィンドウを開けません
+	Install plug-in (.wasm file)	プラグインをインストール（.wasm ファイル）
+	Installed {name} {version} — find it in Commands › Plug-ins	{name} {version} をインストールしました — コマンド › プラグイン にあります
+	Installed: settings are kept in your user folder	インストール済み：設定はユーザーフォルダーに保存されます
+	Instance	インスタンス
+	Instance Name	インスタンス名
+	Instance name	インスタンス名
+	Instance names	インスタンス名
+	Inter + Hack (fallback)	Inter + Hack（代替）
+	Inter + JetBrains Mono (nodalia-fonts, {size} KB)	Inter + JetBrains Mono（nodalia-fonts、{size} KB）
+	Interface font	インターフェースのフォント
+	Interface scale	インターフェースの倍率
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	これは独立したプロジェクトで、Adobe とは提携しておらず、Adobe による推奨もありません。同梱フォントと Rust クレートはそれぞれ独自の寛容なライセンスを保持しており、以下に記載しています。
+	It takes a firm press to paint wide	幅広く描くには強く押す必要があります
+	Item to find	検索する項目
+	Item to replace with	置き換える項目
+	Its actions run on the timeline it is on: “this” is the main timeline.	アクションは、そのシンボルがあるタイムライン上で実行されます：「this」はメインタイムラインを指します。
+	Join Motion	モーションを結合
+	Joint Limits	関節の制限
+	Joint Translation	関節の移動
+	Joint X translation	関節の X 移動
+	Joint X translation maximum	関節の X 移動の最大値
+	Joint X translation minimum	関節の X 移動の最小値
+	Joint Y translation	関節の Y 移動
+	Joint Y translation maximum	関節の Y 移動の最大値
+	Joint Y translation minimum	関節の Y 移動の最小値
+	Joint maximum angle	関節の最大角度
+	Joint minimum angle	関節の最小角度
+	Joint slide X	関節の X スライド
+	Joint slide Y	関節の Y スライド
+	Keep	保持
+	Keep a recovery copy of unsaved work	未保存の作業の復元用コピーを保持
+	Keep it at the top of the list	リストの一番上に表示
+	Keep the markers on their frames instead of moving them with the playhead	再生ヘッドと一緒に動かさず、マーカーを各フレームに固定したままにします
+	Keep these filters under a name, for any document	これらのフィルターを名前を付けて保存し、どのドキュメントでも使えるようにします
+	Keep these settings as a preset you can apply to any document	これらの設定をプリセットとして保存し、どのドキュメントにも適用できるようにします
+	Keep this ease in the document, with the presets, for any tween	このイージングをプリセットとともにドキュメントに保存し、どのトゥイーンでも使えるようにします
+	Keeps step with the timeline it is on (looping options below)	そのシンボルのあるタイムラインに同期します（下のループオプション）
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	Animate ドキュメントから保持：ActionScript 1.0 または 2.0 の変数。ここでは実行されません
+	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	自動保存された作業を保持しました。ファイル › 自動保存したドキュメントを復元… で戻せます。
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	書かれたままドキュメントに保存されます。タイムラインを制御する ActionScript 3.0 は、ムービーのテストと HTML キャンバスの書き出しで実行されます。
+	Kept with the document, but outside the ActionScript 3.0 subset Ánima runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	ドキュメントに保存されていますが、Ánima が実行する ActionScript 3.0 のサブセット外です（またはスクリプトを実行しないタイムライン上にあります）。最初の出力行に理由が示され、アクションパネルには各問題がその場に表示されます。
+	Key the depth on this frame: the depth then tweens between keys	このフレームで奥行きをキーにします。奥行きはキー間でトゥイーンします
+	Keyboard shortcuts (this editor)	キーボードショートカット（このエディター）
+	Keyframe	キーフレーム
+	Keyframe at {frame} · {frames} · {elements}	キーフレーム {frame} · {frames} · {elements}
+	Keyframes Only	キーフレームのみ
+	Keys go to the movie	キーはムービーに送られます
+	Knockout	ノックアウト
+	Last frame	最後のフレーム
+	Later keeps them: File › Recover Autosaved Documents… brings this back.	後で保持する場合：ファイル › 自動保存したドキュメントを復元… で戻せます。
+	Layer Colour	レイヤーの色
+	Layer Depth	レイヤーの奥行き
+	Layer Depths	レイヤーの奥行き
+	Layer Height	レイヤーの高さ
+	Layer Properties	レイヤーのプロパティ
+	Layer Type	レイヤーの種類
+	Layer Volume	レイヤーの音量
+	Layer colour	レイヤーの色
+	Layer colour as hex	16進数でのレイヤーの色
+	Layer colour {hex}	レイヤーの色 {hex}
+	Layer colour: its outlines and its bar on the timeline	レイヤーの色：その輪郭線とタイムライン上のバー
+	Layer depth	レイヤーの奥行き
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	レイヤーの奥行きはシーンのレイヤーに属します。設定するにはドキュメントを編集してください（編集 › ドキュメントを編集）。
+	Layer height	レイヤーの高さ
+	Layer name	レイヤー名
+	Layer names	レイヤー名
+	Layer names, menus and dialog text read like this.	レイヤー名、メニュー、ダイアログのテキストは、このように表示されます。
+	Layer volume	レイヤーの音量
+	Layer {layer}	レイヤー {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	レイヤー {layer} · x {x}、y {y} · {w} × {h} px
+	Layers and frames	レイヤーとフレーム
+	Leaderboard banner	リーダーボードバナー
+	Left 9-slice guide	左の9スライスガイド
+	Left channel	左チャンネル
+	Left channel volume	左チャンネルの音量
+	Left out {files}: {why}	除外しました {files}：{why}
+	Legal compliance	法令遵守
+	Length of each dash	各破線の長さ
+	Length of each gap	各隙間の長さ
+	Let it move down the list again	リストの下へ戻せるようにします
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	関節が、ボーンの起点の X 軸に沿って滑れるようにし、ボーンがそこから伸びられるようにします。ポーズ時は、回転だけでは届かない場合にのみ滑ります
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	関節が、ボーンの起点の Y 軸に沿って滑れるようにし、ボーンがそこから伸びられるようにします。ポーズ時は、回転だけでは届かない場合にのみ滑ります
+	Letter spacing	文字間隔
+	Letters	文字
+	Library (top level)	ライブラリ（最上位）
+	Library folder	ライブラリフォルダー
+	Library name	ライブラリ名
+	Library options	ライブラリのオプション
+	Library: drop here for the top level	ライブラリ：最上位にはここにドロップ
+	Library…	ライブラリ…
+	Licenses & Notices	ライセンスと表示
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	明るいグレーのパネルと濃い文字。明るい部屋や、暗いインターフェースが見づらい方向けです。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	システムのアプリと同じく明るいか暗いか。システムがコントラストの強化を求める場合はハイコントラストになります。現在そう求めているため、ハイコントラストです。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	システムのアプリと同じく明るいか暗いか。システムがコントラストの強化を求める場合はハイコントラストになります。このシステムは明るいかどうかを示さないため、暗い表示になります。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	システムのアプリと同じく明るいか暗いか。システムがコントラストの強化を求める場合はハイコントラストになります。現在、システムは暗い設定です。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	システムのアプリと同じく明るいか暗いか。システムがコントラストの強化を求める場合はハイコントラストになります。現在、システムは明るい設定です。
+	Like Event, but not if the sound is already playing	イベントと同じですが、サウンドがすでに再生中の場合は再生しません
+	Limit how far the joint slides, in every pose	すべてのポーズで、関節が滑る範囲を制限します
+	Limit how far the joint turns, in every pose	すべてのポーズで、関節が回転する範囲を制限します
+	Limits	制限
+	Limits X	X の制限
+	Limits Y	Y の制限
+	Line type	線の種類
+	Line {line}, column {column}: {message}	{line} 行目、{column} 列：{message}
+	Linear RGB	リニア RGB
+	Linear gradient	線形グラデーション
+	Linear gradient, {n} colours	線形グラデーション、{n} 色
+	Linear gradient: colours along a line	線形グラデーション：直線に沿った色
+	Lines written	書き込まれた行
+	Linkage class	リンケージクラス
+	Linux / BSD	Linux / BSD
+	Lip-sync mouth chart	リップシンク用の口の表
+	List Actions	アクションを一覧表示
+	List Frame Scripts	フレームスクリプトを一覧表示
+	List Library	ライブラリを一覧表示
+	List Templates	テンプレートを一覧表示
+	List a colour effect style's properties here; keying one adds it to the tween	色効果スタイルのプロパティをここに一覧表示します。キーを設定すると、トゥイーンに追加されます
+	Load Default Swatches	デフォルトのスウォッチを読み込む
+	Lock Fill	塗りをロック
+	Lock fill	塗りをロック
+	Lock guides	ガイドをロック
+	Lock {name}	{name} をロック
+	Lock/Unlock Layer	レイヤーのロック/ロック解除
+	Locked guides can't be dragged; new ones can still be added	ロックされたガイドはドラッグできません。新しいガイドは追加できます
+	Logs	ログ
+	Look in	検索場所
+	Loop	ループ
+	Loop Playback	ループ再生
+	Loop forever	無限にループ
+	Loop playback	ループ再生
+	Looping	ループ
+	Looping animation	ループするアニメーション
+	Lottie	Lottie
+	Lottie animation	Lottieアニメーション
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	ブラシの下にあるポイントをボーンがどれだけ動かすかを下げます。残りは他のボーンが分担します
+	MP3	MP3
+	Main timeline frame	メインタイムラインのフレーム
+	Make Corner	コーナーにする
+	Make Smooth	スムーズにする
+	Manage Plug-ins…	プラグインを管理…
+	Manage Workspaces	ワークスペースを管理
+	Manage Workspaces…	ワークスペースを管理…
+	Marker	マーカー
+	Markers	マーカー
+	Mask Type	マスクの種類
+	Mask layer	マスクレイヤー
+	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	マスクレイヤー：その塗りが下のマスクされたレイヤーを表示します。輪郭線を隠すにはロックしてください。
+	Mask type	マスクの種類
+	Masked	マスク済み
+	Match case	大文字と小文字を区別
+	Max characters	最大文字数
+	Menus, panels and dialogs. Your documents, layer names and the command line stay as they are.	メニュー、パネル、ダイアログ。ドキュメント、レイヤー名、コマンドラインはそのままです。
+	Merge Shapes	シェイプを結合
+	Merge on Multiple Frames	複数フレームで結合
+	Mesh resolution	メッシュの解像度
+	Message	メッセージ
+	Metal	Metal
+	Middle-drag	中ボタンドラッグ
+	Miter	マイター
+	Miter limit	マイター制限
+	Mix the colours in linear light: brighter, more even blends	色を線形光で混ぜます。より明るく均一なブレンドになります
+	Mixer	ミキサー
+	More…	その他…
+	Morph this keyframe's shapes into the next keyframe's	このキーフレームのシェイプを次のキーフレームのシェイプへモーフィング
+	Morphs one shape into another	シェイプを別のシェイプへモーフィング
+	Most characters a viewer may type (0: no limit)	視聴者が入力できる最大文字数（0：制限なし）
+	Motion Editor	モーションエディター
+	Motion Tween	モーショントゥイーン
+	Motion path start X	モーションパスの開始 X
+	Motion path start Y	モーションパスの開始 Y
+	Motion tween	モーショントゥイーン
+	Motion tween: {property} at frame {frame}	モーショントゥイーン：フレーム {frame} の {property}
+	Mouse	マウス
+	Move 9-Slice Guide	9スライスガイドを移動
+	Move Armature	アーマチュアを移動
+	Move Camera	カメラを移動
+	Move Ease Handle	イージングハンドルを移動
+	Move Ease Point	イージングポイントを移動
+	Move Envelope Point	エンベロープポイントを移動
+	Move Filter	フィルターを移動
+	Move Guide	ガイドを移動
+	Move Handle	ハンドルを移動
+	Move Keyframes	キーフレームを移動
+	Move Layer Down	レイヤーを下へ移動
+	Move Layer Up	レイヤーを上へ移動
+	Move Motion Path	モーションパスを移動
+	Move Point	ポイントを移動
+	Move Points	ポイントを移動
+	Move Property Keyframes	プロパティのキーフレームを移動
+	Move Scene Earlier	シーンを前へ移動
+	Move Scene Later	シーンを後へ移動
+	Move Shape Hint	シェイプヒントを移動
+	Move Spans	区間を移動
+	Move Swatch	スウォッチを移動
+	Move Warp Pin	ワープピンを移動
+	Move colour stop	色のストップを移動
+	Move down	下へ移動
+	Move layer down	レイヤーを下へ移動
+	Move layer up	レイヤーを上へ移動
+	Move on Multiple Frames	複数フレームで移動
+	Move property keyframes	プロパティのキーフレームを移動
+	Move the playhead between frames {first} and {last}, where the object moves along the path	オブジェクトがパスに沿って動く、フレーム {first} から {last} の間で再生ヘッドを動かします
+	Move to	移動先
+	Move to Folder	フォルダーへ移動
+	Move up	上へ移動
+	Move {filter}: drag, or {up} and {down}	{filter} を移動：ドラッグ、または {up} と {down}
+	Moves from the left channel to the right while it plays	再生中、左チャンネルから右チャンネルへ移動します
+	Moves from the right channel to the left while it plays	再生中、右チャンネルから左チャンネルへ移動します
+	Moves, scales, rotates and recolours	移動、拡大縮小、回転、色の変更
+	Movie Explorer	ムービーエクスプローラー
+	Movie clip	ムービークリップ
+	Movie clip (unnamed)	ムービークリップ（名前なし）
+	Movie clip “{name}”	ムービークリップ「{name}」
+	Movie clip: {name}	ムービークリップ：{name}
+	Moving the object on the stage inside the span adds keys here	区間内でステージ上のオブジェクトを動かすと、ここにキーが追加されます
+	Multiline	複数行
+	Multiline no wrap	複数行（折り返しなし）
+	Must be close	近くにある必要があります
+	Mute	ミュート
+	Mute Sounds	サウンドをミュート
+	Mute layer	レイヤーをミュート
+	Mute sounds	サウンドをミュート
+	Mute sounds (while you work; exports keep their sound)	サウンドをミュート（作業中のみ。書き出しには音が残ります）
+	Mute this layer's sounds (in playback and every export)	このレイヤーのサウンドをミュート（再生とすべての書き出しに適用）
+	Mute {name}	{name} をミュート
+	Mute/Unmute Layer	レイヤーのミュート/ミュート解除
+	My Templates	マイテンプレート
+	My templates	マイテンプレート
+	NOTICE	NOTICE
+	Name for the brush	ブラシの名前
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	アクションから参照するために名前を付けます（英数字と _）。イベントは名前がなくても動作します。
+	Nearer	より手前
+	Never saved	未保存
+	New Folder	新規フォルダー
+	New Text	新規テキスト
+	New document from the template “{name}”	テンプレート「{name}」から新規ドキュメント
+	New file	新規ファイル
+	New folder above the active layer (move layers in under it with Up and Down)	アクティブレイヤーの上に新規フォルダー（上下キーでレイヤーをフォルダー内へ移動）
+	New from Sample	サンプルから新規作成
+	New from Template…	テンプレートから新規作成…
+	New from template {name}	テンプレート {name} から新規作成
+	New guide direction	新しいガイドの方向
+	New guide position	新しいガイドの位置
+	New layer	新規レイヤー
+	New name for “{name}”	「{name}」の新しい名前
+	New preset name	新しいプリセット名
+	New shapes and text use these colours.	新しいシェイプとテキストはこの色を使います。
+	New {name}, {size}	新規 {name}、{size}
+	Next Frame	次のフレーム
+	Next Panel	次のパネル
+	Next Scene	次のシーン
+	Next frame	次のフレーム
+	Next scene	次のシーン
+	No Ease	イージングなし
+	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	アクションはまだありません。追加例：フレームで停止すると、ムービーはそこで止まります。その後、ボタンのクリックで続行できます。
+	No autosaved work to recover	復元する自動保存の作業はありません
+	No bone: the point stays where it was drawn	ボーンがありません：ポイントは描いた位置に留まります
+	No colour	色なし
+	No ease: a steady speed	イージングなし：一定の速度
+	No fill	塗りなし
+	No fill. Choose a type above to fill again.	塗りなし。再び塗るには上で種類を選んでください。
+	No fonts found on this computer	このコンピューターにフォントが見つかりません
+	No format is on in Publish Settings: turn one on first.	パブリッシュ設定で有効な形式がありません。先に1つ有効にしてください。
+	No frame labels yet: name a keyframe in Properties › Label	フレームラベルはまだありません：プロパティ › ラベル でキーフレームに名前を付けてください
+	No frame-script plug-ins are installed (Commands › Install Plug-in…)	フレームスクリプトのプラグインはインストールされていません（コマンド › プラグインをインストール…）
+	No panel to move to yet	移動先のパネルはまだありません
+	No plug-ins installed yet	プラグインはまだインストールされていません
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	プラグインはまだインストールされていません。プラグインは、コマンド（ジェネレーター、選択範囲の効果）、書き出し形式、イージングを追加する WebAssembly（.wasm）ファイルです。
+	No points of the bone's shape inside the box.	ボックス内にボーンのシェイプのポイントがありません。
+	No presets yet. Set up filters, then Save as Preset.	プリセットはまだありません。フィルターを設定してから、プリセットとして保存してください。
+	No property keyframes yet: move or change the object at a later frame to add some.	プロパティのキーフレームはまだありません。後のフレームでオブジェクトを動かすか変更すると追加されます。
+	No recent files yet. Documents you open or save show here.	最近使ったファイルはまだありません。開いたり保存したりしたドキュメントがここに表示されます。
+	No sound: {error}	サウンドなし：{error}
+	No swatches. Add the current colour with +, or load the defaults from the menu.	スウォッチがありません。+ で現在の色を追加するか、メニューからデフォルトを読み込んでください。
+	No symbols, images or sounds yet. Select artwork and press {convert} to make a symbol, or import an image or a sound with {import}.	シンボル、画像、サウンドはまだありません。アートワークを選択して {convert} を押すとシンボルになります。または {import} で画像やサウンドを読み込んでください。
+	No text uses a font yet	まだフォントを使用しているテキストはありません
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	まだありません。下で追加するか、ルーラーからドラッグしてください（表示 › ルーラー）。
+	None yet. Set up a brush in Properties, then save it below.	まだありません。プロパティでブラシを設定してから、下に保存してください。
+	Not Now	今はしない
+	Not added: this AppImage is not in your applications menu	追加されていません：この AppImage はアプリケーションメニューにありません
+	Not made yet	まだ作成されていません
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	何も消去されませんでした：ステージでは消しゴムはシンボルを残します。選択ツールでシンボルをダブルクリックすると、その内側を消去できます。
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	何も消去されませんでした：消しゴムは描画オブジェクトを残します。選択ツールでダブルクリックすると、その内側を消去できます。
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	何も消去されませんでした：消しゴムはシンボルと描画オブジェクトを残します。選択ツールでダブルクリックすると、その内側を消去できます。
+	Nothing erased: {why}. The eraser works on lines and fills drawn with Object Drawing off; drawing objects and symbols are kept.	何も消去されませんでした：{why}。消しゴムはオブジェクト描画をオフにして描いた線と塗りに作用します。描画オブジェクトとシンボルは残ります。
+	Nothing found	見つかりませんでした
+	Nothing matches the search.	検索に一致するものはありません。
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	何も描画されませんでした：内側塗りは線の開始点がある塗りの内側だけに描画します。
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	何も描画されませんでした：選択範囲への塗りは選択した塗りの内側だけに描画します。先に選択ツールで選んでください。
+	Nothing to erase: the visible, unlocked layers are empty at this frame.	消去するものがありません：表示中かつロックされていないレイヤーは、このフレームで空です。
+	Nothing to paint behind there: Paint Behind only paints empty areas.	そこには背面に描くものがありません：背面塗りは空の領域だけに描画します。
+	Nothing to show: turn on more Show buttons.	表示するものがありません。表示ボタンをさらにオンにしてください。
+	Nudge selection 1 px	選択範囲を 1 px 移動
+	Nudge selection 10 px	選択範囲を 10 px 移動
+	Number of points	ポイント数
+	Number of sides	辺の数
+	Object Drawing	オブジェクト描画
+	Object drawing	オブジェクト描画
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	オフ：エディター内でフロートします。Wayland ではデスクトップがウィンドウを配置するため、前回の位置には開けません。
+	Off: it floats inside the editor. The window opens where it was last.	オフ：エディター内でフロートします。ウィンドウは前回の位置で開きます。
+	Off: it plays once and stops on the last frame	オフ：1回だけ再生し、最後のフレームで停止します
+	Off: it plays the number of times you set, then stops on the last frame	オフ：設定した回数だけ再生し、最後のフレームで停止します
+	Off: the movie shows at its stage size	オフ：ムービーはステージサイズで表示されます
+	Off: transparent	オフ：透明
+	Off: what is on them, straight under the scene	オフ：その上にあるものを、シーンの下にそのまま表示
+	Offset along the path	パス上のオフセット
+	Ogg Vorbis	Ogg Vorbis
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	古くて遅いですが、ほとんどのグラフィックドライバーで動作します。ステージは CPU またはそれ専用のグラフィックデバイスで描画されます。
+	On click	クリック時
+	On pointer out	ポインターが離れたとき
+	On pointer over	ポインターが重なったとき
+	On press	押したとき
+	On release	離したとき
+	On {event}: {actions}	{event} 時：{actions}
+	On: a click deletes the whole fill or line under it. Off: drag to erase	オン：クリックすると、その下の塗りや線を丸ごと削除します。オフ：ドラッグして消去
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	オン：グラデーションやビットマップは、ステージ上の位置に流し込まれ、シェイプをまたいで続きます。オフ：各シェイプに、その境界に合わせて適用されます。
+	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	オン：各シェイプは独立したオブジェクトです。オフ：シェイプは接触するシェイプと切り抜き・結合されます（{key}）
+	One PNG per frame, in a folder.	フレームごとに1つの PNG を、フォルダーに書き出します。
+	One frame as a PNG image.	1フレームを PNG 画像として。
+	One frame as an SVG drawing.	1フレームを SVG 図形として。
+	One strength: −100 eases in, +100 eases out	強さは1つ：−100 でイーズイン、+100 でイーズアウト
+	One web page that plays the movie, buttons and actions included.	ムービー、ボタン、アクションを含めて再生する1つの Web ページ。
+	Onion All	オニオン全体
+	Onion Skin	オニオンスキン
+	Onion Skin Layer	オニオンスキンレイヤー
+	Onion Skin On / Off	オニオンスキン オン／オフ
+	Onion Skin Options	オニオンスキンのオプション
+	Onion end marker	オニオン終了マーカー
+	Onion skin	オニオンスキン
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	オニオンスキンはオフです。再生ヘッド周辺のフレームを表示するには、タイムラインのヘッダーでオンにしてください
+	Onion skin on every layer again	すべてのレイヤーでオニオンスキンを再度オン
+	Onion skin on {name} only (Alt-click it again for every layer)	{name} のみオニオンスキン（すべてのレイヤーにするには再度 Alt+クリック）
+	Onion skin options	オニオンスキンのオプション
+	Onion skin options: markers, outlines, colours	オニオンスキンのオプション：マーカー、輪郭線、色
+	Onion skin this layer	このレイヤーのオニオンスキン
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	このレイヤーのオニオンスキン（Alt+クリック：このレイヤーのみ、もう一度：すべてのレイヤー）
+	Onion skin {name}	{name} のオニオンスキン
+	Onion start marker	オニオン開始マーカー
+	Onion {n}	オニオン {n}
+	Onion-skin only the frames where a keyframe starts	キーフレームが始まるフレームだけをオニオンスキンで表示
+	Only a layer right under a mask layer can be masked	マスクできるのは、マスクレイヤーのすぐ下のレイヤーだけです
+	Only a layer right under a motion guide can be guided	ガイドできるのは、モーションガイドのすぐ下のレイヤーだけです
+	Only workspaces of your own can be renamed	名前を変更できるのは、自分で作成したワークスペースだけです
+	Open document	ドキュメントを開く
+	Open folder	フォルダーを開く
+	Open it as unsaved work	未保存の作業として開く
+	Open or create a document first, then drop drawings, images and sounds on its stage	先にドキュメントを開くか作成してから、描画、画像、サウンドをそのステージにドロップしてください
+	Open {label}	{label} を開く
+	Open {name}	{name} を開く
+	Open {name} (you'll be asked about unsaved changes)	{name} を開く（未保存の変更について確認されます）
+	Open {name}, pinned	{name} を開く（ピン留め）
+	Open-source 2D vector animation studio, written in Rust.	Rust で書かれた、オープンソースの 2D ベクターアニメーションスタジオです。
+	OpenGL	OpenGL
+	Opened	開きました
+	Opened document	開いたドキュメント
+	Opened in your system's file viewer	システムのファイルビューアーで開きました
+	Opened the plug-ins folder	プラグインのフォルダーを開きました
+	Opened the user guide in your browser	ブラウザーでユーザーガイドを開きました
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	開く…では Animate の .fla および .xfl ファイルも開けます。またはこのウィンドウのどこにでもドキュメントをドロップしてください。
+	Or after	または後
+	Or drop a document anywhere on this window.	または、このウィンドウのどこにでもドキュメントをドロップしてください。
+	Orient to Path	パスに向きを合わせる
+	Orient to path	パスに向きを合わせる
+	Other language	他の言語
+	Out	アウト
+	Outer	外側
+	Outline Layer	輪郭線レイヤー
+	Outline colour	輪郭線の色
+	Outline {name}	{name} の輪郭線
+	Outlines	輪郭線
+	Outside the artwork's edge	アートワークの縁の外側
+	Over: the button with the pointer over it	オーバー：ポインターが重なっているボタン
+	Overflow	オーバーフロー
+	PNG image	PNG 画像
+	PNG sequence	PNG シーケンス
+	PNG sprite sheet	PNG スプライトシート
+	Padding	パディング
+	Page title	ページタイトル
+	Paint Behind	背面塗り
+	Paint Brush	ブラシで塗る
+	Paint Bucket	塗りつぶしツール
+	Paint Fills	塗りを塗る
+	Paint Inside	内側塗り
+	Paint Normal	通常の塗り
+	Paint Selection	選択範囲への塗り
+	Paint Weights	ウェイトを塗る
+	Paint mode	塗りのモード
+	Paints only empty areas, behind the lines and fills on the layer.	レイヤーの線や塗りの背面に、空の領域だけを塗ります。
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	線には触れず、線が始まる塗りの内側だけを塗ります。空のステージで始めた場合は、その空の領域だけを塗ります。
+	Paints only inside the selected fills, leaving lines alone.	線には触れず、選択した塗りの内側だけを塗ります。
+	Paints over fills and empty areas, leaving lines alone.	線には触れず、塗りと空の領域の上に塗ります。
+	Paints over lines and fills on the layer.	レイヤーの線と塗りの上に塗ります。
+	Pan with any tool	どのツールでもパン
+	Past its ends the gradient keeps its end colours	端を過ぎると、グラデーションは端の色を保ちます
+	Past its ends the gradient mirrors back and forth	端を過ぎると、グラデーションは行き来を繰り返して反転します
+	Past its ends the gradient starts again	端を過ぎると、グラデーションは最初から繰り返します
+	Paste Ease	イージングを貼り付け
+	Paste Filters	フィルターを貼り付け
+	Paste Frames	フレームを貼り付け
+	Paste in Center	中央に貼り付け
+	Paste in Place	その場所に貼り付け
+	Paste in Place on Multiple Frames	複数のフレームにその場所に貼り付け
+	Path start	パスの開始
+	Pen Path	ペンパス
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	ペンの筆圧（横方向）でブラシのサイズまたは不透明度（縦方向）を変えます。ポイントをドラッグして移動、別の場所をドラッグして追加、ポイントをダブルクリックして削除します
+	Pen pressure sets the stroke's opacity (its average over the stroke)	ペンの筆圧で線の不透明度を設定します（線全体の平均）
+	Pen pressure varies the size, from 10 % to the full size	ペンの筆圧でサイズを変えます（10% から最大サイズまで）
+	Pencil Stroke	鉛筆の線
+	Performance & budgets	パフォーマンスと予算
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	先にシェイプのボーンを選択（クリック）してから、動かしたいポイントを囲むようにボックスをドラッグしてください。
+	Pick a bone of a shape first (click it), then paint its weights.	先にシェイプのボーンを選択（クリック）してから、そのウェイトを塗ってください。
+	Pick a bone of this shape first (click it), then click the points it should move.	先にこのシェイプのボーンを選択（クリック）してから、動かしたいポイントをクリックしてください。
+	Pick a key that has another key after it	後ろに別のキーがあるキーを選んでください
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	サイズを選んで新しいアニメーションを始めるか、作成済みのものを開いてください。Esc でドキュメントに戻ります。
+	Pick a template to start a new document from. Esc goes back to the document.	テンプレートを選んで新しいドキュメントを始めてください。Esc でドキュメントに戻ります。
+	Pick any colour in Layer Properties	レイヤーのプロパティでお好みの色を選択
+	Picked the bitmap fill.	ビットマップの塗りを取得しました。
+	Picked the fill {color}.	塗り {color} を取得しました。
+	Picked the line {color}, {width} px.	線 {color}、{width} px を取得しました。
+	Picked the linear gradient.	線形グラデーションを取得しました。
+	Picked the radial gradient.	放射グラデーションを取得しました。
+	Picked {color} into the fill colour.	{color} を塗りの色に取得しました。
+	Picked {color} into the stroke colour.	{color} を線の色に取得しました。
+	Pin	ピン
+	Pin Bone	ボーンをピン留め
+	Pin Here	ここにピン留め
+	Pin Motion Path Point	モーションパスのポイントをピン留め
+	Pin removed. {undo} to undo.	ピンを削除しました。{undo} で元に戻します。
+	Pin the motion path at this frame	このフレームでモーションパスをピン留め
+	Pin to Frame {frame}	フレーム {frame} にピン留め
+	Pin to Recent Files	最近使ったファイルにピン留め
+	Pinch	ピンチ
+	Pinned	ピン留め済み
+	Pinned files stay	ピン留めしたファイルは残ります
+	Pinned point {anchor} to frame {frame}: the object passes it then. {undo} to undo.	ポイント {anchor} をフレーム {frame} にピン留めしました。その時点でオブジェクトがそこを通ります。{undo} で元に戻します。
+	Pinned to Frame {frame}	フレーム {frame} にピン留め済み
+	Pins	ピン
+	Place Sound	サウンドを配置
+	Place on Stage	ステージに配置
+	Place on Timeline	タイムラインに配置
+	Place on stage	ステージに配置
+	Place on timeline	タイムラインに配置
+	Place on {layer}	{layer} に配置
+	Place {what} on {layer} at frame {frame}	{what} を {layer} のフレーム {frame} に配置
+	Play / Stop	再生／停止
+	Play Test Movie in a window of its own	テストムービーを独自のウィンドウで再生
+	Play once	1回再生
+	Play the sound	サウンドを再生
+	Play the sound with this envelope	このエンベロープでサウンドを再生
+	Playback	再生
+	Playback volume	再生音量
+	Playback volume: {pct} %	再生音量：{pct} %
+	Playhead	再生ヘッド
+	Playhead (frame ruler)	再生ヘッド（フレームルーラー）
+	Playing without sound: {e}	サウンドなしで再生中：{e}
+	Plays	再生
+	Plays again and again: to the end of the movie (event) or of this span (stream)	繰り返し再生します：ムービーの終わりまで（イベント）、またはこの区間の終わりまで（ストリーム）
+	Plays in full from this keyframe, independent of the timeline	このキーフレームから、タイムラインに関係なく最後まで再生します
+	Plays its own timeline on a loop, from when it appears	表示された時点から、自身のタイムラインをループ再生します
+	Plays on the left channel only	左チャンネルのみで再生
+	Plays on the right channel only	右チャンネルのみで再生
+	Plays the sound on its own	サウンドを単独で再生
+	Plug-in	プラグイン
+	Plug-in eases	プラグインのイージング
+	Plug-in · .{ext}	プラグイン · .{ext}
+	Plug-in · {by}	プラグイン · {by}
+	Plug-ins are installed into a folder on your computer: use the desktop app	プラグインはコンピューター上のフォルダーにインストールします。デスクトップアプリをご利用ください
+	Plug-ins run sandboxed: they can change the open document through Ánima's commands, never your files. An export format only reads the frames; Ánima writes its file.	プラグインはサンドボックス内で実行されます。開いているドキュメントは Ánima のコマンドを通じてのみ変更でき、ファイルは直接変更できません。書き出し形式はフレームを読み取るだけで、ファイルを書き出すのは Ánima です。
+	Plug-ins: {error}	プラグイン：{error}
+	Point size	ポイントサイズ
+	Point time	ポイントの時間
+	Point value	ポイントの値
+	Point {anchor} is pinned to frame {frame}: pins keep the path's order	ポイント {anchor} はフレーム {frame} にピン留めされています。ピンはパスの順序を保ちます
+	Point {anchor} shapes the path only again; the X and Y keyframes of frame {frame} go	ポイント {anchor} は再びパスの形だけを決めます。フレーム {frame} の X と Y のキーフレームは削除されます
+	Point {index} of {count}	ポイント {index} / {count}
+	Point {index} of {count}, {channel}: {level} % at {time}	ポイント {index} / {count}、{channel}：{time} で {level} %
+	Pointer out	ポインターが離れる
+	Pointer over	ポインターが重なる
+	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	フレームにピン留めされたモーションパスのポイント：オブジェクトはそのフレームでそれぞれのポイントを正確に通り、そこでの X と Y のキーフレームがその位置になります。両端は常にピン留めされています。あるフレームでステージ上のオブジェクトを動かすと、そこにポイントがピン留めされます。部分選択ツール（A）で、ポイントを右クリックするとピン留めの切り替えができます。
+	PolyStar	ポリスター
+	Portable: everything is kept in the data folder beside Ánima	ポータブル：すべてを Ánima の横のデータフォルダーに保存します
+	Pose Armature	アーマチュアのポーズ
+	Pose Bone	ボーンのポーズ
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	ボーンでポーズが決まります。選択ツールでドラッグしてください。色効果、ブレンド、フィルターはアーマチュアのすべてのポーズに適用されます。
+	Position X	位置 X
+	Position Y	位置 Y
+	Position, rotation, scale, colour and filters each with their own ease	位置、回転、拡大縮小、色、フィルターにそれぞれ個別のイージングを設定します
+	Press	押す
+	Press the new keys for {action}. Esc cancels.	{action} の新しいキーを押してください。Esc でキャンセルします。
+	Pressed and released on it	その上で押して離す
+	Pressure as the pen measures it	ペンが測定した筆圧のまま
+	Pressure curve	筆圧カーブ
+	Preview Through Camera	カメラを通してプレビュー
+	Preview on the stage	ステージでプレビュー
+	Preview through camera	カメラを通してプレビュー
+	Preview through camera is on; add a camera (the camera button on the timeline, or the Camera tool) to look through it.	カメラを通したプレビューはオンです。覗くにはカメラを追加してください（タイムラインのカメラボタン、またはカメラツール）。
+	Previewing through the camera: artwork edits are paused. Turn off View › Preview Through Camera to edit.	カメラを通してプレビュー中：アートワークの編集は一時停止しています。編集するには表示 › カメラを通してプレビュー をオフにしてください。
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	カメラを通してプレビュー中：ここでは選択ツールだけがアートワークを選択・移動でき、他のツールは待機します。描画するには表示 › カメラを通してプレビュー をオフにしてください。
+	Previous Frame	前のフレーム
+	Previous Panel	前のパネル
+	Previous Scene	前のシーン
+	Previous frame	前のフレーム
+	Previous scene	前のシーン
+	Project Files	プロジェクトファイル
+	Project Files & Docs	プロジェクトファイルとドキュメント
+	Project Files & Docs…	プロジェクトファイルとドキュメント…
+	Project folder	プロジェクトフォルダー
+	Properties…	プロパティ…
+	Property	プロパティ
+	Property Ease	プロパティのイージング
+	Property Keyframe	プロパティのキーフレーム
+	Property curves of the motion tween at the playhead (double-click a motion span)	再生ヘッド位置のモーショントゥイーンのプロパティカーブ（モーションの区間をダブルクリック）
+	Property ease	プロパティのイージング
+	Property keyframe	プロパティのキーフレーム
+	Publish	パブリッシュ
+	Publish Settings	パブリッシュ設定
+	Publish Settings…	パブリッシュ設定…
+	Publish report	パブリッシュレポート
+	Publish {format}	{format} をパブリッシュ
+	Published	パブリッシュしました
+	Publishing	パブリッシュ中
+	Publishing is already running	パブリッシュはすでに実行中です
+	Publishing is running	パブリッシュを実行中です
+	Punch	パンチ
+	Put every shortcut back to the defaults	すべてのショートカットを初期設定に戻す
+	Put on {layer} at frame {frame}	{layer} のフレーム {frame} に配置
+	Put the panel back in the dock it came from	パネルを元のドックに戻す
+	Put the panels back in the docks they came from	パネルを元のドックに戻す
+	Put {what} on {layer}'s keyframe at frame {frame}	{what} を {layer} のフレーム {frame} のキーフレームに配置
+	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	再生ヘッド位置のアクティブレイヤーのキーフレームに配置します（Enter、またはステージへドラッグ）
+	Quad	クアッド
+	Quart	クォート
+	Quickly start a new animation	新しいアニメーションをすばやく始める
+	Quint	クイント
+	Quit	終了
+	Quit Ánima	Ánima を終了
+	Radial gradient	放射グラデーション
+	Radial gradient, {n} colours	放射グラデーション、{n} 色
+	Radial gradient: colours out from a centre	放射グラデーション：中心から外側へ色が広がります
+	Raises how much the bone moves the points under the brush	ボーンがブラシの下のポイントをどれだけ動かすかを上げます
+	Raw Points	生のポイント
+	Read times in frames	時間をフレームで表示
+	Read times in seconds	時間を秒で表示
+	Reading the sound…	サウンドを読み込んでいます…
+	Rebind All	すべてを再割り当て
+	Rebind all points	すべてのポイントを再割り当て
+	Recent files	最近使ったファイル
+	Recoloured the fill. {undo} to undo.	塗りの色を変更しました。{undo} で元に戻します。
+	Recover Autosaved Documents…	自動保存されたドキュメントを復元…
+	Recover unsaved work	未保存の作業を復元
+	Rectangle banner	長方形のバナー
+	Red multiplier	赤の乗数
+	Red offset	赤のオフセット
+	Redid {action}	{action} をやり直しました
+	Reflect	反射
+	Regular expression	正規表現
+	Release	離す
+	Release Text from Path	パスからテキストを解放
+	Releases	リリース
+	Reload Plug-ins	プラグインを再読み込み
+	Remove All	すべて削除
+	Remove All Hints	すべてのヒントを削除
+	Remove Bone	ボーンを削除
+	Remove Camera	カメラを削除
+	Remove Depth Key	奥行きキーを削除
+	Remove Filter	フィルターを削除
+	Remove Frame	フレームを削除
+	Remove Hint {letter}	ヒント {letter} を削除
+	Remove Motion Path	モーションパスを削除
+	Remove Pin	ピンを削除
+	Remove Plug-in	プラグインを削除
+	Remove Property Keyframe	プロパティのキーフレームを削除
+	Remove Shape Hint	シェイプヒントを削除
+	Remove Sound	サウンドを削除
+	Remove Transform	変形を削除
+	Remove Tween	トゥイーンを削除
+	Remove Warp	ワープを削除
+	Remove Warp Pin	ワープピンを削除
+	Remove bone	ボーンを削除
+	Remove camera	カメラを削除
+	Remove colour stop	色のストップを削除
+	Remove event	イベントを削除
+	Remove every swatch but black and white	白と黒以外のすべてのスウォッチを削除
+	Remove from Applications Menu	アプリケーションメニューから削除
+	Remove from Recent Files	最近使ったファイルから削除
+	Remove script	スクリプトを削除
+	Remove the depth key on this frame	このフレームの奥行きキーを削除
+	Remove the {property} keyframe at frame {frame}	フレーム {frame} の {property} キーフレームを削除
+	Remove this action	このアクションを削除
+	Remove this colour stop	この色のストップを削除
+	Remove this colour stop (or drag it off the bar)	この色のストップを削除（またはバーの外へドラッグ）
+	Remove tween	トゥイーンを削除
+	Remove warp	ワープを削除
+	Remove warp pin	ワープピンを削除
+	Remove {filter}	{filter} を削除
+	Remove {filter} colour stop	{filter} の色のストップを削除
+	Removed frame — {undo} to undo	フレームを削除しました — {undo} で元に戻します
+	Removed shape hint {letter}. {undo} to undo.	シェイプヒント {letter} を削除しました。{undo} で元に戻します。
+	Removed the actions — {undo} to undo	アクションを削除しました — {undo} で元に戻します
+	Removed the click event — {undo} to undo	クリックイベントを削除しました — {undo} で元に戻します
+	Removed the plug-in	プラグインを削除しました
+	Removed the plug-in frame script — {undo} to undo	プラグインのフレームスクリプトを削除しました — {undo} で元に戻します
+	Removed the pointer out event — {undo} to undo	ポインターが離れたイベントを削除しました — {undo} で元に戻します
+	Removed the pointer over event — {undo} to undo	ポインターが重なったイベントを削除しました — {undo} で元に戻します
+	Removed the press event — {undo} to undo	押したイベントを削除しました — {undo} で元に戻します
+	Removed the release event — {undo} to undo	離したイベントを削除しました — {undo} で元に戻します
+	Removed the script — {undo} to undo	スクリプトを削除しました — {undo} で元に戻します
+	Removed the width point. {undo} to undo.	幅のポイントを削除しました。{undo} で元に戻します。
+	Removed {name}	{name} を削除しました
+	Removed Ánima from the applications menu. Add it again here any time.	Ánima をアプリケーションメニューから削除しました。いつでもここから再び追加できます。
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	ボーンとその下位のボーンを削除します。シェイプのポイントは残ったボーンに従います
+	Removes the bone and the bones below it; their instances stay where they are, on a layer of their own	ボーンとその下位のボーンを削除します。それらのインスタンスは、独自のレイヤー上で元の位置に残ります
+	Removes the picked pin from every keyframe (Delete)	選択したピンをすべてのキーフレームから削除します（Delete）
+	Remove…	削除…
+	Rename Brush	ブラシの名前を変更
+	Rename Filter Preset	フィルタープリセットの名前を変更
+	Rename Layer	レイヤーの名前を変更
+	Rename Preset	プリセットの名前を変更
+	Rename Saved Ease	保存したイージングの名前を変更
+	Rename Scene	シーンの名前を変更
+	Rename Sound	サウンドの名前を変更
+	Rename Swatch	スウォッチの名前を変更
+	Rename layer	レイヤー名を変更
+	Rename scene	シーン名を変更
+	Renderer	レンダラー
+	Rendering	レンダリング
+	Repeat or loop	繰り返しまたはループ
+	Replace All	すべて置換
+	Replace every result, as one step you can undo	すべての結果を置換します（1回の操作として元に戻せます）
+	Replace the current result, then go to the next	現在の結果を置換し、次へ進みます
+	Replace these swatches with a new document's set	これらのスウォッチを新しいドキュメントのセットに置き換えます
+	Replace with	置換後
+	Replacement text	置換テキスト
+	Requirements & technology	動作環境と技術
+	Reset all	すべてリセット
+	Reset all…	すべてリセット…
+	Reset camera	カメラをリセット
+	Reset {action}	{action} をリセット
+	Reset “{name}”	「{name}」をリセット
+	Resize the dock above the stage	ステージの上のドックのサイズを変更
+	Resize the dock below the stage	ステージの下のドックのサイズを変更
+	Resize the left dock	左のドックのサイズを変更
+	Resize the right-hand panels	右側のパネルのサイズを変更
+	Resize {first} and {second}	{first} と {second} のサイズを変更
+	Restart from frame 1 with the document as it is now ({key})	現在の状態のドキュメントでフレーム 1 から再開します（{key}）
+	Restore Autosaved Document	自動保存されたドキュメントを復元
+	Restore {name}	{name} を復元
+	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	「{name}」を新しいドキュメントとして復元しました（ディスク上のファイルの方が新しいです）。保持するには保存してください。
+	Restored “{name}”. It isn't saved yet: Save to keep it.	「{name}」を復元しました。まだ保存されていません。保持するには保存してください。
+	Result {n} of {total}	結果 {n} / {total}
+	Right 9-slice guide	右の 9 分割ガイド
+	Right channel	右チャンネル
+	Right channel volume	右チャンネルの音量
+	Right-click	右クリック
+	Rises from silence to full volume while it plays	再生中、無音から最大音量まで徐々に上がります
+	Roadmap	ロードマップ
+	Rotate 90° CCW	90° 反時計回りに回転
+	Rotate 90° CW	90° 時計回りに回転
+	Rotate Camera	カメラを回転
+	Rough edge	粗い端
+	Round	丸
+	Round Taper	丸いテーパー
+	Round dots spaced along the stroke.	線に沿って間隔を空けて並ぶ丸い点。
+	Rulers, Grid and Guides	ルーラー、グリッド、ガイド
+	Run	実行
+	Run Plug-in	プラグインを実行
+	Run the text along the path the other way, on its other side	テキストをパスに沿って反対方向、反対側に流します
+	Runs in Test Movie and the HTML canvas export	テストムービーと HTML キャンバス書き出しで実行されます
+	Run…	実行…
+	Rust crates: licence inventory	Rust クレート：ライセンス一覧
+	SVG image	SVG 画像
+	Safety	安全性
+	Same for all	すべて同じ
+	Sample animation	サンプルアニメーション
+	Sample rate	サンプルレート
+	Save Brush	ブラシを保存
+	Save Ease	イージングを保存
+	Save Filter Preset	フィルタープリセットを保存
+	Save Preset	プリセットを保存
+	Save Template	テンプレートを保存
+	Save Workspace	ワークスペースを保存
+	Save Workspace…	ワークスペースを保存…
+	Save as	名前を付けて保存
+	Save as Preset…	プリセットとして保存…
+	Save changes to “{name}” before closing?	閉じる前に「{name}」への変更を保存しますか？
+	Save document as	ドキュメントを名前を付けて保存
+	Save it in this category	このカテゴリに保存
+	Save the document first: Publish writes its files beside it.	先にドキュメントを保存してください。パブリッシュはそのそばにファイルを書き出します。
+	Save the document first: files go beside it.	先にドキュメントを保存してください。ファイルはそのそばに保存されます。
+	Save these swatches as a swatch file (.json) for other documents	これらのスウォッチを、他のドキュメント用にスウォッチファイル（.json）として保存します
+	Save your work and stop running tasks before installing an update.	アップデートをインストールする前に、作業を保存し、実行中のタスクを停止してください。
+	Saved documents and exports go where you type in the save box; a plain name lands in the folder Ánima was started from.	保存したドキュメントと書き出しは、保存ボックスに入力した場所に行きます。名前だけを入力した場合は、Ánima を起動したフォルダーに保存されます。
+	Saved ease name	保存したイージング名
+	Saved ease “{name}”	保存したイージング「{name}」
+	Saved eases	保存したイージング
+	Saved the brush “{name}” to your brushes.	ブラシ「{name}」をマイブラシに保存しました。
+	Saved the preset “{name}”	プリセット「{name}」を保存しました
+	Saved the template “{name}”. File › New from Template starts a document from it.	テンプレート「{name}」を保存しました。ファイル › テンプレートから新規作成 で、このテンプレートからドキュメントを始められます。
+	Saved {path}	{path} を保存しました
+	Saved {path} to your downloads	{path} をダウンロードフォルダーに保存しました
+	Saved:	保存先：
+	Saves the brush in hand as one of yours (one with that name is replaced)	現在のブラシを自分のブラシとして保存します（同じ名前のものは置き換えられます）
+	Scale X	拡大縮小 X
+	Scale Y	拡大縮小 Y
+	Scale height	高さを拡大縮小
+	Scale to the browser window	ブラウザーウィンドウに合わせて拡大縮小
+	Scale width	幅を拡大縮小
+	Scale, turn and skew it with the Gradient Transform tool (F).	グラデーション変形ツール（F）で拡大縮小、回転、傾斜させます。
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	拡大縮小されたインスタンスは、ガイドの外側の角は拡大せず、辺は一方向に、中央は両方向に伸縮します（ボタンやパネル向け）。ガイドをドラッグするにはシンボルを編集してください
+	Scanning installed fonts…	インストール済みのフォントをスキャン中…
+	Scatter	散布
+	Scene	シーン
+	Screenshots	スクリーンショット
+	Script	スクリプト
+	Script language	スクリプト言語
+	Scroll the timeline	タイムラインをスクロール
+	Scroll the timeline (or Shift+wheel anywhere over it)	タイムラインをスクロール（またはその上のどこでも Shift+ホイール）
+	Search for	検索語
+	Search the Library	ライブラリを検索
+	Search the Movie Explorer	ムービーエクスプローラーを検索
+	Seconds	秒
+	Select All Frames	すべてのフレームを選択
+	Select Connected	接続されたものを選択
+	Select Elements	要素を選択
+	Select Layer	レイヤーを選択
+	Select Parts	パーツを選択
+	Select Unused Items	未使用のアイテムを選択
+	Select a keyframe with a sound to edit its envelope	エンベロープを編集するには、サウンドのあるキーフレームを選択してください
+	Select a tweened span to edit its ease	イージングを編集するには、トゥイーンの区間を選択してください
+	Select an item to preview it	項目を選択するとプレビューできます
+	Select at Point	ポイントで選択
+	Select one button or movie clip instance on the stage	ステージ上のボタンまたはムービークリップのインスタンスを 1 つ選択
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	イベントを設定するには、ステージ上のボタンまたはムービークリップのインスタンスを 1 つ選択してください（グラフィックにはイベントを設定できません。プロパティでシンボルの種類を設定してください）。
+	Select some artwork first	先にアートワークを選択してください
+	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	オブジェクトを選択すると、ステージ上にそのパスが表示されます。パスをドラッグして曲げ、端をドラッグして移動します。{drag} でパスまたはオブジェクトをドラッグすると、パス全体を移動します。部分選択ツール（A）では、点とハンドルをドラッグし、パスをダブルクリックして点を追加します（ペンツールでは Alt+クリック）。Delete で点を削除し、右クリックで滑らかな点または角の点に切り替えます。
+	Selectable	選択可能
+	Selected {name}	{name} を選択しました
+	Selection Tool Target	選択ツールの対象
+	Set Actions	アクションを設定
+	Set Ease	イージングを設定
+	Set Frame Script	フレームスクリプトを設定
+	Set Point Weight	点のウェイトを設定
+	Set Script Class	スクリプトクラスを設定
+	Set Tween Easing	トゥイーンのイージングを設定
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	カラーピッカーで設定するか、スポイトで取得します。カラーピッカーで単色を選ぶと、再び色で塗りつぶせます。
+	Set property	プロパティを設定
+	Shadow offset	影のオフセット
+	Shadow options	影のオプション
+	Shape Hints	シェイプヒント
+	Shape the curve point by point, save it, copy it to other tweens	カーブを点ごとに整え、保存して他のトゥイーンにコピーします
+	Shape tween	シェイプトゥイーン
+	Short	短い
+	Show Folder	フォルダーを表示
+	Show all again	すべて再表示
+	Show another bitmap from the Library here, keeping its position and transform	ライブラリの別のビットマップをここに表示します。位置と変形は保持されます
+	Show another symbol here, keeping position, colour effect, filters and name	ここに別のシンボルを表示します。位置、色効果、フィルター、名前は保持されます
+	Show border	境界線を表示
+	Show grid	グリッドを表示
+	Show guides	ガイドを表示
+	Show hit areas	ヒット領域を表示
+	Show in the Movie Explorer	ムービーエクスプローラーに表示
+	Show only the effect, not the artwork	アートワークを表示せず、効果のみ表示
+	Show over objects	オブジェクトの上に表示
+	Show the keyframes between the markers at full strength, and select and move their artwork together	マーカー間のキーフレームを最大の強度で表示し、そのアートワークをまとめて選択・移動します
+	Show the loading banner	読み込みバナーを表示
+	Show the markers on the frame ruler even when onion skin is off	オニオンスキンがオフでも、フレームルーラーにマーカーを表示
+	Show the stage as the movie shows it (View › Preview Through Camera)	ムービーに表示される通りにステージを表示（表示 › カメラを通してプレビュー）
+	Show the start screen	スタート画面を表示
+	Show the whole sound	サウンド全体を表示
+	Show this layer's frames around the playhead while onion skin is on	オニオンスキンがオンのとき、再生ヘッド周辺のこのレイヤーのフレームを表示
+	Show this line in the script	スクリプトのこの行を表示
+	Show this screen when Ánima starts	Ánima の起動時にこの画面を表示
+	Show {name}	{name} を表示
+	Show/Hide Layer	レイヤーの表示／非表示
+	Shown	表示
+	Shows its Up frame	アップのフレームを表示します
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	ボーンを持つシェイプの点を表示します。四角形は 1 つのボーンに、三角形は複数のボーンに従います。ボーンをクリックすると、そのボーンが動かす点が塗りつぶして表示されます。点をクリック、または点の周りをボックスでドラッグして、その点をそのボーンにだけ従わせます。Shift キーで従わせるボーンを他と共有し、Ctrl キーでそのボーンから外します。プロパティでウェイトを塗るをオンにすると、ボーンの影響を塗る（オン、オフ、滑らかに）ことができ、ヒートマップで表示されます。
+	Side	側面
+	Sides	辺の数
+	Silence this layer's sounds while you work and in every export	作業中とすべての書き出しで、このレイヤーのサウンドを消音します
+	Sine	サイン
+	Single frame	1 フレーム
+	Single line	1 行
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	1920 × 1080 の 2 秒パネル 6 枚。パネル 1 から 6 までラベル付けされ、アクションセーフとタイトルセーフの領域があります
+	Skipped	スキップ
+	Slide X	スライド X
+	Slide Y	スライド Y
+	Smooth	滑らか
+	Smooth (bezier)	滑らか（ベジェ）
+	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	拡大縮小や回転時に滑らかにします。オフにするとピクセルの輪郭を保ちます（ドット絵向け）
+	Smoothing	スムージング
+	Snap Point	スナップポイント
+	Snap accuracy	スナップの精度
+	Snap to Guides	ガイドにスナップ
+	Snap to Objects	オブジェクトにスナップ
+	Snap to Pixels	ピクセルにスナップ
+	Snap to grid	グリッドにスナップ
+	Snap to guides	ガイドにスナップ
+	Snap to objects	オブジェクトにスナップ
+	Snapping	スナップ
+	Social	ソーシャル
+	Social square	ソーシャル正方形
+	Solid	単色
+	Solid colour	単色
+	Solid, dashed or dotted	実線、破線、点線
+	Some plug-ins could not be loaded: {list}	一部のプラグインを読み込めませんでした：{list}
+	Sound	サウンド
+	Sound Settings	サウンド設定
+	Sound effect	サウンドエフェクト
+	Sound repeat	サウンドの繰り返し
+	Sound sync	サウンドの同期
+	Sound · {seconds} s	サウンド · {seconds} 秒
+	Sound, image or drawing	サウンド、画像、または描画
+	Sounds	サウンド
+	Sounds and bitmaps	サウンドとビットマップ
+	Sounds on keyframes, and bitmaps	キーフレーム上のサウンドとビットマップ
+	Space between the dots	点の間隔
+	Spacing ↔	間隔 ↔
+	Spacing ↕	間隔 ↕
+	Span Length	区間の長さ
+	Speed as pressure	速度を筆圧として使用
+	Split Motion	モーションを分割
+	Split the motion tween in two at frame {frame} — {undo} to undo	フレーム {frame} でモーショントゥイーンを 2 つに分割しました — {undo} で元に戻します
+	Spring	スプリング
+	Spring damping	スプリングの減衰
+	Spring strength	スプリングの強さ
+	Springs	スプリング
+	Sprite sheet	スプライトシート
+	Square post	正方形の柱
+	Stack With	重ねる対象
+	Stage	ステージ
+	Stage Rendering	ステージのレンダリング
+	Stage colour	ステージの色
+	Stage colour as background	ステージの色を背景として使用
+	Stage height	ステージの高さ
+	Stage size	ステージのサイズ
+	Stage width	ステージの幅
+	Stage · previewing through the camera · {tool} tool · frame {frame}	ステージ · カメラを通してプレビュー中 · {tool} ツール · フレーム {frame}
+	Stage · {tool} tool · frame {frame}	ステージ · {tool} ツール · フレーム {frame}
+	Stamp the tip as separate dabs along the stroke	線に沿って先端を個別のスタンプとして押します
+	Star point size	星のポイントサイズ
+	Start	開始
+	Start Screen	スタート画面
+	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	シェイプの内側、またはシンボルのインスタンス上でボーンを開始し、動かすインスタンスまでドラッグします。
+	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	他のアプリと同じようにメニューから起動し、.anima、.fla、.xfl ファイルをダブルクリックして開けます。変更されるのは自分のデータフォルダーだけです。環境設定 › バージョン情報 から削除できます。
+	Starting the graphics card…	グラフィックカードを起動中…
+	Starting…	起動中…
+	Startup	起動
+	Static text	静的テキスト
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	静的テキストはレイアウト通りに描画されます。ダイナミックテキストはムービーの再生中にスクリプトで設定され、入力テキストは視聴者が入力します。
+	Step one frame	1 フレーム進む
+	Stereo	ステレオ
+	Stop after the frame being made; formats not started don't run	作成中のフレームの後に停止します。開始していない形式は実行されません
+	Stop colour (this stop stays transparent)	停止色（この停止点は透明のまま）
+	Stop the export; nothing is written	書き出しを停止します。何も書き込まれません
+	Stop the preview	プレビューを停止
+	Stop {stop} at	{stop} の停止位置
+	Stopping…	停止中…
+	Stops this sound	このサウンドを停止
+	Story 9:16	ストーリー 9:16
+	Storyboard	ストーリーボード
+	Storyboard 16:9	ストーリーボード 16:9
+	Straight	直線
+	Straighten	直線化
+	Straighten Path	パスを直線化
+	Straighten motion path	モーションパスを直線化
+	Stream	ストリーム
+	Stroke Style	線のスタイル
+	Stroke cap	線の端
+	Stroke colour	線の色
+	Stroke colour: click to pick the colour of lines and outlines	線の色：クリックして線と輪郭線の色を選択
+	Stroke join	線の結合
+	Stroke on/off	線のオン/オフ
+	Stroke style	線のスタイル
+	Stroke width	線の幅
+	Stroke width profile	線幅のプロファイル
+	Strokes	線
+	Strokes are one colour	線は単色です
+	Subselect	部分選択
+	Subselect Rectangle	部分選択の長方形
+	Subselection	部分選択
+	Swap	入れ替え
+	Swap Bitmap	ビットマップを入れ替え
+	Swap Colours	色を入れ替え
+	Swap Symbol	シンボルを入れ替え
+	Swap the stroke and fill colours	線の色と塗りの色を入れ替えます
+	Swap…	入れ替え…
+	Swatch clicks set the fill: a colour or a gradient	スウォッチをクリックすると塗りを設定します（色またはグラデーション）
+	Swatch clicks set the stroke colour (gradients still go to the fill)	スウォッチをクリックすると線の色を設定します（グラデーションは引き続き塗りに適用されます）
+	Swatch file	スウォッチファイル
+	Swatch file or GIMP palette	スウォッチファイルまたは GIMP パレット
+	Swatch name	スウォッチ名
+	Swatch options: import, export, defaults	スウォッチのオプション：読み込み、書き出し、初期設定
+	Swatch {n}: {name}	スウォッチ {n}：{name}
+	Swatches set the	スウォッチは次を設定します
+	Symbol Type	シンボルの種類
+	Symbol definitions	シンボルの定義
+	Symbol instance	シンボルのインスタンス
+	Symbol name	シンボル名
+	Symbol type	シンボルの種類
+	Symbol: {name}	シンボル：{name}
+	Sync	同期
+	System language ({name})	システムの言語（{name}）
+	Take it off the list	リストから外す
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	すべてのキーフレームでアートワークからメッシュとピンを外します。描かれた状態に戻って表示されます
+	Taper at the end	終わりのテーパー
+	Taper at the start	始めのテーパー
+	Taper both ends	両端のテーパー
+	Taper end	終端のテーパー
+	Taper start	始点のテーパー
+	Template category	テンプレートのカテゴリー
+	Template deleted	テンプレートを削除しました
+	Template name	テンプレート名
+	Test Movie	テストムービー
+	Test Movie — {name}	テストムービー — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	ムービーをテスト（{key}）：トレースアクション、フレームスクリプトのログ、実行できなかった項目がここに表示されます。
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	ムービーをテスト：トレースアクション、フレームスクリプトのログ、実行できなかった項目がここに表示されます。
+	Text Type	テキストの種類
+	Text alignment	テキストの配置
+	Text colour	テキストの色
+	Text field	テキストフィールド
+	Text fields	テキストフィールド
+	Text on Path	パス上のテキスト
+	Text to find	検索するテキスト
+	Text type	テキストの種類
+	Text width	テキストの幅
+	Text: {text}	テキスト：{text}
+	That autosaved copy is gone	その自動保存のコピーはなくなっています
+	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	そのボーンはピン留めされています（またはピン留めされたボーンから垂れ下がっています）。ドラッグするには、プロパティでピン留めを解除してください。
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	その塗りは単色です。塗りのスウォッチをクリックし、線形、放射、ビットマップのいずれかを選ぶとグラデーションにできます。
+	That name belongs to a built-in workspace	その名前は組み込みのワークスペースのものです
+	That name is too long	その名前は長すぎます
+	The GPU stage drew a picture the window can't show.	GPU ステージが、ウィンドウに表示できない画像を描画しました。
+	The HTML page on, every other format off	HTML ページはオン、他のすべての形式はオフ
+	The Library folder the new symbol goes into (the next conversion offers it again)	新しいシンボルが入るライブラリフォルダー（次回の変換でも再び提案されます）
+	The Library has none	ライブラリには何もありません
+	The Mac's own graphics.	Mac 自身のグラフィックス。
+	The applications menu belongs to an AppImage on Linux: use the desktop app	アプリケーションメニューは Linux では AppImage に属します。デスクトップアプリを使用してください
+	The applications menu now starts this copy of Ánima	アプリケーションメニューからこの Ánima のコピーが起動されるようになりました
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	アートワークにはワープメッシュがあります。ピンを追加し、そのうちの 1 つをドラッグして他のピンの周りを曲げてください。
+	The bones that move the point, and their shares	その点を動かすボーンと、その割合
+	The brush's radius on the stage ({keys})	ステージ上のブラシの半径（{keys}）
+	The camera layer is hidden: the movie shows the stage as it is.	カメラレイヤーは非表示です。ムービーはステージをそのまま表示します。
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	クラススクリプトは、このシンボルを（そのリンケージで）{base} を拡張して作成します。ドキュメントと一緒に保持され、スクリプトはまだ実行されません
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	クラススクリプトは、このシンボルを（そのリンケージで）作成します。ドキュメントと一緒に保持され、スクリプトはまだ実行されません
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	クラススクリプトは、メインタイムラインを（ドキュメントのクラスとして）実行します。ドキュメントと一緒に保持され、スクリプトはまだ実行されません
+	The colour of the layer's outlines and of its bar on the timeline	レイヤーの輪郭線と、タイムライン上のバーの色
+	The current scene and every symbol in it	現在のシーンとその中のすべてのシンボル
+	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	データフォントは、数値、タイムコード、ルーラー、ショートカットに使われます。桁がずれないよう、等幅のファミリーだけを表示しています。
+	The direction the shadow falls (the light comes from the opposite side)	影が落ちる方向（光は反対側から来ます）
+	The distance between dabs, as a part of the size	スタンプ同士の間隔（サイズに対する割合）
+	The document that is open stays as it is	開いているドキュメントはそのまま残ります
+	The ends of a motion path are always pinned, to the first and last position keys	モーションパスの両端は、常に最初と最後の位置キーにピン留めされています
+	The ends of a motion path are where the motion starts and ends: drag them to move them	モーションパスの両端は、モーションの開始と終了の位置です。ドラッグして移動できます
+	The export stopped unexpectedly	書き出しが予期せず停止しました
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	このコピーの後にファイルが保存されたため、新しいドキュメントとして開かれ、保存時に名前を尋ねられます。
+	The file's name	ファイル名
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	フレームレートはここで作成するすべての新しいドキュメントに適用されます。サイズは後で変更 › ドキュメント設定 から変更できます。
+	The frame the playhead is on	再生ヘッドがあるフレーム
+	The graphics card can't draw the stage, so the CPU does: {why}	グラフィックカードでステージを描画できないため、CPU が描画します：{why}
+	The graphics card draws the stage again.	グラフィックカードがステージを再び描画します。
+	The graphics card stopped drawing the stage, so the CPU does for now; Ánima tries the graphics card again soon. It said: {why}	グラフィックカードがステージの描画を停止したため、当面は CPU が描画します。Ánima はまもなくグラフィックカードを再試行します。報告内容：{why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	グラフィックカードがステージの描画を停止したため、このセッションの残りは CPU が描画します。報告内容：{why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	グラフィックカードがステージの描画を停止したため、このセッションの残りは CPU が描画します。
+	The graphics card stopped drawing the stage, so the CPU draws it now; Ánima tries the graphics card again in {seconds} s.	グラフィックカードがステージの描画を停止したため、CPU が今描画します。Ánima は {seconds} 秒後にグラフィックカードを再試行します。
+	The graphics driver reported a problem; Ánima carried on and autosaved your work (the details are in anima.log).	グラフィックドライバーが問題を報告しました。Ánima は処理を続行し、作業を自動保存しました（詳細は anima.log にあります）。
+	The joint's turn from where the bone was drawn, measured from the bone it hangs from	ボーンが描かれた位置からの関節の回転。垂れ下がっている元のボーンを基準に測ります
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	カメラが動いても、レイヤーは画面上の同じ位置に留まります。タイトルや HUD 向け
+	The mask's brightness reveals: white shows, black hides, greys show partly	マスクの明るさで表示範囲が決まります：白は表示、黒は非表示、グレーは一部表示
+	The mask's fills reveal fully, whatever their colour or opacity	マスクの塗りは、色や不透明度に関係なく完全に表示されます
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	マスクの不透明度で表示範囲が決まります。透明へのグラデーションや薄いシェイプはやわらかい輪郭になります
+	The menu starts another AppImage: {path}	メニューは別の AppImage を起動します：{path}
+	The movie has no sounds yet, so Publish skips the audio.	ムービーにはまだサウンドがないため、パブリッシュは音声を省略します。
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	ムービーにはステージのフレームに表示されるものが表示されます。奥のレイヤー（ウィンドウ › レイヤーの奥行き）ほど、動きと拡大縮小が小さくなります。
+	The movie's sounds play in the page	ムービーのサウンドはページ内で再生されます
+	The movie's sounds: Opus in WebM, AAC in MP4	ムービーのサウンド：WebM では Opus、MP4 では AAC
+	The movie's soundtrack as a WAV file.	ムービーのサウンドトラックを WAV ファイルとして。
+	The movie: point, click and type to play it	ムービー：ポイント、クリック、入力で再生します
+	The name actions use to address it (letters, digits and _)	アクションがこれを参照するときに使う名前（英字、数字、_）
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	スクリプトがフィールドに使う名前（例：score_txt.text = "10"）（英字、数字、_）
+	The object doesn't move yet	オブジェクトはまだ動きません
+	The object passes this point exactly on frame {frame}	オブジェクトはフレーム {frame} で、この点を正確に通過します
+	The object stays as it is on the span's first frame	オブジェクトは区間の最初のフレームでの状態のまま残ります
+	The object stays as it is on the span's first frame ({undo} to undo)	オブジェクトは区間の最初のフレームでの状態のまま残ります（{undo} で元に戻す）
+	The output is a folder; the frames in it are frame_00001.png and on.	出力はフォルダーです。中のフレームは frame_00001.png 以降になります。
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	ペンの傾きで先端が回転します。傾け方がブラシの角度に加わります
+	The playhead is on an empty frame of this layer.	再生ヘッドは、このレイヤーの空のフレームにあります。
+	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	プラグインは再生ヘッドがこのキーフレームに入るたびに実行され、ムービーの現在位置を読み取り、アクションを返します。ドキュメントを変更することはできません。
+	The plug-in “{id}” is no longer installed	プラグイン「{id}」はもうインストールされていません
+	The point shapes the path only; its frame's X and Y keyframes go	点はパスの形だけを決めます。そのフレームの X と Y のキーフレームは削除されます
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	下にウェイトが表示されている点（ステージでは円で囲まれます）。バインドツールでクリックするか、番号を入力してください
+	The pointer comes up over it	ポインターがその上に来たとき
+	The pointer goes down on it	ポインターがその上で押されたとき
+	The pointer moves off it	ポインターがその上から離れたとき
+	The pointer moves onto it	ポインターがその上に移動したとき
+	The reference renderer: slower on large stages. Exports always use it.	リファレンスレンダラー：大きなステージでは遅くなります。書き出しでは常にこれを使用します。
+	The selected elements differ here; it shows the first one's. A change applies to all of them	選択した要素ごとに値が異なります。ここには最初の要素の値を表示しています。変更はすべての要素に適用されます
+	The standard dark look: graphite panels, colour where it means something.	標準のダークな外観：グラファイト調のパネルで、意味のある場所にだけ色を使います。
+	The template keeps the document as it is now. The open document doesn't change.	テンプレートは現在のドキュメントの状態を保存します。開いているドキュメントは変わりません。
+	The text follows the shape's outline. {undo} to undo.	テキストがシェイプの輪郭に沿って配置されます。{undo} で元に戻します。
+	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	タイムラインは常にフレーム 1 の前に再生ヘッド用の余白を残します。ここでは余白を追加します。拡大率に関係なく同じままです。
+	The update was cancelled. Nothing was changed.	アップデートをキャンセルしました。何も変更されていません。
+	The update was not installed. The installed version still works; download the new one from Releases.	アップデートはインストールされていません。インストール済みのバージョンは引き続き使えます。新しいバージョンはリリースからダウンロードしてください。
+	The update was not installed: Ánima did not close in time.	アップデートはインストールされていません：Ánima が時間内に終了しませんでした。
+	The update worker stopped unexpectedly. Try checking again.	アップデート処理が予期せず停止しました。もう一度確認してください。
+	The volume of this layer's sounds, and of the sounds in the symbols on it	このレイヤーのサウンドと、そこに含まれるシンボル内のサウンドの音量
+	The web-safe palette and the colours used lately	Web セーフパレットと最近使用した色
+	The whole document	ドキュメント全体
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	次にステージ上のシェイプをクリックすると、テキストがその輪郭に沿って配置されます（Esc でキャンセル）
+	There are too many workspaces; replace one of yours	ワークスペースが多すぎます。自分のものを 1 つ置き換えてください
+	There is already a workspace of that name	その名前のワークスペースはすでにあります
+	There is no settings folder to keep templates in on this system	このシステムには、テンプレートを保存する設定フォルダーがありません
+	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	これらは再生ヘッドがフレーム {keyframe}（キーフレーム）に入ったときに実行されます。フレーム {frame} では、そこにキーフレームを追加してください（{key}）。
+	This build has the interface in English only. Builds with translations list their languages here.	このビルドのインターフェースは英語のみです。翻訳付きのビルドでは、ここに対応言語が表示されます。
+	This cannot be undone.	この操作は元に戻せません。
+	This copy	このコピー
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	このコピーはポータブルですが、{path} に書き込めません（{error}）。そのためユーザーフォルダーが代わりに使われます。
+	This pattern has more dashes and gaps than these two; they stay as they are	このパターンには、この 2 つより多くの破線と間隔があります。そのまま残します
+	This scene	このシーン
+	This span has no motion tween. Create one to animate its object property by property.	この区間にはモーショントゥイーンがありません。作成すると、オブジェクトのプロパティごとにアニメーションできます。
+	This span has no tween: create a classic or motion tween to ease it	この区間にはトゥイーンがありません。イージングを設定するには、クラシックトゥイーンまたはモーショントゥイーンを作成してください
+	This span is empty. Draw or place an object, then create a motion tween.	この区間は空です。オブジェクトを描くか配置してから、モーショントゥイーンを作成してください。
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	線の両側にスタンプを散らし、サイズの割合までの距離に配置して大きさを変えます：飛び散りと点描
+	Tied to the frames: plays over this span and follows the playhead (lip sync)	フレームに連動：この区間の上で再生され、再生ヘッドに従います（リップシンク）
+	Time at the playhead	再生ヘッドの時間
+	Times it plays	再生回数
+	Times it plays in a row	連続して再生する回数
+	Tint amount	色合いの量
+	Tint blue	色合い 青
+	Tint colour	色合いの色
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	再生ヘッドより前後のフレームを、その色で色合いを付けます。オフにすると、各フレーム自身の色を保ちます
+	Tint green	色合い 緑
+	Tint red	色合い 赤
+	Tiny	極小
+	Title card	タイトルカード
+	To stage	ステージへ
+	Tools panel menu	ツールパネルのメニュー
+	Top 9-slice guide	上の 9 分割ガイド
+	Trace	トレース
+	Trace actions, frame-script logs and anything that couldn't run appear here.	トレースアクション、フレームスクリプトのログ、実行できなかった項目がここに表示されます。
+	Trace message	トレースメッセージ
+	Transform on Multiple Frames	複数のフレームで変形
+	Transformed the fill. {undo} to undo.	塗りを変形しました。{undo} で元に戻します。
+	Try this if the window flickers or goes black with another choice.	ウィンドウがちらつく、または黒くなる場合は、別の設定を試してください。
+	Turn Off	オフにする
+	Turn On	オンにする
+	Turn a format on first	先に形式を 1 つオンにしてください
+	Turn off on Linux desktops without an XDG desktop portal; Ánima then asks for a path instead.	XDG デスクトップポータルがない Linux デスクトップではオフにしてください。その場合 Ánima はパスを尋ねます。
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	オフにすると、スプリングの揺れなしでアーマチュアのキーポーズを表示・設定できます。書き出しでは常に揺れありで再生されます
+	Turn the object as its motion path turns	モーションパスが曲がるとオブジェクトも回転します
+	Turn with the motion guide as it bends	モーションガイドが曲がると一緒に回転します
+	Turn {filter} off (it keeps its settings)	{filter} をオフにする（設定は保持されます）
+	Turn {filter} on	{filter} をオンにする
+	Turns a flattened tip (clockwise)	平らな先端を回転させます（時計回り）
+	Turns the stroke into straight segments.	線を直線の区間に変換します。
+	Tween	トゥイーン
+	Tween kind	トゥイーンの種類
+	Tween on {layer}, frames {a}–{b}	{layer} のトゥイーン、フレーム {a}–{b}
+	Tween to the next keyframe	次のキーフレームまでトゥイーン
+	Tween to the next keyframe instead	代わりに次のキーフレームまでトゥイーン
+	Tweens using it keep their curves ({undo} to undo)	これを使っているトゥイーンは、カーブを保持します（{undo} で元に戻す）
+	Type a command, tool or setting…	コマンド、ツール、設定を入力…
+	Type on the stage (or double-click the text)	ステージ上で入力（またはテキストをダブルクリック）
+	Type what to find in Find and Replace	検索と置換で検索する内容を入力
+	Type what to find: results show as you type.	検索する内容を入力してください。入力中に結果が表示されます。
+	Typefaces: {fonts}	書体：{fonts}
+	Ubuntu (fallback) + JetBrains Mono	Ubuntu（代替）+ JetBrains Mono
+	Ubuntu + Hack (built-in defaults; build with NODALIA_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack（組み込みの既定値。Inter + JetBrains Mono を使うには NODALIA_FONTS_DIR を指定してビルドしてください）
+	Undid {action}	{action} を元に戻しました
+	Unfold Group	グループを展開
+	Unfold this panel group	このパネルグループを展開
+	Unmute sounds	サウンドのミュートを解除
+	Unmute this layer's sounds	このレイヤーのサウンドのミュートを解除
+	Unpin	ピン留めを解除
+	Unpin Motion Path Point	モーションパスのポイントのピン留めを解除
+	Unpin from Frame {frame}	フレーム {frame} からピン留めを解除
+	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	モーションパスのポイント {anchor} をフレーム {frame} からピン留め解除します。その X と Y のキーフレームは削除されます
+	Unpin the motion path point at this frame	このフレームでモーションパスのポイントのピン留めを解除
+	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	ポイント {anchor} をフレーム {frame} からピン留め解除しました。パスの形だけを決めます。{undo} で元に戻します。
+	Up/Down choose · Enter run · Esc close	↑/↓ 選択 · Enter 実行 · Esc 閉じる
+	Up: the button as it first shows	アップ：最初に表示されるボタン
+	Update and restart	アップデートして再起動
+	Update ready. Restarting…	アップデートの準備ができました。再起動しています…
+	Updated the preset “{name}”	プリセット「{name}」を更新しました
+	Updated {name} {version} — find it in Commands › Plug-ins	{name} {version} に更新しました — コマンド › プラグインで見つけられます
+	Use	使用
+	Use Releases or your package manager to update this installation.	このインストールを更新するには、リリースまたはパッケージマネージャーを使用してください。
+	Use This Copy	このコピーを使用
+	Use count	使用回数
+	Use it for {action}	{action} に使う
+	Use the format's usual name: {name}	形式の通常の名前を使用：{name}
+	Use the system's open and save dialogs	システムの開く・保存ダイアログを使用
+	User Guide	ユーザーガイド
+	User guide	ユーザーガイド
+	Uses	使用
+	Variable	可変
+	Version {version} · {stage}	バージョン {version} · {stage}
+	Vertical Center	垂直方向の中央
+	Vertical ruler	垂直ルーラー
+	Vertical spacing	垂直方向の間隔
+	Vertical story	縦型ストーリー
+	Video (WebM or MP4)	ビデオ（WebM または MP4）
+	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	ビデオの書き出しは ffmpeg を使います。Web ブラウザーでは起動できません。デスクトップアプリを使うか、アニメーション GIF または PNG シーケンスを書き出してください
+	Video title card	ビデオのタイトルカード
+	View action	表示アクション
+	View as outlines in the layer's colour (on the stage only)	レイヤーの色で輪郭線として表示（ステージのみ）
+	View layer as outlines	レイヤーを輪郭線で表示
+	Viewers can select the text while the movie plays	ムービーの再生中、視聴者がテキストを選択できます
+	Visible	表示
+	Volume	音量
+	Volume points of your own, per channel (Edit Envelope)	チャンネルごとに自分で設定した音量のポイント（エンベロープを編集）
+	Vulkan	Vulkan
+	WAV	WAV
+	WAV sound	WAV サウンド
+	Waiting	待機中
+	Walk cycle	歩行サイクル
+	Warp Mesh	ワープメッシュ
+	Warp Mesh Resolution	ワープメッシュの解像度
+	Wears the edge in by up to this part of the size, like chalk. The same every time	チョークのように、サイズの割合まで縁を削ります。毎回同じ結果になります
+	Web page	Web ページ
+	WebAssembly plug-in	WebAssembly プラグイン
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	WebM または MP4 ビデオ（お使いの ffmpeg で作成、ffmpeg.org）。
+	Weight brush size	ウェイトブラシのサイズ
+	Weight brush strength	ウェイトブラシの強さ
+	Weights	ウェイト
+	Welcome to Ánima. Press Enter to play the sample animation.	Ánima へようこそ。Enter を押すとサンプルアニメーションを再生します。
+	Went to {row}	{row} に移動しました
+	What runs when the playhead enters a keyframe	再生ヘッドがキーフレームに入ったときに実行される内容
+	What runs when the playhead enters this keyframe ({key})	再生ヘッドがこのキーフレームに入ったときに実行される内容（{key}）
+	What the Movie Explorer shows	ムービーエクスプローラーに表示される内容
+	What the selected button or movie clip does on clicks and the pointer	選択したボタンまたはムービークリップがクリックやポインターに対して行う動作
+	What to search for	検索する内容
+	Wheel	ホイール
+	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	モーションの開始位置。変更するとパス全体とオブジェクトが移動しますが、タイミングは変わりません。
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	グラデーションの軸に沿って中心から、ランプが始まる位置（グラデーション変形ツールで三角形をドラッグ）
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	パス上でテキストが配置される位置。配置方法によって、そこから始まるか、中央に来るか、そこで終わるかが決まります
+	Where to search	検索場所
+	Where Ánima's documents and files are on this computer	このコンピューター上の Ánima のドキュメントとファイルの場所
+	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	どちらか早い方。0 は変更なし：時間のみ。コピーはバックグラウンドで書き込まれるため、描画が待たされることはありません。
+	White text on black, a yellow focus and selection colour, outlined controls.	黒地に白い文字、黄色のフォーカスと選択色、輪郭線付きのコントロール。
+	Whole word	単語単位
+	Width Profile	幅のプロファイル
+	Width at Point	ポイントでの幅
+	Window controls	ウィンドウ操作ボタン
+	Window graphics	ウィンドウのグラフィックス
+	Window grip: drag to dock this window	ウィンドウのグリップ：ドラッグしてこのウィンドウをドックに収めます
+	Window › Brush Library: every brush with a preview, and your own	ウィンドウ › ブラシライブラリ：プレビュー付きのすべてのブラシと自分のブラシ
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Windows 自身のグラフィックス。ウィンドウがちらついたり黒くなったりする場合は、別の設定を試してください。
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	ペンなしの場合：描くスピードが速いほど線は細くなります（軽く押したペンと同じ）
+	Working…	作業中…
+	Workspace “{name}” deleted	ワークスペース「{name}」を削除しました
+	Workspace “{name}” reset	ワークスペース「{name}」をリセットしました
+	Workspace “{name}” saved	ワークスペース「{name}」を保存しました
+	Workspace “{old}” renamed “{new}”	ワークスペース「{old}」の名前を「{new}」に変更しました
+	Wrap	折り返し
+	Wrap lines at a fixed width; off, each paragraph stays on one line	一定の幅で行を折り返します。オフの場合、各段落は 1 行のままです
+	Write your filter presets to a file, to use on another computer	別のコンピューターで使うため、フィルタープリセットをファイルに書き出します
+	Writes your brushes to a brush set file, to use on another computer	別のコンピューターで使うため、ブラシをブラシセットファイルに書き出します
+	X translation	X 移動
+	Y translation	Y 移動
+	You can add Ánima to the applications menu any time in Preferences › About.	環境設定 › バージョン情報 からいつでも Ánima をアプリケーションメニューに追加できます。
+	You have unsaved changes.	保存されていない変更があります。
+	You have {n} presets, the most there can be: delete one first	プリセットが {n} 件あり、上限に達しています。先に 1 件削除してください
+	You're up to date.	最新の状態です。
+	Your brush. Right-click to rename, export or delete it.	自分のブラシです。右クリックで名前の変更、書き出し、削除ができます。
+	Your brushes	自分のブラシ
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	自分のテンプレートはコンピューター上のフォルダーに保存されます。デスクトップアプリで保存してください。
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	テンプレートはコンピューター上のフォルダーに保存されます。デスクトップアプリを使用してください（組み込みテンプレートはここでも使えます）
+	Zoom Camera	カメラをズーム
+	Zoom at the cursor	カーソル位置でズーム
+	Zoom in / out	ズームイン／ズームアウト
+	Zoom to fit	全体表示
+	actions	アクション
+	autosaved {when}	{when} に自動保存
+	blank keyframe	空のキーフレーム
+	broken tween	壊れたトゥイーン
+	built in	組み込み
+	by {author} · {id} · {size} KB	作成者 {author} · {id} · {size} KB
+	cache {frames} fr · {size} MB · {hit}% hit	キャッシュ {frames} フレーム · {size} MB · ヒット率 {hit}%
+	cancelling	キャンセル中
+	changes	変更
+	classic tween	クラシックトゥイーン
+	could not open {path}: {e}	{path} を開けませんでした：{e}
+	could not start sound ({error})	サウンドを開始できませんでした（{error}）
+	could not write the user guide to {path}: {e}	ユーザーガイドを {path} に書き込めませんでした：{e}
+	dots are round	点は丸です
+	early alpha	初期アルファ版
+	fixed	固定
+	frame {number}	フレーム {number}
+	in	イン
+	in use	使用中
+	instance name	インスタンス名
+	it is larger than {size} MB	{size} MB を超えています
+	keyed	キー設定済み
+	keyframe	キーフレーム
+	keys stay (Shift)	キーは残ります（Shift）
+	keys stretch	キーが伸縮します
+	label “{label}”	ラベル「{label}」
+	macOS	macOS
+	macOS did not allow replacing Ánima. Allow it in System Settings › Privacy & Security › App Management, then try again.	macOS が Ánima の置き換えを許可しませんでした。システム設定 › プライバシーとセキュリティ › App 管理 で許可してから、もう一度お試しください。
+	memory only	メモリのみ
+	missing bitmap	ビットマップがありません
+	mixed	混在
+	motion tween	モーショントゥイーン
+	moving between fields	フィールド間を移動中
+	no frame	フレームなし
+	no limit	上限なし
+	no name	名前なし
+	no settings folder on this system	このシステムには設定フォルダーがありません
+	no sound output device	サウンド出力デバイスがありません
+	none	なし
+	not saved yet (File › Save)	まだ保存されていません（ファイル › 保存）
+	not selected	未選択
+	not used	未使用
+	nothing (not a key)	なし（キーではありません）
+	nothing to erase there	そこには消去するものがありません
+	of {frames}	全 {frames} フレーム中
+	other	その他
+	panning with any tool	どのツールでもパン中
+	paused	一時停止
+	play / stop	再生／停止
+	played once	1 回再生しました
+	playing	再生中
+	quitting	終了中
+	render {ms} ms · tiles {ready}/{needed}	描画 {ms} ms · タイル {ready}/{needed}
+	render {ms} ms · {renderer} · tiles {ready}/{needed}	描画 {ms} ms · {renderer} · タイル {ready}/{needed}
+	selected	選択済み
+	shape tween	シェイプトゥイーン
+	sound	サウンド
+	stopped	停止
+	the browser could not read it	ブラウザーがそれを読み取れませんでした
+	the browser didn't open {url}	ブラウザーで {url} を開けませんでした
+	the browser's storage for this site is full (documents with large images or sounds may not fit)	このサイトのブラウザーのストレージがいっぱいです（大きな画像やサウンドを含むドキュメントは収まらない場合があります）
+	the command palette	コマンドパレット
+	the shortcut editor	ショートカットエディター
+	the sound device has no usable format ({error})	サウンドデバイスに使用可能な形式がありません（{error}）
+	the sound device stopped working	サウンドデバイスが動作しなくなりました
+	the sound device wants {format} samples, which Ánima doesn't write yet	サウンドデバイスは {format} のサンプルを求めていますが、Ánima はまだ書き出せません
+	the web version of Ánima has no sound output yet	Ánima のWeb版にはまだサウンド出力がありません
+	these files	これらのファイル
+	this action	このアクション
+	this browser keeps no storage for the site (private browsing?)	このブラウザーはこのサイト用のストレージを保持していません（プライベートブラウジング？）
+	this browser's storage for this site	このサイトのこのブラウザーのストレージ
+	this build of Ánima has no sound output	この Ánima のビルドにはサウンド出力がありません
+	this page has no window	このページにはウィンドウがありません
+	to	へ
+	undo {steps} · {size} MB	元に戻す {steps} · {size} MB
+	web browser	Web ブラウザー
+	written to Output	出力に書き込みました
+	{action} shortcut {key}	{action} のショートカット {key}
+	{action}: back to the default	{action}：初期設定に戻しました
+	{action}: key removed	{action}：キーを削除しました
+	{action}: {key}	{action}：{key}
+	{action}: {key} (removed from {other})	{action}：{key}（{other} から削除）
+	{axis} guide {n} position	{axis} ガイド {n} の位置
+	{bits}-bit	{bits} ビット
+	{channel}: click to add a volume point	{channel}：クリックして音量ポイントを追加
+	{command}\nSelect something to align	{command}\n整列させるものを選択してください
+	{description} (plug-in · .{ext})	{description}（プラグイン · .{ext}）
+	{description} · {fps} fps	{description} · {fps} fps
+	{detail} · locked	{detail} · ロック中
+	{done}. Left out {file}: {why}	{done}。{file} は除外しました：{why}
+	{family} {direction}	{family} {direction}
+	{filter} (off)	{filter}（オフ）
+	{filter} angle	{filter} の角度
+	{filter} blur X	{filter} ぼかし X
+	{filter} blur Y	{filter} ぼかし Y
+	{filter} colour	{filter} の色
+	{filter} colour stop {stop} at {at}%	{filter} の色の停止点 {stop}（位置 {at}%）
+	{filter} colour stop {stop} at {at}% (fixed)	{filter} の色の停止点 {stop}（位置 {at}%、固定）
+	{filter} distance	{filter} の距離
+	{filter} gradient: add a colour stop	{filter} のグラデーション：色の停止点を追加
+	{filter} highlight colour	{filter} のハイライト色
+	{filter} knockout	{filter} ノックアウト
+	{filter} quality {quality}	{filter} の品質 {quality}
+	{filter} shadow colour	{filter} の影の色
+	{filter} stop colour	{filter} の停止点の色
+	{filter} stop position	{filter} の停止点の位置
+	{filter} strength	{filter} の強さ
+	{filter} type {kind}	{filter} の種類 {kind}
+	{filter}: {property}	{filter}：{property}
+	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} にはすでに「{name}」があります。新しいシンボルは「{becomes}」になります。
+	{format} output name	{format} の出力名
+	{fps} fps	{fps} fps
+	{frames}: {what}	{frames}：{what}
+	{hex}, a document swatch	{hex}、ドキュメントのスウォッチ
+	{instance} ({bitmap})	{instance}（{bitmap}）
+	{instance} ({symbol})	{instance}（{symbol}）
+	{key} could not be moved.	{key} を移動できませんでした。
+	{key} is already used by {action}.	{key} はすでに {action} で使用されています。
+	{key} is kept for {purpose}; choose another key.	{key} は {purpose} 用に予約されています。別のキーを選んでください。
+	{kind} · {frames}	{kind} · {frames}
+	{kind}: {row}	{kind}：{row}
+	{kind}: {row}, closed	{kind}：{row}、閉じています
+	{kind}: {row}, open	{kind}：{row}、開いています
+	{kind}: {symbol}	{kind}：{symbol}
+	{layer} holds an armature: drop on another layer	{layer} はアーマチュアを保持しています。別のレイヤーにドロップしてください
+	{layer} is a folder: drop on one of its layers	{layer} はフォルダーです。その中のレイヤーにドロップしてください
+	{layer} is locked: unlock it to drop onto it	{layer} はロックされています。ドロップするにはロックを解除してください
+	{layer} is the camera layer: drop on a layer below it	{layer} はカメラレイヤーです。その下のレイヤーにドロップしてください
+	{level} % at {time} · drag to move, right-click to delete	{time} で {level} % · ドラッグして移動、右クリックで削除
+	{name} (button)	{name}（ボタン）
+	{name} (graphic)	{name}（グラフィック）
+	{name} (main timeline)	{name}（メインタイムライン）
+	{name} (missing)	{name}（見つかりません）
+	{name} (movie clip)	{name}（ムービークリップ）
+	{name} (scene {number} of {count})	{name}（シーン {number} / {count}）
+	{name} ({hex}), a document swatch	{name}（{hex}）、ドキュメントのスウォッチ
+	{name} ({kind})	{name}（{kind}）
+	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name}（{secs} 秒）はライブラリにあります。キーフレームを選択し、プロパティのサウンドから選んでください。
+	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name}（{secs} 秒）はフレーム {frame} から新しいレイヤーにあります。プロパティで同期を設定してください。{undo} で元に戻します。
+	{name} brush	{name} ブラシ
+	{name} folder row	{name} フォルダーの行
+	{name} · armature layer	{name} · アーマチュアレイヤー
+	{name} · camera layer	{name} · カメラレイヤー
+	{name} · folder	{name} · フォルダー
+	{name} · guide layer	{name} · ガイドレイヤー
+	{name} · layer	{name} · レイヤー
+	{name} · mask layer	{name} · マスクレイヤー
+	{name} · masked layer	{name} · マスクされたレイヤー
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter で選択、Esc でステージに戻ります
+	{name} · {what}	{name} · {what}
+	{name} — {undo} to undo	{name} — {undo} で元に戻す
+	{name}, missing	{name}、見つかりません
+	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}：オフ\nドラッグした点と選択範囲は、10 ピクセル以内の点、線、塗りの端にスナップします。
+	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}：オン\nドラッグした点と選択範囲は、10 ピクセル以内の点、線、塗りの端にスナップします。
+	{name}: {message} — {undo} to undo	{name}：{message} — {undo} で元に戻す
+	{os} · settings stored in {place}	{os} · 設定の保存先：{place}
+	{panel} (floating)	{panel}（フロート）
+	{panel} panel menu	{panel} パネルのメニュー
+	{panel} · {next} for the next panel	{panel} · 次のパネルは {next}
+	{path} is no longer there	{path} はもうありません
+	{path} · button	{path} · ボタン
+	{path} · movie clip	{path} · ムービークリップ
+	{path}, beside the document once it is saved	{path}（保存後はドキュメントの横）
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}、フレーム {frame}
+	{plugin}: {reason}	{plugin}：{reason}
+	{property} curve: Left and Right move the picked keys a frame	{property} のカーブ：左右キーで選択したキーを 1 フレーム移動
+	{property} ease	{property} のイージング
+	{property} has no keyframes: it stays {value}. Click ◇ or drag its value to key it here.	{property} にはキーフレームがないため、{value} のままです。◇ をクリックするか、値をドラッグしてここにキーを設定してください。
+	{property} keyframe at frame {frame}	フレーム {frame} の {property} キーフレーム
+	{property} · keyed	{property} · キー設定済み
+	{report} Save to keep it as an Ánima document.	{report} 保存すると Ánima ドキュメントとして残ります。
+	{row}\nDouble-click to go there	{row}\nダブルクリックでそこに移動
+	{row} · has selected artwork	{row} · 選択中のアートワークあり
+	{seconds} s · {khz} kHz mono · {format}	{seconds} 秒 · {khz} kHz モノラル · {format}
+	{seconds} s · {khz} kHz stereo · {format}	{seconds} 秒 · {khz} kHz ステレオ · {format}
+	{shared}; and on a device of its own: {e}	{shared}。さらに独自のデバイス上では：{e}
+	{shown} of {total}	{total} 件中 {shown} 件
+	{tool} tool	{tool} ツール
+	{undo} to undo.	{undo} で元に戻します。
+	{version} is available.	バージョン {version} が利用可能です。
+	{what}, {field}, {place}	{what}、{field}、{place}
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	このコンピューターのグラフィックドライバーでは Ánima のウィンドウを開けませんでした（{why}）。通常はグラフィックドライバーを更新すると解決します。
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	このコンピューターのグラフィックドライバーでは Ánima のウィンドウを開けませんでした（{why}）。通常はグラフィックドライバーを更新すると解決します。解決しない場合は、このファイルをバグ報告に添付してください：{log}
+	Ánima couldn't start	Ánima を起動できませんでした
+	Ánima document	Ánima ドキュメント
+	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima は Nodalia のアプリです。MIT または Apache 2.0 ライセンスのフリーソフトウェアです。
+	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima はフリーソフトウェアです：MIT OR Apache-2.0（いずれか選択）。
+	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima はアプリケーションメニューに登録され、.anima、.fla、.xfl ファイルを開きます。環境設定 › バージョン情報 から削除できます。
+	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima は .anima、.fla、.xfl のドキュメントを開き、SVG の図形、PNG と JPEG の画像、WAV、Ogg、MP3 のサウンドを読み込みます
+	Ánima opens one document at a time; drop the others on their own	Ánima は一度に 1 つのドキュメントを開きます。ほかのドキュメントはそれぞれ単独でドロップしてください
+	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima は、まずこのコンピューターに最適な方法を試し、うまくいかなければ次の方法を試します。
+	Ánima {version}	Ánima {version}
+	Ánima: Apache License 2.0	Ánima：Apache License 2.0
+	Ánima: MIT License	Ánima：MIT License
+	“{id}” isn't installed here: Test Movie says so and plays on.	「{id}」はここにインストールされていません。テストムービーはその旨を表示して再生を続けます。
+	… older steps freed (memory budget)	…古いステップを解放しました（メモリ予算）
+button state	Hit	ヒット
+button state	Over	オーバー
+left channel	L	L
+right channel	R	R
+@plural	+{n} more|+{n} more	+{n} 件以上
+@plural	Added {n} file to the Library|Added {n} files to the Library	ライブラリに {n} 件のファイルを追加しました
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	ライブラリの「{folder}」に {n} 件のファイルを追加しました
+@plural	An action can have up to {n} key.|An action can have up to {n} keys.	1 つのアクションに割り当てられるキーは最大 {n} 個です
+@plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	取得したビットマップの塗りを {n} 個のシェイプに適用しました。{undo} で元に戻します。
+@plural	Applied the picked fill {color} to {n} shape. {undo} to undo.|Applied the picked fill {color} to {n} shapes. {undo} to undo.	取得した塗り {color} を {n} 個のシェイプに適用しました。{undo} で元に戻します。
+@plural	Applied the picked line {color}, {width} px to {n} shape. {undo} to undo.|Applied the picked line {color}, {width} px to {n} shapes. {undo} to undo.	取得した線 {color}、{width} px を {n} 個のシェイプに適用しました。{undo} で元に戻します。
+@plural	Applied the picked linear gradient to {n} shape. {undo} to undo.|Applied the picked linear gradient to {n} shapes. {undo} to undo.	取得した線形グラデーションを {n} 個のシェイプに適用しました。{undo} で元に戻します。
+@plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	取得した放射グラデーションを {n} 個のシェイプに適用しました。{undo} で元に戻します。
+@plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	{when} に自動保存 · {n} フレーム
+@plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	{when} に自動保存 · {n} フレーム · {scenes} シーン
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	{n} 本のガイドを消去しました。{undo} で元に戻します。
+@plural	Cleared {n} keyframe — {undo} to undo|Cleared {n} keyframes — {undo} to undo	{n} 個のキーフレームを消去しました — {undo} で元に戻す
+@plural	Cleared {n} recent file|Cleared {n} recent files	{n} 件の最近使ったファイルを消去しました
+@plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	チャンネルをクリックするとポイントを追加できます（最大 {max} 個）。ポイントをドラッグして音量を整え、右クリックで削除します。{n} 個のポイント。
+@plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	{n} 個の要素をコピーしました。その場所に貼り付け（{key}）で、それぞれ元のキーフレームに戻します。
+@plural	Copied {n} filter.|Copied {n} filters.	{n} 個のフィルターをコピーしました。
+@plural	Copied {n} frame|Copied {n} frames	{n} フレームをコピーしました
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	{n} フレームをコピーしました — {undo} で元に戻す
+@plural	Curved · {n} segment|Curved · {n} segments	曲線 · {n} 区間
+@plural	Custom ({n} point)|Custom ({n} points)	カスタム（{n} 点）
+@plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	マーカー間のフレームから {n} 個の要素を切り取りました。{undo} で元に戻します。
+@plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	{n} フレームを切り取りました — {undo} で元に戻す
+@plural	Delete Point|Delete Points	ポイントを削除
+@plural	Deleted {n} element on the frames between the markers. {undo} to undo.|Deleted {n} elements on the frames between the markers. {undo} to undo.	マーカー間のフレームで {n} 個の要素を削除しました。{undo} で元に戻します。
+@plural	Deleted {n} element — {undo} to undo|Deleted {n} elements — {undo} to undo	{n} 個の要素を削除しました — {undo} で元に戻す
+@plural	Deleted {n} point from the motion path. {undo} to undo.|Deleted {n} points from the motion path. {undo} to undo.	モーションパスから {n} 個のポイントを削除しました。{undo} で元に戻します。
+@plural	Deleted {n} point from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.|Deleted {n} points from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.	モーションパスから {n} 個のポイントを削除しました。両端はモーションの開始と終了の位置として残ります。{undo} で元に戻します。
+@plural	Deleted {n} point. {undo} to undo.|Deleted {n} points. {undo} to undo.	{n} 個のポイントを削除しました。{undo} で元に戻します。
+@plural	Deleted {n} point; kept {kept} where three or more lines meet. {undo} to undo.|Deleted {n} points; kept {kept} where three or more lines meet. {undo} to undo.	{n} 個のポイントを削除しました。3 本以上の線が交わる {kept} 個は残しました。{undo} で元に戻します。
+@plural	Doesn't run: {n} problem|Doesn't run: {n} problems	実行されません：問題 {n} 件
+@plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	フレーム {frame} のすべてを消去しました（{n} 個の要素）。{undo} で元に戻します。
+@plural	Exported {n} frame to {path} ({columns}×{rows} grid) and its frame map {map}|Exported {n} frames to {path} ({columns}×{rows} grid) and its frame map {map}	{n} フレームを {path}（{columns}×{rows} のグリッド）と、そのフレームマップ {map} に書き出しました
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	{path} を書き出しました（{n} フレーム、{kb} KB）。
+@plural	Exported {path} ({n} frame, {kb} KB): open it in a web browser.|Exported {path} ({n} frames, {kb} KB): open it in a web browser.	{path} を書き出しました（{n} フレーム、{kb} KB）：Web ブラウザーで開いてください。
+@plural	Exported {path} ({n} frame, {layers} layers).|Exported {path} ({n} frames, {layers} layers).	{path} を書き出しました（{n} フレーム、{layers} レイヤー）。
+@plural	Folder · {n} item|Folder · {n} items	フォルダー · {n} 項目
+@plural	Folder · {n} layer|Folder · {n} layers	フォルダー · {n} レイヤー
+@plural	Group of {n} item|Group of {n} items	{n} 項目のグループ
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	{n} 個のモーショントゥイーンを 1 つにまとめました — {undo} で元に戻す
+@plural	Moved {frames} {n} layer down — {undo} to undo|Moved {frames} {n} layers down — {undo} to undo	{frames} のレイヤー {n} 個を下へ移動しました — {undo} で元に戻す
+@plural	Moved {frames} {n} layer up — {undo} to undo|Moved {frames} {n} layers up — {undo} to undo	{frames} のレイヤー {n} 個を上へ移動しました — {undo} で元に戻す
+@plural	Moved {n} frame by {by} — {undo} to undo|Moved {n} frames by {by} — {undo} to undo	{n} フレームを {by} 移動しました — {undo} で元に戻す
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	{n} 個のプロパティキーフレームを {by} フレーム移動しました — {undo} で元に戻す
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	{n} 個のプロパティキーフレームを移動しました — {undo} で元に戻す
+@plural	Paste {n} Filter|Paste {n} Filters	{n} 個のフィルターを貼り付け
+@plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	{n} 個のキーフレームにその場所に貼り付けました。{undo} で元に戻します。
+@plural	Pasted {n} frame — {undo} to undo|Pasted {n} frames — {undo} to undo	{n} フレームを貼り付けました — {undo} で元に戻す
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	フレーム {frame} の {layer} に {n} 件のファイルを配置しました — {undo} で元に戻す
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	フレーム {frame} の {layer} に新しいキーフレームとして {n} 件のファイルを配置しました — {undo} で元に戻す
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	フレーム {frame} の {layer} に、表示の中央へ {n} 件のファイルを配置しました — {undo} で元に戻す
+@plural	Plays its {n}-frame timeline on a loop from when it appears.|Plays its {n}-frame timeline on a loop from when it appears.	表示された時点から、{n} フレームのタイムラインをループ再生します。
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	{n} 形式の後でパブリッシュを中止しました
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	オンになっている {n} 形式をパブリッシュ
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	{n} 形式をパブリッシュしました（{files} ファイル）
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	{n} 形式をパブリッシュしました。{failed} 件は失敗しました。理由はレポートに記載されています。
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	{n} 形式をパブリッシュしました。{skipped} 件はスキップされました（レポートを参照）
+@plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	{n} フレームを削除しました — {undo} で元に戻す
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	{n} 箇所を置き換えました — {undo} で元に戻す
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	{n} 箇所を置き換え、{skipped} 箇所は元のままにしました — {undo} で元に戻す
+@plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	変更された {n} 件のショートカットを初期設定に戻しますか？
+@plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	マーカー間のフレームで {n} 個の要素を選択しました
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	ステージ · {tool} ツール · フレーム {frame} · {n} 個の要素を選択中
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	ステージ · {tool} ツール · フレーム {frame} · {n} 個の要素を選択中 {on_layers}
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	トゥイーンを {n} フレームに伸ばしました（キーは比率どおり）— {undo} で元に戻す
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	このボーンは {n} 個のポイントを動かします。{undo} で線を元に戻します。
+@plural	The first {n} result|The first {n} results	最初の {n} 件の結果
+@plural	The first {n} row|The first {n} rows	最初の {n} 行
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	この区間は {n} フレームの長さです — {undo} で元に戻す
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	ボーンから {n} 個のポイントを取り除きました。ボーンは {bound} 個のポイントに従います。
+@plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	{n} フレームの区間をループするストリーム
+@plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	{n} フレームの区間内のストリーム
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	ムービーの終わりまでループ、{n} フレームがオン
+@plural	on {n} layer|on {n} layers	{n} レイヤー上
+@plural	played {n} time|played {n} times	{n} 回再生
+@plural	used {n} time|used {n} times	{n} 回使用
+@plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{n} レイヤー中 {first}–{last}
+@plural	{name} and {n} more|{name} and {n} more	{name} ほか {n} 件
+@plural	{n} command is scriptable with anima-cli|{n} commands are scriptable with anima-cli	{n} 個のコマンドは anima-cli でスクリプト化できます
+@plural	{n} day ago|{n} days ago	{n} 日前
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} 個のイージング（イージングメニュー内）
+@plural	{n} element|{n} elements	{n} 個の要素
+@plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	マスク付きの {layers} レイヤーを含む新しいフォルダーに {n} 個の要素
+@plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	{masks} 個のマスクを持つ {layers} レイヤーを含む新しいフォルダーに {n} 個の要素
+@plural	{n} element on a new layer.|{n} elements on a new layer.	新しいレイヤーに {n} 個の要素。
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	フレーム {frame} に {n} 個の要素
+@plural	{n} element {on_layers}|{n} elements {on_layers}	{n} 個の要素 {on_layers}
+@plural	{n} engine command — all available headless via anima-cli.|{n} engine commands — all available headless via anima-cli.	{n} 個のエンジンコマンド。すべて anima-cli からヘッドレスで利用できます。
+@plural	{n} file|{n} files	{n} 件のファイル
+@plural	{n} format on|{n} formats on	{n} 形式がオン
+@plural	{n} frame|{n} frames	{n} フレーム
+@plural	{n} frame before and after the playhead|{n} frames before and after the playhead	再生ヘッドの前後 {n} フレーム
+@plural	{n} frame script doesn't run|{n} frame scripts don't run	{n} 個のフレームスクリプトは実行されません
+@plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} フレーム · {secs} 秒
+@plural	{n} h ago|{n} h ago	{n} 時間前
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} 個のキー · {by} フレーム → フレーム {frame}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	{name} 上の {n} 個のキーフレーム区間
+@plural	{n} line|{n} lines	{n} 行
+@plural	{n} min ago|{n} min ago	{n} 分前
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	ほか {n} 個の要素は表示されていません。ステージで選択するか、すべて選択または検索を使ってください
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	ほか {n} 個の区間は表示されていません。, と . または Home と End で移動してください
+@plural	{n} plug-in installed|{n} plug-ins installed	{n} 個のプラグインをインストールしました
+@plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	{n} 個のプラグインをインストールしました。{failed} 個は読み込めませんでした
+@plural	{n} point|{n} points	{n} 個のポイント
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} 個のポイントはこのボーンだけに従うようになりました。{bound} 個のポイントを動かします。
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} 個のポイントがこのボーンを共有するようになりました。{bound} 個のポイントを動かします。
+@plural	{n} result|{n} results	{n} 件の結果
+@plural	{n} row|{n} rows	{n} 行
+@plural	{n} second|{n} seconds	{n} 秒
+@plural	{n} silenced this session|{n} silenced this session	このセッションで {n} 件をミュート
+@plural	{n} unused item selected|{n} unused items selected	{n} 個の未使用項目を選択中
+@plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} 個のキーフレーム
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · {n} 個の要素を選択中
+@plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Ánima は前回正しく終了しませんでした。保存されていない変更がありました：
+	? Help for {panel}	? {panel} のヘルプ
+	A bone ends on another symbol instance or a shape: release over the one it should move.	ボーンの端を別のシンボルインスタンスまたはシェイプに合わせます：動かしたい方の上で離してください。
+	A solid colour, from clear to opaque	透明から不透明までの単色
+	Add from File…	ファイルから追加…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	シェイプからインスタンスへボーンを追加しました：シェイプのボーンに従います。選択ツールでボーンまたはインスタンスをドラッグすると、まとめてポーズを付けられます。{undo} で元に戻します。
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	シェイプにボーンを追加しました：全体として動きます。このボーンの端からシェイプ内をドラッグすると、独自のボーンを追加できます。{undo} で元に戻します。
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	ボーンを追加しました。選択ツールでボーンまたはインスタンスをドラッグして、アーマチュアのポーズを付けてください。{undo} で元に戻します。
+	Added “{name}” to your commands	「{name}」をコマンドに追加しました
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	アシスタントがこのコンピューターのコントロールポート経由でこのドキュメントを編集できます。編集内容はすぐここに表示され、自分の編集と同じように元に戻せます。--control で開始されています。オフにするには Ánima を閉じてください。
+	Built on AniCraft, by the ArtCraft Team and its contributors.	AniCraft を基に、ArtCraft Team とその貢献者によって作られました。
+	Built-in Presets	組み込みプリセット
+	Character position	文字の位置
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	クリックするとこのステップに戻ります · Ctrl+クリックで「コマンドとして保存」用に選択、Shift+クリックで範囲を選択
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	色の停止点 {stop}/{count}、位置 {at}%、アルファ {alpha}%
+	Command {n}	コマンド {n}
+	Copied from Ánima	Ánima からコピーしました
+	Copy a saved command someone shared into your commands	共有された保存済みコマンドをコマンドにコピー
+	Ctrl+click steps to save them as a command	Ctrl+クリックでステップを選び、コマンドとして保存
+	Delete this saved command's file (asks first)	この保存済みコマンドのファイルを削除（先に確認します）
+	Deleted “{name}”	「{name}」を削除しました
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	ドラッグするとフレームを選択します。キーフレームを移動するには、先にクリックしてからドラッグしてください。
+	Each object's centre	各オブジェクトの中心
+	Each object's own point	各オブジェクト自身の点
+	Each selected object turns, scales and skews about the centre of its own box	選択した各オブジェクトは、それぞれ自身のボックスの中心を基準に回転、拡大縮小、傾斜します
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	選択した各オブジェクトは、その場で回転、拡大縮小、傾斜します。シンボルやグループは登録点、それ以外は中心を基準にします
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	各ステップは塗りの色の帯で、外側ほど薄くなります。輪郭線のない塗りで最もよく機能します。
+	Expand Fill	塗りを拡張
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	塗りの色：クリックして色と透明度を選択します。グラデーションの各停止点はそれぞれ持ちます。
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	塗り：クリックして色と透明度を設定、またはグラデーションやビットマップの塗り
+	First-line indent	1 行目のインデント
+	Give it a key in Keyboard Shortcuts	キーボードショートカットでキーを割り当ててください
+	Help for This	このヘルプ
+	Hide all layers	すべてのレイヤーを非表示
+	Holds each key until the next one (no ease)	次のキーまで各キーの値を保持します（イージングなし）
+	How far the fill's edge moves, in stage pixels	塗りの端がステージのピクセル単位でどれだけ動くか
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	やわらかい輪郭を構成する帯の数。多いほど滑らかになりますが、描画するシェイプも増えます
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	ムービーとすべての書き出しで、レイヤーがどれだけ表示されるか。アートワークは一緒にフェードするため、重なった部分が透けて見えません。フォルダーの場合は中のレイヤーをフェードします
+	How wide the soft edge is, in stage pixels	やわらかい輪郭の幅（ステージのピクセル単位）
+	Indent	インデント
+	Inset	内側へ
+	It runs on whatever is selected when you choose it in the Commands menu.	コマンドメニューから選ぶと、選択中のものに対して実行されます。
+	Keep the picked steps as a command in the Commands menu, to run on any selection	選んだステップをコマンドメニューのコマンドとして保存し、任意の選択範囲で実行できるようにします
+	Layer opacity	レイヤーの不透明度
+	Layer opacity (percent)	レイヤーの不透明度（パーセント）
+	Left margin	左余白
+	Lock all layers	すべてのレイヤーをロック
+	Lock scale	拡大縮小をロック
+	Main menu	メインメニュー
+	Manage Saved Commands	保存済みコマンドを管理
+	Move “{name}” down	「{name}」を下へ移動
+	Move “{name}” up	「{name}」を上へ移動
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	保存済みコマンドはまだありません。履歴パネルでステップを選び（Ctrl+クリック）、「コマンドとして保存」を使うと、選択範囲に対して 1 回の取り消し操作として再実行できます。
+	No saved commands yet: pick steps in the History panel and Save As Command	保存済みコマンドはまだありません：履歴パネルでステップを選び、「コマンドとして保存」を使ってください
+	Number of steps	ステップ数
+	Opened the user guide at “{section}”	ユーザーガイドの「{section}」を開きました
+	Opened the user guide's search in your browser	ブラウザーでユーザーガイドの検索を開きました
+	Or click anything on the stage to take its colour.	または、ステージ上の任意の場所をクリックして色を取得します。
+	Pasted image	貼り付けた画像
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	コピーした画像（{w} × {h} px）を貼り付けました — {undo} で元に戻す
+	Pick for Save As Command	「コマンドとして保存」用に選ぶ
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	先に保存するステップを選んでください：履歴パネルで Ctrl+クリックします（Shift+クリックで範囲を選択）。
+	Picked {colour} from the stage.	ステージから {colour} を取得しました。
+	Pivot	ピボット
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	カメラを通したプレビューはオンですが、カメラレイヤーが非表示です。覗くにはレイヤーを表示してください。
+	Put the transformation point back at the centre	変形の基準点を中心に戻す
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	リモートコントロールはオフです：ポート {port} は使用中か許可されていません（{reason}）。リモートコントロールを有効にした別の Ánima がすでに開いていませんか？
+	Remote control is off: {reason}	リモートコントロールはオフです：{reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	リモートコントロールはオンですが、トークンを保存できませんでした（{reason}）。アシスタント用に ANIMA_CONTROL_TOKEN を設定してください。
+	Remote control on (port {port})	リモートコントロール オン（ポート {port}）
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	ボーンとその下位のボーンを削除します。それらが動かしていたものは、独自のレイヤー上で現在の位置に残ります
+	Rename “{name}”	「{name}」の名前を変更
+	Reset Workspace	ワークスペースをリセット
+	Reset transformation point	変形の基準点をリセット
+	Resize the layer names and the frames	レイヤー名とフレームのサイズを変更
+	Right margin	右余白
+	Run it on the selection (one undo step)	選択範囲に対して実行（取り消し 1 回分）
+	Run “{name}”	「{name}」を実行
+	Save As Command	コマンドとして保存
+	Save As Command…	コマンドとして保存…
+	Saved command name	保存したコマンドの名前
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	保存したコマンドはコンピューター上のフォルダーに保存されます。デスクトップアプリで保存してください。
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	保存したコマンドは小さな JSON ファイルです。1 つ送って共有できます。コマンド › コマンドを実行… は、追加せずにファイルを実行します。
+	Saved “{name}”: find it at the end of the Commands menu	「{name}」を保存しました：コマンドメニューの末尾にあります
+	Search the User Guide	ユーザーガイドを検索
+	Shortcut for “{name}”	「{name}」のショートカット
+	Shortcut…	ショートカット…
+	Show all layers	すべてのレイヤーを表示
+	Show all layers as artwork	すべてのレイヤーをアートワークとして表示
+	Show all layers as outlines	すべてのレイヤーを輪郭線で表示
+	Show the built-in preset {name}	組み込みプリセット {name} を表示
+	Soften Fill Edges	塗りの端をぼかす
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	シェイプの内側、またはシンボルのインスタンス上でボーンを開始し、動かすインスタンスまたはシェイプまでドラッグします。
+	Steps	ステップ
+	Stop {n}	停止点 {n}
+	Stroke colour: click to pick the colour and how clear it is	線の色：クリックして色と透明度を選択
+	Stroke width: drag all the way down for a hairline	線の幅：一番下までドラッグすると極細の線になります
+	Text: at the caret	テキスト：キャレット位置
+	The characters differ here; it shows the first one's. A change applies to all of them	ここでは文字が異なります。最初のものを表示しています。変更はすべてに適用されます
+	The copied picture could not be pasted: {error}	コピーした画像を貼り付けできませんでした：{error}
+	The fill grows by the distance; its corners round	塗りは指定距離だけ広がり、角が丸くなります
+	The fill shrinks by the distance; its corners stay sharp	塗りは指定距離だけ縮み、角は鋭いままです
+	The selected objects turn, scale and skew together, as one arrangement	選択したオブジェクトは、1 つのまとまりとして一緒に回転、拡大縮小、傾斜します
+	The soft edge is added round the fill	やわらかい輪郭は塗りの外側に追加されます
+	The soft edge is taken from the fill, which keeps its size	やわらかい輪郭は塗りの内側から取られ、塗りのサイズは保たれます
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	変形の基準点（自由変形で表示される白い円）：このインスタンスがステージ上で、ここで、またトゥイーン内で、どこを基準に回転、拡大縮小、傾斜するかを示します。自由変形で円をドラッグするか、ここで設定してください
+	The whole selection	選択全体
+	Transform about	基準点
+	Transformation origin: {mode}.	変形の基準：{mode}。
+	Transformation point X	変形の基準点 X
+	Transformation point Y	変形の基準点 Y
+	Type on the stage (or double-click the text); select characters to style them on their own	ステージ上で入力（またはテキストをダブルクリック）。文字を選択すると、その文字だけにスタイルを適用できます
+	Unlock all layers	すべてのレイヤーのロックを解除
+	Unpick Step	ステップの選択を解除
+	Unpick every step	すべてのステップの選択を解除
+	Untick one to hide it from this menu	このメニューから隠すには、チェックを外してください
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	複数の選択オブジェクトを変形する基準。修正 › 変形 › 次の変形の基準 にショートカットを割り当てると、キーボードから切り替えられます。
+	What several selected objects are transformed about. {key} moves to the next choice.	複数の選択オブジェクトを変形する基準。{key} で次の選択肢に移動します。
+	Where the characters link to in SVG and other exports; empty for no link	SVG などの書き出しで文字のリンク先。リンクなしの場合は空欄
+	Yours	自分のもの
+	Zoom presets	ズームプリセット
+	can't be kept: {why}	保存できません：{why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file} は保存済みコマンドではありません：{why}
+	{filter}: {colour}	{filter}：{colour}
+	{filter}: {colour} · {channel}	{filter}：{colour} · {channel}
+	{name} — Edited	{name} — 編集済み
+	{row} · {percent} % opacity	{row} · 不透明度 {percent} %
+	…	…

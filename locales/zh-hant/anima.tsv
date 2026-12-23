@@ -1,0 +1,2502 @@
+# Traditional Chinese (zh-hant) interface catalog for Ánima.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+# See docs/catalog-format.md.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	$1 puts back a group	$1 把群組放回原處
+	// Type or paste a frame script	// 輸入或貼上影格腳本
+	1 minute	1 分鐘
+	10 minutes	10 分鐘
+	100 %: as wide as it is tall. Less flattens the tip, for calligraphic strokes	100 %：與高度等寬。數值越小筆尖越扁，適合書法筆觸
+	2 minutes	2 分鐘
+	30 seconds	30 秒
+	32-bit float	32 位元浮點
+	5 minutes	5 分鐘
+	9-Slice Scaling	九宮格縮放
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	1080 × 1080、30 fps、長度 15 秒的貼文，在參考線圖層上設定安全邊界與三分線
+	A 1080 × 1920 story at 30 fps, 15 seconds long, with the areas the app covers marked on a guide layer	1080 × 1920、30 fps、長度 15 秒的直式限時動態，在參考線圖層上標示會被應用程式遮住的區域
+	A 1920 × 1080 title card at 24 fps, 10 seconds long, with title-safe areas and a lower-third band on a guide layer	1920 × 1080、24 fps、長度 10 秒的片頭字卡，在參考線圖層上設定字幕安全區與下三分之一字幕帶
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	300 × 250 網頁橫幅，24 fps，長度 15 秒，安全區位於參考線圖層
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	728 × 90 網頁橫幅，24 fps，長度 15 秒，安全區位於參考線圖層
+	A Lottie animation (JSON) for web and apps.	供網頁與應用程式使用的 Lottie 動畫（JSON）。
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	嘴部圖形元件，含十個標示好的口型可重畫，放在臉部參考線上
+	A ball bouncing in 24 frames at 24 fps: top, contact, squash, rebound and peak keyframes on ground and height lines	小球以 24 fps 在 24 個影格內彈跳：頂點、接觸、擠壓、回彈與最高點關鍵影格位於地面與高度參考線上
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	點陣圖填色無法存成色票：色票只保存顏色與漸層。
+	A black stroke and a white fill	黑色筆觸與白色填色
+	A bone ends on another symbol instance: release over the instance it should move.	骨骼末端連接到另一個元件實例：在應該移動的實例上放開。
+	A broad stroke with a ragged, worn edge.	邊緣粗糙、磨損的寬筆觸。
+	A change takes effect the next time Ánima starts.	變更將在下次啟動 Ánima 時生效。
+	A change takes effect the next time Ánima starts. If a way doesn't work, Ánima starts with the next one.	變更將在下次啟動 Ánima 時生效。若某種方式無法運作，Ánima 會改用下一種。
+	A chisel-tipped marker of one width, whatever the pressure.	無論壓力大小，寬度固定的斜口記號筆。
+	A file with this name is already there. Replace it? This can't be undone.	已有同名檔案。要取代嗎？此操作無法復原。
+	A flat nib at 45°: thick and thin strokes by direction.	45° 平頭筆尖：筆觸粗細隨方向變化。
+	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	影格腳本：影片播放時執行。請在「動作」面板（F9）中為關鍵影格選取。
+	A leaning pen paints wider, up to twice as wide lying flat	筆身傾斜時筆觸較寬，平放時最多可達兩倍寬
+	A light touch already paints wide	輕觸即可畫出寬線條
+	A line whose width you can shape with the Width tool.	可用寬度工具調整粗細的線條。
+	A list of actions, in order	依序排列的動作清單
+	A menu entry of Ánima's name that Ánima didn't add is there; it is left as it is	選單中有一個名為 Ánima 的項目但不是 Ánima 加入的；保持原狀
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	紙紋透過顏料顯現，像粗糙紙面上的炭筆。紋理固定在舞台上，因此疊加的筆觸共用同一紋理
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	如 h.llo 或 \\d+ 的模式（Rust 正則語法；線性時間執行）
+	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	已釘住的骨骼及其上層骨骼，在你拖曳下方骨骼時保持不動
+	A recovery copy of your unsaved work. If Ánima closes unexpectedly, the next start offers it back.	未儲存工作的復原副本。若 Ánima 意外關閉，下次啟動時會提供復原。
+	A round brush that swells from a point and thins back to one.	圓形筆刷，從一點漸粗，再漸細回到一點。
+	A round eraser	圓形橡皮擦
+	A round or oval tip	圓形或橢圓形筆尖
+	A script runs only when all of it is in the ActionScript 3.0 subset Ánima runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	只有全部內容都屬於 Ánima 支援的 ActionScript 3.0 子集時，腳本才會執行：時間軸控制（stop、play、跳到影格或標籤）、滑鼠監聽器、trace，以及為具名實例設定 x、y、alpha、visible、rotation 與 scale。在此之前腳本會照原樣保留，不會執行。
+	A short animation to look at and take apart	一段可供觀察與拆解的短動畫
+	A smooth inking line that follows a light touch and tapers at both ends.	順滑的墨線，隨輕觸變化，兩端漸細。
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	柔和的寬筆觸，紙紋隱約可見；隨筆身傾斜而變化。
+	A sound keeps at least one point	聲音至少保留一個點
+	A square eraser	方形橡皮擦
+	A square or flat tip	方形或平頭筆尖
+	A template called “{name}” is in this category already: saving asks to replace it.	此分類中已有名為「{name}」的範本：儲存時會詢問是否取代。
+	A thin line with short tapered ends; it takes a firm press to paint wide.	細線，兩端有短促漸細；需用力按壓才能畫寬。
+	ANIMA_STAGE_RENDERER is set, and it takes precedence over this choice.	已設定 ANIMA_STAGE_RENDERER，其優先於此處的選擇。
+	About Ánima	關於 Ánima
+	ActionScript 1.0 & 2.0	ActionScript 1.0 與 2.0
+	ActionScript 3.0	ActionScript 3.0
+	Actions Panel	動作面板
+	Actions…	動作…
+	Actual size (100%)	實際大小 (100%)
+	Add Anchor Point	新增錨點
+	Add Bone	新增骨骼
+	Add Bone in Shape	在形狀中新增骨骼
+	Add Camera	新增攝影機
+	Add Classic Motion Guide	新增傳統運動引導
+	Add Colour Effect	新增色彩效果
+	Add Corner Point	新增角點
+	Add Ease Point	新增緩動點
+	Add Envelope Point	新增包絡點
+	Add Guide…	新增參考線…
+	Add Motion Path Point	新增動態路徑點
+	Add Shape Hint	新增形狀提示
+	Add Swatch	新增色票
+	Add Warp Mesh	新增變形網格
+	Add Warp Pin	新增變形圖釘
+	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	在第 {frame} 影格物件所在位置新增一個釘住的點：目前不會有任何移動，之後無論如何編輯路徑，物件在該影格都會經過此點。
+	Add a shortcut	新增快速鍵
+	Add a shortcut for {action}	為「{action}」新增快速鍵
+	Add a {property} keyframe at frame {frame}	在第 {frame} 影格新增「{property}」關鍵影格
+	Add action	新增動作
+	Add another shortcut	再新增一個快速鍵
+	Add another shortcut for {action}	為「{action}」再新增一個快速鍵
+	Add camera	新增攝影機
+	Add colour stop	新增色標
+	Add event	新增事件
+	Add filter	新增濾鏡
+	Add guide	新增參考線
+	Add the copied filters after these	將複製的濾鏡加在這些之後
+	Add the fill as a swatch	將填色新增為色票
+	Add the presets in a filter preset file (.json)	從濾鏡預設檔（.json）新增預設
+	Add the stroke colour as a swatch	將筆觸顏色新增為色票
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	從色票檔（.json）或 GIMP 調色盤（.gpl）新增色票
+	Add to / remove from selection	加入/移出選取
+	Add to Applications Menu	加入應用程式選單
+	Add to Menu	加入選單
+	Add {what} to the Library	將 {what} 加入元件庫
+	Add {what} to “{folder}”	將 {what} 加入「{folder}」
+	Add Ánima to your applications menu?	要將 Ánima 加入應用程式選單嗎？
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	已在形狀內新增一根骨骼；其節點會跟隨最近的骨骼。用選取工具拖曳骨骼即可彎曲，或用綁定工具調整節點。按 {undo} 復原。
+	Added a camera. Drag on the stage to pan it, turn it with the round handle, zoom with the wheel. {undo} to undo.	已新增攝影機。在舞台上拖曳可平移，拖曳圓形把手可旋轉，滾輪可縮放。按 {undo} 復原。
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	已新增參考線。用選取工具拖曳可移動，拖回標尺即可刪除。按 {undo} 復原。
+	Added a point to the motion path. {undo} to undo.	已為運動路徑新增一個節點。按 {undo} 復原。
+	Added a point. {undo} to undo.	已新增一個節點。按 {undo} 復原。
+	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	已新增形狀提示 {letter}：將其拖到此處的邊緣上，再拖到補間最後一個關鍵影格上對應的邊緣上。
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	已將圖形元件「{name}」加入元件庫。拖到舞台上即可放置。
+	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	已加入：選單會啟動此 AppImage，並開啟你的 .anima、.fla 與 .xfl 檔案
+	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	加到視圖中央的目前圖層上（按 Enter，或拖到舞台上）
+	Adds the brushes in a brush set file to yours	將筆刷集檔中的筆刷加入你的筆刷中
+	Adjust Color	調整色彩
+	Adjust colour	調整色彩
+	Advertising	廣告
+	After	之後
+	After colour	色彩之後
+	Agent / contributor guide	代理程式／貢獻者指南
+	Align centre	置中對齊
+	Align on Multiple Frames	在多個影格上對齊
+	Align to Stage On / Off	對齊到舞台 開／關
+	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	對齊到舞台而非選取範圍的邊界（單一形狀一律對齊到舞台）
+	Align: to stage	對齊：到舞台
+	Align: to the selection	對齊：到選取範圍
+	All scenes	所有場景
+	Allow Smoothing	允許平滑
+	Allow smoothing	允許平滑
+	Alpha multiplier	Alpha 倍增
+	Alpha offset	Alpha 偏移
+	Alpha: 0 % is clear, 100 % opaque	Alpha：0 % 為透明，100 % 為不透明
+	Also morphs one shape into another	也能將一個形狀變形為另一個形狀
+	Always Show Markers	一律顯示標記
+	Always render off the UI thread. The window never waits; the picture can trail by a frame.	一律在 UI 執行緒之外渲染。視窗從不等待；畫面可能落後一個影格。
+	Always snap	一律貼齊
+	An 800 × 800 loop at 24 fps, 2 seconds long, with its first, middle and last frames marked and a centre cross	800 × 800、24 fps、長度 2 秒的循環動畫，標示首、中、末影格，並帶有中心十字
+	An animated GIF, with exact frame timing.	動畫 GIF，影格時序精確。
+	An animated PNG: full colour and real transparency, for the web and chat apps.	動畫 PNG：全彩並支援真正的透明，適用於網頁與聊天應用程式。
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	動畫 WebP，無損：全彩並支援真正的透明，比 PNG 更小。
+	An entry point of a frame-script plug-in (WebAssembly)	影格腳本外掛程式的進入點（WebAssembly）
+	An export format: find it in File › Export	一種匯出格式：請在「檔案 › 匯出」中尋找
+	An Ánima document, or an Animate .fla or .xfl	Ánima 文件，或 Animate 的 .fla 或 .xfl 檔案
+	Anchor Markers	錨點標記
+	Animate each property on its own curve	讓每個屬性使用各自的曲線
+	Animate this span's object property by property	依屬性為此範圍的物件設定動畫
+	Animate this span's object property by property (edit the curves in the Motion Editor)	依屬性為此範圍的物件設定動畫（在動畫編輯器中編輯曲線）
+	Animated GIF	動畫 GIF
+	Animated PNG	動畫 PNG
+	Animated WebP	動畫 WebP
+	Animator	動畫師
+	Any colour: hue, saturation and brightness	任意顏色：色相、飽和度與亮度
+	Applications Menu Status	應用程式選單狀態
+	Applications menu	應用程式選單
+	Applied the preset “{name}” — {undo} to undo	已套用預設「{name}」——按 {undo} 復原
+	Apply Filter Preset	套用濾鏡預設
+	Apply Style	套用樣式
+	Apply Swatch	套用色票
+	Apply a preset	套用預設
+	Apply to Fill	套用到填色
+	Apply to Stroke	套用到筆觸
+	Apply: {filters} (replaces the filters)	套用：{filters}（會取代濾鏡）
+	Architecture philosophy	架構理念
+	Armature	骨架
+	Armature layer	骨架圖層
+	Armatures	骨架
+	Arrow keys	方向鍵
+	Artwork on Multiple Frames	多個影格上的作品
+	Ascending: click for descending	遞增：點擊切換為遞減
+	Asset Warp	素材變形
+	At the centre of the view, on the active layer (Enter; or drag onto the stage)	在視圖中央的目前圖層上（按 Enter；或拖到舞台上）
+	Attach	附加
+	Attach Layer to Camera	將圖層附加到攝影機
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	將圖層附加到攝影機：攝影機移動時，圖層在螢幕上的位置保持不變
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	將圖層附加到攝影機：攝影機移動時，圖層在螢幕上的位置保持不變（標題、HUD）
+	Attach Text to Path	將文字附加到路徑
+	Attach layer to camera	將圖層附加到攝影機
+	Attach to Path	附加到路徑
+	Attach to Path cancelled.	已取消附加到路徑。
+	Attach {layer} to camera	將 {layer} 附加到攝影機
+	Attach {name} to camera	將 {name} 附加到攝影機
+	Audio Scrubbing	音訊擦洗
+	Audio scrubbing	音訊擦洗
+	Autosave	自動儲存
+	Autosave Now	立即自動儲存
+	Autosave after this many changes	每隔這麼多次變更後自動儲存
+	Autosave every	自動儲存間隔
+	Autosave failed: {error}. Save your work to be safe; Ánima will keep trying.	自動儲存失敗：{error}。為安全起見請儲存你的工作；Ánima 會持續嘗試。
+	Autosave is off on this system, so there is nothing to recover	此系統已關閉自動儲存，因此沒有可復原的內容
+	Autosave is off: this system has no settings folder	已關閉自動儲存：此系統沒有設定資料夾
+	Autosave is off: {error}	已關閉自動儲存：{error}
+	Back	返回
+	Back to lines of text, where the text starts	回到文字行的起點
+	Back to the default ({keys})	回復預設（{keys}）
+	Back to the document	返回文件
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	將舞台恢復為原始狀態：置中、100 %、不旋轉、無色彩效果
+	Back to the straight path the X and Y curves trace	恢復為 X 與 Y 曲線描繪的直線路徑
+	Back to the theme's colours	回復主題色彩
+	Back to the workspace as built or saved	回復到原始或已儲存的工作區
+	Back to this symbol	返回此元件
+	Before	之前
+	Before colour	色彩之前
+	Bend	彎曲
+	Bend Segment	彎曲線段
+	Bevel	斜角
+	Bevel highlight colour	斜角亮部色彩
+	Bevel offset	斜角偏移
+	Bevel shadow colour	斜角暗部色彩
+	Bind	綁定
+	Bind Points	綁定節點
+	Bind Tool	綁定工具
+	Bind tool	綁定工具
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	將形狀的每個節點重新綁定到最近的骨骼，捨棄用綁定工具所做的變更
+	Bit depth	位元深度
+	Bitmap fill	點陣圖填色
+	Bitmap fill: a Library image, tiled	點陣圖填色：元件庫中的影像，平鋪
+	Bitmap · {width}×{height}	點陣圖 · {width}×{height}
+	Black and White	黑白
+	Blank Keyframe	空白關鍵影格
+	Blending	混合
+	Blue keys are pinned motion path points: drag one to move its point	藍色鍵是釘住的動態路徑節點：拖曳其中一個即可移動該節點
+	Blue multiplier	藍色倍增
+	Blue offset	藍色偏移
+	Blur X	X 模糊
+	Blur Y	Y 模糊
+	Bone	骨骼
+	Bone Spring	骨骼彈簧
+	Bone angle	骨骼角度
+	Bone weight at the point	該節點的骨骼權重
+	Bone: {name}	骨骼：{name}
+	Bottom 9-slice guide	底部九宮格參考線
+	Bounce	回彈
+	Bouncing ball	彈跳的小球
+	Box	方框
+	Break Apart	打散
+	Brush	筆刷
+	Brush Library	筆刷庫
+	Brush Presets	筆刷預設
+	Brush Size Down	縮小筆刷大小
+	Brush Size Up	放大筆刷大小
+	Brush Stroke	筆刷筆觸
+	Brush angle	筆刷角度
+	Brush name	筆刷名稱
+	Brush preset	筆刷預設
+	Brush roundness	筆刷圓度
+	Brush set	筆刷集
+	Brush size	筆刷大小
+	Brush size ({keys})	筆刷大小（{keys}）
+	Brush size {size} px	筆刷大小 {size} px
+	Brush smoothing	筆刷平滑
+	Built on Ánima, by the ArtCraft Team and its contributors.	由 ArtCraft Team 及其貢獻者以 Ánima 為基礎建置。
+	Built-in	內建
+	Built-in workspaces can be reset but not deleted	內建工作區可以重設，但無法刪除
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	內建工作區可以重設，但無法刪除。「儲存工作區…」可新增你自己的工作區。
+	Button	按鈕
+	Button (unnamed)	按鈕（未命名）
+	Button “{name}”	按鈕「{name}」
+	Button: {name}	按鈕：{name}
+	Buttons, movie clips and graphics	按鈕、影片剪輯與圖形
+	CPU (GPU stopped)	CPU（GPU 已停止）
+	CPU (GPU stopped; trying again soon)	CPU（GPU 已停止；稍後重試）
+	CPU (GPU unavailable)	CPU（GPU 無法使用）
+	CPU (reference)	CPU（參考）
+	CPU for {reason}	用於 {reason} 的 CPU
+	Camera	攝影機
+	Camera Colour Effect	攝影機色彩效果
+	Camera Info	攝影機資訊
+	Camera X	攝影機 X
+	Camera Y	攝影機 Y
+	Camera colour effect style	攝影機色彩效果樣式
+	Camera layer	攝影機圖層
+	Camera rotation	攝影機旋轉
+	Camera view	攝影機視圖
+	Camera zoom	攝影機縮放
+	Can be distant	可以較遠
+	Can't import {file}: {why}	無法匯入 {file}：{why}
+	Can't open {file}: {why}	無法開啟 {file}：{why}
+	Cancelled	已取消
+	Cap	端點
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	沿作品較長一邊的格數：越多彎曲越平滑，越少則越快
+	Centre	置中
+	Chalk	粉筆
+	Changed the stroke's width. {undo} to undo.	已變更筆觸寬度。按 {undo} 復原。
+	Changes apply to the selection and to new drawing.	變更將套用到選取範圍與新繪製的內容。
+	Change…	變更…
+	Character turnaround	角色轉面圖
+	Charcoal	炭筆
+	Check Frame Script	檢查影格腳本
+	Check again	再次檢查
+	Check for Updates…	檢查更新…
+	Checking for updates…	正在檢查更新…
+	Choose a Library item.	請選擇元件庫中的項目。
+	Choose a font	選擇字型
+	Choose a font the document's text uses.	選擇文件文字所用的字型。
+	Choose a preset	選擇預設
+	Choose from the Library	從元件庫中選擇
+	Choose which points of the shape follow this bone	選擇形狀的哪些節點要跟隨此骨骼
+	Circ	圓形緩動
+	Class	類別
+	Classic Ease	傳統緩動
+	Classic Ease {strength}	傳統緩動 {strength}
+	Classic ease strength	傳統緩動強度
+	Classic tween	傳統補間
+	Clear Actions	清除動作
+	Clear Frame Script	清除影格腳本
+	Clear Keyframe	清除關鍵影格
+	Clear Swatches	清除色票
+	Clear on Multiple Frames	在多個影格上清除
+	Cleared keyframe — {undo} to undo	已清除關鍵影格——按 {undo} 復原
+	Clears every visible, unlocked layer at this frame, as double-clicking the Eraser tool does. You can undo it	清除此影格上所有可見且未鎖定的圖層，與雙擊橡皮擦工具相同。可以復原
+	Click	點擊
+	Click a brush to draw with it in the Paint Brush.	點擊筆刷，即可用顏料筆刷繪製。
+	Click a brush to paint with it in the Brush.	點擊筆刷，即可用筆刷工具上色。
+	Click a fill or an enclosed area to pour it.	點擊填色或封閉區域即可倒入填色。
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	點擊填色可拾取其色彩、漸層或點陣圖（再以顏料桶倒入），或點擊線條拾取其顏色、粗細與筆形（再以墨水瓶套用）。選取形狀時，拾取的樣式會套用到其上。Shift+點擊只拾取到另一個色票。
+	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	點擊鍵可變更，點擊 + 可新增；右鍵點擊鍵可移除。變更會隨編輯自動儲存。
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	點擊形狀或點陣圖即可釘住（第一個圖釘會以變形網格覆蓋它）。拖曳圖釘可繞其他圖釘彎曲作品；只有一個圖釘時則直接移動。點擊圖釘並按 Delete 即可移除。在其他影格移動的圖釘會為其設定關鍵影格，圖釘之間會補間。
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	用素材變形工具點擊形狀或點陣圖即可釘住；拖曳圖釘可繞其他圖釘彎曲它。
+	Click a shape to give it the current stroke colour and width.	點擊形狀即可套用目前的筆觸顏色與粗細。
+	Click a shape to give it this line.	點擊形狀即可套用此線條。
+	Click a shape to set the text along its outline. Esc cancels.	點擊形狀即可沿其外框設定文字。按 Esc 取消。
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	點擊形狀可顯示其節點；對於合併圖形，則顯示與其相連的所有圖形的節點。拖曳節點或控制柄即可重塑（共用節點會移動所有擁有它的形狀；平滑節點的控制柄保持在一直線上，按住 Alt 可單獨移動一個控制柄）；拖曳線條或填色可移動所有相連內容。按住 Shift 可加選節點，在空白處拖曳可框選節點，方向鍵可微調。雙擊邊緣可新增節點，Delete 刪除節點，右鍵點擊可將節點設為平滑或角點。動態路徑的節點編輯方式相同（端點保持不變）。
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	點擊帶有漸層或點陣圖填色的形狀即可顯示其控制點。拖曳中心可移動填色，拖曳方塊可變更寬度，拖曳圓形可變更大小，拖曳旋鈕可旋轉（按住 Shift 以 15° 為單位）；在放射漸層上，拖曳三角形可移動其焦點。點陣圖填色另有一個調整高度的方塊與用來傾斜的菱形。每次拖曳為一步復原。
+	Click a shape…	點擊形狀…
+	Click again to delete it; this can't be undone	再次點擊即可刪除；此操作無法復原
+	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	點擊外框內部即可填滿（在圖層的線條上），或點擊填色以重新上色。間隙大小可封閉小的缺口。
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	點擊曲線可新增節點。拖曳節點或控制柄；雙擊節點可設為平滑或角點，右鍵點擊可刪除。
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	點擊曲線可新增節點；拖曳節點和控制柄。快速鍵：[ ] 選取節點，方向鍵移動，S 切換平滑或角點，+ 新增，Delete 刪除。
+	Click the movie to give it the keyboard	點擊影片即可將鍵盤交給它
+	Click to add a colour stop	點擊即可新增色標
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	點擊即可新增色標。拖曳色標可移動，將其拖離色條即可刪除。選取色標後，方向鍵可移動它，Delete 可刪除它。
+	Click to apply; drag to move; right-click for more.	點擊即可套用；拖曳即可移動；右鍵點擊可查看更多。
+	Click to change · right-click to remove	點擊可變更 · 右鍵點擊可移除
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle). Click the first point to close; Enter, Esc or a click on the last point finishes. Backspace removes the last point. Alt-click a selected shape, a merged drawing's line or a motion path to add a point to it. Points snap to points and lines while Snap to Objects is on.	點擊可放置角點，拖曳可拉出平滑控制柄（按住 Alt 可單獨移動一個控制柄）。點擊第一個節點即可閉合；按 Enter、Esc 或點擊最後一個節點即可完成。Backspace 刪除最後一個節點。在選取的形狀、合併圖形的線條或動態路徑上按住 Alt 點擊，可在其上新增節點。開啟「貼齊到物件」時，節點會貼齊到其他節點與線條。
+	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	點擊即可選取，拖曳即可移動，在空白處拖曳可框選。Shift 可加選。
+	Click to set the fill	點擊即可設定填色
+	Click to set the stroke	點擊即可設定筆觸
+	Click to type new text, or click text to edit it. Esc or a click elsewhere finishes. The options set the font, size and colour; double-click text with the Selection tool to edit it too.	點擊即可輸入新文字，或點擊文字進行編輯。按 Esc 或點擊其他位置即可完成。選項可設定字型、字級與顏色；也可用選取工具雙擊文字進行編輯。
+	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	點擊放大，Alt+點擊縮小。Ctrl+滾輪可在任意位置縮放。
+	Clip Content Outside the Stage	裁切舞台外的內容
+	Clip content outside the stage	裁切舞台外的內容
+	Close Envelope	關閉包絡
+	Close Tab Group	關閉分頁群組
+	Close Window	關閉視窗
+	Close folder	關閉資料夾
+	Close large gaps	封閉較大的間隙
+	Close medium gaps	封閉中等的間隙
+	Close small gaps	封閉較小的間隙
+	Close {panel}	關閉 {panel}
+	Code in a scripting language (such as an Animate document's ActionScript), kept with the document. ActionScript 3.0 runs when it uses only timeline control, mouse listeners, trace and instance properties	以指令碼語言撰寫的程式碼（例如 Animate 文件中的 ActionScript），與文件一起保存。僅使用時間軸控制、滑鼠監聽器、trace 與實例屬性的 ActionScript 3.0 才會執行
+	Collapse All Folders	收合所有資料夾
+	Collapse the Dock to Icons	將停駐欄收合為圖示
+	Collapse to icons	收合為圖示
+	Colour Effect	色彩效果
+	Colour effect	色彩效果
+	Colour effect style	色彩效果樣式
+	Colour of the frames after the playhead	播放頭之後的影格色彩
+	Colour of the frames before the playhead	播放頭之前的影格色彩
+	Colour of {name}	{name} 的色彩
+	Colour picker	色彩選擇器
+	Colour stop	色標
+	Colour stop position	色標位置
+	Colour stop {stop} of {count} at {at}%	色標 {stop}（共 {count}）位於 {at}%
+	Colour swatches	色票
+	Colour swatches and the document's swatches	色彩色票與文件色票
+	Colour to find	要尋找的色彩
+	Colour to replace with	要取代為的色彩
+	Colours	色彩
+	Colours you mix or type show here	你混合或輸入的色彩會顯示在此處
+	Combine Objects	合併物件
+	Command Palette…	命令選擇區…
+	Command palette	命令選擇區
+	Commands	命令
+	Confirmations	確認
+	Constrain	限制
+	Constrain rotation	限制旋轉
+	Constrain shape / 45° line	限制形狀／45° 線條
+	Context actions	內容動作
+	Control	控制
+	Convert Anchor Point	轉換錨點
+	Convert Anchor Points	轉換錨點
+	Convert Ease Point	轉換緩動點
+	Convert Motion Path Point	轉換動態路徑節點
+	Convert to Symbol	轉換為元件
+	Convert to Symbol…	轉換為元件…
+	Copy All Filters	複製所有濾鏡
+	Copy Ease	複製緩動
+	Copy Filter	複製濾鏡
+	Copy Filters	複製濾鏡
+	Copy Frames	複製影格
+	Copy on Multiple Frames	在多個影格上複製
+	Corner radius	圓角半徑
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	比此值更尖的角會被斜切：節點可延伸的距離，以筆觸寬度為單位
+	Could not make the archive: {e}	無法建立封存檔：{e}
+	Could not open {name}: {e}	無法開啟 {name}：{e}
+	Could not restore {name}: {error}	無法復原 {name}：{error}
+	Could not save preferences: {e}	無法儲存偏好設定：{e}
+	Couldn't check for updates: {error}	無法檢查更新：{error}
+	Create Classic Tween	建立傳統補間
+	Create Motion Tween	建立動作補間
+	Create Shape Tween	建立形狀補間
+	Create new	新建
+	Create tween	建立補間
+	Credits	製作名單
+	Cubic	三次方
+	Current document	目前文件
+	Current frame	目前影格
+	Custom Ease	自訂緩動
+	Custom height	自訂高度
+	Custom size	自訂大小
+	Custom width	自訂寬度
+	Cut Frames	剪下影格
+	Cut on Multiple Frames	在多個影格上剪下
+	Dab spacing	點距
+	Dabs	點
+	Damping	阻尼
+	Dark (Graphite)	深色（石墨）
+	Dash	虛線
+	Dash length	虛線長度
+	Data font	資料字型
+	Date added	新增日期
+	Decision records (ADRs)	決策紀錄（ADR）
+	Default (bundled: {font})	預設（內建：{font}）
+	Default ({font})	預設（{font}）
+	Default Swatches	預設色票
+	Delete Anchor Points	刪除錨點
+	Delete Ease Point	刪除緩動點
+	Delete Envelope Point	刪除包絡點
+	Delete Filter Preset	刪除濾鏡預設
+	Delete Guide	刪除參考線
+	Delete Motion Path Points	刪除動態路徑節點
+	Delete Point	刪除節點
+	Delete Points	刪除節點
+	Delete Preset	刪除預設
+	Delete Saved Ease	刪除已儲存的緩動
+	Delete Scene	刪除場景
+	Delete Sound	刪除聲音
+	Delete Swatch	刪除色票
+	Delete Template	刪除範本
+	Delete Unused Items	刪除未使用的項目
+	Delete Unused Items…	刪除未使用的項目…
+	Delete Width Point	刪除寬度節點
+	Delete for Good	永久刪除
+	Delete layer	刪除圖層
+	Delete or right-click; the ends stay	按 Delete 或右鍵點擊；端點保持不變
+	Delete template {name}	刪除範本 {name}
+	Delete the preset “{name}” (asks once more)	刪除預設「{name}」（會再次詢問）
+	Delete the selected swatch	刪除所選色票
+	Delete this autosaved copy	刪除此自動儲存副本
+	Delete this guide	刪除此參考線
+	Delete this keyframe's script	刪除此關鍵影格的腳本
+	Delete this template and its picture (asks first)	刪除此範本及其圖片（會先詢問）
+	Delete this workspace (asks with a second click)	刪除此工作區（需再點一次確認）
+	Delete whole fills and lines	刪除整個填色與線條
+	Delete {axis} guide {n}	刪除 {axis} 參考線 {n}
+	Delete “{name}”	刪除「{name}」
+	Deleted layer — {undo} to undo	已刪除圖層——按 {undo} 復原
+	Deleted scene — {undo} to undo	已刪除場景——按 {undo} 復原
+	Deleted sound — {undo} to undo	已刪除聲音——按 {undo} 復原
+	Deleted the fill. {undo} to undo.	已刪除填色。按 {undo} 復原。
+	Deleted the guide. {undo} to undo.	已刪除參考線。按 {undo} 復原。
+	Deleted the line. {undo} to undo.	已刪除線條。按 {undo} 復原。
+	Deleted the preset “{name}”	已刪除預設「{name}」
+	Deletes the selected items and folders (Delete)	刪除所選項目與資料夾（Delete）
+	Deleting a preset can't be undone	刪除預設無法復原
+	Depth key	深度鍵
+	Depth of {layer}	{layer} 的深度
+	Depth works through the camera: deeper layers move and zoom less as it moves.	深度會透過攝影機作用：較深的圖層隨攝影機移動與縮放的幅度較小。
+	Descending: click for ascending	遞減：點擊切換為遞增
+	Deselected {name}	已取消選取 {name}
+	Designer	設計師
+	Desktop app (source)	桌面應用程式（原始碼）
+	DirectX 12	DirectX 12
+	Disable All	全部停用
+	Discard Autosaved Document	捨棄自動儲存的文件
+	Discard {name}…	捨棄 {name}…
+	Discarded the autosaved copy	已捨棄自動儲存副本
+	Discarding deletes this work for good. This cannot be undone.	捨棄將永久刪除此工作，且無法復原。
+	Discard…	捨棄…
+	Distribute Horizontal Centers	水平置中分布
+	Distribute Vertical Centers	垂直置中分布
+	Dock	停駐
+	Dock Above the Stage	停駐到舞台上方
+	Dock Below the Stage	停駐到舞台下方
+	Dock Left	停駐到左側
+	Dock Right	停駐到右側
+	Dock, float or close this panel	停駐、浮動或關閉此面板
+	Document Info	文件資訊
+	Document Settings	文件設定
+	Document class	文件類別
+	Document swatches (Window › Swatches)	文件色票（視窗 › 色票）
+	Documents you open or save show here, with a picture of their first frame.	你開啟或儲存的文件會顯示在此處，並附上第一個影格的預覽圖。
+	Don't ask again this session	本次工作階段中不再詢問
+	Don't close gaps	不封閉間隙
+	Dot spacing	圓點間距
+	Down: the button while it is pressed	按下：按下時的按鈕
+	Downloading and verifying the update…	正在下載並驗證更新…
+	Drag	拖曳
+	Drag Bone	拖曳骨骼
+	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	拖曳角或邊緣可縮放（按住 Shift 保持比例，按住 Alt 從中心縮放），在角落外側拖曳可旋轉（按住 Shift 以 15° 為單位），在內部拖曳可移動。
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	左右拖曳鍵可調整其時間位置，上下拖曳可變更其值；拖曳控制柄可塑造緩動。Shift+點擊可選取更多鍵，左右鍵可將其移動一個影格。雙擊可新增鍵。
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	沿軌道拖曳圖層，或輸入其深度。菱形會在此影格設定深度關鍵影格。
+	Drag a panel's tab to dock it on any side, stack it with others or float it	拖曳面板的分頁即可停駐到任一側、與其他面板堆疊或浮動
+	Drag bones or instances with the Selection tool to pose; a pose at another frame keys it, and poses tween.	用選取工具拖曳骨骼或實例即可擺姿勢；在其他影格設定的姿勢會設定關鍵影格，姿勢之間會補間。
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	用選取工具拖曳骨骼可彎曲形狀；在其他影格設定的姿勢會設定關鍵影格，姿勢之間會補間。
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	從一個元件實例拖到另一個實例，可用骨骼將兩者連接（它們會移到骨架圖層），或在形狀內部拖曳可在其中繪製骨骼（形狀會隨骨骼彎曲）；從骨骼末端開始可延續骨骼鏈。點擊骨骼即可選取。用選取工具拖曳骨骼或實例即可擺出骨架姿勢。
+	Drag from the centre to draw a star or a polygon (Shape in the options).	從中心拖曳可繪製星形或多邊形（於選項中設定形狀）。
+	Drag on the stage to pan the camera, drag the round handle to turn it, and use the wheel to zoom (each drag is one undo step). Picking the tool adds a camera if the scene has none.	在舞台上拖曳可平移攝影機，拖曳圓形把手可旋轉，使用滾輪縮放（每次拖曳為一步復原）。選取此工具時，若場景中沒有攝影機，會自動新增一個。
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	拖曳到舞台上可新增參考線（檢視 › 參考線 › 編輯參考線可依位置新增）
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	在形狀上拖曳，可用筆刷將此骨骼的影響繪製到其節點上，以熱圖顯示：藍色為無，紅色為全部。關閉時：點擊或框選節點即可綁定它們
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	用素材變形工具拖曳圖釘以彎曲作品；在其他影格移動的圖釘會設定關鍵影格，圖釘之間會補間。
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	拖曳控制柄以彎曲形狀。方塊移動角點，圓形彎曲一條邊。
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	拖曳分頁即可將面板停駐到其他位置、與其他面板堆疊或浮動
+	Drag to change the order (filters apply from the top down)	拖曳以變更順序（濾鏡由上而下依序套用）
+	Drag to choose how many frames onion skin shows before and after the playhead	拖曳以選擇洋蔥皮在播放頭前後顯示的影格數
+	Drag to choose the frames onion skin shows (anchored: they stay when the playhead moves)	拖曳以選擇洋蔥皮顯示的影格（固定：播放頭移動時它們保持不變）
+	Drag to dock the whole window; drag a tab to move one panel	拖曳可停駐整個視窗；拖曳分頁可移動單一面板
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	拖曳以筆觸顏色繪製線條，其寬度隨筆壓與筆刷的漸細變化。之後可用寬度工具塑形。[ 與 ] 可變更大小；選項可設定筆刷及其壓力曲線。
+	Drag to draw a line. Shift snaps to 45°.	拖曳以繪製線條。Shift 可貼齊到 45°。
+	Drag to draw a rectangle. Shift draws a square.	拖曳以繪製矩形。Shift 可繪製正方形。
+	Drag to draw an oval. Shift draws a circle.	拖曳以繪製橢圓。Shift 可繪製正圓。
+	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	拖曳以自由繪製。選項列可設定平滑、拉直或墨線。
+	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	在關閉「物件繪製」時拖曳可擦除所繪的線條與填色（繪圖物件與元件會保留）。[ 與 ] 可變更大小；選項可設定形狀與擦除模式，「水龍頭」點擊一下即可刪除整個填色或線條。雙擊工具可擦除舞台上的所有內容。
+	Drag to move the tools; click for more	拖曳以移動工具；點擊可查看更多
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	拖曳以用填色顏色繪製填滿形狀（單擊會繪製一個點）。[ 與 ] 可變更大小；選項可設定筆刷、形狀、壓力、平滑與繪製模式。
+	Drag to pan the stage. Space works with any tool.	拖曳可平移舞台。任何工具下都可以按空白鍵平移。
+	Dragged points and selections snap to points, lines and fill edges within 10 pixels (the magnet under the tools)	拖曳的節點與選取範圍會在 10 像素內貼齊到節點、線條與填色邊緣（工具下方的磁鐵）
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	拖曳播放頭會播放其下方一小段串流聲音。音量與靜音僅作用於播放；匯出時會保留聲音。
+	Draw a line round the field and fill its box	沿欄位繪製一條線並填滿其方框
+	Draw onion frames as outlines only	將洋蔥皮影格僅以輪廓繪製
+	Draw the grid over the artwork; off, it shows under it, on the stage	在作品上方繪製網格；關閉時會顯示在作品下方（舞台上）
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	僅在舞台上以圖層顏色繪製作品的輪廓（絕不出現在影片或匯出內容中）
+	Draw where each button answers the pointer (its Hit frame) over the movie	在影片上方繪製每個按鈕回應指標的區域（其命中影格）
+	Draw without this colour	繪製時不使用此顏色
+	Drawing	繪製
+	Drawing Object	繪圖物件
+	Drawing on {adapter}, straight into the window.	在 {adapter} 上繪製，直接輸出到視窗。
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	在 {adapter} 上繪製，再複製到視窗（較慢：視窗的圖形裝置無法共用）。
+	Drawing, image or sound	繪圖、影像或聲音
+	Draws a regular polygon.	繪製正多邊形。
+	Draws a star.	繪製星形。
+	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	舞台由顯示卡繪製；若沒有可用的顯示卡則由 CPU 繪製。兩種方式的畫面相同。
+	Drop	放置
+	Drop at most {n} files at once	一次最多放入 {n} 個檔案
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	將繪圖、影像與聲音拖到舞台或圖層的某個影格上即可放置，或拖到元件庫中即可新增
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	將 {what} 拖到舞台或圖層的某個影格上即可放置，或拖到元件庫中即可新增
+	Drops of paint thrown either side of the stroke.	筆觸兩側濺出的顏料點。
+	Duplicate Scene	複製場景
+	Duplicate Swatch	複製色票
+	Duplicate Symbol	複製元件
+	Duplicate the selected swatch	複製所選色票
+	Dynamic text	動態文字
+	Ease	緩動
+	Ease Properties Separately	分別緩動屬性
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	緩動曲線，共 {count} 個節點。[ 與 ] 選取節點，方向鍵移動，S 設為平滑或角點，+ 新增，Delete 刪除
+	Ease each property separately	分別為每個屬性設定緩動
+	Ease point	緩動節點
+	Eased separately: {groups}	分別緩動：{groups}
+	Eases	緩動
+	Eases: pick them in a tween's ease menu	緩動：可在補間的緩動選單中選取
+	Easing	緩動
+	Edit Document	編輯文件
+	Edit Ease…	編輯緩動…
+	Edit Envelope — {name}	編輯包絡——{name}
+	Edit Envelope: the volume of each channel over the sound's time	編輯包絡：各聲道的音量隨聲音時間變化
+	Edit Grid	編輯網格
+	Edit Grid…	編輯網格…
+	Edit Guides	編輯參考線
+	Edit Guides…	編輯參考線…
+	Edit Motion Path	編輯動態路徑
+	Edit Multiple Frames	在多個影格上編輯
+	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	「在多個影格上編輯」可同時在多個關鍵影格上移動、變形、對齊、刪除、複製與貼上作品；如需逐格操作，請將其關閉。
+	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	在多個影格上編輯：洋蔥標記之間的關鍵影格以全強度顯示。選取並拖曳作品即可同時移動它們；拖曳影格標尺上的標記可選擇影格。
+	Edit Multiple Frames: {first}–{last}	在多個影格上編輯：{first}–{last}
+	Edit Symbol	編輯元件
+	Edit Symbols	編輯元件
+	Edit Text	編輯文字
+	Edit actions	編輯動作
+	Edit event	編輯事件
+	Edit script	編輯腳本
+	Edit sound envelope	編輯聲音包絡
+	Edit the ease: drag its points and handles	編輯緩動：拖曳其節點與控制柄
+	Edit the property curves	編輯屬性曲線
+	Edit the property curves and eases	編輯屬性曲線與緩動
+	Edit this saved ease	編輯此已儲存的緩動
+	Edit what it does on clicks and the pointer ({key})	編輯點擊與指標時的行為（{key}）
+	Edits show immediately; heavy scenes render in the background with an outline preview.	變更會立即顯示；複雜場景會在背景渲染，並以輪廓預覽顯示。
+	Eight labelled poses over 24 frames at 24 fps, on ground, hip and head lines	24 fps、24 個影格內的八個標示姿勢，位於地面、臀部與頭部參考線上
+	Elastic	彈性
+	Empty frame — press F7 for a blank keyframe	空白影格——按 F7 新增空白關鍵影格
+	Empty text	空白文字
+	Enable All	全部啟用
+	Enable Filter	啟用濾鏡
+	Enable Springs	啟用彈簧
+	Enable guides for 9-slice scaling	為九宮格縮放啟用參考線
+	Enable springs	啟用彈簧
+	End the name in .webm (VP9) or .mp4 (H.264). Ánima uses the ffmpeg on this computer.	名稱請以 .webm（VP9）或 .mp4（H.264）結尾。Ánima 會使用此電腦上的 ffmpeg。
+	Engine crates (source)	引擎模組（原始碼）
+	Enter applies · Esc cancels · one undo step	按 Enter 套用 · 按 Esc 取消 · 一步復原
+	Enter confirms · Esc cancels	按 Enter 確認 · 按 Esc 取消
+	Enter saves · Esc cancels	按 Enter 儲存 · 按 Esc 取消
+	Entry	項目
+	Entry point	進入點
+	Envelope	包絡
+	Envelope Point	包絡點
+	Erase Everything	全部擦除
+	Erase Everything…	全部擦除…
+	Erase Fills	擦除填色
+	Erase Inside	內部擦除
+	Erase Lines	擦除線條
+	Erase Normal	一般擦除
+	Erase Selected Fills	擦除所選填色
+	Erase mode	擦除模式
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	已擦除線條與填色。按 {undo} 復原。元件與繪圖物件會保留：用選取工具雙擊其中之一即可擦除其內部。
+	Erased. {undo} to undo.	已擦除。按 {undo} 復原。
+	Eraser size	橡皮擦大小
+	Eraser size ({keys})	橡皮擦大小（{keys}）
+	Eraser size {size} px	橡皮擦大小 {size} px
+	Erases fills only, leaving lines alone.	僅擦除填色，保留線條。
+	Erases lines and fills on the layer.	擦除圖層上的線條與填色。
+	Erases lines only, leaving fills alone.	僅擦除線條，保留填色。
+	Erases only inside the fill where the stroke starts.	僅擦除筆觸起點所在填色的內部。
+	Erases only the selected fills.	僅擦除所選填色。
+	Esc cancels · click the red button to proceed	按 Esc 取消 · 點擊紅色按鈕繼續
+	Essentials	基本功能
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	平均分配骨骼在筆刷下方各節點的份額，柔化骨骼之間的硬邊緣
+	Event	事件
+	Events	事件
+	Every	每隔
+	Every edit renders before the next frame. Lowest latency; can stutter on very heavy scenes.	每次編輯都會在下一個影格之前渲染。延遲最低；在非常複雜的場景中可能卡頓。
+	Every frame of every scene, in order	所有場景中的每個影格，依序
+	Every frame of the movie	影片的每個影格
+	Every frame of the timeline	時間軸的每個影格
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	第 {frame} 影格上所有屬性的鍵：點擊可選取，拖曳可在時間上移動
+	Every scene, and every symbol in the Library	所有場景，以及元件庫中的每個元件
+	Every shortcut is back to the defaults.	所有快速鍵已回復為預設值。
+	Every symbol in the Library, with what is inside it	元件庫中的每個元件及其內容
+	Exercise	練習
+	Expand All Folders	展開所有資料夾
+	Expand the Dock	展開停駐欄
+	Expand the dock	展開停駐欄
+	Export Animated GIF…	匯出動畫 GIF…
+	Export Animated PNG…	匯出動畫 PNG…
+	Export Animated WebP…	匯出動畫 WebP…
+	Export Audio…	匯出音訊…
+	Export Brushes	匯出筆刷
+	Export Filter Presets	匯出濾鏡預設
+	Export Formats	匯出格式
+	Export Frame as PNG…	將影格匯出為 PNG…
+	Export Frame as SVG…	將影格匯出為 SVG…
+	Export HTML Canvas…	匯出 HTML Canvas…
+	Export HTML canvas (one web page)	匯出 HTML Canvas（單一網頁）
+	Export Lottie Animation…	匯出 Lottie 動畫…
+	Export Lottie animation (JSON, for web and apps)	匯出 Lottie 動畫（JSON，供網頁與應用程式使用）
+	Export PNG Sequence…	匯出 PNG 序列…
+	Export PNG sequence to folder	將 PNG 序列匯出到資料夾
+	Export Presets…	匯出預設…
+	Export Sprite Sheet…	匯出精靈圖…
+	Export Swatches	匯出色票
+	Export Swatches…	匯出色票…
+	Export Video…	匯出影片…
+	Export animated GIF	匯出動畫 GIF
+	Export animated PNG (full colour, transparent)	匯出動畫 PNG（全彩，透明）
+	Export animated WebP (lossless, transparent)	匯出動畫 WebP（無損，透明）
+	Export audio (the movie's soundtrack as a WAV)	匯出音訊（影片配樂，WAV 格式）
+	Export cancelled: nothing was written	已取消匯出：未寫入任何內容
+	Export frame as PNG	將影格匯出為 PNG
+	Export frame as SVG	將影格匯出為 SVG
+	Export sprite sheet (PNG + JSON frame map)	匯出精靈圖（PNG + JSON 影格對照）
+	Export swatches (a swatch file)	匯出色票（色票檔）
+	Export the movie in this format	以此格式匯出影片
+	Export video (.webm or .mp4, made with your ffmpeg)	匯出影片（.webm 或 .mp4，使用你的 ffmpeg 製作）
+	Export with Plug-in…	使用外掛程式匯出…
+	Export your brushes (a brush set file)	匯出你的筆刷（筆刷集檔）
+	Export your filter presets (a preset file)	匯出你的濾鏡預設（預設檔）
+	Export {format}	匯出 {format}
+	Exported {path} ({secs} s).	已匯出 {path}（{secs} 秒）。
+	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	已匯出 {path}（{secs} 秒）。該範圍內沒有聲音播放，因此檔案為無聲。
+	Exported {path} ({size} KB)	已匯出 {path}（{size} KB）
+	Extend	延伸
+	Extra start gap	額外的起始間隔
+	Fade by Distance	依距離淡出
+	Fade in	淡入
+	Fade left to right	由左至右淡入
+	Fade out	淡出
+	Fade right to left	由右至左淡入
+	Failed	失敗
+	Falls from full volume to silence while it plays	播放時從最大音量淡至靜音
+	Farther	較遠
+	Faucet	水龍頭
+	Field height	欄位高度
+	Field size	欄位大小
+	Field width	欄位寬度
+	File dialogs	檔案對話方塊
+	File › Save as Template keeps the open document here, with a picture, to start from again.	「檔案 › 另存為範本」會將開啟的文件（連同圖片）保存在此處，以便再次從中開始。
+	File › Start Screen brings it back	「檔案 › 開始畫面」可將其叫回
+	Files go beside the document, in {folder}	檔案會放在文件旁邊的 {folder} 中
+	Files go to your downloads (several as one ZIP).	檔案會存到你的下載資料夾（多個檔案會打包為一個 ZIP）。
+	Fill Colour	填色顏色
+	Fill bitmap	填入點陣圖
+	Fill colour	填色
+	Fill colour picker	填色色彩選擇器
+	Fill colour: click to pick the colour shapes are filled with	填色顏色：點擊選擇形狀填入的顏色
+	Fill on/off	填色開／關
+	Fill type: {kind}	填色類型：{kind}
+	Fill: click for its colour, or a gradient or bitmap fill	填色：點擊可選擇其顏色，或選擇漸層或點陣圖填色
+	Filled the area. {undo} to undo.	已填滿區域。按 {undo} 復原。
+	Fills	填色
+	Filter Presets	濾鏡預設
+	Filter blur	濾鏡模糊
+	Filter by name or key…	依名稱或按鍵篩選…
+	Filter colour	濾鏡色彩
+	Filter fonts	篩選字型
+	Filter fonts…	篩選字型…
+	Filter offset	濾鏡偏移
+	Filter options	濾鏡選項
+	Filter options: copy, paste, enable, disable, remove	濾鏡選項：複製、貼上、啟用、停用、移除
+	Filter preset file	濾鏡預設檔
+	Filter preset name	濾鏡預設名稱
+	Filter presets: apply, save, rename, delete, import, export	濾鏡預設：套用、儲存、重新命名、刪除、匯入、匯出
+	Filter quality	濾鏡品質
+	Filter shortcuts	濾鏡快速鍵
+	Filter strength	濾鏡強度
+	Filter type	濾鏡類型
+	Filters	濾鏡
+	Find Previous	尋找上一個
+	Firm	堅定
+	First frame	第一個影格
+	Fit Stage in Window	將舞台符合視窗
+	Fit in Window	符合視窗
+	Fit in window	符合視窗
+	Fit stage in window	將舞台符合視窗
+	Fits smooth curves to the stroke, keeping sharp corners.	將線條擬合為平滑曲線，並保留尖角。
+	Flat Calligraphy	扁平書法筆
+	Float in a Window	浮動到視窗中
+	Focal point	焦點
+	Focused point	焦點
+	Fold Group	收合群組
+	Fold this panel group	收合此面板群組
+	Folders and guide layers don't run actions. Pick another layer in the timeline.	資料夾與參考線圖層不會執行動作。請在時間軸中選取其他圖層。
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	資料夾用來容納圖層，而非影格。隱藏或鎖定資料夾會隱藏或鎖定其中的全部內容；使用上下鍵可將圖層移入其下。
+	Follow system	跟隨系統
+	Follows	跟隨
+	Follows the hand closely with little smoothing.	緊密跟隨手部動作，平滑度較低。
+	Font to find	要尋找的字型
+	Font to replace with	要取代為的字型
+	Font “{name}” is not installed; using the bundled font	未安裝字型「{name}」；改用內建字型
+	Font: Hack (MIT, Bitstream Vera)	字型：Hack（MIT，Bitstream Vera）
+	Font: Noto Emoji (SIL OFL 1.1)	字型：Noto Emoji（SIL OFL 1.1）
+	Font: Ubuntu Light (Ubuntu Font Licence 1.0)	字型：Ubuntu Light（Ubuntu 字型授權 1.0）
+	Font: emoji-icon-font (MIT)	字型：emoji-icon-font（MIT）
+	Formats	格式
+	Frame Label	影格標籤
+	Frame label	影格標籤
+	Frame labels	影格標籤
+	Frame labels survive frames being added or moved	新增或移動影格時，影格標籤保持不變
+	Frame number	影格編號
+	Frame rate	影格速率
+	Frame rate, and the time the last picture took to draw	影格速率，以及上一張畫面繪製所花的時間
+	Frame script	影格腳本
+	Frame script set — {undo} to undo	已設定影格腳本——按 {undo} 復原
+	Frame scripts and instance actions	影格腳本與實例動作
+	Frame to publish	要發佈的影格
+	Frame view	影格檢視
+	Frame view: frame width and row height	影格檢視：影格寬度與列高
+	Frame zoom	影格縮放
+	Frame zoom: frame width (Ctrl+wheel over the frames)	影格縮放：影格寬度（在影格上按 Ctrl+滾輪）
+	Frame {a}	第 {a} 影格
+	Frame {done} of {total}	第 {done} 個影格，共 {total} 個
+	Frame {frame}	第 {frame} 影格
+	Frame {frame} is empty on this layer. Add a blank keyframe ({key}) to give it actions.	此圖層的第 {frame} 影格為空。新增空白關鍵影格（{key}）即可為其加入動作。
+	Frame {frame} · point {anchor} of the motion path: drag to move the point	第 {frame} 影格 · 動態路徑的第 {anchor} 個節點：拖曳可移動該節點
+	Frame {frame} · {layer} · {what}	第 {frame} 影格 · {layer} · {what}
+	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	第 {frame} 影格 · {seconds} 秒 · X {x} Y {y} · {keys}
+	Frame {frame}: {label}	第 {frame} 影格：{label}
+	Frames	影格
+	Frames farther from the playhead are fainter	距離播放頭較遠的影格顯示得較淡
+	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	此處的影格不會執行（圖形與按鈕的時間軸、參考線圖層）；腳本會與文件一起保存。
+	Frames in a grid on one PNG, with a JSON frame map beside it.	以網格排列於一張 PNG 上的影格，旁邊附有 JSON 影格對照。
+	Frames of {name}	{name} 的影格
+	Frames that repeat the one before are stored once, shown longer.	與前一個影格相同的影格只保存一次，顯示時間較長。
+	Frames {a}–{b}	第 {a}–{b} 影格
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	正面、四分之三、側面與背面視圖並排，位於八頭身高的頭部參考線上
+	Full HD video	全高清影片
+	Full volume on both channels	兩個聲道皆為全音量
+	GPU starting	GPU 啟動中
+	Gap length	間隙長度
+	Gap size	間隙大小
+	Get Layer Properties	取得圖層屬性
+	Give every property's segment at this frame this ease	為此影格上每個屬性的片段設定此緩動
+	Give the workspace a name	為工作區命名
+	Glow options	發光選項
+	Go to	移至
+	Go to First Frame	移至第一個影格
+	Go to Found Item	移至找到的項目
+	Go to Frame	移至影格
+	Go to Last Frame	移至最後一個影格
+	Go to Scene	移至場景
+	Go to and play	移至並播放
+	Go to and stop	移至並停止
+	Go to the next result	移至下一個結果
+	Go to the previous result	移至上一個結果
+	Gradient Bevel	漸層斜角
+	Gradient Glow	漸層光暈
+	Gradient Transform	漸層變形
+	Gradient swatch: {name}	漸層色票：{name}
+	Gradient swatches	漸層色票
+	Gradient: add a colour stop	漸層：新增色標
+	Graphic: missing	圖形：遺失
+	Graphic: {name}	圖形：{name}
+	Graphics card (GPU)	顯示卡（GPU）
+	Green multiplier	綠色倍增
+	Green offset	綠色偏移
+	Grid colour	網格色彩
+	Guide	參考線
+	Guide colour	參考線色彩
+	Guide layer	參考線圖層
+	Guided	引導
+	Guides in this scene	此場景中的參考線
+	Guides x	參考線 x
+	Guides y	參考線 y
+	HD video	高畫質影片
+	HTML canvas	HTML Canvas
+	Handles in line (S); off: a corner	手柄保持一直線（S）；關閉則為角點
+	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	聆聽時長 {time}（{why}）。預設會依此時間塑形；編輯後即改為「自訂」。
+	Hex colour	十六進位色彩
+	Hex colour: #rrggbb	十六進位色彩：#rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	十六進位色彩：#rrggbb，或含透明度的 #rrggbbaa
+	Hide object	隱藏物件
+	High contrast	高對比
+	Highlight	亮部
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	命中：回應指標的區域，從不顯示（編輯其他狀態時會疊加繪製於其上）
+	Horizontal Center	水平置中
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	水平參考線位於 y，垂直參考線位於 x，以舞台左上角為原點的舞台像素計
+	Horizontal ruler	水平標尺
+	Horizontal spacing	水平間距
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	將指標懸停在筆觸上可查看其寬度節點。拖曳節點的控制柄可加寬或變窄該處筆觸（按住 Alt：僅改變一側），拖曳其圓點可沿筆觸滑動，或在筆觸上任意位置拖曳以新增節點。點擊一個節點並按 Delete 即可刪除。
+	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	轉角的方式：尖角（斜接）、圓角，或切平（斜切）
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	節點的深度：接近 0 時為細尖刺，為 1 時星形即為穿過其頂點的多邊形。
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	此圖層位於舞台後方的距離：透過攝影機，較深的圖層移動與縮放較少，並繪製於較近圖層之後。負值表示在前方。
+	How far the joint has slid at the playhead, from where it was drawn	播放頭處關節自繪製位置滑動了多少
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	此骨骼移動形狀的多少個節點。可用綁定工具調整
+	How much of the stroke swells from a point at its start	筆觸起點處膨脹的程度
+	How much of the stroke thins to a point at its end	筆觸終點處收細為一點的程度
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	每一筆對筆刷中心權重的改變量，範圍 1 至 100；在邊緣處逐漸衰減為零
+	How much the stroke is smoothed: 0 follows the hand closely	筆觸的平滑程度：0 表示緊密跟隨手部
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	此骨骼移動該節點的比例，範圍 0 至 100 %；該節點的其他骨骼分擔其餘部分
+	How open ends finish: flat at the end (None), rounded, or squared off past it	開放端的收尾方式：末端平切（無）、圓形，或超出端點的方形切平
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	彈簧擺動衰減的速度，範圍 0 至 100：0 為持續擺動，100 為完全吸收
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	骨骼彈簧的剛度，範圍 0 至 100：0 表示無彈簧；剛度越大擺動越快，滯後越少
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	筆觸寬度沿其變化的方式。可用寬度工具（U）手動塑形。
+	Icons: Lucide (ISC)	圖示：Lucide（ISC）
+	If you don't save, your changes since the last save will be lost.	若不儲存，自上次儲存以來的變更將會遺失。
+	If Ánima closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	若 Ánima 意外關閉，下次啟動時會提供復原。副本保存在設定資料夾中，絕不會覆蓋你的檔案，儲存後即會刪除。
+	If Ánima has trouble starting, this start-up log says why (attach it to a bug report):	若 Ánima 啟動時遇到問題，此啟動記錄會說明原因（請附加到錯誤回報中）：
+	Image added to the Library	已將影像加入元件庫
+	Immediate	立即
+	Import Brushes	匯入筆刷
+	Import Dropped Files	匯入拖放的檔案
+	Import Filter Presets	匯入濾鏡預設
+	Import Presets…	匯入預設…
+	Import Swatches	匯入色票
+	Import Swatches…	匯入色票…
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	請先將影像匯入元件庫（檔案 › 匯入 › 匯入到元件庫），再以其填色。
+	Import brushes (a brush set file)	匯入筆刷（筆刷集檔）
+	Import filter presets (a preset file)	匯入濾鏡預設（預設檔）
+	Import swatches (a swatch file or a GIMP palette)	匯入色票（色票檔或 GIMP 調色盤）
+	Import to Library…	匯入到元件庫…
+	Import to Stage…	匯入到舞台…
+	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	匯入到元件庫（WAV、OGG 或 MP3 聲音；PNG 或 JPEG 影像）
+	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	匯入到舞台（SVG、PNG 或 JPEG；WAV、OGG 或 MP3 放在新圖層上）
+	In	入
+	In Out	進出
+	In the browser: settings are kept in this site's storage	在瀏覽器中：設定保存在此網站的儲存空間
+	In {folder}	位於 {folder} 中
+	Include sound	包含聲音
+	Include sounds	包括聲音
+	Ink	墨水
+	Ink Bottle	墨水瓶
+	Ink Pen	墨水筆
+	Inner	內部
+	Input text	輸入文字
+	Insert blank keyframe	插入空白關鍵影格
+	Insert frame	插入影格
+	Insert keyframe	插入關鍵影格
+	Inside and outside the edge	邊緣內外
+	Inside the artwork's edge	作品邊緣內部
+	Inside the editor: a web page can't open a window of its own	在編輯器中：網頁無法開啟獨立視窗
+	Inside the editor: this system can't open another window for it	在編輯器中：此系統無法為其開啟另一個視窗
+	Install plug-in (.wasm file)	安裝外掛程式（.wasm 檔案）
+	Installed {name} {version} — find it in Commands › Plug-ins	已安裝 {name} {version}——請在「命令 › 外掛程式」中尋找
+	Installed: settings are kept in your user folder	已安裝：設定保存在你的使用者資料夾中
+	Instance	實例
+	Instance Name	實例名稱
+	Instance name	實例名稱
+	Instance names	實例名稱
+	Inter + Hack (fallback)	Inter + Hack（備用）
+	Inter + JetBrains Mono (nodalia-fonts, {size} KB)	Inter + JetBrains Mono（nodalia-fonts，{size} KB）
+	Interface font	介面字型
+	Interface scale	介面縮放
+	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	本專案為獨立專案，與 Adobe 無關，亦未獲其認可。內建字型與 Rust 套件保留各自寬鬆的授權，列於下方。
+	It takes a firm press to paint wide	需用力按壓才能畫寬
+	Item to find	要尋找的項目
+	Item to replace with	要取代為的項目
+	Its actions run on the timeline it is on: “this” is the main timeline.	其動作會在所在的時間軸上執行：「this」指主時間軸。
+	Join Motion	連接動態
+	Joint Limits	關節限制
+	Joint Translation	關節平移
+	Joint X translation	關節 X 平移
+	Joint X translation maximum	關節 X 平移最大值
+	Joint X translation minimum	關節 X 平移最小值
+	Joint Y translation	關節 Y 平移
+	Joint Y translation maximum	關節 Y 平移最大值
+	Joint Y translation minimum	關節 Y 平移最小值
+	Joint maximum angle	關節最大角度
+	Joint minimum angle	關節最小角度
+	Joint slide X	關節滑動 X
+	Joint slide Y	關節滑動 Y
+	Keep	保留
+	Keep a recovery copy of unsaved work	保留未儲存工作的復原副本
+	Keep it at the top of the list	將其保留在清單頂端
+	Keep the markers on their frames instead of moving them with the playhead	將標記保留在其所在影格上，而不隨播放頭移動
+	Keep these filters under a name, for any document	將這些濾鏡以一個名稱保存，可用於任何文件
+	Keep these settings as a preset you can apply to any document	將這些設定保存為預設，可套用到任何文件
+	Keep this ease in the document, with the presets, for any tween	將此緩動保存在文件中，與預設一起，可用於任何補間
+	Keeps step with the timeline it is on (looping options below)	與所在的時間軸同步（循環選項見下方）
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	保留自 Animate 文件：一個 ActionScript 1.0 或 2.0 變數，在此不會執行
+	Kept the autosaved work. File › Recover Autosaved Documents… brings it back.	已保留自動儲存的工作。「檔案 › 復原自動儲存的文件…」可將其叫回。
+	Kept with the document as written. ActionScript 3.0 that controls the timeline runs in Test Movie and the HTML canvas export.	依原樣與文件一起保留。控制時間軸的 ActionScript 3.0 會在「測試影片」與 HTML Canvas 匯出中執行。
+	Kept with the document, but outside the ActionScript 3.0 subset Ánima runs (or on a timeline that doesn't run scripts). The first Output lines say why; the Actions panel shows each problem in place.	與文件一起保留，但不屬於 Ánima 支援的 ActionScript 3.0 子集（或位於不執行腳本的時間軸上）。前幾行輸出會說明原因；「動作」面板會在原處顯示每個問題。
+	Key the depth on this frame: the depth then tweens between keys	在此影格設定深度關鍵影格：之後深度會在關鍵影格之間補間
+	Keyboard shortcuts (this editor)	鍵盤快速鍵（本編輯器）
+	Keyframe	關鍵影格
+	Keyframe at {frame} · {frames} · {elements}	第 {frame} 影格的關鍵影格 · {frames} · {elements}
+	Keyframes Only	僅關鍵影格
+	Keys go to the movie	按鍵傳送到影片
+	Knockout	挖空
+	Last frame	最後一個影格
+	Later keeps them: File › Recover Autosaved Documents… brings this back.	稍後保留它們：「檔案 › 復原自動儲存的文件…」可將其叫回。
+	Layer Colour	圖層色彩
+	Layer Depth	圖層深度
+	Layer Depths	圖層深度
+	Layer Height	圖層高度
+	Layer Properties	圖層屬性
+	Layer Type	圖層類型
+	Layer Volume	圖層音量
+	Layer colour	圖層色彩
+	Layer colour as hex	圖層色彩（十六進位）
+	Layer colour {hex}	圖層色彩 {hex}
+	Layer colour: its outlines and its bar on the timeline	圖層色彩：其輪廓以及時間軸上的色條
+	Layer depth	圖層深度
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	圖層深度屬於場景的圖層。請編輯文件（編輯 › 編輯文件）進行設定。
+	Layer height	圖層高度
+	Layer name	圖層名稱
+	Layer names	圖層名稱
+	Layer names, menus and dialog text read like this.	圖層名稱、選單與對話方塊文字皆以此方式顯示。
+	Layer volume	圖層音量
+	Layer {layer}	圖層 {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	圖層 {layer} · x {x}，y {y} · {w} × {h} px
+	Layers and frames	圖層與影格
+	Leaderboard banner	排行榜橫幅
+	Left 9-slice guide	左側九宮格參考線
+	Left channel	左聲道
+	Left channel volume	左聲道音量
+	Left out {files}: {why}	已略過 {files}：{why}
+	Legal compliance	法律合規
+	Length of each dash	每段虛線的長度
+	Length of each gap	每段間隙的長度
+	Let it move down the list again	讓它重新移回清單中
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	讓關節沿骨骼起點所在物件的 x 軸滑動，使骨骼能遠離它伸展。只有在旋轉無法到達時，姿勢才會使其滑動
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	讓關節沿骨骼起點所在物件的 y 軸滑動，使骨骼能遠離它伸展。只有在旋轉無法到達時，姿勢才會使其滑動
+	Letter spacing	字距
+	Letters	字母
+	Library (top level)	元件庫（頂層）
+	Library folder	元件庫資料夾
+	Library name	元件庫名稱
+	Library options	元件庫選項
+	Library: drop here for the top level	元件庫：拖到此處放到頂層
+	Library…	元件庫…
+	Licenses & Notices	授權與聲明
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	淺灰色面板與深色文字，適合明亮的空間，也適合不習慣深色介面的眼睛。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	與系統應用程式一致，使用淺色或深色；系統要求更高對比時使用高對比。系統目前要求更高對比，因此已啟用。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	與系統應用程式一致，使用淺色或深色；系統要求更高對比時使用高對比。此系統未說明是淺色還是深色，因此使用深色。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	與系統應用程式一致，使用淺色或深色；系統要求更高對比時使用高對比。系統目前為深色。
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	與系統應用程式一致，使用淺色或深色；系統要求更高對比時使用高對比。系統目前為淺色。
+	Like Event, but not if the sound is already playing	類似「事件」，但若聲音已在播放則不再播放
+	Limit how far the joint slides, in every pose	限制關節在每個姿勢中滑動的距離
+	Limit how far the joint turns, in every pose	限制關節在每個姿勢中旋轉的角度
+	Limits	限制
+	Limits X	X 限制
+	Limits Y	Y 限制
+	Line type	線條類型
+	Line {line}, column {column}: {message}	第 {line} 行，第 {column} 欄：{message}
+	Linear RGB	線性 RGB
+	Linear gradient	線性漸層
+	Linear gradient, {n} colours	線性漸層，{n} 種色彩
+	Linear gradient: colours along a line	線性漸層：沿直線排列的色彩
+	Lines written	已寫入的行
+	Linkage class	連結類別
+	Linux / BSD	Linux / BSD
+	Lip-sync mouth chart	口型同步嘴型圖
+	List Actions	列出動作
+	List Frame Scripts	列出影格腳本
+	List Library	列出元件庫
+	List Templates	列出範本
+	List a colour effect style's properties here; keying one adds it to the tween	在此列出色彩效果樣式的屬性；為其設定關鍵影格即可將其加入補間
+	Load Default Swatches	載入預設色票
+	Lock Fill	鎖定填色
+	Lock fill	鎖定填色
+	Lock guides	鎖定參考線
+	Lock {name}	鎖定 {name}
+	Lock/Unlock Layer	鎖定／解除鎖定圖層
+	Locked guides can't be dragged; new ones can still be added	已鎖定的參考線無法拖曳；仍可新增參考線
+	Logs	記錄
+	Look in	搜尋位置
+	Loop	循環
+	Loop Playback	循環播放
+	Loop forever	無限循環
+	Loop playback	循環播放
+	Looping	循環
+	Looping animation	循環動畫
+	Lottie	Lottie
+	Lottie animation	Lottie 動畫
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	降低骨骼對筆刷下方各節點的移動量；這些節點的其他骨骼會分擔其餘部分
+	MP3	MP3
+	Main timeline frame	主時間軸影格
+	Make Corner	轉為角點
+	Make Smooth	轉為平滑
+	Manage Plug-ins…	管理外掛程式…
+	Manage Workspaces	管理工作區
+	Manage Workspaces…	管理工作區…
+	Marker	標記
+	Markers	標記
+	Mask Type	遮色片類型
+	Mask layer	遮色片圖層
+	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	遮色片圖層：其填色會顯示下方被遮住的圖層。鎖定它可隱藏其輪廓。
+	Mask type	遮色片類型
+	Masked	被遮住
+	Match case	區分大小寫
+	Max characters	最多字元數
+	Menus, panels and dialogs. Your documents, layer names and the command line stay as they are.	選單、面板與對話方塊。你的文件、圖層名稱與命令列保持不變。
+	Merge Shapes	合併形狀
+	Merge on Multiple Frames	在多個影格上合併
+	Mesh resolution	網格解析度
+	Message	訊息
+	Metal	金屬
+	Middle-drag	中鍵拖曳
+	Miter	斜接
+	Miter limit	斜接限制
+	Mix the colours in linear light: brighter, more even blends	在線性光中混合色彩：過渡更亮、更均勻
+	Mixer	混色器
+	More…	更多…
+	Morph this keyframe's shapes into the next keyframe's	將此關鍵影格的形狀變形為下一個關鍵影格的形狀
+	Morphs one shape into another	將一個形狀變形為另一個形狀
+	Most characters a viewer may type (0: no limit)	觀看者可輸入的最多字元數（0：不限）
+	Motion Editor	動畫編輯器
+	Motion Tween	動作補間
+	Motion path start X	動態路徑起點 X
+	Motion path start Y	動態路徑起點 Y
+	Motion tween	動作補間
+	Motion tween: {property} at frame {frame}	動作補間：第 {frame} 影格的 {property}
+	Mouse	滑鼠
+	Move 9-Slice Guide	移動九宮格參考線
+	Move Armature	移動骨架
+	Move Camera	移動攝影機
+	Move Ease Handle	移動緩動控制柄
+	Move Ease Point	移動緩動節點
+	Move Envelope Point	移動包絡節點
+	Move Filter	移動濾鏡
+	Move Guide	移動參考線
+	Move Handle	移動控制柄
+	Move Keyframes	移動關鍵影格
+	Move Layer Down	將圖層下移
+	Move Layer Up	將圖層上移
+	Move Motion Path	移動動態路徑
+	Move Point	移動節點
+	Move Points	移動節點
+	Move Property Keyframes	移動屬性關鍵影格
+	Move Scene Earlier	將場景前移
+	Move Scene Later	將場景後移
+	Move Shape Hint	移動形狀提示
+	Move Spans	移動範圍
+	Move Swatch	移動色票
+	Move Warp Pin	移動變形圖釘
+	Move colour stop	移動色標
+	Move down	下移
+	Move layer down	將圖層下移
+	Move layer up	將圖層上移
+	Move on Multiple Frames	在多個影格上移動
+	Move property keyframes	移動屬性關鍵影格
+	Move the playhead between frames {first} and {last}, where the object moves along the path	播放頭位於第 {first} 與 {last} 影格之間時，物件會沿路徑移動
+	Move to	移至
+	Move to Folder	移至資料夾
+	Move up	上移
+	Move {filter}: drag, or {up} and {down}	移動 {filter}：拖曳，或使用 {up} 與 {down}
+	Moves from the left channel to the right while it plays	播放時，聲音由左聲道逐漸移到右聲道
+	Moves from the right channel to the left while it plays	播放時，聲音由右聲道逐漸移到左聲道
+	Moves, scales, rotates and recolours	移動、縮放、旋轉並重新上色
+	Movie Explorer	影片瀏覽器
+	Movie clip	影片剪輯
+	Movie clip (unnamed)	影片剪輯（未命名）
+	Movie clip “{name}”	影片剪輯「{name}」
+	Movie clip: {name}	影片剪輯：{name}
+	Moving the object on the stage inside the span adds keys here	在範圍內於舞台上移動物件，會在此新增關鍵影格
+	Multiline	多行
+	Multiline no wrap	多行不換行
+	Must be close	必須接近
+	Mute	靜音
+	Mute Sounds	靜音聲音
+	Mute layer	靜音圖層
+	Mute sounds	靜音聲音
+	Mute sounds (while you work; exports keep their sound)	靜音聲音（工作時；匯出時保留聲音）
+	Mute this layer's sounds (in playback and every export)	靜音此圖層的聲音（播放與所有匯出中）
+	Mute {name}	靜音 {name}
+	Mute/Unmute Layer	靜音／取消靜音圖層
+	My Templates	我的範本
+	My templates	我的範本
+	NOTICE	聲明
+	Name for the brush	為筆刷命名
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	為其命名以便在動作中參照（字母、數字與 _）。其事件不需名稱也能運作。
+	Nearer	更近
+	Never saved	從未儲存
+	New Folder	新增資料夾
+	New Text	新增文字
+	New document from the template “{name}”	從範本「{name}」新增文件
+	New file	新檔案
+	New folder above the active layer (move layers in under it with Up and Down)	在目前圖層上方新增資料夾（使用上下鍵將圖層移入其中）
+	New from Sample	從範例新增
+	New from Template…	從範本新增…
+	New from template {name}	從範本 {name} 新增
+	New guide direction	新參考線方向
+	New guide position	新參考線位置
+	New layer	新增圖層
+	New name for “{name}”	「{name}」的新名稱
+	New preset name	新預設名稱
+	New shapes and text use these colours.	新形狀與文字將使用這些色彩。
+	New {name}, {size}	新增 {name}，{size}
+	Next Frame	下一個影格
+	Next Panel	下一個面板
+	Next Scene	下一個場景
+	Next frame	下一個影格
+	Next scene	下一個場景
+	No Ease	無緩動
+	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	尚無動作。新增一個：在影格上設定「停止」可讓影片停在該處，之後按鈕的「點擊」即可繼續。
+	No autosaved work to recover	沒有可復原的自動儲存工作
+	No bone: the point stays where it was drawn	無骨骼：該節點保持在繪製時的位置
+	No colour	無色彩
+	No ease: a steady speed	無緩動：等速
+	No fill	無填色
+	No fill. Choose a type above to fill again.	無填色。在上方選擇一種類型即可重新填色。
+	No fonts found on this computer	此電腦上找不到字型
+	No format is on in Publish Settings: turn one on first.	「發佈設定」中沒有啟用任何格式：請先啟用一種。
+	No frame labels yet: name a keyframe in Properties › Label	尚無影格標籤：請在「屬性 › 標籤」中為關鍵影格命名
+	No frame-script plug-ins are installed (Commands › Install Plug-in…)	未安裝影格腳本外掛程式（命令 › 安裝外掛程式…）
+	No panel to move to yet	尚無可移入的面板
+	No plug-ins installed yet	尚未安裝外掛程式
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	尚未安裝外掛程式。外掛程式是 WebAssembly（.wasm）檔案，可新增命令（產生器、選取範圍效果）、匯出格式與緩動。
+	No points of the bone's shape inside the box.	方框內沒有骨骼形狀的節點。
+	No presets yet. Set up filters, then Save as Preset.	尚無預設。請先設定濾鏡，再選擇「儲存為預設」。
+	No property keyframes yet: move or change the object at a later frame to add some.	尚無屬性關鍵影格：在之後的影格上移動或變更物件即可新增。
+	No recent files yet. Documents you open or save show here.	尚無最近檔案。你開啟或儲存的文件會顯示在此處。
+	No sound: {error}	無聲音：{error}
+	No swatches. Add the current colour with +, or load the defaults from the menu.	沒有色票。使用 + 新增目前的色彩，或從選單載入預設色票。
+	No symbols, images or sounds yet. Select artwork and press {convert} to make a symbol, or import an image or a sound with {import}.	此處尚無元件、影像或聲音。選取作品後按 {convert} 即可建立元件，或用 {import} 匯入影像或聲音。
+	No text uses a font yet	尚無文字使用字型
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	尚無。請在下方新增，或從標尺拖出一條（檢視 › 標尺）。
+	None yet. Set up a brush in Properties, then save it below.	尚無。請在「屬性」中設定一支筆刷，再於下方儲存。
+	Not Now	暫不
+	Not added: this AppImage is not in your applications menu	未新增：此 AppImage 不在你的應用程式選單中
+	Not made yet	尚未製作
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	未擦除任何內容：在舞台上橡皮擦會保留元件。用選取工具雙擊其中之一即可擦除其內部。
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	未擦除任何內容：橡皮擦會保留繪圖物件。用選取工具雙擊其中之一即可擦除其內部。
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	未擦除任何內容：橡皮擦會保留元件與繪圖物件。用選取工具雙擊其中之一即可擦除其內部。
+	Nothing erased: {why}. The eraser works on lines and fills drawn with Object Drawing off; drawing objects and symbols are kept.	未擦除任何內容：{why}。橡皮擦只作用於關閉「物件繪製」時所繪的線條與填色；繪圖物件與元件會保留。
+	Nothing found	找不到任何結果
+	Nothing matches the search.	沒有符合搜尋的內容。
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	未繪製任何內容：「內部繪製」只在筆觸起點所在填色的內部繪製。
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	未繪製任何內容：「繪製所選」只在所選填色的內部繪製。請先用選取工具選取它們。
+	Nothing to erase: the visible, unlocked layers are empty at this frame.	沒有可擦除的內容：此影格上可見且未鎖定的圖層是空的。
+	Nothing to paint behind there: Paint Behind only paints empty areas.	那裡沒有可繪製於後方的內容：「後方繪製」只繪製空白區域。
+	Nothing to show: turn on more Show buttons.	沒有可顯示的內容：請開啟更多「顯示」按鈕。
+	Nudge selection 1 px	微調所選 1 px
+	Nudge selection 10 px	微調所選 10 px
+	Number of points	節點數
+	Number of sides	邊數
+	Object Drawing	物件繪製
+	Object drawing	物件繪製
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	關閉：在編輯器內浮動。在 Wayland 下視窗位置由桌面決定，因此無法在上次的位置開啟。
+	Off: it floats inside the editor. The window opens where it was last.	關閉：在編輯器內浮動。視窗會在上次的位置開啟。
+	Off: it plays once and stops on the last frame	關閉：播放一次後停在最後一個影格
+	Off: it plays the number of times you set, then stops on the last frame	關閉：依設定次數播放，然後停在最後一個影格
+	Off: the movie shows at its stage size	關閉：影片以其舞台尺寸顯示
+	Off: transparent	關閉：透明
+	Off: what is on them, straight under the scene	關閉：直接顯示在場景下方的內容
+	Offset along the path	沿路徑的偏移
+	Ogg Vorbis	Ogg Vorbis
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	較舊且較慢，但適用於大多數顯示卡驅動程式。舞台由 CPU 或其自有的圖形裝置繪製。
+	On click	點擊時
+	On pointer out	指標移出時
+	On pointer over	指標移入時
+	On press	按下時
+	On release	放開時
+	On {event}: {actions}	{event} 時：{actions}
+	On: a click deletes the whole fill or line under it. Off: drag to erase	開啟：點擊會刪除其下方的整個填色或線條。關閉：拖曳即可擦除
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	開啟：漸層或點陣圖會依其在舞台上的位置倒入，因此會跨越多個形狀延續。關閉：每個形狀會依其自身邊界調整。
+	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	開啟：每個形狀都是獨立物件。關閉：形狀會與相接觸的形狀互相切割與合併（{key}）
+	One PNG per frame, in a folder.	每個影格一個 PNG，保存在一個資料夾中。
+	One frame as a PNG image.	一個影格為一張 PNG 圖像。
+	One frame as an SVG drawing.	一個影格為一張 SVG 繪圖。
+	One strength: −100 eases in, +100 eases out	單一強度：−100 為緩入，+100 為緩出
+	One web page that plays the movie, buttons and actions included.	一個可播放影片的網頁，包含按鈕與動作。
+	Onion All	全部洋蔥皮
+	Onion Skin	洋蔥皮
+	Onion Skin Layer	洋蔥皮圖層
+	Onion Skin On / Off	洋蔥皮 開／關
+	Onion Skin Options	洋蔥皮選項
+	Onion end marker	洋蔥皮結束標記
+	Onion skin	洋蔥皮
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	洋蔥皮已關閉：請在時間軸標題列中開啟，以檢視播放頭周圍的影格
+	Onion skin on every layer again	再次在所有圖層上開啟洋蔥皮
+	Onion skin on {name} only (Alt-click it again for every layer)	僅在 {name} 上開啟洋蔥皮（再次按 Alt 點選可用於所有圖層）
+	Onion skin options	洋蔥皮選項
+	Onion skin options: markers, outlines, colours	洋蔥皮選項：標記、輪廓、顏色
+	Onion skin this layer	為此圖層開啟洋蔥皮
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	為此圖層開啟洋蔥皮（Alt 點選：僅此圖層，再次點選：所有圖層）
+	Onion skin {name}	洋蔥皮 {name}
+	Onion start marker	洋蔥皮開始標記
+	Onion {n}	洋蔥皮 {n}
+	Onion-skin only the frames where a keyframe starts	僅為關鍵影格開始處的影格顯示洋蔥皮
+	Only a layer right under a mask layer can be masked	只有位於遮罩圖層正下方的圖層才能被遮罩
+	Only a layer right under a motion guide can be guided	只有位於運動引導層正下方的圖層才能被引導
+	Only workspaces of your own can be renamed	只能重新命名你自己的工作區
+	Open document	打開文件
+	Open folder	打開資料夾
+	Open it as unsaved work	以未儲存的工作打開
+	Open or create a document first, then drop drawings, images and sounds on its stage	請先開啟或新增文件，然後將繪圖、圖像與聲音拖放到其舞台上
+	Open {label}	打開 {label}
+	Open {name}	打開 {name}
+	Open {name} (you'll be asked about unsaved changes)	打開 {name}（會詢問未儲存的變更）
+	Open {name}, pinned	打開 {name}（已釘選）
+	Open-source 2D vector animation studio, written in Rust.	以 Rust 編寫的開源 2D 向量動畫工作室。
+	OpenGL	OpenGL
+	Opened	已開啟
+	Opened document	已開啟文件
+	Opened in your system's file viewer	已在系統檔案檢視器中開啟
+	Opened the plug-ins folder	已開啟外掛程式資料夾
+	Opened the user guide in your browser	已在瀏覽器中開啟使用者指南
+	Open… also opens Animate .fla and .xfl files. Or drop a document anywhere on this window.	打開…也可開啟 Animate 的 .fla 與 .xfl 檔案。也可將文件拖到此視窗任意位置。
+	Or after	或之後
+	Or drop a document anywhere on this window.	或將文件拖到此視窗的任意位置。
+	Orient to Path	沿路徑定向
+	Orient to path	沿路徑定向
+	Other language	其他語言
+	Out	出
+	Outer	外部
+	Outline Layer	輪廓圖層
+	Outline colour	輪廓顏色
+	Outline {name}	輪廓 {name}
+	Outlines	輪廓
+	Outside the artwork's edge	畫面邊緣之外
+	Over: the button with the pointer over it	懸停：指標移到其上的按鈕
+	Overflow	溢出
+	PNG image	PNG 圖像
+	PNG sequence	PNG 序列
+	PNG sprite sheet	PNG 精靈圖
+	Padding	邊距
+	Page title	頁面標題
+	Paint Behind	後方繪製
+	Paint Brush	筆刷
+	Paint Bucket	顏料桶
+	Paint Fills	填色上色
+	Paint Inside	內部繪製
+	Paint Normal	一般繪製
+	Paint Selection	繪製所選
+	Paint Weights	繪製權重
+	Paint mode	繪製模式
+	Paints only empty areas, behind the lines and fills on the layer.	僅繪製空白區域，位於圖層上線條與填色的後方。
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	僅在筆觸起點所在填色的內部繪製，不改動線條。從空白舞台開始時，僅繪製該處的空白區域。
+	Paints only inside the selected fills, leaving lines alone.	僅在所選填色內部繪製，不改動線條。
+	Paints over fills and empty areas, leaving lines alone.	覆蓋填色與空白區域，不改動線條。
+	Paints over lines and fills on the layer.	覆蓋圖層上的線條與填色。
+	Pan with any tool	使用任意工具平移
+	Past its ends the gradient keeps its end colours	超出端點後，漸層保持端點顏色
+	Past its ends the gradient mirrors back and forth	超出端點後，漸層來回鏡像
+	Past its ends the gradient starts again	超出端點後，漸層重新開始
+	Paste Ease	貼上緩動
+	Paste Filters	貼上濾鏡
+	Paste Frames	貼上影格
+	Paste in Center	貼到中央
+	Paste in Place	原位貼上
+	Paste in Place on Multiple Frames	原位貼到多個影格
+	Path start	路徑起點
+	Pen Path	鋼筆路徑
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	筆壓（橫向）控制筆刷的大小或不透明度（縱向）。拖曳節點即可移動，在別處拖曳即可新增節點，雙擊節點即可刪除
+	Pen pressure sets the stroke's opacity (its average over the stroke)	筆壓設定筆觸的不透明度（取整條筆觸的平均值）
+	Pen pressure varies the size, from 10 % to the full size	筆壓改變大小，範圍從 10% 到完整大小
+	Pencil Stroke	鉛筆筆觸
+	Performance & budgets	效能與預算
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	請先點選形狀的一根骨骼，然後框選應當移動的節點。
+	Pick a bone of a shape first (click it), then paint its weights.	請先點選形狀的一根骨骼，然後繪製其權重。
+	Pick a bone of this shape first (click it), then click the points it should move.	請先點選此形狀的一根骨骼，然後點選應當移動的節點。
+	Pick a key that has another key after it	選擇一個其後還有其他關鍵影格的關鍵影格
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	選擇一種尺寸以開始新動畫，或開啟已有的動畫。按 Esc 返回文件。
+	Pick a template to start a new document from. Esc goes back to the document.	選擇範本以新增文件。按 Esc 返回文件。
+	Pick any colour in Layer Properties	在圖層屬性中選取任意顏色
+	Picked the bitmap fill.	已選取點陣圖填充。
+	Picked the fill {color}.	已選取填色 {color}。
+	Picked the line {color}, {width} px.	已選取線條 {color}，{width} px。
+	Picked the linear gradient.	已選取線性漸層。
+	Picked the radial gradient.	已選取徑向漸層。
+	Picked {color} into the fill colour.	已將 {color} 取入填色顏色。
+	Picked {color} into the stroke colour.	已將 {color} 取入線條顏色。
+	Pin	釘選
+	Pin Bone	釘選骨骼
+	Pin Here	在此釘選
+	Pin Motion Path Point	釘選運動路徑節點
+	Pin removed. {undo} to undo.	已取消釘選。按 {undo} 復原。
+	Pin the motion path at this frame	在此影格釘選運動路徑
+	Pin to Frame {frame}	釘選到影格 {frame}
+	Pin to Recent Files	釘選到最近檔案
+	Pinch	捏合
+	Pinned	已釘選
+	Pinned files stay	已釘選的檔案會保留在此清單中
+	Pinned point {anchor} to frame {frame}: the object passes it then. {undo} to undo.	節點 {anchor} 已釘選到影格 {frame}：物件屆時會經過它。按 {undo} 復原。
+	Pinned to Frame {frame}	已釘選到影格 {frame}
+	Pins	釘點
+	Place Sound	放置聲音
+	Place on Stage	放置到舞台
+	Place on Timeline	放置到時間軸
+	Place on stage	放置到舞台
+	Place on timeline	放置到時間軸
+	Place on {layer}	放置到 {layer}
+	Place {what} on {layer} at frame {frame}	在影格 {frame} 將 {what} 放置到 {layer}
+	Play / Stop	播放／停止
+	Play Test Movie in a window of its own	在獨立視窗中播放測試影片
+	Play once	播放一次
+	Play the sound	播放聲音
+	Play the sound with this envelope	使用此包絡播放聲音
+	Playback	播放
+	Playback volume	播放音量
+	Playback volume: {pct} %	播放音量：{pct}%
+	Playhead	播放頭
+	Playhead (frame ruler)	播放頭（影格標尺）
+	Playing without sound: {e}	無聲播放：{e}
+	Plays	播放
+	Plays again and again: to the end of the movie (event) or of this span (stream)	反覆播放：直到影片結束（事件）或此段結束（串流）
+	Plays in full from this keyframe, independent of the timeline	從此關鍵影格起完整播放，不受時間軸影響
+	Plays its own timeline on a loop, from when it appears	出現時起循環播放其自有時間軸
+	Plays on the left channel only	僅在左聲道播放
+	Plays on the right channel only	僅在右聲道播放
+	Plays the sound on its own	單獨播放聲音
+	Plug-in	外掛程式
+	Plug-in eases	外掛程式緩動
+	Plug-in · .{ext}	外掛程式 · .{ext}
+	Plug-in · {by}	外掛程式 · {by}
+	Plug-ins are installed into a folder on your computer: use the desktop app	外掛程式安裝在電腦上的一個資料夾中：請使用桌面版應用程式
+	Plug-ins run sandboxed: they can change the open document through Ánima's commands, never your files. An export format only reads the frames; Ánima writes its file.	外掛程式在沙盒中執行：只能透過 Ánima 的命令修改開啟的文件，無法修改你的檔案。匯出格式只讀取影格；由 Ánima 寫入檔案。
+	Plug-ins: {error}	外掛程式：{error}
+	Point size	節點大小
+	Point time	節點時間
+	Point value	節點值
+	Point {anchor} is pinned to frame {frame}: pins keep the path's order	節點 {anchor} 已釘選到影格 {frame}：釘點會保持路徑的順序
+	Point {anchor} shapes the path only again; the X and Y keyframes of frame {frame} go	節點 {anchor} 再次只塑造路徑；影格 {frame} 的 X 與 Y 關鍵影格將被移除
+	Point {index} of {count}	第 {index} 個節點，共 {count} 個
+	Point {index} of {count}, {channel}: {level} % at {time}	第 {index} 個節點，共 {count} 個，{channel}：{time} 處為 {level}%
+	Pointer out	指標移出
+	Pointer over	指標移入
+	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	釘選到影格的運動路徑節點：物件會在該影格精確經過每個節點，此處的 X 與 Y 關鍵影格即其位置。兩端始終釘選。在某影格移動舞台上的物件，會在該處釘選一個節點；使用部分選取工具（A），以右鍵點選節點即可釘選或取消釘選。
+	PolyStar	多邊星形
+	Portable: everything is kept in the data folder beside Ánima	可攜式：所有內容保存在 Ánima 旁的資料資料夾中
+	Pose Armature	姿勢骨架
+	Pose Bone	姿勢骨骼
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	由其骨骼擺姿勢：用選取工具拖曳即可。色彩效果、混合與濾鏡適用於骨架的每個姿勢。
+	Position X	X 位置
+	Position Y	Y 位置
+	Position, rotation, scale, colour and filters each with their own ease	位置、旋轉、縮放、色彩與濾鏡各自擁有獨立的緩動
+	Press	按下
+	Press the new keys for {action}. Esc cancels.	按下 {action} 的新快捷鍵。按 Esc 取消。
+	Pressed and released on it	在其上按下並放開
+	Pressure as the pen measures it	依筆實際測得的壓力
+	Pressure curve	壓力曲線
+	Preview Through Camera	透過攝影機預覽
+	Preview on the stage	在舞台上預覽
+	Preview through camera	透過攝影機預覽
+	Preview through camera is on; add a camera (the camera button on the timeline, or the Camera tool) to look through it.	已開啟透過攝影機預覽；請新增一台攝影機（時間軸上的攝影機按鈕或攝影機工具）以透過它檢視。
+	Previewing through the camera: artwork edits are paused. Turn off View › Preview Through Camera to edit.	正在透過攝影機預覽：暫停畫面編輯。關閉 檢視 › 透過攝影機預覽 即可編輯。
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	正在透過攝影機預覽：此時選取工具用於選取與移動畫面，其他工具暫停。關閉 檢視 › 透過攝影機預覽 即可繪製。
+	Previous Frame	上一影格
+	Previous Panel	上一面板
+	Previous Scene	上一場景
+	Previous frame	上一影格
+	Previous scene	上一場景
+	Project Files	專案檔案
+	Project Files & Docs	專案檔案與文件
+	Project Files & Docs…	專案檔案與文件…
+	Project folder	專案資料夾
+	Properties…	屬性…
+	Property	屬性
+	Property Ease	屬性緩動
+	Property Keyframe	屬性關鍵影格
+	Property curves of the motion tween at the playhead (double-click a motion span)	播放頭處補間動畫的屬性曲線（雙擊運動片段）
+	Property ease	屬性緩動
+	Property keyframe	屬性關鍵影格
+	Publish	發佈
+	Publish Settings	發佈設定
+	Publish Settings…	發佈設定…
+	Publish report	發佈報告
+	Publish {format}	發佈 {format}
+	Published	已發佈
+	Publishing	正在發佈
+	Publishing is already running	發佈已在執行
+	Publishing is running	正在發佈
+	Punch	打孔
+	Put every shortcut back to the defaults	將所有快速鍵還原為預設值
+	Put on {layer} at frame {frame}	在影格 {frame} 放到 {layer} 上
+	Put the panel back in the dock it came from	將面板放回原本的停駐位置
+	Put the panels back in the docks they came from	將面板放回原本的停駐位置
+	Put {what} on {layer}'s keyframe at frame {frame}	在影格 {frame} 將 {what} 放在 {layer} 的關鍵影格上
+	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	將其放在播放頭處目前圖層的關鍵影格上（Enter，或將其拖到舞台上）
+	Quad	二次方
+	Quart	四次方
+	Quickly start a new animation	快速開始新動畫
+	Quint	五次方
+	Quit	結束
+	Quit Ánima	結束 Ánima
+	Radial gradient	徑向漸層
+	Radial gradient, {n} colours	徑向漸層，{n} 種顏色
+	Radial gradient: colours out from a centre	徑向漸層：顏色從中心向外擴散
+	Raises how much the bone moves the points under the brush	提高骨骼移動筆刷下節點的程度
+	Raw Points	原始節點
+	Read times in frames	以影格讀取時間
+	Read times in seconds	以秒讀取時間
+	Reading the sound…	正在讀取聲音…
+	Rebind All	全部重新綁定
+	Rebind all points	重新綁定所有節點
+	Recent files	最近檔案
+	Recoloured the fill. {undo} to undo.	已重新著色填色。按 {undo} 復原。
+	Recover Autosaved Documents…	復原自動儲存的文件…
+	Recover unsaved work	復原未儲存的工作
+	Rectangle banner	矩形橫幅
+	Red multiplier	紅色乘數
+	Red offset	紅色偏移
+	Redid {action}	已重做 {action}
+	Reflect	反射
+	Regular expression	正規表示式
+	Release	放開
+	Release Text from Path	解除文字與路徑的綁定
+	Releases	發佈版本
+	Reload Plug-ins	重新載入外掛程式
+	Remove All	全部移除
+	Remove All Hints	移除所有提示
+	Remove Bone	移除骨骼
+	Remove Camera	移除攝影機
+	Remove Depth Key	移除深度鍵
+	Remove Filter	移除濾鏡
+	Remove Frame	移除影格
+	Remove Hint {letter}	移除提示 {letter}
+	Remove Motion Path	移除運動路徑
+	Remove Pin	取消釘選
+	Remove Plug-in	移除外掛程式
+	Remove Property Keyframe	移除屬性關鍵影格
+	Remove Shape Hint	移除形狀提示
+	Remove Sound	移除聲音
+	Remove Transform	移除變形
+	Remove Tween	移除補間
+	Remove Warp	移除扭曲
+	Remove Warp Pin	移除扭曲釘選點
+	Remove bone	移除骨骼
+	Remove camera	移除攝影機
+	Remove colour stop	移除色彩停駐點
+	Remove event	移除事件
+	Remove every swatch but black and white	移除除黑色與白色外的所有色票
+	Remove from Applications Menu	從應用程式選單中移除
+	Remove from Recent Files	從最近檔案中移除
+	Remove script	移除腳本
+	Remove the depth key on this frame	移除此影格上的深度鍵
+	Remove the {property} keyframe at frame {frame}	移除影格 {frame} 處的 {property} 關鍵影格
+	Remove this action	移除此動作
+	Remove this colour stop	移除此色彩停駐點
+	Remove this colour stop (or drag it off the bar)	移除此色彩停駐點（或將其拖離色條）
+	Remove tween	移除補間
+	Remove warp	移除扭曲
+	Remove warp pin	移除扭曲釘選點
+	Remove {filter}	移除 {filter}
+	Remove {filter} colour stop	移除 {filter} 色彩停駐點
+	Removed frame — {undo} to undo	已移除影格 — 按 {undo} 復原
+	Removed shape hint {letter}. {undo} to undo.	已移除形狀提示 {letter}。按 {undo} 復原。
+	Removed the actions — {undo} to undo	已移除動作 — 按 {undo} 復原
+	Removed the click event — {undo} to undo	已移除點擊事件 — 按 {undo} 復原
+	Removed the plug-in	已移除外掛程式
+	Removed the plug-in frame script — {undo} to undo	已移除外掛程式影格腳本 — 按 {undo} 復原
+	Removed the pointer out event — {undo} to undo	已移除指標移出事件 — 按 {undo} 復原
+	Removed the pointer over event — {undo} to undo	已移除指標移入事件 — 按 {undo} 復原
+	Removed the press event — {undo} to undo	已移除按下事件 — 按 {undo} 復原
+	Removed the release event — {undo} to undo	已移除放開事件 — 按 {undo} 復原
+	Removed the script — {undo} to undo	已移除腳本 — 按 {undo} 復原
+	Removed the width point. {undo} to undo.	已移除寬度節點。按 {undo} 復原。
+	Removed {name}	已移除 {name}
+	Removed Ánima from the applications menu. Add it again here any time.	已從應用程式選單中移除 Ánima。可隨時在此重新新增。
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	移除該骨骼及其下方的骨骼；形狀的節點跟隨剩餘的骨骼
+	Removes the bone and the bones below it; their instances stay where they are, on a layer of their own	移除該骨骼及其下方的骨骼；其實例保留在原位，位於各自的圖層上
+	Removes the picked pin from every keyframe (Delete)	從每個關鍵影格中移除所選釘選點（Delete）
+	Remove…	移除…
+	Rename Brush	重新命名筆刷
+	Rename Filter Preset	重新命名濾鏡預設
+	Rename Layer	重新命名圖層
+	Rename Preset	重新命名預設
+	Rename Saved Ease	重新命名已儲存的緩動
+	Rename Scene	重新命名場景
+	Rename Sound	重新命名聲音
+	Rename Swatch	重新命名色票
+	Rename layer	重新命名圖層
+	Rename scene	重新命名場景
+	Renderer	渲染器
+	Rendering	渲染
+	Repeat or loop	重複或循環
+	Replace All	全部取代
+	Replace every result, as one step you can undo	取代所有結果，作為一個步驟，可復原
+	Replace the current result, then go to the next	取代目前結果，然後前往下一個
+	Replace these swatches with a new document's set	以新文件的色票取代這些色票
+	Replace with	取代為
+	Replacement text	取代文字
+	Requirements & technology	系統需求與技術
+	Reset all	全部重設
+	Reset all…	全部重設…
+	Reset camera	重設攝影機
+	Reset {action}	重設 {action}
+	Reset “{name}”	重設「{name}」
+	Resize the dock above the stage	調整舞台上方停駐區的大小
+	Resize the dock below the stage	調整舞台下方停駐區的大小
+	Resize the left dock	調整左側停駐區的大小
+	Resize the right-hand panels	調整右側面板的大小
+	Resize {first} and {second}	調整 {first} 與 {second} 的大小
+	Restart from frame 1 with the document as it is now ({key})	以目前文件從第 1 影格重新開始（{key}）
+	Restore Autosaved Document	復原自動儲存的文件
+	Restore {name}	復原 {name}
+	Restored “{name}” as a new document (the file on disk is newer). Save to keep it.	已將「{name}」復原為新文件（磁碟上的檔案較新）。儲存以保留它。
+	Restored “{name}”. It isn't saved yet: Save to keep it.	已復原「{name}」。尚未儲存：請儲存以保留它。
+	Result {n} of {total}	第 {n} 個結果，共 {total} 個
+	Right 9-slice guide	右側九宮格參考線
+	Right channel	右聲道
+	Right channel volume	右聲道音量
+	Right-click	右鍵點擊
+	Rises from silence to full volume while it plays	播放時從靜音逐漸升至最大音量
+	Roadmap	路線圖
+	Rotate 90° CCW	逆時針旋轉 90°
+	Rotate 90° CW	順時針旋轉 90°
+	Rotate Camera	旋轉攝影機
+	Rough edge	粗糙邊緣
+	Round	圓角
+	Round Taper	圓角錐化
+	Round dots spaced along the stroke.	沿筆觸排列的圓點。
+	Rulers, Grid and Guides	標尺、網格與參考線
+	Run	執行
+	Run Plug-in	執行外掛程式
+	Run the text along the path the other way, on its other side	讓文字沿路徑另一側反向排列
+	Runs in Test Movie and the HTML canvas export	在測試影片與 HTML 畫布匯出中執行
+	Run…	執行…
+	Rust crates: licence inventory	Rust 套件：授權清單
+	SVG image	SVG 圖像
+	Safety	安全
+	Same for all	全部相同
+	Sample animation	範例動畫
+	Sample rate	取樣率
+	Save Brush	儲存筆刷
+	Save Ease	儲存緩動
+	Save Filter Preset	儲存濾鏡預設
+	Save Preset	儲存預設
+	Save Template	儲存範本
+	Save Workspace	儲存工作區
+	Save Workspace…	儲存工作區…
+	Save as	另存為
+	Save as Preset…	儲存為預設…
+	Save changes to “{name}” before closing?	關閉前是否儲存對「{name}」的變更？
+	Save document as	文件另存為
+	Save it in this category	儲存到此類別
+	Save the document first: Publish writes its files beside it.	請先儲存文件：發佈會將其檔案寫在旁邊。
+	Save the document first: files go beside it.	請先儲存文件：檔案會儲存在其旁邊。
+	Save these swatches as a swatch file (.json) for other documents	將這些色票儲存為色票檔（.json），供其他文件使用
+	Save your work and stop running tasks before installing an update.	安裝更新前，請儲存工作並停止正在執行的任務。
+	Saved documents and exports go where you type in the save box; a plain name lands in the folder Ánima was started from.	儲存的文件與匯出檔案會存到你在儲存框中輸入的位置；只輸入檔名時，會存到啟動 Ánima 的資料夾。
+	Saved ease name	已儲存緩動名稱
+	Saved ease “{name}”	已儲存緩動「{name}」
+	Saved eases	已儲存的緩動
+	Saved the brush “{name}” to your brushes.	已將筆刷「{name}」儲存到你的筆刷中。
+	Saved the preset “{name}”	已儲存預設「{name}」
+	Saved the template “{name}”. File › New from Template starts a document from it.	已儲存範本「{name}」。檔案 › 從範本新增 可由它開始新文件。
+	Saved {path}	已儲存 {path}
+	Saved {path} to your downloads	已將 {path} 儲存到你的下載資料夾
+	Saved:	已儲存：
+	Saves the brush in hand as one of yours (one with that name is replaced)	將手上的筆刷儲存為你的筆刷之一（同名筆刷將被取代）
+	Scale X	X 縮放
+	Scale Y	Y 縮放
+	Scale height	縮放高度
+	Scale to the browser window	縮放以符合瀏覽器視窗
+	Scale width	縮放寬度
+	Scale, turn and skew it with the Gradient Transform tool (F).	使用漸層變形工具（F）縮放、旋轉與傾斜它。
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	縮放後的實例會保持參考線外的角不縮放，邊緣單向拉伸，中心雙向拉伸（適用於按鈕與面板）。編輯元件即可拖曳參考線
+	Scanning installed fonts…	正在掃描已安裝的字型…
+	Scatter	散佈
+	Scene	場景
+	Screenshots	螢幕截圖
+	Script	腳本
+	Script language	腳本語言
+	Scroll the timeline	捲動時間軸
+	Scroll the timeline (or Shift+wheel anywhere over it)	捲動時間軸（或在其上任意位置按住 Shift 捲動滾輪）
+	Search for	搜尋
+	Search the Library	搜尋庫
+	Search the Movie Explorer	搜尋影片瀏覽器
+	Seconds	秒
+	Select All Frames	選取所有影格
+	Select Connected	選取相連項目
+	Select Elements	選取元素
+	Select Layer	選取圖層
+	Select Parts	選取部件
+	Select Unused Items	選取未使用的項目
+	Select a keyframe with a sound to edit its envelope	選取含聲音的關鍵影格以編輯其包絡
+	Select a tweened span to edit its ease	選取補間片段以編輯其緩動
+	Select an item to preview it	選取一個項目以預覽
+	Select at Point	在點上選取
+	Select one button or movie clip instance on the stage	在舞台上選取一個按鈕或影片剪輯實例
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	選取一個按鈕或影片剪輯實例以為其新增事件（圖形無法新增事件：請在屬性中設定其元件類型）。
+	Select some artwork first	請先選取一些畫面
+	Select the object to see its path on the stage. Drag the path to bend it and its ends to move them; {drag} the path or the object to move the whole path. With the Subselection tool (A), drag points and handles, double-click the path to add a point (or Alt-click it with the Pen), Delete removes points, and right-click makes them smooth or corners.	選取物件以在舞台上檢視其路徑。拖曳路徑可彎曲它，拖曳其端點可移動端點；{drag} 拖曳路徑或物件可移動整條路徑。使用部分選取工具（A）可拖曳節點與控制柄，雙擊路徑可新增節點（或用鋼筆按住 Alt 點擊），Delete 刪除節點，右鍵點擊可使其變為平滑或角點。
+	Selectable	可選取
+	Selected {name}	已選取 {name}
+	Selection Tool Target	選取工具目標
+	Set Actions	設定動作
+	Set Ease	設定緩動
+	Set Frame Script	設定影格腳本
+	Set Point Weight	設定節點權重
+	Set Script Class	設定腳本類別
+	Set Tween Easing	設定補間緩動
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	在顏色選取器中設定，或用滴管選取。在選取器中選擇純色即可再次以顏色填滿。
+	Set property	設定屬性
+	Shadow offset	陰影偏移
+	Shadow options	陰影選項
+	Shape Hints	形狀提示
+	Shape the curve point by point, save it, copy it to other tweens	逐點塑造曲線，儲存後複製到其他補間
+	Shape tween	形狀補間
+	Short	短
+	Show Folder	顯示資料夾
+	Show all again	全部重新顯示
+	Show another bitmap from the Library here, keeping its position and transform	在此顯示庫中的另一個點陣圖，保留其位置與變形
+	Show another symbol here, keeping position, colour effect, filters and name	在此顯示另一個元件，保留位置、色彩效果、濾鏡與名稱
+	Show border	顯示邊框
+	Show grid	顯示網格
+	Show guides	顯示參考線
+	Show hit areas	顯示點擊區域
+	Show in the Movie Explorer	在影片瀏覽器中顯示
+	Show only the effect, not the artwork	僅顯示效果，不顯示畫面
+	Show over objects	顯示在物件之上
+	Show the keyframes between the markers at full strength, and select and move their artwork together	以完整強度顯示標記之間的關鍵影格，並一起選取與移動其畫面
+	Show the loading banner	顯示載入橫幅
+	Show the markers on the frame ruler even when onion skin is off	即使洋蔥皮關閉，也在影格標尺上顯示標記
+	Show the stage as the movie shows it (View › Preview Through Camera)	以影片呈現的樣子顯示舞台（檢視 › 透過攝影機預覽）
+	Show the start screen	顯示起始畫面
+	Show the whole sound	顯示完整聲音
+	Show this layer's frames around the playhead while onion skin is on	洋蔥皮開啟時，顯示此圖層播放頭周圍的影格
+	Show this line in the script	在腳本中顯示此行
+	Show this screen when Ánima starts	Ánima 啟動時顯示此畫面
+	Show {name}	顯示 {name}
+	Show/Hide Layer	顯示／隱藏圖層
+	Shown	已顯示
+	Shows its Up frame	顯示其「放開」影格
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	顯示帶骨骼形狀的節點：一個方形跟隨一根骨骼，三角形可跟隨多根。點選骨骼可檢視其移動的節點（填滿顯示）。點選節點或框選多個節點，可使其只跟隨該骨骼；Shift 可與其跟隨的其他節點共用骨骼，Ctrl 則將其從骨骼上移除。在屬性中開啟繪製權重，可用筆刷設定骨骼影響的開、關或平滑，並以熱圖顯示。
+	Side	側面
+	Sides	邊數
+	Silence this layer's sounds while you work and in every export	工作時及所有匯出中靜音此圖層的聲音
+	Sine	正弦
+	Single frame	單一影格
+	Single line	單行
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	六個 2 秒面板，尺寸 1920 × 1080，標示面板 1 至 6，並帶有動作安全區與標題安全區
+	Skipped	已略過
+	Slide X	X 滑動
+	Slide Y	Y 滑動
+	Smooth	平滑
+	Smooth (bezier)	平滑（貝茲）
+	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	縮放或旋轉時平滑；關閉則保持銳利的像素邊緣，適用於像素畫
+	Smoothing	平滑
+	Snap Point	貼附點
+	Snap accuracy	貼附精確度
+	Snap to Guides	貼附到參考線
+	Snap to Objects	貼附到物件
+	Snap to Pixels	貼附到像素
+	Snap to grid	貼附到網格
+	Snap to guides	貼附到參考線
+	Snap to objects	貼附到物件
+	Snapping	貼附
+	Social	社群
+	Social square	社群方形
+	Solid	純色
+	Solid colour	純色
+	Solid, dashed or dotted	實線、虛線或點線
+	Some plug-ins could not be loaded: {list}	部分外掛程式無法載入：{list}
+	Sound	聲音
+	Sound Settings	聲音設定
+	Sound effect	聲音效果
+	Sound repeat	聲音重複
+	Sound sync	聲音同步
+	Sound · {seconds} s	聲音 · {seconds} 秒
+	Sound, image or drawing	聲音、圖像或繪圖
+	Sounds	聲音
+	Sounds and bitmaps	聲音與點陣圖
+	Sounds on keyframes, and bitmaps	關鍵影格上的聲音與點陣圖
+	Space between the dots	圓點之間的間距
+	Spacing ↔	水平間距 ↔
+	Spacing ↕	垂直間距 ↕
+	Span Length	片段長度
+	Speed as pressure	以壓力決定速度
+	Split Motion	拆分運動
+	Split the motion tween in two at frame {frame} — {undo} to undo	在影格 {frame} 將運動補間拆分為兩段 — 按 {undo} 復原
+	Spring	彈簧
+	Spring damping	彈簧阻尼
+	Spring strength	彈簧強度
+	Springs	彈簧
+	Sprite sheet	精靈圖
+	Square post	方形端點
+	Stack With	堆疊於
+	Stage	舞台
+	Stage Rendering	舞台渲染
+	Stage colour	舞台顏色
+	Stage colour as background	舞台顏色作為背景
+	Stage height	舞台高度
+	Stage size	舞台尺寸
+	Stage width	舞台寬度
+	Stage · previewing through the camera · {tool} tool · frame {frame}	舞台 · 透過攝影機預覽 · {tool} 工具 · 影格 {frame}
+	Stage · {tool} tool · frame {frame}	舞台 · {tool} 工具 · 影格 {frame}
+	Stamp the tip as separate dabs along the stroke	沿筆觸將筆尖以獨立圓點蓋印
+	Star point size	星形頂點大小
+	Start	開始
+	Start Screen	起始畫面
+	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	在形狀內部開始一根骨骼，或在元件實例上開始，並拖曳到其移動的實例。
+	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	像其他應用程式一樣從選單啟動，並雙擊 .anima、.fla 與 .xfl 檔案以開啟。只會改變你自己的資料夾；偏好設定 › 關於 可將其移除。
+	Starting the graphics card…	正在啟動顯示卡…
+	Starting…	正在啟動…
+	Startup	啟動
+	Static text	靜態文字
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	靜態文字依排版繪製。腳本在影片播放時設定動態文字；觀看者在輸入文字中輸入內容。
+	Step one frame	單步前進一個影格
+	Stereo	立體聲
+	Stop after the frame being made; formats not started don't run	在正在產生的影格之後停止；尚未開始的格式不會執行
+	Stop colour (this stop stays transparent)	停止顏色（此停止點保持透明）
+	Stop the export; nothing is written	停止匯出；不寫入任何內容
+	Stop the preview	停止預覽
+	Stop {stop} at	停止 {stop} 位於
+	Stopping…	正在停止…
+	Stops this sound	停止此聲音
+	Story 9:16	限時動態 9:16
+	Storyboard	分鏡
+	Storyboard 16:9	分鏡 16:9
+	Straight	直線
+	Straighten	拉直
+	Straighten Path	拉直路徑
+	Straighten motion path	拉直運動路徑
+	Stream	串流
+	Stroke Style	筆觸樣式
+	Stroke cap	筆觸端點
+	Stroke colour	筆觸顏色
+	Stroke colour: click to pick the colour of lines and outlines	筆觸顏色：點擊以選取線條與輪廓的顏色
+	Stroke join	筆觸連接
+	Stroke on/off	筆觸開／關
+	Stroke style	筆觸樣式
+	Stroke width	筆觸寬度
+	Stroke width profile	筆觸寬度曲線
+	Strokes	筆觸
+	Strokes are one colour	筆觸為單一顏色
+	Subselect	部分選取
+	Subselect Rectangle	部分選取矩形
+	Subselection	部分選取
+	Swap	交換
+	Swap Bitmap	交換點陣圖
+	Swap Colours	交換顏色
+	Swap Symbol	交換元件
+	Swap the stroke and fill colours	交換筆觸與填色顏色
+	Swap…	交換…
+	Swatch clicks set the fill: a colour or a gradient	點擊色票設定填色：顏色或漸層
+	Swatch clicks set the stroke colour (gradients still go to the fill)	點擊色票設定筆觸顏色（漸層仍會套用於填色）
+	Swatch file	色票檔
+	Swatch file or GIMP palette	色票檔或 GIMP 調色盤
+	Swatch name	色票名稱
+	Swatch options: import, export, defaults	色票選項：匯入、匯出、預設值
+	Swatch {n}: {name}	色票 {n}：{name}
+	Swatches set the	色票設定
+	Symbol Type	元件類型
+	Symbol definitions	元件定義
+	Symbol instance	元件實例
+	Symbol name	元件名稱
+	Symbol type	元件類型
+	Symbol: {name}	元件：{name}
+	Sync	同步
+	System language ({name})	系統語言（{name}）
+	Take it off the list	從清單中移除
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	在每個關鍵影格上移除畫面的網格及其釘選點：畫面將恢復為原始繪製狀態
+	Taper at the end	末端錐化
+	Taper at the start	起端錐化
+	Taper both ends	兩端錐化
+	Taper end	末端錐化
+	Taper start	起端錐化
+	Template category	範本類別
+	Template deleted	範本已刪除
+	Template name	範本名稱
+	Test Movie	測試影片
+	Test Movie — {name}	測試影片 — {name}
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	測試影片（{key}）：其追蹤動作、影格腳本記錄以及無法執行的內容都會顯示在此。
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	測試影片：其追蹤動作、影格腳本記錄以及無法執行的內容都會顯示在此。
+	Text Type	文字類型
+	Text alignment	文字對齊
+	Text colour	文字顏色
+	Text field	文字欄位
+	Text fields	文字欄位
+	Text on Path	沿路徑排列文字
+	Text to find	要尋找的文字
+	Text type	文字類型
+	Text width	文字寬度
+	Text: {text}	文字：{text}
+	That autosaved copy is gone	該自動儲存副本已不存在
+	That bone is pinned (or hangs from a pinned bone): unpin it in Properties to drag it.	該骨骼已釘選（或掛在已釘選的骨骼下）：請在屬性中取消釘選後再拖曳。
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	該填色為純色。點擊其填色色票並選擇線性、徑向或點陣圖，即可為其設定漸層。
+	That name belongs to a built-in workspace	該名稱屬於內建工作區
+	That name is too long	該名稱太長
+	The GPU stage drew a picture the window can't show.	GPU 舞台繪製的畫面無法在視窗中顯示。
+	The HTML page on, every other format off	開啟 HTML 頁面，關閉其他所有格式
+	The Library folder the new symbol goes into (the next conversion offers it again)	新元件所放入的庫資料夾（下次轉換時會再次提供）
+	The Library has none	庫中沒有
+	The Mac's own graphics.	macOS 自身的圖形。
+	The applications menu belongs to an AppImage on Linux: use the desktop app	在 Linux 上，應用程式選單屬於 AppImage：請使用桌面版應用程式
+	The applications menu now starts this copy of Ánima	應用程式選單現在會啟動此份 Ánima
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	畫面帶有扭曲網格。新增更多釘選點，然後拖曳一個以繞著其他釘選點彎曲。
+	The bones that move the point, and their shares	移動該節點的骨骼及其占比
+	The brush's radius on the stage ({keys})	筆刷在舞台上的半徑（{keys}）
+	The camera layer is hidden: the movie shows the stage as it is.	攝影機圖層已隱藏：影片按舞台現狀顯示。
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	類別腳本透過（其連結）建立此元件，擴充 {base}。隨文件保存；腳本尚不執行。
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	類別腳本透過（其連結）建立此元件。隨文件保存；腳本尚不執行。
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	類別腳本將主時間軸作為（文件類別）執行。隨文件保存；腳本尚不執行。
+	The colour of the layer's outlines and of its bar on the timeline	圖層輪廓及其在時間軸上色條的顏色
+	The current scene and every symbol in it	目前場景及其中的所有元件
+	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	資料字型用於顯示數字、時間碼、標尺與快速鍵；僅列出等寬字族，以保持數字對齊。
+	The direction the shadow falls (the light comes from the opposite side)	陰影投射的方向（光源來自相反一側）
+	The distance between dabs, as a part of the size	圓點之間的距離，佔尺寸的比例
+	The document that is open stays as it is	已開啟的文件保持不變
+	The ends of a motion path are always pinned, to the first and last position keys	運動路徑的兩端始終釘選在第一個與最後一個位置關鍵影格上
+	The ends of a motion path are where the motion starts and ends: drag them to move them	運動路徑的兩端即運動的起點與終點：拖曳即可移動它們
+	The export stopped unexpectedly	匯出意外停止
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	檔案在此份之後儲存，因此會以新文件開啟，儲存時會詢問名稱。
+	The file's name	檔案名稱
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	影格速率適用於此處新增的每個文件。之後可在 修改 › 文件設定 中變更尺寸。
+	The frame the playhead is on	播放頭所在的影格
+	The graphics card can't draw the stage, so the CPU does: {why}	顯示卡無法繪製舞台，因此由 CPU 繪製：{why}
+	The graphics card draws the stage again.	顯示卡重新繪製舞台。
+	The graphics card stopped drawing the stage, so the CPU does for now; Ánima tries the graphics card again soon. It said: {why}	顯示卡已停止繪製舞台，暫由 CPU 代為繪製；Ánima 很快會再次嘗試使用顯示卡。其回報：{why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	顯示卡已停止繪製舞台，本次工作階段剩餘時間由 CPU 代為繪製。其回報：{why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	顯示卡已停止繪製舞台，本次工作階段剩餘時間由 CPU 繪製。
+	The graphics card stopped drawing the stage, so the CPU draws it now; Ánima tries the graphics card again in {seconds} s.	顯示卡已停止繪製舞台，現由 CPU 繪製；Ánima 將在 {seconds} 秒後再次嘗試使用顯示卡。
+	The graphics driver reported a problem; Ánima carried on and autosaved your work (the details are in anima.log).	圖形驅動程式回報了問題；Ánima 已繼續執行並自動儲存你的工作（詳情見 anima.log）。
+	The joint's turn from where the bone was drawn, measured from the bone it hangs from	關節相對於骨骼繪製時位置的轉角，以其所掛靠骨骼為基準量測
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	攝影機移動時，圖層保持在螢幕上的位置不變：適用於標題與 HUD
+	The mask's brightness reveals: white shows, black hides, greys show partly	遮罩的亮度決定顯示範圍：白色顯示，黑色隱藏，灰色部分顯示
+	The mask's fills reveal fully, whatever their colour or opacity	遮罩的填色無論顏色或不透明度如何，都完全顯示
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	遮罩的不透明度決定顯示：漸層至透明及淡化的形狀會產生柔和的邊緣
+	The menu starts another AppImage: {path}	此選單啟動的是另一個 AppImage：{path}
+	The movie has no sounds yet, so Publish skips the audio.	影片尚無聲音，因此發佈時將略過音訊。
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	影片顯示舞台上該影格的內容。較深的圖層（視窗 › 圖層深度）移動與縮放較少。
+	The movie's sounds play in the page	影片的聲音在頁面中播放
+	The movie's sounds: Opus in WebM, AAC in MP4	影片的聲音：WebM 中為 Opus，MP4 中為 AAC
+	The movie's soundtrack as a WAV file.	影片的配樂，匯出為 WAV 檔案。
+	The movie: point, click and type to play it	影片：指向、點擊並輸入即可播放
+	The name actions use to address it (letters, digits and _)	動作用於引用它的名稱（字母、數字與 _）
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	腳本用於引用該欄位的名稱，如 score_txt.text = "10"（字母、數字與 _）
+	The object doesn't move yet	物件尚未移動
+	The object passes this point exactly on frame {frame}	物件在影格 {frame} 精確經過此節點
+	The object stays as it is on the span's first frame	物件在片段的第一個影格保持原樣
+	The object stays as it is on the span's first frame ({undo} to undo)	物件在片段的第一個影格保持原樣（按 {undo} 復原）
+	The output is a folder; the frames in it are frame_00001.png and on.	輸出為一個資料夾，其中的影格為 frame_00001.png 起依序命名。
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	筆的傾斜會轉動筆尖：傾斜方向會增加筆刷的角度
+	The playhead is on an empty frame of this layer.	播放頭位於此圖層的空白影格上。
+	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	每當播放頭進入此關鍵影格時，外掛程式執行一次，讀取影片所在位置，並將動作傳回。它無法變更文件。
+	The plug-in “{id}” is no longer installed	外掛程式「{id}」已不再安裝
+	The point shapes the path only; its frame's X and Y keyframes go	該節點只塑造路徑；其所在影格的 X 與 Y 關鍵影格將被移除
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	下方顯示其權重的節點（在舞台上以圓圈標示）。以綁定工具點擊一個節點，或輸入其編號
+	The pointer comes up over it	指標移到其上
+	The pointer goes down on it	指標在其上按下
+	The pointer moves off it	指標移出
+	The pointer moves onto it	指標移入
+	The reference renderer: slower on large stages. Exports always use it.	參考渲染器：在大型舞台上較慢。匯出始終使用它。
+	The selected elements differ here; it shows the first one's. A change applies to all of them	所選元素在此處各不相同；此處顯示第一個元素的值。變更將套用於所有元素
+	The standard dark look: graphite panels, colour where it means something.	標準深色外觀：石墨色面板，顏色僅用於有意義之處。
+	The template keeps the document as it is now. The open document doesn't change.	範本保留文件的目前狀態。已開啟的文件不會改變。
+	The text follows the shape's outline. {undo} to undo.	文字沿形狀輪廓排列。按 {undo} 復原。
+	The timeline always leaves room before frame 1 for the playhead; this adds more. It stays the same at every zoom.	時間軸始終在影格 1 之前為播放頭留出空間；此處可增加更多空間。無論縮放比例如何，該空間保持不變。
+	The update was cancelled. Nothing was changed.	更新已取消。未做任何變更。
+	The update was not installed. The installed version still works; download the new one from Releases.	未安裝更新。目前已安裝的版本仍可使用；請從發佈版本頁面下載新版本。
+	The update was not installed: Ánima did not close in time.	未安裝更新：Ánima 未能及時關閉。
+	The update worker stopped unexpectedly. Try checking again.	更新程序意外停止。請重新檢查。
+	The volume of this layer's sounds, and of the sounds in the symbols on it	此圖層聲音及其上元件中聲音的音量
+	The web-safe palette and the colours used lately	網頁安全色票及最近使用的顏色
+	The whole document	整個文件
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	然後點擊舞台上的一個形狀：文字將沿其輪廓排列（按 Esc 取消）
+	There are too many workspaces; replace one of yours	工作區過多；請取代你的一個工作區
+	There is already a workspace of that name	已有同名工作區
+	There is no settings folder to keep templates in on this system	此系統上沒有可保存範本的設定資料夾
+	These run when the playhead enters frame {keyframe} (the keyframe). For frame {frame}, add a keyframe there ({key}).	播放頭進入影格 {keyframe}（關鍵影格）時執行。若要對影格 {frame} 設定，請在該處新增關鍵影格（{key}）。
+	This build has the interface in English only. Builds with translations list their languages here.	此版本僅提供英文介面。提供翻譯的版本會在此列出其語言。
+	This cannot be undone.	此操作無法復原。
+	This copy	此份
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	此份為可攜式，但無法寫入 {path}（{error}），因此改用使用者資料夾。
+	This pattern has more dashes and gaps than these two; they stay as they are	此圖樣的線段與間隙比這兩者更多；它們保持原樣
+	This scene	此場景
+	This span has no motion tween. Create one to animate its object property by property.	此片段沒有運動補間。建立一個運動補間，即可逐屬性為其物件製作動畫。
+	This span has no tween: create a classic or motion tween to ease it	此片段沒有補間：請建立傳統補間或運動補間以設定其緩動
+	This span is empty. Draw or place an object, then create a motion tween.	此片段為空。請繪製或放置物件，然後建立運動補間。
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	在筆觸兩側拋灑圓點，距離最多為此尺寸比例，並改變其大小：噴濺與點畫
+	Tied to the frames: plays over this span and follows the playhead (lip sync)	與影格綁定：在此片段上播放並跟隨播放頭（口型同步）
+	Time at the playhead	播放頭處的時間
+	Times it plays	播放次數
+	Times it plays in a row	連續播放次數
+	Tint amount	著色量
+	Tint blue	藍色著色
+	Tint colour	著色顏色
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	以顏色為播放頭前後的影格著色；關閉時保持各自的顏色
+	Tint green	綠色著色
+	Tint red	紅色著色
+	Tiny	極小
+	Title card	標題卡
+	To stage	到舞台
+	Tools panel menu	工具面板選單
+	Top 9-slice guide	頂部九宮格參考線
+	Trace	描摹
+	Trace actions, frame-script logs and anything that couldn't run appear here.	追蹤動作、影格腳本記錄以及無法執行的內容都會顯示在此。
+	Trace message	追蹤訊息
+	Transform on Multiple Frames	在多個影格上變形
+	Transformed the fill. {undo} to undo.	已變形填色。按 {undo} 復原。
+	Try this if the window flickers or goes black with another choice.	若視窗閃爍或變黑，可嘗試其他選項。
+	Turn Off	關閉
+	Turn On	開啟
+	Turn a format on first	請先開啟一種格式
+	Turn off on Linux desktops without an XDG desktop portal; Ánima then asks for a path instead.	在沒有 XDG 桌面入口網站的 Linux 桌面上請關閉；之後 Ánima 將改為詢問路徑。
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	關閉後可檢視並擺放骨架的關鍵姿勢，不受彈簧擺動影響；每次匯出都會依此播放
+	Turn the object as its motion path turns	隨運動路徑轉動物件
+	Turn with the motion guide as it bends	隨運動引導線彎曲而轉動
+	Turn {filter} off (it keeps its settings)	關閉 {filter}（保留其設定）
+	Turn {filter} on	開啟 {filter}
+	Turns a flattened tip (clockwise)	使扁平筆尖旋轉（順時針）
+	Turns the stroke into straight segments.	將筆觸轉為直線段。
+	Tween	補間
+	Tween kind	補間類型
+	Tween on {layer}, frames {a}–{b}	{layer} 上的補間，影格 {a}–{b}
+	Tween to the next keyframe	補間到下一個關鍵影格
+	Tween to the next keyframe instead	改為補間到下一個關鍵影格
+	Tweens using it keep their curves ({undo} to undo)	使用它的補間保留其曲線（按 {undo} 復原）
+	Type a command, tool or setting…	輸入命令、工具或設定…
+	Type on the stage (or double-click the text)	在舞台上輸入（或雙擊文字）
+	Type what to find in Find and Replace	在「尋找與取代」中輸入要尋找的內容
+	Type what to find: results show as you type.	輸入要尋找的內容：結果會隨輸入即時顯示。
+	Typefaces: {fonts}	字型：{fonts}
+	Ubuntu (fallback) + JetBrains Mono	Ubuntu（備用）+ JetBrains Mono
+	Ubuntu + Hack (built-in defaults; build with NODALIA_FONTS_DIR for Inter + JetBrains Mono)	Ubuntu + Hack（內建預設值；使用 NODALIA_FONTS_DIR 建置可取得 Inter + JetBrains Mono）
+	Undid {action}	已復原 {action}
+	Unfold Group	展開群組
+	Unfold this panel group	展開此面板群組
+	Unmute sounds	取消靜音
+	Unmute this layer's sounds	取消此圖層聲音的靜音
+	Unpin	取消釘選
+	Unpin Motion Path Point	取消釘選運動路徑節點
+	Unpin from Frame {frame}	取消釘選影格 {frame}
+	Unpin point {anchor} of the motion path from frame {frame}: its X and Y keyframes go	取消運動路徑節點 {anchor} 在影格 {frame} 的釘選：其 X 與 Y 關鍵影格將被移除
+	Unpin the motion path point at this frame	取消此影格上運動路徑節點的釘選
+	Unpinned point {anchor} from frame {frame}: it shapes the path only. {undo} to undo.	已取消節點 {anchor} 在影格 {frame} 的釘選：它只塑造路徑。按 {undo} 復原。
+	Up/Down choose · Enter run · Esc close	上／下選擇 · Enter 執行 · Esc 關閉
+	Up: the button as it first shows	放開：按鈕最初顯示的狀態
+	Update and restart	更新並重新啟動
+	Update ready. Restarting…	更新已就緒。正在重新啟動…
+	Updated the preset “{name}”	已更新預設「{name}」
+	Updated {name} {version} — find it in Commands › Plug-ins	已更新 {name} {version} — 可在 命令 › 外掛程式 中找到
+	Use	使用
+	Use Releases or your package manager to update this installation.	請使用發佈版本頁面或套件管理程式更新此安裝。
+	Use This Copy	使用此份
+	Use count	使用次數
+	Use it for {action}	用於 {action}
+	Use the format's usual name: {name}	使用該格式的常用名稱：{name}
+	Use the system's open and save dialogs	使用系統的開啟與儲存對話框
+	User Guide	使用者指南
+	User guide	使用者指南
+	Uses	使用
+	Variable	變數
+	Version {version} · {stage}	版本 {version} · {stage}
+	Vertical Center	垂直置中
+	Vertical ruler	垂直標尺
+	Vertical spacing	垂直間距
+	Vertical story	直式限時動態
+	Video (WebM or MP4)	影片（WebM 或 MP4）
+	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	影片匯出需執行 ffmpeg，網頁瀏覽器無法啟動它：請使用桌面版應用程式，或匯出動畫 GIF 或 PNG 序列
+	Video title card	影片標題卡
+	View action	檢視動作
+	View as outlines in the layer's colour (on the stage only)	以圖層顏色顯示為輪廓（僅限舞台）
+	View layer as outlines	將圖層顯示為輪廓
+	Viewers can select the text while the movie plays	影片播放時觀看者可選取文字
+	Visible	可見
+	Volume	音量
+	Volume points of your own, per channel (Edit Envelope)	你自己的音量節點，依聲道設定（編輯包絡）
+	Vulkan	Vulkan
+	WAV	WAV
+	WAV sound	WAV 聲音
+	Waiting	等待中
+	Walk cycle	行走循環
+	Warp Mesh	扭曲網格
+	Warp Mesh Resolution	扭曲網格解析度
+	Wears the edge in by up to this part of the size, like chalk. The same every time	像粉筆一樣將邊緣磨損至此尺寸比例；每次都相同
+	Web page	網頁
+	WebAssembly plug-in	WebAssembly 外掛程式
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	WebM 或 MP4 影片，由你的 ffmpeg（ffmpeg.org）製作。
+	Weight brush size	權重筆刷大小
+	Weight brush strength	權重筆刷強度
+	Weights	權重
+	Welcome to Ánima. Press Enter to play the sample animation.	歡迎使用 Ánima。按 Enter 播放範例動畫。
+	Went to {row}	已前往 {row}
+	What runs when the playhead enters a keyframe	播放頭進入關鍵影格時執行的內容
+	What runs when the playhead enters this keyframe ({key})	播放頭進入此關鍵影格（{key}）時執行的內容
+	What the Movie Explorer shows	影片瀏覽器顯示的內容
+	What the selected button or movie clip does on clicks and the pointer	所選按鈕或影片剪輯在點擊與指標操作時的行為
+	What to search for	要搜尋的內容
+	Wheel	滾輪
+	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	運動的起點。變更它會移動整條路徑及其上的物件；時間保持不變。
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	漸層斜坡從中心沿漸層軸開始的位置（使用漸層變形工具拖曳三角形）
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	文字在路徑上的位置：其對齊方式決定從此處開始、置中還是在此結束
+	Where to search	搜尋位置
+	Where Ánima's documents and files are on this computer	Ánima 的文件與檔案在此電腦上的位置
+	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	以先到者為準。0 表示僅按時間。副本在背景寫入，因此繪製不會等待。
+	White text on black, a yellow focus and selection colour, outlined controls.	黑底白字，焦點與選取顏色為黃色，控制項帶輪廓。
+	Whole word	全字匹配
+	Width Profile	寬度曲線
+	Width at Point	節點處寬度
+	Window controls	視窗控制項
+	Window graphics	視窗圖形
+	Window grip: drag to dock this window	視窗抓手：拖曳以停駐此視窗
+	Window › Brush Library: every brush with a preview, and your own	視窗 › 筆刷庫：所有附預覽的筆刷以及你自己的筆刷
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Windows 自身的圖形：若視窗閃爍或變黑，可嘗試其他選項。
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	無筆時：繪製越快，筆觸越細，如同輕按的筆一樣
+	Working…	正在處理…
+	Workspace “{name}” deleted	已刪除工作區「{name}」
+	Workspace “{name}” reset	已重設工作區「{name}」
+	Workspace “{name}” saved	已儲存工作區「{name}」
+	Workspace “{old}” renamed “{new}”	工作區「{old}」已重新命名為「{new}」
+	Wrap	換行
+	Wrap lines at a fixed width; off, each paragraph stays on one line	依固定寬度換行；關閉則每個段落保持一行
+	Write your filter presets to a file, to use on another computer	將濾鏡預設寫入檔案，以便在其他電腦上使用
+	Writes your brushes to a brush set file, to use on another computer	將你的筆刷寫入筆刷集檔案，以便在其他電腦上使用
+	X translation	X 平移
+	Y translation	Y 平移
+	You can add Ánima to the applications menu any time in Preferences › About.	你可隨時在 偏好設定 › 關於 中將 Ánima 新增到應用程式選單。
+	You have unsaved changes.	你有未儲存的變更。
+	You have {n} presets, the most there can be: delete one first	你已有 {n} 個預設，已達上限：請先刪除一個
+	You're up to date.	已是最新版本。
+	Your brush. Right-click to rename, export or delete it.	你的筆刷。右鍵點擊可重新命名、匯出或刪除。
+	Your brushes	你的筆刷
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	你自己的範本儲存在電腦上的一個資料夾中：請在桌面版應用程式中儲存。
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	你的範本儲存在電腦上的一個資料夾中：請使用桌面版應用程式（內建範本在此可用）
+	Zoom Camera	縮放攝影機
+	Zoom at the cursor	以游標處為中心縮放
+	Zoom in / out	放大／縮小
+	Zoom to fit	縮放以符合
+	actions	動作
+	autosaved {when}	自動儲存於 {when}
+	blank keyframe	空白關鍵影格
+	broken tween	損壞的補間
+	built in	內建
+	by {author} · {id} · {size} KB	作者 {author} · {id} · {size} KB
+	cache {frames} fr · {size} MB · {hit}% hit	快取 {frames} 個影格 · {size} MB · 命中率 {hit}%
+	cancelling	正在取消
+	changes	變更
+	classic tween	傳統補間
+	could not open {path}: {e}	無法開啟 {path}：{e}
+	could not start sound ({error})	無法啟動聲音（{error}）
+	could not write the user guide to {path}: {e}	無法將使用者指南寫入 {path}：{e}
+	dots are round	圓點為圓形
+	early alpha	早期 alpha 版
+	fixed	固定
+	frame {number}	影格 {number}
+	in	入
+	in use	使用中
+	instance name	實例名稱
+	it is larger than {size} MB	超過 {size} MB
+	keyed	已設關鍵影格
+	keyframe	關鍵影格
+	keys stay (Shift)	保持鍵（Shift）
+	keys stretch	鍵拉伸
+	label “{label}”	標籤「{label}」
+	macOS	macOS
+	macOS did not allow replacing Ánima. Allow it in System Settings › Privacy & Security › App Management, then try again.	macOS 不允許取代 Ánima。請在 系統設定 › 隱私權與安全性 › App 管理 中允許後再試一次。
+	memory only	僅記憶體
+	missing bitmap	遺失的點陣圖
+	mixed	混合
+	motion tween	運動補間
+	moving between fields	在欄位之間移動
+	no frame	無影格
+	no limit	無限制
+	no name	無名稱
+	no settings folder on this system	此系統上沒有設定資料夾
+	no sound output device	沒有聲音輸出裝置
+	none	無
+	not saved yet (File › Save)	尚未儲存（檔案 › 儲存）
+	not selected	未選取
+	not used	未使用
+	nothing (not a key)	無（非鍵）
+	nothing to erase there	那裡沒有可擦除的內容
+	of {frames}	共 {frames} 個影格
+	other	其他
+	panning with any tool	使用任意工具平移
+	paused	已暫停
+	play / stop	播放／停止
+	played once	已播放一次
+	playing	播放中
+	quitting	正在結束
+	render {ms} ms · tiles {ready}/{needed}	渲染 {ms} ms · 圖塊 {ready}/{needed}
+	render {ms} ms · {renderer} · tiles {ready}/{needed}	渲染 {ms} ms · {renderer} · 圖塊 {ready}/{needed}
+	selected	已選取
+	shape tween	形狀補間
+	sound	聲音
+	stopped	已停止
+	the browser could not read it	瀏覽器無法讀取它
+	the browser didn't open {url}	瀏覽器未能開啟 {url}
+	the browser's storage for this site is full (documents with large images or sounds may not fit)	此網站在瀏覽器中的儲存空間已滿（含大型圖像或聲音的文件可能無法儲存）
+	the command palette	命令面板
+	the shortcut editor	快速鍵編輯器
+	the sound device has no usable format ({error})	聲音裝置沒有可用格式（{error}）
+	the sound device stopped working	聲音裝置已停止運作
+	the sound device wants {format} samples, which Ánima doesn't write yet	聲音裝置需要 {format} 取樣，而 Ánima 尚不支援寫入
+	the web version of Ánima has no sound output yet	Ánima 網頁版尚無聲音輸出
+	these files	這些檔案
+	this action	此動作
+	this browser keeps no storage for the site (private browsing?)	此瀏覽器未為該網站保留儲存空間（是否為隱私瀏覽？）
+	this browser's storage for this site	此瀏覽器為該網站提供的儲存空間
+	this build of Ánima has no sound output	此版本的 Ánima 沒有聲音輸出
+	this page has no window	此頁面沒有視窗
+	to	到
+	undo {steps} · {size} MB	復原 {steps} · {size} MB
+	web browser	網頁瀏覽器
+	written to Output	已寫入輸出
+	{action} shortcut {key}	{action} 快速鍵 {key}
+	{action}: back to the default	{action}：已還原為預設值
+	{action}: key removed	{action}：已移除快速鍵
+	{action}: {key}	{action}：{key}
+	{action}: {key} (removed from {other})	{action}：{key}（已從 {other} 移除）
+	{axis} guide {n} position	{axis} 參考線 {n} 位置
+	{bits}-bit	{bits} 位元
+	{channel}: click to add a volume point	{channel}：點擊新增音量節點
+	{command}\nSelect something to align	{command}\n選取要對齊的物件
+	{description} (plug-in · .{ext})	{description}（外掛程式 · .{ext}）
+	{description} · {fps} fps	{description} · {fps} fps
+	{detail} · locked	{detail} · 已鎖定
+	{done}. Left out {file}: {why}	{done}。已略過 {file}：{why}
+	{family} {direction}	{family} {direction}
+	{filter} (off)	{filter}（關閉）
+	{filter} angle	{filter} 角度
+	{filter} blur X	{filter} 水平模糊
+	{filter} blur Y	{filter} 垂直模糊
+	{filter} colour	{filter} 顏色
+	{filter} colour stop {stop} at {at}%	{filter} 色彩停駐點 {stop}，位於 {at}%
+	{filter} colour stop {stop} at {at}% (fixed)	{filter} 色彩停駐點 {stop}，位於 {at}%（已釘選）
+	{filter} distance	{filter} 距離
+	{filter} gradient: add a colour stop	{filter} 漸層：新增色彩停駐點
+	{filter} highlight colour	{filter} 亮部顏色
+	{filter} knockout	{filter} 挖空
+	{filter} quality {quality}	{filter} 品質 {quality}
+	{filter} shadow colour	{filter} 陰影顏色
+	{filter} stop colour	{filter} 停止顏色
+	{filter} stop position	{filter} 停止位置
+	{filter} strength	{filter} 強度
+	{filter} type {kind}	{filter} 類型 {kind}
+	{filter}: {property}	{filter}：{property}
+	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} 中已有「{name}」；新元件將命名為「{becomes}」。
+	{format} output name	{format} 輸出名稱
+	{fps} fps	{fps} fps
+	{frames}: {what}	{frames}：{what}
+	{hex}, a document swatch	{hex}，文件色票
+	{instance} ({bitmap})	{instance}（{bitmap}）
+	{instance} ({symbol})	{instance}（{symbol}）
+	{key} could not be moved.	{key} 無法移動。
+	{key} is already used by {action}.	{key} 已被 {action} 使用。
+	{key} is kept for {purpose}; choose another key.	{key} 保留給 {purpose}；請選擇其他快速鍵。
+	{kind} · {frames}	{kind} · {frames}
+	{kind}: {row}	{kind}：{row}
+	{kind}: {row}, closed	{kind}：{row}，已關閉
+	{kind}: {row}, open	{kind}：{row}，已開啟
+	{kind}: {symbol}	{kind}：{symbol}
+	{layer} holds an armature: drop on another layer	{layer} 包含骨架：請放到其他圖層上
+	{layer} is a folder: drop on one of its layers	{layer} 是資料夾：請放到其中一個圖層上
+	{layer} is locked: unlock it to drop onto it	{layer} 已鎖定：請先解鎖再放置
+	{layer} is the camera layer: drop on a layer below it	{layer} 是攝影機圖層：請放到其下方的圖層上
+	{level} % at {time} · drag to move, right-click to delete	{level}%，位於 {time} · 拖曳可移動，右鍵點擊可刪除
+	{name} (button)	{name}（按鈕）
+	{name} (graphic)	{name}（圖形）
+	{name} (main timeline)	{name}（主時間軸）
+	{name} (missing)	{name}（遺失）
+	{name} (movie clip)	{name}（影片剪輯）
+	{name} (scene {number} of {count})	{name}（場景 {number}/{count}）
+	{name} ({hex}), a document swatch	{name}（{hex}），文件色票
+	{name} ({kind})	{name}（{kind}）
+	{name} ({secs} s) is in the Library. Select a keyframe and pick it under Sound in Properties.	{name}（{secs} 秒）已在庫中。選取一個關鍵影格，並在屬性的聲音下選取它。
+	{name} ({secs} s) is on a new layer from frame {frame}. Set its sync in Properties. {undo} to undo.	{name}（{secs} 秒）已從影格 {frame} 起位於新圖層上。請在屬性中設定其同步。按 {undo} 復原。
+	{name} brush	{name} 筆刷
+	{name} folder row	{name} 資料夾列
+	{name} · armature layer	{name} · 骨架圖層
+	{name} · camera layer	{name} · 攝影機圖層
+	{name} · folder	{name} · 資料夾
+	{name} · guide layer	{name} · 參考線圖層
+	{name} · layer	{name} · 圖層
+	{name} · mask layer	{name} · 遮罩圖層
+	{name} · masked layer	{name} · 被遮罩圖層
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter 選取，Esc 返回舞台
+	{name} · {what}	{name} · {what}
+	{name} — {undo} to undo	{name} — 按 {undo} 復原
+	{name}, missing	{name}，遺失
+	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}：關閉\n拖曳的節點與選取範圍會貼附到 10 像素內的節點、線條與填色邊緣。
+	{name}: on\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}：開啟\n拖曳的節點與選取範圍會貼附到 10 像素內的節點、線條與填色邊緣。
+	{name}: {message} — {undo} to undo	{name}：{message} — 按 {undo} 復原
+	{os} · settings stored in {place}	{os} · 設定儲存於 {place}
+	{panel} (floating)	{panel}（浮動）
+	{panel} panel menu	{panel} 面板選單
+	{panel} · {next} for the next panel	{panel} · 按 {next} 切換到下一個面板
+	{path} is no longer there	{path} 已不存在
+	{path} · button	{path} · 按鈕
+	{path} · movie clip	{path} · 影片剪輯
+	{path}, beside the document once it is saved	{path}，儲存文件後將位於文件旁邊
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}，影格 {frame}
+	{plugin}: {reason}	{plugin}：{reason}
+	{property} curve: Left and Right move the picked keys a frame	{property} 曲線：左右方向鍵可將所選關鍵影格移動一個影格
+	{property} ease	{property} 緩動
+	{property} has no keyframes: it stays {value}. Click ◇ or drag its value to key it here.	{property} 沒有關鍵影格：保持 {value}。點擊 ◇ 或拖曳其值可在此設定關鍵影格。
+	{property} keyframe at frame {frame}	影格 {frame} 處的 {property} 關鍵影格
+	{property} · keyed	{property} · 已設關鍵影格
+	{report} Save to keep it as an Ánima document.	{report} 儲存以將其保留為 Ánima 文件。
+	{row}\nDouble-click to go there	{row}\n雙擊前往該處
+	{row} · has selected artwork	{row} · 包含所選畫面
+	{seconds} s · {khz} kHz mono · {format}	{seconds} 秒 · {khz} kHz 單聲道 · {format}
+	{seconds} s · {khz} kHz stereo · {format}	{seconds} 秒 · {khz} kHz 立體聲 · {format}
+	{shared}; and on a device of its own: {e}	{shared}；並在其自身裝置上：{e}
+	{shown} of {total}	第 {shown} 個，共 {total} 個
+	{tool} tool	{tool} 工具
+	{undo} to undo.	按 {undo} 復原。
+	{version} is available.	{version} 可用。
+	{what}, {field}, {place}	{what}，{field}，{place}
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	Ánima 無法使用此電腦的顯示卡驅動程式開啟視窗（{why}）。更新顯示卡驅動程式通常可以解決問題。
+	Ánima couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	Ánima 無法使用此電腦的顯示卡驅動程式開啟視窗（{why}）。更新顯示卡驅動程式通常可以解決問題。如果仍不行，請將此檔案附在錯誤回報中：{log}
+	Ánima couldn't start	Ánima 無法啟動
+	Ánima document	Ánima 文件
+	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima 是 Nodalia 應用程式。採用 MIT 或 Apache 2.0 授權的自由軟體。
+	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima 是自由軟體：可選擇 MIT 或 Apache-2.0。
+	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima 已位於你的應用程式選單中，並可開啟 .anima、.fla 與 .xfl 檔案。偏好設定 › 關於 可將其移除。
+	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima 可開啟 .anima、.fla 與 .xfl 文件，並可匯入 SVG 繪圖、PNG 與 JPEG 圖像，以及 WAV、Ogg 與 MP3 聲音
+	Ánima opens one document at a time; drop the others on their own	Ánima 一次只能開啟一個文件；請將其他文件分別拖放
+	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima 會先嘗試此電腦上的最佳方式，若某種方式不可用則嘗試下一種。
+	Ánima {version}	Ánima {version}
+	Ánima: Apache License 2.0	Ánima：Apache License 2.0
+	Ánima: MIT License	Ánima：MIT License
+	“{id}” isn't installed here: Test Movie says so and plays on.	此處未安裝「{id}」：測試影片會提示並繼續播放。
+	… older steps freed (memory budget)	……已釋放較早的步驟（記憶體預算）
+button state	Hit	點擊
+button state	Over	懸停
+left channel	L	左
+right channel	R	右
+@plural	+{n} more|+{n} more	還有 {n} 項
+@plural	Added {n} file to the Library|Added {n} files to the Library	已將 {n} 個檔案新增到庫
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	已將 {n} 個檔案新增到庫中的「{folder}」
+@plural	An action can have up to {n} key.|An action can have up to {n} keys.	一個動作最多可有 {n} 個鍵
+@plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	已將所選點陣圖填色套用到 {n} 個形狀。按 {undo} 復原。
+@plural	Applied the picked fill {color} to {n} shape. {undo} to undo.|Applied the picked fill {color} to {n} shapes. {undo} to undo.	已將所選填色 {color} 套用到 {n} 個形狀。按 {undo} 復原。
+@plural	Applied the picked line {color}, {width} px to {n} shape. {undo} to undo.|Applied the picked line {color}, {width} px to {n} shapes. {undo} to undo.	已將所選線條 {color}，{width} px 套用到 {n} 個形狀。按 {undo} 復原。
+@plural	Applied the picked linear gradient to {n} shape. {undo} to undo.|Applied the picked linear gradient to {n} shapes. {undo} to undo.	已將所選線性漸層套用到 {n} 個形狀。按 {undo} 復原。
+@plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	已將所選徑向漸層套用到 {n} 個形狀。按 {undo} 復原。
+@plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	自動儲存於 {when} · {n} 個影格
+@plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	自動儲存於 {when} · {n} 個影格 · {scenes} 個場景
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	已清除 {n} 條參考線。按 {undo} 復原。
+@plural	Cleared {n} keyframe — {undo} to undo|Cleared {n} keyframes — {undo} to undo	已清除 {n} 個關鍵影格 — 按 {undo} 復原
+@plural	Cleared {n} recent file|Cleared {n} recent files	已清除 {n} 個最近檔案
+@plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	點擊聲道以新增節點（最多 {max} 個），拖曳節點以塑造音量，右鍵點擊可刪除。共 {n} 個節點。
+@plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	已複製 {n} 個元素。原位貼上（{key}）會將其放回其關鍵影格。
+@plural	Copied {n} filter.|Copied {n} filters.	已複製 {n} 個濾鏡。
+@plural	Copied {n} frame|Copied {n} frames	已複製 {n} 個影格
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	已複製 {n} 個影格 — 按 {undo} 復原
+@plural	Curved · {n} segment|Curved · {n} segments	曲線 · {n} 段
+@plural	Custom ({n} point)|Custom ({n} points)	自訂（{n} 個節點）
+@plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	已從標記之間的影格中剪下 {n} 個元素。按 {undo} 復原。
+@plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	已剪下 {n} 個影格 — 按 {undo} 復原
+@plural	Delete Point|Delete Points	刪除節點
+@plural	Deleted {n} element on the frames between the markers. {undo} to undo.|Deleted {n} elements on the frames between the markers. {undo} to undo.	已刪除標記之間的影格上的 {n} 個元素。按 {undo} 復原。
+@plural	Deleted {n} element — {undo} to undo|Deleted {n} elements — {undo} to undo	已刪除 {n} 個元素 — 按 {undo} 復原
+@plural	Deleted {n} point from the motion path. {undo} to undo.|Deleted {n} points from the motion path. {undo} to undo.	已從運動路徑中刪除 {n} 個節點。按 {undo} 復原。
+@plural	Deleted {n} point from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.|Deleted {n} points from the motion path; its ends stay, as they are where the motion starts and ends. {undo} to undo.	已從運動路徑中刪除 {n} 個節點；其兩端保留，因為它們是運動的起點與終點。按 {undo} 復原。
+@plural	Deleted {n} point. {undo} to undo.|Deleted {n} points. {undo} to undo.	已刪除 {n} 個節點。按 {undo} 復原。
+@plural	Deleted {n} point; kept {kept} where three or more lines meet. {undo} to undo.|Deleted {n} points; kept {kept} where three or more lines meet. {undo} to undo.	已刪除 {n} 個節點；在三條或更多線條相交處保留了 {kept} 個。按 {undo} 復原。
+@plural	Doesn't run: {n} problem|Doesn't run: {n} problems	無法執行：{n} 個問題
+@plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	已擦除影格 {frame} 上的所有內容（{n} 個元素）。按 {undo} 復原。
+@plural	Exported {n} frame to {path} ({columns}×{rows} grid) and its frame map {map}|Exported {n} frames to {path} ({columns}×{rows} grid) and its frame map {map}	已將 {n} 個影格匯出到 {path}（{columns}×{rows} 網格）及其影格對照表 {map}
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	已匯出 {path}（{n} 個影格，{kb} KB）。
+@plural	Exported {path} ({n} frame, {kb} KB): open it in a web browser.|Exported {path} ({n} frames, {kb} KB): open it in a web browser.	已匯出 {path}（{n} 個影格，{kb} KB）：請在網頁瀏覽器中開啟。
+@plural	Exported {path} ({n} frame, {layers} layers).|Exported {path} ({n} frames, {layers} layers).	已匯出 {path}（{n} 個影格，{layers} 個圖層）。
+@plural	Folder · {n} item|Folder · {n} items	資料夾 · {n} 項
+@plural	Folder · {n} layer|Folder · {n} layers	資料夾 · {n} 個圖層
+@plural	Group of {n} item|Group of {n} items	{n} 項的群組
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	已將 {n} 個運動補間合併為一個 — 按 {undo} 復原
+@plural	Moved {frames} {n} layer down — {undo} to undo|Moved {frames} {n} layers down — {undo} to undo	已將 {frames} 的 {n} 個圖層下移 — 按 {undo} 復原
+@plural	Moved {frames} {n} layer up — {undo} to undo|Moved {frames} {n} layers up — {undo} to undo	已將 {frames} 的 {n} 個圖層上移 — 按 {undo} 復原
+@plural	Moved {n} frame by {by} — {undo} to undo|Moved {n} frames by {by} — {undo} to undo	已將 {n} 個影格移動 {by} — 按 {undo} 復原
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	已將 {n} 個屬性關鍵影格移動 {by} 個影格 — 按 {undo} 復原
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	已移動 {n} 個屬性關鍵影格 — 按 {undo} 復原
+@plural	Paste {n} Filter|Paste {n} Filters	貼上 {n} 個濾鏡
+@plural	Pasted in place onto {n} keyframe. {undo} to undo.|Pasted in place onto {n} keyframes. {undo} to undo.	已原位貼上到 {n} 個關鍵影格。按 {undo} 復原。
+@plural	Pasted {n} frame — {undo} to undo|Pasted {n} frames — {undo} to undo	已貼上 {n} 個影格 — 按 {undo} 復原
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	已在影格 {frame} 將 {n} 個檔案放到 {layer} 上 — 按 {undo} 復原
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	已在影格 {frame} 的新關鍵影格中將 {n} 個檔案放到 {layer} 上 — 按 {undo} 復原
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	已在影格 {frame} 將 {n} 個檔案放到 {layer} 上，位於檢視中央 — 按 {undo} 復原
+@plural	Plays its {n}-frame timeline on a loop from when it appears.|Plays its {n}-frame timeline on a loop from when it appears.	自出現時起循環播放其 {n} 個影格的時間軸。
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	發佈在 {n} 種格式後已取消
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	發佈已開啟的 {n} 種格式
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	已發佈 {n} 種格式（{files} 個檔案）
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	已發佈 {n} 種格式；{failed} 種失敗。報告中說明了原因。
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	已發佈 {n} 種格式；{skipped} 種已略過（見報告）
+@plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	已移除 {n} 個影格 — 按 {undo} 復原
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	已取代 {n} 處 — 按 {undo} 復原
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	已取代 {n} 處，保留 {skipped} 處原樣 — 按 {undo} 復原
+@plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	將 {n} 個已變更的快速鍵重設為預設值？
+@plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	已選取標記之間的影格上的 {n} 個元素
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	舞台 · {tool} 工具 · 影格 {frame} · 已選取 {n} 個元素
+@plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	舞台 · {tool} 工具 · 影格 {frame} · 已選取 {n} 個元素 {on_layers}
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	已將補間拉伸至 {n} 個影格，其關鍵影格依比例調整 — 按 {undo} 復原
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	該骨骼移動 {n} 個節點。按 {undo} 復原此筆觸。
+@plural	The first {n} result|The first {n} results	前 {n} 個結果
+@plural	The first {n} row|The first {n} rows	前 {n} 列
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	片段長 {n} 個影格 — 按 {undo} 復原
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	已從骨骼中取走 {n} 個節點；它跟隨 {bound} 個節點。
+@plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	循環播放其 {n} 個影格片段的串流
+@plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	串流，位於其 {n} 個影格片段內
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	循環至影片結束，開啟 {n} 個影格
+@plural	on {n} layer|on {n} layers	位於 {n} 個圖層上
+@plural	played {n} time|played {n} times	已播放 {n} 次
+@plural	used {n} time|used {n} times	已使用 {n} 次
+@plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{first}–{last}，共 {n} 個圖層
+@plural	{name} and {n} more|{name} and {n} more	{name} 等 {n} 項
+@plural	{n} command is scriptable with anima-cli|{n} commands are scriptable with anima-cli	{n} 個命令可透過 anima-cli 編寫腳本
+@plural	{n} day ago|{n} days ago	{n} 天前
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} 個緩動，位於緩動選單中
+@plural	{n} element|{n} elements	{n} 個元素
+@plural	{n} element in a new folder of {layers} layers with a mask.|{n} elements in a new folder of {layers} layers with a mask.	{n} 個元素位於新資料夾中，該資料夾包含 {layers} 個圖層及一個遮罩。
+@plural	{n} element in a new folder of {layers} layers with {masks} masks.|{n} elements in a new folder of {layers} layers with {masks} masks.	{n} 個元素位於新資料夾中，該資料夾包含 {layers} 個圖層及 {masks} 個遮罩。
+@plural	{n} element on a new layer.|{n} elements on a new layer.	{n} 個元素位於新圖層上。
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	影格 {frame} 上的 {n} 個元素
+@plural	{n} element {on_layers}|{n} elements {on_layers}	{n} 個元素 {on_layers}
+@plural	{n} engine command — all available headless via anima-cli.|{n} engine commands — all available headless via anima-cli.	{n} 個引擎命令，均可透過 anima-cli 無介面使用。
+@plural	{n} file|{n} files	{n} 個檔案
+@plural	{n} format on|{n} formats on	已開啟 {n} 種格式
+@plural	{n} frame|{n} frames	{n} 個影格
+@plural	{n} frame before and after the playhead|{n} frames before and after the playhead	播放頭前後各 {n} 個影格
+@plural	{n} frame script doesn't run|{n} frame scripts don't run	{n} 個影格腳本未執行
+@plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} 個影格 · {secs} 秒
+@plural	{n} h ago|{n} h ago	{n} 小時前
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} 個鍵 · {by} 個影格 → 影格 {frame}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	{name} 上的 {n} 個關鍵影格片段
+@plural	{n} line|{n} lines	{n} 行
+@plural	{n} min ago|{n} min ago	{n} 分鐘前
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	另有 {n} 個元素未列出：請在舞台上選取，或使用全選或尋找
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	另有 {n} 個片段未列出：可用 , 與 . 或 Home 與 End 前往
+@plural	{n} plug-in installed|{n} plug-ins installed	已安裝 {n} 個外掛程式
+@plural	{n} plug-in installed; {failed} could not be loaded|{n} plug-ins installed; {failed} could not be loaded	已安裝 {n} 個外掛程式；{failed} 個無法載入
+@plural	{n} point|{n} points	{n} 個節點
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} 個節點現在只跟隨此骨骼；它移動 {bound} 個節點。
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} 個節點現在與該骨骼共用；它移動 {bound} 個節點。
+@plural	{n} result|{n} results	{n} 個結果
+@plural	{n} row|{n} rows	{n} 列
+@plural	{n} second|{n} seconds	{n} 秒
+@plural	{n} silenced this session|{n} silenced this session	本次工作階段已靜音 {n} 個
+@plural	{n} unused item selected|{n} unused items selected	已選取 {n} 個未使用的項目
+@plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} 個關鍵影格
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · 已選取 {n} 個元素
+@plural	Ánima didn't close properly last time. This document had changes that weren't saved:|Ánima didn't close properly last time. These documents had changes that weren't saved:	Ánima 上次未正常關閉。此文件有未儲存的變更：
+	? Help for {panel}	? {panel} 說明
+	A bone ends on another symbol instance or a shape: release over the one it should move.	骨骼的末端位於另一個元件實例或形狀上：請在應移動的物件上放開。
+	A solid colour, from clear to opaque	純色，從透明到不透明
+	Add from File…	從檔案新增…
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	已新增從形狀到實例的骨骼：實例會跟隨形狀的骨骼。用選取工具拖曳骨骼或實例，可一起擺姿勢。按 {undo} 復原。
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	已為形狀新增骨骼：形狀整體移動。從形狀內的此骨骼末端拖曳，可為其新增獨立的骨骼。按 {undo} 復原。
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	已新增骨骼。用選取工具拖曳骨骼或實例，可為骨架擺姿勢。按 {undo} 復原。
+	Added “{name}” to your commands	已將「{name}」新增到你的命令中
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close Ánima to turn it off.	助理可透過此電腦上的控制連接埠編輯此文件。其編輯會立即顯示在此並可像你自己的編輯一樣復原。以 --control 啟動；關閉 Ánima 即可停用。
+	Built on AniCraft, by the ArtCraft Team and its contributors.	基於 AniCraft 建置，由 ArtCraft Team 及其貢獻者開發。
+	Built-in Presets	內建預設
+	Character position	字元位置
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	點擊返回此步驟 · Ctrl+點擊可將其選為「另存為命令」的步驟，Shift+點擊可選取範圍
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	色彩停駐點 {stop}/{count}，位於 {at}%，透明度 {alpha}%
+	Command {n}	命令 {n}
+	Copied from Ánima	已從 Ánima 複製
+	Copy a saved command someone shared into your commands	將別人分享的已儲存命令複製到你的命令中
+	Ctrl+click steps to save them as a command	Ctrl+點擊步驟可將其儲存為命令
+	Delete this saved command's file (asks first)	刪除此已儲存命令的檔案（會先詢問）
+	Deleted “{name}”	已刪除「{name}」
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	拖曳可選取影格。要移動關鍵影格，請先點擊它，然後拖曳。
+	Each object's centre	每個物件的中心
+	Each object's own point	每個物件自身的點
+	Each selected object turns, scales and skews about the centre of its own box	每個所選物件圍繞其自身邊框的中心旋轉、縮放與傾斜
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	每個所選物件在其所在位置旋轉、縮放與傾斜：元件或群組圍繞其註冊點，其他物件圍繞其中心
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	每一步是填色顏色的一條色帶，越往外越淡。在無輪廓的填色上效果最佳。
+	Expand Fill	擴張填色
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	填色顏色：點擊以選取顏色及其透明度。漸層的每個停駐點各有其顏色。
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	填色：點擊以設定其顏色及透明度，或設定漸層或點陣圖填色
+	First-line indent	首行縮排
+	Give it a key in Keyboard Shortcuts	在鍵盤快速鍵中為其設定一個鍵
+	Help for This	此項說明
+	Hide all layers	隱藏所有圖層
+	Holds each key until the next one (no ease)	保持每個鍵直到下一個鍵（無緩動）
+	How far the fill's edge moves, in stage pixels	填色邊緣移動的距離（舞台像素）
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	柔化邊緣由多少條色帶組成：越多越平滑，但需繪製的形狀也越多
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	圖層在影片及每次匯出中的顯示強度。其畫面一同淡化，因此重疊部分不會互相透出；資料夾會淡化其中的圖層
+	How wide the soft edge is, in stage pixels	柔化邊緣的寬度（舞台像素）
+	Indent	縮排
+	Inset	內縮
+	It runs on whatever is selected when you choose it in the Commands menu.	在命令選單中選擇它時，將作用於所選內容。
+	Keep the picked steps as a command in the Commands menu, to run on any selection	將所選步驟儲存為命令選單中的命令，可作用於任意選取範圍
+	Layer opacity	圖層不透明度
+	Layer opacity (percent)	圖層不透明度（百分比）
+	Left margin	左邊界
+	Lock all layers	鎖定所有圖層
+	Lock scale	鎖定縮放
+	Main menu	主選單
+	Manage Saved Commands	管理已儲存命令
+	Move “{name}” down	將「{name}」下移
+	Move “{name}” up	將「{name}」上移
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	尚無已儲存命令。在歷史面板中選取步驟（Ctrl+點擊），然後「另存為命令」：它們將作為一個復原步驟在選取範圍上再次執行。
+	No saved commands yet: pick steps in the History panel and Save As Command	尚無已儲存命令：在歷史面板中選取步驟，然後「另存為命令」
+	Number of steps	步驟數
+	Opened the user guide at “{section}”	已在「{section}」處開啟使用者指南
+	Opened the user guide's search in your browser	已在瀏覽器中開啟使用者指南的搜尋
+	Or click anything on the stage to take its colour.	或點擊舞台上的任一物件以取得其顏色。
+	Pasted image	已貼上圖像
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	已貼上複製的圖片（{w} × {h} px）— 按 {undo} 復原
+	Pick for Save As Command	選取以用於「另存為命令」
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	請先選取要儲存的步驟：在歷史面板中 Ctrl+點擊（Shift+點擊可選取範圍）。
+	Picked {colour} from the stage.	已從舞台取得 {colour}。
+	Pivot	樞紐
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	已開啟透過攝影機預覽，但攝影機圖層已隱藏。請顯示該圖層以透過它檢視。
+	Put the transformation point back at the centre	將變形原點放回中心
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another Ánima already open with remote control?	遠端控制已關閉：連接埠 {port} 已被占用或不允許使用（{reason}）。是否已有另一個開啟了遠端控制的 Ánima？
+	Remote control is off: {reason}	遠端控制已關閉：{reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANIMA_CONTROL_TOKEN for the assistant.	遠端控制已開啟，但其權杖無法儲存（{reason}）；請為助理設定 ANIMA_CONTROL_TOKEN。
+	Remote control on (port {port})	遠端控制已開啟（連接埠 {port}）
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	移除該骨骼及其下方的骨骼；它們所移動的內容保留在原位，位於各自的圖層上
+	Rename “{name}”	重新命名「{name}」
+	Reset Workspace	重設工作區
+	Reset transformation point	重設變形原點
+	Resize the layer names and the frames	調整圖層名稱與影格的大小
+	Right margin	右邊界
+	Run it on the selection (one undo step)	在選取範圍上執行（一個復原步驟）
+	Run “{name}”	執行「{name}」
+	Save As Command	另存為命令
+	Save As Command…	另存為命令…
+	Saved command name	已儲存命令名稱
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	已儲存的命令儲存在電腦上的一個資料夾中：請在桌面版應用程式中儲存。
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	已儲存的命令是小型 JSON 檔案：傳送即可分享；命令 › 執行命令… 可在不新增的情況下執行檔案。
+	Saved “{name}”: find it at the end of the Commands menu	已儲存「{name}」：可在命令選單末尾找到
+	Search the User Guide	搜尋使用者指南
+	Shortcut for “{name}”	「{name}」的快速鍵
+	Shortcut…	快速鍵…
+	Show all layers	顯示所有圖層
+	Show all layers as artwork	以畫面形式顯示所有圖層
+	Show all layers as outlines	以輪廓形式顯示所有圖層
+	Show the built-in preset {name}	顯示內建預設 {name}
+	Soften Fill Edges	柔化填色邊緣
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	在形狀內部或元件實例上開始一根骨骼，並拖曳到其移動的實例或形狀。
+	Steps	步驟
+	Stop {n}	停止點 {n}
+	Stroke colour: click to pick the colour and how clear it is	筆觸顏色：點擊以選取顏色及其透明度
+	Stroke width: drag all the way down for a hairline	筆觸寬度：向下拖曳到底可得到細線
+	Text: at the caret	文字：位於插入點
+	The characters differ here; it shows the first one's. A change applies to all of them	所選字元在此處各不相同；此處顯示第一個的值。變更將套用於所有字元
+	The copied picture could not be pasted: {error}	無法貼上複製的圖片：{error}
+	The fill grows by the distance; its corners round	填色依距離擴張；其角變為圓角
+	The fill shrinks by the distance; its corners stay sharp	填色依距離收縮；其角保持銳利
+	The selected objects turn, scale and skew together, as one arrangement	所選物件作為一個整體一同旋轉、縮放與傾斜
+	The soft edge is added round the fill	柔化邊緣新增在填色周圍
+	The soft edge is taken from the fill, which keeps its size	柔化邊緣從填色內部取出，填色的大小保持不變
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	變形原點（自由變形顯示的白色圓圈）：此實例在舞台上、此處及補間中圍繞其旋轉、縮放與傾斜的中心。可用自由變形拖曳圓圈，或在此處設定。
+	The whole selection	整個選取範圍
+	Transform about	變形基準
+	Transformation origin: {mode}.	變形原點：{mode}。
+	Transformation point X	變形原點 X
+	Transformation point Y	變形原點 Y
+	Type on the stage (or double-click the text); select characters to style them on their own	在舞台上輸入（或雙擊文字）；選取字元即可單獨為其設定樣式
+	Unlock all layers	解除鎖定所有圖層
+	Unpick Step	取消選取步驟
+	Unpick every step	取消選取所有步驟
+	Untick one to hide it from this menu	取消勾選即可將其從此選單中隱藏
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	多個所選物件的變形基準。在快速鍵編輯器中為 修改 › 變形 › 下一個變形原點 設定快速鍵，即可用鍵盤變更。
+	What several selected objects are transformed about. {key} moves to the next choice.	多個所選物件的變形基準。{key} 切換到下一個選項。
+	Where the characters link to in SVG and other exports; empty for no link	字元在 SVG 及其他匯出中連結到的位置；留空則無連結
+	Yours	你的
+	Zoom presets	縮放預設
+	can't be kept: {why}	無法保留：{why}
+	https://…	https://…
+	{file} isn't a saved command: {why}	{file} 不是已儲存的命令：{why}
+	{filter}: {colour}	{filter}：{colour}
+	{filter}: {colour} · {channel}	{filter}：{colour} · {channel}
+	{name} — Edited	{name} — 已編輯
+	{row} · {percent} % opacity	{row} · 不透明度 {percent}%
+	…	…
