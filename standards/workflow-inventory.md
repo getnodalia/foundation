@@ -4,7 +4,7 @@ Run these commands from a trusted Foundation checkout. They read workflow text w
 
 ```sh
 python3 -m scripts.workflow_inventory ../app ../library
-python3 -m scripts.workflow_inventory --github > inventory.json
+python3 -m scripts.workflow_inventory --github --registry status/quality/registry.toml > inventory.json
 python3 -m scripts.workflow_inventory --check ../app
 ```
 
@@ -15,3 +15,5 @@ The JSON array records workflow counts, filenames declaring pull requests or pus
 The scanner recognizes conventional block event keys, inline event names and short lists, plus line-oriented `uses` entries. It does not interpret YAML aliases, job conditions, path filters, branch protections or execution results. Verify the actual runs for the proposed commit and use actionlint before merging. For code-level checks on local projects, run `scripts/quality_scan.py` separately.
 
 By default findings are informational. With `--check`, findings return 1. Incomplete inventories or invalid inputs return 2. A failed collection emits no partial JSON. Review applicability per repository before enabling any required check.
+
+Pass `--registry` to check quality review coverage using Python 3.11 or newer. Repeat the flag to include an internal registry kept outside the public repository. Each file must pass the existing quality registry validator. A nonempty repository whose exact name is absent from all supplied registries receives `missing-quality-entry`. Check for renames and aliases before adding a record. The inventory never writes review dates or registers private projects in a public file.

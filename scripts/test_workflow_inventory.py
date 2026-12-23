@@ -88,3 +88,26 @@ jobs:
                 with contextlib.redirect_stdout(io.StringIO()) as output:
                     self.assertEqual(main([*args, str(root)]), expected)
                 self.assertEqual(json.loads(output.getvalue()), [audit("app", remote["app"])])
+
+    def test_public_and_internal_registry_coverage(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "app"
+            folder = root / ".github/workflows"
+            folder.mkdir(parents=True)
+            (folder / "ci.yml").write_text("on: [pull_request, push]\n")
+            public = Path(tmp) / "public.toml"
+            internal = Path(tmp) / "internal.toml"
+            fields = 'next_review = "2027-01-01"\nreal_files = "pending"\n'
+            public.write_text("[app.other]\n" + fields)
+            internal.write_text("[app.app]\n" + fields)
+            args = ["--check", str(root), "--registry", str(public)]
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                self.assertEqual(main(args), 1)
+            self.assertEqual(json.loads(out.getvalue())[0]["issues"], ["missing-quality-entry"])
+            args.extend(["--registry", str(internal)])
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(main(args), 0)
+            internal.write_text("[app.app]\n")
+            with contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(main(args), 2)
+                self.assertEqual(out.getvalue(), "")

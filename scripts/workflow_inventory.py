@@ -5,8 +5,10 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import tomllib
 
 from scripts.check_pins import SHA, USES
+from scripts.quality_due import validate
 from scripts.release_pins import inspect_caller
 
 QUERY = """
@@ -155,10 +157,26 @@ def audit(name, files):
     return row
 
 
+def registered(paths):
+    """Allow separate internal and public registries without writing either."""
+    names = set()
+    for path in paths:
+        with path.open("rb") as stream:
+            data = tomllib.load(stream)
+        if not isinstance(data.get("app"), dict) or not data["app"]:
+            raise ValueError(f"{path}: missing app tables")
+        errors = validate(data)
+        if errors:
+            raise ValueError(f"{path}: {errors[0]}")
+        names.update(data["app"])
+    return names
+
+
 def main(args=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--github", action="store_true", help="use gh to read visible getnodalia repos")
     cli.add_argument("--check", action="store_true", help="return 1 on any finding, including empty repos")
+    cli.add_argument("--registry", type=Path, action="append", help="compare against a quality registry (repeatable)")
     cli.add_argument("repos", nargs="*", type=Path, help="local checkout directories")
     opt = cli.parse_args(args)
     if opt.github == bool(opt.repos):
@@ -166,7 +184,12 @@ def main(args=None):
     try:
         repos = github() if opt.github else local(opt.repos)
         rows = [audit(name, files) for name, files in sorted(repos.items())]
-    except (OSError, ValueError, TypeError, KeyError, subprocess.SubprocessError) as error:
+        if opt.registry:
+            names = registered(opt.registry)
+            for row in rows:
+                if repos[row["repo"]] is not None and row["repo"] not in names:
+                    row["issues"].append("missing-quality-entry")
+    except (OSError, ValueError, TypeError, KeyError, AttributeError, subprocess.SubprocessError) as error:
         print(f"Inventory incomplete: {error}", file=sys.stderr)
         return 2
     print(json.dumps(rows, indent=2))
