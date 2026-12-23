@@ -81,7 +81,7 @@ Maturity is stated per area there (15 axes); here only the headline stage.
 | Toma | video editing, live production (planned) | audio production (Onda) | 0.7.0 |
 | Orbe | game engine, Rust engine in phases R0–R9, C++ editor kept until parity | general 3D art (Relieve) | 0.4.0-dev |
 | Onda | audio workstation | video (Toma), playback of a catalogue (Vinilo) | repository empty; **P** — [dossier](new-apps/onda.md) |
-| Relieve | 3D artistic creation | industrial CAD (Torno), game runtime (Orbe) | repository empty; **P** — [dossier](new-apps/relieve.md) |
+| Relieve | 3D artistic creation | industrial CAD (Torno), game runtime (Orbe) | 0.1.0 released 2026-12-23 (scenes, materials, path tracer, glTF/GLB/OBJ/STL/PLY); dossier [relieve.md](new-apps/relieve.md) predates it |
 
 ### Office, Enterprise, Development, personal
 
@@ -152,7 +152,7 @@ yet; the Evidence column says what exists.
 | Ágora ↔ Hito | signed webhook, `hito-client` | F | [enterprise-integration.md](enterprise-integration.md) |
 | Nexo → Ábaco → Torno → Vortia → Forja/Letra → Nexo | persistent references (ids, stale-ref states) | P | contract in [engineering-contracts.md](../standards/engineering-contracts.md); no end-to-end run |
 | Atlas → Forja, Vortia, Ábaco, Torno, Nexo | GeoPackage/GeoJSON/GeoTIFF/LandXML, CRS contract | P | [atlas.md](new-apps/atlas.md) |
-| Relieve ↔ Orbe, Pulso, Toma, Lienzo, Pluma | glTF/USD/EXR, shared scene contract | P | [relieve.md](new-apps/relieve.md) |
+| Relieve ↔ Orbe, Pulso, Toma, Lienzo, Pluma | glTF/GLB, PNG/EXR; tiers and conventions in [app-exchange.md](../standards/app-exchange.md) | P (Orbe glTF loader in progress) | [relieve.md](new-apps/relieve.md) |
 | Onda ↔ Toma, Pulso, Vinilo | WAV/BWF/AAF-lite, shared audio core | P | [onda.md](new-apps/onda.md) |
 
 ### Reference projects (section 21 of the directive)
