@@ -182,20 +182,31 @@ jobs:
             tag_exists=true
           fi
           resume=false
-          if [[ "$tag_exists" == true && "$(has_release)" == no ]]; then
-            tagged="$(gh api "repos/$REPO/commits/$TAG" --jq .sha)"
-            if [[ "$tagged" == "$SHA" ]]; then
-              resume=true
-              echo "$TAG is on this commit but has no release: an earlier run stopped halfway, carrying on."
+          # Read the body once on the tagged path. Keep stderr separate so a gh
+          # warning cannot become part of the comparison. Never cache across writes.
+          if [[ "$tag_exists" == true ]]; then
+            err="$(mktemp)"
+            if current="$(gh release view "$TAG" --repo "$REPO" --json body --jq .body 2>"$err")"; then
+              rm -f "$err"
+            elif grep -Fqx 'release not found' "$err"; then
+              rm -f "$err"
+              tagged="$(gh api "repos/$REPO/commits/$TAG" --jq .sha)"
+              if [[ "$tagged" == "$SHA" ]]; then
+                resume=true
+                echo "$TAG is on this commit but has no release: an earlier run stopped halfway, carrying on."
+              else
+                echo "::warning::$TAG is tagged on $tagged and has no release. Run that commit's release workflow again to finish it, or bump the version."
+                exit 0
+              fi
             else
-              echo "::warning::$TAG is tagged on $tagged and has no release. Run that commit's release workflow again to finish it, or bump the version."
+              rm -f "$err"
+              echo "::warning::Could not confirm $TAG's release state. No changes made."
+              exit 0
             fi
           fi
           if [[ "$tag_exists" == true && "$resume" == false ]]; then
-            # Notes written or corrected after the tag still reach its release, so the page never
-            # keeps a stub. Only the body changes: no tag, package or publish step runs.
-            if [[ -s "$notes" ]] && gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
-              current="$(gh release view "$TAG" --repo "$REPO" --json body --jq .body)"
+            # A notes refresh never triggers packaging.
+            if [[ -s "$notes" ]]; then
               if [[ "$current" != "$(cat "$notes")" ]]; then
                 if [[ -n "$NOTES_CHECK" ]] && ! bash "$NOTES_CHECK" "$TAG"; then
                   echo "::warning::$TAG's notes fail $NOTES_CHECK: its release text is left as it is."
