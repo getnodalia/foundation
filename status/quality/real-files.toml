@@ -1,0 +1,301 @@
+# What the real-file pass opens and how. Policy: ../../standards/maintenance.md, "Real files".
+# Read by scripts/real_files.py. The files themselves are never committed here: they are downloaded into a
+# scratch folder at the pinned commit. The licence is the one their repository states; a file with
+# doubtful rights is not used. Repositories with their own clean-room rules (AGENTS.md) win over this list.
+#
+# A job: `files` (patterns), `content` (command that prints or writes the content that is compared),
+# `save` and `save_as` (command and extension of the copy), and, when needed, `content_as`, `content_copy`,
+# `accept`, `accept_copy` (exit codes), `compare = false` (only that the copy opens), `ignore_keys`,
+# `unordered_keys`, `ignore_lines`, `skip_bytes` (what legitimately differs) and `in_place` (the file
+# names others beside it, so it is opened where it is; only for commands that do not write to it).
+
+schema = 1
+
+[source.poi]
+url = "https://github.com/apache/poi"
+pin = "bbf8426"
+licence = "Apache-2.0"
+files = "docx, doc, xlsx, pptx (test-data)"
+
+[source.python-docx]
+url = "https://github.com/python-openxml/python-docx"
+pin = "e454546"
+licence = "MIT"
+files = "docx"
+
+[source.python-pptx]
+url = "https://github.com/scanny/python-pptx"
+pin = "278b47b"
+licence = "MIT"
+files = "pptx"
+
+[source.tika]
+url = "https://github.com/apache/tika"
+pin = "724c585"
+licence = "Apache-2.0"
+files = "odt, rtf, docx"
+
+[source.simpleidml]
+url = "https://github.com/Starou/SimpleIDML"
+pin = "842ec1b"
+licence = "BSD-3-Clause"
+files = "idml"
+
+[source.pdfjs]
+url = "https://github.com/mozilla/pdf.js"
+pin = "fee7cd0"
+licence = "Apache-2.0"
+files = "pdf"
+
+[source.resvg]
+url = "https://github.com/linebender/resvg"
+pin = "d08bae0"
+licence = "Apache-2.0 OR MIT"
+files = "svg, png"
+
+[source.psd-tools]
+url = "https://github.com/psd-tools/psd-tools"
+pin = "9ca55aa"
+licence = "MIT"
+files = "psd, psb"
+
+[source.exif-samples]
+url = "https://github.com/ianare/exif-samples"
+pin = "5332a9c"
+licence = "CC-BY-SA-4.0"
+files = "jpg, tiff, heic from many cameras"
+
+[source.penpot-files]
+url = "https://github.com/penpot/penpot-files"
+pin = "a1e3150"
+licence = "CC-BY-4.0"
+files = "penpot"
+
+[source.wpt]
+url = "https://github.com/web-platform-tests/wpt"
+pin = "23a35cc"
+licence = "BSD-3-Clause"
+files = "video and sound (media)"
+
+[source.lottie-android]
+url = "https://github.com/airbnb/lottie-android"
+pin = "05ea92e"
+licence = "Apache-2.0"
+files = "lottie json"
+
+[source.ezdxf]
+url = "https://github.com/mozman/ezdxf"
+pin = "b1e34bd"
+licence = "MIT"
+files = "dxf, dwg"
+
+[source.nist-pmi]
+url = "https://www.nist.gov/document/nist-pmi-step-files"
+pin = "2026-12-22"
+licence = "US government work"
+files = "step"
+
+[source.kicad]
+url = "https://gitlab.com/kicad/code/kicad"
+pin = "686020b"
+licence = "see LICENSE.README (used as input only)"
+files = "kicad_pcb, kicad_sch (demos)"
+
+[source.ngspice]
+url = "https://git.code.sf.net/p/ngspice/ngspice"
+pin = "8e03af1"
+licence = "BSD-3-Clause and others, see COPYING"
+files = "cir, sp, net (examples)"
+
+[source.scipy]
+url = "https://github.com/scipy/scipy"
+pin = "3716766"
+licence = "BSD-3-Clause"
+files = "mat (io/matlab/tests/data)"
+
+[source.su2-tutorials]
+url = "https://github.com/su2code/Tutorials"
+pin = "310ae18"
+licence = "LGPL-2.1 (used as input only)"
+files = "su2 meshes"
+
+[app.letra]
+[[app.letra.jobs]]
+files = ["*.docx", "*.docm"]
+content = ["inspect", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".docx"
+ignore_keys = ["path", "file", "modified", "revision", "lastModifiedBy", "canUndo", "canRedo", "created", "id", "headers.even", "headers.first", "headers.default", "footers.even", "footers.first", "footers.default", "media", "target"]
+unordered_keys = ["parts"]
+[[app.letra.jobs]]
+files = ["*.doc", "*.rtf", "*.odt"]
+content = ["text", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".docx"
+
+[app.lamina]
+[[app.lamina.jobs]]
+files = ["*.pptx", "*.pptm"]
+content = ["info", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".pptx"
+ignore_keys = ["path", "dirty", "undo", "redo", "id", "media.name"]
+unordered_keys = ["media"]
+
+[app.celdas]
+[[app.celdas.jobs]]
+files = ["*.xlsx", "*.csv"]
+content = ["convert", "{in}", "{content}"]
+content_as = ".json"
+save = ["convert", "{in}", "{out}"]
+save_as = ".xlsx"
+ignore_keys = ["priority", "csv_delimiter", "font_id"]
+
+[app.pluma]
+[[app.pluma.jobs]]
+files = ["*.svg", "*.pdf"]
+content = ["convert", "{in}", "{content}"]
+content_as = ".svg"
+save = ["convert", "{in}", "{out}"]
+save_as = ".pluma"
+
+[app.lienzo]
+[[app.lienzo.jobs]]
+files = ["*.psd", "*.psb"]
+content = ["info", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".psd"
+ignore_keys = ["file", "path", "document.name", "tabs.name", "historySource", "dirty", "id", "activeLayer", "selected"]
+[[app.lienzo.jobs]]
+files = ["*.jpg", "*.jpeg", "*.png", "*.tif", "*.tiff", "*.webp", "*.gif", "*.bmp"]
+content = ["info", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".psd"
+compare = false
+
+[app.pliego]
+[[app.pliego.jobs]]
+files = ["*.idml"]
+content = ["run", "--in", "{in}", "--cmd", "document.inspect"]
+ignore_keys = ["path", "id", "ids", "canUndo"]
+save = ["run", "--in", "{in}", "--export", "{out}"]
+save_as = ".idml"
+
+[app.trama]
+[[app.trama.jobs]]
+files = ["*.penpot", "*.sketch", "*.fig"]
+content = ["convert", "{in}", "{content}"]
+content_as = ".json"
+save = ["convert", "{in}", "{out}"]
+save_as = ".trama"
+
+[app.papel]
+[[app.papel.jobs]]
+files = ["*.pdf"]
+content = ["text", "{in}"]
+save = ["edit", "{in}", "--rotate", "1:90", "--full", "--out", "{out}"]
+save_as = ".pdf"
+[[app.papel.jobs]]
+files = ["*.pdf"]
+content = ["render", "{in}", "--page", "1", "--dpi", "72", "--out", "{content}"]
+content_as = ".pam"
+
+[app.toma]
+[[app.toma.jobs]]
+files = ["*.mp4", "*.webm", "*.mov", "*.mkv", "*.ogv", "*.ogg", "*.mp3", "*.wav", "*.m4a", "*.flac", "*.oga"]
+content = ["probe", "{in}"]
+save = ["--save-as", "{out}", "import", "{in}"]
+save_as = ".toma"
+content_copy = ["--project", "{in}", "inspect", "project"]
+compare = false
+
+[app.luz]
+[[app.luz.jobs]]
+files = ["*.jpg", "*.jpeg", "*.tif", "*.tiff", "*.png", "*.heic", "*.dng", "*.cr2", "*.nef", "*.arw", "*.raf", "*.rw2", "*.orf"]
+content = ["render", "{in}", "-o", "{content}", "--set", "light.exposure=0.5"]
+content_as = ".jpg"
+
+[app.pulso]
+[[app.pulso.jobs]]
+files = ["*.json", "*.lottie"]
+content = ["--empty", "exec", "file.importLottie", "--params", '{"path":"{in}"}', "--json"]
+save = ["--empty", "exec", "file.importLottie", "--params", '{"path":"{in}"}', "--save-as", "{out}"]
+save_as = ".pulso"
+content_copy = ["--project", "{in}", "render-frame", "--comp", "-", "--max-side", "320", "--out", "{content}"]
+content_as = ".png"
+compare = false
+
+[app.forja]
+[[app.forja.jobs]]
+files = ["*.dxf", "*.dwg"]
+content = ["info", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".dxf"
+ignore_keys = ["path", "file", "dirty", "name", "title", "undo", "redo"]
+[[app.forja.jobs]]
+files = ["*.dxf", "*.dwg"]
+content = ["info", "{in}"]
+save = ["convert", "{in}", "{out}"]
+save_as = ".dwg"
+ignore_keys = ["path", "file", "dirty", "name", "title", "undo", "redo"]
+
+[app.torno]
+[[app.torno.jobs]]
+files = ["*.stp", "*.step"]
+content = ["eval", "{in}"]
+ignore_keys = ["name", "id", "ms", "warning", "warnings"]
+save = ["run", "--in", "{in}", "--out", "{out}"]
+save_as = ".step"
+
+[app.abaco]
+[[app.abaco.jobs]]
+files = ["*.mat"]
+content = ["convert", "{in}", "{content}", "--mat-version", "7"]
+content_as = ".mat"
+skip_bytes = 116  # the text header names the version it was written as
+save = ["convert", "{in}", "{out}", "--mat-version", "7.3"]
+save_as = ".mat"
+
+[app.circuito]
+[[app.circuito.jobs]]
+files = ["*.kicad_pcb"]
+content = ["import-kicad", "{in}", "--out", "{content}"]
+content_as = ".circuito-pcb"
+save = ["import-kicad", "{in}", "--out", "{out}"]
+save_as = ".circuito-pcb"
+content_copy = ["drc", "{in}"]
+accept_copy = [0, 1]  # 1: the board has rule errors, which the original has too
+compare = false
+[[app.circuito.jobs]]
+files = ["*.kicad_sch"]
+content = ["import-kicad", "{in}", "--out", "{content}"]
+content_as = ".circuito"
+save = ["import-kicad", "{in}", "--out", "{out}"]
+save_as = ".circuito"
+content_copy = ["netlist", "{in}"]
+accept = [0, 1]
+compare = false
+[[app.circuito.jobs]]
+files = ["*.cir", "*.sp", "*.net", "*.ckt"]
+content = ["sim", "{in}", "--summary"]
+in_place = true
+
+[app.anima]
+[[app.anima.jobs]]
+files = ["*.svg", "*.png", "*.jpg", "*.jpeg"]
+content = ["exec", "--sample", "file.import", '{"path":"{in}"}']
+save = ["exec", "--sample", "file.import", '{"path":"{in}"}', "--save", "{out}"]
+save_as = ".anima"
+content_copy = ["render", "{in}", "--out", "{content}", "--scale", "0.25"]
+content_as = ".png"
+compare = false
+
+[app.vortia]
+[[app.vortia.jobs]]
+files = ["*.su2"]
+content = ["su2tofoam", "{in}", "{out}"]
+save = ["su2tofoam", "{in}", "{out}"]
+save_as = ".case"
+content_copy = ["check-mesh", "{in}"]
+accept_copy = [0, 1]  # 1: the mesh itself is of poor quality, and the copy says so too
+compare = false
