@@ -16,6 +16,7 @@ case "$1 $2" in
   "release view")
     if [ -e "$FAKE/down" ]; then echo "HTTP 503" >&2; exit 1; fi
     if [ -e "$FAKE/release" ]; then cat "$FAKE/release"; else echo "release not found" >&2; exit 1; fi ;;
+  "release edit") cp "$FAKE/notes/v1.2.0.md" "$FAKE/release" ;;
   "release create")
     left=$(cat "$FAKE/create-fails" 2>/dev/null || echo 0)
     if [ "$left" -gt 0 ]; then
@@ -56,6 +57,7 @@ class ReleaseTag(unittest.TestCase):
                    "NOTES_CHECK": "", "NOTES_COMMAND": "", "RETAG_DRAFT": "false"}
             done = subprocess.run(["bash", "-c", step_script()], cwd=tmp, env=env, capture_output=True, text=True)
             calls = (root / "calls").read_text()
+            self.calls = calls.splitlines()
             created = (root / "out").read_text().split()[-1] == "created=true"
             return done.returncode, created, calls.count("release create"), done.stdout + done.stderr
 
@@ -83,6 +85,22 @@ class ReleaseTag(unittest.TestCase):
 
     def test_a_released_version_is_left_alone(self):
         self.assertEqual(self.run_step(tag="aaa", release="notes")[:3], (0, False, 0))
+
+    def test_tagged_push_reads_release_once_even_when_notes_are_unchanged(self):
+        for body, edits in [("notes", 0), ("older text", 1), ("", 1), ("release not found", 1)]:
+            with self.subTest(body=body):
+                self.assertEqual(self.run_step(tag="aaa", release=body)[:3], (0, False, 0))
+                views = [c for c in self.calls if c.startswith("release view ")]
+                self.assertEqual(len(views), 1)
+                self.assertIn("--json body", views[0])
+                self.assertEqual(sum(c.startswith("release edit ") for c in self.calls), edits)
+                self.assertFalse(any(c.startswith("api -X") for c in self.calls))
+
+    def test_outage_warns_without_publishing_or_editing(self):
+        code, created, creates, output = self.run_step(tag="aaa", down="")
+        self.assertEqual((code, created, creates), (0, False, 0))
+        self.assertIn("::warning::", output)
+        self.assertFalse(any(c.startswith(("api -X", "release edit")) for c in self.calls))
 
     def test_no_answer_is_not_taken_for_no_release(self):
         self.assertEqual(self.run_step(tag="aaa", down="")[:3], (0, False, 0))
