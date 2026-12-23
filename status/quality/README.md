@@ -40,5 +40,5 @@ Live state of the [maintenance and quality policy](../../standards/maintenance.m
   date with a reason.
 - Repositories that are empty or have no stated purpose (`balance`, `empuje`, `ensamble`, `lazo`,
   `malla`, `mecanismo`, `orbita`, `perfil`, `rumbo`, `bitacora`) are not in the registry until they get
-  code and an owner. `nexo`, `nodalia-corpus`, `atlas`, `onda` and `relieve` were not reachable from the
-  session that created the registry; add them when they are.
+  code and an owner. Keep internal repositories in a separate private registry. Check coverage
+  locally with the [workflow inventory](../../standards/workflow-inventory.md) and both registries.

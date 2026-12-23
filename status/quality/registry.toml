@@ -517,3 +517,68 @@ ci = "not recorded"
 tests = "not recorded"
 security = "not recorded"
 benchmarks = "not recorded"
+
+# First review dates are scheduling choices. A workflow declaration is not a successful run.
+[app.".github"]
+suite = "infrastructure"
+kind = "organization profile and community defaults"
+next_review = "2027-01-15"
+real_files = "not applicable: policies and profile assets"
+ci = "validate-community.yml declared"
+tests = "not recorded"
+
+[app.nodalix-icon-theme]
+suite = "infrastructure"
+kind = "desktop icon and cursor artwork"
+next_review = "2027-01-15"
+real_files = "not tried: render icons and cursors at multiple scale factors"
+ci = "validate-theme.yml declared"
+tests = "not recorded"
+
+[app.relieve]
+suite = "creative"
+kind = "3D application"
+next_review = "2027-01-08"
+real_files = "not tried: compare imported geometry, materials and exported scenes"
+ci = "ci.yml declared"
+tests = "not recorded"
+
+[app.atlas]
+suite = "engineering"
+kind = "geographic coordinate engine"
+next_review = "2027-01-08"
+real_files = "not tried: reference coordinate grids only"
+ci = "quality.yml proposed in atlas#2"
+tests = "47b5132: 15 Rust tests and 1680 local comparisons against PROJ via pyproj 3.7.2 within 1e-6 m"
+
+[app.nexo]
+suite = "engineering"
+kind = "product life-cycle management"
+next_review = "2027-01-08"
+real_files = "not tried: check revisions, missing references and project round trips"
+ci = "ci.yml declared"
+tests = "not recorded"
+
+[app.nodalia-corpus]
+suite = "infrastructure"
+kind = "shared file fixtures and upstream corpus metadata"
+next_review = "2026-12-30"
+real_files = "not tried: external collections have not been opened as part of this check"
+ci = "quality.yml proposed in nodalia-corpus#5"
+tests = "729125d: 3 local regression tests, 7 generated DXF checksums and metadata for 14 external sources"
+
+[app.pulso-plugins]
+suite = "infrastructure"
+kind = "Pulso effect plug-in catalog"
+next_review = "2026-12-30"
+real_files = "not tried: install and exercise sample packages in Pulso"
+ci = "validate.yml declared"
+tests = "not recorded"
+
+[app.nodalia-ui]
+suite = "infrastructure"
+kind = "immediate-mode interface and input library"
+next_review = "2026-12-30"
+real_files = "not applicable: exercise representative documents through consuming applications"
+ci = "ci.yml declared"
+tests = "not recorded"
