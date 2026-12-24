@@ -123,6 +123,9 @@ propio aspecto de la interfaz.
 - Cuando ese trabajo esté subido: especificar el comportamiento de cada pieza y reimplementarla con
   un agente que no haya leído la original, sobre Nodalia Design.
 - Quitar `LICENSE-BRAND` necesita permiso expreso cuando ya no quede nada cubierto.
+- Hecho: `crates/theme` reescrito en limpio (MIT OR Apache-2.0), en el `next` de Torno
+  ([torno#147](https://github.com/getnodalia/torno/pull/147)); lo que queda son sobre todo nombres
+  públicos de campos que usa el resto de la app. Siguientes piezas: `crates/look` y `crates/ui-kit`.
 
 ### Oleada 2: librerías compartidas, de las más usadas a las menos
 
@@ -290,3 +293,4 @@ Celdas es el piloto. Se empieza por los módulos con menos dependencias y prueba
 | Fecha | Qué | Antes | Después |
 |---|---|--:|--:|
 | 2026-12-24 | Fase 0: medición y comprobación en CI. Primera cifra; todavía no se ha sustituido código. | 97,1 % | 97,1 % |
+| 2026-12-24 | Oleada 1, tema de Torno, en `next` (las tablas de arriba miden la rama principal y aún no lo cuentan). Torno entero; el tema solo baja del 90,8 % al 14,2 %. | 96,27 % | 96,09 % |
