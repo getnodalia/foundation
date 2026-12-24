@@ -1,0 +1,201 @@
+"""The measure must not move when code is only renamed or reformatted, and the check must catch
+inherited code coming back."""
+
+import contextlib
+import io
+import os
+import subprocess
+import sys
+import tempfile
+import tomllib
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).parent))
+import provenance  # noqa: E402
+
+
+SIZE = 20
+UPSTREAM = """
+/// Adds up the visible rows.
+pub fn visible_height(rows: &[Row], filter: &Filter) -> f32 {
+    let mut total = 0.0;
+    for row in rows.iter().filter(|row| filter.matches(row)) {
+        total += row.height.max(MIN_ROW) + row.spacing;
+    }
+    if total > MAX_HEIGHT { MAX_HEIGHT } else { total }
+}
+"""
+RENAMED_AND_REFORMATTED = """
+// Entirely different words here.
+pub fn alto_total(
+    filas: &[Fila],
+    criterio: &Criterio,
+) -> f32 {
+    let mut suma = 0.0;
+    for fila in filas
+        .iter()
+        .filter(|fila| criterio.acepta(fila))
+    {
+        suma += fila.alto.max(MINIMO) + fila.hueco;
+    }
+    if suma > MAXIMO {
+        MAXIMO
+    } else {
+        suma
+    }
+}
+"""
+INDEPENDENT = """
+pub struct Ledger { entries: Vec<(u64, i64)>, closed: bool }
+
+impl Ledger {
+    pub fn post(&mut self, when: u64, cents: i64) -> Result<(), &'static str> {
+        match (self.closed, cents) {
+            (true, _) => Err("closed"),
+            (_, 0) => Err("empty"),
+            _ => Ok(self.entries.push((when, cents))),
+        }
+    }
+}
+"""
+
+
+def measured(head: dict[str, str], base: dict[str, str]) -> dict:
+    with tempfile.TemporaryDirectory() as scratch:
+        for name, text in base.items():
+            path = Path(scratch, name)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
+        return provenance.measure(list(head.items()), [Path(scratch)], SIZE)
+
+
+class Measure(unittest.TestCase):
+    def share(self, head: str, base: str = UPSTREAM) -> float:
+        result = measured({"src/a.rs": head}, {"src/lib.rs": base})
+        return provenance.percent(result["inherited"], result["tokens"])
+
+    def test_identical_code_is_all_inherited(self):
+        self.assertEqual(self.share(UPSTREAM), 100.0)
+
+    def test_renaming_reformatting_and_new_comments_change_nothing(self):
+        self.assertEqual(self.share(RENAMED_AND_REFORMATTED), 100.0)
+
+    def test_code_written_separately_is_not_inherited(self):
+        self.assertEqual(self.share(INDEPENDENT), 0.0)
+
+    def test_moving_code_into_another_file_changes_nothing(self):
+        result = measured({"crates/new/src/moved.rs": INDEPENDENT + UPSTREAM}, {"a.rs": UPSTREAM})
+        only = measured({"a.rs": UPSTREAM}, {"a.rs": UPSTREAM})
+        self.assertEqual(result["inherited"], only["inherited"])
+        self.assertEqual(list(result["modules"]), ["crates/new"])
+
+    def test_general_vendor_code_is_skipped_unless_included(self):
+        self.assertFalse(provenance.is_source("vendor/hayro/src/lib.rs", [], []))
+        self.assertTrue(provenance.is_source("vendor/craft-ui/src/lib.rs", ["vendor/craft-ui"], []))
+        self.assertFalse(provenance.is_source("solidcore/crates/x/src/lib.rs", [], ["solidcore"]))
+        self.assertFalse(provenance.is_source("README.md", [], []))
+
+
+class Libraries(unittest.TestCase):
+    def test_a_crate_is_sized_at_the_commit_it_is_locked_at(self):
+        config = provenance.Config()
+        source = "git+https://github.com/getnodalia/foundation?rev=1#" + "a" * 40
+        packages = [
+            {"name": "nodalia-gone", "source": source},
+            {"name": "krilla", "source": source},
+            {"name": "serde", "source": "registry+https://github.com/rust-lang/crates.io-index"},
+        ]
+        self.assertEqual(provenance.locked_revisions(config, packages), {"nodalia-gone": "a" * 40})
+        with tempfile.TemporaryDirectory() as directory:
+            crate = Path(directory, "crates", "gone")
+            crate.mkdir(parents=True)
+            (crate / "Cargo.toml").write_text('[package]\nname = "nodalia-gone"\n')
+            (crate / "lib.rs").write_text("fn one() -> u8 { 1 }\n")
+            apps = {"a": {"dependencies": ["nodalia-gone"], "revisions": {"nodalia-gone": "a" * 40}}}
+            with mock.patch.object(provenance, "fetch_commit", return_value=Path(directory)) as fetch:
+                rows = provenance.measure_libraries(config, apps, Path(directory))
+        fetch.assert_called_once_with("getnodalia/foundation", "a" * 40, Path(directory))
+        self.assertEqual([(r["name"], r["used_by"], r["tokens"] > 0) for r in rows], [("nodalia-gone", ["a"], True)])
+
+
+class Judge(unittest.TestCase):
+    def test_chance_matches_are_allowed_and_copies_are_not(self):
+        self.assertTrue(provenance.judge(added=-500, growth=0, allowance=150, share=0.02))
+        self.assertTrue(provenance.judge(added=120, growth=100, allowance=150, share=0.02))
+        self.assertTrue(provenance.judge(added=400, growth=30_000, allowance=150, share=0.02))
+        self.assertFalse(provenance.judge(added=400, growth=500, allowance=150, share=0.02))
+
+
+class Check(unittest.TestCase):
+    """The CI check over a real two-commit repository."""
+
+    def setUp(self):
+        scratch = tempfile.TemporaryDirectory()
+        self.addCleanup(scratch.cleanup)
+        self.repo = Path(scratch.name, "repo")
+        self.base = Path(scratch.name, "base")
+        for directory in (self.repo, self.base):
+            (directory / "src").mkdir(parents=True)
+        (self.base / "src/lib.rs").write_text(UPSTREAM * 4, encoding="utf-8")
+        self.git("init", "--quiet")
+        self.commit({"src/lib.rs": UPSTREAM * 4})
+
+    def git(self, *args: str):
+        env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.invalid",
+               "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.invalid"}
+        subprocess.run(["git", "-C", str(self.repo), *args], check=True, capture_output=True, env=env)
+
+    def commit(self, files: dict[str, str]):
+        for name, text in files.items():
+            (self.repo / name).write_text(text, encoding="utf-8")
+        self.git("add", "-A")
+        self.git("commit", "--quiet", "-m", "c")
+
+    def check(self) -> tuple[int, str]:
+        config = provenance.Config()
+        config.size = SIZE
+        config.apps = {"demo": {"repo": "x/y", "base": "0"}}
+        out = io.StringIO()
+        with (
+            mock.patch.object(provenance, "Config", return_value=config),
+            mock.patch.object(provenance, "app_references", return_value=[self.base]),
+            mock.patch.dict(os.environ, {"GITHUB_STEP_SUMMARY": ""}),
+            contextlib.redirect_stdout(out),
+        ):
+            code = provenance.main(
+                ["check", "--app", "demo", "--repo", str(self.repo), "--cache", str(self.base), "--allowance", "30"]
+            )
+        return code, out.getvalue()
+
+    def test_adding_own_code_passes(self):
+        self.commit({"src/ledger.rs": INDEPENDENT})
+        code, out = self.check()
+        self.assertEqual(code, 0, out)
+
+    def test_copying_inherited_code_fails_even_renamed(self):
+        self.commit({"src/again.rs": RENAMED_AND_REFORMATTED * 3})
+        code, out = self.check()
+        self.assertEqual(code, 1, out)
+        self.assertIn("src/again.rs", out)
+
+    def test_replacing_inherited_code_passes_and_the_share_drops(self):
+        self.commit({"src/lib.rs": INDEPENDENT})
+        code, out = self.check()
+        self.assertEqual(code, 0, out)
+        self.assertIn("Before this change **100.00 %**, after it **0.00 %**", out)
+
+
+class Configuration(unittest.TestCase):
+    def test_every_reference_an_app_names_exists(self):
+        data = tomllib.loads(provenance.CONFIG.read_text(encoding="utf-8"))
+        for name, app in data["apps"].items():
+            for ref in app.get("refs", []):
+                self.assertIn(ref, data["refs"], name)
+        for name, part in {**data["libraries"], **data["engines"]}.items():
+            self.assertIn(part["ref"], data["refs"], name)
+
+
+if __name__ == "__main__":
+    unittest.main()

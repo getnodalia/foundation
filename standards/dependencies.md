@@ -14,7 +14,10 @@ A file with **no licence** is all rights reserved: never copy it, even into a wo
 
 ## Inherited code
 
-Several Nodalia apps started from another open-source project. For each of them:
+Several Nodalia apps started from another open-source project. The goal is to replace all of that
+code over time: [`status/provenance.md`](../status/provenance.md) holds the share that is left and the
+plan, and the `provenance` workflow stops a change from adding more. While any of it remains, for
+each of those apps:
 
 - Keep the original `LICENSE`, `NOTICE` and copyright lines. Credit the origin in `NOTICE` and the
   About window. Never claim it was written from scratch.

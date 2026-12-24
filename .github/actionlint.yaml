@@ -1,0 +1,6 @@
+# actionlint 1.7.9 predates the `job.workflow_*` properties (GitHub Actions, September 2026), which a
+# reusable workflow needs to check out its own repository at its own commit.
+paths:
+  .github/workflows/provenance.yml:
+    ignore:
+      - 'property "workflow_(repository|sha)" is not defined'

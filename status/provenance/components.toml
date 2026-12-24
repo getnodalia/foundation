@@ -1,0 +1,223 @@
+# What `scripts/provenance.py` measures. A base is the last commit of an app that was still the
+# upstream project's code; references are everything else a line could have been taken from.
+# Changing a value here changes the published figures: say why in the pull request.
+
+# Length, in normalised tokens, of the run that makes code count as inherited. At 50, code written
+# from scratch matches under 1 % by chance.
+tokens = 50
+
+# --- references -------------------------------------------------------------------------------
+
+[refs.nodalia-libs]
+repo = "getnodalia/foundation"
+commit = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" # nodalia/libs
+paths = ["crates"]
+
+[refs.nodalia-toma]
+repo = "getnodalia/foundation"
+commit = "42b1fd32cf6f3d960839f93d4d6575ff5436173c" # nodalia/toma
+paths = ["crates"]
+
+[refs.nodalia-ai]
+repo = "getnodalia/foundation"
+commit = "a672533c03d8376d5da8a2a5e6ecc2aa4ed6c74d" # nodalia/ai-integrations
+paths = ["crates"]
+
+[refs.egui]
+repo = "getnodalia/foundation"
+commit = "faa2876b9fda5996fec5cdeb0b9d6a5d12b1eb85" # vendor/egui/main, egui 0.37.0
+paths = ["crates"]
+
+[refs.solidcore]
+repo = "getnodalia/torno"
+commit = "8f453788094ff6bcf386bd4a147d24ebc362aceb"
+paths = ["solidcore/crates"]
+
+[refs.acadrust]
+version = "0.6.6"
+crates = [{ name = "acadrust", sha256 = "8923c99ea1f151cb7fc17ce2fc14f8b1e330fa22611e535602d985c0cc3c89a2" }]
+
+[refs.cadmpeg]
+version = "0.6.7"
+crates = [
+    { name = "cadmpeg-codec-freecad", sha256 = "6fe0ed1935ace2c203b87107a064818dec2bb2ec2f250c4ad121767f3da75d1b" },
+    { name = "cadmpeg-codec-rhino", sha256 = "7dd2b76bd1d9301c949fbd731fd22cff9d37d10d1f481c754b557c2187bd0171" },
+    { name = "cadmpeg-codec-step", sha256 = "f3cbce33ed681a28b62d8b01ae64cca2b01f11f31b9a3e5e2455b9ffde915712" },
+    { name = "cadmpeg-container", sha256 = "03f0d1c22b875294c5fbf4a4738aec8f8c0a4ad035eb28ece404f1dec21f371a" },
+    { name = "cadmpeg-core", sha256 = "795bdc6e2a10ecc0627138874c17e2948a3925cd22c6c6b0c2e4f6621d92f89c" },
+    { name = "cadmpeg-ir", sha256 = "5592036516aaf2574b159a86a3d1ae872dc245261de86e4c0ce6773fed00a249" },
+    { name = "cadmpeg-registry", sha256 = "fc163233d5f664337267192848505854de6aeed4843181adf87f58baddcee9a0" },
+]
+
+# --- shared libraries: every crate an app locks from one of these counts as inherited ----------
+
+# `ignore` names general-purpose open libraries that are only carried there, not counted
+# (windowing, printing, PDF reading and writing, curve geometry).
+[libraries.nodalia-libs]
+ref = "nodalia-libs"
+source = "getnodalia/foundation"
+ignore = [
+    "winit", "egui", "eframe", "egui-winit", "egui-wgpu", "egui_glow", "winprint", "nodalia-winprint-gdi",
+    "hayro", "hayro-cmap", "hayro-interpret", "hayro-jbig2", "hayro-postscript", "hayro-syntax",
+    "krilla", "linesweeper",
+]
+
+[libraries.nodalia-toma]
+ref = "nodalia-toma"
+source = "getnodalia/foundation"
+ignore = [
+    "winit", "egui", "eframe", "egui-winit", "egui-wgpu", "egui_glow", "winprint", "nodalia-winprint-gdi",
+    "hayro", "hayro-cmap", "hayro-interpret", "hayro-jbig2", "hayro-postscript", "hayro-syntax",
+    "krilla", "linesweeper",
+]
+
+[libraries.nodalia-ai]
+ref = "nodalia-ai"
+source = "getnodalia/foundation"
+ignore = [
+    "winit", "egui", "eframe", "egui-winit", "egui-wgpu", "egui_glow", "winprint", "nodalia-winprint-gdi",
+    "hayro", "hayro-cmap", "hayro-interpret", "hayro-jbig2", "hayro-postscript", "hayro-syntax",
+    "krilla", "linesweeper",
+]
+
+# InDesign's INDD reader (aiongg/indd-utils): a third-party format engine, counted like the others.
+[refs.indd]
+repo = "getnodalia/foundation"
+commit = "7f3060e5bce78d21ea70e0d5eacb96edce15dfbe"
+
+# --- external engines ---------------------------------------------------------------------------
+
+[engines.solidcore]
+ref = "solidcore"
+packages = [
+    "solidcore", "solidcore-cadir", "solidcore-convert", "solidcore-ops", "solidcore-record",
+    "solidcore-ssi", "solidcore-step", "solidcore-tess",
+]
+
+[engines.cadmpeg]
+ref = "cadmpeg"
+packages = [
+    "cadmpeg-codec-freecad", "cadmpeg-codec-rhino", "cadmpeg-codec-step", "cadmpeg-container",
+    "cadmpeg-core", "cadmpeg-ir", "cadmpeg-registry",
+]
+
+[engines.acadrust]
+ref = "acadrust"
+packages = ["acadrust"]
+
+[engines.indd]
+ref = "indd"
+packages = ["indd"]
+
+# --- apps ---------------------------------------------------------------------------------------
+# `include` brings back inherited code kept under vendor/; `exclude` leaves out what is counted
+# elsewhere (solidcore is an engine of its own).
+
+[apps.anima]
+repo = "getnodalia/anima"
+base = "88f56ac5c3d3707c5ee4be559339b0f233d377fb"
+refs = ["nodalia-libs"]
+
+[apps.brujula]
+repo = "getnodalia/brujula"
+base = "82316634d426a3bb147a4f2432cea5cb3642885a"
+
+[apps.buzon]
+repo = "getnodalia/buzon"
+base = "2133540a9d9fb4df8ffc7d4d92374b7ce8c51278"
+
+[apps.celdas]
+repo = "getnodalia/celdas"
+base = "ed99717834bc757d9b864a5768946927c20b816e"
+refs = ["nodalia-libs"]
+
+[apps.forja]
+repo = "getnodalia/forja"
+base = "fefcb3df9fcfeb15238b7ec3f6360b08f68ea3d9"
+refs = ["nodalia-libs", "acadrust"]
+
+[apps.lamina]
+repo = "getnodalia/lamina"
+base = "562a251e8509326e592c8d881f5be08eb03b094d"
+refs = ["nodalia-libs"]
+
+[apps.letra]
+repo = "getnodalia/letra"
+base = "094c52df63a00774093d15f34f6510e663296083"
+refs = ["nodalia-libs"]
+
+[apps.lienzo]
+repo = "getnodalia/lienzo"
+branch = "nodalia"
+base = "4363bfc8eef370e3b28739feec2beec42bcca7d2"
+refs = ["nodalia-libs"]
+include = ["vendor/craft-ui"]
+
+[apps.luz]
+repo = "getnodalia/luz"
+base = "e9c29e2c5c5dd1f86cc98677b5dc389f6612fcac"
+refs = ["nodalia-libs"]
+
+[apps.orbe]
+repo = "getnodalia/orbe"
+base = "47a9d3b1ee5b77f2b6d75b09ee46ec890fa0eac9"
+
+[apps.papel]
+repo = "getnodalia/papel"
+base = "c04bd296a3a7e08dfa98aef965f7f0b7193393de"
+refs = ["nodalia-libs"]
+
+[apps.pliego]
+repo = "getnodalia/pliego"
+base = "3c581b77bc6d7487fc5e887188e703ce1f031334"
+refs = ["nodalia-libs", "indd"]
+
+[apps.pluma]
+repo = "getnodalia/pluma"
+branch = "master"
+base = "152cef22c3e6a8fdc308d5fd1add0fef56a7b8ca"
+refs = ["nodalia-libs"]
+
+[apps.pulso]
+repo = "getnodalia/pulso"
+base = "73e527f9c4a6bed969250c6ef1c92d3fd53e6e13"
+refs = ["nodalia-libs", "nodalia-toma"]
+
+[apps.tienda]
+repo = "getnodalia/tienda"
+base = "8a7556f520e0b48db95f13c7badc17b18c30e4f4"
+
+[apps.toma]
+repo = "getnodalia/toma"
+base = "f5b432b485f1910e48a476b2d2401605f0d436c9"
+refs = ["nodalia-libs", "nodalia-toma"]
+
+[apps.torno]
+repo = "getnodalia/torno"
+base = "23ede5be33a403ae363585961b206d48a66c359b"
+refs = ["nodalia-libs", "solidcore", "cadmpeg"]
+exclude = ["solidcore"]
+
+[apps.trama]
+repo = "getnodalia/trama"
+base = "ad6c87ec33a4e4bd2c302acd8b33c8955f597d9b"
+refs = ["nodalia-libs"]
+
+# Its base is the first commit that imported Slipmat; that commit already held Vinilo's first
+# changes, so the figure is an upper bound.
+[apps.vinilo]
+repo = "getnodalia/vinilo"
+base = "7d4f8c9cf88126ac27f5266c15d2286b681aa8ce"
+
+# The interface engine is derived from egui; its winit fork is a general-purpose library.
+[apps.nodalia-ui]
+repo = "getnodalia/nodalia-ui"
+refs = ["egui"]
+counted = true
+exclude = ["winit"]
+
+# Uses solidcore through Torno and two inherited libraries; its own code has no inherited base.
+[apps.vortia]
+repo = "getnodalia/vortia"
+refs = ["solidcore", "nodalia-libs"]
+locks = ["rust/Cargo.lock"]
