@@ -77,6 +77,8 @@ Límites, para no engañarse:
 
 Sin base heredada, no medidas como apps: Ábaco, Circuito, Ágora, Hito, Código, Lumbre, Studium,
 Guardian, Nodalia Design y la web. Vortia se mide porque usa solidcore y dos librerías heredadas.
+Nodalia Design se comprobó contra todas las bases: coincide un 2,3 %, casi todo en el umbral de la
+casualidad salvo la tabla de regiones de `packages/region`, que queda para revisar.
 
 Sin medir todavía: Nodalia Launcher (su base, un launcher de ArtCraft, no está en ningún
 repositorio de getnodalia), los datos de traducción de `nodalia/i18n`, las extensiones de GNOME de
