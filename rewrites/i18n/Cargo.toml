@@ -9,7 +9,7 @@ publish = false
 autobenches = false
 
 [dependencies]
-nodalia-i18n = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b", features = ["collate"] }
+nodalia-i18n = { path = "../../crates/i18n", features = ["collate"] }
 
 [[bench]]
 name = "i18n"
