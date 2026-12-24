@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-"""Write the percent patterns and the languages with plural rules from CLDR JSON.
+"""Write src/data/tables.rs, the percent patterns and the languages with plural rules, from CLDR JSON.
 
-Usage: python3 -I tables.py CLDR_DIR OUT_FILE
+Usage: python3 -I tables.py CLDR_DIR
 """
 import json
 import pathlib
@@ -9,7 +9,7 @@ import re
 import sys
 
 cldr = pathlib.Path(sys.argv[1])
-out = pathlib.Path(sys.argv[2])
+out = pathlib.Path(__file__).resolve().parent.parent / "src" / "data" / "tables.rs"
 
 
 def load(path):

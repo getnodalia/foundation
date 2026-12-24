@@ -73,7 +73,7 @@ jobs:
           # The version of wasm-bindgen in the lock files.
           name=wasm-bindgen-0.2.129-x86_64-unknown-linux-musl
           cd "$RUNNER_TEMP"
-          curl -fsSL -o "$name.tar.gz" \
+          curl --proto "=https" -fsSL -o "$name.tar.gz" \
             "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.129/$name.tar.gz"
           echo "82d12bb940e2d4e72e0d5605387fc1b8ca179044e012b620f0ce4e7440e8320e  $name.tar.gz" | sha256sum -c -
           tar -xzf "$name.tar.gz"

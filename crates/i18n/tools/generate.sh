@@ -15,8 +15,8 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir "$work/cldr" "$work/icu" "$work/tools"
 
-curl -sSfL -o "$work/cldr.zip" "https://github.com/unicode-org/cldr-json/releases/download/$CLDR/cldr-$CLDR-json-full.zip"
-curl -sSfL -o "$work/icu.zip" "https://github.com/unicode-org/icu/releases/download/release-$ICUEXPORT/icu4x-icuexportdata-$ICUEXPORT.zip"
+curl --proto "=https" -sSfL -o "$work/cldr.zip" "https://github.com/unicode-org/cldr-json/releases/download/$CLDR/cldr-$CLDR-json-full.zip"
+curl --proto "=https" -sSfL -o "$work/icu.zip" "https://github.com/unicode-org/icu/releases/download/release-$ICUEXPORT/icu4x-icuexportdata-$ICUEXPORT.zip"
 unzip -q "$work/cldr.zip" -d "$work/cldr"
 unzip -q "$work/icu.zip" -d "$work/icu"
 cargo install icu4x-datagen --version "$DATAGEN" --root "$work/tools" --no-default-features \
@@ -32,5 +32,5 @@ datagen --markers CollationRootV1 CollationTailoringV1 CollationDiacriticsV1 Col
     CollationMetadataV1 CollationSpecialPrimariesV1 --locales $COLLATION_LOCALES \
     --attribute-filter 'collator=/^(pinyin|stroke)?$/' -o "$data/collation.postcard"
 
-python3 -I "$here/tables.py" "$work/cldr" "$data/tables.rs"
+python3 -I "$here/tables.py" "$work/cldr"
 cp "$work/cldr/LICENSE" "$here/../LICENSE-UNICODE"
