@@ -1,0 +1,40 @@
+name: Inherited code
+
+# Reusable check: a pull request must not add inherited code (the goal is 0 %). It compares the
+# pull request's merge commit with the branch it merges into, so it needs no stored baseline.
+# What counts and how is in scripts/provenance.py and status/provenance.md. Callers pin this file
+# by commit SHA.
+on:
+  workflow_call:
+    inputs:
+      app:
+        description: "Name of the app in status/provenance/components.toml"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  inherited:
+    name: inherited code does not grow
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          repository: ${{ job.workflow_repository }}
+          ref: ${{ job.workflow_sha }}
+          path: .foundation
+          sparse-checkout: |
+            scripts
+            status/provenance
+      - name: Measure the change
+        env:
+          APP: ${{ inputs.app }}
+        run: python3 -I .foundation/scripts/provenance.py check --app "$APP" --repo . --cache "$RUNNER_TEMP/provenance"

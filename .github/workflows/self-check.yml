@@ -47,3 +47,5 @@ jobs:
           python3 -m unittest scripts/test_quality_due.py
       - name: Real-file runner tests
         run: python3 -m unittest scripts/test_real_files.py
+      - name: Inherited-code measure tests
+        run: python3 -m unittest scripts/test_provenance.py
