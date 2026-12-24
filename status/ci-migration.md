@@ -14,26 +14,26 @@ the workflow.
 |---|---|
 | abaco | nothing to remove |
 | agora | nothing to remove |
-| anima | in `next` (getnodalia/anima#64), lands with that release |
+| anima | done |
 | balance | nothing to remove |
 | bitacora | nothing to remove |
-| brujula | pending |
-| buzon | pending |
-| celdas | in `next` (getnodalia/celdas#130), lands with that release |
+| brujula | in `next` (getnodalia/brujula#99), lands with that release |
+| buzon | in `next` (getnodalia/buzon#53), lands with that release |
+| celdas | done |
 | circuito | nothing to remove |
 | codigo | nothing to remove |
 | empuje | nothing to remove |
 | ensamble | nothing to remove |
-| forja | in `next` (getnodalia/forja#136), lands with that release |
+| forja | done |
 | foundation | done |
 | guardian | nothing to remove |
 | hito | nothing to remove |
-| lamina | in `next` (getnodalia/lamina#112), lands with that release |
+| lamina | done |
 | lazo | nothing to remove |
-| letra | in `next` (getnodalia/letra#116), lands with that release |
-| lienzo | in `next` (getnodalia/lienzo#132), lands with that release |
-| lumbre | pending |
-| luz | in `next` (getnodalia/luz#75), lands with that release |
+| letra | done |
+| lienzo | done |
+| lumbre | in `next` (getnodalia/lumbre#48), lands with that release |
+| luz | done |
 | malla | nothing to remove |
 | mecanismo | nothing to remove |
 | nodalia-design | pending |
@@ -42,18 +42,18 @@ the workflow.
 | nodalix-os | pending |
 | orbe | nothing to remove |
 | orbita | nothing to remove |
-| papel | in `next` (getnodalia/papel#90), lands with that release |
+| papel | done |
 | perfil | nothing to remove |
-| pliego | in `next` (getnodalia/pliego#88), lands with that release |
-| pluma | in `next` (getnodalia/pluma#106), lands with that release |
-| pulso | in `next` (getnodalia/pulso#86), lands with that release |
+| pliego | done |
+| pluma | done |
+| pulso | done |
 | rumbo | nothing to remove |
-| tienda | pending |
-| toma | in `next` (getnodalia/toma#97), lands with that release |
-| torno | in `next` (getnodalia/torno#143), lands with that release |
-| trama | pending |
-| vinilo | pending |
-| vortia | in `next` (getnodalia/vortia#410), lands with that release |
+| tienda | in `next` (getnodalia/tienda#27), lands with that release |
+| toma | done |
+| torno | done |
+| trama | in `next` (getnodalia/trama#63), lands with that release |
+| vinilo | in `next` (getnodalia/vinilo#106), lands with that release |
+| vortia | done |
 
 ## Baseline (before)
 
