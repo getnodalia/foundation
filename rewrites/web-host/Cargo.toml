@@ -9,7 +9,7 @@ publish = false
 autobenches = false
 
 [dependencies]
-nodalia-web-host = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" }
+nodalia-web-host = { path = "../../crates/web-host" }
 
 [target.'cfg(target_arch = "wasm32")'.dev-dependencies]
 js-sys = "0.3"

@@ -1,7 +1,7 @@
 # Nodalia's shared libraries.
 [workspace]
 resolver = "3"
-members = ["codepage", "docpath", "web-api"]
+members = ["codepage", "docpath", "web-api", "web-host"]
 
 [workspace.package]
 version = "1.0.0"
