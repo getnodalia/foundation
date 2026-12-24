@@ -9,7 +9,7 @@ publish = false
 autobenches = false
 
 [dependencies]
-nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" }
+nodalia-xml = { path = "../../crates/xml" }
 
 [[bench]]
 name = "parse"

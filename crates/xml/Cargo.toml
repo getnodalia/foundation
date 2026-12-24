@@ -1,0 +1,15 @@
+[package]
+name = "nodalia-xml"
+description = "XML for hostile input: an element tree, streaming, a pull reader, escaping, writers and a small DTD checker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+memchr = "2"
+serde = { version = "1", features = ["derive"] }
+
+[lints]
+workspace = true

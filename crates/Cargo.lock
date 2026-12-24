@@ -145,6 +145,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-xml"
+version = "1.0.0"
+dependencies = [
+ "memchr",
+ "serde",
+]
+
+[[package]]
 name = "nu-ansi-term"
 version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
