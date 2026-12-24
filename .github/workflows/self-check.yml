@@ -49,3 +49,61 @@ jobs:
         run: python3 -m unittest scripts/test_real_files.py
       - name: Inherited-code measure tests
         run: python3 -m unittest scripts/test_provenance.py
+
+  rust:
+    name: Own crates
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CARGO_INCREMENTAL: "0"
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+      CARGO_TERM_COLOR: always
+      RUSTUP_TOOLCHAIN: "1.97.0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Toolchain
+        run: |
+          rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal \
+            --component clippy,rustfmt --target wasm32-unknown-unknown
+      - name: wasm-bindgen test runner
+        run: |
+          set -euo pipefail
+          # The version of wasm-bindgen in the lock files.
+          name=wasm-bindgen-0.2.129-x86_64-unknown-linux-musl
+          cd "$RUNNER_TEMP"
+          curl -fsSL -o "$name.tar.gz" \
+            "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.129/$name.tar.gz"
+          echo "82d12bb940e2d4e72e0d5605387fc1b8ca179044e012b620f0ce4e7440e8320e  $name.tar.gz" | sha256sum -c -
+          tar -xzf "$name.tar.gz"
+          echo "$RUNNER_TEMP/$name" >> "$GITHUB_PATH"
+      - name: Crates
+        working-directory: crates
+        run: |
+          set -euo pipefail
+          cargo fmt --all --check
+          cargo clippy --locked --workspace --all-targets -- -D warnings
+          cargo clippy --locked --workspace --all-targets --all-features -- -D warnings
+          cargo test --locked --workspace
+          cargo test --locked --workspace --all-features
+          cargo clippy --locked --workspace --all-features --target wasm32-unknown-unknown -- -D warnings
+          cargo test --locked -p nodalia-web-api -p nodalia-web-host --target wasm32-unknown-unknown
+      - name: Black-box tests
+        run: |
+          set -euo pipefail
+          for crate in rewrites/*/; do
+            [ -f "$crate/Cargo.toml" ] || continue
+            echo "::group::$crate"
+            (
+              cd "$crate"
+              cargo fmt --check
+              cargo clippy --locked --all-targets -- -D warnings
+              cargo test --locked
+              # The web crates have their own runner configuration and Node tests.
+              if [ -f .cargo/config.toml ]; then
+                cargo test --locked --target wasm32-unknown-unknown
+              fi
+            )
+            echo "::endgroup::"
+          done
