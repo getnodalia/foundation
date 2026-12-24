@@ -209,7 +209,9 @@ class Fetch(unittest.TestCase):
             (origin / ".gitattributes").write_text("*.png filter=lfs\n", encoding="utf-8")
             (origin / "a.png").write_text("pointer\n", encoding="utf-8")
             for command in (["init", "-q", "-b", "main"], ["add", "."], ["commit", "-qm", "x"]):
-                subprocess.run(git + command, check=True)
+                # No machine configuration here either: an installed LFS would rewrite a.png on add.
+                plain = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1"}
+                subprocess.run(git + command, check=True, env=plain)
             config = Path(scratch, "gitconfig")
             config.write_text(
                 f'[url "{Path(scratch, "origin").as_uri()}/"]\n\tinsteadOf = https://github.com/\n'
