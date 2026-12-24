@@ -3,5 +3,9 @@
 version = 4
 
 [[package]]
+name = "nodalia-codepage"
+version = "1.0.0"
+
+[[package]]
 name = "nodalia-docpath"
 version = "1.0.0"
