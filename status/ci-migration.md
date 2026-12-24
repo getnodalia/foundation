@@ -6,14 +6,15 @@ Rollout of the CI and release overhaul, repository by repository. Update the row
 
 `request-maintainer-review.yml` goes (CODEOWNERS already requests both maintainers) and
 `maintainer-triage.yml` stops running on every push. A pull request opening queues one maintainer job
-instead of two, and each later push queues none. Check the repository has a CODEOWNERS before removing
+instead of two, and each later push queues none. A repository without an open `next` pull request
+stays pending until it has one. Check the repository has a CODEOWNERS before removing
 the workflow.
 
 | Repository | Status |
 |---|---|
 | abaco | nothing to remove |
 | agora | nothing to remove |
-| anima | pending |
+| anima | in `next` (getnodalia/anima#64), lands with that release |
 | balance | nothing to remove |
 | bitacora | nothing to remove |
 | brujula | pending |
@@ -23,16 +24,16 @@ the workflow.
 | codigo | nothing to remove |
 | empuje | nothing to remove |
 | ensamble | nothing to remove |
-| forja | pending |
+| forja | in `next` (getnodalia/forja#136), lands with that release |
 | foundation | done |
 | guardian | nothing to remove |
 | hito | nothing to remove |
-| lamina | pending |
+| lamina | in `next` (getnodalia/lamina#112), lands with that release |
 | lazo | nothing to remove |
-| letra | pending |
-| lienzo | pending |
+| letra | in `next` (getnodalia/letra#116), lands with that release |
+| lienzo | in `next` (getnodalia/lienzo#132), lands with that release |
 | lumbre | pending |
-| luz | pending |
+| luz | in `next` (getnodalia/luz#75), lands with that release |
 | malla | nothing to remove |
 | mecanismo | nothing to remove |
 | nodalia-design | pending |
@@ -41,14 +42,14 @@ the workflow.
 | nodalix-os | pending |
 | orbe | nothing to remove |
 | orbita | nothing to remove |
-| papel | pending |
+| papel | in `next` (getnodalia/papel#90), lands with that release |
 | perfil | nothing to remove |
-| pliego | pending |
+| pliego | in `next` (getnodalia/pliego#88), lands with that release |
 | pluma | in `next` (getnodalia/pluma#106), lands with that release |
-| pulso | pending |
+| pulso | in `next` (getnodalia/pulso#86), lands with that release |
 | rumbo | nothing to remove |
 | tienda | pending |
-| toma | pending |
+| toma | in `next` (getnodalia/toma#97), lands with that release |
 | torno | in `next` (getnodalia/torno#143), lands with that release |
 | trama | pending |
 | vinilo | pending |
