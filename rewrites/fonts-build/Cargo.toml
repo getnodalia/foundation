@@ -9,10 +9,10 @@ publish = false
 autobenches = false
 
 [dependencies]
-nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b", features = ["subset"] }
+nodalia-fonts-build = { path = "../../crates/fonts-build", features = ["subset"] }
 
 [build-dependencies]
-nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" }
+nodalia-fonts-build = { path = "../../crates/fonts-build" }
 
 [dev-dependencies]
 sha2 = "0.10"

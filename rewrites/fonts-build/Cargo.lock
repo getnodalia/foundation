@@ -111,9 +111,9 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "nodalia-fonts-build"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=83c36c038523c3ddf232ccf8b87bac3ff0085f7b#83c36c038523c3ddf232ccf8b87bac3ff0085f7b"
+version = "1.0.0"
 dependencies = [
+ "sha2",
  "skera",
  "skrifa",
 ]
