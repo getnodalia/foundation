@@ -30,7 +30,7 @@ accented letter every few dozen bytes, and 0.12 GB/s on random bytes.
 
 ## Data
 
-`python3 -I tools/generate.py` writes `src/dos.rs` and `src/windows.rs`. See `NOTICE` and
+`python3 -I tools/generate.py`, then `cargo fmt`, writes `src/dos.rs` and `src/windows.rs`. See `NOTICE` and
 `LICENSE-UNICODE`.
 
 ## Tests

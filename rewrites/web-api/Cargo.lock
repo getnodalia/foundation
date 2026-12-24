@@ -118,8 +118,7 @@ dependencies = [
 
 [[package]]
 name = "nodalia-web-api"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=83c36c038523c3ddf232ccf8b87bac3ff0085f7b#83c36c038523c3ddf232ccf8b87bac3ff0085f7b"
+version = "1.0.0"
 dependencies = [
  "js-sys",
  "serde_json",
