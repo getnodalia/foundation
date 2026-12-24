@@ -123,6 +123,9 @@ propio aspecto de la interfaz.
 - Cuando ese trabajo esté subido: especificar el comportamiento de cada pieza y reimplementarla con
   un agente que no haya leído la original, sobre Nodalia Design.
 - Quitar `LICENSE-BRAND` necesita permiso expreso cuando ya no quede nada cubierto.
+- Hecho: `crates/theme` reescrito en limpio (MIT OR Apache-2.0), en el `next` de Torno
+  ([torno#147](https://github.com/getnodalia/torno/pull/147)); lo que queda son sobre todo nombres
+  públicos de campos que usa el resto de la app. Siguientes piezas: `crates/look` y `crates/ui-kit`.
 
 ### Oleada 2: librerías compartidas, de las más usadas a las menos
 
@@ -132,10 +135,21 @@ Cada app cambia de pin cuando el crate nuevo pasa sus pruebas.
 
 ### Oleada 3: motores de ingeniería
 
-1. DWG (Forja): `forja-dwg` ya lee R2000 y pocas entidades; hasta igualar a `acadrust` no se conecta.
-2. STEP, FCStd y 3dm (Torno): sustituyen a `cadmpeg` y a la lectura STEP de `solidcore`.
-3. Núcleo geométrico: `nodalia-brep` sustituye a `solidcore`. Es el trabajo más largo (meses o
-   años); Vortia depende del mismo.
+Cada motor externo se sustituye **una sola vez**. El motor propio vive en un único crate y las apps
+que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pruebas de cada una.
+
+| Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-24) |
+| --- | --- | --- | --- |
+| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | En desarrollo, sin conectar |
+| Lectura STEP de `solidcore` y `cadmpeg` | por crear | Torno, Vortia | Pendiente |
+| `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
+| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee R2000 y pocas entidades, sin conectar |
+| `indd` (InDesign) | por crear | Pliego | Pendiente |
+| `egui`, el motor de interfaz (oleada 4) | Nodalia UI (Nodui) | Las apps con interfaz egui | En desarrollo |
+
+El núcleo geométrico es el trabajo más largo (meses o años). Las librerías de la oleada 2 siguen la
+misma regla: una sola reescritura para todas las apps que la usan (por ejemplo `nodalia-dxf`, en
+Forja, Pluma y Vortia).
 
 ### Oleada 4: Nodalia UI sin egui
 
@@ -144,7 +158,8 @@ La lleva el trabajo de Nodalia UI, pieza a pieza sobre `nodalia-ui-core`. Su det
 
 ### Oleada 5: las apps, módulo a módulo
 
-Celdas es el piloto. Se empieza por los módulos con menos dependencias y pruebas más claras (ver
+Entran todas las apps con base heredada, con todos sus módulos y motores. Celdas es el piloto. Se
+empieza por los módulos con menos dependencias y pruebas más claras (ver
 [modules.md](provenance/modules.md)). Orbe no sigue este plan: su sustitución es el motor en Rust.
 
 ## Librerías heredadas en uso
@@ -290,3 +305,4 @@ Celdas es el piloto. Se empieza por los módulos con menos dependencias y prueba
 | Fecha | Qué | Antes | Después |
 |---|---|--:|--:|
 | 2026-12-24 | Fase 0: medición y comprobación en CI. Primera cifra; todavía no se ha sustituido código. | 97,1 % | 97,1 % |
+| 2026-12-24 | Oleada 1, tema de Torno, en `next` (las tablas de arriba miden la rama principal y aún no lo cuentan). Torno entero; el tema solo baja del 90,8 % al 14,2 %. | 96,27 % | 96,09 % |
