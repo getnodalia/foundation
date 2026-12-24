@@ -8,7 +8,7 @@ license = "MIT OR Apache-2.0"
 publish = false
 
 [dependencies]
-nodalia-docpath = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" }
+nodalia-docpath = { path = "../../crates/docpath" }
 
 [[bench]]
 name = "resolve"
