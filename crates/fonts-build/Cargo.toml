@@ -1,0 +1,20 @@
+[package]
+name = "nodalia-fonts-build"
+description = "Embed or serve fonts from an optional checkout of the Nodalia font repository, from a build script"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+# Cut the interface faces to the characters of the app's catalogs.
+subset = ["dep:skera", "dep:skrifa", "dep:sha2"]
+
+[dependencies]
+sha2 = { version = "0.10", optional = true }
+skera = { version = "0.8", optional = true }
+skrifa = { version = "0.48", optional = true }
+
+[lints]
+workspace = true

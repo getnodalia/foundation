@@ -1,0 +1,43 @@
+[package]
+name = "nodalia-i18n"
+description = "Translation catalogs and lookup, plural rules, bidi-safe placeholders, CLDR number formats, search folding and locale sorting"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+# Locale-aware sorting, with its collation data (about 750 KB).
+collate = ["dep:icu_collator"]
+
+[dependencies]
+# The data blobs are tied to the data generator's minor version.
+icu_collator = { version = "~2.3", optional = true, default-features = false, features = ["serde"] }
+fixed_decimal = { version = "0.7", default-features = false }
+icu_decimal = { version = "~2.3", default-features = false, features = ["serde"] }
+icu_locale_core = { version = "~2.3", default-features = false, features = ["alloc"] }
+icu_locale_fallback = { version = "~2.3", default-features = false, features = ["compiled_data"] }
+icu_normalizer = { version = "~2.3", default-features = false, features = ["compiled_data"] }
+icu_plurals = { version = "~2.3", default-features = false, features = ["serde"] }
+icu_properties = { version = "~2.3", default-features = false, features = ["compiled_data"] }
+icu_provider = { version = "~2.3", default-features = false, features = ["alloc", "serde", "sync"] }
+icu_provider_adapters = { version = "~2.3", default-features = false, features = ["serde"] }
+icu_provider_blob = { version = "~2.3", default-features = false, features = ["alloc"] }
+log = "0.4"
+memchr = "2"
+
+[target.'cfg(target_family = "wasm")'.dependencies]
+sys-locale = { version = "0.3", features = ["js"] }
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+sys-locale = "0.3"
+
+[target.'cfg(windows)'.dependencies]
+windows-registry = "0.6"
+
+[target.'cfg(target_vendor = "apple")'.dependencies]
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSDateFormatter", "NSFormatter", "NSLocale", "NSString"] }
+
+[lints]
+workspace = true

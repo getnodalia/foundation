@@ -1,0 +1,18 @@
+# Black-box tests and benchmarks of nodalia-xml's public API. To run them against a new
+# implementation, change the one dependency line below.
+[package]
+name = "rewrite-xml"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+autobenches = false
+
+[dependencies]
+nodalia-xml = { path = "../../crates/xml" }
+
+[[bench]]
+name = "parse"
+harness = false
+
+[workspace]

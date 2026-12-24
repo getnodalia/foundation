@@ -85,6 +85,16 @@ ignore = [
 repo = "getnodalia/foundation"
 commit = "7f3060e5bce78d21ea70e0d5eacb96edce15dfbe"
 
+# Crates of getnodalia/foundation that Nodalia wrote again (crates/, version 1.0.0 and later). An app
+# that locks one of them no longer counts it as inherited as a whole; the report measures it against
+# the libraries listed here and counts whatever still matches, public tables included.
+[own]
+crates = [
+    "nodalia-codepage", "nodalia-docpath", "nodalia-fonts-build", "nodalia-i18n",
+    "nodalia-web-api", "nodalia-web-host", "nodalia-xml",
+]
+refs = ["nodalia-libs", "nodalia-toma", "egui"]
+
 # --- external engines ---------------------------------------------------------------------------
 
 [engines.solidcore]

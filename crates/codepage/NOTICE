@@ -1,0 +1,11 @@
+nodalia-codepage
+
+The mapping tables in src/dos.rs and src/windows.rs are data of Unicode, Inc., from the mapping
+files at https://unicode.org/Public/MAPPINGS/ (VENDORS/MICSFT and VENDORS/APPLE), generated through
+the codecs of the Python standard library by tools/generate.py. They are used under the Unicode
+License v3, in LICENSE-UNICODE.
+
+Where the behaviour follows the WHATWG Encoding Standard (https://encoding.spec.whatwg.org/:
+the unassigned bytes of windows-1252, and byte 0xCA of windows-1255), the index data is
+Copyright © WHATWG (Apple, Google, Mozilla, Microsoft), licensed under CC BY 4.0, and as part of
+source code under the BSD 3-Clause License.

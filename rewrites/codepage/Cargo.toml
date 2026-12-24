@@ -1,0 +1,22 @@
+# Black-box tests and benchmarks of nodalia-codepage's public API. To run them against a new
+# implementation, change the one dependency line below.
+[package]
+name = "rewrite-codepage"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+nodalia-codepage = { path = "../../crates/codepage" }
+
+[dev-dependencies]
+# Independent oracles for the tables: MIT, and (Apache-2.0 OR MIT) AND BSD-3-Clause.
+oem_cp = "2"
+encoding_rs = "0.8"
+
+[[bench]]
+name = "decode"
+harness = false
+
+[workspace]

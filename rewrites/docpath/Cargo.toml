@@ -1,0 +1,17 @@
+# Black-box tests and benchmarks of nodalia-docpath's public API. To run them against a new
+# implementation, change the one dependency line below.
+[package]
+name = "rewrite-docpath"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+nodalia-docpath = { path = "../../crates/docpath" }
+
+[[bench]]
+name = "resolve"
+harness = false
+
+[workspace]

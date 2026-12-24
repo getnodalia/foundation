@@ -243,6 +243,7 @@ class Config:
         self.apps: dict = data.get("apps", {})
         self.libraries: dict = data.get("libraries", {})
         self.engines: dict = data.get("engines", {})
+        self.own: dict = data.get("own", {})
 
     def reference_trees(self, names: list[str], cache: Path) -> list[Path]:
         trees: list[Path] = []
@@ -271,12 +272,31 @@ def lock_packages(tree: Path, locks: list[str]) -> list[dict]:
     return packages
 
 
+def is_own(config: Config, package: dict) -> bool:
+    """Whether a locked crate is one Nodalia wrote again: listed in [own], at version 1 or later.
+
+    The library it replaces has the same name at a 0.x version, so both conditions matter. An own
+    crate is not taken on trust either: the report measures it against what it replaces.
+    """
+    major = package.get("version", "0").split(".")[0]
+    return package["name"] in config.own.get("crates", []) and major != "0"
+
+
+def own_dependencies(config: Config, packages: list[dict]) -> dict[str, str]:
+    """The own crates in a Cargo.lock and the commit each is locked at."""
+    return {
+        package["name"]: package["source"].partition("#")[2]
+        for package in packages
+        if is_own(config, package) and "#" in package.get("source", "")
+    }
+
+
 def inherited_dependencies(config: Config, packages: list[dict]) -> set[str]:
     """Names, in a Cargo.lock, of crates that are inherited code wherever they are used."""
     names: set[str] = set()
     for package in packages:
         name, source = package["name"], package.get("source", "")
-        from_library = any(
+        from_library = not is_own(config, package) and any(
             library["source"] in source and name not in library.get("ignore", [])
             for library in config.libraries.values()
         )
@@ -402,6 +422,7 @@ def measure_app(name: str, cache: str, head: str | None) -> tuple[str, dict]:
     packages = lock_packages(tree, app.get("locks", ["Cargo.lock"]))
     result["dependencies"] = sorted(inherited_dependencies(config, packages))
     result["revisions"] = locked_revisions(config, packages)
+    result["own"] = own_dependencies(config, packages)
     return name, result
 
 
@@ -452,6 +473,29 @@ def measure_libraries(config: Config, apps: dict[str, dict], cache: Path) -> lis
     return sorted(rows, key=lambda r: (-len(r["used_by"]), -r["tokens"], r["name"]))
 
 
+def measure_own_crates(config: Config, apps: dict[str, dict], cache: Path) -> list[dict]:
+    """One row per own crate some app uses, with whatever in it still matches the old libraries."""
+    locked: dict[str, dict[str, list[str]]] = {}
+    for app, result in apps.items():
+        for crate, commit in result.get("own", {}).items():
+            locked.setdefault(crate, {}).setdefault(commit, []).append(app)
+    references = config.reference_trees(config.own.get("refs", []), cache) if locked else []
+    rows = []
+    for name, commits in sorted(locked.items()):
+        commit = min(commits, key=lambda c: (-len(commits[c]), c))
+        directory = crate_directories(fetch_commit("getnodalia/foundation", commit, cache)).get(name)
+        if directory is None:
+            raise SystemExit(f"{name}: not found at its locked revision {commit}")
+        figures = measure(list(walk(directory, include=["vendor"])), references, config.size)
+        rows.append({
+            "name": name,
+            "tokens": figures["tokens"],
+            "inherited": figures["inherited"],
+            "used_by": sorted(app for users in commits.values() for app in users),
+        })
+    return rows
+
+
 def measure_engines(config: Config, apps: dict[str, dict], cache: Path) -> list[dict]:
     rows = []
     for name, engine in config.engines.items():
@@ -500,9 +544,12 @@ def render_summary(data: dict) -> str:
 
 
 def render_libraries(data: dict) -> str:
-    lines = ["| Librería | Apps que la usan | Tokens |", "|---|---|--:|"]
+    lines = ["| Librería | Apps que la usan | Tokens | Heredados |", "|---|---|--:|--:|"]
     for row in data["libraries"]:
-        lines.append(f"| {row['name']} | {len(row['used_by'])}: {', '.join(row['used_by'])} | {es(row['tokens'])} |")
+        lines.append(
+            f"| {row['name']} | {len(row['used_by'])}: {', '.join(row['used_by'])} | "
+            f"{es(row['tokens'])} | {es(row['inherited'])} |"
+        )
     return "\n".join(lines) + "\n"
 
 
@@ -564,7 +611,7 @@ def report(args: argparse.Namespace) -> int:
     data = {
         "tokens_window": config.size,
         "apps": apps,
-        "libraries": measure_libraries(config, apps, cache),
+        "libraries": measure_libraries(config, apps, cache) + measure_own_crates(config, apps, cache),
         "engines": measure_engines(config, apps, cache),
     }
     write_report(data)

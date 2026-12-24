@@ -1,0 +1,11 @@
+[package]
+name = "nodalia-docpath"
+description = "Turns a link stored in a document into a local path, refusing network and device links."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
