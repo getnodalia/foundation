@@ -1,0 +1,18 @@
+# Black-box tests and benchmarks of nodalia-i18n's public API. To run them against a new
+# implementation, change the one dependency line below.
+[package]
+name = "rewrite-i18n"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+autobenches = false
+
+[dependencies]
+nodalia-i18n = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b", features = ["collate"] }
+
+[[bench]]
+name = "i18n"
+harness = false
+
+[workspace]

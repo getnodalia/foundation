@@ -1,0 +1,28 @@
+# Black-box tests and benchmarks of nodalia-web-host's public API. To run them against a new
+# implementation, change the one dependency line below.
+[package]
+name = "rewrite-web-host"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+autobenches = false
+
+[dependencies]
+nodalia-web-host = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" }
+
+[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+js-sys = "0.3"
+wasm-bindgen = "=0.2.129"
+wasm-bindgen-test = "0.3"
+web-sys = { version = "0.3", features = ["Blob", "Element"] }
+
+[[bench]]
+name = "contract"
+harness = false
+
+[[test]]
+name = "timing"
+path = "benches/timing.rs"
+
+[workspace]

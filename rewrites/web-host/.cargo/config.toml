@@ -1,0 +1,4 @@
+# The browser half runs under Node: `cargo test --target wasm32-unknown-unknown`, with
+# wasm-bindgen-test-runner (the `wasm-bindgen-cli` version Cargo.toml pins) on PATH.
+[target.wasm32-unknown-unknown]
+runner = "wasm-bindgen-test-runner"

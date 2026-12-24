@@ -1,0 +1,24 @@
+# Black-box tests and benchmarks of nodalia-fonts-build's public API. To run them against a new
+# implementation, change the two dependency lines below.
+[package]
+name = "rewrite-fonts-build"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+autobenches = false
+
+[dependencies]
+nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b", features = ["subset"] }
+
+[build-dependencies]
+nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "83c36c038523c3ddf232ccf8b87bac3ff0085f7b" }
+
+[dev-dependencies]
+sha2 = "0.10"
+
+[[bench]]
+name = "fonts"
+harness = false
+
+[workspace]
