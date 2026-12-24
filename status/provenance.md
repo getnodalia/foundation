@@ -107,8 +107,9 @@ Nodalix OS, y Atlas, Onda, Relieve y Nexo.
 ### Fase 0: dejar de retroceder
 
 - [x] Medición en Foundation, por app y por módulo.
-- [ ] Comprobación en CI (`.github/workflows/provenance.yml`) activa en cada app. Falta añadir el
-  trabajo en el `next` de cada repositorio cuando acabe la ronda de publicaciones en curso.
+- [x] Comprobación en CI (`.github/workflows/provenance.yml`) en el `next` de las 21 apps medidas
+  (2026-12-24). Corre en cada pull request y llega a la rama principal con la próxima versión de cada
+  app.
 - [x] Este documento.
 
 ### Oleada 1: interfaz de Torno bajo la licencia de marca de SolidCraft
@@ -140,7 +141,7 @@ que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pr
 
 | Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-24) |
 | --- | --- | --- | --- |
-| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | En desarrollo, sin conectar |
+| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 41 de 41 casos de los niveles 1 a 3 (de 12) de la escalera de pruebas de Torno |
 | Lectura STEP de `solidcore` y `cadmpeg` | por crear | Torno, Vortia | Pendiente |
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
 | `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee R2000 y pocas entidades, sin conectar |

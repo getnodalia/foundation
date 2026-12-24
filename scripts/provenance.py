@@ -207,8 +207,11 @@ def fetch_commit(repo: str, commit: str, cache: Path) -> Path:
     if not tree.exists():
         partial = tree.with_name(sha + ".partial")
         partial.mkdir(parents=True, exist_ok=True)
+        # The mirror holds no LFS objects, so a machine with git-lfs installed (CI) must not run its
+        # filter: LFS files stay as pointers, as they do without it. No measured source is in LFS.
+        no_lfs = ["-c", "filter.lfs.smudge=", "-c", "filter.lfs.process=", "-c", "filter.lfs.required=false"]
         archive = subprocess.run(
-            ["git", "-C", str(mirror), "archive", "--format=tar", sha], capture_output=True, check=True
+            ["git", "-C", str(mirror), *no_lfs, "archive", "--format=tar", sha], capture_output=True, check=True
         )
         extract(archive.stdout, partial)
         partial.rename(tree)

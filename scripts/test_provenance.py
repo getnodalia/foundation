@@ -197,5 +197,32 @@ class Configuration(unittest.TestCase):
             self.assertIn(part["ref"], data["refs"], name)
 
 
+
+class Fetch(unittest.TestCase):
+    def test_lfs_filter_of_the_machine_is_not_run(self):
+        # CI runners have git-lfs installed, and a reference tree may track files in LFS. The bare
+        # mirror has no LFS objects, so running the filter would fail; the pointers are enough.
+        with tempfile.TemporaryDirectory() as scratch:
+            origin = Path(scratch, "origin", "o", "r")
+            origin.mkdir(parents=True)
+            git = ["git", "-C", str(origin), "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+            (origin / ".gitattributes").write_text("*.png filter=lfs\n", encoding="utf-8")
+            (origin / "a.png").write_text("pointer\n", encoding="utf-8")
+            for command in (["init", "-q", "-b", "main"], ["add", "."], ["commit", "-qm", "x"]):
+                # No machine configuration here either: an installed LFS would rewrite a.png on add.
+                plain = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1"}
+                subprocess.run(git + command, check=True, env=plain)
+            config = Path(scratch, "gitconfig")
+            config.write_text(
+                f'[url "{Path(scratch, "origin").as_uri()}/"]\n\tinsteadOf = https://github.com/\n'
+                '[filter "lfs"]\n\tsmudge = false\n\tprocess = false\n\trequired = true\n',
+                encoding="utf-8",
+            )
+            environment = {"GIT_CONFIG_GLOBAL": str(config), "GIT_CONFIG_NOSYSTEM": "1"}
+            with mock.patch.dict(os.environ, environment):
+                tree = provenance.fetch_commit("o/r", "main", Path(scratch, "cache"))
+            self.assertEqual((tree / "a.png").read_text(encoding="utf-8"), "pointer\n")
+
+
 if __name__ == "__main__":
     unittest.main()
