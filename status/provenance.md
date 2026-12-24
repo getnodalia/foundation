@@ -22,6 +22,10 @@ Límites, para no engañarse:
 - Código escrito desde cero coincide por casualidad en menos del 1 % (medido con Ábaco, Circuito y
   Vortia contra las bases de Forja y Pliego). La cifra nunca llegará a cero exacto por medida; el
   objetivo real es que no quede ningún módulo de la base.
+- Las librerías escritas de nuevo (`crates/` de Foundation, versión 1.0.0: codepage, docpath,
+  fonts-build, i18n, web-api, web-host y xml) no cuentan enteras como heredadas: se miden contra las
+  que sustituyen y cuenta lo que aún coincida, incluidas tablas públicas y firmas de la API. La
+  cifra de una app no baja hasta que cambia a ellas.
 - Parafrasear a mano línea a línea sí puede bajarla. No está permitido: cada módulo se reescribe en
   limpio, como se explica abajo, y eso se revisa, no se mide.
 - No cuentan `vendor/` (salvo `vendor/craft-ui` de Lienzo), `thirdparty/`, el fork de winit ni las

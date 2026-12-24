@@ -120,6 +120,51 @@ class Libraries(unittest.TestCase):
         self.assertEqual([(r["name"], r["used_by"], r["tokens"] > 0) for r in rows], [("nodalia-gone", ["a"], True)])
 
 
+class Own(unittest.TestCase):
+    SOURCE = "git+https://github.com/getnodalia/foundation?rev=abc#abc"
+
+    def config(self):
+        config = provenance.Config.__new__(provenance.Config)
+        config.libraries = {"libs": {"source": "getnodalia/foundation"}}
+        config.engines = {}
+        config.own = {"crates": ["nodalia-docpath"]}
+        return config
+
+    def locked(self, name: str, version: str) -> list[dict]:
+        return [{"name": name, "version": version, "source": self.SOURCE}]
+
+    def test_a_crate_written_again_is_not_counted_whole(self):
+        packages = self.locked("nodalia-docpath", "1.0.0")
+        self.assertEqual(provenance.inherited_dependencies(self.config(), packages), set())
+        self.assertEqual(provenance.own_dependencies(self.config(), packages), {"nodalia-docpath": "abc"})
+
+    def test_the_old_crate_of_the_same_name_still_counts(self):
+        packages = self.locked("nodalia-docpath", "0.1.0")
+        self.assertEqual(provenance.inherited_dependencies(self.config(), packages), {"nodalia-docpath"})
+        self.assertEqual(provenance.own_dependencies(self.config(), packages), {})
+
+    def test_a_version_number_alone_does_not_make_a_crate_own(self):
+        packages = self.locked("nodalia-xml", "1.0.0")
+        self.assertEqual(provenance.inherited_dependencies(self.config(), packages), {"nodalia-xml"})
+
+    def test_what_an_own_crate_still_copies_is_counted(self):
+        config = self.config()
+        config.size, config.own["refs"] = SIZE, []
+        with tempfile.TemporaryDirectory() as scratch:
+            crate, old = Path(scratch, "tree", "crates", "docpath"), Path(scratch, "old")
+            (crate / "src").mkdir(parents=True)
+            old.mkdir()
+            (crate / "Cargo.toml").write_text('[package]\nname = "nodalia-docpath"\n', encoding="utf-8")
+            (crate / "src" / "lib.rs").write_text(RENAMED_AND_REFORMATTED, encoding="utf-8")
+            (old / "lib.rs").write_text(UPSTREAM, encoding="utf-8")
+            apps = {"forja": {"own": {"nodalia-docpath": "abc"}}}
+            with mock.patch.object(config, "reference_trees", return_value=[old]), \
+                    mock.patch.object(provenance, "fetch_commit", return_value=Path(scratch, "tree")):
+                [row] = provenance.measure_own_crates(config, apps, Path(scratch))
+        self.assertEqual(row["inherited"], row["tokens"])
+        self.assertEqual(row["used_by"], ["forja"])
+
+
 class Judge(unittest.TestCase):
     def test_chance_matches_are_allowed_and_copies_are_not(self):
         self.assertTrue(provenance.judge(added=-500, growth=0, allowance=150, share=0.02))
