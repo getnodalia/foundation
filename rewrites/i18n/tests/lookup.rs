@@ -156,3 +156,15 @@ fn lookups_from_many_threads() {
         thread.join().expect("thread");
     }
 }
+
+/// Apps keep one `I18n` in a `static`, and hand formats and collators to worker threads.
+#[test]
+fn values_can_be_shared_between_threads() {
+    fn check<T: Send + Sync + 'static>() {}
+    check::<I18n>();
+    check::<nodalia_i18n::Format>();
+    check::<nodalia_i18n::Folder>();
+    check::<nodalia_i18n::Folded>();
+    check::<nodalia_i18n::Collator>();
+    check::<nodalia_i18n::Region>();
+}
