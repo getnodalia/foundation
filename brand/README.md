@@ -15,14 +15,14 @@ Collected on 2026-11-18 from `nodalia-web` (`assets/`), `nodalia-design` (`docs/
 |---|---|---|
 | `logo/` | The mark, the wordmarks and the website icons, as SVG | `nodalia-web/assets` |
 | `logo/png/` | PNG renders of the marks (512 px) and wordmarks (256 px high), for places that take no SVG | rendered here from `logo/*.svg` |
-| `app-icons/*.svg`, `*.png` | Every app's icon: the drawing on its 512 tile as SVG, and a 512 px PNG with the margin and shadow of a Linux icon (Nodalix OS as SVG only) | drawn by `nodalia-design/tools/app-icon` |
+| `app-icons/*.svg`, `*.png` | Every app's icon: the drawing on its 512 tile as SVG, and a 512 px PNG with the margin and shadow of a Linux icon (Nodalix OS as SVG only) | `nodalia-design/packages/app-icon` |
 | `app-icons/linux-theme/` | The same icons fitted to the Colloid tile, as Nodalix OS shows them (`dev.danielmiguelt.<App>.svg`) | `nodalix-icon-theme/src/apps/scalable` |
 | `fonts/` | Sora, Inter, IBM Plex Sans and IBM Plex Mono, each with its `OFL.txt` | `nodalia-design` |
 | `dmg-backgrounds/` | The Finder window background of every app's macOS DMG: SVG master and a 2× PNG (1320 × 800) | generated with `nodalia-design/tools/dmg-background` |
 | `ndl/` | The NDL guide: design language, tokens, components, iconography, the Creator and Engineering suite specs, and the token JSON files | `nodalia-design/docs`, `packages/tokens/src` |
 
 `nodalia-design` stays the source for NDL and the fonts, and each app's repository for its icon.
-The two generators also live in `nodalia-design`: `tools/app-icon` for the app icons and
+The two generators also live in `nodalia-design`: `packages/app-icon` for the app icons and
 `tools/dmg-background` for the DMG windows. When one of them changes, refresh the copy here.
 
 ## Logo
@@ -118,22 +118,24 @@ The licence travels with each font in `fonts/<family>/OFL.txt`. Apps take their 
 
 ## App icons
 
-Every Nodalia app icon is a historical figure tied to what the app does, drawn by Nodalia in flat
-colours over one big drawing of their trade, on a 512 tile with a 112 radius. Skin, hair and clothes
-never share a colour and the features are a layer of ink, so the face reads at any size. The suite
-decides the rest, so that it shows at a glance:
+Every Nodalia app icon is a historical figure tied to what the app does, drawn by Nodalia in code,
+in flat colours on a 512 tile with a 112 radius. The files here are the official set, **the face**:
+the tile is the figure's face, and one feature is a piece of what the app does. A person can switch
+an app to one of two other icons in its Preferences: **the work** the figure is known for, or **the
+piece**, the object of the trade. The suite shows at a glance:
 
 | Suite | Look |
 |---|---|
-| Creator | Full colour, natural skin, one big shape that fills the tile |
-| Office | The app's colour, a white document behind the figure, one ink |
-| Engineering | Graphite with a drafting grid and one luminous shape in the app's colour |
-| Enterprise | One deep hue with strong contrast, tone on tone |
-| Day to day | A strong colour and the object the person is known for |
+| Creator | The whole face in the app's colour, very saturated |
+| Office | Half the face white, half in the app's colour, with a touch of yellow |
+| Engineering | Half the face lit, half in graphite, with a thin edge |
+| Enterprise | One deep tone |
+| Day to day | One strong colour |
 
-The drawings start from public-domain portraits, recorded in each app's `ATTRIBUTION`. A new app gets
-its own figure, made with `nodalia-design/tools/app-icon`. The rule and the list of figures are in
-`ndl/iconography.md`. Lumbre (Leonardo Torres Quevedo) has an icon and no accent of its own yet.
+Faces look kind, never sad or angry. The three sets and the control that switches them are in
+`nodalia-design/packages/app-icon`; `tools/app-icon/apply.py` there puts the official icon in a
+repository, this one included. The rule and the list of figures are in `ndl/iconography.md`.
+Relieve, Onda and Atlas have their icons ready before their first version.
 
 `nodalix-icon-theme` keeps the icons of third-party applications as they are; only Nodalia's own
 apps use the figures.
