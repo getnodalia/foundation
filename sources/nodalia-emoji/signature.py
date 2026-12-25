@@ -68,12 +68,12 @@ def lens(x, y, r, gx, gy, p):
 
 
 def distorted():
-    a = orb(gold) + blush_soft(23, 61, 0.96) + blush_soft(76, 62, 0.94)
+    a = orb(gold) + blush_soft(23, 64, 0.94) + blush_soft(77, 64, 0.94)
     a += layer(
         "9B501F",
-        "M16 23Q21 12 32 13Q36 14 32 17Q24 16 16 23Z M63 18Q77 12 86 29Q76 18 64 21Q60 21 63 18Z",
+        "M14 24Q22 12 32 13Q36 14 32 17Q23 16 14 24Z M86 24Q78 12 68 13Q64 14 68 17Q77 16 86 24Z",
     )
-    a += lens(27.5, 41, 21, 5.3, -1, 13.3) + lens(69.7, 43, 17.4, -5.1, 2.4, 10.6)
+    a += lens(24.8, 43, 22.75, 0, 0, 14.45) + lens(75.2, 43, 22.75, 0, 0, 14.45)
     a += layer("F89633", "M40 73Q47 75 58 72Q55 82 44 79Z")
     a += layer("6E3037", "M40 72Q43 69 49 71Q55 69 59 72C57 79 42 79 40 72Z") + dot(
         "F78776", 49.5, 75.2, 4.7, 1.3
@@ -85,8 +85,10 @@ master("🫪", distorted())
 
 
 def render(k, sub, orig):
-    if k in masters:
-        a = fit(masters[k])
+    from hands import hand
+    selected = hand(k) or masters.get(k)
+    if selected:
+        a = fit(selected)
         if groups[k] in (
             "Objects",
             "Food & Drink",

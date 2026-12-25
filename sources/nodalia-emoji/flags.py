@@ -1189,6 +1189,9 @@ setflag(
 setflag(
     "YT", rect("w") + shield("r", "b") + circ("s", 24, 51, 9) + circ("s", 76, 51, 9)
 )
+from heraldry import refine
+
+refine(flags)
 assert flags.keys() == codes.keys()
 
 
