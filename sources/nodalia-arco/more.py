@@ -94,7 +94,7 @@ def signs(f):
     dbl = [f.vb(0, bot, top, iv), f.vb(iv + 56, bot, top, iv), f.hb(0, b + 60, top - t / 2), f.hb(0, b + 60, bot + t / 2)]
     p("⟦", dbl, lsb=80, rsb=34); p("⟧", mirror(union(*dbl), 0), lsb=34, rsb=80)
     f.put("₸", f.hb(20, f.figw - 20, C - t / 2), f.hb(20, f.figw - 20, C - t * 1.5 - 62), f.vb(f.figw / 2 - s / 2, 0, C - t * 1.5 - 62), zone="C", adv=f.tab)
-    f.put("₱", shift(affine(G["P"].shape, a=.94), 60), f.hb(0, f.figw, C - 150, t * .7), f.hb(0, f.figw, C - 270, t * .7), zone="C", adv=f.tab)
+    f.put("₱", shift(affine(G["P"].shape, a=.94), 60), f.hb(0, f.figw, C - 150, t * .7), f.hb(0, f.figw, C - (246 if f.tech else 256), t * .7), zone="C", adv=f.tab)
 
 
 def add(f, stem):

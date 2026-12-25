@@ -1,6 +1,6 @@
 """Extended Latin letters, Cyrillic and Greek."""
 from face import A, C, D, OV, X
-from geom import clip, minus, mirror, poly, rect, shift, turn, union
+from geom import clip, halfcut, minus, mirror, poly, rect, shift, turn, union
 from latin import deep, ex, flipA, kay, mirror_bowl, three
 
 
@@ -15,15 +15,8 @@ def latin_more(f):
     def e_at(x):
         G0 = G["e"].shape
         return shift(G0, x)
-    if it:
-        left = mirror(mirror_bowl(f, f.bw, OV), f.bw)
-        p("æ", left, e_at(f.bw - s))
-    else:
-        aw = 442 + g * 0.80
-        a, b, m, by = s / 2, aw - s / 2, aw * 0.49, 308 + g * 0.10
-        yl = (by + yb) / 2
-        p("æ", st(S(m, yt).H(b, yt - 190)), st(S(m, yt).H(a + 26, yt - 116 - g * 0.06, **f.tk), s * 0.98),
-          st(S(b, by).L(m + 10, by).H(a, yl).V(m - 14, yb, 1).H(b, yb + 172, f.j)), e_at(aw - s))
+    # the two-storey a, in the italic too, or it would read as oe
+    p("æ", f.a_round, e_at(442 + g * 0.80 - s))
     p("œ", f.ring_o(f.ow - 16), e_at(f.ow - 16 - s))
     ow, mid = f.Ow, C * 0.512
     aew = 860 + g * 1.4
@@ -38,9 +31,9 @@ def latin_more(f):
     def sz(w, base, s, t, closed=False, top=A):
         a, b, hi = s / 2, w - s / 2, top - t / 2 + 6
         m, wa = w * 0.49, top * 0.545
-        out = [st(S(a, base).L(a, hi - 190).V(m, hi).H(b - 34 - g * 0.05, (hi + wa) / 2).V(m + 6, wa).L(m - 40, wa), s, t)]
+        out = [st(S(a, base).L(a, hi - 190).V(m, hi).H(b - 34 - g * 0.05, (hi + wa) / 2).V(m + 6, wa).L(m - 40 + max(g, 0) * 0.42, wa), s, t)]
         low = S(m - 30, wa).L(m + 6, wa).H(b, (wa + yb) / 2).V(m + (0 if closed else -6), yb)
-        out.append(st(low.H(a, yb + 170, f.j) if closed else low.L(m - 78 - g * 0.1, yb), s, t))
+        out.append(st(low.H(a, yb + 170, f.j) if closed else low.L(m - 62 + max(g, 0) * 0.52, yb), s, t))
         return out
     p("ß", sz(486 + g * 0.8, 0, s, t))
     p("β", sz(490 + g * 0.8, D, s, t, closed=True))
@@ -56,7 +49,7 @@ def latin_more(f):
     b = w - s / 2
     lean = lambda x: 604 + (x - w * 0.5) * 0.30
     x0, x1, h = w * 0.13, w * 0.86, t * 0.45
-    p("ð", f.ring(0, -OV, w, 470 + g * 0.12), clip(st(S(b, 220).C(b, 420, w * 0.66, 610, w * 0.20, A + 60)), rect(-99, 0, 999, A)),
+    p("ð", f.ring(0, -OV, w, 470 + g * 0.12), clip(st(S(b, 228).C(b, 420 if not T else 505, w * 0.66, 610, w * 0.20, A + 60)), rect(-99, 0, 999, A)),
       poly((x0, lean(x0) - h), (x0, lean(x0) + h), (x1, lean(x1) + h), (x1, lean(x1) - h)))
     bar = lambda x0, x1, y, tt=None: f.hb(x0, x1, y, (tt or t) * 0.88)
     p("đ", G["d"].shape, bar(f.bw * 0.42, f.bw + 62, A - 104))
@@ -80,7 +73,7 @@ def latin_more(f):
     p("ə", turn(e, w, X))
     m, a, b = ow * 0.49, sc / 2, ow - sc / 2
     hy, ly = C + OV - tc / 2, -OV + tc / 2
-    up("Ə", st(S(m, hy).H(a + 14, hy - (hy - ly) * 0.24, **f.tk), sc * 0.98, tc),
+    up("Ə", st(S(m, hy).end(a + 14, hy - (hy - ly) * 0.24), sc * 0.98, tc),
        st(S(m, hy).H(b, C / 2).V(m, ly).H(a, C * 0.47).L(a, C * 0.47 + 1), sc, tc), f.hb(sc * 0.5, ow - sc * 0.5, C * 0.47, tc))
     kx = 452 + g * 0.88
     p("ĸ", kay(f, kx, X, X, s))
@@ -88,9 +81,9 @@ def latin_more(f):
     def horn(x, y, s, t):
         return st(S(x - 34, y).L(x, y).H(x + 74, y + 108), s * 0.74, t * 0.80)
     p("ơ", f.ring_o(), horn(f.ow * 0.80, X - t * 0.72, s, t))
-    p("ư", G["u"].shape, horn(f.nw - s * 0.30, X - t * 0.42, s, t))
+    p("ư", G["u"].shape, horn(f.nw - s * 0.30, X - t * 0.40, s, t))
     up("Ơ", f.Oring(), horn(ow * 0.84, C - 76, sc, tc))
-    up("Ư", G["U"].shape, horn(556 + g * 0.9 - sc * 0.3, C - tc * 0.42, sc, tc))
+    up("Ư", G["U"].shape, horn(556 + g * 0.9 - sc * 0.3, C - tc * 0.40, sc, tc))
 
 
 def cyrillic(f):
@@ -147,7 +140,9 @@ def cyr(f, cap):
     # д
     dw = W(500, 628)
     in0, in1 = dw * 0.145, dw - dw * 0.125
-    dl = [f.dg(in0 + s * 0.40, t * 0.5, in0 + (70 if not cap else 92) + s * 0.40, H - t * 0.4, s * 0.98), V(in1 - s), B(in0 + (70 if not cap else 92) - s * 0.08, in1, H - t / 2)]
+    x0, x1 = in0 - s * 0.10, in0 + (70 if not cap else 92) - s * 0.09
+    leg = 2 * halfcut(x0, 0, x1, H, s * 0.98, f.slant)
+    dl = [poly((x0, t * 0.5), (x0 + leg, t * 0.5), (x1 + leg, H), (x1, H)), V(in1 - s), B(x1, in1, H - t / 2)]
     p("д", dl, B(0, dw, t / 2), V(0, ft, t), V(dw - s, ft, t))
     # л: the left leg runs down and turns out on the baseline
     lw = W(470, 578)
@@ -184,13 +179,13 @@ def cyr(f, cap):
     p("ш", V(0), V(sw / 2 - s / 2), V(sw - s), B(0, sw, t / 2))
     p("щ", G[n("ш")].shape, B(0, sw + foot, t / 2), V(sw + foot - s, ft, t))
     # signs: soft, hard, yery and the ligatures built with them
-    bh = H * (0.60 if not cap else 0.585)
+    bh = H * (0.60 + max(g, 0) * 0.0008 if not cap else 0.585)
     bw = W(424, 500)
     soft = union(V(0), deep(f, bw, 0, bh, s, t))
     p("ь", soft)
     hx = 118 if not cap else 146
     p("ъ", shift(soft, hx), B(0, hx + s * 0.5, H - t / 2))
-    yw = bw - 14 + (150 if not cap else 176) + s * 0.9
+    yw = bw - 14 + (118 if not cap else 142) + s * 0.92
     p("ы", V(0), deep(f, bw - 14, 0, bh, s, t), V(yw - s))
     ligb = shift(union(deep(f, bw - 6, 0, bh, s, t)), 0)
     p("љ", G[n("л")].shape, shift(ligb, lw - s))
@@ -200,8 +195,8 @@ def cyr(f, cap):
     a, b, yt, yb = s / 2, ew - s / 2, H + OV - t / 2, -OV + t / 2
     m, c, q = ew * 0.51, H / 2, (yt - yb) * (0.262 if cap else 0.29)
     def eps(f):
-        return union(f.st(S(m, yt).H(b - ew * 0.02, yt - q, **f.tk), s * 0.98, t),
-                     f.st(S(m, yt).H(a, c).V(m, yb).H(b - ew * 0.02, yb + q, **f.tk), s, t), f.hb(a, ew * 0.70, mid - 4, t))
+        return union(f.st(S(m, yt).end(b - ew * 0.02, yt - q), s * 0.98, t),
+                     f.st(S(m, yt).H(a, c).V(m, yb).end(b - ew * 0.02, yb + q), s, t), f.hb(a, ew * 0.70, mid - 4, t))
     p("є", eps(f))
     f.slant = -f.slant
     r = eps(f)
@@ -247,7 +242,9 @@ def greek(f):
     p("α", mirror(mirror_bowl(f, bw, OV), bw), tail(b))
     vw = f.vw - 6
     m, e = vw / 2, s * 0.56
-    p("γ", clip(f.dg(m - s * 0.10, 0, e, X, s * f.v, s), rect(-99, 0, 999, X)), f.dg(m + s * 0.10, 0, vw - e, X, s * f.v, s), f.vb(m - s / 2, D, 60 + s * 0.3))
+    gl = m - s / 2 + halfcut(m, 0, e, X, s * f.v, f.slant)
+    gr = m + s / 2 - halfcut(m, 0, vw - e, X, s * f.v, f.slant)
+    p("γ", clip(f.dg(gl, 0, e, X, s * f.v, s), rect(-99, 0, 999, X)), f.dg(gr, 0, vw - e, X, s * f.v, s), f.vb(m - s / 2, D, 0))
     w = ow - 6
     b = w - s / 2
     hi = A - t / 2 + 4
@@ -261,15 +258,16 @@ def greek(f):
     # zeta, xi, final sigma: they end in the same small hook
     zw = 410 + g * 0.7
     a = s / 2
-    end = lambda sk, w: sk.H(w - s / 2 - 8, -90).V(w - s / 2 - 122, D + 34 + t / 2).L(w - s / 2 - 176, D + 34 + t / 2)
-    p("ζ", f.hb(30, zw - 100 - g * .3, A - t / 2), clip(st(end(S(zw - 14, A + 26).C(zw * 0.42, 560, a, 420, a, 236).V(zw * 0.52, t / 2).L(zw * 0.58, t / 2), zw)), rect(-99, D - 99, 999, A)))
+    end = lambda sk, w: sk.H(w - s / 2 - 8, -92).V(w - s / 2 - 150, D + 14).L(w - s / 2 - 230, D + 14)
+    k = 0.45    # past the top, for the clip to cut
+    p("ζ", f.hb(30, zw - 60 - g * .3, A - t / 2), clip(st(end(S(zw - 14 + k * (zw * 0.58 - 14), A + 26 + k * (A - 534)).L(zw - 14, A + 26).C(zw * 0.42, 560, a, 420, a, 236).V(zw * 0.52, t / 2).L(zw * 0.58, t / 2), zw)), rect(-99, D - 99, 999, A)))
     ym = 412
-    p("ξ", f.hb(zw * 0.55, zw - 10, A - t / 2),
+    p("ξ", f.hb(zw * 0.62 - 1, zw - 10, A - t / 2),
       st(S(zw * 0.62, A - t / 2).H(a + 18, 584).V(zw * 0.52, ym).L(zw - 52, ym)),
       st(end(S(zw * 0.58, ym).L(zw * 0.52, ym).H(a, 226).V(zw * 0.52, t / 2).L(zw * 0.60, t / 2), zw)))
     cw = ow - 66
     q = (yt - yb) * 0.29
-    p("ς", st(S(cw * 0.515, yt).H(cw - s / 2 - 8, yt - q, **f.tk), s * 0.98),
+    p("ς", st(S(cw * 0.515, yt).end(cw - s / 2 - 8, yt - q), s * 0.98),
       st(end(S(cw * 0.515, yt).H(a, 250).V(cw * 0.52, t / 2).L(cw * 0.58, t / 2), cw - 14)))
     p("η", f.vb(0, 0, X), f.arch(0, nw), f.vb(nw - s, D, 200))
     th = 470 + g * 0.72
@@ -314,18 +312,21 @@ def greek(f):
     u("Π", G["П"].shape)
     sw = 520 + g * 0.9
     px = sw * 0.52
-    hx = s * 0.62
-    for _ in range(4):
-        hx = s * 0.5 * ((px - hx) ** 2 + (C * 0.51 - t) ** 2) ** 0.5 / (C * 0.51 - t)
-    k = (px - hx) / (C * 0.51 - t)
-    u("Σ", f.hb(0, sw, C - t / 2, t), f.hb(0, sw, t / 2, t), clip([
-      f.dg(hx - k * t * 0.5, t * 0.5, px, C * 0.51, s, s * 0.96), f.dg(px, C * 0.51, hx - k * t * 0.5, C - t * 0.5, s * 0.96, s)], rect(0, 0, 999, C)))
+    lx, ym = px - s * 0.60, C * 0.51    # left edges run from the bars' corners to one point, right edges beside them to another
+    lo, hi = 2 * halfcut(0, t, lx, ym, s, f.slant), 2 * halfcut(0, C - t, lx, ym, s, f.slant)
+    ka, kb = lx / (ym - t), lx / (C - t - ym)
+    yr = (lo - hi - ka * t - kb * (C - t)) / -(ka + kb)
+    rx = lo + ka * (yr - t)
+    u("Σ", f.hb(0, sw, C - t / 2, t), f.hb(0, sw, t / 2, t),
+      poly((0, t - 1), (lo - ka, t - 1), (rx, yr), (hi - kb, C - t + 1), (0, C - t + 1), (lx, ym)))
     u("Φ", G["Ф"].shape)
     pw = 720 + g
     u("Ψ", f.vb(pw / 2 - s / 2, 0, C, s), f.st(S(s / 2, C).L(s / 2, 430).V(pw / 2, 218).H(pw - s / 2, 430).L(pw - s / 2, C), s, t))
     w = 700 + g * 0.9
     ya = C + OV - t / 2
     fx = w * 0.345
-    om = f.st(S(fx, 0).L(fx, t * 0.6).C(fx - 20, 150, s / 2, 210, s / 2, 390).V(w / 2, ya).H(w - s / 2, 390).C(w - s / 2, 210, w - fx + 20, 150, w - fx, t * 0.6).L(w - fx, 0), s, t)
-    om = [om, f.hb(16, fx + s / 2, t / 2, t), f.hb(w - fx - s / 2, w - 16, t / 2, t)]
+    leg = f.st(S(fx, t * 0.5).C(fx - 34, t * 0.5 + 92, s / 2, 214, s / 2, 400).V(w / 2, ya).H(w - s / 2, 400).C(w - s / 2, 214, w - fx + 34, t * 0.5 + 92, w - fx, t * 0.5), s, t)
+    toe = clip(leg, rect(-99, t - 2, w / 2, t)).bounds[2]    # each foot ends where the round lands on it
+    heel = clip(leg, rect(w / 2, t - 2, w + 99, t)).bounds[0]
+    om = [clip(leg, rect(-99, t - 1, w + 99, C + 99)), f.hb(16, toe, t / 2, t), f.hb(heel, w - 16, t / 2, t)]
     u("Ω", om); u("Ω", om)

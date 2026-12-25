@@ -27,6 +27,10 @@ for p in sorted(glob.glob(sys.argv[1]+'/*.ttf')):
     for t in ('i\u0301','ệ'.encode().decode() and 'e\u0323\u0302','a\u0328','й'):
         b=shape(font,t)
         if any(i.codepoint==0 for i in b.glyph_infos): bad.append((n,'notdef',t))
+    # at 13 px a short or steep acute reads as the dot of an i ("Titulo" for "Título")
+    ac,dot=g[cm[0x301]],g[cm[0x307]]
+    r=(ac.xMax-ac.xMin)/(dot.xMax-dot.xMin)
+    if r<1.9: bad.append((n,'acute',round(r,2)))
     k=sum(i.x_advance for i in shape(font,'AV').glyph_positions)-sum(i.x_advance for i in shape(font,'AV',{'kern':False}).glyph_positions)
     if not -95<k<-15: bad.append((n,'AV',k))
     fr=[font.glyph_to_string(i.codepoint) for i in shape(font,'13/24',{'frac':True}).glyph_infos]

@@ -109,7 +109,7 @@ class Metrics:
                     continue
                 if (a in digits or b in digits) and (k[j] < 0 or not (a.isalpha() or b.isalpha())):
                     continue
-                v = int(round(float(np.clip(k[j], -92, 130))))
+                v = int(round(float(np.clip(k[j], -92, 190))))
                 if abs(v) >= 6:
                     out[a, b] = v
         return out

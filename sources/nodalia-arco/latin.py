@@ -1,6 +1,8 @@
 """Basic Latin letters and figures."""
+import math
+
 from face import A, C, D, OV, X
-from geom import affine, clip, minus, mirror, poly, rect, shift, turn, union
+from geom import affine, clip, counter, minus, mirror, poly, rect, shift, turn, union
 
 
 def lower(f):
@@ -16,10 +18,10 @@ def lower(f):
     p("h", f.vb(0, 0, A), f.arch(0, nw))
     p("u", turn(union(f.vb(0, 0, X), f.arch(0, nw)), nw, X))
     mw = 402 + g * 0.86
-    p("m", f.vb(0, 0, X), f.arch(0, mw), f.arch(mw - s, mw))
+    p("m", f.vb(0, 0, X), f.arch(0, mw), f.arch(mw - s, mw), rect(mw - s / 2, 0, mw, X - f.step - s * f.w * 1.12))
     rw = 292 + g * 0.55
     yc = X + ov - t / 2
-    p("r", f.vb(0, 0, X), st(S(s / 2, yc - 205, f.j).V(rw - 66, yc, 1, k=0.62).L(rw, yc)))
+    p("r", f.vb(0, 0, X), f.spring(s, X, rw - 58, yc)[0], f.hb(rw - 58, rw, yc))
     f.ring_o = lambda w=ow: f.ring(0, -OV, w, X + OV)
     p("o", f.ring_o())
     # c and e: the ring opened by flat horizontal cuts
@@ -27,8 +29,8 @@ def lower(f):
         a, b, yt, yb = s / 2, w - s / 2, hi - t / 2, lo + t / 2
         m, c, h = w * 0.515, (yt + yb) / 2, yt - yb
         q = cut or h * 0.29
-        return union(st(S(m, yt).H(b - w * 0.02, yt - q, **f.tk), s * 0.98, t),
-                     st(S(m, yt).H(a, c).V(m, yb).H(b - w * 0.02, yb + q, **f.tk), s, t))
+        return union(st(S(m, yt).end(b - w * 0.03, yt - q), s * 0.98, t),
+                     st(S(m, yt).H(a, c).V(m, yb).end(b - w * 0.03, yb + q), s, t))
     f.cee = cee
     cw = ow - 46
     p("c", cee(cw))
@@ -37,7 +39,7 @@ def lower(f):
     a, b, yt, yb = s / 2, ew - s / 2, X + OV - t / 2, -OV + t / 2
     m = ew / 2
     tb = t * 0.95
-    p("e", st(S(b, bar - tb / 2).L(b, bar).V(m, yt).H(a, (yt + yb) / 2).V(m + 8, yb).H(b - 16, yb + 118 - g * 0.10, **f.tk)),
+    p("e", st(S(b, bar - tb / 2).L(b, bar).V(m, yt).H(a, (yt + yb) / 2).V(m + 8, yb).end(b - 16, yb + 118 - g * 0.10)),
       f.hb(s * 0.5, ew - s * 0.5, bar, tb))
     p("b", f.vb(0, 0, A), f.bowl(0, bw, ov=ov))
     p("p", f.vb(0, D, X), f.bowl(0, bw, ov=ov))
@@ -47,18 +49,22 @@ def lower(f):
     hook = S(bx, X).L(bx, D + 178).V(bx - 176, D + t / 2, k=0.60).L(48, D + t / 2)
     p("g", mirror(mirror_bowl(f, bw, ov), bw), st(hook), f.vb(bw - s, 0, X))
     # a: two storeys as in the wordmark; one storey in the italic
+    aw = 442 + g * 0.80
+    a, b, yt, yb = s / 2, aw - s / 2, X + OV - t / 2, -OV + t / 2
+    m = aw * 0.49
+    thin = t * (0.97 - max(g, 0) * 0.0022)   # three strokes share the x-height
+    yt, yb = X + OV - thin / 2, -OV + thin / 2
+    by = 306 - max(g, 0) * 0.10
+    turn_ = S(m, yt).H(b, yt - 168)
+    ter = S(m, yt).end(a + 22, max(yt - 122, by + thin / 2 + 40))
+    low = S(b, by).L(m + 10, by).H(a, (by + yb) / 2).V(m - 14, yb)
+    foot = f.spring(aw - s, 0, m - 14, yb, -1, -1, s, thin, 0.7, (m - 14 - a, (by - yb) / 2))[0]
+    body = [st(turn_, s, thin), st(ter, s * 0.98, thin), st(low, s, thin)]
+    f.a_round = body[1:] + [st(S(m, yt).H(b, yt - 168).L(b, yb + 168).V(m - 14, yb), s, thin)]    # in ae the e closes it, in the italic too
     if it:
         p("a", mirror(union(f.vb(0, 0, X), mirror_bowl(f, bw, ov)), bw))
     else:
-        aw = 442 + g * 0.80
-        a, b, yt, yb = s / 2, aw - s / 2, X + OV - t / 2, -OV + t / 2
-        m = aw * 0.49
-        by = 308 + g * 0.10
-        top = S(m, yt).H(b, yt - 168).L(b, 0)
-        ter = S(m, yt).H(a + 26, yt - 116 - g * 0.06, **f.tk)
-        yl = (by + yb) / 2
-        low = S(b, by).L(m + 10, by).H(a, yl).V(m - 14, yb, 1).H(b, yb + 172, f.j, k=0.60)
-        p("a", st(top), st(ter, s * 0.98), st(low, s, t * 0.97))
+        p("a", body, foot, f.vb(aw - s, 0, yt - 168))
     p("s", f.ess(424 + g * 0.72, -OV, X + OV))
     dot = max(C - 4, X + 108 + g * 0.5) + (g > 60) * 6
     f.doty = dot
@@ -91,10 +97,24 @@ def lower(f):
     p("w", f.vee(0, hf, X, s * 0.95), f.vee(ww - hf, hf, X, s * 0.95))
     p("x", ex(f, 474 + g * 0.75, X, s))
     m, e = vw / 2, s * 0.56
-    tail = (m - 98, D, vw - e, X)
-    p("y", f.dg(*tail, s * 0.98, s), clip(f.dg(m - s * 0.10, -40, e, X, s * f.v, s), union(f.half(*tail, right=False))))
+    p("y", wye_tail(f, m, e, X, D, s))
     zw = 420 + g * 0.70
     p("z", f.hb(0, zw, X - t / 2), f.hb(0, zw, t / 2), f.zed(0, zw, t * 0.98, X - t * 0.98, s * 0.98))
+
+
+def wye_tail(f, m, e, h, low, s, reach=98, v=None):
+    """y: one long diagonal and a short arm that stops where the two outer edges meet."""
+    v = v or f.v
+    tail, arm = (m - reach, low, 2 * m - e, h), (m - s * 0.10, -40, e, h)
+    def edge(d, w0, w1):
+        x0, y0, x1, y1 = d
+        n = math.hypot(x1 - x0 + f.slant * (y1 - y0), y1 - y0) / (y1 - y0) / 2
+        a, b = x0 - w0 * n, x1 - w1 * n
+        return (b - a) / (y1 - y0), a - y0 * (b - a) / (y1 - y0)
+    k0, c0 = edge(tail, s * 0.98, s)
+    k1, c1 = edge(arm, s * v, s)
+    meet = (c1 - c0) / (k0 - k1)
+    return union(f.dg(*tail, s * 0.98, s), clip(clip(f.dg(*arm, s * v, s), f.half(*tail, right=False)), rect(-900, meet, 3000, h)))
 
 
 def mirror_bowl(f, w, ov, **kw):
@@ -147,14 +167,19 @@ def upper(f):
     O = lambda w=ow: f.ring(0, -OV, w, C + OV, s, t)
     f.Oring = O
     p("O", O())
-    p("Q", O(), st(S(ow * 0.565, 192).L(ow - s * 0.42, -14), s * 0.96, s * 0.96))
+    # the tail is a straight stroke, square where it starts and flat on the baseline
+    x0, y0, x1, y1 = ow * 0.575, 206 + g * 0.10, ow - s * 0.36, 0
+    n = math.hypot(x1 - x0, y1 - y0)
+    ux, uy, r = (x1 - x0) / n, (y1 - y0) / n, s * 0.44
+    p("Q", O(), clip(poly((x0 - uy * r, y0 + ux * r), (x1 + ux * s - uy * r, y1 + uy * s + ux * r),
+                          (x1 + ux * s + uy * r, y1 + uy * s - ux * r), (x0 + uy * r, y0 - ux * r)), rect(-99, 0, 1200, C)))
     a, b, yt, yb = s / 2, ow - s / 2, C + OV - t / 2, -OV + t / 2
     m, c, h = ow * 0.51, C / 2, yt - yb
     cut = h * 0.262
-    top = st(S(m, yt).H(b - 14, yt - cut, **f.tk), s * 0.98)
-    p("C", top, st(S(m, yt).H(a, c).V(m, yb).H(b - 14, yb + cut, **f.tk)), lsb=None)
+    top = st(S(m, yt).end(b - 14, yt - cut), s * 0.98)
+    p("C", top, st(S(m, yt).H(a, c).V(m, yb).end(b - 14, yb + cut)), lsb=None)
     gy = C * 0.455
-    p("G", top, st(S(m, yt).H(a, c).V(m, yb).H(b, yb + h * 0.36, **f.tk).L(b, gy + t / 2)), H(ow * 0.53, ow - s / 2, gy))
+    p("G", top, st(S(m, yt).H(a, c).V(m, yb).H(b, yb + h * 0.37).L(b, gy + t / 2)), H(ow * 0.53, ow - s / 2, gy))
     dee = lambda w, y0, y1: deep(f, w, y0, y1, s, t)
     p("D", V(0), dee(612 * q + g * 0.8, 0, C))
     p("P", V(0), dee(508 + g * 0.88, C * 0.402, C))
@@ -164,7 +189,7 @@ def upper(f):
     p("R", V(0), dee(rw - 6, C * 0.412, C), f.dg(rw - s * 0.46, 0, rw * 0.50, C * 0.45, s * 1.0))
     jw = 404 + g * 0.85
     b = jw - s / 2
-    p("J", st(S(b, C).L(b, 212).V(jw * 0.485, yb).H(s / 2, yb + 172, **f.tk)))
+    p("J", st(S(b, C).L(b, 212).V(jw * 0.485, yb).end(s / 2, yb + 172)))
     p("K", kay(f, 556 + g * 0.95, C, C, s))
     mw = 716 + g * 1.15
     p("M", V(0), V(mw - s), [f.dg(mw / 2 - s * 0.08, C * 0.20, s * 0.60, C, s * f.v, s * 0.98), f.dg(mw / 2 + s * 0.08, C * 0.20, mw - s * 0.60, C, s * f.v, s * 0.98)])
@@ -201,9 +226,9 @@ def three(f, w, lo, hi, s, t, waist=0.535, inset=22, term=0.215, neck=66):
     h = yt - yb
     yw = lo + (hi - lo) * waist
     S = f.S
-    return [f.st(S(m, yt).H(a + inset, yt - h * (term - 0.01), **f.tk), s * 0.98, t),
+    return [f.st(S(m, yt).end(a + inset, yt - h * (term - 0.01)), s * 0.98, t),
             f.st(S(m, yt).H(b - inset, (yt + yw) / 2).V(m + 4, yw).L(m - neck, yw), s, t),
-            f.st(S(m - 40, yw).L(m, yw).H(b, (yw + yb) / 2).V(m - 2, yb).H(a + 2, yb + h * term, **f.tk), s, t)]
+            f.st(S(m - 40, yw).L(m, yw).H(b, (yw + yb) / 2).V(m - 2, yb).end(a + 2, yb + h * term), s, t)]
 
 
 def wye(f, w, h, fork, s):
@@ -240,29 +265,50 @@ def figures(f):
     else:
         p("0", zero)
     f.put("0.zero", zero, slash, zone="C", adv=f.tab)
-    ox = 252 + g * 0.3
-    one = [f.vb(ox - s / 2, 0, C, s), clip(st(S(ox - 176 - g * 0.25, C - 176).L(ox + 8, C - t * 0.44), s, t), rect(-200, 0, ox, C))]
+    # 1: the flag's upper edge starts at the stem's corner, so the head is one clean point
+    ox = 262 + g * 0.3
+    xl, fl = ox - s / 2, ox - s / 2 - 142 - g * 0.12
+    k = 0.70
+    drop = t * math.hypot(1, k)
+    one = [f.vb(xl, 0, C, s), poly((xl + s * 0.3, C), (xl, C), (fl, C - (xl - fl) * k), (fl, C - (xl - fl) * k - drop), (xl, C - drop), (xl + s * 0.3, C - drop))]
     if T:
         one.append(f.hb(ox - 170 - g * 0.2, ox + 170 + g * 0.2, t / 2, t))
     p("1", one)
-    br = yt - h * 0.268
-    two = S(m, yt).H(b - 10, br).C(b - 10, br - 150, a + 118, 214, a + 14, t * 0.55)
-    p("2", st(S(m, yt).H(a + 14, yt - h * 0.225, **f.tk), s * 0.98),
-      clip(st(two), rect(6, 0, w + 50, C + 50)), f.hb(6, w - 8, t / 2, t))
+    # 2: the neck runs into the corner of the base
+    br = yt - h * 0.275
+    x0, x1 = 8, w - 6
+    way = (0.66, 0.75)
+    half = math.hypot(s * way[1], t * way[0]) / 2
+    # its upper edge comes down to the base's own left edge, a little above the bar
+    aim = (x0 + s * 0.60, t * 1.12 - half * way[0] + (s * 0.60 - half * way[1]) * way[1] / way[0])
+    two = S(m, yt).H(b - 8, br).C(b - 8, br - h * 0.20, aim[0] + way[0] * 215, aim[1] + way[1] * 215, *aim).L(aim[0] - way[0] * 90, aim[1] - way[1] * 90)
+    p("2", st(S(m, yt).end(a + 14, yt - h * 0.215), s * 0.98),
+      clip(st(two), rect(x0, t * 0.5, w + 90, C + 50)), f.hb(x0, x1, t / 2, t))
     p("3", three(f, w, -OV, C + OV, s, t))
-    fx = w - 96 - s * 0.5 - g * 0.15
-    by = 176 - g * 0.05
-    dx0, dx1 = s * 0.62, fx - s * 0.62
-    p("4", f.vb(fx - s / 2, 0, C, s), f.hb(0, w + 6, by, t), f.dg(dx0, by, dx1 + s * 0.35, C, s * (0.96 - g * 0.0012), s * (0.95 - g * 0.0022)))
-    fl = a + 36
-    p("5", minus([f.hb(fl - s * 0.46, w - 34, C - t / 2, t), f.dg(fl - 14, 340, fl + 6, C, s * 0.96),
-      st(S(fl - 10, 372, 0.9).C(fl + 40, 424, m - 60, 456 - t * 0.02, m, 456 - t * 0.02, w=1).H(b, 226).V(m - 6, yb).H(a + 2, yb + h * 0.205, **f.tk))], rect(-200, 250, fl + s * 0.7, 356)))
-    top6 = 462 + g * 0.22
-    six = [f.ring(2, -OV, w - 2, top6, s, t),
-           st(S(a + 2, top6 * 0.48).V(m + 26, yt, k=0.72, k2=0.52).H(b - 14, yt - h * 0.178 - g * 0.05, **f.tk))]
-    p("6", six)
-    p("9", turn(union([f.ring(2, -OV, w - 2, top6, s, t),
-           st(S(a + 2, top6 * 0.48).V(m + 26, yt, k=0.72, k2=0.52).H(b - 14, yt - h * 0.178 - g * 0.05, **f.tk))]), w, C))
-    p("7", f.hb(4, w - 6, C - t / 2, t), f.zed(104 - g * 0.3, w - 6, 0, C - t * 0.98, s))
+    # 4: a triangle on a stem; the diagonal's outer edge starts at the bar's corner
+    fx = w - 92 - s * 0.5 - g * 0.05
+    by = 172 - g * 0.10
+    dw = s * (0.96 - max(g, 0) * 0.0018)
+    low, tip = by + t / 2, fx - s / 2 - s * 0.10
+    n = dw * math.hypot(tip + f.slant * (C - low), C - low) / (C - low)
+    p("4", f.vb(fx - s / 2, 0, C, s), f.hb(0, w + 8, by, t),
+      clip(poly((0, low - 1), (n, low - 1), (tip + n, C), (tip, C)), rect(-900, 0, fx, C)))
+    # 5: flag, stem and a bowl that leaves the stem as it does in b
+    xs, lean = 44 - g * 0.10, 18
+    crown = C * 0.655 - t * 0.5 + g * 0.05
+    level = crown + t / 2 - 66
+    side = xs + s * 0.98 - lean
+    neck, foot = f.spring(side, level + f.step, m + 8, crown, 1, 1, s, t, ahead=(b - m - 8, (crown - yb) / 2))
+    sk = S(m + 8, crown).H(b, (crown + yb) / 2).V(m - 4, yb).end(a + 4, yb + h * 0.200)
+    p("5", poly((xs, C), (xs + s * 0.98, C), (side, foot), (xs - lean, foot)), f.hb(xs, w - 30, C - t / 2, t), neck, st(sk))
+    # 6 and 9: a round bowl under one long turn, the two sharing the left side
+    top6 = C * 0.628 + g * 0.16
+    r6 = (top6 - OV) / 2
+    bowl6 = union(st(S(a + 2, r6).V(m, top6 - t / 2).H(b - 2, r6).V(m, yb).H(a + 2, r6)))
+    over = st(S(a + 2, r6).V(m + 16, yt, k=0.62 if not T else 0.76, k2=0.60 if not T else 0.70).end(b - 12, yt - h * 0.200))
+    ring = [bowl6, minus(over, counter(bowl6))]    # the turn stays out of the bowl, whose counter is one clean oval
+    p("6", ring)
+    p("9", turn(union(ring), w, C))
+    p("7", f.hb(4, w - 6, C - t / 2, t), f.zed(96 - g * 0.3, w - 6, 0, C - t * 0.98, s))
     ym = C * 0.525
     p("8", f.ring(26, ym - t * 0.5, w - 26, C + OV, s * 0.98, t * 0.97), f.ring(2, -OV, w - 2, ym + t * 0.47, s, t))
