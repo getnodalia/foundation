@@ -72,5 +72,15 @@ mapping, family style and advances.
 
 `hangul.py` builds an experimental separate face. It composes 11,172 modern
 Hangul syllables and draws 51 compatibility jamo. The preview needs native
-reader review. It is not in the manifest or the OS package. Use the existing
-CJK fallbacks for Japanese and Chinese; these files supply no Han ideographs.
+reader review. It is not in the manifest or the OS package. Use system fallback in production.
+
+## Japanese and Chinese study
+
+Run `python cjk.py` beside formats.py to generate a separate preview family
+in TTF, WOFF and WOFF2 along with repertoire.txt. Its 292 code points include
+U+3041–3096, U+30A1–30FA, 102 Han, punctuation and spaces. The outlines
+are drawn on a 100 × 100 grid. The preview targets horizontal labels and
+uses a single shared Han form. It has no vertical alternates or regional
+forms. Keep it outside the manifest and OS package pending language review.
+The script checks mapped forms and bounds in each format, shapes labels
+and decomposed voiced kana with HarfBuzz and rejects duplicate outlines.

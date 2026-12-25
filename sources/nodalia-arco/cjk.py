@@ -1,0 +1,430 @@
+# SPDX-License-Identifier: OFL-1.1
+"""Original Arco kana and Han study. Centre lines in a 100 × 100 drawing square."""
+
+import math, unicodedata, subprocess, json
+from pathlib import Path
+from fontTools.fontBuilder import FontBuilder
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.pens.basePen import BasePen
+from fontTools.svgLib.path import parse_path
+import formats
+from fontTools.ttLib import TTFont
+
+# Coordinates run down the page. Each M starts a separate flat-cut stroke.
+KATA = {
+    "ア": "M10 19 H88 Q83 42 61 53 M48 36 Q49 73 22 87",
+    "イ": "M80 11 Q54 43 9 57 M55 36 V90",
+    "ウ": "M50 8 V25 M15 50 V26 H85 Q83 77 30 88",
+    "エ": "M16 23 H84 M50 23 V77 M8 77 H92",
+    "オ": "M9 32 H91 M66 9 V81 Q66 91 45 85 M59 32 Q40 64 9 75",
+    "カ": "M11 31 H85 Q83 78 78 84 Q75 89 56 85 M48 9 Q45 69 11 86",
+    "キ": "M14 30 L83 23 M9 60 L90 51 M42 8 L59 92",
+    "ク": "M42 10 Q33 36 11 49 M36 24 H85 Q76 75 22 88",
+    "ケ": "M35 10 Q29 34 9 53 M28 30 H93 M65 30 Q64 74 28 88",
+    "コ": "M15 22 H83 V84 M14 78 H82",
+    "サ": "M7 34 H93 M31 12 V59 M71 10 V42 Q71 78 35 89",
+    "シ": "M22 14 L46 27 M11 39 L36 52 M15 85 Q65 78 88 26",
+    "ス": "M17 20 H78 Q65 63 9 86 M55 55 L90 86",
+    "セ": "M8 40 L90 27 Q84 46 65 58 M34 10 V71 Q34 88 87 81",
+    "ソ": "M15 19 L32 48 M83 15 Q77 68 26 88",
+    "タ": "M42 10 Q31 38 10 51 M35 24 H86 Q75 74 20 89 M34 43 L63 63",
+    "チ": "M19 23 Q54 21 79 11 M9 48 H91 M55 18 Q59 77 24 88",
+    "ツ": "M12 25 L23 49 M39 16 L49 43 M86 19 Q79 77 28 89",
+    "テ": "M18 18 H82 M9 44 H91 M56 44 Q55 80 22 89",
+    "ト": "M34 9 V91 M34 37 Q63 47 83 61",
+    "ナ": "M9 36 H91 M57 9 Q61 74 20 88",
+    "ニ": "M19 23 H81 M9 77 H91",
+    "ヌ": "M17 20 H80 Q67 68 10 87 M28 40 Q62 59 86 82",
+    "ネ": "M41 8 L61 17 M15 32 H79 Q53 63 8 73 M50 55 V92 M60 56 L91 75",
+    "ノ": "M77 12 Q67 67 18 87",
+    "ハ": "M34 23 Q28 60 8 81 M61 20 Q81 52 91 81",
+    "ヒ": "M22 11 V70 Q22 84 41 84 H86 M23 48 Q57 42 83 28",
+    "フ": "M12 21 H86 Q78 73 24 87",
+    "ヘ": "M7 55 L33 26 Q37 22 42 27 L93 76",
+    "ホ": "M12 32 H88 M50 9 V81 Q50 91 33 85 M28 48 L9 77 M72 48 L91 77",
+    "マ": "M8 23 H90 Q74 51 49 65 M25 43 L66 86",
+    "ミ": "M24 13 L80 25 M22 42 L73 54 M16 71 L83 88",
+    "ム": "M46 10 L15 80 M8 81 L84 72 M65 49 L91 87",
+    "メ": "M77 11 Q58 65 9 88 M24 31 Q64 55 84 76",
+    "モ": "M17 20 H83 M8 48 H92 M42 20 V72 Q42 85 57 85 H83",
+    "ヤ": "M7 39 L90 24 Q85 45 66 58 M30 11 L47 90",
+    "ユ": "M19 27 H73 L67 76 M8 76 H92",
+    "ヨ": "M16 19 H82 V86 M19 49 H82 M15 80 H82",
+    "ラ": "M19 17 H81 M11 40 H87 Q79 81 27 89",
+    "リ": "M28 13 V58 M73 10 V41 Q73 79 32 89",
+    "ル": "M32 17 V40 Q32 71 9 86 M57 12 V84 Q79 76 92 47",
+    "レ": "M25 12 V85 Q65 76 89 39",
+    "ロ": "M17 86 V20 H83 V86 M17 78 H83",
+    "ワ": "M16 51 V21 H84 Q84 75 32 88",
+    "ヲ": "M15 19 H85 Q80 72 26 88 M16 46 H78",
+    "ン": "M15 17 L42 35 M14 85 Q66 76 89 25",
+    "ヰ": "M16 28 H87 M28 28 V62 M8 62 H92 M61 10 V91",
+    "ヱ": "M15 21 H85 Q79 37 63 47 M47 36 V78 M8 78 H92",
+    "ー": "M8 50 H92",
+    "・": "M44 50 H56",
+    "、": "M14 68 L34 87",
+    "。": "M25 65 C42 65 42 90 25 90 C8 90 8 65 25 65",
+    "「": "M69 7 H35 V70",
+    "」": "M31 93 H65 V30",
+    "（": "M64 5 Q23 50 64 95",
+    "）": "M36 5 Q77 50 36 95",
+    "，": "M21 68 Q21 80 11 88",
+    "．": "M15 82 H24",
+    "！": "M50 9 V64 M50 79 V89",
+    "？": "M22 32 C23 3 78 2 78 30 Q78 43 59 51 Q50 56 50 66 M50 79 V89",
+}
+HIRA = {
+    "ゐ": "M21 18 L57 13 C54 48 26 107 13 71 C1 37 78 15 86 53 C95 96 37 94 52 73 Q62 60 79 82",
+    "ゑ": "M25 14 L68 10 L28 40 C97 8 96 70 48 57 Q33 51 46 44 Q57 40 65 54 M24 70 L9 89 M40 67 Q61 85 38 88 L29 86 M71 70 L91 87",
+    "あ": "M13 29 Q47 29 76 23 M42 9 Q29 57 45 87 M68 34 C61 61 17 102 13 74 C9 47 84 25 87 63 Q89 84 59 90",
+    "い": "M15 20 C10 64 29 105 40 56 M66 23 Q85 39 88 72",
+    "う": "M32 10 L68 17 M16 42 Q83 18 78 54 Q75 82 35 90",
+    "え": "M32 10 L68 17 M16 37 L73 31 L10 88 M39 62 Q57 52 59 72 Q59 88 89 84",
+    "お": "M11 31 L59 26 M36 9 V76 Q36 95 14 76 C0 62 77 27 86 60 Q92 85 57 86 M67 15 L88 31",
+    "か": "M8 37 Q53 27 59 36 Q67 47 54 81 Q51 89 34 82 M40 9 Q32 56 10 85 M71 23 Q85 36 92 58",
+    "き": "M16 28 Q58 26 78 18 M11 48 Q58 46 86 35 M40 7 Q51 41 73 62 L54 59 M26 60 Q4 91 72 86",
+    "く": "M71 10 L28 46 Q23 50 29 55 L74 90",
+    "け": "M19 13 Q9 51 19 83 L28 64 M36 36 L91 32 M67 9 Q77 75 48 89",
+    "こ": "M21 23 Q52 18 79 22 M22 55 Q0 90 85 79",
+    "さ": "M12 34 Q50 34 85 23 M43 8 Q54 39 76 59 L56 56 M28 52 Q-2 89 74 85",
+    "し": "M29 10 L27 67 C27 102 72 86 87 54",
+    "す": "M6 30 L94 26 M59 8 V55 C58 73 31 68 37 51 C44 33 81 52 38 90",
+    "せ": "M7 41 L93 32 M69 10 V55 Q69 64 52 60 M29 16 V69 Q29 90 83 82",
+    "そ": "M22 16 L71 12 L25 46 M9 48 L90 39 C43 43 22 85 73 87",
+    "た": "M9 31 Q40 30 58 24 M39 8 Q32 56 12 88 M49 42 Q66 37 87 39 M47 63 Q36 87 89 83",
+    "ち": "M12 30 Q51 30 81 24 M43 8 L28 57 Q77 32 85 61 Q91 90 31 87",
+    "つ": "M8 38 C40 26 83 12 89 45 Q95 76 30 82",
+    "て": "M8 27 L90 18 C52 19 6 79 76 86",
+    "と": "M29 10 L43 46 M82 27 C16 46 -11 97 85 82",
+    "な": "M9 29 L55 24 M39 8 Q30 47 10 71 M65 20 L89 33 M65 41 L67 72 C68 96 24 89 38 70 Q52 54 90 79",
+    "に": "M22 12 Q12 48 19 85 L29 64 M43 28 L83 25 M44 56 Q27 85 88 79",
+    "ぬ": "M19 19 Q31 63 49 79 M59 9 C55 43 21 104 13 67 C7 33 73 9 83 49 C94 93 47 94 55 74 Q62 62 91 84",
+    "ね": "M10 33 L40 27 L8 76 M33 8 L31 92 M33 47 C64 10 89 16 81 65 C76 96 45 86 50 74 Q57 60 92 82",
+    "の": "M53 19 C45 65 21 103 13 59 C8 21 76 0 87 44 Q95 81 56 87",
+    "は": "M20 11 Q10 57 19 85 L28 64 M35 34 L90 30 M67 9 L70 72 C69 95 29 88 39 71 Q49 57 91 80",
+    "ひ": "M9 28 L37 21 C-23 96 89 122 73 34 M66 12 Q75 36 93 47",
+    "ふ": "M37 9 L64 21 L47 33 M43 41 C83 72 62 100 30 81 M23 57 L7 79 M73 50 Q85 61 92 76",
+    "へ": "M7 56 Q22 44 31 30 Q37 23 43 30 Q68 57 93 72",
+    "ほ": "M18 12 Q8 54 17 85 L27 65 M36 18 L86 15 M34 40 L90 36 M65 17 L68 73 C68 95 26 88 39 70 Q52 57 91 81",
+    "ま": "M14 26 L85 22 M17 45 L80 41 M55 8 L57 73 C57 96 10 88 23 70 Q36 56 87 80",
+    "み": "M20 18 L56 15 C43 58 27 94 13 74 C-1 48 56 38 93 67 M78 30 Q74 75 47 89",
+    "む": "M9 30 L59 25 M39 8 L36 56 C35 79 7 70 15 52 C26 34 48 59 36 71 Q27 93 73 84 Q88 81 78 56 M69 16 L89 32",
+    "め": "M20 18 Q28 58 50 78 M62 8 C55 48 21 107 12 67 C2 23 79 11 87 49 Q94 80 58 87",
+    "も": "M14 25 L74 29 M10 50 Q34 56 71 54 M48 8 C42 43 17 90 57 88 Q99 87 80 49",
+    "や": "M7 44 C37 35 83 10 89 38 Q94 60 59 59 M22 15 L48 90 M46 8 L58 22",
+    "ゆ": "M16 21 Q10 49 18 73 C25 25 83 7 88 43 C92 73 55 81 36 59 M53 9 Q71 67 38 90",
+    "よ": "M51 9 L55 73 C54 98 4 87 18 68 Q32 52 89 80 M52 34 L85 29",
+    "ら": "M30 10 L67 19 M25 30 L19 61 C43 39 80 36 85 58 Q92 90 30 87",
+    "り": "M29 12 Q19 35 25 59 C38 5 72 0 74 39 Q79 76 38 90",
+    "る": "M21 17 L72 13 L12 62 C57 29 93 44 84 67 C75 96 18 90 34 71 Q44 59 61 86",
+    "れ": "M10 33 L39 26 L8 76 M32 8 L30 92 M32 49 Q84 -3 77 41 L73 72 Q72 90 94 72",
+    "ろ": "M22 17 L72 13 L11 62 C41 39 81 37 86 58 Q92 89 33 86",
+    "わ": "M10 33 L40 27 L8 76 M33 8 L31 92 M32 49 C64 9 92 28 87 56 Q85 80 56 84",
+    "を": "M14 26 L77 21 M45 8 Q33 41 12 58 Q54 17 55 71 M89 37 C23 58 -3 95 84 85",
+    "ん": "M48 9 L10 88 M23 64 Q54 26 55 68 Q58 107 92 58",
+}
+HAN = {
+    "代": "M33 6 Q23 32 5 51 M21 30 V94 M31 43 L93 33 M56 6 Q61 77 84 90 Q90 94 94 73 M72 9 L86 23",
+    "版": "M13 9 V48 Q13 79 5 92 M32 6 V34 M13 34 H43 M13 54 H34 V94 M92 8 L53 16 V50 Q53 79 42 92 M53 36 H88 Q82 71 55 92 M58 36 Q66 71 95 92",
+    "编": "M28 6 L9 36 L26 34 M35 21 L8 64 L34 57 M6 85 L32 75 M60 5 L70 14 M34 91 Q44 73 44 38 V18 H89 V36 H44 M48 94 V49 H91 V87 L85 91 M48 69 H91 M62 49 V92 M77 49 V92",
+    "辑": "M5 22 H39 M24 6 L10 50 H39 M28 33 V94 M5 77 L41 67 M49 11 H85 V30 H49 V11 M41 42 H95 M51 42 V83 M83 42 V94 M51 55 H83 M51 68 H83 M40 85 L95 78",
+    "视": "M18 7 L30 19 M6 28 H37 Q30 50 5 66 M24 47 V94 M26 48 L43 64 M48 65 V12 H87 V65 M68 26 Q70 79 36 92 M71 55 V84 Q71 91 78 91 H87 Q94 91 94 77",
+    "图": "M9 94 V9 H91 V94 M9 87 H91 M42 16 Q35 29 20 38 M38 23 H71 Q56 47 17 58 M32 31 Q54 49 83 55 M41 54 L61 63 M34 68 L65 79",
+    "程": "M39 9 L7 17 M23 14 V94 M5 35 H40 M22 36 L5 71 M25 43 L40 59 M48 11 H87 V34 H48 V11 M44 48 H92 M48 68 H88 M68 48 V88 M38 88 H95",
+    "码": "M6 15 H41 M24 15 Q20 42 5 58 M15 92 V45 H38 V81 H15 M45 13 H82 L76 52 M55 25 L50 52 H91 L88 86 Q88 94 70 90 M43 70 H81",
+    "重": "M82 7 L17 14 M6 23 H94 M17 35 H83 V62 H17 V35 M17 48 H83 M50 10 V89 M13 75 H87 M6 89 H94",
+    "启": "M39 6 L54 17 M6 91 Q18 75 18 42 V22 H86 V44 H18 M32 94 V59 H84 V94 M32 86 H84",
+    "机": "M6 30 H42 M24 6 V94 M23 31 L5 71 M25 40 L42 58 M35 92 Q52 80 52 49 V13 H78 V83 Q78 90 84 90 H89 Q94 90 94 75",
+    "取": "M5 13 H53 M13 13 V79 M46 13 V94 M13 33 H46 M13 54 H46 M5 81 L56 70 M55 24 H89 Q84 71 50 92 M58 25 Q64 69 95 91",
+    "消": "M14 7 L30 21 M7 32 L24 45 M10 92 L29 60 M41 11 L52 30 M65 6 V36 M89 11 L78 30 M42 94 V37 H87 V87 Q87 94 71 90 M42 55 H87 M42 72 H87",
+    "返": "M11 7 L27 23 M5 40 H24 V78 M6 91 L24 78 Q41 91 95 88 M91 8 L44 16 V40 Q44 64 33 77 M44 33 H87 Q79 65 49 79 M54 34 Q66 65 94 78",
+    "主": "M40 6 L59 20 M11 28 H89 M17 56 H83 M50 28 V87 M6 87 H94",
+    "页": "M6 12 H94 M51 12 L42 28 M20 71 V29 H80 V71 M50 42 Q53 79 9 92 M56 71 L91 92",
+    "面": "M6 12 H94 M47 12 L40 29 M12 94 V29 H88 V94 M12 87 H88 M34 29 V87 M66 29 V87 M34 48 H66 M34 67 H66",
+    "桌": "M44 6 V29 M44 15 H85 M19 29 H81 V56 H19 V29 M19 42 H81 M6 69 H94 M50 56 V95 M43 69 Q30 84 6 91 M57 69 Q70 84 94 91",
+    "系": "M86 7 L15 14 M47 13 L22 38 L59 35 M73 21 L20 59 L81 55 M69 41 L90 65 M50 57 V86 Q50 94 35 90 M31 68 L7 87 M68 68 L92 87",
+    "统": "M27 6 L8 36 L26 34 M35 21 L8 64 L34 57 M6 85 L32 75 M57 6 L69 20 M39 23 H95 M64 23 L44 48 L86 44 M76 32 L94 54 M56 48 Q57 80 34 92 M75 46 V83 Q75 90 82 90 H89 Q94 90 94 77",
+    "终": "M27 6 L8 36 L26 34 M35 21 L8 64 L34 57 M6 85 L32 75 M60 6 Q52 25 37 37 M55 16 H87 Q78 45 34 63 M47 26 Q64 50 96 58 M53 58 L78 70 M45 76 L85 93",
+    "端": "M15 7 L26 22 M5 27 H38 M10 36 L16 72 M32 35 L24 76 M5 86 L39 73 M46 10 V29 H88 V10 M67 6 V29 M39 42 H95 M66 42 L61 56 M44 94 V56 H91 V87 L85 91 M60 56 V91 M75 56 V91",
+    "行": "M35 6 Q25 23 6 32 M39 29 Q27 50 5 62 M23 47 V94 M48 15 H90 M42 41 H95 M74 41 V86 Q74 94 53 89",
+    "列": "M6 13 H56 M27 13 Q24 40 6 56 M22 33 H50 Q44 74 7 92 M18 46 L38 62 M65 18 V70 M86 6 V86 Q86 94 66 90",
+    "闭": "M21 6 L35 19 M13 24 V94 M40 12 H87 V87 Q87 94 72 90 M22 40 H79 M59 24 V75 Q59 83 46 79 M57 41 Q44 61 24 72",
+    "門": "M11 95 V10 H42 V43 H11 M11 26 H42 M58 10 H89 V87 Q89 94 72 90 M58 10 V43 H89 M58 26 H89",
+    "開": "M10 95 V9 H41 V38 H10 M10 23 H41 M58 9 H90 V87 Q90 94 77 90 M58 9 V38 H90 M58 23 H90 M23 50 H76 M20 66 H79 M39 50 Q40 80 25 89 M62 50 V90",
+    "閉": "M10 95 V9 H41 V38 H10 M10 23 H41 M58 9 H90 V87 Q90 94 77 90 M58 9 V38 H90 M58 23 H90 M21 55 H79 M60 43 V85 H48 M57 55 Q42 74 21 82",
+    "一": "M7 50 H93",
+    "二": "M17 23 H83 M8 78 H92",
+    "三": "M13 16 H87 M20 48 H80 M7 83 H93",
+    "四": "M11 92 V15 H89 V92 M11 83 H89 M39 15 Q39 54 18 64 M60 15 V51 Q60 58 67 58 H83",
+    "五": "M13 14 H87 M44 14 L32 84 M17 43 H74 V84 M7 84 H93",
+    "六": "M44 7 L56 24 M6 32 H94 M36 48 L11 89 M63 48 L89 88",
+    "七": "M6 48 L94 32 M39 6 V77 Q39 86 48 86 H81 Q90 86 90 68",
+    "八": "M36 21 Q33 66 8 88 M57 13 Q67 68 92 87",
+    "九": "M11 32 H70 L66 77 Q66 86 74 86 H84 Q91 86 91 68 M39 6 Q39 70 8 90",
+    "十": "M6 38 H94 M50 6 V94",
+    "日": "M18 94 V11 H82 V94 M18 48 H82 M18 85 H82",
+    "月": "M8 92 Q23 76 23 43 V11 H81 V86 Q81 94 61 90 M23 37 H81 M23 61 H81",
+    "山": "M50 7 V83 M12 29 V92 M12 83 H88 M88 29 V92",
+    "水": "M8 34 H35 Q31 64 6 79 M49 6 V87 Q49 94 30 90 M50 29 Q65 62 93 79 M85 19 L61 44",
+    "火": "M50 6 Q53 73 7 91 M51 37 Q58 76 93 90 M13 24 L26 47 M87 21 L70 46",
+    "木": "M7 32 H93 M50 6 V94 M47 32 Q36 61 6 80 M53 32 Q68 63 94 79",
+    "金": "M5 38 Q34 27 50 7 Q66 26 95 38 M25 37 H75 M12 55 H88 M50 37 V88 M20 63 L33 81 M80 63 L67 81 M6 88 H94",
+    "土": "M12 38 H88 M50 6 V84 M6 84 H94",
+    "人": "M50 7 Q47 66 7 91 M48 28 Q62 73 93 91",
+    "大": "M7 36 H93 M50 6 Q50 71 7 91 M51 36 Q62 74 93 90",
+    "小": "M50 6 V86 Q50 94 32 89 M28 31 Q22 55 7 73 M72 31 L93 72",
+    "中": "M13 71 V26 H87 V71 M13 61 H87 M50 6 V94",
+    "口": "M13 91 V15 H87 V91 M13 83 H87",
+    "田": "M12 93 V12 H88 V93 M12 49 H88 M50 12 V86 M12 86 H88",
+    "工": "M13 17 H87 M50 17 V83 M6 83 H94",
+    "上": "M44 7 V85 M44 35 H84 M6 85 H94",
+    "下": "M6 15 H94 M44 15 V94 M49 37 L83 61",
+    "左": "M6 27 H94 M41 6 Q35 59 6 81 M34 50 H87 M59 50 V86 M21 86 H94",
+    "右": "M6 27 H94 M43 6 Q34 50 6 68 M33 93 V48 H82 V93 M33 85 H82",
+    "本": "M7 30 H93 M50 6 V94 M46 30 Q34 59 6 76 M54 30 Q68 60 94 76 M28 73 H72",
+    "王": "M13 14 H87 M18 48 H82 M50 14 V85 M6 85 H94",
+    "天": "M14 14 H86 M7 42 H93 M50 14 Q50 75 7 91 M52 42 Q61 75 93 91",
+    "空": "M44 5 L54 17 M11 40 V21 H89 V40 M40 29 L16 49 M59 29 L83 49 M19 57 H81 M50 57 V86 M6 86 H94",
+    "开": "M12 13 H88 M6 44 H94 M33 13 V44 Q33 79 10 92 M69 13 V94",
+    "关": "M25 7 L38 24 M74 7 L61 24 M12 29 H88 M6 54 H94 M50 29 Q50 79 6 92 M52 54 Q62 82 94 91",
+    "文": "M43 5 L55 21 M6 27 H94 M26 27 Q40 75 93 91 M74 27 Q61 74 7 91",
+    "件": "M31 6 Q23 32 6 50 M21 29 V94 M47 14 Q45 33 33 46 M43 30 H90 M32 58 H95 M65 6 V94",
+    "心": "M19 38 L8 76 M35 26 V77 Q35 87 46 87 H67 Q77 87 77 68 M42 8 L64 30 M78 37 L94 68",
+    "字": "M44 5 L54 17 M11 39 V21 H89 V39 M25 40 H74 L50 57 V85 Q50 94 32 90 M6 63 H94",
+    "国": "M10 94 V10 H90 V94 M10 87 H90 M22 26 H78 M25 48 H75 M50 26 V71 M62 54 L73 64 M20 71 H80",
+    "体": "M30 6 Q23 28 5 48 M20 29 V94 M32 30 H94 M63 6 V94 M60 30 Q50 57 29 74 M66 30 Q76 57 95 74 M44 73 H82",
+    "打": "M6 30 H42 M26 6 V87 Q26 94 11 90 M5 64 L43 49 M44 17 H95 M71 17 V86 Q71 94 52 90",
+    "保": "M29 6 Q21 32 5 49 M19 29 V94 M40 38 V11 H84 V38 H40 M30 54 H95 M62 38 V94 M59 54 Q49 76 29 87 M65 54 Q79 77 95 86",
+    "存": "M6 23 H94 M43 6 Q33 44 5 65 M23 46 V94 M42 41 H84 L64 56 V87 Q64 94 49 90 M32 64 H95",
+    "入": "M33 8 Q57 66 93 90 M49 41 Q32 78 7 90",
+    "出": "M17 14 V42 H83 V14 M50 6 V86 M11 57 V93 M11 86 H89 M89 57 V93",
+    "具": "M24 71 V10 H76 V71 M24 25 H76 M24 40 H76 M24 55 H76 M6 71 H94 M37 78 L11 93 M63 78 L89 93",
+    "用": "M7 92 Q16 77 16 53 V11 H85 V86 Q85 94 68 90 M16 36 H85 M16 61 H85 M50 11 V91",
+    "自": "M48 5 L40 17 M18 94 V18 H82 V94 M18 41 H82 M18 64 H82 M18 87 H82",
+    "目": "M19 93 V10 H81 V93 M19 35 H81 M19 61 H81 M19 86 H81",
+    "白": "M48 6 L39 21 M16 93 V21 H84 V93 M16 54 H84 M16 86 H84",
+    "名": "M39 6 Q27 25 9 35 M31 17 H79 Q58 52 6 63 M26 29 L44 43 M30 94 V56 H84 V94 M30 86 H84",
+    "新": "M24 6 L32 17 M6 21 H54 M15 25 L21 41 M45 25 L38 41 M5 43 H54 M7 59 H52 M30 43 V87 L20 90 M18 65 L6 84 M40 65 L50 78 M91 8 L62 16 V53 Q62 78 49 92 M62 40 H96 M81 40 V94",
+    "建": "M7 14 H28 L12 41 H29 Q27 75 6 93 M9 56 Q24 90 57 90 H95 M41 16 H84 V44 H41 M33 30 H95 M37 57 H89 M33 70 H93 M62 6 V83",
+    "設": "M18 6 L28 15 M5 23 H41 M10 37 H37 M10 50 H37 M11 94 V64 H37 V86 H11 M43 41 Q55 35 55 11 H79 V32 Q79 37 94 34 M44 49 H86 Q79 80 43 92 M51 50 Q61 80 95 92",
+    "设": "M13 7 L31 24 M6 39 H25 V85 L43 69 M39 41 Q53 35 53 11 H78 V32 Q78 37 94 34 M42 49 H86 Q79 80 39 92 M48 50 Q61 80 95 92",
+    "置": "M12 24 V9 H88 V24 H12 M37 9 V24 M63 9 V24 M6 36 H94 M50 24 V47 M23 90 V47 H77 V90 M23 58 H77 M23 69 H77 M23 80 H77 M6 91 H94",
+    "定": "M44 5 L54 17 M11 39 V21 H89 V39 M21 41 H79 M51 41 V85 M51 62 H86 M29 52 Q24 78 7 93 M24 67 Q42 92 94 88",
+    "語": "M18 6 L28 15 M5 23 H40 M10 37 H36 M10 50 H36 M11 94 V64 H36 V86 H11 M45 11 H92 M63 11 L56 48 M46 29 H83 V48 M41 48 H96 M49 94 V62 H86 V94 M49 86 H86",
+    "言": "M41 6 L57 15 M6 22 H94 M18 36 H82 M18 50 H82 M19 94 V64 H81 V94 M19 86 H81",
+    "计": "M13 7 L31 24 M6 39 H25 V85 L43 69 M39 40 H95 M67 6 V94",
+    "計": "M18 6 L28 15 M5 23 H41 M10 37 H37 M10 50 H37 M11 94 V64 H37 V86 H11 M43 40 H95 M69 6 V94",
+    "力": "M8 31 H86 Q86 78 79 88 Q77 93 57 89 M47 6 Q47 70 7 92",
+    "子": "M16 13 H82 L50 39 V85 Q50 94 29 89 M6 50 H94",
+    "回": "M10 94 V10 H90 V94 M10 86 H90 M32 65 V32 H68 V65 H32",
+    "正": "M12 14 H88 M51 14 V86 M51 46 H85 M22 36 V86 M6 86 H94",
+    "止": "M52 6 V86 M52 38 H88 M22 30 V86 M6 86 H94",
+    "分": "M38 7 Q25 31 6 42 M62 7 Q75 30 94 42 M20 44 H77 Q76 85 71 90 H54 M43 44 Q40 78 12 92",
+    "全": "M5 39 Q35 26 50 7 Q65 26 95 39 M22 39 H78 M17 62 H83 M50 39 V87 M6 87 H94",
+    "不": "M9 14 H91 M57 14 Q38 51 6 66 M50 27 V94 M62 38 L93 65",
+    "无": "M15 14 H85 M6 41 H94 M46 14 Q46 73 7 92 M55 41 V78 Q55 88 65 88 H82 Q91 88 91 69",
+    "有": "M6 23 H94 M43 6 Q32 41 5 60 M30 94 V40 H80 V87 Q80 94 64 90 M30 57 H80 M30 73 H80",
+    "午": "M32 6 L12 38 M25 21 H85 M6 51 H94 M51 21 V94",
+    "年": "M31 6 L11 35 M24 19 H88 M22 68 V41 H84 M6 68 H94 M57 19 V94",
+}
+
+
+class Strokes(BasePen):
+    def __init__(self, pen, width, scale, dx, dy):
+        super().__init__(None)
+        self.pen = pen
+        self.w = width / 2
+        self.scale, self.dx, self.dy = scale, dx, dy
+        self.points = []
+
+    def _moveTo(self, p):
+        self.points = [p]
+
+    def _lineTo(self, p):
+        if self.points[-1] != p:
+            self.points.append(p)
+
+    def _curveToOne(self, p, q, r):
+        a = self.points[-1]
+        for i in range(1, 21):
+            t = i / 20
+            u = 1 - t
+            self._lineTo(
+                tuple(
+                    u**3 * x + 3 * u * u * t * y + 3 * u * t * t * z + t**3 * w
+                    for x, y, z, w in zip(a, p, q, r)
+                )
+            )
+
+    def _qCurveToOne(self, p, q):
+        a = self.points[-1]
+        for i in range(1, 13):
+            t = i / 12
+            self._lineTo(
+                tuple(
+                    (1 - t) ** 2 * x + 2 * t * (1 - t) * y + t * t * z
+                    for x, y, z in zip(a, p, q)
+                )
+            )
+
+    def _endPath(self):
+        points = [
+            (x * self.scale + self.dx, y * self.scale + self.dy) for x, y in self.points
+        ]
+        ns = []
+        for (x, y), (a, b) in zip(points, points[1:]):
+            size = math.hypot(a - x, b - y)
+            ns.append(((b - y) / size, (x - a) / size))
+        # Bisect joins and clip excessively sharp mitres.
+        left = []
+        right = []
+        for (x, y), (a, b), (c, d) in zip(points, [ns[0]] + ns, ns + [ns[-1]]):
+            k = self.w / max(0.45, 1 + a * c + b * d)
+            u, v = k * (a + c), k * (b + d)
+            left.append((x + u, y + v))
+            right.append((x - u, y - v))
+        for i, (x, y) in enumerate(left + right[::-1]):
+            (self.pen.lineTo if i else self.pen.moveTo)(
+                (round(x * 10), round(850 - y * 10))
+            )
+        self.pen.closePath()
+
+    _closePath = _endPath
+
+
+def make(key, path, scale=1, dx=0, dy=0, mark=""):
+    p = TTGlyphPen(None)
+    width = (
+        (5.4 if path.count("M") >= 8 else 6.4 if path.count("M") >= 5 else 7.3)
+        if key in HAN
+        else 7.6
+    )
+    if mark:
+        scale, dx, dy = 0.845, 1, 13
+    parse_path(path, Strokes(p, width, scale, dx, dy))
+    if mark:
+        sign = (
+            "M69 10 L78 23 M81 6 L90 19"
+            if mark == "\u3099"
+            else "M82 7 C94 7 94 25 82 25 C70 25 70 7 82 7"
+        )
+        parse_path(sign, Strokes(p, 5.4, 1, 0, 0))
+    g = p.glyph()
+    if g.numberOfContours:
+        g.flags[0] |= 0x40
+    return g
+
+
+def build():
+    basic = {**KATA, **HIRA, **HAN}
+    shapes = {c: make(c, d) for c, d in basic.items()}
+    for c, base in zip(
+        "ぁぃぅぇぉっゃゅょゎゕゖァィゥェォッャュョヮヵヶ",
+        "あいうえおつやゆよわかけアイウエオツヤユヨワカケ",
+    ):
+        shapes[c] = make(c, basic[base], 0.745, 12.75, 22)
+    for cp in range(0x3041, 0x3100):
+        c = chr(cp)
+        form = unicodedata.normalize("NFD", c)
+        if len(form) == 2 and form[0] in basic and form[1] in "\u3099\u309a":
+            shapes[c] = make(c, basic[form[0]], mark=form[1])
+    cmap = {ord(c): "uni%04X" % ord(c) for c in sorted(shapes)}
+    glyphs = {
+        ".notdef": make("", "M14 92 V8 H86 V92 H14 M14 8 L86 92"),
+        "space": TTGlyphPen(None).glyph(),
+        "uni3000": TTGlyphPen(None).glyph(),
+    }
+    glyphs.update({n: shapes[chr(c)] for c, n in cmap.items()})
+    cmap[32] = "space"
+    cmap[0x3000] = "uni3000"
+    fb = FontBuilder(1000, isTTF=True)
+    fb.setupGlyphOrder(list(glyphs))
+    fb.setupCharacterMap(cmap)
+    fb.setupGlyf(glyphs)
+    fb.setupHorizontalMetrics(
+        {n: (500 if n == "space" else 1000, g.xMin) for n, g in glyphs.items()}
+    )
+    fb.setupHorizontalHeader(ascent=970, descent=-260)
+    family = "Nodalia Arco CJK Preview"
+    ps = "NodaliaArcoCJKPreview-Regular"
+    fb.setupNameTable(
+        {
+            "familyName": family,
+            "styleName": "Regular",
+            "fullName": family + " Regular",
+            "psName": ps,
+            "uniqueFontIdentifier": "0.100;NODA;" + ps,
+            "version": "Version 0.100",
+            "copyright": "Copyright 2026 The Nodalia Project Authors",
+            "licenseDescription": "SIL Open Font License 1.1",
+            "licenseInfoURL": "https://openfontlicense.org",
+        }
+    )
+    fb.setupOS2(
+        sTypoAscender=970,
+        sTypoDescender=-260,
+        sTypoLineGap=0,
+        usWinAscent=970,
+        usWinDescent=260,
+        fsSelection=0x40,
+        achVendID="NODA",
+    )
+    fb.setupPost()
+    fb.font["head"].created = fb.font["head"].modified = 3881001600
+    fb.font["head"].fontRevision = 0.1
+    fb.font.recalcTimestamp = False
+    out = Path("cjk-preview")
+    out.mkdir(exist_ok=True)
+    for fmt in ("ttf", "woff", "woff2"):
+        fb.font.flavor = None if fmt == "ttf" else fmt
+        path = out / (ps + "." + fmt)
+        fb.font.save(path)
+        f = TTFont(path, checkChecksums=2)
+        assert f.getBestCmap() == cmap
+        for c in shapes:
+            g = f["glyf"][cmap[ord(c)]]
+            assert (
+                g.numberOfContours > 0
+                and 0 <= g.xMin < g.xMax <= 1000
+                and -200 <= g.yMin < g.yMax <= 890
+            ), (c, g.xMin, g.xMax, g.yMin, g.yMax)
+            assert f["hmtx"][cmap[ord(c)]][0] == 1000
+    labels = [
+        "文件　打开　保存　关闭　新建　设置　字体　中文",
+        "编辑　视图　工具　代码　终端　系统　重启　取消",
+        "日本語　ファイル　ノダリア　アルコ　ツール　設定",
+        "ひらがな　カタカナ　プレビュー　がっこう　こんにちは",
+    ]
+    for label in labels + ["".join(shapes), "か\u3099は\u309aト\u3099"]:
+        run = json.loads(
+            subprocess.check_output(
+                ["hb-shape", "--output-format=json", str(out / (ps + ".ttf")), label]
+            )
+        )
+        assert all(g["g"] != ".notdef" and g["ax"] == 1000 for g in run), (
+            label[:12],
+            [g for g in run if g["g"] == ".notdef" or g["ax"] != 1000][:4],
+        )
+        assert len(run) == len(unicodedata.normalize("NFC", label))
+    assert set(map(chr, range(0x3041, 0x3097))) <= shapes.keys()
+    assert set(map(chr, range(0x30A1, 0x30FB))) <= shapes.keys()
+    assert len({tuple(g.coordinates) for g in shapes.values()}) == len(shapes)
+    print(
+        len(cmap),
+        "mapped,",
+        len(HAN),
+        "Han,",
+        sum(0x3041 <= u <= 0x3096 for u in cmap),
+        "hiragana,",
+        sum(0x30A1 <= u <= 0x30FA for u in cmap),
+        "katakana",
+    )
+    lines = labels[:]
+    for group in (HIRA, KATA, HAN, sorted(shapes.keys() - basic.keys())):
+        chars = "".join(group)
+        lines.extend(chars[i : i + 23] for i in range(0, len(chars), 23))
+    (out / "repertoire.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    build()
