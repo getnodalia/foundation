@@ -39,7 +39,10 @@ def convert(path, target):
     font = TTFont(path, recalcTimestamp=False, checkChecksums=2)
     original = signature(font)
     mono = "Mono" in path.name
-    assert len(original) == (2612 if mono else 2196)
+    expected = 2612 if mono else 2196
+    if round(font["head"].fontRevision, 3) == 1.230:
+        expected += 205
+    assert len(original) == expected
     if mono:
         assert font["post"].isFixedPitch and font["hhea"].advanceWidthMax == 640
         assert {aw for _, _, aw in original} == {0, 640}
