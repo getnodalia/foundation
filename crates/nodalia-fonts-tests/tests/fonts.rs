@@ -1811,3 +1811,129 @@ fn math_opt_in_row_is_exact_hashed_and_not_in_the_default_manifest() {
         std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt")).unwrap();
     assert!(!default.contains("STIX"), "the default font manifest must not list the math face");
 }
+
+/// Nodalia's own faces: Nodalia Arco for the system and the apps, Nodalia Arco Técnica for the
+/// engineering apps. Drawn here (`sources/nodalia-arco`), opt-in, outside `FONTS` and the embed
+/// payload.
+const NODALIA_MANIFEST: &str = "fonts/nodalia-manifest.txt";
+const ARCO_WEIGHTS: [(&str, f32); 6] = [
+    ("Light", 300.0),
+    ("Regular", 400.0),
+    ("Medium", 500.0),
+    ("SemiBold", 600.0),
+    ("Bold", 700.0),
+    ("ExtraBold", 800.0),
+];
+
+/// A sentence or alphabet per script and the signs drawings and formulas need.
+const ARCO_TEXT: &str = concat!(
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+    "¿¡ÁÉÍÓÚÜÑáéíóúüñÇçÀÂÆÈÊËÎÏÔŒÙÛŸàâæèêëîïôœùûÿÄÖßẞäöÅØåøÃÕãõ",
+    "ĄĆĘŁŃŚŹŻąćęłńśźżČĎĚŇŘŠŤŮŽčďěňřšťůžĽĹŔľĺŕŐŰőűĂȘȚășțĐđĞİŞğış",
+    "ẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ",
+    "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюяҐЄІЇґєіїЂЈЉЊЋЏђјљњћџ",
+    "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρσςτυφχψωΆΈΉΊΌΎΏάέήίόύώϊϋΐΰ",
+    ".,:;!?…·•'\"“”‘’„‚«»‹›()[]{}/\\|&@#%‰*§¶†‡-–—_",
+    "€$£¥₽₺₴₹₩₪+−×÷=≠≈<>≤≥±∓√∞∂∫∑∏∆πµ°⌀∠⟂∥½¼¾²³⁻₀₁₂→←↑↓↔✓✕⏥⌭⌖⌒⌓⌯⌰↧⌴⌵ⓂⓁ",
+);
+
+#[test]
+fn nodalia_arco_rows_are_the_two_families_in_every_weight_and_not_in_the_default_manifest() {
+    let entries = optional_entries(NODALIA_MANIFEST);
+    let mut want = Vec::new();
+    for (family, dir, ps) in [
+        ("Nodalia Arco", "nodalia-arco", "NodaliaArco"),
+        (
+            "Nodalia Arco Técnica",
+            "nodalia-arco-tecnica",
+            "NodaliaArcoTecnica",
+        ),
+    ] {
+        for (weight, _) in ARCO_WEIGHTS {
+            for italic in [false, true] {
+                let style = match (weight, italic) {
+                    (w, false) => w.to_owned(),
+                    ("Regular", true) => "Italic".to_owned(),
+                    (w, true) => format!("{w} Italic"),
+                };
+                let file = format!("fonts/{dir}/{ps}-{}.ttf", style.replace(' ', ""));
+                want.push((family.to_owned(), style, file));
+            }
+        }
+    }
+    let got: Vec<_> = entries
+        .iter()
+        .map(|e| (e.family.clone(), e.style.clone(), e.file.clone()))
+        .collect();
+    assert_eq!(got, want);
+    for e in &entries {
+        assert_eq!(e.licence, "OFL-1.1");
+        let data = bytes_from_entry(e);
+        assert_eq!(
+            hex_digest(&Sha256::digest(&data)),
+            e.sha256,
+            "{}: the file changed",
+            e.file
+        );
+        assert!(data.len() <= 400 * 1024, "{}: {} bytes", e.file, data.len());
+        let licence =
+            std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file))
+                .unwrap();
+        assert!(licence.contains("SIL OPEN FONT LICENSE Version 1.1"));
+        assert!(licence.contains("The Nodalia Project Authors"));
+        assert!(!FONTS.iter().any(|f| f.family == e.family.as_str()));
+    }
+}
+
+#[test]
+fn nodalia_arco_names_weights_and_slant_are_what_the_manifest_says() {
+    for e in optional_entries(NODALIA_MANIFEST) {
+        let data = bytes_from_entry(&e);
+        let font = FontRef::new(&data).unwrap();
+        let name = |id| {
+            font.localized_strings(id)
+                .english_or_first()
+                .map(|s| s.to_string())
+        };
+        let family =
+            name(StringId::TYPOGRAPHIC_FAMILY_NAME).or_else(|| name(StringId::FAMILY_NAME));
+        let style =
+            name(StringId::TYPOGRAPHIC_SUBFAMILY_NAME).or_else(|| name(StringId::SUBFAMILY_NAME));
+        assert_eq!(family.as_deref(), Some(e.family.as_str()), "{}", e.file);
+        assert_eq!(style.as_deref(), Some(e.style.as_str()), "{}", e.file);
+        let first = e.style.split(' ').next().unwrap();
+        let weight = ARCO_WEIGHTS
+            .iter()
+            .find(|(w, _)| *w == first)
+            .map_or(400.0, |(_, v)| *v);
+        let italic = e.style.ends_with("Italic");
+        assert_eq!(font.attributes().weight, Weight::new(weight), "{}", e.file);
+        assert_eq!(
+            font.attributes().style != Style::Normal,
+            italic,
+            "{}",
+            e.file
+        );
+    }
+}
+
+#[test]
+fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
+    for e in optional_entries(NODALIA_MANIFEST) {
+        let data = bytes_from_entry(&e);
+        let font = FontRef::new(&data).unwrap();
+        for c in ARCO_TEXT.chars() {
+            assert_glyph_outline(&font, &e.file, c);
+        }
+        let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
+        let advance = |c| metrics.advance_width(font.charmap().map(c).unwrap());
+        for c in "123456789+−×÷=<>€$£¥".chars() {
+            assert_eq!(
+                advance(c),
+                advance('0'),
+                "{}: {c} does not line up with the figures",
+                e.file
+            );
+        }
+    }
+}

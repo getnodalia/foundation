@@ -4,8 +4,9 @@ Every font in `fonts/`, with its source and licence. The files are byte-identica
 upstream sources (checked by `craft-fonts-tests`, which verifies each SHA-256 in the manifest that
 lists it: `fonts/manifest.txt` for the default embedded set, `fonts/latin-manifest.txt` for the
 opt-in Latin presentation faces, `fonts/simplified-chinese-manifest.txt` for the opt-in
-native-only Simplified Chinese face, and `fonts/math-manifest.txt` for the opt-in native-only
-math face).
+native-only Simplified Chinese face, `fonts/math-manifest.txt` for the opt-in native-only
+math face, and `fonts/nodalia-manifest.txt` for Nodalia's own typefaces, which have no upstream:
+they are drawn and built in `sources/nodalia-arco`).
 
 | File | Family / style | Author | Source (pinned) | Licence |
 |---|---|---|---|---|
@@ -32,6 +33,8 @@ math face).
 | `fonts/noto-sans-malayalam/NotoSansMalayalam.ttf` | Noto Sans Malayalam (variable) | The Noto Project Authors | [google/fonts@bd8f81d](https://github.com/google/fonts/tree/bd8f81ddb5c74d5c8897b36ad88b440266245103/ofl/notosansmalayalam) | OFL-1.1 (`fonts/noto-sans-malayalam/OFL.txt`) |
 | `fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Regular.ttf` | LXGW WenKai Lite Regular | LXGW / Luo Xia Gu Wu; derived from Fontworks Klee One | [lxgw/LxgwWenKai-Lite v1.530](https://github.com/lxgw/LxgwWenKai-Lite/releases/tag/v1.530) | OFL-1.1 (`fonts/lxgw-wenkai-lite/OFL.txt`) |
 | `fonts/stix-two-math/STIXTwoMath-Regular.otf` | STIX Two Math Regular | The STIX Fonts Project Authors | [stipub/stixfonts v2.13 b171 @744a22a](https://github.com/stipub/stixfonts/tree/744a22a4dd626cd14d75728aef34fc8ad7c85db0/fonts/static_otf) | OFL-1.1 (`fonts/stix-two-math/OFL.txt`) |
+| `fonts/nodalia-arco/NodaliaArco-*.ttf` (12 files) | Nodalia Arco, Light to ExtraBold with italics | The Nodalia Project Authors | [`sources/nodalia-arco`](sources/nodalia-arco), original work | OFL-1.1 (`fonts/nodalia-arco/OFL.txt`) |
+| `fonts/nodalia-arco-tecnica/NodaliaArcoTecnica-*.ttf` (12 files) | Nodalia Arco Técnica, Light to ExtraBold with italics | The Nodalia Project Authors | [`sources/nodalia-arco`](sources/nodalia-arco), original work | OFL-1.1 (`fonts/nodalia-arco-tecnica/OFL.txt`) |
 
 The OFL allows these fonts to be bundled, embedded and redistributed with software, provided the
 licence text travels with them and the fonts are not sold on their own. "Shippori Mincho",
