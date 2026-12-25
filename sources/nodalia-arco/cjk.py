@@ -209,7 +209,51 @@ PHONETIC = dict(
     )
 )
 
+EXTENDED = {
+    "ㆠ": "M31 8 L14 35 H86 Q79 65 63 84 C40 105 13 61 48 59 Q61 58 76 67",
+    "ㆡ": "M9 15 H82 V55 L62 49 M45 16 V76 C45 104 3 82 22 66 Q30 59 45 63",
+    "ㆢ": "M23 13 V54 L66 42 M66 8 V77 C66 100 25 86 41 68 Q48 61 66 62",
+    "ㆣ": "M37 9 L16 49 L38 88 M73 10 L54 49 L74 86 C97 96 96 40 62 64",
+    "ㆤ": "M8 40 L90 28 L73 51 M31 9 L34 72 Q35 91 83 80",
+    "ㆥ": "M8 36 L90 24 L73 44 M31 8 L34 65 Q35 87 73 78 C104 66 69 44 61 62 Q55 75 84 89",
+    "ㆦ": "M8 20 H92 M54 20 L19 57 L46 87 Q69 78 92 50",
+    "ㆧ": "M9 18 H91 M50 18 L18 53 L46 85 C125 46 62 25 62 55 Q60 72 86 81",
+    "ㆨ": "M13 18 Q59 48 82 85 M77 10 Q51 62 10 84 M53 48 H93",
+    "ㆩ": "M12 12 L50 45 L86 10 M50 45 V77 C49 104 2 75 39 61 Q48 57 75 61",
+    "ㆪ": "M8 51 H78 C103 49 69 9 59 38 Q55 48 56 68",
+    "ㆫ": "M13 17 Q59 51 74 75 C95 92 97 38 68 56 Q56 61 56 86 M77 10 Q49 65 10 84",
+    "ㆬ": "M15 87 V18 H85 V87 M50 18 V87",
+    "ㆭ": "M7 16 H93 M31 16 Q32 70 9 87 M50 16 V86 M71 16 V76 Q71 86 93 86",
+    "ㆮ": "M8 12 H92 M29 24 L19 46 H87 Q81 76 66 88 M60 12 Q51 59 28 81 C4 104 1 43 47 79",
+    "ㆯ": "M48 8 L24 39 L60 36 M75 22 L15 80 Q98 74 87 55 C80 43 60 59 66 77 Q70 88 90 89",
+    "ㆰ": "M14 9 L50 42 L86 9 M15 89 V43 H85 V89 M50 42 V91",
+    "ㆱ": "M6 13 H94 M13 91 V35 H87 V91 M55 13 L29 56 L49 82 L73 57",
+    "ㆲ": "M10 19 H90 M50 19 V81 M7 81 H93",
+    "ㆳ": "M54 9 V76 C54 102 11 80 32 64 Q43 54 74 55",
+    "ㆸ": "M8 27 H89 L12 75 H92",
+    "ㆹ": "M13 27 V60 H92",
+    "ㆺ": "M6 47 H94 M50 18 V77",
+    "ㆼ": "M44 7 L24 39 Q66 52 89 84 M75 16 Q65 54 7 87",
+    "ㆽ": "M8 16 H92 M42 16 L22 41 Q63 54 88 89 M79 29 Q62 67 9 90",
+    "ㆾ": "M7 41 H93 M25 8 L45 88 H55 L76 8",
+    "ㆿ": "M36 13 Q37 60 7 83 M60 12 Q82 42 91 83",
+}
+
 HAN = {
+    "指": "M5 30 H37 M22 6 V87 Q22 94 8 90 M5 64 L38 50 M46 6 V34 Q46 42 56 42 H85 Q92 42 93 27 M46 24 L89 10 M46 94 V54 H87 V94 M46 70 H87 M46 87 H87",
+    "得": "M34 6 L6 31 M37 29 L6 62 M22 46 V94 M45 10 H84 V40 H45 V10 M45 25 H84 M37 52 H95 M35 65 H95 M77 52 V87 L73 92 H62 M43 71 L56 85",
+    "割": "M29 5 L37 15 M9 32 V16 H60 V32 M17 30 H51 M13 43 H54 M6 56 H62 M34 23 V56 M16 94 V66 H53 V94 M16 86 H53 M70 16 V71 M88 6 V87 Q88 94 74 90",
+    "無": "M27 5 Q20 20 7 31 M20 17 H91 M7 39 H94 M8 64 H92 M23 17 V64 M41 17 V64 M59 17 V64 M77 17 V64 M19 71 L8 93 M36 71 L40 92 M58 71 L65 92 M79 71 L92 92",
+    "禁": "M6 19 H46 M27 6 V47 M27 19 L6 43 M27 23 L44 38 M54 19 H94 M73 6 V47 M73 19 L52 41 M73 19 L95 43 M15 54 H85 M6 67 H94 M50 67 V89 L46 92 H34 M30 73 L9 92 M70 73 L91 92",
+    "可": "M6 12 H94 M79 12 V86 Q79 94 58 90 M18 76 V33 H55 V67 H18",
+    "申": "M12 81 V20 H88 V81 M12 46 H88 M12 72 H88 M50 6 V94",
+    "合": "M6 42 Q30 32 50 7 Q70 32 94 42 M25 40 H75 M20 94 V55 H80 V94 M20 86 H80",
+    "祝": "M16 6 L29 18 M6 26 H38 Q29 49 5 66 M22 45 V94 M23 47 L40 64 M48 11 H88 V46 H48 V11 M60 46 Q61 81 35 92 M74 46 V84 Q74 91 82 91 H89 Q94 91 94 75",
+    "秘": "M38 9 L7 16 M23 13 V94 M6 33 H40 M23 34 L5 71 M23 40 L39 56 M50 38 L42 66 M58 6 L76 21 M59 28 V83 Q59 90 66 90 H76 Q83 90 84 76 M91 16 Q74 63 34 88 M85 42 L95 68",
+    "営": "M19 6 L29 20 M44 5 L53 20 M80 6 L68 23 M10 42 V24 H90 V42 M27 36 H73 V54 H27 V36 M50 54 L44 66 M18 94 V66 H82 V94 M18 87 H82",
+    "満": "M12 8 L27 21 M6 32 L21 45 M8 91 L26 61 M30 17 H95 M48 6 V31 M77 6 V31 M28 35 H96 M35 94 V48 H90 V87 L86 92 H76 M62 35 V78 M48 60 V78 H76 V60",
+    "時": "M10 87 V15 H36 V79 H10 M10 45 H36 M45 20 H88 M65 6 V39 M40 39 H94 M40 56 H94 M78 39 V87 Q78 94 61 90 M46 64 L60 79",
+    "了": "M9 14 H87 Q69 34 48 45 V84 Q48 95 25 88",
     "作": "M34 6 Q25 32 5 54 M21 33 V94 M54 6 Q49 28 35 46 M48 24 H94 M59 24 V94 M59 47 H89 M59 70 H92",
     "成": "M9 92 Q19 75 19 41 V25 H94 M19 46 H45 L42 76 L29 75 M56 6 Q60 73 83 89 Q91 96 94 72 M71 7 L85 17 M86 37 Q73 74 42 93",
     "再": "M6 11 H94 M15 94 V31 H85 V86 Q85 94 69 90 M50 11 V69 M15 49 H85 M5 69 H95",
@@ -431,7 +475,7 @@ def make(key, path, scale=1, dx=0, dy=0, mark="", half=False):
 
 
 def build():
-    basic = {**KATA, **HIRA, **HAN, **SIGNS, **ZHUYIN, **TONES}
+    basic = {**KATA, **HIRA, **HAN, **SIGNS, **ZHUYIN, **EXTENDED, **TONES}
     shapes = {c: make(c, d) for c, d in basic.items()}
     small = dict(
         zip(
@@ -442,6 +486,8 @@ def build():
     )
     for c, base in {**small, **PHONETIC}.items():
         shapes[c] = make(c, basic[base], 0.745, 12.75, 22)
+    for final, origin in zip("ㆴㆵㆶㆷㆻ", "ㄅㄉㄎㄏㄍ", strict=True):
+        shapes[final] = make(final, basic[origin], 0.64, 18, 28)
     for cp in range(0x3041, 0x3100):
         c = chr(cp)
         form = unicodedata.normalize("NFD", c)
@@ -501,8 +547,8 @@ def build():
             "styleName": "Regular",
             "fullName": family + " Regular",
             "psName": ps,
-            "uniqueFontIdentifier": "0.110;NODA;" + ps,
-            "version": "Version 0.110",
+            "uniqueFontIdentifier": "0.120;NODA;" + ps,
+            "version": "Version 0.120",
             "copyright": "Copyright 2026 The Nodalia Project Authors",
             "licenseDescription": "SIL Open Font License 1.1",
             "licenseInfoURL": "https://openfontlicense.org",
@@ -536,7 +582,7 @@ def build():
         % bases,
     )
     fb.font["head"].created = fb.font["head"].modified = 3881001600
-    fb.font["head"].fontRevision = 0.11
+    fb.font["head"].fontRevision = 0.12
     fb.font.recalcTimestamp = False
     out = Path("cjk-preview")
     out.mkdir(exist_ok=True)
@@ -562,7 +608,7 @@ def build():
         "编辑　视图　工具　代码　终端　系统　重启　取消",
         "日本語　ファイル　ノダリア　アルコ　ツール　設定",
         "ひらがな　カタカナ　プレビュー　がっこう　こんにちは",
-        "新規作成　読込　印刷　更新　再生停止",
+        "新規作成　読込　印刷　更新　再生停止　終了　時",
         "ㄓㄨㄥ　ㄨㄣˊ　ㄋㄧˇ　ㄏㄠˇ　ㄗˋ",
         "アイヌ　アㇱㇼ　ㇷ゚　人々",
         "ﾌｧｲﾙ　ﾉﾀﾞﾘｱ　ﾌﾟﾚﾋﾞｭｰ",
@@ -591,6 +637,7 @@ def build():
     for lo, hi in [
         (0x3099, 0x30FF),
         (0x3105, 0x312F),
+        (0x31A0, 0x31BF),
         (0x31F0, 0x31FF),
         (0xFF61, 0xFF9F),
     ]:
