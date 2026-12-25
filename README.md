@@ -25,6 +25,8 @@ This library is meant to have the following:
 | `fonts/latin-manifest.txt` | Opt-in Latin presentation catalog, same eight-field format: 16 families and 51 faces (about 19.5 MiB). Not in the default `FONTS` or `embed` payload. |
 | `fonts/simplified-chinese-manifest.txt` | Opt-in native-only Simplified Chinese row, same eight-field format. Not in `FONTS` or the embed payload. |
 | `fonts/math-manifest.txt` | Opt-in native-only math font row (equations), same eight-field format. Not in `FONTS` or the embed payload. |
+| `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco and Nodalia Arco Técnica, 24 faces (about 5.4 MiB), same eight-field format. Not in `FONTS` or the embed payload. |
+| `sources/nodalia-arco` | The code that draws and builds them. |
 | `ATTRIBUTION.md` | Authors, pinned sources and licences. |
 | `crates/nodalia-fonts` | Rust: the default and opt-in Latin manifests as static tables, finding a checkout (`NODALIA_FONTS_DIR`), loading them, and `embed` / `embed-latin` features that compile the fonts in. |
 | `crates/nodalia-fonts-tests` | Tests asserted on these fonts: checksums, licences, family/style names, Inter/Latin provenance and faces, Japanese/Korean/Hebrew/Devanagari/symbol coverage and outlines, codepoint coverage of the other Indian scripts, static-face metadata and vertical-text (`vert`/`vrt2`) support. |
@@ -89,6 +91,17 @@ provenance and reuse. Native consumers that must not embed Adobe fonts filter th
 leaving the 43 permitted Latin faces; Lámina already filters them and Trama adds the same
 family filter in its own build. The catalog and its hashes do not depend on any consumer filter.
 
+### Nodalia's own typefaces (`fonts/nodalia-manifest.txt`, opt-in)
+
+| Family | Styles | For | Licence |
+|---|---|---|---|
+| Nodalia Arco | Light, Regular, Medium, SemiBold, Bold, ExtraBold, each with its italic | The system and the apps | OFL-1.1 |
+| Nodalia Arco Técnica | the same twelve | The engineering apps: squarer, slashed zero, 1 l I told apart, tolerancing signs | OFL-1.1 |
+
+Both cover Latin (Vietnamese included), Cyrillic and Greek. Arabic, Hebrew, Georgian, Korean,
+Chinese and Japanese keep the families above, as fallbacks behind Arco. They are drawn from
+scratch in [`sources/nodalia-arco`](sources/nodalia-arco); no outline comes from another font.
+
 ## How the apps use it
 
 **Fully optional, never required.** The apps don't list nodalia-fonts in `Cargo.toml` (Cargo would
@@ -104,7 +117,7 @@ See [`docs/integration.md`](docs/integration.md).
 
 **Font assets for the Crafting Apps belong here**, not in the app repos: add the file, its licence,
 a manifest line and an attribution row, and the tests check it. Put a Latin presentation face in
-`fonts/latin-manifest.txt` and a face that only some native consumers should embed in
+`fonts/latin-manifest.txt`, a typeface of our own in `fonts/nodalia-manifest.txt`, and a face that only some native consumers should embed in
 `fonts/simplified-chinese-manifest.txt` or `fonts/math-manifest.txt`; none belongs in the default
 `fonts/manifest.txt`.
 

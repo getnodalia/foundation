@@ -184,6 +184,19 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
   (`load_latin`, feature `embed-latin`). The default `FONTS` table and `embed` feature remain
   exactly `fonts/manifest.txt`.
 
+## Nodalia's own typefaces
+
+`fonts/nodalia-manifest.txt` lists Nodalia Arco (system and apps) and Nodalia Arco Técnica
+(engineering apps) in the same format. It is opt-in: read it after the main manifest.
+
+- **First in the list, not alone.** Put Arco first in the interface family and keep the faces of
+  `fonts/manifest.txt` behind it: Arco has Latin, Cyrillic and Greek only.
+- **Embed what you draw.** Regular, Medium, SemiBold and Bold are enough for most interfaces
+  (about 0.85 MiB). A web build embeds Regular and Bold.
+- **Figures** are tabular without asking, so numbers line up in tables and do not jump while they
+  change. `pnum` gives the proportional ones where the text engine has features.
+- **A missing file is compatible**: an older checkout has no such manifest; keep the current faces.
+
 ## Optional native-only manifest
 
 `fonts/simplified-chinese-manifest.txt` uses the same eight-field format and parser, but it is a
