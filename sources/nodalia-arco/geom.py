@@ -49,6 +49,17 @@ def minus(a, *b):
     return pathops.op(union(a), union(*b), pathops.PathOp.DIFFERENCE)
 
 
+def counter(p):
+    """The space a closed ring leaves inside it."""
+    x0, y0, x1, y1 = union(p).bounds
+    rest = minus(rect(x0 - 9, y0 - 9, x1 + 9, y1 + 9), p)
+    out = pathops.Path()
+    for c in rest.contours:
+        if c.bounds[0] > x0 + 1:
+            c.draw(out.getPen(glyphSet=None))
+    return out
+
+
 def clip(a, b):
     return pathops.op(union(a), union(b), pathops.PathOp.INTERSECTION)
 
@@ -112,6 +123,7 @@ class Skel:
     def __init__(self, x, y, w=1.0, k=0.58):
         self.p, self.w, self.k = (x, y), w, k
         self.segs = []
+        self.cut = None
 
     def _add(self, c, w):
         w = self.w if w is None else w
@@ -139,6 +151,23 @@ class Skel:
         """Quarter superellipse that leaves horizontally and arrives vertically."""
         c = self._quarter(x, y, "h", k, k2)
         return self._add(c if part >= 1 else _split(c, part)[0], w)
+
+    def end(self, x, y, w=None, k=None, deep=1.62):
+        """Closing terminal: the curve carries on past (x, y) and is sliced level there.
+
+        The slice falls where the stroke is still turning, so an opened round keeps the curvature of a
+        closed one instead of hooking to meet its cut."""
+        a, k = self.p, k or self.k
+        lo, hi = 0.0, 1.0
+        for _ in range(40):
+            t = (lo + hi) / 2
+            y1 = 3 * (1 - t) * t * t * (1 - k) + t ** 3
+            lo, hi = (t, hi) if y1 < 1 / deep else (lo, t)
+        u = 1 - t
+        x1 = 3 * u * u * t * k + 3 * u * t * t + t ** 3
+        self._add(self._quarter(a[0] + (x - a[0]) / x1, a[1] + (y - a[1]) * deep, "h", k, k), w)
+        self.cut = (y, 1 if y > a[1] else -1)
+        return self
 
     def V(self, x, y, w=None, part=1.0, k=None, k2=None):
         """Quarter superellipse that leaves vertically and arrives horizontally."""
@@ -258,6 +287,33 @@ def _square_caps(sk, sides, slant):
             side[end] = (kind, pts)
 
 
+def _quarter_edge(c, up, w0, w1, hx, hy, side):
+    """One edge of a quarter turn: a quarter of its own between the two offset ends.
+
+    An offset of the centre line would go flat outside and pinch inside once the pen is nearly as wide as
+    the turn. Drawn this way both edges keep the shape of the curve at every weight."""
+    legs = [(up[1][0] - up[0][0], up[1][1] - up[0][1]), (up[3][0] - up[2][0], up[3][1] - up[2][1])]
+    if not (min(map(abs, legs[0])) < 1e-6 and min(map(abs, legs[1])) < 1e-6 and
+            abs(legs[0][0] * legs[1][0] + legs[0][1] * legs[1][1]) < 1e-6 and
+            abs(legs[0][0] * legs[1][1] - legs[0][1] * legs[1][0]) > 1e-6):
+        return None
+
+    def corner(p, u, q, v):
+        den = u[0] * v[1] - u[1] * v[0]
+        return p + u * (((q[0] - p[0]) * v[1] - (q[1] - p[1]) * v[0]) / den)
+
+    c = np.array(c, float)
+    ends = _side(c, w0, w1, hx, hy, side, np.array([0.0, 1.0]))
+    u, v = c[1] - c[0], c[3] - c[2]
+    x, y = corner(c[0], u, c[3], v), corner(ends[0], u, ends[1], v)
+    if (y - ends[0]) @ u <= 0 or (ends[1] - y) @ v <= 0:
+        return None
+    ka, kb = np.hypot(*u) / np.hypot(*(x - c[0])), np.hypot(*v) / np.hypot(*(c[3] - x))
+    more = 0.30 * max(0.0, (ka + kb) / 2 - 0.585) if np.hypot(*(y - ends[0])) < np.hypot(*(x - c[0])) else 0.0
+    ka, kb = min(ka + more, 0.94), min(kb + more, 0.94)
+    return np.array([ends[0], ends[0] + (y - ends[0]) * ka, ends[1] + (y - ends[1]) * kb, ends[1]])
+
+
 def _folds(c, w0, w1, hx, hy, side):
     ts = np.linspace(0, 1, 33)
     q, d = _side(c, w0, w1, hx, hy, side, ts), _dbez(c, (ts[1:] + ts[:-1]) / 2)
@@ -267,6 +323,12 @@ def _folds(c, w0, w1, hx, hy, side):
 
 def stroke(sk, sw, tw, slant=0.0, tol=0.35):
     """Outline of a centre line drawn with a pen sw wide (vertical strokes) and tw thick (horizontal ones)."""
+    if sk.cut:
+        y, way = sk.cut
+        body, last = Skel(0, 0), Skel(0, 0)
+        body.segs, last.segs = sk.segs[:-1], sk.segs[-1:]
+        last = clip(stroke(last, sw, tw, slant, tol), rect(-9000, y - 9000, 9000, y) if way > 0 else rect(-9000, y, 9000, y + 9000))
+        return union(stroke(body, sw, tw, slant, tol), last) if body.segs else last
     sides = {1: [], -1: []}
     for c, w0, w1 in sk.segs:
         cs = [(x + slant * y, y) for x, y in c]
@@ -276,6 +338,8 @@ def stroke(sk, sw, tw, slant=0.0, tol=0.35):
             if straight and w0 == w1:
                 q = f(np.array([0.0, 1.0]))
                 sides[side].append(("L", q))
+            elif (q := _quarter_edge(cs, c, w0, w1, sw / 2, tw / 2, side)) is not None:
+                sides[side].append(("C", q))
             elif _folds(cs, w0, w1, sw / 2, tw / 2, side):
                 sides[side].append(("C", _hodograph(cs, w0, w1, sw / 2, tw / 2, side)))
             else:
@@ -308,6 +372,11 @@ def diagonal(x0, y0, x1, y1, w0, w1=None, slant=0.0):
     dy = y1 - y0
     f = math.hypot(x1 - x0 + slant * dy, dy) / abs(dy) / 2
     return poly((x0 - w0 * f, y0), (x0 + w0 * f, y0), (x1 + w1 * f, y1), (x1 - w1 * f, y1))
+
+
+def halfcut(x0, y0, x1, y1, w, slant=0.0):
+    """Half the length of the horizontal cut of a diagonal."""
+    return w * math.hypot(x1 - x0 + slant * (y1 - y0), y1 - y0) / abs(y1 - y0) / 2
 
 
 # ------------------------------------------------------------------ measuring

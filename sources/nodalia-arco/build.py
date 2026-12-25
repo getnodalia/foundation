@@ -26,7 +26,7 @@ import symbols
 from face import A, C, D, UPM, WEIGHTS, X, Face
 from spacing import Metrics, accents
 
-VERSION = "1.000"
+VERSION = "1.100"
 SLANT = 0.17
 ASC, DESC, WIN_ASC, WIN_DESC = 970, 260, 1130, 330
 COPYRIGHT = "Copyright 2026 The Nodalia Project Authors (https://github.com/getnodalia/foundation)"
@@ -59,6 +59,44 @@ def tidy(p):
     return q
 
 
+def blunt(steps, small=10.5):
+    """Closes the tiny steps left where two parts meet a unit or two apart: one corner instead of two."""
+    def bend(p, q, r):
+        a, b = math.atan2(q[1] - p[1], q[0] - p[0]), math.atan2(r[1] - q[1], r[0] - q[0])
+        return abs(math.degrees(math.remainder(b - a, math.tau)))
+
+    out, start, sides = [], None, []
+    for op, args in steps:
+        if op == "moveTo":
+            start, sides = args[0], []
+            continue
+        if op not in ("closePath", "endPath"):
+            sides.append([op, *args])
+            continue
+        if math.dist(sides[-1][-1], start) > 0.01:
+            sides.append(["lineTo", start])
+        i = 0
+        while i < len(sides) and len(sides) > 4:
+            prev, side, after = sides[i - 1], sides[i], sides[(i + 1) % len(sides)]
+            a, b = prev[-1], side[-1]
+            before, then = prev[-2] if len(prev) > 2 else sides[i - 2][-1], after[1]
+            if not 0 < math.dist(a, b) < small or any(math.dist(a, c) > small for c in side[1:]) or min(math.dist(before, a), math.dist(b, then)) < 2 \
+                    or min(bend(before, a, b), bend(a, b, then)) < 25:
+                i += 1
+                continue
+            at = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
+            u, v = (a[0] - before[0], a[1] - before[1]), (b[0] - then[0], b[1] - then[1])
+            den = u[0] * v[1] - u[1] * v[0]
+            if len(prev) == len(after) == 2 and den:    # between straight edges, where they would cross
+                k = ((b[0] - a[0]) * v[1] - (b[1] - a[1]) * v[0]) / den
+                if math.dist((k * u[0], k * u[1]), (0, 0)) < 2 * small:
+                    at = a[0] + k * u[0], a[1] + k * u[1]
+            prev[-1] = at
+            del sides[i]
+        out += [("moveTo", (sides[-1][-1],))] + [(side[0], tuple(side[1:])) for side in sides] + [("closePath", ())]
+    return out
+
+
 def tt(p, dx, slant):
     """Outline to TrueType curves, leaning it for the italic, without crumbs from the boolean step."""
     rec = RecordingPen()
@@ -87,7 +125,7 @@ def tt(p, dx, slant):
             if abs(area) > 90:
                 whole += one
             one = []
-    out.value = whole
+    out.value = blunt(whole)
     g = TTGlyphPen(None)
     pen = TransformPen(Cu2QuPen(RoundingPen(g), 0.7, reverse_direction=True), (1, 0, slant, 1, dx, 0))
     out.replay(pen)

@@ -1,4 +1,5 @@
 """Accents: drawn once on the baseline around x = 0, then placed on the letters."""
+import math
 import unicodedata
 
 from face import A, C, D, OV, X
@@ -20,8 +21,11 @@ def draw(f, cap):
     M = {}
     def slope(x0, x1, y0=0, y1=h, thin=0.80):
         return f.dg(x0, y0, x1, y1, s * thin, s * 1.22)
-    M["acute"] = slope(-44, 50)
-    M["grave"] = slope(44, -50)
+    # long and well inclined: a short, steep one reads as the dot of an i at 13 px ("Título")
+    a = 74 + max(f.g, 0) * 0.10
+    M["acute"] = slope(-a, a + 8, y1=h + (8 if cap else 28), thin=0.78)
+    M["grave"] = slope(a, -a - 8, y1=h + (8 if cap else 28), thin=0.78)
+    M["acute2"], M["grave2"] = slope(-44, 50), slope(44, -50)    # beside or over another accent there is no room for that
     c = 104 + f.g * 0.12
     M["circ"] = clip([f.dg(-c, 0, -4, h, s * 0.94, s), f.dg(c, 0, 4, h, s * 0.94, s)], rect(-400, 0, 400, h))
     M["caron"] = clip([f.dg(-4, 0, -c, h, s, s * 0.94), f.dg(4, 0, c, h, s, s * 0.94)], rect(-400, 0, 400, h))
@@ -32,15 +36,18 @@ def draw(f, cap):
     M["dier"] = union(f.node(-off, dy, nd), f.node(off, dy, nd))
     M["macron"] = f.hb(-124, 124, t / 2 + 26, t)
     y0 = t / 2
-    M["tilde"] = st(S(-134, y0 + 4).C(-122, h * 0.98, -44, h * 0.84, 0, h * 0.47).C(44, h * 0.10, 122, -h * 0.04 + y0 * 0.3, 134, h - t / 2 + 6), s * 0.92, t * 0.96)
+    M["tilde"] = shift(st(S(-136, y0 - 4).C(-124, h * 0.86, -62, h * 0.86, 0, h * 0.48).C(62, h * 0.10, 124, h * 0.10, 136, h * 0.96 - y0 + 4), t * 0.98 - max(f.g, 0) * 0.22, t * 0.88 - max(f.g, 0) * 0.18), 0, 6 + max(f.g, 0) * 0.16)
     r = 112 + f.g * 0.1
-    M["breve"] = st(S(-r, h).L(-r, h - 4).V(0, t / 2, k=0.60).H(r, h - 4, k=0.60).L(r, h), s * 0.92, t)
-    M["ibreve"] = st(S(-r, 0).L(-r, 4).V(0, h - t / 2, k=0.60).H(r, 4, k=0.60).L(r, 0), s * 0.92, t)
+    M["breve"] = st(S(-r, h).L(-r, h - 4).V(0, t / 2, k=0.60).H(r, h - 4, k=0.60).L(r, h), s * (0.92 - max(f.g, 0) * 0.0022), t * (1 - max(f.g, 0) * 0.0014))
+    M["ibreve"] = st(S(-r, 0).L(-r, 4).V(0, h - t / 2, k=0.60).H(r, 4, k=0.60).L(r, 0), s * (0.92 - max(f.g, 0) * 0.0022), t * (1 - max(f.g, 0) * 0.0014))
     q = 92 + f.g * 0.30
-    M["ring"] = f.ring(-q, -8, q, 2 * q - 14, s * 0.80, t * 0.84)
-    M["dacute"] = union(slope(-104, -26, thin=0.8), slope(38, 116, thin=0.8))
-    M["dgrave"] = union(slope(-26, -104), slope(116, 38))
-    M["hook"] = st(S(-56, 118).V(-4, 168 - t / 2 + 8).H(52, 128).C(52, 74, 2, 84, 2, 0), s * 0.82, t * 0.82)
+    M["ring"] = f.ring(-q, -8, q, 2 * q - 14, s * (0.80 - max(f.g, 0) * 0.0026), t * (0.84 - max(f.g, 0) * 0.0026))
+    w = max(f.g, 0) * 0.25
+    M["dacute"] = shift(union(slope(-104 - w, -26 - w, thin=0.74), slope(38 + w, 116 + w, thin=0.74)), 0, max(f.g, 0) * 0.14)
+    M["dgrave"] = union(slope(-26 - w, -104 - w, thin=0.74), slope(116 + w, 38 + w, thin=0.74))
+    hs, ht = s * (0.76 - max(f.g, 0) * 0.0028), t * (0.76 - max(f.g, 0) * 0.0028)    # small and open: it cannot carry the letter's weight
+    hr = 60 + max(f.g, 0) * 0.22
+    M["hook"] = st(S(-hr, 118).V(-2, 184 - ht / 2, k=0.58).H(hr, 124, k=0.58).C(hr, 74, 6, 84, 6, 0), hs, ht)
     M["commaup"] = shift(union(f.comma(0, 0, nd)), 0, nd)
     # below the line: drawn hanging from y = 0
     M["dotbelow"] = f.node(0, -48 - nd / 2, nd)
@@ -48,7 +55,7 @@ def draw(f, cap):
     M["comma"] = shift(union(f.comma(0, 0, cn)), nd * 0.06, -44 - cn / 2)
     cw, ct = s * 0.74, t * 0.80
     M["cedilla"] = union(rect(-cw / 2, -58, cw / 2, 12), st(S(-cw / 2, -58 + ct * 0.1).L(8, -58 + ct * 0.1).H(98, -122).V(4, -182).L(-82, -182), cw, ct))
-    M["ogonek"] = st(S(22, 16).C(-46, -36, -78, -84, -72, -126).C(-66, -172, -10, -186, 56, -166), s * 0.78, t * 0.80)
+    M["ogonek"] = st(S(50, 40).C(-46, -36, -78, -84, -72, -126).C(-66, -172, -10, -186, 56, -166), s * 0.78, t * 0.80)
     M["macronbelow"] = f.hb(-130, 130, -62 - t / 2, t)
     return M
 
@@ -123,21 +130,22 @@ def place(f):
         # two accents on a vowel: the second goes beside the circumflex, or over the breve
         if len(above) == 2:
             a1, a2 = above
+            m2 = M.get(a2 + "2", M[a2])
             k = 0.86
             if a1 == "circ" and a2 in ("acute", "grave", "hook"):
                 parts.append(shift(M["circ"], cx, y - 6))
-                dx = {"acute": 128, "grave": -128, "hook": 142}[a2]
-                parts.append(shift(M[a2], cx + dx + (g * 0.35 if dx > 0 else -g * 0.35), y + (60 if a2 != "hook" else 40)))
+                dx = {"acute": 172, "grave": -172, "hook": 158}[a2]
+                parts.append(shift(m2, cx + math.copysign(abs(dx) + max(g, 0) * (0.90 if a2 != "hook" else 0.95) + min(g, 0) * 0.35, dx), y + (80 if a2 != "hook" else 44)))
             elif a1 == "circ":
-                parts += [shift(M["circ"], cx, y - 6), shift(M[a2], cx, y + (128 if up else 146) + 26)]
+                parts += [shift(M["circ"], cx, y - 6), shift(m2, cx, y + (128 if up else 146) + 26)]
             elif a1 == "breve":
-                parts += [shift(M["breve"], cx, y - 6), shift(M[a2], cx, y + (128 if up else 146) - (46 if a2 != "tilde" else -14))]
+                parts += [shift(M["breve"], cx, y - 6), shift(m2, cx, y + (128 if up else 146) + (14 if a2 != "hook" else 4))]
             elif a1 == "ring":
-                parts += [shift(M["ring"], cx, y - 14), shift(M[a2], cx + 10, y + 176)]
+                parts += [shift(M["ring"], cx, y - 14), shift(m2, cx + 10, y + 178 + max(g, 0) * 0.62)]
             elif a1 == "dier":
-                parts += [shift(M["dier"], cx, y), shift(M[a2], cx, y + 150)]
+                parts += [shift(M["dier"], cx, y), shift(m2, cx, y + 150)]
             else:
-                parts += [shift(M[a1], cx, y), shift(M[a2], cx, y + 160)]
+                parts += [shift(M[a1], cx, y), shift(m2, cx, y + 160)]
         elif len(above) == 1:
             m = above[0]
             yy = y - (14 if m == "ring" else 0)

@@ -22,8 +22,9 @@ def punctuation(f):
     w = 406 + g * 0.7
     a, b = s / 2, w - s / 2
     yt = C + OV - t / 2
-    q = [st(S(w * 0.49, yt).H(a, yt - 172, **f.tk), s * 0.98),
-         st(S(w * 0.49, yt).H(b, yt - 178).C(b, yt - 330, w * 0.50, yt - 300, w * 0.50, 214 - g * 0.1).L(w * 0.50, nd + 92 - g * 0.3))]
+    foot = nd + 84 - g * 0.42
+    q = [st(S(w * 0.49, yt).end(a, yt - 172), s * 0.98),
+         st(S(w * 0.49, yt).H(b, yt - 168).C(b, yt - 296, w * 0.50, foot + 150, w * 0.50, foot + 12).L(w * 0.50, foot))]
     p("?", q, f.node(w * 0.50, n), lsb=40, rsb=40)
     p("¿", turn(f.G["?"].shape, w, X), lsb=40, rsb=40)
     # quotes
@@ -81,9 +82,13 @@ def punctuation(f):
     aw = 640 + g * 0.9
     a = s / 2
     yb = -OV + t / 2
-    amp = S(aw - s * 0.62, -20).L(aw * 0.285, C * 0.565).C(aw * 0.19, C * 0.67, aw * 0.185, C * 0.72, aw * 0.185, C * 0.765).V(aw * 0.40, C + OV - t / 2).H(aw * 0.615, C * 0.775)
-    amp.C(aw * 0.615, C * 0.60, a, C * 0.52, a, C * 0.262).V(aw * 0.40, yb).C(aw * 0.66, yb, aw * 0.80, C * 0.20, aw * 0.83, C * 0.52)
-    p("&", clip(st(amp), rect(-99, -OV, 2000, 2000)), lsb=40, rsb=16)
+    knee, heel = (aw * 0.285, C * 0.565), aw - s * 0.62
+    dx, dy = (knee[0] - heel) * 0.13, knee[1] * 0.13
+    low = (heel - (knee[0] - heel) * 0.2, -knee[1] * 0.2)    # starts under the baseline, for the clip to cut
+    amp = S(*low).L(*knee).C(knee[0] + dx, knee[1] + dy, aw * 0.185, C * 0.69, aw * 0.185, C * 0.765).V(aw * 0.40, C + OV - t / 2).H(aw * 0.615, C * 0.775)
+    amp.C(aw * 0.615, C * 0.60, a, C * 0.52, a, C * 0.262).V(aw * 0.40, yb).C(aw * 0.66, yb, aw * 0.82, C * 0.20, aw * 0.845, C * 0.62)
+    amp.cut = (C * 0.50, 1)
+    p("&", minus(st(amp), rect(heel - s * 0.9, -999, 1999, 0)), lsb=40, rsb=16)
     W, lo, up = 880, -150, 690
     m, c = W / 2, (lo + up) / 2
     ss, tt = s * (0.80 - g * .0012), t * (0.82 - g * .0012)
@@ -91,9 +96,11 @@ def punctuation(f):
     inner = [f.st(S(ax1 - ss / 2, 470).L(ax1 - ss / 2, 210).V(ax1 + 74, 104).H(W - ss / 2, c + 10).V(m + 6, up - tt / 2).H(ss / 2, c).V(m + 10, lo + tt / 2).L(m + 40, lo + tt / 2).C(m + 110, lo + tt / 2, m + 170, lo + 60, m + 206, lo + 84), ss, tt),
              f.ring(ax0, 88, ax1, 484, ss, tt)]
     p("@", inner, side=46)
-    sw, H = 420 + g * .7, 2 * (C + OV + 150) / 3
-    se = lambda y: f.ess(sw, y, y + H, s * (.86 - g * .0014), t * (.86 - g * .0022))
-    p("§", se(-150), se(-150 + H / 2), side=44)
+    sw = 420 + g * .7
+    lap = t * (.86 - g * .0022) * .46
+    H = 2 * (C + OV + 150 + lap) / 3
+    se = lambda y, **ends: f.ess(sw, y, y + H, s * (.86 - g * .0014), t * (.86 - g * .0022), **ends)   # one S grows out of the other
+    p("§", se(-150, head=False), se(-150 + H / 2 - lap, foot=False), side=44)
     p("¶", f.vb(400, -120, C, s * .8), f.vb(400 + s * .8 + 70, -120, C, s * .8), f.hb(200, 470 + s * 1.6, C - t * .4, t * .8), pil(f, C), side=50)
     p("†", f.vb(200 - s / 2, -100, C), f.hb(0, 400, 470), side=40); p("‡", f.vb(200 - s / 2, -100, C), f.hb(0, 400, 490), f.hb(0, 400, 130), side=40)
     r = 158
@@ -216,15 +223,15 @@ def money_and_maths(f):
     h = yt - yb
     x0 = 58
     c = S(m + 44, yt)
-    fig("€", st(S(m + 44, yt).H(b + 14, yt - h * .235, **f.tk), s * .98), st(S(m + 44, yt).H(x0 + a, C / 2).V(m + 44, yb).H(b + 14, yb + h * .235, **f.tk)),
+    fig("€", st(S(m + 44, yt).end(b + 14, yt - h * .235), s * .98), st(S(m + 44, yt).H(x0 + a, C / 2).V(m + 44, yb).end(b + 14, yb + h * .235)),
         bar(0, w * .76, C / 2 + 66 + g * .1), bar(0, w * .72, C / 2 - 66 - g * .1))
     es = f.ess(w - 12, 34, C - 34, s, t * .98)
     fig("$", shift(es, 6), f.vb(m - s * .38, -76, 90, s * .76), f.vb(m - s * .38, C - 90, C + 76, s * .76))
     cw = w - 30
-    cc = lambda: [st(S(cw * .53, X + OV - t / 2).H(cw - s / 2 - 8, X - 170, **f.tk), s * .98), st(S(cw * .53, X + OV - t / 2).H(a, X / 2).V(cw * .53, yb).H(cw - s / 2 - 8, 170, **f.tk))]
+    cc = lambda: [st(S(cw * .53, X + OV - t / 2).end(cw - s / 2 - 8, X - 170), s * .98), st(S(cw * .53, X + OV - t / 2).H(a, X / 2).V(cw * .53, yb).end(cw - s / 2 - 8, 170))]
     fig("¢", cc(), f.vb(cw * .53 - s * .38, -90, 70, s * .76), f.vb(cw * .53 - s * .38, X - 70, X + 96, s * .76))
     lx = 104 + a
-    fig("£", st(S(lx, 60).L(lx, C - 196).V(lx + 158, yt).H(b + 6, yt - 150, **f.tk)), f.hb(14, w - 6, t / 2), bar(14, w * .74, 330))
+    fig("£", st(S(lx, 60).L(lx, C - 196).V(lx + 158, yt).end(b + 6, yt - 150)), f.hb(14, w - 6, t / 2), bar(14, w * .74, 330))
     yw = w + 36
     fig("¥", latin.wye(f, yw, C, C * .40, s), bar(52, yw - 52, 262), bar(52, yw - 52, 122))
     fig("₴", three(f, w), f.hb(-6, w + 6, C / 2 + 62 + g * .15, t * (.74 - g * .002)), f.hb(-6, w + 6, C / 2 - 62 - g * .15, t * (.74 - g * .002)))
@@ -267,8 +274,8 @@ def money_and_maths(f):
     op("≪", nest(f, ax, mw)); op("≫", mirror(nest(f, ax, mw), mw))
     op("≠", H(ax + 92), H(ax - 92), limb(r - 118, ax - 236, r + 118, ax + 236, s * .84))
     def wave(y, h_=62):
-        return f.st(S(8, y - h_ * .8).C(40, y + h_ * 1.1, 130, y + h_ * 1.2, r, y).C(mw - 130, y - h_ * 1.2, mw - 40, y - h_ * 1.1, mw - 8, y + h_ * .8), s * .92, t * .96)
-    op("~", wave(ax)); op("≈", wave(ax + 98, 50), wave(ax - 98, 50)); op("≅", wave(ax + 168, 50), H(ax - 20), H(ax - 176)); op("≃", wave(ax + 80, 50), H(ax - 110)); op("∼", wave(ax))
+        return f.st(S(8, y - h_ * .8).C(40, y + h_ * 1.1, 130, y + h_ * 1.2, r, y).C(mw - 130, y - h_ * 1.2, mw - 40, y - h_ * 1.1, mw - 8, y + h_ * .8), s * .92 - max(g, 0) * .30, t * .96 - max(g, 0) * .30)
+    op("~", wave(ax)); op("≈", wave(ax + 98 + max(g, 0) * .1, 50), wave(ax - 98 - max(g, 0) * .1, 50)); op("≅", wave(ax + 168, 50), H(ax - 20), H(ax - 176)); op("≃", wave(ax + 80, 50), H(ax - 110)); op("∼", wave(ax))
     op("¬", H(ax + 50), f.vb(mw - s, ax - 130, ax + 50)); op("^", line(s * .86, (30, 400), (r, C - 40), (mw - 30, 400)))
     op("∝", st(S(mw + 10, ax + 130).C(mw - 110, ax + 130, r + 40, ax - 130, 140, ax - 130).H(a, ax).V(140, ax + 130).C(r + 40, ax + 130, mw - 110, ax - 130, mw + 10, ax - 130), s * .9, t * .9))
     iw = 660
@@ -430,7 +437,7 @@ def arrows(f):
     f.S0 = S
     p("⏤", f.hb(0, 620, ax, v)); p("⏥", line(v, (20, 140), (180, 480), (640, 480), (480, 140), close=True))
     p("⌭", f.ring(-180, ax - 180, 180, ax + 180, v, v, k=c4), limb(-370, ax - 270, -190, ax + 270, v), limb(190, ax - 270, 370, ax + 270, v))
-    p("⌒", st(S(0, 130).C(60, 400, 180, 480, 310, 480).C(440, 480, 560, 400, 620, 130), v, v)); p("⌓", st(S(24, 130).C(70, 400, 180, 480, 310, 480).C(440, 480, 550, 400, 596, 130), v, v), f.hb(0, 620, 130 + v / 2, v))
+    p("⌒", st(S(0, 130).C(60, 400, 180, 480, 310, 480).C(440, 480, 560, 400, 620, 130), v, v)); p("⌓", clip(st(S(v / 2, 90).L(v / 2, 132 + v).V(310, 480).H(620 - v / 2, 132 + v).L(620 - v / 2, 90), v, v), rect(-9, 130, 629, 999)), f.hb(0, 620, 130 + v / 2, v))
     p("⌯", f.hb(80, 540, ax + 130, v), f.hb(0, 620, ax, v), f.hb(80, 540, ax - 130, v))
     p("⌖", f.ring(-215, ax - 215, 215, ax + 215, v, v, k=c4), f.hb(-340, 340, ax, v * .9), f.vb(-v * .45, ax - 340, ax + 340, v * .9))
     p("⌰", slanted_arrows(v, limb, head, two=True)); p("⫽", limb(0, 60, 210, 560, v), limb(190, 60, 400, 560, v))

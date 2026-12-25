@@ -15,13 +15,14 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `spacing.py` | Side bearings and kerning, measured from the white between shapes |
 | `build.py` | Outlines to TrueType, names, metrics and OpenType features |
 | `check.py` | Checks on finished files: specks, direction, heights, figures, features |
+| `flaws.py` | Drawing flaws in the finished outlines: dents where curves meet, crumbs of edges, bowls cut at the stem, closed terminals |
 | `pairs.py` | Letter pairs that touch once kerned |
 
 ```sh
 python3 -m venv venv && . venv/bin/activate && pip install -r requirements.txt
-python build.py out                # all 24 files, about 3 minutes on 4 cores
+python build.py out                # all 24 files, about a minute on 4 cores
 python build.py out Regular Bold   # only some weights
-python check.py out && python pairs.py out/*.ttf
+python check.py out && python flaws.py out/*.ttf && python pairs.py out/*.ttf
 python install.py out              # copies them to fonts/ and rewrites fonts/nodalia-manifest.txt
 ```
 
