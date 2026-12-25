@@ -80,7 +80,24 @@ def seq(d):
                 result += stroke(c, w, *pts)
             else:
                 assert op == "P", token
-                result += layer(c, "M" + "L".join(f"{i} {j}" for i, j in pts) + "Z")
+                # Small tangent arcs keep acute tips but remove stray square corners.
+                if pts[-1] == pts[0]:
+                    pts.pop()
+                d = ""
+                for j, (i, k) in enumerate(pts):
+
+                    def tangent(q):
+                        dx, dy = q[0] - i, q[1] - k
+                        t = min(0.16, 2.1 / max(1, hypot(dx, dy)))
+                        return f"{i + t * dx:.3f} {k + t * dy:.3f}"
+
+                    d += (
+                        ("L" if j else "M")
+                        + tangent(pts[j - 1])
+                        + f"Q{i} {k} "
+                        + tangent(pts[(j + 1) % len(pts)])
+                    )
+                result += layer(c, d + "Z")
     return result
 
 

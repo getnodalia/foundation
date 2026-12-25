@@ -139,8 +139,8 @@ def main():
             styleName="Regular",
             fullName="Nodalia Emoji Preview Regular",
             psName="NodaliaEmojiPreview-Regular",
-            uniqueFontIdentifier="0.210;NODA;NodaliaEmojiPreview-Regular",
-            version="Version 0.210",
+            uniqueFontIdentifier="0.300;NODA;NodaliaEmojiPreview-Regular",
+            version="Version 0.300",
             copyright="Copyright 2026 The Nodalia Project Authors",
             licenseDescription="SIL Open Font License 1.1",
             licenseInfoURL="https://openfontlicense.org",
@@ -157,7 +157,7 @@ def main():
     fb.setupPost()
     font = fb.font
     font["head"].created = font["head"].modified = 3881001600
-    font["head"].fontRevision = 0.21
+    font["head"].fontRevision = 0.3
     font.recalcTimestamp = False
     font["CPAL"] = buildCPAL(
         [[tuple(x / 255 for x in bytes.fromhex(c)) + (1.0,) for c in colors]]

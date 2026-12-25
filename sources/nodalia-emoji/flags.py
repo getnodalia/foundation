@@ -530,7 +530,21 @@ setflag(
     rect("w")
     + cross("r", 11, 50)
     + rect("r", 4, 17, 38, 25)
-    + sum((rect("y", 11, 21 + i * 7, 23, 3) for i in range(3)), []),
+    + sum(
+        (
+            put(
+                layer(
+                    "FFDB4E",
+                    "M10 49L14 47L16 49H27Q31 50 32 48Q29 46 27 47Q34 43 35 49L30 51L32 54H25L24 51H19L15 54H9L14 51L10 51Z",
+                )
+                + circ("y", 12, 48, 2.4),
+                50,
+                21 + i * 7,
+            )
+            for i in range(3)
+        ),
+        [],
+    ),
 )
 setflag("JE", rect("w") + salt("r") + shield("r", "y", 50, 30, 0.5))
 setflag(

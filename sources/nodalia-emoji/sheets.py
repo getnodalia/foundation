@@ -7,7 +7,7 @@ from collections import defaultdict
 
 Path("review").mkdir(exist_ok=True)
 groups = defaultdict(list)
-ttf = "out/NodaliaEmojiPreview-Regular.ttf"
+ttf = "light/NodaliaEmoji-Regular.ttf"
 for k, (group, sub, *_) in rows.items():
     g = (
         group
@@ -31,7 +31,15 @@ for i, (g, keys) in enumerate(groups.items()):
         assert [r["g"] for r in json.loads(run)] == list(map(name, line)), line
     print(i, g, len(keys), n, s)
     subprocess.run(
-        ["hb-view", ttf, "--margin=5", f"--font-size={s}", "-o", str(p) + ".png"],
+        [
+            "hb-view",
+            ttf,
+            "--paint",
+            "--margin=5",
+            f"--font-size={s}",
+            "-o",
+            str(p) + ".png",
+        ],
         input=txt,
         text=True,
         check=True,

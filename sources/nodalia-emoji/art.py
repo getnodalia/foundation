@@ -110,7 +110,7 @@ def heart(c=red):
         + put(layer(mix(c, snow, 0.12), d), 49, 44, 0.84)
         + layer(
             mix(c, snow, 0.68),
-            "M16 32 Q19 16 33 18 Q38 20 33 23 Q23 24 20 34 Q16 37 16 32Z",
+            "M16 32Q19 16 33 18Q38 20 33 23Q23 24 20 34Q16 37 16 32Z M62 18Q78 14 84 28Q76 20 62 18Z M14 41Q14 37 18 38Q21 39 19 43Q15 45 14 41Z",
         )
     )
 
@@ -200,6 +200,9 @@ def eyes(mode):
             )
             if m == "wet":
                 a += dot(sky, x + 4, y + 6, 3)
+    if mode == "open":
+        # Both pupils share a fill, as do the catchlights.
+        a = a[::2] + a[1::2] + [p for x in (32, 68) for p in dot(snow, x + 2, 44, 0.93)]
     if mode == "glasses":
         a += stroke(ink, 5, (44, 38), (56, 38))
     return a
@@ -570,7 +573,7 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
         layer(shirt, "M9 96Q7 75 28 70Q50 64 72 70Q93 75 91 96Q50 101 9 96Z")
         + layer(
             mix(shirt, snow, 0.24),
-            "M18 96Q17 77 33 73Q50 98 67 73Q82 77 82 96Q50 100 18 96Z",
+            "M12 92Q14 77 31 73L23 80L19 93Z M31 75Q50 99 69 75L63 88L50 84L37 88Z M74 81Q80 82 84 94L80 95Z",
         )
         + box(sh, 41, 61, 18, 24, 8)
     )
@@ -584,7 +587,10 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
     a += layer(sh, "M18 40C18 -1 82 1 82 40L80 57Q72 79 50 80Q28 79 20 57Z") + layer(
         skin, "M18 39C18 -5 82 -3 82 39L80 54Q73 75 50 77Q27 75 20 54Z"
     )
-    a += layer(mix(skin, snow, 0.24), "M22 51 Q17 17 45 14 L58 14 Q27 17 22 51Z")
+    a += layer(
+        mix(skin, snow, 0.24),
+        "M22 51 Q17 17 45 14 L58 14 Q27 17 22 51Z M12 46Q13 39 18 42Q14 42 12 46Z M84 42Q89 40 88 47Z",
+    )
     if "🦲" not in style and kind not in "👴👶":
         if "🦱" in style:
             for x, y in [(21, 28), (29, 19), (44, 14), (60, 14), (74, 20), (79, 30)]:
@@ -599,7 +605,8 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
                 else "M16 45 Q5 5 41 6 Q63 0 81 14 L90 9 Q88 24 78 28 L83 46 L72 27 Q45 37 30 25Z"
             )
             a += layer(h, d) + layer(
-                mix(h, snow, 0.23), "M24 24 Q29 9 55 11 Q37 15 24 24Z"
+                mix(h, snow, 0.23),
+                "M20 30 Q24 10 54 11 Q35 14 20 30Z M30 24Q41 13 61 14Q46 15 30 24Z M66 14Q81 18 80 32Q76 22 66 14Z",
             )
     if kind == "👴":
         a += dot(h, 20, 31, 5, 12) + dot(h, 80, 31, 5, 12)
@@ -618,7 +625,10 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
         brow = layer(look[0][0], "M27 38Q32 31 42 35Q43 38 40 37Q35 36 27 38Z")
         a += brow + put(brow, mirror=True)
     a += look
-    a += layer(sh, "M49 46Q50 54 56 53Q53 59 46 55Z")
+    a += layer(
+        sh,
+        "M49 46Q49 54 55 53Q54 59 46 55Z M21 51Q21 60 33 64Q23 58 21 51Z M79 51Q79 60 67 64Q77 58 79 51Z",
+    )
     if "🧔" in style:
         a += layer(rose, "M39 62 Q50 68 61 62 Q50 74 39 62")
     elif mood == "kiss":
@@ -1244,9 +1254,9 @@ def symbols(k, sub):
 
 
 def draw(e, sub):
-    from polish import finish
+    from signature import render
 
-    return finish(e.replace("\ufe0f", ""), sub, original(e, sub))
+    return render(e.replace("\ufe0f", ""), sub, original)
 
 
 def original(e, sub):
@@ -1573,7 +1583,19 @@ def avatar(k, sub):
         )
 
     def limb(*pts, leg=False):
-        return stroke(ink if leg else c, 10, *pts) + dot(ink if leg else c, *pts[-1], 5)
+        paint = ink if leg else c
+        x, y = pts[-1]
+        a = stroke(paint, 9 if leg else 7.8, *pts) + stroke(
+            paint, 11 if leg else 9, *pts[:2]
+        )
+        if leg:
+            sign = -1 if x <= pts[0][0] else 1
+            a += dot(paint, x + sign * 2.7, y, 7.8, 4.4)
+        else:
+            a += dot(paint, x, y, 4.9, 5.3) + dot(
+                paint, x + (-4 if x < 50 else 4), y - 2, 2.4
+            )
+        return a
 
     def figure(x, y, arms, legs, tilt=0):
         s = (x, y + 19)
@@ -1583,13 +1605,47 @@ def avatar(k, sub):
             + limb(hip, *legs[1], leg=True)
             + limb(s, *arms[0])
             + limb(s, *arms[1])
-            + stroke(style, 20, s, hip)
+            + stroke(style, 21, s, hip)
+            + sum(
+                (
+                    stroke(
+                        style,
+                        12,
+                        s,
+                        tuple(
+                            start * 0.64 + stop * 0.36 for start, stop in zip(s, arm[0])
+                        ),
+                    )
+                    for arm in arms
+                ),
+                [],
+            )
+            + layer(
+                mix(style, snow, 0.36),
+                f"M{x - 8} {y + 19}l7 4l9 -5q-5 15 -16 1Z M{x - 7} {y + 24}l{-tilt} 13l4 2Z",
+            )
             + head(x, y, 0.39)
         )
 
     def wheel(x, y, r):
         return (
-            dot(ink, x, y, r) + dot(mist, x, y, r - 4) + dot("697990", x, y, r * 0.27)
+            dot(ink, x, y, r)
+            + dot(mist, x, y, r - 4)
+            + sum(
+                (
+                    put(
+                        stroke("697990", 1.9, (50, 50 - r + 4), (50, 50 + r - 4)),
+                        x,
+                        y,
+                        1,
+                        angle,
+                    )
+                    for angle in [0, 45, 90, 135]
+                ),
+                [],
+            )
+            + dot("697990", x, y, r * 0.27)
+            + dot(snow, x - 1, y - 1, r * 0.105)
         )
 
     if p in "🚶🏃🧍🧎🦯":
@@ -1667,17 +1723,20 @@ def avatar(k, sub):
             + box(coal, 28, 10, 44, 4, 2)
         )
     if p == "👯":
-        a = (
-            put(
-                figure(50, 22, [[(17, 50)], [(83, 50)]], [[(39, 87)], [(70, 86)]]),
-                50,
-                53,
-                0.86,
-            )
-            + dot(ink, 43, 12, 5, 11)
-            + dot(ink, 56, 12, 5, 11)
+        a = figure(
+            50,
+            29,
+            [[(30, 55), (20, 38)], [(78, 42)]],
+            [[(37, 91)], [(74, 69), (65, 82)]],
         )
-        return put(a, 25, 54, 0.64) + put(a, 75, 54, 0.64, mirror=True)
+        a += layer(ink, "M37 18C23 -2 41 -5 47 17L54 17C62 -6 79 -1 64 19L59 24H40Z")
+        a += layer(rose, "M40 17Q30 2 38 6L45 17Z M57 17Q66 1 66 8L61 17Z")
+        a += layer(
+            ink, "M37 59L62 59L69 70Q50 77 30 70Z M38 46L50 49L62 46L61 55L50 51L39 55Z"
+        )
+        a += dot(red, 50, 50, 3.8) + box(rose, 39, 58, 22, 4, 2)
+        a += layer(mist, "M33 87H44V92H31Z M59 79L65 75L72 81L68 85Z")
+        return put(a, 25, 51, 0.8) + put(a, 75, 51, 0.8, mirror=True)
     if p == "🧗":
         return layer("B48B76", "M2 0 H33 L24 33 L34 72 L28 100 H2Z") + figure(
             48,
@@ -1720,6 +1779,10 @@ def avatar(k, sub):
         a += figure(
             36, 20, [[(26, 45)], [(30, 44)]], [[(40, 56), (47, 72)], [(64, 68)]], -25
         )
+        a += stroke(ink, 3, (28, 46), (35, 51)) + stroke(ink, 4, (54, 53), (66, 53))
+        a += layer(red, "M19 18Q19 3 35 2Q49 1 56 16Z") + layer(
+            mist, "M23 13Q26 4 41 6Q30 6 23 13Z"
+        )
         if p == "🚵":
             a = put(a, 50, 50, 0.92, -17) + layer(brown, "M4 98 L20 95 L97 69 V98Z")
         return a
@@ -1757,7 +1820,17 @@ def avatar(k, sub):
             cyan, 8, (5, 74), (21, 68), (50, 76), (75, 69), (95, 75)
         )
         if p == "🏊":
-            return head(32, 54, 0.49) + stroke(c, 11, (47, 66), (64, 37), (86, 51)) + a
+            return (
+                head(32, 54, 0.49)
+                + stroke(c, 11, (47, 66), (64, 37), (86, 51))
+                + a
+                + layer(
+                    snow,
+                    "M4 78Q16 89 34 78Q23 95 4 78Z M58 84Q70 89 89 77Q76 94 58 84Z",
+                )
+                + dot(cyan, 12, 52, 4)
+                + dot(sky, 80, 61, 3)
+            )
         if p == "🚣":
             return (
                 head(52, 30, 0.46)
@@ -1779,17 +1852,29 @@ def avatar(k, sub):
             + dot(gold, 50, 73, 44, 6)
         )
     if p == "🤼":
-        return put(
-            figure(44, 23, [[(78, 46)], [(76, 28)]], [[(10, 88)], [(60, 90)]], 15),
-            31,
-            56,
-            0.74,
-        ) + put(
-            figure(44, 23, [[(78, 46)], [(76, 28)]], [[(10, 88)], [(60, 90)]], 15),
-            69,
-            56,
-            0.74,
-            mirror=True,
+        # Equal primitive count on both sides for mixed-tone substitutions.
+        def wrestler(kit):
+            a = figure(
+                51,
+                25,
+                [[(67, 39), (79, 45)], [(65, 53), (79, 34)]],
+                [[(18, 75), (9, 93)], [(59, 71), (53, 94)]],
+                18,
+            )
+            a += layer(kit, "M42 43L57 49L45 63L56 66L48 75L33 69L25 77L15 69Z")
+            a += layer(
+                mist,
+                "M41 47L47 50L37 60L30 59Z M18 69L28 74L25 77L15 69Z M52 66L55 68L49 75L45 73Z",
+            )
+            a += layer(
+                kit, "M12 80L20 84L15 95H1L3 90L8 89Z M50 82L61 84L58 91L66 95H47Z"
+            )
+            a += layer(mist, "M2 91L15 92V95H1Z M48 92H61L66 95H47Z")
+            a += box(kit, 36, 15, 30, 6, 3) + dot(snow, 60, 18, 1.8)
+            return a
+
+        return put(wrestler(red), 34, 50, 0.68) + put(
+            wrestler(blue), 66, 50, 0.68, mirror=True
         )
     if p == "🏌":
         return (
@@ -1808,6 +1893,10 @@ def avatar(k, sub):
                 -13,
             )
             + stroke(coral, 9, (6, 87), (92, 87))
+            + layer(style, "M27 17Q30 -1 46 0Q59 1 61 14Z")
+            + box(ink, 30, 13, 26, 8, 4)
+            + box(cyan, 32, 14, 21, 5, 2)
+            + layer(mist, "M36 15H42L38 19H33Z")
             + (
                 stroke(ink, 4, (15, 47), (29, 81)) + stroke(ink, 4, (76, 28), (91, 76))
                 if p == "⛷"
@@ -1819,17 +1908,37 @@ def avatar(k, sub):
             figure(65, 24, [[(39, 46)], [(90, 36)]], [[(33, 90)], [(84, 90)]])
             + stroke("65728E", 3, (36, 45), (4, 16))
             + dot(ink, 65, 22, 15)
+            + dot("55677A", 62, 21, 10, 12)
+            + stroke(mist, 2, (57, 17), (63, 13))
             + dot(mist, 39, 46, 8)
         )
     if p == "🏇":
         return (
-            head(55, 20, 0.43)
-            + box(style, 45, 33, 23, 26, 7)
-            + box(brown, 25, 49, 65, 26, 13)
-            + stroke(brown, 17, (35, 57), (24, 33), (12, 44))
-            + stroke(brown, 7, (32, 65), (17, 92))
-            + stroke(brown, 7, (75, 63), (89, 89))
-            + dot(ink, 21, 34, 3)
+            layer(
+                coal,
+                "M78 53Q94 47 98 72L92 67L96 78L79 63Z M34 53Q30 29 18 31L23 24L28 32Q39 34 46 51Z",
+            )
+            + stroke(coal, 7, (41, 60), (34, 80), (42, 90))
+            + stroke(coal, 7, (68, 60), (84, 74), (76, 87))
+            + stroke(brown, 8, (33, 58), (19, 64), (9, 81))
+            + stroke(brown, 8, (70, 61), (77, 71), (92, 81))
+            + layer(
+                brown,
+                "M7 43L17 32L17 23L24 33Q31 34 36 51L75 48Q94 51 84 66Q66 76 41 70L27 66L19 47Q2 61 7 43Z",
+            )
+            + layer("D38950", "M23 39L33 58L48 60Q35 65 29 61Z M63 54Q77 46 84 57Z")
+            + box(ink, 40, 47, 30, 14, 5)
+            + box(red, 42, 49, 26, 10, 4)
+            + stroke(ink, 7, (61, 48), (46, 56), (59, 67))
+            + stroke(style, 18, (48, 34), (59, 46))
+            + stroke(c, 6, (47, 35), (42, 44), (33, 44))
+            + stroke(ink, 2, (9, 44), (16, 50), (35, 44))
+            + head(46, 20, 0.38)
+            + layer(red, "M29 17Q32 0 46 1Q61 2 62 17Z")
+            + box(ink, 24, 14, 36, 4, 2)
+            + dot(ink, 18, 39, 3)
+            + dot(snow, 17, 38, 1)
+            + dot(ink, 10, 47, 1.8)
         )
     return []
 
