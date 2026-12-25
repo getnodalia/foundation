@@ -14,6 +14,31 @@ class Workshop(unittest.TestCase):
         self.file=self.root/'next.txt'
         self.stage=self.root/'stage'
         self.current=Path(manifest["file"]).read_text()
+    def test_distorted_face(self):
+        from unittest.mock import patch
+        import signature
+        with patch.object(signature, "lens", wraps=signature.lens) as lens:
+            self.assertEqual(signature.distorted(), signature.masters["🫪"])
+        left, right = [call.args for call in lens.call_args_list]
+        self.assertAlmostEqual(left[0] + right[0], 100)
+        self.assertEqual(left[1:], right[1:])
+        self.assertEqual(left[3:5], (0,0))
+        self.assertLess(left[0], 26)
+        self.assertGreater(left[2], 21)
+        self.assertLess(left[0] + left[2], 50)
+
+    def test_hand_variants(self):
+        from hands import hand
+        from inventory import tones
+        for sign in "👋🖖👈👉👍👎🫱🫲🫷🫸🙏🤝🫶🤌🫵":
+            drawings=[hand(sign+t) for t in ["",*tones]]
+            self.assertTrue(all(drawings),sign)
+            self.assertEqual(len(set(map(tuple,drawings))),6,sign)
+        for a in tones:
+            for b in tones:
+                if a!=b:
+                    self.assertNotEqual(hand("🫱"+a+"‍🫲"+b),hand("🫱"+b+"‍🫲"+a))
+
     def test_roundtrip(self):
         inventory_diff(Path(manifest["file"]),self.stage)
         data=json.loads((self.stage/"inventory.json").read_text())

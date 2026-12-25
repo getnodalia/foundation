@@ -4,6 +4,11 @@ Los diseños de 0.400 se editan en hands.py, objects.py, heraldry.py
 y signature.py. Las entradas nuevas se registran en additions.py. Se puede
 trabajar sin conexión con los archivos del paquete ya descargados.
 
+![Comparativa de U+1FAEA](specimens/U-1FAEA.svg)
+
+La lámina muestra las coordenadas del dibujo con iluminación SVG aproximada.
+Para validar la rasterización del archivo tipográfico usa las pruebas de HarfBuzz.
+
 1. Descarga el emoji-test.txt oficial de la versión de Unicode que quieras
    estudiar. Conserva su licencia. Desde este directorio ejecuta en una rama de trabajo
 
@@ -23,7 +28,7 @@ trabajar sin conexión con los archivos del paquete ya descargados.
    con y sin FE0F normalizan a una misma clave. El compilador bloquea dibujos
    pendientes. Al incluir territorios nuevos revisa también flags.py y, si
    comparten diseño por motivos reales, las listas de duplicados de los tests.
-4. Ejecuta las pruebas de abajo. Regenera los índices con verify.py.
+4. Sigue las instrucciones de compilación y verificación de README.md.
    Ejecuta también
 
        python3 test_atelier.py
