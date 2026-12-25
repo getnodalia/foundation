@@ -496,13 +496,14 @@ def face(e):
             + star(cyan, 86, 58, 8)
         )
     if e in "😱🤗🫣🤭🫢🤫🤔🫡":
-        palm = box("DA7B29", 31, 31, 38, 40, 16) + box("FFDF70", 32, 31, 36, 37, 15)
-        for x in (37, 45, 53, 61):
-            palm += box("FFDF70", x - 3, 20 + abs(49 - x) * 0.5, 7, 30, 3.5)
-        if e in "😱🤗🫣":
-            y = 49 if e == "🫣" else 75
-            a += put(palm, 24, y, 0.95, -22 if e != "🤗" else 23) + put(
-                palm, 76, y, 0.95, 22 if e != "🤗" else -23
+        palm = hands("✋")
+        if e == "🫣":
+            a += put(palm, 28, 58, 0.64, -15) + put(hands("🖖"), 72, 58, 0.64, 9, True)
+        elif e in "😱🤗":
+            y = 76
+            x = 22 if e == "😱" else 26
+            a += put(palm, x, y, 0.49, -18 if e == "😱" else 32) + put(
+                palm, 100 - x, y, 0.49, 18 if e == "😱" else -32, True
             )
         elif e == "🤫":
             a += box("E99B3E", 43, 43, 15, 54, 7) + box("FFE577", 44, 43, 13, 50, 6)
@@ -515,7 +516,7 @@ def face(e):
                 "FFE577", 10, (64, 24), (94, 34), (93, 54)
             )
         else:
-            a += put(palm, 52, 74, 1, -53)
+            a += put(palm, 51, 72, 0.52, -53)
     if e == "🤬":
         a += (
             box(ink, 9, 56, 82, 29, 6)
@@ -566,8 +567,11 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
     )
     sh = shade(skin, 0.27)
     a = (
-        box(shirt, 10, 69, 80, 29, 25)
-        + box(mix(shirt, snow, 0.24), 21, 73, 58, 25, 19)
+        layer(shirt, "M9 96Q7 75 28 70Q50 64 72 70Q93 75 91 96Q50 101 9 96Z")
+        + layer(
+            mix(shirt, snow, 0.24),
+            "M18 96Q17 77 33 73Q50 98 67 73Q82 77 82 96Q50 100 18 96Z",
+        )
         + box(sh, 41, 61, 18, 24, 8)
     )
     if girl and "🦲" not in style:
@@ -577,7 +581,9 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
     if kind == "👵":
         a += dot(h, 50, 12, 12)
     a += dot(sh, 18, 46, 8, 10) + dot(sh, 82, 46, 8, 10)
-    a += box(sh, 18, 10, 64, 69, 30) + box(skin, 18, 8, 64, 68, 31)
+    a += layer(sh, "M18 40C18 -1 82 1 82 40L80 57Q72 79 50 80Q28 79 20 57Z") + layer(
+        skin, "M18 39C18 -5 82 -3 82 39L80 54Q73 75 50 77Q27 75 20 54Z"
+    )
     a += layer(mix(skin, snow, 0.24), "M22 51 Q17 17 45 14 L58 14 Q27 17 22 51Z")
     if "🦲" not in style and kind not in "👴👶":
         if "🦱" in style:
@@ -586,9 +592,9 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
             a += dot(mix(h, snow, 0.19), 32, 15, 7, 4)
         else:
             d = (
-                "M16 48 Q5 0 49 4 Q87 0 84 47 Q68 39 61 19 Q42 37 16 39Z"
+                "M15 48C3 20 24 2 47 4Q89 0 84 48Q67 39 61 19Q55 32 36 35L41 30Q26 38 20 38Z"
                 if girl
-                else "M15 45 Q8 6 36 7 L64 3 L61 8 Q91 8 83 45 L72 25 L29 28Z"
+                else "M16 45Q6 10 34 8Q53 9 65 3L62 9Q89 8 83 45Q76 40 72 24Q49 32 28 25Q25 37 16 45Z"
                 if man
                 else "M16 45 Q5 5 41 6 Q63 0 81 14 L90 9 Q88 24 78 28 L83 46 L72 27 Q45 37 30 25Z"
             )
@@ -608,8 +614,11 @@ def portrait(kind, skin, style="", mood="smile", shirt=teal):
     look = put(eyes("sad" if mood == "sad" else "open"), 50, 51, 0.88 if kid else 0.81)
     if skin == skins[-1]:
         look = [("150F19" if col == coal else col, d, m) for col, d, m in look]
+    if not kid and not elder and mood != "sad":
+        brow = layer(look[0][0], "M27 38Q32 31 42 35Q43 38 40 37Q35 36 27 38Z")
+        a += brow + put(brow, mirror=True)
     a += look
-    a += layer(sh, "M50 46 L45 55 Q51 59 56 54 L51 53Z")
+    a += layer(sh, "M49 46Q50 54 56 53Q53 59 46 55Z")
     if "🧔" in style:
         a += layer(rose, "M39 62 Q50 68 61 62 Q50 74 39 62")
     elif mood == "kiss":
@@ -734,7 +743,12 @@ def people(e, sub):
             if base == "🤷":
                 a += put(b, mirror=True)
         if base == "🙋":
-            a += arm((69, 74), (86, 47), (86, 14)) + box(skin, 79, 3, 14, 19, 6)
+            a += arm((69, 74), (86, 47), (86, 14)) + put(
+                hands("✋" + (e[1] if len(e) > 1 and e[1] in tones else "")),
+                86,
+                14,
+                0.27,
+            )
         if base == "🧏":
             a += arm((70, 74), (88, 58), (80, 43)) + stroke(
                 cyan, 4, (90, 22), (95, 31), (94, 45)
@@ -749,7 +763,11 @@ def people(e, sub):
             )
         if base == "🤦":
             a += arm((70, 74), (70, 65), (48, 39)) + put(
-                box(skin, 39, 29, 22, 42, 11), 48, 39, 1, -29
+                hands("🤚" + (e[1] if len(e) > 1 and e[1] in tones else "")),
+                48,
+                42,
+                0.46,
+                -29,
             )
         if base == "🙎":
             a += stroke(coal, 3, (29, 35), (42, 39)) + stroke(
@@ -1226,6 +1244,12 @@ def symbols(k, sub):
 
 
 def draw(e, sub):
+    from polish import finish
+
+    return finish(e.replace("\ufe0f", ""), sub, original(e, sub))
+
+
+def original(e, sub):
     k = e.replace("\ufe0f", "")
     from scene import draw_new, fit
     from details import expression
@@ -2265,7 +2289,32 @@ def body(k):
             + stroke("D95373", 5, (54, 26), (50, 42), (36, 48))
             + stroke("D95373", 5, (63, 46), (67, 55), (55, 68))
         )
-    if p in "💪🦾":
+    if p == "💪":
+        return (
+            layer(
+                sh,
+                "M12 80Q6 45 26 16L46 13L55 29L34 34L35 53Q60 28 84 47Q99 58 92 77Q57 97 12 80Z",
+            )
+            + layer(
+                c,
+                "M12 76Q8 48 26 14L45 12L53 27L32 32Q31 52 38 57C49 25 101 39 91 73Q58 92 12 76Z",
+            )
+            + layer(sh, "M44 69Q64 78 83 60Q74 80 44 69Z M23 29Q27 36 36 33L33 38Z")
+            + stroke(mix(c, snow, 0.38), 5, (46, 55), (55, 48), (64, 47))
+        )
+    if p == "🦵":
+        return (
+            layer(
+                sh,
+                "M45 6Q78 0 80 21L57 53Q65 67 54 81L58 92Q46 98 18 93Q12 85 31 82L39 77L32 49Z",
+            )
+            + layer(
+                c,
+                "M45 6Q76 0 78 20L54 50Q64 66 51 79L56 90H18Q15 84 39 81L41 75L33 49Z",
+            )
+            + layer(sh, "M35 48Q41 44 51 50L38 51Z")
+        )
+    if p in "🦾":
         c = mist if p == "🦾" else c
         return (
             stroke(shade(c), 26, (17, 35), (22, 74), (65, 74))

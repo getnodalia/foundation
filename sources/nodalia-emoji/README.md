@@ -1,4 +1,4 @@
-# Nodalia Emoji Preview 0.200
+# Nodalia Emoji Preview 0.210
 
 Development source for one full-em COLR v0 + CPAL font. All illustrations are
 Nodalia outlines. The Unicode 18.0 test inventory has 3,963 fully qualified
@@ -17,6 +17,8 @@ SHA-256 8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a
     python3 build.py
     python3 verify.py
     node test_select.mjs
+    python3 sheets.py
+    python3 audit_rasters.py
     rustc --edition 2021 --test out/selector.rs -o selector-test && ./selector-test
     rustc --edition 2021 --test color.rs -o color-test && ./color-test
     python3 verify_color.py
@@ -27,6 +29,12 @@ The native colour reader needs Rust 1.88+ for slice::as_chunks. The verifier
 compares glyph IDs, order and RGBA bytes with FontTools for every layer.
 The FreeType smoke test checks nonempty colour rasterization at 12, 16, 24
 and 48 px. It cannot evaluate recognizability or contrast.
+
+Visual QA uses hb-view to draw all 3,972 base entries in 19 sheets under
+review/. audit_rasters.py compares the exact FreeType bitmap and bearings at
+all four sizes. Only the six shared flag groups may match. Its visibility
+ranking counts pixels above a simple per-channel threshold at 24 px over
+two backgrounds. It is a heuristic for review, not a contrast certification.
 
 ## Routing
 
@@ -46,7 +54,7 @@ silhouettes. Use a colour renderer. The production manifest is unchanged.
 
 ## Drawing sources
 
-art.py, details.py, studio.py, scene.py, scene_symbols.py and flags.py contain
+art.py, details.py, studio.py, scene.py, scene_symbols.py flags.py and polish.py contain
 editable shapes on a 100-unit square. Lettering is from Nodalia Arco 1.230
 and Nodalia Arco CJK Preview 0.120. The exported label paths are included.
 Regenerate them only when updating the lettering.
