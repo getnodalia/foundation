@@ -107,8 +107,10 @@ nodalia-mesh = { path = "crates/mesh" }
 nodalia-html = { path = "crates/html" }
 nodalia-heif = { path = "crates/heif" }
 nodalia-fig = { path = "crates/fig" }
-nodalia-fonts-build = { path = "crates/fonts-build" }
-nodalia-i18n = { path = "crates/i18n" }
+# Shared UI and keymap consumers use the independent Foundation implementations.
+# Keep these two pins in sync with the applications' direct dependencies.
+nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "1.0.0" }
+nodalia-i18n = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "1.0.0" }
 nodalia-ipc = { path = "crates/ipc" }
 nodalia-idml = { path = "crates/idml" }
 nodalia-indd = { path = "crates/indd" }
