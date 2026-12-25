@@ -28,25 +28,39 @@ python3 -m venv venv && . venv/bin/activate && pip install -r requirements.txt
 python build.py out                # all 24 files, about two minutes on 4 cores
 python build.py out Regular Bold   # only some weights
 python check.py out && python flaws.py out/*.ttf && python pairs.py out/*.ttf
-python mono.py out/NodaliaArcoTecnica-*.ttf -o out
-python formats.py web out/*.ttf    # needs hb-shape and Brotli
-python install.py out              # copies them to fonts/ and rewrites fonts/nodalia-manifest.txt
+# For exact reproduction of the post-processing step start with the published
+# 1.200 TTF files from Foundation a1dfea878bae8ed98d43e7171fac5ad5cf41c6b0.
+# Use fontTools 4.66.1, numpy 2.5.3, hb-shape and Brotli for the steps below.
+mkdir -p source
+cp out/NodaliaArco*.ttf source/
+python mono.py source/NodaliaArcoTecnica-*.ttf -o dist
+python polish.py source/*.ttf dist/*.ttf
+python hangul.py
+python verify.py && python all.py
+python formats.py web release/*.ttf
+python install.py release
 ```
 
-Each proportional file has 2,179 characters, the same in both families. Left out on purpose: the phonetic alphabet, the
-African extensions of Latin, Coptic, box drawing and block elements (they need a monospaced face), dingbats and emoji.
+## 1.210
 
-A build is the same byte for byte with the same package versions. Técnica differs in its squarer
-bowls, the slashed zero (`ss01` has the plain one) and the feet of i, j, l, I, which keep 1, l and I apart.
+All 36 faces include 16 new keyboard and navigation signs and a mapping for
+the discretionary hyphen. Arco and Técnica cover 2,196 code points each.
+Técnica has squarer bowls, a slashed zero and distinct I, l and 1.
 
-OpenType features: `kern`, `mark`, `mkmk`, `ccmp`, `locl` (Romanian), `case`, `frac`, `numr`, `dnom`,
-`sups`, `subs`, `sinf`, `ordn`, `pnum` (figures are tabular by default), `tnum`, `zero` or `ss01`.
+`fit.py` projects letter contours onto four-unit horizontal slices and estimates
+the minimum space between a right edge and a left edge. It adds side bearings
+where Latin, Greek and Cyrillic letters can collide on unshaped text. The kern
+feature compensates for that extra space on shaping engines. `verify.py`
+compares the advances and effective positions of samples against the masters.
+The screen measurements are approximations, not a proof for all strings.
 
-## Mono preview
+Mono starts with the matching Técnica master. It has a 640-unit cell, zero-width
+marks and controls, repositioned anchors and no kerning. It adds box drawing,
+blocks and Braille patterns (2,612 code points). Keep it out of the
+proportional checks. The converter reads back WOFF and WOFF2 and checks the
+mapping, family style and advances.
 
-Mono 1.201 derives its contours from Técnica 1.200, with a 640-unit cell, zero-width
-marks and controls, repositioned anchors and no kerning. It adds box drawing, blocks
-and Braille patterns to the shared repertoire (2,595 code points). Run the proportional
-checks before building Mono. The web converter checks both proportional and fixed-width
-faces, including the advances after decoding WOFF and WOFF2. For the checked-in Mono
-files use fontTools 4.66.1 with the exact Técnica binaries in the manifest.
+`hangul.py` builds an experimental separate face. It composes 11,172 modern
+Hangul syllables and draws 51 compatibility jamo. The preview needs native
+reader review. It is not in the manifest or the OS package. Use the existing
+CJK fallbacks for Japanese and Chinese; these files supply no Han ideographs.

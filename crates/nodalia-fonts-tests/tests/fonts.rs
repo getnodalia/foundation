@@ -1925,7 +1925,7 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
     for e in optional_entries(NODALIA_MANIFEST) {
         let data = bytes_from_entry(&e);
         let font = FontRef::new(&data).unwrap();
-        for c in ARCO_TEXT.chars() {
+        for c in ARCO_TEXT.chars().chain("⎋⌕⏏⌤⟳⟲⏱⤒⤓⎇⏯⏷⏶⭘❯⎵".chars()) {
             assert_glyph_outline(&font, &e.file, c);
         }
         let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
