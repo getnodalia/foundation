@@ -55,7 +55,7 @@ def expression(k):
     ):
         return []
     a = orb(gold)
-    if k in "🫪😳☺😊🥹":
+    if k in "🫪☺😊🥹":
         a += blush(23, 60, 14) + blush(77, 60, 14)
     if k == "🫪":
         # Wide, uneven eyes. Inward gaze, warm eyelids and a pinched mouth.
@@ -82,7 +82,37 @@ def expression(k):
             )
             + dot("FF9461", 51, 77, 5, 1.3)
         )
-    if k in "😳😯😮":
+    if k == "😳":
+        # Flushed cheeks tucked under the whites. Avoid a smile or an open mouth.
+        for x in [24, 76]:
+            for i in range(10):
+                a += dot(
+                    mix("FEB653", "F95854", i / 9), x, 59, 15.7 - 0.85 * i, 14 - 0.8 * i
+                )
+            for dx in [-5, 0, 5]:
+                a += stroke("FF9F79", 2.0, (x + dx - 1, 65), (x + dx + 1, 61))
+        for mirrored in [False, True]:
+            eye = layer(
+                brown, "M19 27C18 23 30 12 39 18Q41 21 38 21Q28 19 21 28Q19 29 19 27Z"
+            )
+            eye += (
+                dot("D67736", 32, 42, 15.3, 17.6)
+                + dot("FFEAD3", 32, 43, 15.2, 17)
+                + dot(snow, 32, 44, 14.7, 15.8)
+            )
+            eye += dot("713739", 33, 45, 7.1, 8.5) + dot(coal, 33, 45.4, 6.6, 7.6)
+            a += put(eye, mirror=mirrored)
+        for x in [33, 67]:
+            a += dot(snow, x - 2, 42.4, 2.4) + dot("DFC4A8", x + 2.7, 48, 0.95)
+        return (
+            a
+            + layer(
+                mouth,
+                "M40 73Q40 70 43 70Q50 69 57 70Q60 70 60 73Q60 75 57 75H43Q40 75 40 73Z",
+            )
+            + dot("FFAE4C", 50, 77, 8, 1.3)
+        )
+    if k in "😯😮":
         for x in [32, 68]:
             a += (
                 dot("DE8D42", x, 40, 14, 16)
@@ -90,13 +120,7 @@ def expression(k):
                 + dot(coal, x, 43, 5.6, 6.6)
                 + dot(snow, x - 1, 41, 1.8)
             )
-        return a + (
-            stroke(coal, 4, (43, 72), (57, 72))
-            if k == "😳"
-            else lips("o")
-            if k == "😯"
-            else lips("gasp")
-        )
+        return a + lips("o" if k == "😯" else "gasp")
     for side in [False, True]:
         brow = layer(brown, "M17 32 C23 31 33 27 38 20 Q41 18 41 22 Q35 34 19 35Z")
         if k not in "😊☺🫤":
