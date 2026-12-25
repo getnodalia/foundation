@@ -115,7 +115,7 @@ class Metrics:
         return out
 
 
-def accents(m, kerns, gap=32):
+def accents(m, kerns, wide=62, near=42):
     """Pairs with an accented letter whose accent, not its letter, would touch the neighbour."""
     G, far = m.f.G, 400.0
     names = [c for c, gl in G.items() if len(c) == 1 and c.isalpha() and script(c) != "Zyyy" and gl.zone in "xC"
@@ -128,6 +128,7 @@ def accents(m, kerns, gap=32):
     out = {}
     for a in names:
         r = side[a][0]
+        gap = wide if a.isupper() else near      # the arm of a T beside an accent joins it in small text ("Título")
         d = np.minimum.reduce([(r + right).min(1), (r[1:] + right[:, :-1]).min(1), (r[:-1] + right[:, 1:]).min(1)])
         for j, b in enumerate(names):
             if not (G[a].like or G[b].like) or (script(a) != script(b) and "Zyyy" not in (script(a), script(b))) or (a.islower() and b.isupper()):
