@@ -26,7 +26,7 @@ import symbols
 from face import A, C, D, UPM, WEIGHTS, X, Face
 from spacing import Metrics, accents
 
-VERSION = "1.100"
+VERSION = "1.101"
 SLANT = 0.17
 ASC, DESC, WIN_ASC, WIN_DESC = 970, 260, 1130, 330
 COPYRIGHT = "Copyright 2026 The Nodalia Project Authors (https://github.com/getnodalia/foundation)"
