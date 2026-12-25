@@ -7,7 +7,8 @@ from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.pens.basePen import BasePen
 from fontTools.svgLib.path import parse_path
-import formats
+import formats  # noqa: F401
+from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.ttLib import TTFont
 
 # Coordinates run down the page. Each M starts a separate flat-cut stroke.
@@ -123,7 +124,114 @@ HIRA = {
     "を": "M14 26 L77 21 M45 8 Q33 41 12 58 Q54 17 55 71 M89 37 C23 58 -3 95 84 85",
     "ん": "M48 9 L10 88 M23 64 Q54 26 55 68 Q58 107 92 58",
 }
+# Zhuyin. The short horizontal I is distinct from the prolongation bar and 一.
+ZHUYIN = {
+    "ㄅ": "M35 10 L21 36 H82 Q80 68 67 88 L48 81",
+    "ㄆ": "M36 9 L17 35 H82 Q67 73 14 90 M23 46 Q64 65 84 89",
+    "ㄇ": "M16 86 V18 H84 V86",
+    "ㄈ": "M10 19 H88 M24 19 V82 H86",
+    "ㄉ": "M13 30 H85 Q83 69 73 88 L54 81 M50 9 Q45 65 10 84",
+    "ㄊ": "M9 33 H91 M52 9 Q48 53 18 82 L80 76 M62 54 L87 89",
+    "ㄋ": "M15 16 H77 L44 46 H84 Q80 70 66 88 L46 80",
+    "ㄌ": "M30 11 L15 41 H85 Q81 73 69 89 L49 82 M54 7 Q51 66 14 89",
+    "ㄍ": "M39 10 L19 49 L41 89 M76 10 L56 49 L79 89",
+    "ㄎ": "M9 17 H91 M46 17 L27 47 H78 Q74 72 62 89 L42 81",
+    "ㄏ": "M12 18 H90 M35 18 V47 Q35 74 14 88",
+    "ㄐ": "M27 14 V66 L65 53 M65 9 V91",
+    "ㄑ": "M67 10 L33 49 Q55 69 70 90",
+    "ㄒ": "M11 18 H89 M50 18 V90",
+    "ㄓ": "M21 19 V60 H79 V19 M50 9 V84 M9 84 H91",
+    "ㄔ": "M66 9 Q46 27 21 34 M81 27 Q51 53 11 63 M52 44 V91",
+    "ㄕ": "M15 15 H84 V41 H31 M31 35 V51 Q31 78 13 90",
+    "ㄖ": "M20 88 V16 H80 V88 M20 81 H80 M36 32 L62 61",
+    "ㄗ": "M12 18 H84 V63 L64 56 M40 18 V91",
+    "ㄘ": "M9 29 H91 M51 8 L36 53 H77 Q69 73 51 90",
+    "ㄙ": "M51 12 Q41 51 15 79 L78 73 M60 49 L87 86",
+    "ㄚ": "M14 12 L50 44 L86 12 M50 44 V91",
+    "ㄛ": "M10 18 H90 M51 18 V47 H39 C3 47 15 88 47 86 Q71 87 84 68",
+    "ㄜ": "M9 30 H91 M51 8 V52 H36 C7 52 15 88 48 87 Q71 87 84 68",
+    "ㄝ": "M8 36 H92 M31 10 V85 H81 M73 10 L67 69",
+    "ㄞ": "M8 16 H92 M30 16 L20 48 H84 Q80 72 69 89 M59 16 Q55 66 15 90",
+    "ㄟ": "M16 20 L39 17 Q40 64 79 87",
+    "ㄠ": "M50 9 L27 44 L57 47 M77 23 Q50 62 18 83 L78 77 M63 55 L87 90",
+    "ㄡ": "M15 16 H81 Q64 59 12 88 M19 34 Q58 56 87 88",
+    "ㄢ": "M10 17 H80 L66 49 M28 28 L21 49 H86 Q79 77 63 91",
+    "ㄣ": "M26 10 L23 50 H82 Q75 76 63 90",
+    "ㄤ": "M9 31 H91 M45 9 Q43 64 11 86 M57 31 V77 Q57 85 66 85 H89",
+    "ㄥ": "M53 11 Q39 54 15 82 H86",
+    "ㄦ": "M36 10 V42 Q36 75 12 89 M63 10 V75 Q63 86 73 86 H83 Q90 86 92 70",
+    "ㄧ": "M16 50 H84",
+    "ㄨ": "M13 15 Q64 50 86 89 M75 10 Q57 57 12 85",
+    "ㄩ": "M20 16 V82 H81 M81 10 V89",
+    "ㄪ": "M8 17 H92 M44 17 Q42 62 10 89 M40 43 H81 Q80 72 71 87 L50 82",
+    "ㄫ": "M9 17 H91 M35 17 Q37 67 11 88 M63 17 V77 Q63 85 72 85 H89",
+    "ㄬ": "M44 8 L58 21 M8 90 Q25 75 25 48 V27 H91",
+    "ㄭ": "M10 19 H90 M50 19 V89 M19 81 V44 H81 V81",
+    "ㄮ": "M47 8 L53 16 M12 30 H88 M50 30 V53 H35 C9 53 17 87 47 87 Q72 87 83 69",
+    "ㄯ": "M15 15 H77 L40 45 H81 Q79 71 70 85 L53 78 M40 45 V89",
+}
+TONES = {
+    "ˉ": "M9 21 H41",
+    "ˊ": "M12 33 L37 8",
+    "ˇ": "M8 14 L25 31 L42 14",
+    "ˋ": "M12 8 L37 33",
+    "˙": "M21 20 H30",
+}
+SIGNS = {
+    "ゝ": "M28 19 Q56 40 71 65 Q76 76 45 80",
+    "ヽ": "M28 23 Q55 44 73 78",
+    "゛": "M34 14 L49 35 M55 8 L70 29",
+    "゜": "M50 9 C68 9 68 36 50 36 C32 36 32 9 50 9",
+    "ゟ": "M33 8 L17 87 M28 36 Q49 18 83 21 M24 61 C58 19 96 53 79 78 Q58 98 32 78",
+    "ヿ": "M18 14 H65 V90",
+    "゠": "M18 40 H82 M18 61 H82",
+    "々": "M42 8 Q33 34 8 55 M36 23 H85 L54 69 M34 54 L73 88",
+    "〇": "M50 9 C104 9 104 91 50 91 C-4 91 -4 9 50 9",
+    "〆": "M86 10 L16 89 C6 15 52 17 76 64",
+    "〻": "M34 9 C83 31 70 34 42 46 C12 59 116 80 28 90",
+    "『": "M77 9 H28 V71 H43 V24 H77 V9",
+    "』": "M23 91 H72 V29 H57 V76 H23 V91",
+    "【": "M77 9 H35 V91 H77 Q39 50 77 9",
+    "】": "M23 9 H65 V91 H23 Q61 50 23 9",
+    "〈": "M69 7 L36 50 L69 93",
+    "〉": "M31 7 L64 50 L31 93",
+    "《": "M55 8 L24 50 L55 92 M78 8 L47 50 L78 92",
+    "》": "M45 8 L76 50 L45 92 M22 8 L53 50 L22 92",
+    "：": "M50 26 V36 M50 66 V76",
+    "；": "M50 26 V36 M51 65 Q51 76 42 86",
+    "〜": "M7 56 Q24 32 50 50 Q76 68 93 44",
+}
+PHONETIC = dict(
+    zip(
+        "ㇰㇱㇲㇳㇴㇵㇶㇷㇸㇹㇺㇻㇼㇽㇾㇿ",
+        "クシストヌハヒフヘホムラリルレロ",
+        strict=True,
+    )
+)
+
 HAN = {
+    "作": "M34 6 Q25 32 5 54 M21 33 V94 M54 6 Q49 28 35 46 M48 24 H94 M59 24 V94 M59 47 H89 M59 70 H92",
+    "成": "M9 92 Q19 75 19 41 V25 H94 M19 46 H45 L42 76 L29 75 M56 6 Q60 73 83 89 Q91 96 94 72 M71 7 L85 17 M86 37 Q73 74 42 93",
+    "再": "M6 11 H94 M15 94 V31 H85 V86 Q85 94 69 90 M50 11 V69 M15 49 H85 M5 69 H95",
+    "生": "M29 12 Q22 32 9 46 M23 29 H89 M50 6 V88 M17 58 H85 M6 88 H94",
+    "更": "M6 12 H94 M16 27 H84 V60 H16 V27 M16 43 H84 M50 12 V53 Q50 87 7 93 M19 65 Q42 89 94 91",
+    "学": "M19 8 L29 23 M44 6 L53 23 M81 7 L67 28 M10 47 V29 H90 V47 M26 45 H72 L50 61 V86 Q50 94 31 90 M5 66 H95",
+    "校": "M6 30 H36 M21 6 V94 M20 33 L5 71 M22 43 L37 58 M57 6 L68 20 M37 23 H94 M54 30 L36 53 M75 30 L94 52 M47 49 Q58 78 94 92 M83 49 Q73 77 33 93",
+    "英": "M7 18 H93 M32 6 V30 M68 6 V30 M18 61 V38 H82 V61 M5 61 H95 M50 27 V49 Q50 79 6 93 M52 61 Q64 83 94 93",
+    "音": "M42 6 L56 17 M12 19 H88 M26 22 L34 40 M74 22 L66 40 M6 40 H94 M21 94 V52 H79 V94 M21 69 H79 M21 87 H79",
+    "画": "M6 11 H94 M29 26 H71 V69 H29 V26 M29 47 H71 M50 26 V69 M11 28 V94 M89 28 V94 M11 86 H89",
+    "車": "M8 16 H92 M18 30 H82 V63 H18 V30 M18 46 H82 M5 77 H95 M50 6 V94",
+    "気": "M29 6 Q22 23 6 38 M23 17 H93 M24 31 H81 M13 46 H75 Q75 82 88 91 Q92 94 94 73 M20 55 L61 90 M61 53 Q40 81 7 93",
+    "電": "M19 10 H81 M8 42 V23 H92 V42 M50 10 V46 M17 33 H40 M17 43 H40 M60 33 H83 M60 43 H83 M17 53 H83 V78 H17 V53 M17 65 H83 M50 53 V86 Q50 92 58 92 H85 Q93 92 94 80",
+    "印": "M46 7 L12 18 V88 M12 41 H43 M12 72 H45 M55 94 V14 H88 V67 Q88 74 70 71",
+    "刷": "M6 90 Q14 73 14 40 V11 H57 V30 H14 M20 85 V50 H56 V81 L49 82 M38 35 V94 M69 17 V72 M87 6 V86 Q87 94 70 90",
+    "込": "M10 9 L28 26 M5 41 H24 V77 M6 91 L24 77 Q36 92 94 88 M40 13 H60 Q65 56 93 73 M60 21 Q57 55 33 74",
+    "読": "M11 11 H33 M5 24 H40 M10 37 H34 M10 50 H34 M10 94 V63 H35 V94 M10 86 H35 M42 17 H94 M68 6 V34 M47 33 H89 M44 61 V46 H92 V61 M59 55 Q60 83 40 93 M75 55 V85 Q75 91 82 91 H88 Q94 91 94 79",
+    "書": "M20 13 H81 V39 H20 M6 26 H94 M13 50 H87 M6 61 H94 M50 5 V61 M20 94 V71 H80 V94 M20 81 H80 M20 91 H80",
+    "終": "M25 6 L9 28 L23 40 M37 18 L11 55 M6 55 L39 52 M30 39 L40 60 M23 54 V94 M12 63 L6 87 M33 63 L39 82 M61 6 Q54 25 39 37 M56 16 H87 Q77 45 40 62 M49 27 Q66 49 95 58 M56 57 L79 69 M47 75 L87 93",
+    "統": "M25 6 L9 28 L23 40 M37 18 L11 55 M6 55 L39 52 M30 39 L40 60 M23 54 V94 M12 63 L6 87 M33 63 L39 82 M59 5 L70 19 M40 21 H95 M65 21 L45 48 L87 44 M76 31 L94 54 M58 48 Q59 80 38 92 M76 46 V83 Q76 90 83 90 H89 Q94 90 94 77",
+    "停": "M33 6 Q24 32 5 52 M20 30 V94 M57 6 L68 17 M33 18 H94 M43 29 H84 V45 H43 V29 M34 70 V55 H93 V70 M42 68 H85 M65 68 V86 Q65 94 48 90",
+    "規": "M7 24 H45 M5 48 H46 M27 6 V42 Q27 77 5 92 M26 55 L44 76 M51 11 H88 V62 H51 V11 M51 28 H88 M51 45 H88 M61 62 Q61 84 37 93 M76 62 V85 Q76 91 83 91 H88 Q94 91 94 76",
     "代": "M33 6 Q23 32 5 51 M21 30 V94 M31 43 L93 33 M56 6 Q61 77 84 90 Q90 94 94 73 M72 9 L86 23",
     "版": "M13 9 V48 Q13 79 5 92 M32 6 V34 M13 34 H43 M13 54 H34 V94 M92 8 L53 16 V50 Q53 79 42 92 M53 36 H88 Q82 71 55 92 M58 36 Q66 71 95 92",
     "编": "M28 6 L9 36 L26 34 M35 21 L8 64 L34 57 M6 85 L32 75 M60 5 L70 14 M34 91 Q44 73 44 38 V18 H89 V36 H44 M48 94 V49 H91 V87 L85 91 M48 69 H91 M62 49 V92 M77 49 V92",
@@ -230,7 +338,8 @@ HAN = {
 
 
 class Strokes(BasePen):
-    def __init__(self, pen, width, scale, dx, dy):
+    def __init__(self, pen, width, scale, dx, dy, aspect=1):
+        self.aspect = aspect
         super().__init__(None)
         self.pen = pen
         self.w = width / 2
@@ -269,7 +378,8 @@ class Strokes(BasePen):
 
     def _endPath(self):
         points = [
-            (x * self.scale + self.dx, y * self.scale + self.dy) for x, y in self.points
+            (x * self.scale * self.aspect + self.dx, y * self.scale + self.dy)
+            for x, y in self.points
         ]
         ns = []
         for (x, y), (a, b) in zip(points, points[1:]):
@@ -292,7 +402,7 @@ class Strokes(BasePen):
     _closePath = _endPath
 
 
-def make(key, path, scale=1, dx=0, dy=0, mark=""):
+def make(key, path, scale=1, dx=0, dy=0, mark="", half=False):
     p = TTGlyphPen(None)
     width = (
         (5.4 if path.count("M") >= 8 else 6.4 if path.count("M") >= 5 else 7.3)
@@ -301,7 +411,12 @@ def make(key, path, scale=1, dx=0, dy=0, mark=""):
     )
     if mark:
         scale, dx, dy = 0.845, 1, 13
-    parse_path(path, Strokes(p, width, scale, dx, dy))
+    # Compress the skeleton before expanding it, so halfwidth stems
+    # retain enough weight at UI sizes.
+    if half:
+        parse_path(path, Strokes(p, 5.6, scale, dx * 0.46 + 2, dy, 0.46))
+    else:
+        parse_path(path, Strokes(p, width, scale, dx, dy))
     if mark:
         sign = (
             "M69 10 L78 23 M81 6 L90 19"
@@ -316,18 +431,46 @@ def make(key, path, scale=1, dx=0, dy=0, mark=""):
 
 
 def build():
-    basic = {**KATA, **HIRA, **HAN}
+    basic = {**KATA, **HIRA, **HAN, **SIGNS, **ZHUYIN, **TONES}
     shapes = {c: make(c, d) for c, d in basic.items()}
-    for c, base in zip(
-        "ぁぃぅぇぉっゃゅょゎゕゖァィゥェォッャュョヮヵヶ",
-        "あいうえおつやゆよわかけアイウエオツヤユヨワカケ",
-    ):
+    small = dict(
+        zip(
+            "ぁぃぅぇぉっゃゅょゎゕゖァィゥェォッャュョヮヵヶ",
+            "あいうえおつやゆよわかけアイウエオツヤユヨワカケ",
+            strict=True,
+        )
+    )
+    for c, base in {**small, **PHONETIC}.items():
         shapes[c] = make(c, basic[base], 0.745, 12.75, 22)
     for cp in range(0x3041, 0x3100):
         c = chr(cp)
         form = unicodedata.normalize("NFD", c)
         if len(form) == 2 and form[0] in basic and form[1] in "\u3099\u309a":
             shapes[c] = make(c, basic[form[0]], mark=form[1])
+    halves = set(map(chr, range(0xFF61, 0xFFA0)))
+    for c in sorted(halves):
+        base = unicodedata.normalize("NFKC", c)
+        if c in "ﾞﾟ":
+            shapes[c] = make(
+                c,
+                "M7 12 L18 29 M24 7 L35 24"
+                if c == "ﾞ"
+                else "M21 7 C37 7 37 31 21 31 C5 31 5 7 21 7",
+            )
+            continue
+        if base in small:
+            shapes[c] = make(c, basic[small[base]], 0.745, 12.75, 22, half=True)
+        else:
+            shapes[c] = make(c, basic[base], half=True)
+
+    # Decomposed kana normally compose in the shaper. For combinations
+    # without an NFC form (e.g. Ainu small PU), give the marks zero advance.
+    marks = {
+        "\u3099": "M72 4 L81 17 M85 2 L94 15",
+        "\u309a": "M85 2 C96 2 96 18 85 18 C74 18 74 2 85 2",
+    }
+    for c, path in marks.items():
+        shapes[c] = make(c, path, dx=-100)
     cmap = {ord(c): "uni%04X" % ord(c) for c in sorted(shapes)}
     glyphs = {
         ".notdef": make("", "M14 92 V8 H86 V92 H14 M14 8 L86 92"),
@@ -337,12 +480,17 @@ def build():
     glyphs.update({n: shapes[chr(c)] for c, n in cmap.items()})
     cmap[32] = "space"
     cmap[0x3000] = "uni3000"
+    advances = {
+        cmap[ord(c)]: (0 if c in marks else 500 if c in halves or c in TONES else 1000)
+        for c in shapes
+    }
+    advances["space"] = 500
     fb = FontBuilder(1000, isTTF=True)
     fb.setupGlyphOrder(list(glyphs))
     fb.setupCharacterMap(cmap)
     fb.setupGlyf(glyphs)
     fb.setupHorizontalMetrics(
-        {n: (500 if n == "space" else 1000, g.xMin) for n, g in glyphs.items()}
+        {n: (advances.get(n, 1000), g.xMin) for n, g in glyphs.items()}
     )
     fb.setupHorizontalHeader(ascent=970, descent=-260)
     family = "Nodalia Arco CJK Preview"
@@ -353,8 +501,8 @@ def build():
             "styleName": "Regular",
             "fullName": family + " Regular",
             "psName": ps,
-            "uniqueFontIdentifier": "0.100;NODA;" + ps,
-            "version": "Version 0.100",
+            "uniqueFontIdentifier": "0.110;NODA;" + ps,
+            "version": "Version 0.110",
             "copyright": "Copyright 2026 The Nodalia Project Authors",
             "licenseDescription": "SIL Open Font License 1.1",
             "licenseInfoURL": "https://openfontlicense.org",
@@ -370,8 +518,25 @@ def build():
         achVendID="NODA",
     )
     fb.setupPost()
+    bases = " ".join(
+        name
+        for cp, name in cmap.items()
+        if 0x3041 <= cp <= 0x3096 or 0x30A1 <= cp <= 0x30FA or 0x31F0 <= cp <= 0x31FF
+    )
+    addOpenTypeFeaturesFromString(
+        fb.font,
+        """
+        languagesystem DFLT dflt;
+        languagesystem kana dflt;
+        markClass [uni3099 uni309A] <anchor -150 750> @voice;
+        feature mark {
+           pos base [%s] <anchor 850 750> mark @voice;
+        } mark;
+    """
+        % bases,
+    )
     fb.font["head"].created = fb.font["head"].modified = 3881001600
-    fb.font["head"].fontRevision = 0.1
+    fb.font["head"].fontRevision = 0.11
     fb.font.recalcTimestamp = False
     out = Path("cjk-preview")
     out.mkdir(exist_ok=True)
@@ -380,32 +545,56 @@ def build():
         path = out / (ps + "." + fmt)
         fb.font.save(path)
         f = TTFont(path, checkChecksums=2)
-        assert f.getBestCmap() == cmap
+        assert f.getBestCmap() == cmap and "GPOS" in f
         for c in shapes:
             g = f["glyf"][cmap[ord(c)]]
             assert (
                 g.numberOfContours > 0
-                and 0 <= g.xMin < g.xMax <= 1000
+                and (-1000 if c in marks else 0)
+                <= g.xMin
+                < g.xMax
+                <= advances[cmap[ord(c)]]
                 and -200 <= g.yMin < g.yMax <= 890
             ), (c, g.xMin, g.xMax, g.yMin, g.yMax)
-            assert f["hmtx"][cmap[ord(c)]][0] == 1000
+            assert f["hmtx"][cmap[ord(c)]][0] == advances[cmap[ord(c)]]
     labels = [
         "文件　打开　保存　关闭　新建　设置　字体　中文",
         "编辑　视图　工具　代码　终端　系统　重启　取消",
         "日本語　ファイル　ノダリア　アルコ　ツール　設定",
         "ひらがな　カタカナ　プレビュー　がっこう　こんにちは",
+        "新規作成　読込　印刷　更新　再生停止",
+        "ㄓㄨㄥ　ㄨㄣˊ　ㄋㄧˇ　ㄏㄠˇ　ㄗˋ",
+        "アイヌ　アㇱㇼ　ㇷ゚　人々",
+        "ﾌｧｲﾙ　ﾉﾀﾞﾘｱ　ﾌﾟﾚﾋﾞｭｰ",
     ]
-    for label in labels + ["".join(shapes), "か\u3099は\u309aト\u3099"]:
+    for label in labels + [
+        "".join(c for c in shapes if c not in marks),
+        "か\u3099は\u309aト\u3099",
+    ]:
         run = json.loads(
             subprocess.check_output(
                 ["hb-shape", "--output-format=json", str(out / (ps + ".ttf")), label]
             )
         )
-        assert all(g["g"] != ".notdef" and g["ax"] == 1000 for g in run), (
-            label[:12],
-            [g for g in run if g["g"] == ".notdef" or g["ax"] != 1000][:4],
+        if "ㇷ゚" in label:
+            assert all(g["dx"] == 0 for g in run if g["g"] == "uni309A")
+        expected = [cmap[ord(c)] for c in unicodedata.normalize("NFC", label)]
+        assert [g["g"] for g in run] == expected, (
+            label[:15],
+            [
+                (i, a["g"], b)
+                for i, (a, b) in enumerate(zip(run, expected))
+                if a["g"] != b
+            ][:6],
         )
-        assert len(run) == len(unicodedata.normalize("NFC", label))
+        assert all(g["ax"] == advances.get(g["g"], 1000) for g in run), label[:15]
+    for lo, hi in [
+        (0x3099, 0x30FF),
+        (0x3105, 0x312F),
+        (0x31F0, 0x31FF),
+        (0xFF61, 0xFF9F),
+    ]:
+        assert set(range(lo, hi + 1)) <= cmap.keys()
     assert set(map(chr, range(0x3041, 0x3097))) <= shapes.keys()
     assert set(map(chr, range(0x30A1, 0x30FB))) <= shapes.keys()
     assert len({tuple(g.coordinates) for g in shapes.values()}) == len(shapes)
@@ -420,7 +609,15 @@ def build():
         "katakana",
     )
     lines = labels[:]
-    for group in (HIRA, KATA, HAN, sorted(shapes.keys() - basic.keys())):
+    for group in (
+        HIRA,
+        KATA,
+        ZHUYIN,
+        TONES,
+        SIGNS,
+        HAN,
+        sorted(shapes.keys() - basic.keys()),
+    ):
         chars = "".join(group)
         lines.extend(chars[i : i + 23] for i in range(0, len(chars), 23))
     (out / "repertoire.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")

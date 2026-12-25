@@ -104,8 +104,11 @@ reader review. It is not in the manifest or the OS package. Use system fallback 
 ## Japanese and Chinese study
 
 Run `python cjk.py` beside formats.py to generate a separate preview family
-in TTF, WOFF and WOFF2 along with repertoire.txt. Its 292 code points include
-U+3041–3096, U+30A1–30FA, 102 Han, punctuation and spaces. The outlines
+in TTF, WOFF and WOFF2 along with repertoire.txt. Version 0.110 maps 467 code points.
+It covers U+3041–3096, U+3099–30FF, all 43 letters U+3105–312F, five tone
+marks, U+31F0–31FF, U+FF61–FF9F, 124 Han, punctuation and spaces.
+Halfwidth kana use a 500-unit advance. Combining voicing marks use
+zero advance and GPOS anchors, including for small Katakana PU. The outlines
 are drawn on a 100 × 100 grid. The preview targets horizontal labels and
 uses a single shared Han form. It has no vertical alternates or regional
 forms. Keep it outside the manifest and OS package pending language review.
