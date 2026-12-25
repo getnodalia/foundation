@@ -1835,6 +1835,8 @@ const ARCO_TEXT: &str = concat!(
     "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρσςτυφχψωΆΈΉΊΌΎΏάέήίόύώϊϋΐΰ",
     ".,:;!?…·•'\"“”‘’„‚«»‹›()[]{}/\\|&@#%‰*§¶†‡-–—_",
     "€$£¥₽₺₴₹₩₪+−×÷=≠≈<>≤≥±∓√∞∂∫∑∏∆πµ°⌀∠⟂∥½¼¾²³⁻₀₁₂→←↑↓↔✓✕⏥⌭⌖⌒⌓⌯⌰↧⌴⌵ⓂⓁ",
+    "∀∃∄∅∈∉∋⊂⊃⊆⊇∪∩∧∨¬⊕⊗⊢⊨∮∬∭∇∝≡≅≪≫⟨⟩⌈⌉⌊⌋‖ℂℍℕℙℚℝℤℒℱℋℏℓ℘ℑℜℵϑϕϖϱϵϰ",
+    "ἀἁἄὅὖᾧῥᾼ⅓⅔⅛⅞ⁿˣₙₓⅠⅣⅫⅷ①⑳Ⓐⓑ⇐⇒⇔↦⇌⟶₿₦₫●○■□▲△◆◇★☆♠♥♦♣♪♯♭",
 );
 
 #[test]
@@ -1875,7 +1877,7 @@ fn nodalia_arco_rows_are_the_two_families_in_every_weight_and_not_in_the_default
             "{}: the file changed",
             e.file
         );
-        assert!(data.len() <= 400 * 1024, "{}: {} bytes", e.file, data.len());
+        assert!(data.len() <= 512 * 1024, "{}: {} bytes", e.file, data.len());
         let licence =
             std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file))
                 .unwrap();

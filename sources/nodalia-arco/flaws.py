@@ -19,7 +19,7 @@ NOTCH = 26
 OPEN = {"a": 0.16, "c": 0.90, "e": 0.88, "s": 0.88, "C": 0.90, "G": 0.90, "S": 0.88, "2": 0.12, "3": 0.10, "5": 0.10, "6": 0.86, "9": 0.12}
 SLIT = 34
 # two strokes cross here at a shallow angle, as they should: looked at one by one
-CROSSINGS = set("§Œφф¢@∂δð⌘ℓβΩΏ\u2126") | {c for c in map(chr, range(0xC0, 0x250)) if "\u0328" in unicodedata.normalize("NFD", c)}
+CROSSINGS = set("∲∳ℳ♪♫♭ℴ℧𝕐ҿҾӡӠ₥⊗⊘‽ϓ𝕊↫↬ᵟ§Œφф¢@∂δð⌘ℓβΩΏ\u2126") | {c for c in map(chr, range(0xC0, 0x250)) if "\u0328" in unicodedata.normalize("NFD", c)}
 
 
 def contours(glyphs, name):
@@ -87,9 +87,9 @@ def flaws(path):
                 angle = turn(prev[3], e[2])
                 # rounding to whole units bends short edges a little: allow for it
                 slack = math.degrees(1.0 / max(min(math.hypot(*prev[3]), math.hypot(*e[2])), 1))
-                if chr(code) not in CROSSINGS and KINK[0] + slack < angle < KINK[1] and min(size, before) > 20 and not (prev[4] and e[4]):
+                if unicodedata.normalize("NFD", chr(code))[0] not in CROSSINGS and chr(code) not in CROSSINGS and KINK[0] + slack < angle < KINK[1] and min(size, before) > 20 and not (prev[4] and e[4]):
                     bad.append((chr(code), "kink", "%.0f° at %d,%d" % (angle, *e[0])))
-                if name not in small and NUB[0] <= size < NUB[1] and turn(prev[3], e[2]) > 30 and turn(e[3], after[2]) > 30:
+                if name not in small and chr(code) not in CROSSINGS and NUB[0] <= size < NUB[1] and turn(prev[3], e[2]) > 30 and turn(e[3], after[2]) > 30:
                     bad.append((chr(code), "nub", "%.0f units at %d,%d" % (size, *e[0])))
     if not italic:
         top, stem = tt["OS/2"].sxHeight, None

@@ -20,7 +20,7 @@ def script(ch):
     if len(ch) > 1 or not ch.isalpha():
         return "Zyyy"
     o = ord(ch)
-    return "Grek" if 0x370 <= o < 0x400 else "Cyrl" if 0x400 <= o < 0x530 else "Latn"
+    return "Grek" if 0x370 <= o < 0x400 or 0x1F00 <= o < 0x2000 else "Cyrl" if 0x400 <= o < 0x530 else "Latn"
 
 
 class Metrics:
@@ -30,6 +30,9 @@ class Metrics:
         self.Tx = 80 - g * 0.36 + (3 if f.tech else 0)
         self.Tc = 86 - g * 0.36 + (3 if f.tech else 0)
         self.adv, self.dx, self.prof = {}, {}, {}
+        for gl in f.G.values():
+            while gl.like and f.G[gl.like].like:
+                gl.like = f.G[gl.like].like
         for ch, gl in f.G.items():
             if gl.like is None:
                 self.measure(ch, gl)

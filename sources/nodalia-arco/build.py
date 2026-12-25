@@ -6,6 +6,7 @@ import io
 import math
 import os
 import sys
+import unicodedata
 from concurrent.futures import ProcessPoolExecutor
 
 import pathops
@@ -18,15 +19,22 @@ from fontTools.pens.roundingPen import RoundingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
+import greek_more
+import languages
 import latin
+import letterforms
 import marks
 import more
+import operators
+import pictorial
 import scripts
 import symbols
 from face import A, C, D, UPM, WEIGHTS, X, Face
 from spacing import Metrics, accents
 
-VERSION = "1.101"
+# characters Unicode keeps only as another name for one we have; not every program knows it
+ALIAS = {0x37E: ";", 0x374: "\u02b9", 0x212A: "K", 0x212B: "\u00c5", 0x2126: "\u03a9", 0x1FBE: "\u03b9", 0x1FEE: "\u0385", 0x1FEF: "`", 0x1FFD: "\u00b4", 0x2329: "\u27e8", 0x232A: "\u27e9"}
+VERSION = "1.200"
 SLANT = 0.17
 ASC, DESC, WIN_ASC, WIN_DESC = 970, 260, 1130, 330
 COPYRIGHT = "Copyright 2026 The Nodalia Project Authors (https://github.com/getnodalia/foundation)"
@@ -39,6 +47,7 @@ def draw(stem, tech, slant):
     marks.place(f)
     symbols.all_symbols(f, stem)
     more.add(f, stem)
+    operators.add(f); letterforms.add(f, stem); greek_more.add(f); pictorial.add(f, stem); languages.add(f)
     return f
 
 
@@ -48,7 +57,7 @@ def name_of(ch):
         return name_of(base) + "." + ext
     o = ord(ch)
     n = agl.UV2AGL.get(o)
-    return n if n and o not in (0xB5, 0x2126, 0x2206) else "uni%04X" % o
+    return n if n and o not in (0xB5, 0x2126, 0x2206) else ("uni%04X" if o < 0x10000 else "u%05X") % o
 
 
 def tidy(p):
@@ -154,7 +163,11 @@ def features(f, m, names, italic):
     else:
         o.append("feature ss01 { sub %s by %s; } ss01;" % (n("0"), n("0.zero")))
     sup, inf = "⁰¹²³⁴⁵⁶⁷⁸⁹", "₀₁₂₃₄₅₆₇₈₉"
-    pairs = lambda s: "".join("sub %s by %s; " % (n(a), n(b)) for a, b in zip(figs, s))
+    # every superior and inferior letter there is, in both directions a formula needs
+    letters = lambda tag: [(a, c) for c in G if len(c) == 1 for d in [unicodedata.decomposition(c).split()] if len(d) == 2 and d[0] == tag for a in [chr(int(d[1], 16))] if a in G and a.isalpha() and c not in "ªº™℠"]
+    first = lambda ps, seen: [p for p in ps if not (p[0] in seen or seen.add(p[0]))]
+    more_up, more_dn = first(letters("<super>"), {"n"}), first(letters("<sub>"), set())
+    pairs = lambda s: "".join("sub %s by %s; " % (n(a), n(b)) for a, b in list(zip(figs, s)) + (more_up if s == sup else more_dn))
     o.append("feature sups { %s sub plus by %s; sub %s by %s; sub n by %s; } sups;" % (pairs(sup), n("⁺"), n("−"), n("⁻"), n("ⁿ")))
     o.append("feature subs { %s } subs; feature sinf { %s } sinf;" % (pairs(inf), pairs(inf)))
     o.append("feature ordn { sub a by %s; sub o by %s; } ordn;" % (n("ª"), n("º")))
@@ -266,6 +279,8 @@ def build(out, tech, wname, italic):
         metrics[n] = (m.adv[ch], 0)
         if len(ch) == 1:
             cmap[ord(ch)] = n
+    for code, ch in ALIAS.items():
+        cmap[code] = names[ch]
     fb = FontBuilder(UPM, isTTF=True)
     fb.setupGlyphOrder(order)
     fb.setupCharacterMap(cmap)

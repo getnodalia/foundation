@@ -301,11 +301,12 @@ def figures(f):
     neck, foot = f.spring(side, level + f.step, m + 8, crown, 1, 1, s, t, ahead=(b - m - 8, (crown - yb) / 2))
     sk = S(m + 8, crown).H(b, (crown + yb) / 2).V(m - 4, yb).end(a + 4, yb + h * 0.200)
     p("5", poly((xs, C), (xs + s * 0.98, C), (side, foot), (xs - lean, foot)), f.hb(xs, w - 30, C - t / 2, t), neck, st(sk))
-    # 6 and 9: a round bowl under one long turn, the two sharing the left side
+    # 6 and 9: a round bowl against the back of a 0, which turns over it and opens
     top6 = C * 0.628 + g * 0.16
     r6 = (top6 - OV) / 2
     bowl6 = union(st(S(a + 2, r6).V(m, top6 - t / 2).H(b - 2, r6).V(m, yb).H(a + 2, r6)))
-    over = st(S(a + 2, r6).V(m + 16, yt, k=0.62 if not T else 0.76, k2=0.60 if not T else 0.70).end(b - 12, yt - h * 0.200))
+    back = S(a + 2, r6).L(a + 2, C * 0.49).V(m + 4, yt, k=0.62 if not T else 0.76, k2=0.62 if not T else 0.74)    # the back of the 0
+    over = st(back.end(b - 6, yt - h * 0.215))
     ring = [bowl6, minus(over, counter(bowl6))]    # the turn stays out of the bowl, whose counter is one clean oval
     p("6", ring)
     p("9", turn(union(ring), w, C))

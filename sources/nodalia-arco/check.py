@@ -3,12 +3,17 @@ import collections, glob, sys, unicodedata
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 bad=[]
+# what a formula, a drawing or a Greek text may ask for: every one of these must be in every file
+NEED=[*range(0x2200,0x2300),*range(0x2190,0x21EB),*range(0x391,0x3A2),*range(0x3A3,0x3CA),*range(0x3D0,0x3F7),*range(0x1F00,0x1F16),*range(0x2070,0x2072),*range(0x2074,0x208F),*range(0x2150,0x2180),*range(0x2460,0x2474),*range(0x239B,0x23AE),*map(ord,"ℂℍℕℙℚℝℤℬℰℱℋℐℒℳℛℏℓ℘ℑℜℵℶℷℸ⟨⟩⟪⟫⌈⌉⌊⌋‖⟶⟵⟷⟹⟸⟺⩽⩾")]
+NEED=[u for u in NEED if u not in (0x21B8,0x22B0,0x22B1) and not 0x3E2<=u<0x3F0]     # a rare arrow, two rare relations and Coptic are left out
 def shape(font,t,feat=None):
     b=hb.Buffer(); b.add_str(t); b.guess_segment_properties(); hb.shape(font,b,feat or {}); return b
 sizes=set()
 for p in sorted(glob.glob(sys.argv[1]+'/*.ttf')):
     f=TTFont(p); cm=f.getBestCmap(); n=p.split('/')[-1]; g=f['glyf']; hm=f['hmtx']
     sizes.add((len(cm),len(f.getGlyphOrder())))
+    lost=''.join(chr(u) for u in NEED if u not in cm)
+    if lost: bad.append((n,'missing',lost))
     w={hm[cm[ord(c)]][0] for c in '0123456789+−×÷=<>≤≥±€$£¥'}
     if len(w)!=1: bad.append((n,'tabular',w))
     for u,gn in cm.items():

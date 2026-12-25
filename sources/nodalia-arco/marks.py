@@ -7,9 +7,10 @@ from geom import clip, poly, rect, shift, union
 
 COMB = {"grave": 0x300, "acute": 0x301, "circ": 0x302, "tilde": 0x303, "macron": 0x304, "breve": 0x306, "dot": 0x307,
         "dier": 0x308, "hook": 0x309, "ring": 0x30A, "dacute": 0x30B, "caron": 0x30C, "dgrave": 0x30F, "ibreve": 0x311,
-        "commaup": 0x312, "horn": 0x31B, "dotbelow": 0x323, "comma": 0x326, "cedilla": 0x327, "ogonek": 0x328, "macronbelow": 0x331}
+        "commaup": 0x312, "horn": 0x31B, "dotbelow": 0x323, "comma": 0x326, "cedilla": 0x327, "ogonek": 0x328, "macronbelow": 0x331,
+        "ringbelow": 0x325, "circbelow": 0x32D, "brevebelow": 0x32E, "tildebelow": 0x330, "dierbelow": 0x324}
 NAME = {v: k for k, v in COMB.items()}
-BELOW = {"dotbelow", "comma", "cedilla", "ogonek", "macronbelow"}
+BELOW = {"dotbelow", "comma", "cedilla", "ogonek", "macronbelow", "ringbelow", "circbelow", "brevebelow", "tildebelow", "dierbelow"}
 
 
 def draw(f, cap):
@@ -57,7 +58,16 @@ def draw(f, cap):
     M["cedilla"] = union(rect(-cw / 2, -58, cw / 2, 12), st(S(-cw / 2, -58 + ct * 0.1).L(8, -58 + ct * 0.1).H(98, -122).V(4, -182).L(-82, -182), cw, ct))
     M["ogonek"] = st(S(50, 40).C(-46, -36, -78, -84, -72, -126).C(-66, -172, -10, -186, 56, -166), s * 0.78, t * 0.80)
     M["macronbelow"] = f.hb(-130, 130, -62 - t / 2, t)
+    for m, a in {"ringbelow": "ring", "circbelow": "circ", "brevebelow": "breve", "tildebelow": "tilde", "dierbelow": "dier"}.items():
+        M[m] = shift(M[a], 0, -52 - M[a].bounds[3])
     return M
+
+
+def dieresis(f, accent, y):
+    """Two dots with an accent standing between them."""
+    n = f.nd * (0.86 - max(f.g, 0) * 0.0022)
+    b = accent.bounds
+    return [f.node(b[0] - 26 - n / 2, y, n), f.node(b[2] + 26 + n / 2, y, n)]
 
 
 GREEK_ACCENT = "άέήίόύώΐΰϊϋΆΈΉΊΌΎΏΪΫ"
@@ -68,6 +78,18 @@ LATIN = ("ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖÙÚÛÜÝàáâãäåçèé
          "ḂḃḊḋḌḍḎḏḞḟḤḥḲḳḶḷḺḻṀṁṂṃṆṇṈṉṖṗṘṙṚṛṞṟṠṡṢṣṪṫṬṭṮṯẀẁẂẃẄẅẆẇẈẉẎẏẐẑẒẓẔẕ")
 VIET = "ẠạẢảẤấẦầẨẩẪẫẬậẮắẰằẲẳẴẵẶặẸẹẺẻẼẽẾếỀềỂểỄễỆệỈỉỊịỌọỎỏỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợỤụỦủỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ"
 CYR = "ЁёЙйЎўЇїЃѓЌќЍѝЀѐ"
+
+def composites(G):
+    """Every other letter that is a drawn letter and marks we have."""
+    out = ""
+    for a, b in ((0xC0, 0x250), (0x400, 0x530), (0x1E00, 0x1F00)):
+        for ch in map(chr, range(a, b)):
+            d = unicodedata.normalize("NFD", ch)
+            if len(d) > 1 and ch not in "ơưƠƯ" and ch not in LATIN + VIET + CYR and d[0] in G and all(ord(c) in NAME for c in d[1:]):
+                out += ch
+    return out
+
+
 ALT_CARON = "ďľťĽ"
 
 
@@ -96,7 +118,7 @@ def place(f):
     for ch in list(G):
         if len(ch) == 1 and ch.isalpha() and ord(ch) < 0x530:
             f.anchor[ch] = mid(ch)
-    for ch in LATIN + VIET + CYR:
+    for ch in LATIN + VIET + CYR + composites(G):
         d = unicodedata.normalize("NFD", ch)
         base, ms = d[0], [NAME[ord(c)] for c in d[1:]]
         if "horn" in ms:
@@ -143,9 +165,9 @@ def place(f):
             elif a1 == "ring":
                 parts += [shift(M["ring"], cx, y - 14), shift(m2, cx + 10, y + 178 + max(g, 0) * 0.62)]
             elif a1 == "dier":
-                parts += [shift(M["dier"], cx, y), shift(m2, cx, y + 150)]
+                parts += [shift(M["dier"], cx, y), shift(m2, cx, y + 150 + max(g, 0) * .32)]
             else:
-                parts += [shift(M[a1], cx, y), shift(m2, cx, y + 160)]
+                parts += [shift(M[a1], cx, y), shift(m2, cx, y + 160 + max(g, 0) * .32)]
         elif len(above) == 1:
             m = above[0]
             yy = y - (14 if m == "ring" else 0)
@@ -166,7 +188,7 @@ def place(f):
     s_ = s * 0.92
     def tonos(h, x=0):
         return f.dg(x - 14, 0, x + 26, h, s_ * 0.72, s_ * 1.06)
-    ton, gap = tonos(158), f.nd * 0.5 + 58
+    ton = tonos(158)
     for ch in GREEK_ACCENT:
         d = unicodedata.normalize("NFD", ch)
         base, ms = d[0], [ord(c) for c in d[1:]]
@@ -180,8 +202,7 @@ def place(f):
         elif up:
             parts.append(shift(cap["dier"], cx, C + 46))
         elif len(ms) == 2:
-            o = gap + 14
-            parts += [f.node(cx - o, X + 62 + low["dier"].bounds[3] / 2, f.nd * 0.86), f.node(cx + o, X + 62 + low["dier"].bounds[3] / 2, f.nd * 0.86), shift(ton, cx, X + 66)]
+            parts += [shift(q, cx, X + 62) for q in dieresis(f, ton, low["dier"].bounds[3] / 2)] + [shift(ton, cx, X + 66)]
         elif ms[0] == 0x301:
             parts.append(shift(ton, cx, X + 62))
         else:
@@ -193,7 +214,7 @@ def place(f):
     f.put("¸", low["cedilla"], zone="s", lsb=60, rsb=60)
     f.put("˛", low["ogonek"], zone="s", lsb=60, rsb=60)
     f.put("΄", shift(ton, 0, X + 62), zone="s", lsb=60, rsb=60)
-    f.put("΅", shift(union(ton, shift(f.node(-gap - 14, 60, f.nd * .86)), shift(f.node(gap + 14, 60, f.nd * .86))), 0, X + 62), zone="s", lsb=60, rsb=60)
+    f.put("΅", shift(union(ton, dieresis(f, ton, 60)), 0, X + 62), zone="s", lsb=60, rsb=60)
     # combining, zero width, anchored
     for m, cp in COMB.items():
         if m == "horn":
