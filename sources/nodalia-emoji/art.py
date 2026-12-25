@@ -241,7 +241,7 @@ def lips(mode):
         return []
     a = layer(coal, "M29 64 Q50 80 71 64 Q74 63 72 68 Q50 90 28 68 Q26 63 29 64Z")
     if mode == "sad":
-        return put(a, 50, 54, 1, 180)
+        return put(a, 50, 92, 1, 180)
     if mode == "tiny":
         return put(a, 50, 56, 0.61)
     return a
@@ -1227,6 +1227,13 @@ def symbols(k, sub):
 
 def draw(e, sub):
     k = e.replace("\ufe0f", "")
+    from scene import draw_new, fit
+    from details import expression
+
+    if part := draw_new(k, sub):
+        return fit(part)
+    if revised := expression(k):
+        return revised
     if sub.startswith("face-") or sub == "cat-face":
         return face(k) or emotion(k)
     if sub in (
@@ -1361,71 +1368,9 @@ def hands(k):
         if p in "🫳🫴":
             return put(a, 50, 50, 0.92, 25 if p == "🫳" else -25, p == "🫴")
         return put(a, mirror=p == "🫲")
-    if p in "👍👎🫹🫺":
-        a = (
-            box(b, 5, 39, 50, 46, 9)
-            + box(c, 5, 36, 49, 46, 9)
-            + layer(c, "M20 40 Q44 22 41 6 Q61 -3 59 34 L76 47 L63 84 H31Z")
-        )
-        for i, x in enumerate([86, 89, 85, 78]):
-            a += stroke(b, 16, (57, 41 + 14 * i), (x, 41 + 14 * i)) + stroke(
-                c, 14, (57, 39 + 14 * i), (x, 39 + 14 * i)
-            )
-        a += stroke(l, 4, (11, 44), (23, 44))
-        return put(a, angle={"👍": 0, "👎": 180, "🫹": -90, "🫺": 90}[p])
-    if p in "👋🤚🖐✋🖖✌🤟🤘🤙👆👇👈👉☝🖕✊👊🤛🤜":
-        extended = {
-            "✌": "01",
-            "🤟": "03",
-            "🤘": "03",
-            "🤙": "3",
-            "👆": "0",
-            "☝": "0",
-            "👈": "0",
-            "👉": "0",
-            "👇": "0",
-            "🖕": "1",
-            "✊": "",
-            "👊": "",
-            "🤛": "",
-            "🤜": "",
-        }.get(p, "0123")
-        a = box(b, 26, 38, 59, 57, 23) + box(c, 26, 36, 59, 55, 23)
-        for i, y in enumerate([16, 10, 15, 26]):
-            x = 33 + i * 15
-            end = x + (
-                [-13, -6, 5, 13][i]
-                if p in "👋🖐🤟🤘"
-                else [-14, -11, 11, 14][i]
-                if p == "🖖"
-                else [-14, 12, 0, 0][i]
-                if p == "✌"
-                else 0
-            )
-            a += stroke(
-                b, 15, (x, 55), (end, y) if str(i) in extended else (x, 36)
-            ) + stroke(c, 13, (x, 52), (end, y - 1) if str(i) in extended else (x, 35))
-        if p in "🤘☝✊👊🤛🤜":
-            a += stroke(b, 17, (28, 67), (52, 54)) + stroke(c, 15, (28, 65), (52, 52))
-        else:
-            a += stroke(c, 17, (38, 79), (13, 45))
-        a += stroke(l, 4, (34, 75), (44, 82))
-        if p == "👋":
-            a += stroke(blue, 4, (7, 24), (12, 14), (21, 9)) + stroke(
-                blue, 4, (81, 88), (90, 79), (93, 70)
-            )
-        if p in "👊🤛🤜":
-            a += stroke(b, 5, (34, 66), (74, 66))
-        if p == "🤚":
-            a += box(l, 29, 12, 8, 11, 4) + box(l, 44, 5, 8, 11, 4)
-        return put(
-            a,
-            50,
-            50,
-            0.91 if p == "👋" else 0.96,
-            {"👋": -16, "👈": -90, "👉": 90, "👇": 180, "🤛": -90, "🤜": 90}.get(p, 0),
-        )
-    return []
+    from details import gesture
+
+    return gesture(k)
 
 
 def avatar(k, sub):
@@ -2397,80 +2342,6 @@ def body(k):
             ),
             [],
         ) + stroke(teal, 5, (49, 47), (46, 72), (34, 91))
-    if p in "👏🙌👐🤲🙏":
-        b = hands("✋" + k[1:])
-        if p == "👏":
-            return (
-                put(b, 53, 40, 0.72, 47)
-                + put(hands("👋" + k[1:]), 45, 59, 0.82, 35)
-                + star(cyan, 87, 16, 11)
-            )
-        if p == "🙏":
-            return (
-                stroke(c, 18, (48, 19), (44, 70), (16, 91))
-                + stroke(c, 18, (52, 19), (56, 70), (84, 91))
-                + stroke(sh, 3, (50, 16), (50, 74))
-                + stroke(blue, 17, (18, 79), (28, 91))
-                + stroke(blue, 17, (82, 79), (72, 91))
-            )
-        angle = {"🙌": 4, "👐": -39, "🤲": -17}[p]
-        return (
-            put(b, 26, 55, 0.61, angle)
-            + put(b, 74, 55, 0.61, -angle, True)
-            + (star(gold, 50, 13, 12) if p == "🙌" else [])
-        )
-    if p == "🫶":
-        return (
-            stroke(
-                c,
-                15,
-                (10, 68),
-                (12, 37),
-                (31, 19),
-                (50, 38),
-                (69, 19),
-                (88, 37),
-                (90, 68),
-            )
-            + stroke(c, 14, (15, 54), (50, 79), (85, 54))
-            + dot(sh, 50, 77, 5)
-        )
-    if p == "🫵":
-        return (
-            box(c, 15, 31, 70, 59, 25)
-            + dot(sh, 48, 42, 26)
-            + dot(c, 48, 38, 24)
-            + dot(mix(c, snow, 0.36), 48, 34, 14, 11)
-        )
-    if p in "👌🤌🤏🤞🫰":
-        b = box(c, 31, 55, 50, 40, 17)
-        if p == "👌":
-            return (
-                b
-                + stroke(c, 12, (39, 71), (12, 52), (34, 33), (55, 57), (47, 11))
-                + stroke(c, 10, (65, 67), (65, 14))
-                + stroke(c, 10, (77, 67), (87, 26))
-            )
-        if p == "🤏":
-            return (
-                box(c, 55, 29, 35, 49, 16)
-                + stroke(c, 15, (68, 42), (40, 21), (18, 34))
-                + stroke(c, 15, (71, 68), (31, 64), (17, 55))
-            )
-        if p == "🤌":
-            return (
-                b
-                + stroke(c, 15, (38, 64), (31, 20), (68, 52))
-                + stroke(sh, 8, (49, 53), (32, 26))
-                + stroke(c, 13, (39, 67), (18, 50), (29, 22))
-            )
-        return (
-            b
-            + stroke(c, 14, (38, 67), (68, 12))
-            + stroke(sh, 17, (61, 57), (36, 22 if p == "🤞" else 36))
-            + stroke(c, 14, (61, 57), (36, 22 if p == "🤞" else 36))
-            + (star(red, 29, 13, 10) if p == "🫰" else [])
-        )
     if p == "🤳":
         return (
             stroke(c, 18, (16, 88), (52, 68), (69, 43))

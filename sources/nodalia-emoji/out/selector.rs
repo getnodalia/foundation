@@ -4,7 +4,6 @@
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum Face {
     Nodalia,
-    Bridge,
 }
 
 static SEQUENCES: &[(&str, Face)] = include!("sequences.in");
@@ -40,8 +39,9 @@ mod tests {
         {
             assert_eq!(emoji_face(text), Some(Face::Nodalia));
         }
-        for text in ["🇪🇸", "1️⃣", "🏳️‍🌈", "🐦‍🔥", "🐻‍❄️"] {
-            assert_eq!(emoji_face(text), Some(Face::Bridge));
+        for text in ["🫪", "🇪🇸", "1️⃣", "🏳️‍🌈", "🐦‍🔥", "🐻‍❄️"]
+        {
+            assert_eq!(emoji_face(text), Some(Face::Nodalia));
         }
     }
     #[test]

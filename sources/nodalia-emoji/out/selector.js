@@ -6,6 +6,6 @@ export function makeEmojiSelector(rows) {
   return function select(cluster, emojiPresentation = false) {
     const item = match.get(cluster);
     if (!item || (item.form === 'unqualified' && !emojiPresentation)) return null;
-    return item.own ? 'Nodalia Emoji Preview' : 'Twemoji Bridge';
+    return item.own ? 'Nodalia Emoji Preview' : null;
   };
 }

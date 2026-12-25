@@ -1,47 +1,59 @@
-# Nodalia Emoji Preview 0.100
+# Nodalia Emoji Preview 0.200
 
-Horizontal, full-em color outlines for a COLR v0 + CPAL renderer with OpenType shaping.
-This is development artwork. It is not part of the production font manifest.
-Never use the single-colour backing outlines as an emoji font.
+Development source for one full-em COLR v0 + CPAL font. All illustrations are
+Nodalia outlines. The Unicode 18.0 test inventory has 3,963 fully qualified
+emoji and 9 components. The 1,272 other spellings are aliases. There are
+3,964 different layer stacks as six groups of flags share their artwork.
+Each base sequence retains its own glyph ID. See verify.py for the exact groups.
 
-## First-party build
+## Build and validate
 
-- Use Python 3.11+, fontTools (tested with 4.66.1), Brotli and hb-shape on PATH.
-- Use the official Unicode Emoji 18.0 test file as test18.txt. See UNICODE-LICENSE.txt.
-  https://www.unicode.org/Public/18.0.0/emoji/emoji-test.txt
-  SHA-256 8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a
-- Run python3 build.py. It writes TTF, WOFF, WOFF2 and coverage.json under out/.
-  Each JSON record holds the exact text, group, subgroup, qualification, English name and a boolean.
-  True selects the first-party face. False requires a fallback.
-- The 2,723 first-party designs cover all of Smileys & Emotion, People & Body and Component,
-  plus some symbols, clocks, objects and other entries. They include all additions in 18.0.
-  Faces, poses and families are built from reusable geometry. These sources use no Apple artwork.
-  Do not count unqualified spellings as extra designs.
+Use Python 3.11+, FontTools, Brotli and hb-shape on PATH. Use the official
+Unicode Emoji 18.0 test file as test18.txt. See UNICODE-LICENSE.txt.
+https://www.unicode.org/Public/18.0.0/emoji/emoji-test.txt
+
+SHA-256 8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a
+
+    python3 build.py
+    python3 verify.py
+    node test_select.mjs
+    rustc --edition 2021 --test out/selector.rs -o selector-test && ./selector-test
+    rustc --edition 2021 --test color.rs -o color-test && ./color-test
+    python3 verify_color.py
+    cc color_check.c $(pkg-config --cflags --libs freetype2) -o color-check
+    ./color-check out/NodaliaEmojiPreview-Regular.ttf
+
+The native colour reader needs Rust 1.88+ for slice::as_chunks. The verifier
+compares glyph IDs, order and RGBA bytes with FontTools for every layer.
+The FreeType smoke test checks nonempty colour rasterization at 12, 16, 24
+and 48 px. It cannot evaluate recognizability or contrast.
 
 ## Routing
 
-Compile the matching out/selector.rs with out/sequences.in alongside it. Pass one extended
-grapheme cluster at a time. Respect explicit text presentation and do not route ordinary text or
-digits through either face. For text-default characters use the caller's emoji presentation
-preference before looking up an unqualified form. Shape the complete matched cluster at once with
-required ligatures enabled. An unknown sequence needs the platform fallback. The Bridge result
-is optional and may always be handled by the platform if the companion font is absent.
-The Rust lookup and the current data can be checked without a workspace build.
+Outputs include TTF, WOFF, WOFF2 and coverage.json. Each record contains
+the exact spelling, group, subgroup, qualification, English name and coverage
+boolean. All flags are true for this inventory. Keep out/selector.rs with
+out/sequences.in. Feed one complete grapheme cluster at a time. Use explicit
+emoji presentation for unqualified text-default symbols. Respect text
+presentation, ordinary digits and unknown clusters. Shape the complete
+sequence with required ligatures enabled. Let the host handle unknown text.
 
-    rustc --edition 2021 --test out/selector.rs -o selector-test
-    ./selector-test
+Call Colors::from_ttf once with palette 0 or use Colors::from_tables with decoded
+tables. Iterate layers for the shaped glyph ID. Paint outlines at a shared
+origin, then advance once. This library supplies layer data only. It does
+not shape or rasterize glyphs. The monochrome backing glyphs are incomplete
+silhouettes. Use a colour renderer. The production manifest is unchanged.
 
-## Separate compatibility build
+## Drawing sources
 
-The optional development bundle carries the CC BY 4.0 companion subset, its SVG inputs, credits,
-licence and separate build script. They are intentionally outside the original font. After both
-faces have been built, verify.py regenerates the selector table and tests the decoded files
-against every Unicode test row. Check both the standard inventory and rendered samples.
-The compatibility artwork is temporary and should be replaced as original outlines are added.
+art.py, details.py, studio.py, scene.py, scene_symbols.py and flags.py contain
+editable shapes on a 100-unit square. Lettering is from Nodalia Arco 1.230
+and Nodalia Arco CJK Preview 0.120. The exported label paths are included.
+Regenerate them only when updating the lettering.
 
-## Limits
+    python3 labels.py NodaliaArco-SemiBold.ttf NodaliaArcoCJKPreview-Regular.ttf > labels.json
 
-Shaping and table checks do not certify every illustration, OS, third-party renderer or complex
-text run. This preview needs review at small sizes, particularly multi-person groups, gestures,
-skin tones, emblems and detailed objects. No automatic font installation, default changes or
-release. This folder does not depend on system emoji art.
+The preview uses simplified pictograms, especially for small flag emblems,
+inscriptions, buildings, animals and tools. These motifs need visual review
+before shipping. Regional variants and heraldry are not reference artwork.
+Font source and outputs are covered by OFL.txt. See source headers for tools.

@@ -48,8 +48,7 @@ def main():
     assigned = {}
     for e, v in rows.items():
         a = draw(e, v[1])
-        if not a:
-            continue
+        assert a, (e, v[1])
         n = name(e)
         assigned[norm(e)] = e
         ar = []
@@ -80,10 +79,24 @@ def main():
             layers.append(paths[key][1])
         art[n] = ar
         base[n] = max(layers, key=lambda g: (g.xMax - g.xMin) * (g.yMax - g.yMin))
-    assert len(set(map(tuple, art.values()))) == len(art)
+    assert len(assigned) == 3972 and len(set(map(tuple, art.values()))) == 3964
     cmap = {ord(k): name(k) for k in assigned if len(k) == 1}
     missing = set("".join(assigned)) - set(map(chr, cmap)) - {"\u200d"}
-    assert not missing, missing
+    from scene_symbols import label
+
+    aux = {}
+    invisible = {"joiner"}
+    for ch in sorted(missing):
+        cp = ord(ch)
+        n = "part" + str(cp)
+        cmap[cp] = n
+        if cp == 0x20E3 or 0xE0020 <= cp <= 0xE007F:
+            invisible.add(n)
+            aux[n] = glyph()
+        else:
+            c = chr(cp - 127397) if 0x1F1E6 <= cp <= 0x1F1FF else ch
+            ((_, d, t),) = label(c)
+            aux[n] = glyph(d, t)
     cmap[8205] = "joiner"
     seq = [k for k in assigned if len(k) > 1]
     uvs = sorted(
@@ -98,8 +111,10 @@ def main():
         ".notdef": glyph("M18 16 H82 V84 H18Z M26 24 V76 H74 V24Z"),
         "joiner": glyph(),
         **base,
+        **aux,
         **dict(paths.values()),
     }
+    assert max(len(glyphs), sum(map(len, art.values()))) < 65536
     print(
         len(base),
         "sequences,",
@@ -115,7 +130,7 @@ def main():
     fb.setupCharacterMap(cmap, uvs)
     fb.setupGlyf(glyphs)
     fb.setupHorizontalMetrics(
-        {n: (0 if n == "joiner" else 1000, g.xMin) for n, g in glyphs.items()}
+        {n: (0 if n in invisible else 1000, g.xMin) for n, g in glyphs.items()}
     )
     fb.setupHorizontalHeader(ascent=900, descent=-220)
     fb.setupNameTable(
@@ -124,8 +139,8 @@ def main():
             styleName="Regular",
             fullName="Nodalia Emoji Preview Regular",
             psName="NodaliaEmojiPreview-Regular",
-            uniqueFontIdentifier="0.100;NODA;NodaliaEmojiPreview-Regular",
-            version="Version 0.100",
+            uniqueFontIdentifier="0.200;NODA;NodaliaEmojiPreview-Regular",
+            version="Version 0.200",
             copyright="Copyright 2026 The Nodalia Project Authors",
             licenseDescription="SIL Open Font License 1.1",
             licenseInfoURL="https://openfontlicense.org",
@@ -142,7 +157,7 @@ def main():
     fb.setupPost()
     font = fb.font
     font["head"].created = font["head"].modified = 3881001600
-    font["head"].fontRevision = 0.1
+    font["head"].fontRevision = 0.2
     font.recalcTimestamp = False
     font["CPAL"] = buildCPAL(
         [[tuple(x / 255 for x in bytes.fromhex(c)) + (1.0,) for c in colors]]
