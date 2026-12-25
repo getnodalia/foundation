@@ -12,6 +12,11 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `latin.py`, `scripts.py`, `more.py` | Latin, Cyrillic, Greek, interface signs |
 | `marks.py` | Accents and every accented letter, Vietnamese included |
 | `symbols.py` | Punctuation, currency, mathematics, arrows, geometric tolerancing |
+| `operators.py` | The Mathematical Operators block |
+| `letterforms.py` | Double-struck, script and Fraktur letters, Hebrew letters used in formulas |
+| `greek_more.py` | The Greek forms mathematics uses, the old numerals, polytonic Greek |
+| `pictorial.py` | Arrows, mathematical brackets, shapes, superior and inferior letters, fractions, Roman and circled numerals, more currency and punctuation |
+| `languages.py` | Cyrillic beyond Russian, old Latin letters |
 | `spacing.py` | Side bearings and kerning, measured from the white between shapes |
 | `build.py` | Outlines to TrueType, names, metrics and OpenType features |
 | `check.py` | Checks on finished files: specks, direction, heights, figures, features |
@@ -20,11 +25,14 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 
 ```sh
 python3 -m venv venv && . venv/bin/activate && pip install -r requirements.txt
-python build.py out                # all 24 files, about a minute on 4 cores
+python build.py out                # all 24 files, about two minutes on 4 cores
 python build.py out Regular Bold   # only some weights
 python check.py out && python flaws.py out/*.ttf && python pairs.py out/*.ttf
 python install.py out              # copies them to fonts/ and rewrites fonts/nodalia-manifest.txt
 ```
+
+Each file has 2,179 characters, the same in both families. Left out on purpose: the phonetic alphabet, the
+African extensions of Latin, Coptic, box drawing and block elements (they need a monospaced face), dingbats and emoji.
 
 A build is the same byte for byte with the same package versions. Técnica differs in its squarer
 bowls, the slashed zero (`ss01` has the plain one) and the feet of i, j, l, I, which keep 1, l and I apart.

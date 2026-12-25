@@ -190,7 +190,7 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
 (engineering apps) in the same format. It is opt-in: read it after the main manifest.
 
 - **First in the list, not alone.** Put Arco first in the interface family and keep the faces of
-  `fonts/manifest.txt` behind it: Arco has Latin, Cyrillic and Greek only.
+  `fonts/manifest.txt` behind it: Arco has Latin, Cyrillic, Greek and mathematics only.
 - **Embed what you draw.** Regular, Medium, SemiBold and Bold are enough for most interfaces
   (about 0.9 MiB). A web build embeds Regular and Bold.
 - **Figures** are tabular without asking, so numbers line up in tables and do not jump while they
