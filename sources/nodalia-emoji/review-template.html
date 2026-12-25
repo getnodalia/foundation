@@ -1,0 +1,44 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nodalia Emoji · Taller</title>
+<style>
+/*BASELINE_CSS*/
+
+@font-face{font-family:Vol;src:url(data:font/woff2;base64,VOLUME)}@font-face{font-family:Comp;src:url(data:font/woff2;base64,CLASSIC)}
+body{--paper:#fff;--line:#c3cdd5;--accent:#007877;--size:46px;color:#192335;background:#f4f6fa;font:16px/1.45 system-ui;margin:auto;max-width:1220px;padding:3vw}
+body.dark{color:#eaf1fa;--paper:#212838;background:#131721;--line:#485366;--accent:#64dcce;color-scheme:dark}
+h1{font-size:clamp(35px,6vw,78px);letter-spacing:-.06em;margin:10px 0 18px}button,select,input{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:9px;min-width:0}button,select{cursor:pointer}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}input[type=search]{flex:1;min-width:150px}main{display:grid;grid-template-columns:1fr 315px;gap:16px;margin:17px auto}aside{background:var(--paper);padding:16px;border-radius:20px;align-self:start;position:sticky;top:10px;text-align:center;overflow-wrap:anywhere}#board{display:grid;grid-template-columns:repeat(auto-fill,minmax(calc(var(--size) + 22px),1fr));align-content:start;gap:4px}i,.cell{font:var(--size)/1.2 Comp;font-synthesis:none}.vol i,.vol .cell{font-family:Vol,Comp}.cell{border:2px solid transparent;padding:8px 0}.cell:hover,.current,button:focus-visible{border-color:var(--accent)}strong,small{color:var(--accent)}#hero{font-size:162px}#row{display:flex;align-items:center;justify-content:center;gap:11px}pre{white-space:pre-wrap}aside button{margin:4px}footer{margin:20px 0}#list{white-space:pre-wrap}#save{background:#087a78;color:white}
+@media(max-width:750px){main{grid-template-columns:1fr}aside{position:static;grid-row:1}#hero{font-size:92px}body{padding:12px}#board{grid-template-columns:repeat(auto-fill,minmax(calc(var(--size) + 12px),1fr))}}
+</style>
+<header><strong>NODALIA &nbsp; / &nbsp; TIPOGRAFÍA</strong><button id="theme">Claro / oscuro</button></header>
+<h1>Emoji <small>0.400</small></h1>
+<nav><input id="q" type="search" placeholder="Emoji, nombre o U+1FAEA" aria-label="Buscar"><select id="cat" aria-label="Familia"><option value="">Todas las familias</option></select><select id="src" aria-label="Filtrar"><option value="">Todo el repertorio</option><option value="hands">Manos retocadas</option><option value="heraldry">Heráldica</option><option value="simple">Formas sencillas</option><option value="fine">Detalles finos</option><option value="pending">Marcados</option></select><select id="mode" aria-label="Fuente"><option value="vol">Volumen</option><option value="comp">Compatible</option><!--BASELINE_OPTION--></select><input id="sz" type="range" min="12" max="90" value="46" aria-label="Tamaño"></nav>
+<p style="font-size:14px">Selecciona un dibujo para comprobarlo de 12 a 162 px. Usa las flechas del teclado para recorrer la selección.</p><p id="info"></p><main><div id="board"></div><aside><i id="hero"></i><div id="row"></div><p id="name"></p><code id="cp"></code><p id="metrics"></p><button id="mark">Marcar</button><button id="save">Exportar revisión</button></aside></main>
+<footer><button id="prev">Anterior</button><span id="page"></span><button id="next">Siguiente</button></footer>
+<p>Marca los dibujos que quieras revisar y exporta la selección antes de cerrar. Los filtros de detalle usan la geometría del dibujo y sirven para orientar la revisión.</p>
+<details><summary>Licencias</summary><pre>FONTLICENSE</pre></details>
+<script>
+const data=GLYPHDATA, el=x=>document.getElementById(x), marked=new Set(), limit=84;
+let page=0,selected=data.find(x=>x[0]==='🫪'),hits=data;
+function focusRow(r){if(!r)return;selected=r;el('name').textContent=r[2];el('cp').textContent=r[1];el('hero').textContent=r[0];el('row').replaceChildren();for(const n of [12,16,24,36,54]){let i=document.createElement('i');i.style.fontSize=n+'px';i.textContent=r[0];el('row').append(i)}el('metrics').textContent='0.400 · '+r[6]+' capas · '+r[7]+' colores · '+r[8]+' contornos';el('mark').textContent=marked.has(r[0])?'Desmarcar':'Marcar';for(const b of el('board').children)b.classList.toggle('current',b.textContent===r[0])}
+function show(){const subset=hits.slice(page*limit,(page+1)*limit);el('board').replaceChildren();for(const r of subset){let b=document.createElement('button');b.textContent=r[0];b.title=r[2];b.className='cell';b.setAttribute('aria-label',r[2]);b.onclick=()=>focusRow(r);el('board').append(b)}el('info').textContent=hits.length+' resultados · '+marked.size+' marcados';el('prev').disabled=!page;el('next').disabled=(page+1)*limit>=hits.length;el('page').textContent=hits.length?(page+1)+' / '+Math.ceil(hits.length/limit):'0 / 0';document.querySelector('aside').hidden=!hits.length;focusRow(subset.includes(selected)?selected:subset[0])}
+const aliases={'🫪':'vergüenza distorsionada','😳':'vergüenza sonrojo','🇪🇸':'españa','🇲🇽':'mexico','🦾':'protesis brazo','🦿':'protesis pierna','🫶':'corazón manos','🤝':'apretón manos','🎷':'saxofón','✈️':'avión'};
+const names=['Caras y emociones','Personas y cuerpo','Componentes','Animales y naturaleza','Comida y bebida','Viajes y lugares','Actividades','Objetos','Símbolos','Banderas'];
+const cats=[...new Set(data.map(r=>r[3]))];
+cats.forEach((v,i)=>el('cat').add(new Option(names[i]||v,v)));
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\uFE0F]/g,'');
+const terms=data.map(r=>fold(r.slice(0,5).join(' ')+' '+(aliases[r[0]]||aliases[Array.from(r[0])[0]]||'')+' '+(names[cats.indexOf(r[3])]||'')+' '+(/hand|finger/.test(r[4])?'mano':'')));
+el('cat').onchange=()=>filter();
+function filter(){let q=el('q').value.trim().toLowerCase(),s=el('src').value;page=0;hits=data.filter((r,i)=>(!el('cat').value||el('cat').value===r[3])&&(!s||r[5]===s||r[12].split(' ').includes(s)||(s==='pending'&&marked.has(r[0])))&&terms[i].includes(fold(q)));show()}
+el('prev').onclick=()=>{page--;show()};el('next').onclick=()=>{page++;show()};el('mark').onclick=()=>{let k=selected[0];marked.has(k)?marked.delete(k):marked.add(k);if(el('src').value==='pending')filter();else show()};
+el('save').onclick=()=>{let a=document.createElement('a');a.download='Nodalia-revision.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(data.filter(r=>marked.has(r[0])).map(r=>({emoji:r[0],code:r[1],name:r[2]})),null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+el('q').oninput=filter;el('src').onchange=filter;el('theme').onclick=()=>document.body.classList.toggle('dark');el('sz').oninput=()=>document.body.style.setProperty('--size',el('sz').value+'px');el('mode').onchange=()=>{document.body.classList.toggle('vol',el('mode').value==='vol');document.body.classList.toggle('old',el('mode').value==='old')};if(!CSS.supports('font-tech(color-COLRv1)')){el('mode').value='comp';el('mode').options[0].disabled=true}el('mode').onchange();
+page=Math.floor(hits.indexOf(selected)/limit);show();
+document.addEventListener('keydown',ev=>{
+if(/INPUT|SELECT|TEXTAREA/.test(ev.target.tagName)||ev.altKey||ev.ctrlKey||ev.metaKey||!hits.length)return;
+let delta=ev.key==='ArrowRight'?1:ev.key==='ArrowLeft'?-1:0;
+if(!delta)return;
+const at=hits.indexOf(selected)+delta;
+if(at<0||at>=hits.length)return;
+ev.preventDefault();selected=hits[at];page=Math.floor(at/limit);show();document.querySelector('.current')?.scrollIntoView?.({block:'nearest'});
+});
+</script></html>

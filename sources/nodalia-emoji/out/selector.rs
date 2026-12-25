@@ -46,7 +46,7 @@ mod tests {
     }
     #[test]
     fn every_form_resolves() {
-        assert_eq!(SEQUENCES.len(), 5244);
+        assert_eq!(SEQUENCES.len(), include!("count.in"));
         assert!(SEQUENCES.windows(2).all(|a| a[0].0 < a[1].0));
         for &(seq, face) in SEQUENCES {
             assert_eq!(emoji_face(seq), Some(face));

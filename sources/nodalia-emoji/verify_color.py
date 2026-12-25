@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Compare every layer in the native reader with decoded FontTools records."""
 
+from inventory import rows
 import struct, subprocess, tempfile
 from pathlib import Path
 from fontTools.ttLib import TTFont
@@ -30,7 +31,7 @@ with tempfile.TemporaryDirectory() as d:
         check=True,
     )
     actual = subprocess.check_output([str(exe)])
-    assert actual == expected and len(layers) == 3972
+    assert actual == expected and len(layers) == len(rows)
     print(
         len(layers),
         "base glyphs,",

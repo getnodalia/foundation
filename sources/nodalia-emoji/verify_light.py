@@ -8,12 +8,12 @@ from PIL import Image
 from fontTools.ttLib import TTFont
 from inventory import rows, all_rows
 from build import name
-from signature import masters
+from additions import custom
 import formats
 
 base = Path("light")
 names = {name(e) for e in rows}
-assert len(names) == 3972
+assert len(names) == len(rows)
 report = []
 
 
@@ -102,19 +102,21 @@ for size in (12, 16, 24, 48):
     finding(
         size, "px", len(images), "visible glyphs", len(shared), "shared flag groups"
     )
-finding(len(masters), "individual assignments including variants")
+finding(len(custom), "new masters registered in additions.py")
 prior = Path("prior/NodaliaEmojiPreview-Regular.ttf")
 if prior.exists():
-    before = cells(prior, 48)
     for path in [
         Path("out/NodaliaEmojiPreview-Regular.ttf"),
         base / "NodaliaEmoji-Regular.ttf",
     ]:
+        previous = prior if path.parent.name=="out" else Path("original/NodaliaEmoji-Regular.ttf")
+        if not previous.exists():continue
+        before = cells(previous, 48)
         after = cells(path, 48)
         counts = Counter(rows[e][0] for e in rows if before[e] != after[e])
         finding(
             path,
-            "changed rasters vs 0.210 at 48 px",
+            "changed rasters vs 0.300 at 48 px",
             sum(counts.values()),
             dict(counts),
         )

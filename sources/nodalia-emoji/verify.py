@@ -5,12 +5,12 @@ from pathlib import Path
 import tempfile, subprocess, json
 from fontTools.ttLib import TTFont
 import formats
-from inventory import all_rows
+from inventory import all_rows, manifest
 from build import name
 
 out = Path("out")
 rows = json.loads((out / "coverage.json").read_text())
-assert len(rows) == len(all_rows) == 5244
+assert len(rows) == len(all_rows) == sum(manifest["counts"].values())
 assert set(all_rows) == {e[0] for e in rows}
 assert all(row[-1] for row in rows)
 
@@ -19,10 +19,11 @@ def string(e):
     return '"' + "".join("\\u{" + format(ord(c), "x") + "}" for c in e) + '"'
 
 
-table = "// Generated from Unicode Emoji 18.0. See UNICODE-LICENSE.txt.\n&[\n"
+table = "// Generated from Unicode Emoji " + manifest["version"] + ". See UNICODE-LICENSE.txt.\n&[\n"
 for k, *_ in sorted(rows):
     table += "    (" + string(k) + ", Face::Nodalia),\n"
 (out / "sequences.in").write_text(table + "]\n")
+(out / "count.in").write_text(str(len(rows))+"\n")
 report = []
 stem = "NodaliaEmojiPreview-Regular"
 tests = [k for k, *_ in rows]

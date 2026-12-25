@@ -38,7 +38,15 @@ def glyph(d=None, m=Transform()):
     return p.glyph()
 
 
+def require_masters(plan, drawn):
+    missing=[key for key in plan.get("new_bases",[]) if not drawn.get(norm(key))]
+    if missing:
+        raise ValueError(f"Draw these first in additions.py: {missing!r}")
+
 def main():
+    from inventory import manifest
+    from additions import custom
+    require_masters(manifest,custom)
     out = Path("out")
     out.mkdir(exist_ok=True)
     colors = {}
@@ -79,7 +87,8 @@ def main():
             layers.append(paths[key][1])
         art[n] = ar
         base[n] = max(layers, key=lambda g: (g.xMax - g.xMin) * (g.yMax - g.yMin))
-    assert len(assigned) == 3972 and len(set(map(tuple, art.values()))) == 3964
+    assert len(assigned) == len(rows) and len(set(map(tuple, art.values()))) == len(rows)-8
+    (out/"expected.h").write_text(f"#define EXPECTED_EMOJI_COUNT {len(rows)}\n")
     cmap = {ord(k): name(k) for k in assigned if len(k) == 1}
     missing = set("".join(assigned)) - set(map(chr, cmap)) - {"\u200d"}
     from scene_symbols import label
@@ -139,8 +148,8 @@ def main():
             styleName="Regular",
             fullName="Nodalia Emoji Preview Regular",
             psName="NodaliaEmojiPreview-Regular",
-            uniqueFontIdentifier="0.300;NODA;NodaliaEmojiPreview-Regular",
-            version="Version 0.300",
+            uniqueFontIdentifier="0.400;NODA;NodaliaEmojiPreview-Regular",
+            version="Version 0.400",
             copyright="Copyright 2026 The Nodalia Project Authors",
             licenseDescription="SIL Open Font License 1.1",
             licenseInfoURL="https://openfontlicense.org",
@@ -157,7 +166,7 @@ def main():
     fb.setupPost()
     font = fb.font
     font["head"].created = font["head"].modified = 3881001600
-    font["head"].fontRevision = 0.3
+    font["head"].fontRevision = 0.4
     font.recalcTimestamp = False
     font["CPAL"] = buildCPAL(
         [[tuple(x / 255 for x in bytes.fromhex(c)) + (1.0,) for c in colors]]

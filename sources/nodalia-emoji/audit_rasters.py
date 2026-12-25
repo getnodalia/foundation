@@ -64,7 +64,7 @@ def results(folder):
                 contrast[bg].append((n, e))
         if px == 48:
             out[e] = (r, w, l, t, a)
-    assert proc.wait() == 0 and len(out) == 3972
+    assert proc.wait() == 0 and len(out) == len(rows)
     for px in [12, 16, 24, 48]:
         same = [g for k, g in duplicates.items() if k[0] == px and len(g) > 1]
         allowed = ["🇦🇺 🇭🇲", "🇨🇵 🇫🇷 🇲🇫", "🇩🇬 🇮🇴", "🇪🇦 🇪🇸", "🇧🇻 🇳🇴 🇸🇯", "🇺🇲 🇺🇸"]

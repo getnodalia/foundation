@@ -3,6 +3,7 @@
 #include FT_FREETYPE_H
 #include FT_COLOR_H
 #include <stdio.h>
+#include "out/expected.h"
 int main(int argc,char **argv){
     FT_Library lib;
     if(argc != 2 || FT_Init_FreeType(&lib)) return 1;
@@ -26,7 +27,7 @@ int main(int argc,char **argv){
                 if(opaque<3){fprintf(stderr,"empty glyph %u at %d px\n",id,ppem[j]);return 6;}
                 n++;
             }
-            if(n!=3972)return 7;
+            if(n!=EXPECTED_EMOJI_COUNT)return 7;
             printf("%s %d px %d nonempty colour glyphs\n",argv[i],ppem[j],n);
         }
         FT_Done_Face(f);
