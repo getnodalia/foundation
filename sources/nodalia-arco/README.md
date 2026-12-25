@@ -37,9 +37,19 @@ python mono.py source/NodaliaArcoTecnica-*.ttf -o dist
 python polish.py source/*.ttf dist/*.ttf
 python hangul.py
 python verify.py && python all.py
-python formats.py web release/*.ttf
-python install.py release
+python refine_1220.py release rev
+python formats.py web rev/*.ttf
+python install.py rev
 ```
+
+## 1.220
+
+Keep the intermediate 1.210 directory for comparison. The optical pass
+adds 12 units after r even without shaping. With kerning the total change
+before S is +70 for Arco and +63 for Técnica. Mono has new cell drawings
+for I i j l f t r m w M W 1 0, including a dotted zero with the previous
+slashed form under ss01. Tests compare shaped rS distances in both modes
+and ensure fixed advances across printable ASCII.
 
 ## 1.210
 
