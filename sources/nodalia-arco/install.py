@@ -12,7 +12,7 @@ HEAD = """# Nodalia's own typefaces (opt-in). Same format as fonts/manifest.txt:
 # Lines starting with '#' and blank lines are ignored. Written by sources/nodalia-arco/install.py.
 """
 rows = []
-for family, folder, ps in (("Nodalia Arco", "nodalia-arco", "NodaliaArco"), ("Nodalia Arco Técnica", "nodalia-arco-tecnica", "NodaliaArcoTecnica")):
+for family, folder, ps in (("Nodalia Arco", "nodalia-arco", "NodaliaArco"), ("Nodalia Arco Técnica", "nodalia-arco-tecnica", "NodaliaArcoTecnica"), ("Nodalia Arco Mono", "nodalia-arco-mono", "NodaliaArcoMono")):
     for weight in WEIGHTS:
         for style in (weight, "Italic" if weight == "Regular" else weight + " Italic"):
             name = "%s-%s.ttf" % (ps, style.replace(" ", ""))

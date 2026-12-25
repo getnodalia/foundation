@@ -1840,7 +1840,7 @@ const ARCO_TEXT: &str = concat!(
 );
 
 #[test]
-fn nodalia_arco_rows_are_the_two_families_in_every_weight_and_not_in_the_default_manifest() {
+fn nodalia_arco_rows_are_the_three_families_in_every_weight_and_not_in_the_default_manifest() {
     let entries = optional_entries(NODALIA_MANIFEST);
     let mut want = Vec::new();
     for (family, dir, ps) in [
@@ -1850,6 +1850,7 @@ fn nodalia_arco_rows_are_the_two_families_in_every_weight_and_not_in_the_default
             "nodalia-arco-tecnica",
             "NodaliaArcoTecnica",
         ),
+        ("Nodalia Arco Mono", "nodalia-arco-mono", "NodaliaArcoMono"),
     ] {
         for (weight, _) in ARCO_WEIGHTS {
             for italic in [false, true] {
@@ -1929,6 +1930,12 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
         }
         let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
         let advance = |c| metrics.advance_width(font.charmap().map(c).unwrap());
+        if e.family == "Nodalia Arco Mono" {
+            for code in (32..=126).chain(0x2500..=0x259f).chain(0x2800..=0x28ff) {
+                let c = char::from_u32(code).unwrap();
+                assert_eq!(advance(c), Some(640.0), "{}: {c}", e.file);
+            }
+        }
         for c in "123456789+−×÷=<>€$£¥".chars() {
             assert_eq!(
                 advance(c),

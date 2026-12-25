@@ -28,10 +28,12 @@ python3 -m venv venv && . venv/bin/activate && pip install -r requirements.txt
 python build.py out                # all 24 files, about two minutes on 4 cores
 python build.py out Regular Bold   # only some weights
 python check.py out && python flaws.py out/*.ttf && python pairs.py out/*.ttf
+python mono.py out/NodaliaArcoTecnica-*.ttf -o out
+python formats.py web out/*.ttf    # needs hb-shape and Brotli
 python install.py out              # copies them to fonts/ and rewrites fonts/nodalia-manifest.txt
 ```
 
-Each file has 2,179 characters, the same in both families. Left out on purpose: the phonetic alphabet, the
+Each proportional file has 2,179 characters, the same in both families. Left out on purpose: the phonetic alphabet, the
 African extensions of Latin, Coptic, box drawing and block elements (they need a monospaced face), dingbats and emoji.
 
 A build is the same byte for byte with the same package versions. Técnica differs in its squarer
@@ -39,3 +41,12 @@ bowls, the slashed zero (`ss01` has the plain one) and the feet of i, j, l, I, w
 
 OpenType features: `kern`, `mark`, `mkmk`, `ccmp`, `locl` (Romanian), `case`, `frac`, `numr`, `dnom`,
 `sups`, `subs`, `sinf`, `ordn`, `pnum` (figures are tabular by default), `tnum`, `zero` or `ss01`.
+
+## Mono preview
+
+Mono 1.201 derives its contours from Técnica 1.200, with a 640-unit cell, zero-width
+marks and controls, repositioned anchors and no kerning. It adds box drawing, blocks
+and Braille patterns to the shared repertoire (2,595 code points). Run the proportional
+checks before building Mono. The web converter checks both proportional and fixed-width
+faces, including the advances after decoding WOFF and WOFF2. For the checked-in Mono
+files use fontTools 4.66.1 with the exact Técnica binaries in the manifest.
