@@ -21,7 +21,7 @@ for (const term of ['U+1F600','🇪🇸','👩🏿‍🚀','🥰','vergüenza','
 get('mark').onclick();get('q').value='';get('src').value='pending';get('src').onchange()
 assert.equal(get('board').children.length,1);get('mark').onclick()
 assert.equal(get('board').children.length,0)
-for(const v of ['hands','heraldry']){
+for(const v of ['hands','objects','heraldry']){
  get('src').value=v;get('src').onchange();const was=get('hero').textContent
  listeners.keydown({target:{tagName:'BODY'},key:'ArrowRight',preventDefault(){}})
  assert.notEqual(was,get('hero').textContent)

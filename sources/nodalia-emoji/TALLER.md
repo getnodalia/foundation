@@ -1,6 +1,6 @@
 # Taller de Nodalia Emoji 0.400
 
-Los diseños de 0.400 se editan en hands.py, heraldry.py
+Los diseños de 0.400 se editan en hands.py, objects.py, heraldry.py
 y signature.py. Las entradas nuevas se registran en additions.py. Se puede
 trabajar sin conexión con los archivos del paquete ya descargados.
 

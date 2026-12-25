@@ -87,7 +87,8 @@ master("🫪", distorted())
 def render(k, sub, orig):
     from additions import custom
     from hands import hand
-    selected=custom.get(k) or hand(k) or masters.get(k)
+    from objects import refinements
+    selected=custom.get(k) or hand(k) or refinements.get(k) or masters.get(k)
     if selected:
         a = fit(selected)
         if groups[k] in (

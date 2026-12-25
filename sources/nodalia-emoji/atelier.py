@@ -45,6 +45,7 @@ def code(e):
 def audit(folder):
     from inventory import rows
     from hands import hand
+    from objects import refinements
     from flags import codes
     from heraldry import updated
     from signature import masters
@@ -66,7 +67,7 @@ def audit(folder):
         height=max(g.yMax for g in shapes)-min(g.yMin for g in shapes)
         thin=sum(min(g.xMax-g.xMin,g.yMax-g.yMin)<31 for g in shapes)
         route=("additions" if k in custom else "hands" if hand(k) else "heraldry" if k in changed else
-               "signature" if k in masters else "base")
+               "objects" if k in refinements else "signature" if k in masters else "base")
         flags=[]
         if n<9 and palette<=4:flags.append("simple")
         if min(width,height)<260:flags.append("narrow")
