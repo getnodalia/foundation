@@ -24,7 +24,7 @@ import more
 import scripts
 import symbols
 from face import A, C, D, UPM, WEIGHTS, X, Face
-from spacing import Metrics
+from spacing import Metrics, accents
 
 VERSION = "1.000"
 SLANT = 0.17
@@ -132,6 +132,7 @@ def features(f, m, names, italic):
         if gl.like:
             likes.setdefault(gl.like, []).append(c)
     fam = lambda c: [c] + likes.get(c, [])
+    near = accents(m, K)
     lefts, rights = {}, {}
     for (a, b), v in K.items():
         lefts.setdefault(a, {})[b] = v; rights.setdefault(b, {})[a] = v
@@ -146,6 +147,7 @@ def features(f, m, names, italic):
         o.append("@R%d=%s;" % (i, lst(n(x) for c in v for x in fam(c))))
         for c in v:
             rid[c] = i
+    kern += ["pos %s %s %d;" % (n(a), n(b), v) for (a, b), v in near.items()]
     for i, (r, v) in enumerate(lc.items()):
         o.append("@L%d=%s;" % (i, lst(n(x) for c in v for x in fam(c))))
         seen = {}

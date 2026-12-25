@@ -192,7 +192,7 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
 - **First in the list, not alone.** Put Arco first in the interface family and keep the faces of
   `fonts/manifest.txt` behind it: Arco has Latin, Cyrillic and Greek only.
 - **Embed what you draw.** Regular, Medium, SemiBold and Bold are enough for most interfaces
-  (about 0.85 MiB). A web build embeds Regular and Bold.
+  (about 0.9 MiB). A web build embeds Regular and Bold.
 - **Figures** are tabular without asking, so numbers line up in tables and do not jump while they
   change. `pnum` gives the proportional ones where the text engine has features.
 - **A missing file is compatible**: an older checkout has no such manifest; keep the current faces.

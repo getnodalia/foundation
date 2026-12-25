@@ -25,7 +25,7 @@ This library is meant to have the following:
 | `fonts/latin-manifest.txt` | Opt-in Latin presentation catalog, same eight-field format: 16 families and 51 faces (about 19.5 MiB). Not in the default `FONTS` or `embed` payload. |
 | `fonts/simplified-chinese-manifest.txt` | Opt-in native-only Simplified Chinese row, same eight-field format. Not in `FONTS` or the embed payload. |
 | `fonts/math-manifest.txt` | Opt-in native-only math font row (equations), same eight-field format. Not in `FONTS` or the embed payload. |
-| `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco and Nodalia Arco Técnica, 24 faces (about 5.4 MiB), same eight-field format. Not in `FONTS` or the embed payload. |
+| `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco and Nodalia Arco Técnica, 24 faces (about 5.7 MiB), same eight-field format. Not in `FONTS` or the embed payload. |
 | `sources/nodalia-arco` | The code that draws and builds them. |
 | `ATTRIBUTION.md` | Authors, pinned sources and licences. |
 | `crates/nodalia-fonts` | Rust: the default and opt-in Latin manifests as static tables, finding a checkout (`NODALIA_FONTS_DIR`), loading them, and `embed` / `embed-latin` features that compile the fonts in. |

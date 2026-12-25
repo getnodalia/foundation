@@ -12,7 +12,8 @@ from face import A, C, D, X
 from geom import edges
 
 YS = np.arange(-200, 781, 14.0)
-WALL_LOW, WALL_CAP = "n", "H"
+TALL = np.arange(-330, 1001, 9.0)
+
 
 
 def script(ch):
@@ -71,11 +72,12 @@ class Metrics:
         f, p = self.f, 2.4
         letters = [c for c in self.prof if len(c) == 1 and c.isalpha() and script(c) != "Zyyy" and f.G[c].zone in "xC" and unicodedata.category(c) in ("Lu", "Ll")]
         marks = [c for c in ".,:;…!?'\"’”‘“‚„-–—()[]{}/«»‹›*®™°&·" if c in self.prof]
-        lefts, rights = letters + marks, letters + marks
+        digits = list("0123456789")      # kept from touching a letter; never moved among themselves
+        lefts, rights = letters + marks + digits, letters + marks + digits
         H = len(YS)
         far = 200.0
-        R = np.array([np.where(np.isnan(self.prof[c][1]), far, np.clip(self.prof[c][1], -40, far)) for c in lefts])
-        L = np.array([np.where(np.isnan(self.prof[c][0]), far, np.clip(self.prof[c][0], -40, far)) for c in rights])
+        R = np.array([np.where(np.isnan(self.prof[c][1]), far, np.clip(self.prof[c][1], -160, far)) for c in lefts])
+        L = np.array([np.where(np.isnan(self.prof[c][0]), far, np.clip(self.prof[c][0], -160, far)) for c in rights])
         T = (self.Tx + self.Tc) / 2
         band = (YS >= -8) & (YS <= C + 8)
         W = np.where(YS[band] <= X, 1.0, 0.55); W /= W.sum()
@@ -86,6 +88,7 @@ class Metrics:
         eR, eL, e0 = eff(R[:, band] + wall), eff(L[:, band] + wall), eff(wall * 2)
         out = {}
         near = 2 * T * 0.42 + 22
+        upper = np.array([c.isupper() for c in rights])
         for i, a in enumerate(lefts):
             d = R[i] + L
             k = -(eff(d[:, band]) - eR[i] - eL + e0) * strength
@@ -93,6 +96,9 @@ class Metrics:
             r = R[i]
             m = np.minimum.reduce([d.min(1), (r[1:] + L[:, :-1]).min(1), (r[:-1] + L[:, 1:]).min(1), (r[2:] + L[:, :-2]).min(1) + 4, (r[:-2] + L[:, 2:]).min(1) + 4])
             k = np.maximum(k, near - m)
+            if a.isupper():
+                # capitals: two diagonals tuck in, but keep the rhythm of the straight ones
+                k = np.where(upper, np.maximum(k, np.minimum(0, near + T * 0.45 + 6 - m)), k)
             for j, b in enumerate(rights):
                 sa, sb = script(a), script(b)
                 if sa != sb and "Zyyy" not in (sa, sb):
@@ -101,10 +107,35 @@ class Metrics:
                     continue
                 if len(a) == 1 and a.islower() and b.isupper():
                     continue
-                v = int(round(float(np.clip(k[j], -92, 60))))
+                if (a in digits or b in digits) and (k[j] < 0 or not (a.isalpha() or b.isalpha())):
+                    continue
+                v = int(round(float(np.clip(k[j], -92, 130))))
                 if abs(v) >= 6:
                     out[a, b] = v
         return out
+
+
+def accents(m, kerns, gap=32):
+    """Pairs with an accented letter whose accent, not its letter, would touch the neighbour."""
+    G, far = m.f.G, 400.0
+    names = [c for c, gl in G.items() if len(c) == 1 and c.isalpha() and script(c) != "Zyyy" and gl.zone in "xC"
+             and unicodedata.category(c) in ("Lu", "Ll") and (gl.like or c in m.prof)] + list("0123456789")
+    side = {}
+    for c in names:
+        lo, hi = edges(G[c].shape, TALL)
+        side[c] = np.nan_to_num(m.adv[c] - hi - m.dx[c], nan=far), np.nan_to_num(lo + m.dx[c], nan=far)
+    right = np.array([side[c][1] for c in names])
+    out = {}
+    for a in names:
+        r = side[a][0]
+        d = np.minimum.reduce([(r + right).min(1), (r[1:] + right[:, :-1]).min(1), (r[:-1] + right[:, 1:]).min(1)])
+        for j, b in enumerate(names):
+            if not (G[a].like or G[b].like) or (script(a) != script(b) and "Zyyy" not in (script(a), script(b))) or (a.islower() and b.isupper()):
+                continue
+            k = kerns.get((G[a].like or a, G[b].like or b), 0)
+            if d[j] + k < gap:
+                out[a, b] = int(round(gap - d[j]))
+    return out
 
 
 def classes(kerns, side):
