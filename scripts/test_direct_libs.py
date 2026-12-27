@@ -60,6 +60,28 @@ class DirectTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 dl.catalog(root)
 
+    def test_tracked_catalog_contains_only_pinned_snapshots(self):
+        rows = dl.catalog(dl.ROOT)
+        outputs = set()
+        consumers = set()
+        for row in rows:
+            with self.subTest(app=row.get("app"), source=row.get("source")):
+                self.assertEqual(set(row), {"app", "source", "pins", "commit"})
+                self.assertRegex(row["app"], r"^[a-z0-9][a-z0-9-]*\Z")
+                source = dl.revision(row["source"])
+                commit = dl.revision(row["commit"])
+                self.assertNotEqual(source, commit)
+                self.assertNotIn(commit, outputs)
+                outputs.add(commit)
+                key = (row["app"], source)
+                self.assertNotIn(key, consumers)
+                consumers.add(key)
+                self.assertIsInstance(row["pins"], dict)
+                self.assertTrue(row["pins"])
+                self.assertLessEqual(row["pins"].keys(), dl.NAMES)
+                for pin in row["pins"].values():
+                    self.assertNotEqual(dl.revision(pin), commit)
+
     def test_input_ids_are_full_revisions_only(self):
         for value in (None, "", "HEAD", "--help", "a" * 40 + "\n", "../other"):
             with self.assertRaises(ValueError):

@@ -164,5 +164,39 @@
       "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
     },
     "commit": "1618a56030c85671898f8b60d6d4c601b3814671"
+  },
+  {
+    "app": "papel",
+    "source": "d7130bd0ce460e49116c86a8b11a9824801be4bb",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "48734b84f6900f357295d96b01b68369e3e0c147"
+  },
+  {
+    "app": "trama",
+    "source": "982fb243742abf00b428f49831962bbf2e08eb87",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "e012978d3f53286f3dc3f540dbdccdd000d242f2"
+  },
+  {
+    "app": "anima",
+    "source": "b0128030e39b29167ff747cc2225dfabeb99160f",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "d273b8b6c97ffb4074e309ca30498376b15cd55e"
+  },
+  {
+    "app": "anima",
+    "source": "0a1aedecb96656dd966f7bd88fd49ddd3a70e2e4",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "023ce570c97747dd4918678e8aa74306a493d581"
   }
 ]
