@@ -52,7 +52,7 @@ nodalia-atomic = { path = "crates/atomic" }
 nodalia-xtask = { path = "crates/xtask" }
 nodalia-captions = { path = "crates/captions" }
 nodalia-cfb = { path = "crates/cfb" }
-nodalia-codepage = { path = "crates/codepage" }
+nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
 nodalia-cms = { path = "crates/cms" }
 nodalia-color = { path = "crates/color" }
 nodalia-frame = { path = "crates/frame" }
@@ -98,8 +98,8 @@ nodalia-mesh = { path = "crates/mesh" }
 nodalia-html = { path = "crates/html" }
 nodalia-heif = { path = "crates/heif" }
 nodalia-fig = { path = "crates/fig" }
-nodalia-fonts-build = { path = "crates/fonts-build" }
-nodalia-i18n = { path = "crates/i18n" }
+nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
+nodalia-i18n = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
 nodalia-ipc = { path = "crates/ipc" }
 nodalia-idml = { path = "crates/idml" }
 nodalia-indd = { path = "crates/indd" }
@@ -185,7 +185,7 @@ nodalia-wordmodel = { path = "crates/wordmodel" }
 nodalia-xlsx = { path = "crates/xlsx" }
 indd = { git = "https://github.com/getnodalia/foundation", rev = "7f3060e5bce78d21ea70e0d5eacb96edce15dfbe" }
 nodalia-xcf = { path = "crates/xcf" }
-nodalia-xml = { path = "crates/xml" }
+nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
 nodalia-zip = { path = "crates/zip" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-sniff = { path = "crates/sniff" }
