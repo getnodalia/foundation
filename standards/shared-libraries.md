@@ -7,7 +7,9 @@ has no better home. Today:
 |---|---|---|
 | Design tokens, widgets, icons, fonts | `getnodalia/nodalia-design` | packages per toolkit (see [ndl.md](ndl.md)) |
 | Update check and update dialog | `nodalia-design/packages/update` (`nodalia-update` crate) | one contract for every app's updater |
-| Window, UI helpers, PDF, docpath, web host (Rust desktop apps) | `nodalia-*` crates on `nodalia/libs` in `getnodalia/foundation` | generated from the upstream mirror; see [vendor/README.md](../vendor/README.md) |
+| Window, UI helpers, PDF (Rust desktop apps) | `nodalia-*` crates on `nodalia/libs` in `getnodalia/foundation` | generated from the upstream mirror; see [vendor/README.md](../vendor/README.md) |
+| Document links and text decoding | [docpath](../crates/docpath) and [codepage](../crates/codepage) | Independent 1.0 implementations. Use the [Rust starter](../templates/rust-app/) for new consumers |
+| XML, localization, font builds and web integration | [xml](../crates/xml), [i18n](../crates/i18n), [fonts-build](../crates/fonts-build), [web-api](../crates/web-api), [web-host](../crates/web-host) | Check the target and feature set before migrating existing consumers |
 | Fonts build input | `nodalia/fonts` in `getnodalia/foundation` (`NODALIA_FONTS_DIR`) | never committed into app repositories |
 | Translations build input | `nodalia/i18n` in `getnodalia/foundation` (`NODALIA_I18N_DIR`) | pinned per app by `nodalia-i18n.rev` |
 | Enterprise libraries (audit log now; identity, organizations, event schema, blob store planned) | `nodalia-*` crates on `nodalia/enterprise` in `getnodalia/foundation` | hand-written, not generated; consumed by git rev; design in [status/enterprise-infrastructure.md](../status/enterprise-infrastructure.md) |
@@ -27,3 +29,16 @@ Not created, and why:
 
 Shared code never depends on an app, and no two shared repositories depend on each other in a
 cycle.
+
+## Moving a consumer
+
+A package name alone cannot identify its implementation. Check the version and Git revision in
+`Cargo.lock`. The 0.x packages on `nodalia/libs` and the 1.0 workspace in `crates/` can share a name.
+Use the full commit from the reviewed Foundation tree. Keep unrelated pins in place.
+
+Run `cargo tree --workspace --target all -i nodalia-docpath` (or the package being moved).
+If multiple versions appear, inspect each with its own package ID. A workspace dependency changes
+only consumers inheriting that entry. A library pinned elsewhere may still introduce the old
+implementation, and types from the two versions are distinct. Check the graph again after the
+change, review the lockfile diff and run the app's gate and the relevant
+[contract tests](../rewrites/). Report both versions if both remain.
