@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Base64 for embedded images, file data and font manifests.
 //!
-//! Use [`decode`] for new formats. Only the file and command protocols that already
-//! accept a wider alphabet should call [`decode_compat`]. Neither parses a data URL.
+//! Use [`decode`] for new formats. Existing commands use [`decode_compat`] or, where
+//! padding can occur inside the payload, [`decode_legacy_file`]. Strip data URLs at the caller.
 //!
 //! ```
 //! let mut uri = String::from("data:image/png;base64,");
@@ -61,27 +61,42 @@ pub fn decode(text: &str) -> Option<Vec<u8>> {
     if text.len() - body.len() > 2 {
         return None;
     }
-    unpack(body, false)
+    unpack(body, Syntax::Canonical)
 }
 
-/// Read the historical command syntax used by Forja and Lámina. The two alphabets
+/// Read the historical command syntax used by Lámina. The two alphabets
 /// may mix. Space, CR and LF are ignored, even between trailing padding characters.
 /// Padding is optional and unused bits are ignored. Tabs and data after padding fail.
 pub fn decode_compat(text: &str) -> Option<Vec<u8>> {
-    unpack(text.trim_end_matches(['=', ' ', '\r', '\n']), true)
+    unpack(text.trim_end_matches(['=', ' ', '\r', '\n']), Syntax::Command)
 }
 
-fn unpack(body: &str, compat: bool) -> Option<Vec<u8>> {
+/// Read legacy Forja drawing and script payloads. Both alphabets are accepted.
+/// Ignore spaces, CR, LF and `=` anywhere. Discard a lone final sextet, but
+/// still validate every character, including the discarded one.
+pub fn decode_legacy_file(text: &str) -> Option<Vec<u8>> {
+    unpack(text, Syntax::LegacyFile)
+}
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Syntax {
+    Canonical,
+    Command,
+    LegacyFile,
+}
+
+fn unpack(body: &str, syntax: Syntax) -> Option<Vec<u8>> {
     let mut bytes = Vec::with_capacity(body.len() / 4 * 3 + 2);
     let mut remaining = 0;
     let mut carry = 0_u8;
     for ch in body.bytes() {
         let mut digit = INDEX[usize::from(ch)];
         if digit == INVALID {
-            if !compat {
+            if syntax == Syntax::Canonical {
                 return None;
             }
             digit = match ch {
+                b'=' if syntax == Syntax::LegacyFile => continue,
                 b'-' => 62,
                 b'_' => 63,
                 b' ' | b'\r' | b'\n' => continue,
@@ -98,5 +113,9 @@ fn unpack(body: &str, compat: bool) -> Option<Vec<u8>> {
             carry = if remaining == 0 { 0 } else { digit << (8 - remaining) };
         }
     }
-    (remaining != 6 && (compat || carry == 0)).then_some(bytes)
+    match syntax {
+        Syntax::Canonical if carry != 0 => None,
+        Syntax::Canonical | Syntax::Command if remaining == 6 => None,
+        _ => Some(bytes),
+    }
 }
