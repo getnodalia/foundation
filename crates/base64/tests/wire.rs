@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Wire formats shared by image exports and binary commands.
 
-use nodalia_base64::{append, decode, decode_compat, encode};
+use nodalia_base64::{append, decode, decode_compat, decode_legacy_file, encode};
 
 #[test]
 fn standard_text_and_binary() {
@@ -20,6 +20,7 @@ fn standard_text_and_binary() {
         assert_eq!(encode(bytes), text);
         assert_eq!(decode(text).as_deref(), Some(bytes));
         assert_eq!(decode_compat(text).as_deref(), Some(bytes));
+        assert_eq!(decode_legacy_file(text).as_deref(), Some(bytes));
     }
 }
 
@@ -56,5 +57,19 @@ fn command_compatibility_is_explicit() {
     assert_eq!(decode_compat("==="), Some(vec![]));
     for text in ["A", "A===", "AAAAA", "Zg==A", "Zm=v", "Zm9v\t", "Zm9v!", "é", "data:base64,Zm9v"] {
         assert_eq!(decode_compat(text), None, "{text:?}");
+    }
+}
+
+#[test]
+fn legacy_files_ignore_inner_padding_and_incomplete_final_symbols() {
+    for text in ["Z=m 9\nv\r", "Zm9vZ", "=Z=m=9=v=", "Zm9v=Z"] {
+        assert_eq!(decode_legacy_file(text).as_deref(), Some(&b"foo"[..]));
+        assert_eq!(decode_compat(text), None);
+        assert_eq!(decode(text), None);
+    }
+    assert_eq!(decode_legacy_file("A"), Some(vec![]));
+    assert_eq!(decode_legacy_file("+_=8"), Some(vec![251, 255]));
+    for text in ["Zm9v\t", "Zm9v!", "Zm9v=!", "Aé", "Zg=!"] {
+        assert_eq!(decode_legacy_file(text), None);
     }
 }
