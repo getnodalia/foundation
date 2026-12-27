@@ -564,15 +564,11 @@ impl<'a, 'i> Reader<'a, 'i> {
                         None => written.to_string(),
                     };
                 }
-                let (prefix, local) = split(written);
-                let uri = self.ns.uri(prefix);
-                let chosen = canonical
-                    .element
-                    .and_then(|hook| hook(&NsName { prefix, uri: uri.unwrap_or(""), local, parent: self.names.last().map(String::as_str) }));
-                match chosen.or_else(|| uri.map(|uri| canonical.prefix(uri))) {
-                    Some(prefix) => join(prefix, local),
-                    None => local.to_string(),
-                }
+                let (alias, local) = split(written);
+                let Some(uri) = self.ns.uri(alias) else { return local.to_string() };
+                let prefix = canonical.prefix(uri);
+                let name = NsName { prefix, uri, local, parent: self.names.last().map(String::as_str) };
+                join(canonical.element.and_then(|hook| hook(&name)).unwrap_or(prefix), local)
             }
         }
     }

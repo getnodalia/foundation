@@ -20,7 +20,7 @@ pub enum Names<'a> {
 
 /// An element name as it is resolved, for [`Canonical::element`].
 pub struct NsName<'s> {
-    /// The prefix in the file, or "".
+    /// The prefix assigned by [`Canonical::prefix`] to this URI, independent of the file’s spelling.
     pub prefix: &'s str,
     /// The namespace, or "".
     pub uri: &'s str,
