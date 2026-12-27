@@ -8,6 +8,7 @@ A token is inherited when it sits inside a run of `tokens` tokens that also appe
 Renaming, reformatting and rewriting comments therefore leave the figure as it was.
 
     provenance.py report --cache DIR            measure every component, write status/provenance*
+    provenance.py consumers APP/Cargo.lock ...  inspect Foundation pins and remaining 0.x callers
     provenance.py render                        rewrite the documents from the recorded figures
     provenance.py check --app NAME --repo DIR   fail if a change adds inherited code (CI)
 
@@ -280,6 +281,86 @@ def is_own(config: Config, package: dict) -> bool:
     """
     major = package.get("version", "0").split(".")[0]
     return package["name"] in config.own.get("crates", []) and major != "0"
+
+
+def pinned_to(package: dict, repo: str) -> bool:
+    """A full Git revision from this repository, resolved to the same commit."""
+    url = f"git+https://github.com/getnodalia/{repo}?rev="
+    source = package.get("source", "")
+    return source.startswith(url) and bool(re.fullmatch(r"([0-9a-f]{40})#\1", source[len(url):]))
+
+
+def consumer_state(entries: list[dict], targets: list[dict], old: list[dict]) -> str:
+    if len(targets) + len(old) != len(entries):
+        return "unverified"
+    if len(targets) > 1:
+        return "mixed"
+    if not targets:
+        return "legacy" if all(pinned_to(p, "foundation") for p in old) else "unverified"
+    if not old:
+        return "foundation"
+    if any(pinned_to(p, "foundation") for p in old):
+        return "mixed"
+    target = targets[0]
+    if (len(old) == 1 and pinned_to(old[0], "nodalia-design")
+            and old[0].get("dependencies") == [f"{target['name']} {target['version']}"]):
+        return "via-compat"
+    return "unverified"
+
+
+def consumer_rows(config: Config, packages: list[dict]) -> list[dict]:
+    """One row per shared crate in this lockfile. Never join packages across apps."""
+    users: dict[str, set[str]] = {}
+    groups: dict[str, list[dict]] = {}
+    tracked = set(config.own["crates"])
+    for package in packages:
+        if package["name"] in tracked:
+            groups.setdefault(package["name"], []).append(package)
+        for dependency in package.get("dependencies", []):
+            name = dependency.partition(" ")[0]
+            if name in tracked:
+                users.setdefault(dependency, set()).add(package["name"])
+
+    rows = []
+    for name, entries in sorted(groups.items()):
+        targets = [p for p in entries if re.match(r"[1-9][0-9]*\.", p["version"]) and pinned_to(p, "foundation")]
+        old = [p for p in entries if p["version"].startswith("0.")]
+        callers: set[str] = set()
+        for package in old:
+            # Cargo omits version and source when the shorter ID is unique.
+            versioned = f"{name} {package['version']}"
+            for key in (name, versioned, f"{versioned} ({package.get('source', '').partition('#')[0]})"):
+                callers.update(users.get(key, ()))
+
+        rows.append({
+            "name": name, "state": consumer_state(entries, targets, old), "old_callers": sorted(callers),
+            "pins": sorted({p["source"].partition("#")[2] for p in targets}),
+        })
+    return rows
+
+
+def consumers(args: argparse.Namespace) -> int:
+    config = Config()
+    results = {}
+    for path in args.locks:
+        try:
+            packages = tomllib.loads(path.read_text(encoding="utf-8")).get("package")
+            if not isinstance(packages, list) or not packages:
+                raise ValueError("no packages in lockfile")
+            results[str(path)] = consumer_rows(config, packages)
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
+            print(f"{path}: {error}", file=sys.stderr)
+            return 2
+    if args.json:
+        print(json.dumps(results, indent=2, sort_keys=True))
+    else:
+        for path, rows in results.items():
+            print(path)
+            for row in rows:
+                callers = ", ".join(row["old_callers"]) or "-"
+                pins = ", ".join(pin[:12] for pin in row["pins"]) or "-"
+                print(f"  {row['name']:<25} {row['state']:<12} {pins}   0.x callers: {callers}")
+    return 0
 
 
 def own_dependencies(config: Config, packages: list[dict]) -> dict[str, str]:
@@ -631,6 +712,10 @@ def main(argv: list[str] | None = None) -> int:
     one.add_argument("--allowance", type=int, default=150)
     one.add_argument("--share", type=float, default=0.02)
     one.set_defaults(run=check)
+    inventory = commands.add_parser("consumers", help="inspect shared crate versions and 0.x callers offline")
+    inventory.add_argument("locks", nargs="+", type=Path, metavar="Cargo.lock")
+    inventory.add_argument("--json", action="store_true", help="include full Foundation commit IDs")
+    inventory.set_defaults(run=consumers)
     every = commands.add_parser("report", help="measure every component and write status/")
     every.add_argument("--cache", required=True)
     every.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) // 2))
