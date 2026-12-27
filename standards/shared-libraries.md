@@ -8,6 +8,7 @@ has no better home. Today:
 | Design tokens, widgets, icons, fonts | `getnodalia/nodalia-design` | packages per toolkit (see [ndl.md](ndl.md)) |
 | Update check and update dialog | `nodalia-design/packages/update` (`nodalia-update` crate) | one contract for every app's updater |
 | Window, UI helpers, PDF (Rust desktop apps) | `nodalia-*` crates on `nodalia/libs` in `getnodalia/foundation` | generated from the upstream mirror; see [vendor/README.md](../vendor/README.md) |
+| Embedded images, file data and font manifests | [base64](../crates/base64) | Use the standard padded codec for new formats. Only existing command protocols use `decode_compat`. Keep MIME for mail and multipart messages. |
 | Document links and text decoding | [docpath](../crates/docpath) and [codepage](../crates/codepage) | Independent 1.0 implementations. Use the [Rust starter](../templates/rust-app/) for new consumers |
 | XML, localization, font builds and web integration | [xml](../crates/xml), [i18n](../crates/i18n), [fonts-build](../crates/fonts-build), [web-api](../crates/web-api), [web-host](../crates/web-host) | Check the target and feature set before migrating existing consumers |
 | Fonts build input | `nodalia/fonts` in `getnodalia/foundation` (`NODALIA_FONTS_DIR`) | never committed into app repositories |

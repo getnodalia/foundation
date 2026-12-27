@@ -12,6 +12,7 @@ repository.workspace = true
 subset = ["dep:skera", "dep:skrifa", "dep:sha2"]
 
 [dependencies]
+nodalia-base64 = { path = "../base64" }
 sha2 = { version = "0.10", optional = true }
 skera = { version = "0.8", optional = true }
 skrifa = { version = "0.48", optional = true }

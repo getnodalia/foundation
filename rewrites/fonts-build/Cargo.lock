@@ -110,9 +110,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
+name = "nodalia-base64"
+version = "1.0.0"
+
+[[package]]
 name = "nodalia-fonts-build"
 version = "1.0.0"
 dependencies = [
+ "nodalia-base64",
  "sha2",
  "skera",
  "skrifa",

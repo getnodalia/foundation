@@ -1,0 +1,60 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
+//! Wire formats shared by image exports and binary commands.
+
+use nodalia_base64::{append, decode, decode_compat, encode};
+
+#[test]
+fn standard_text_and_binary() {
+    let inputs: &[(&[u8], &str)] = &[
+        (b"", ""),
+        (b"f", "Zg=="),
+        (b"fo", "Zm8="),
+        (b"foo", "Zm9v"),
+        (b"foob", "Zm9vYg=="),
+        (b"fooba", "Zm9vYmE="),
+        (b"foobar", "Zm9vYmFy"),
+        (&[251, 255, 255], "+///"),
+        (&[251, 255], "+/8="),
+    ];
+    for &(bytes, text) in inputs {
+        assert_eq!(encode(bytes), text);
+        assert_eq!(decode(text).as_deref(), Some(bytes));
+        assert_eq!(decode_compat(text).as_deref(), Some(bytes));
+    }
+}
+
+#[test]
+fn append_preserves_prefix_and_does_not_wrap() {
+    let mut buffer = String::from("src=");
+    append(&mut buffer, &[]);
+    append(&mut buffer, &[0; 301]);
+    assert_eq!(buffer, format!("src={}==", "A".repeat(402)));
+}
+
+#[test]
+fn all_two_byte_tails_round_trip() {
+    for word in 0..=u16::MAX {
+        let bytes = word.to_be_bytes();
+        let text = encode(&bytes);
+        assert_eq!(decode(&text).as_deref(), Some(bytes.as_slice()));
+        assert_eq!(decode_compat(text.trim_end_matches('=')).as_deref(), Some(bytes.as_slice()));
+    }
+}
+
+#[test]
+fn canonical_form_rejects_nonzero_tail_bits_and_command_extensions() {
+    for text in ["Zh==", "Zm9=", "Zg", "Zg======", "Zm9v\n", "AA  ", "____", "-///", "====", "=AAA", "Zg==AA=="] {
+        assert_eq!(decode(text), None, "{text:?}");
+    }
+}
+
+#[test]
+fn command_compatibility_is_explicit() {
+    assert_eq!(decode_compat(" -_8=\n= \r"), Some(vec![251, 255]));
+    assert_eq!(decode_compat("+_8"), Some(vec![251, 255]));
+    assert_eq!(decode_compat("Z h\r == \n="), Some(vec![102]));
+    assert_eq!(decode_compat("==="), Some(vec![]));
+    for text in ["A", "A===", "AAAAA", "Zg==A", "Zm=v", "Zm9v\t", "Zm9v!", "é", "data:base64,Zm9v"] {
+        assert_eq!(decode_compat(text), None, "{text:?}");
+    }
+}
