@@ -400,6 +400,7 @@ impl<'a, 'i> Reader<'a, 'i> {
         self.raw.clear();
         let mut written = 0;
         let empty = loop {
+            let separator = i;
             i = self.skip_space(i);
             match self.byte(i) {
                 None => return Err(syntax(self.start, "a tag is not closed")),
@@ -409,6 +410,9 @@ impl<'a, 'i> Reader<'a, 'i> {
                     break true;
                 }
                 Some(_) => {}
+            }
+            if self.opts.strict && i == separator {
+                return Err(syntax(i, "missing space before an attribute"));
             }
             written += 1;
             if written > self.opts.limits.max_attrs {
@@ -591,13 +595,20 @@ impl<'a, 'i> Reader<'a, 'i> {
         }
     }
 
+    // Keep source ranges and resolved attributes in lockstep even when a caller
+    // drops namespace declarations. Values in RawAttr exclude both delimiters.
+    fn visible_attrs(&self) -> impl Iterator<Item = &RawAttr> {
+        self.raw.iter().filter(|a| self.opts.ns_decls || declared_prefix(&self.str(a.name.0, a.name.1)).is_none())
+    }
+
+    pub fn attribute_spans(&self) -> impl Iterator<Item = std::ops::Range<usize>> {
+        self.visible_attrs().map(|a| a.name.0..a.value.1 + 1)
+    }
+
     fn resolve_attrs(&self, element: &str) -> Result<Vec<(String, String)>, Error> {
         let mut attrs = Vec::with_capacity(self.raw.len());
-        for attr in &self.raw {
+        for attr in self.visible_attrs() {
             let written = self.str(attr.name.0, attr.name.1);
-            if !self.opts.ns_decls && declared_prefix(&written).is_some() {
-                continue;
-            }
             let name = self.attr_name(&written);
             let (mut value, _) = self.cook(attr.value.0, attr.value.1, true)?;
             if let Names::Canonical(canonical) = self.opts.names

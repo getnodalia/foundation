@@ -185,3 +185,43 @@ fn events_have_no_node_limit_but_keep_depth() {
     assert!(all_events(Options::default().with_limits(limits), doc.as_bytes()).is_ok());
     assert_eq!(all_events(Options::default().with_limits(limits), b"<a><b><c/></b></a>"), Err(Error::TooDeep(2)));
 }
+
+#[test]
+fn attribute_spans_keep_the_source_spelling_and_follow_visible_names() {
+    let doc = "\u{feff}<p:á xmlns:p='urn:x' p:t\t= 'a>é&amp;\"' xmlns='urn:y' k=\"\"/>";
+    for options in [Options::default().strict(), Options::local().strict()] {
+        let mut events = options.events(doc.as_bytes());
+        assert_eq!(events.attribute_spans().count(), 0);
+        let attrs = match events.next().expect("start") {
+            Some(Event::Start { attrs, .. }) => attrs,
+            other => panic!("missing start: {other:?}"),
+        };
+        let fields: Vec<_> = events.attribute_spans().map(|span| &doc[span]).collect();
+        assert_eq!(fields.len(), attrs.len());
+        if options.ns_decls {
+            assert_eq!(fields, ["xmlns:p='urn:x'", "p:t\t= 'a>é&amp;\"'", "xmlns='urn:y'", "k=\"\""]);
+        } else {
+            assert_eq!(fields, ["p:t\t= 'a>é&amp;\"'", "k=\"\""]);
+            assert_eq!(attrs[0], ("t".into(), "a>é&\"".into()));
+        }
+        assert!(matches!(events.next(), Ok(Some(Event::End { .. }))));
+        assert_eq!(events.attribute_spans().count(), 0);
+        assert_eq!(events.next(), Ok(None));
+        assert_eq!(events.attribute_spans().count(), 0);
+    }
+}
+
+#[test]
+fn no_stale_ranges_after_text_or_partial_tags() {
+    let mut events = Options::default().strict().events(b"<root id='x'>ab<tag a='1'b='2'/>");
+    assert!(matches!(events.next(), Ok(Some(Event::Start { .. }))));
+    assert_eq!(events.attribute_spans().count(), 1);
+    assert_eq!(events.next(), Ok(Some(Event::Text("ab".into()))));
+    assert_eq!(events.attribute_spans().count(), 0);
+    assert!(events.next().is_err());
+    assert_eq!(events.attribute_spans().count(), 0);
+    assert_eq!(events.next(), Ok(None));
+    let mut loose = Options::default().events(b"<r bare y='2'/>");
+    assert!(matches!(loose.next(), Ok(Some(Event::Start { .. }))));
+    assert_eq!(loose.attribute_spans().next(), Some(8..13));
+}
