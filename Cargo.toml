@@ -155,7 +155,7 @@ nodalia-pst = { path = "crates/pst" }
 nodalia-quit = { path = "crates/quit" }
 nodalia-rtf = { path = "crates/rtf" }
 nodalia-raw = { path = "crates/raw" }
-nodalia-sheet = { path = "crates/sheet" }
+nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "193e6f9096f6e3662bd0a4afe96cc72f748219bc", version = "=1.0.0" }
 nodalia-sketch = { path = "crates/sketch" }
 nodalia-settings = { path = "crates/settings" }
 nodalia-sound-format = { path = "crates/sound-format" }
