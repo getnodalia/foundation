@@ -81,28 +81,11 @@ pub(crate) fn put(web: &Path, relative: &Path, bytes: &[u8], modified: Option<Sy
     Ok(to)
 }
 
-/// Standard base64 with padding (RFC 4648).
-fn base64(bytes: &[u8]) -> String {
-    const ALPHABET: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
-    let mut out = String::with_capacity(bytes.len().div_ceil(3) * 4);
-    for chunk in bytes.chunks(3) {
-        let mut group = [0; 4];
-        for (slot, &byte) in group.iter_mut().skip(1).zip(chunk) {
-            *slot = byte;
-        }
-        let group = u32::from_be_bytes(group);
-        for place in 0..4 {
-            let sextet = (group >> (18 - 6 * place)) & 63;
-            let letter = if place <= chunk.len() { ALPHABET.get(sextet as usize).copied().unwrap_or(b'A') } else { b'=' };
-            out.push(char::from(letter));
-        }
-    }
-    out
-}
-
 /// A Subresource Integrity value from a SHA-256.
 pub(crate) fn integrity(hash: &[u8]) -> String {
-    format!("sha256-{}", base64(hash))
+    let mut value = String::from("sha256-");
+    nodalia_base64::append(&mut value, hash);
+    value
 }
 
 /// The integrity value of a manifest's hexadecimal SHA-256, or nothing if it is not one.

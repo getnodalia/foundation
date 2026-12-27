@@ -480,6 +480,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-base64"
+version = "1.0.0"
+
+[[package]]
 name = "nodalia-codepage"
 version = "1.0.0"
 
@@ -491,6 +495,7 @@ version = "1.0.0"
 name = "nodalia-fonts-build"
 version = "1.0.0"
 dependencies = [
+ "nodalia-base64",
  "sha2",
  "skera",
  "skrifa",
