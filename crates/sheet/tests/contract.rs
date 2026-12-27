@@ -19,33 +19,14 @@ fn every_column_round_trips_at_both_row_limits() {
 
 #[test]
 fn prefix_is_bounded_and_keeps_utf8_suffix() {
-    assert_eq!(
-        CellRef::parse_prefix("$xfD$1048576→A1"),
-        Some((CellRef::new(MAX_ROWS - 1, MAX_COLS - 1), "→A1"))
-    );
+    assert_eq!(CellRef::parse_prefix("$xfD$1048576→A1"), Some((CellRef::new(MAX_ROWS - 1, MAX_COLS - 1), "→A1")));
     assert_eq!(CellRef::parse("a0000001"), Some(CellRef::default()));
-    for token in [
-        "A00000001",
-        "A0",
-        "XFE1",
-        "A1048577",
-        "A١",
-        "Σ3",
-        "AA$$2",
-        "AA-1",
-        "A+$1",
-        "ABCD2",
-        "$$C3",
-        "B$",
-    ] {
+    for token in ["A00000001", "A0", "XFE1", "A1048577", "A١", "Σ3", "AA$$2", "AA-1", "A+$1", "ABCD2", "$$C3", "B$"] {
         assert_eq!(CellRef::parse_prefix(token), None, "{token}");
     }
     assert_eq!(CellRef::parse("A1:B2"), None);
     assert_eq!(CellRef::parse_prefix(&"A".repeat(1_000_000)), None);
-    assert_eq!(
-        CellRef::parse_prefix(&format!("A{}", "0".repeat(1_000_000))),
-        None
-    );
+    assert_eq!(CellRef::parse_prefix(&format!("A{}", "0".repeat(1_000_000))), None);
 }
 
 #[test]
@@ -56,25 +37,10 @@ fn selections_normalize_independent_axes() {
     assert_eq!(area.count(), 16);
     assert!(area.contains(CellRef::new(4, 3)));
     assert!(!area.contains(CellRef::new(5, 3)));
-    assert_eq!(
-        Range::parse("a1:A1").map(|r| r.to_string()),
-        Some("A1".into())
-    );
+    assert_eq!(Range::parse("a1:A1").map(|r| r.to_string()), Some("A1".into()));
     assert_eq!(Range::parse("$XFD:A").map(|r| r.count()), Some(1u64 << 34));
     assert_eq!(Range::parse("3:$2").map(|r| r.a1()), Some("A2:XFD3".into()));
-    for bad in [
-        "A1:2",
-        "A1:C",
-        "A1:A1:B2",
-        "A:",
-        "0:1",
-        "1:1048577",
-        "XFE:A",
-        " A : B ",
-        "A1 :B2",
-        ":B2",
-        "$1",
-    ] {
+    for bad in ["A1:2", "A1:C", "A1:A1:B2", "A:", "0:1", "1:1048577", "XFE:A", " A : B ", "A1 :B2", ":B2", "$1"] {
         assert_eq!(Range::parse(bad), None, "{bad}");
     }
 }
@@ -83,10 +49,7 @@ fn selections_normalize_independent_axes() {
 fn public_fields_cannot_make_area_arithmetic_wrap() {
     let end = CellRef::new(u32::MAX, u32::MAX);
     assert_eq!(end.a1(), "MWLQKWV4294967296");
-    let empty = Range {
-        first: end,
-        last: CellRef::default(),
-    };
+    let empty = Range { first: end, last: CellRef::default() };
     assert_eq!(empty.count(), 0);
     assert!(!empty.contains(end));
     assert_eq!(Range::new(empty.last, end).count(), u64::MAX);
@@ -94,31 +57,12 @@ fn public_fields_cannot_make_area_arithmetic_wrap() {
 
 #[test]
 fn names_in_formula_context() {
-    for literal in [
-        "XFE1", "A1048577", "_x", "α.β", "東京", "Sheet1", "RC1x", "Data_2",
-    ] {
+    for literal in ["XFE1", "A1048577", "_x", "α.β", "東京", "Sheet1", "RC1x", "Data_2"] {
         assert_eq!(quote_sheet(literal), literal);
     }
-    for ambiguous in [
-        "",
-        "1st",
-        "RC",
-        "c",
-        "R0C0",
-        "r12c",
-        "R",
-        "RC2",
-        "C1048577",
-        "True",
-        "FALSE",
-        "A1",
-        "XFD1048576",
-        "1.2",
-        "a-b",
-        "a b",
-        "a!b",
-        ".x",
-    ] {
+    for ambiguous in
+        ["", "1st", "RC", "c", "R0C0", "r12c", "R", "RC2", "C1048577", "True", "FALSE", "A1", "XFD1048576", "1.2", "a-b", "a b", "a!b", ".x"]
+    {
         assert!(sheet_needs_quotes(ambiguous), "{ambiguous}");
     }
     assert_eq!(quote_sheet("L'été d'Ana"), "'L''été d''Ana'");

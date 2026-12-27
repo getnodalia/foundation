@@ -76,12 +76,7 @@ fn row_index(text: &str) -> Option<u32> {
 // Only consume ASCII bytes. The cut is always on a character boundary,
 // and an oversized token fails without scanning the rest of the formula.
 fn token(s: &str, limit: usize, accept: fn(&u8) -> bool) -> Option<(&str, &str)> {
-    let len = s
-        .as_bytes()
-        .iter()
-        .take(limit + 1)
-        .take_while(|b| accept(b))
-        .count();
+    let len = s.as_bytes().iter().take(limit + 1).take_while(|b| accept(b)).count();
     (1..=limit).contains(&len).then(|| s.split_at(len))
 }
 
@@ -95,10 +90,7 @@ impl CellRef {
     pub fn parse_prefix(s: &str) -> Option<(Self, &str)> {
         let (letters, rest) = token(unanchor(s), 3, u8::is_ascii_alphabetic)?;
         let (digits, suffix) = token(unanchor(rest), 7, u8::is_ascii_digit)?;
-        Some((
-            Self::new(row_index(digits)?, col_from_letters(letters)?),
-            suffix,
-        ))
+        Some((Self::new(row_index(digits)?, col_from_letters(letters)?), suffix))
     }
 
     /// Parse a whole A1 address. Absolute markers do not affect its position.
@@ -141,10 +133,7 @@ pub struct Range {
 impl Range {
     /// Normalize both axes independently, including diagonal selections.
     pub fn new(a: CellRef, b: CellRef) -> Self {
-        Self {
-            first: CellRef::new(a.row.min(b.row), a.col.min(b.col)),
-            last: CellRef::new(a.row.max(b.row), a.col.max(b.col)),
-        }
+        Self { first: CellRef::new(a.row.min(b.row), a.col.min(b.col)), last: CellRef::new(a.row.max(b.row), a.col.max(b.col)) }
     }
 
     /// Parse one cell, a pair of cells, or entire columns or rows.
@@ -159,23 +148,16 @@ impl Range {
         }
         let (start, end) = (unanchor(a), unanchor(b));
         let (left, right) = if let Some(col) = col_from_letters(start) {
-            (
-                CellRef::new(0, col),
-                CellRef::new(MAX_ROWS - 1, col_from_letters(end)?),
-            )
+            (CellRef::new(0, col), CellRef::new(MAX_ROWS - 1, col_from_letters(end)?))
         } else {
-            (
-                CellRef::new(row_index(start)?, 0),
-                CellRef::new(row_index(end)?, MAX_COLS - 1),
-            )
+            (CellRef::new(row_index(start)?, 0), CellRef::new(row_index(end)?, MAX_COLS - 1))
         };
         Some(Self::new(left, right))
     }
 
     /// Test membership, including the edges.
     pub fn contains(&self, c: CellRef) -> bool {
-        (self.first.row..=self.last.row).contains(&c.row)
-            && (self.first.col..=self.last.col).contains(&c.col)
+        (self.first.row..=self.last.row).contains(&c.row) && (self.first.col..=self.last.col).contains(&c.col)
     }
 
     /// Whether both corners identify the same cell.
@@ -225,9 +207,7 @@ pub fn sheet_needs_quotes(name: &str) -> bool {
     name.is_empty()
         || name.starts_with('.')
         || name.as_bytes().first().is_some_and(u8::is_ascii_digit)
-        || name
-            .chars()
-            .any(|c| !c.is_alphanumeric() && !matches!(c, '_' | '.'))
+        || name.chars().any(|c| !c.is_alphanumeric() && !matches!(c, '_' | '.'))
         || name.eq_ignore_ascii_case("true")
         || name.eq_ignore_ascii_case("false")
         || axis_label(name)

@@ -90,55 +90,11 @@ macro_rules! choices {
     };
 }
 
-choices!(
-    Visibility,
-    "Sheet tab visibility.",
-    Visible,
-    Visible,
-    Hidden,
-    VeryHidden
-);
-choices!(
-    Underline,
-    "Underline stroke and accounting mode.",
-    None,
-    None,
-    Single,
-    Double,
-    SingleAccounting,
-    DoubleAccounting
-);
-choices!(
-    Script,
-    "Baseline position of a text run.",
-    Baseline,
-    Baseline,
-    Superscript,
-    Subscript
-);
-choices!(
-    HAlign,
-    "Horizontal placement within the cell.",
-    General,
-    General,
-    Left,
-    Center,
-    Right,
-    Fill,
-    Justify,
-    CenterAcross,
-    Distributed
-);
-choices!(
-    VAlign,
-    "Vertical placement within the cell.",
-    Bottom,
-    Top,
-    Center,
-    Bottom,
-    Justify,
-    Distributed
-);
+choices!(Visibility, "Sheet tab visibility.", Visible, Visible, Hidden, VeryHidden);
+choices!(Underline, "Underline stroke and accounting mode.", None, None, Single, Double, SingleAccounting, DoubleAccounting);
+choices!(Script, "Baseline position of a text run.", Baseline, Baseline, Superscript, Subscript);
+choices!(HAlign, "Horizontal placement within the cell.", General, General, Left, Center, Right, Fill, Justify, CenterAcross, Distributed);
+choices!(VAlign, "Vertical placement within the cell.", Bottom, Top, Center, Bottom, Justify, Distributed);
 choices!(
     BorderStyle,
     "Stroke used for a single cell edge.",
