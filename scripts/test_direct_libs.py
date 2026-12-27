@@ -44,6 +44,27 @@ class DirectTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 dl.validate_target("nodalia-xml", root, xml)
 
+    def test_catalog_rejects_directory_and_file_symlinks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data = root / "data"
+            data.mkdir()
+            (data / "direct-libraries.json").write_text("[{}]")
+            status = root / "status"
+            status.symlink_to(data, target_is_directory=True)
+            with self.assertRaises(ValueError):
+                dl.catalog(root)
+            status.unlink()
+            status.mkdir()
+            (status / "direct-libraries.json").symlink_to(data / "direct-libraries.json")
+            with self.assertRaises(ValueError):
+                dl.catalog(root)
+
+    def test_input_ids_are_full_revisions_only(self):
+        for value in (None, "", "HEAD", "--help", "a" * 40 + "\n", "../other"):
+            with self.assertRaises(ValueError):
+                dl.revision(value)
+
     def test_snapshot_chain_preserves_tree_index_and_working_copy(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -69,13 +90,19 @@ class DirectTests(unittest.TestCase):
             first = dl.snapshot(repo, base, pins)
             second = dl.snapshot(repo, base, pins, first)
             self.assertEqual(dl.snapshot(repo, base, pins, first, second), second)
-            catalog = repo / "catalog.json"
+            (repo / "status").mkdir()
+            catalog = repo / "status/direct-libraries.json"
             rows = [dict(source=base, pins=pins, commit=c) for c in (first, second)]
             catalog.write_text(json.dumps(rows))
-            self.assertEqual(dl.verify_catalog(repo, catalog), 2)
+            self.assertEqual(dl.verify_catalog(repo, dl.catalog(repo)), second)
+            with self.assertRaises(ValueError):
+                dl.generate_last(repo, rows)
+            rows[-1]["commit"] = None
+            rows[-1]["commit"] = dl.generate_last(repo, rows)
+            self.assertEqual(dl.verify_catalog(repo, rows), rows[-1]["commit"])
             catalog.write_text(json.dumps(rows[::-1]))
             with self.assertRaises(ValueError):
-                dl.verify_catalog(repo, catalog)
+                dl.verify_catalog(repo, dl.catalog(repo))
             self.assertEqual(git("show", second + ":NOTICE"), "credits")
             self.assertEqual(git("show", ":NOTICE"), "staged")
             self.assertEqual((repo / "NOTICE").read_text(), "unstaged")

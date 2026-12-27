@@ -14,12 +14,13 @@ import subprocess
 import tomllib
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/getnodalia/foundation"
 NAMES = {"nodalia-fonts-build", "nodalia-i18n", "nodalia-xml", "nodalia-codepage"}
 
 
 def revision(value: str) -> str:
-    if not re.fullmatch("[0-9a-f]{40}", value):
+    if not isinstance(value, str) or not re.fullmatch("[0-9a-f]{40}", value):
         raise ValueError(f"expected a full commit ID, got {value!r}")
     return value
 
@@ -54,7 +55,7 @@ def render(source: bytes, pins: dict[str, str]) -> bytes:
 
 
 def git(repo: Path, *args: str, data: bytes | None = None) -> bytes:
-    return subprocess.run(["git", "-C", str(repo), *args], input=data, stdout=subprocess.PIPE,
+    return subprocess.run(["git", *args], cwd=repo, input=data, stdout=subprocess.PIPE,
                           check=True).stdout
 
 
@@ -62,7 +63,7 @@ def snapshot(repo: Path, source: str, pins: dict[str, str], previous: str | None
              verify: str | None = None) -> str:
     """No checkout or index. Verification compares the complete tree and parent list."""
     parents = [revision(source)]
-    if previous:
+    if previous is not None:
         parents.append(revision(previous))
     if pins.keys() - NAMES:
         raise ValueError("unsupported package")
@@ -75,7 +76,7 @@ def snapshot(repo: Path, source: str, pins: dict[str, str], previous: str | None
     root = next(entry for entry in entries if entry.endswith(b"\tCargo.toml"))
     if not root.startswith(b"100644 blob "):
         raise ValueError("expected a regular root manifest")
-    if verify:
+    if verify is not None:
         obj = revision(verify)
         actual = git(repo, "show", "-s", "--format=%P", obj).decode().split()
         if actual != parents or git(repo, "diff", "--name-only", "-z", source, obj) != b"Cargo.toml\0":
@@ -93,40 +94,47 @@ def snapshot(repo: Path, source: str, pins: dict[str, str], previous: str | None
     return git(repo, "commit-tree", tree, *args, "-m", message).decode().strip()
 
 
-def verify_catalog(repo: Path, path: Path) -> int:
-    """Verify all trees, including the chain keeping older app pins reachable."""
+def catalog(repo: Path) -> list[dict]:
+    """The input is always the tracked file in this checkout."""
+    folder = repo / "status"
+    path = folder / "direct-libraries.json"
+    if folder.is_symlink() or path.is_symlink() or not path.is_file():
+        raise ValueError("expected a regular status/direct-libraries.json in this checkout")
     rows = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(rows, list) or not rows:
         raise ValueError("expected a nonempty snapshot list")
+    return rows
+
+
+def verify_catalog(repo: Path, rows: list[dict]) -> str | None:
+    """Verify all trees, including the chain keeping older app pins reachable."""
     previous = None
     for row in rows:
         commit = revision(row["commit"])
         previous = snapshot(repo, row["source"], row["pins"], previous, commit)
-    return len(rows)
+    return previous
+
+
+def generate_last(repo: Path, rows: list[dict]) -> str:
+    """Only consent to creating an object for an explicitly unpinned final row."""
+    if rows[-1].get("commit", "") is not None:
+        raise ValueError("the last row must contain an explicit null commit")
+    previous = verify_catalog(repo, rows[:-1])
+    return snapshot(repo, rows[-1]["source"], rows[-1]["pins"], previous)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("source", nargs="?")
-    parser.add_argument("--check-catalog", type=Path)
-    parser.add_argument("pins", nargs="*", metavar="NAME=SHA")
-    parser.add_argument("--repo", type=Path, default=Path("."))
-    parser.add_argument("--previous")
-    parser.add_argument("--verify", help="check this existing snapshot instead of creating one")
+    parser.add_argument("--generate-last", action="store_true", help="build the pending final row")
     args = parser.parse_args()
     try:
-        if args.check_catalog:
-            if args.source or args.pins or args.previous or args.verify:
-                parser.error("--check-catalog takes only --repo")
-            print(f"{verify_catalog(args.repo, args.check_catalog)} snapshots verified")
-            return
-        if not args.source or not args.pins:
-            parser.error("provide a source and at least one package pin")
-        pins = dict(pair.split("=", 1) for pair in args.pins)
-        if len(pins) != len(args.pins):
-            parser.error("duplicate dependency")
-        print(snapshot(args.repo, args.source, pins, args.previous, args.verify))
-    except (ValueError, KeyError, subprocess.CalledProcessError) as error:
+        rows = catalog(ROOT)
+        if args.generate_last:
+            print(generate_last(ROOT, rows))
+        else:
+            tip = verify_catalog(ROOT, rows)
+            print(f"{len(rows)} snapshots verified up to {tip}")
+    except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as error:
         parser.error(str(error))
 
 

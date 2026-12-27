@@ -86,13 +86,14 @@ From a Foundation clone with the source, target and derived objects available, v
 tree, parent order and pins of every snapshot without a checkout or index changes.
 
 ```sh
-python3 scripts/direct_libs.py --check-catalog status/direct-libraries.json
+python3 scripts/direct_libs.py
 ```
 
-For another library, prepare an object locally with
-`python3 scripts/direct_libs.py SOURCE nodalia-i18n=I18N_SHA nodalia-fonts-build=FONTS_SHA --previous TIP`.
-Use full commit IDs. Add `--verify OUTPUT` to validate an existing commit. The script does not
-move any branch. Keep the chain fast-forward only and record the mapping when adding a snapshot.
+For another library, append a row to the tracked catalogue with full source and
+dependency commit IDs and a null output commit. Run `python3 scripts/direct_libs.py --generate-last`
+in that checkout. It verifies all older rows before building an object. Record the
+printed commit ID and run verification again. The script does not move any branch.
+Keep the chain fast-forward only.
 
 Move each connected group of packages from the same Git source together to preserve
 type identity. Keep unrelated pins, including PDF backends. Remove a compatibility
