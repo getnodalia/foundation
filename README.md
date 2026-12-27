@@ -8,6 +8,7 @@ profile; this repository holds everything an app needs to build, test and releas
 
 | Path | What |
 |---|---|
+| [Rust app starter](templates/rust-app/) | Create an independent core and CLI with optional document libraries |
 | [`standards/engineering.md`](standards/engineering.md) | Code, tests, reviews, branch protection, by stack |
 | [`standards/ci.md`](standards/ci.md) | The three CI layers, the zero-cost rule, the shared workflows and how to call them |
 | [`standards/security.md`](standards/security.md) | Reporting, secrets, supply chain, repository settings |
