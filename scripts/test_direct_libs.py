@@ -1,0 +1,87 @@
+"""Contract tests for opt-in Foundation library snapshots."""
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts import direct_libs as dl
+
+BASE = b"""# keep this line
+[workspace.dependencies]
+nodalia-xml = { path = "crates/xml" }
+nodalia-i18n = { path = "crates/i18n" }
+"""
+ROOT = b'[workspace]\nmembers = ["xml"]\n[workspace.package]\nversion = "1.0.0"\n'
+XML = b'[package]\nname = "nodalia-xml"\nversion.workspace = true\n'
+
+
+class DirectTests(unittest.TestCase):
+    def test_only_selected_paths_change(self):
+        for newline in (b"\n", b"\r\n"):
+            source = BASE.replace(b"\n", newline)
+            output = dl.render(source, {"nodalia-xml": "1" * 40})
+            self.assertEqual(source.splitlines(True)[:2], output.splitlines(True)[:2])
+            self.assertEqual(source.splitlines(True)[3:], output.splitlines(True)[3:])
+            self.assertIn(b'version = "=1.0.0"', output)
+            self.assertEqual(source.count(newline), output.count(newline))
+
+    def test_rejects_bad_pins_and_unrelated_packages(self):
+        for pins in ({}, {"nodalia-xml": "next"}, {"nodalia-pdf": "a" * 40},
+                     {"nodalia-fonts-build": "a" * 40}):
+            with self.assertRaises(ValueError):
+                dl.render(BASE, pins)
+
+    def test_does_not_drop_features_or_rewrite_a_second_table(self):
+        for data in (BASE.replace(b'"crates/xml"', b'"crates/xml", optional = true'),
+                     BASE + b'[dependencies]\nnodalia-xml = { path = "crates/xml" }\n'):
+            with self.assertRaises(ValueError):
+                dl.render(data, {"nodalia-xml": "2" * 40})
+
+    def test_rejects_wrong_target(self):
+        for root, xml in ((ROOT.replace(b"1.0.0", b"0.1.0"), XML),
+                          (ROOT, XML.replace(b"xml", b"i18n"))):
+            with self.assertRaises(ValueError):
+                dl.validate_target("nodalia-xml", root, xml)
+
+    def test_snapshot_chain_preserves_tree_index_and_working_copy(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            def git(*args):
+                return dl.git(repo, *args).decode().strip()
+            git("init", "-q")
+            git("config", "user.email", "test@example.org")
+            git("config", "user.name", "Test")
+            (repo / "Cargo.toml").write_bytes(BASE)
+            (repo / "NOTICE").write_text("credits")
+            git("add", ".")
+            git("commit", "-qm", "base")
+            base = git("rev-parse", "HEAD")
+            (repo / "crates/xml").mkdir(parents=True)
+            (repo / "crates/Cargo.toml").write_bytes(ROOT)
+            (repo / "crates/xml/Cargo.toml").write_bytes(XML)
+            git("add", ".")
+            git("commit", "-qm", "target")
+            pins = {"nodalia-xml": git("rev-parse", "HEAD")}
+            (repo / "NOTICE").write_text("staged")
+            git("add", "NOTICE")
+            (repo / "NOTICE").write_text("unstaged")
+            first = dl.snapshot(repo, base, pins)
+            second = dl.snapshot(repo, base, pins, first)
+            self.assertEqual(dl.snapshot(repo, base, pins, first, second), second)
+            catalog = repo / "catalog.json"
+            rows = [dict(source=base, pins=pins, commit=c) for c in (first, second)]
+            catalog.write_text(json.dumps(rows))
+            self.assertEqual(dl.verify_catalog(repo, catalog), 2)
+            catalog.write_text(json.dumps(rows[::-1]))
+            with self.assertRaises(ValueError):
+                dl.verify_catalog(repo, catalog)
+            self.assertEqual(git("show", second + ":NOTICE"), "credits")
+            self.assertEqual(git("show", ":NOTICE"), "staged")
+            self.assertEqual((repo / "NOTICE").read_text(), "unstaged")
+            self.assertEqual(git("rev-parse", "HEAD"), pins["nodalia-xml"])
+            with self.assertRaises(ValueError):
+                dl.snapshot(repo, base, pins, verify=second)
+            bad = git("commit-tree", "HEAD^{tree}", "-p", base, "-m", "unrelated changes")
+            with self.assertRaises(ValueError):
+                dl.snapshot(repo, base, pins, verify=bad)

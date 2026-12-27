@@ -65,3 +65,37 @@ dependencies. It cannot tell which packages a given binary linked.
 
 The inventory reports the shape of the dependency graph. Inspect the compatibility package
 at its pinned revision to verify the re-export. Check the source and tests before switching.
+
+### Retiring a forwarding package
+
+Applications can move a library that still requests a 0.x path dependency onto
+Foundation 1.0 without changing its code or replacing its neighbours. The
+[direct library catalogue](../status/direct-libraries.json) records the source snapshot,
+the exact Foundation commits for the dependencies in use, and the resulting commit.
+Each application chooses a full commit ID. `nodalia/libs-direct` retains those commits.
+The original generated branches and the weekly mirror process stay untouched.
+
+Each derived tree differs from its first parent only in the selected paths in
+`[workspace.dependencies]` in the root Cargo.toml. The optional second parent retains
+the preceding snapshot. The application still compiles the original UI and format
+libraries, which count as inherited. Only the selected dependencies use the new
+implementation. Preserve the same Foundation revisions as the old forwarding packages.
+Letra uses a separate XML revision for Strict OOXML.
+
+From a Foundation clone with the source, target and derived objects available, verify the
+tree, parent order and pins of every snapshot without a checkout or index changes.
+
+```sh
+python3 scripts/direct_libs.py --check-catalog status/direct-libraries.json
+```
+
+For another library, prepare an object locally with
+`python3 scripts/direct_libs.py SOURCE nodalia-i18n=I18N_SHA nodalia-fonts-build=FONTS_SHA --previous TIP`.
+Use full commit IDs. Add `--verify OUTPUT` to validate an existing commit. The script does not
+move any branch. Keep the chain fast-forward only and record the mapping when adding a snapshot.
+
+Move each connected group of packages from the same Git source together to preserve
+type identity. Keep unrelated pins, including PDF backends. Remove a compatibility
+patch only when its last caller moves. Check all targets in the lockfile with
+`provenance.py consumers` and run the application's normal CI before merging. Reverting
+the consumer PR restores the previous graph.

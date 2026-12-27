@@ -1,0 +1,168 @@
+[
+  {
+    "app": "pulso",
+    "source": "7e52986747f361f86799feaaacc5af8281bdcaa5",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "1311a18850d44dfac71c9e50d8f2f2007db6662f"
+  },
+  {
+    "app": "celdas",
+    "source": "57933793e2a2ef8904338640547fdfd673cbc0f9",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "0e1ce87d97231331d1cf6068885b5c960641f971"
+  },
+  {
+    "app": "celdas",
+    "source": "16e018374e1d87587e1ff60319a1ebd63cf947c0",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "db3e01a9e0d8bade0b5c10c141d4591fa9876498"
+  },
+  {
+    "app": "forja",
+    "source": "a6eb9c3d814ac584f03725b2a0b1dabf70655b2d",
+    "pins": {
+      "nodalia-codepage": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "07e4878b650e73d30a6ea616e6f773a4be373be3"
+  },
+  {
+    "app": "forja",
+    "source": "83c36c038523c3ddf232ccf8b87bac3ff0085f7b",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "96066adbaa64667795f4a525a7551ea969137a88"
+  },
+  {
+    "app": "forja",
+    "source": "65a463571dd29bc67bee88b9c096b96888c2c3c3",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "cef7bad73096e9a4d006849be47489907230a288"
+  },
+  {
+    "app": "lamina",
+    "source": "3bb28e2f1f15f61238a40b0fea3922ec56170f8f",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "fa1cf7bbddf946870598b385fb9f891a2fad83dc"
+  },
+  {
+    "app": "lamina",
+    "source": "91ab24c9fe626e44641f8ba42b2557728b114446",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "2e041daa1642855abbe08364a76a1e5018eca56d"
+  },
+  {
+    "app": "lamina",
+    "source": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "7d9470a11532460a87501224edb0df73a1789b8c"
+  },
+  {
+    "app": "lamina",
+    "source": "6538375ff4f9dc07267164c1135744edaa9a7bae",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "0fc9501bb5013ee464b1bf10b08f09457add55f5"
+  },
+  {
+    "app": "lamina",
+    "source": "46d6d9970a609c064cb7f632477d4cf68c7e4eb0",
+    "pins": {
+      "nodalia-codepage": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+  },
+  {
+    "app": "letra",
+    "source": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
+    "pins": {
+      "nodalia-codepage": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-xml": "cb91aceff7e97a477858d699b5f41c0f68e7ed1b"
+    },
+    "commit": "412a4fa0e166ec5843ba6711e8dac83e9c3c5089"
+  },
+  {
+    "app": "luz",
+    "source": "6a35cec83c84a4bf75caf1c62bd61070e2123957",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "96739bb6bb10250d24f6ec0ed292a3c6d30c6e92"
+  },
+  {
+    "app": "pliego",
+    "source": "cb68c6089884721ed70052a560e0bcf8b92a9fe6",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "154d7f00538d53a5f4755e28f9589672212808cb"
+  },
+  {
+    "app": "pluma",
+    "source": "0fc1b198aa205e2a31c1c81f685eaab82bf2d7b7",
+    "pins": {
+      "nodalia-codepage": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "b071d869faf5d74ab4a84d65a4f3f338a3bb6c27"
+  },
+  {
+    "app": "toma",
+    "source": "1be19808c3c8446f21278f4f4f86e41795305be4",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "e816c500f9d7e60681a88316e9bdf2044d38bfef"
+  },
+  {
+    "app": "toma",
+    "source": "56e432034c53a0c33c867671a9f5be0063d67113",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "97bb8fba82a164098eec0590d853dfd6c18c61bc"
+  },
+  {
+    "app": "toma",
+    "source": "729ae014767817b4630447158ed1a0eb025f1697",
+    "pins": {
+      "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "b54573a4f72de24124ea05332eacc610aebf4a30"
+  },
+  {
+    "app": "toma",
+    "source": "25fc44ee6cb9179ef0641fdb5e2c4003592d865f",
+    "pins": {
+      "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
+      "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12"
+    },
+    "commit": "1618a56030c85671898f8b60d6d4c601b3814671"
+  }
+]

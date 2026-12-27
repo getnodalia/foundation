@@ -36,7 +36,7 @@ jobs:
       - name: Actions are pinned to full SHAs
         run: python3 scripts/check_pins.py .github/workflows
       - name: Library renaming tests
-        run: python3 -m unittest scripts/test_nodalia_libs.py
+        run: python3 -m unittest scripts/test_nodalia_libs.py scripts/test_direct_libs.py
       - name: Release tagging and parity report tests
         run: python3 -m unittest scripts/test_release_tag.py scripts/test_release_pins.py scripts/test_parity_audit.py
       - name: Workflow inventory tests
