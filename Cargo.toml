@@ -31,8 +31,8 @@ nodalia-docpath = { path = "crates/docpath" }
 nodalia-font-catalog = { path = "crates/font-catalog" }
 nodalia-font-manager = { path = "crates/font-manager" }
 nodalia-font-store = { path = "crates/font-store" }
-nodalia-fonts-build = { path = "crates/fonts-build" }
-nodalia-i18n = { path = "crates/i18n" }
+nodalia-fonts-build = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
+nodalia-i18n = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
 nodalia-jpeg = { path = "crates/jpeg" }
 nodalia-keymap = { path = "crates/keymap" }
 nodalia-media = { path = "crates/media" }
