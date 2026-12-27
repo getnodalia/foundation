@@ -66,3 +66,30 @@ fn hooks_override_prefixes_and_rewrite_values() {
     assert_eq!(choices.get(2).and_then(|c| c.attr("requires")), Some(XML_NS));
     assert!(root.child(Local("r")).is_some());
 }
+
+#[test]
+fn element_hooks_follow_namespace_aliases_and_the_remapped_parent() {
+    let table = [("wp", "urn:drawing")];
+    let element = |name: &NsName<'_>| match (name.prefix, name.local, name.parent) {
+        ("wp", "shape", _) => Some("wps"),
+        ("?", "story", Some("wps:shape")) if name.uri == "urn:extension" => Some("w"),
+        _ => None,
+    };
+    let canon = Canonical { element: Some(&element), ..Canonical::new(&table) };
+    let options = Options::canonical(&canon);
+    for input in [
+        r#"<d:shape xmlns:d="urn:drawing" xmlns:x="urn:extension"><x:story/></d:shape>"#,
+        r#"<shape xmlns="urn:drawing" xmlns:w="urn:extension"><w:story/></shape>"#,
+    ] {
+        let root = options.parse(input.as_bytes()).expect("aliased document");
+        assert_eq!(root.name, "wps:shape");
+        assert!(root.child("w:story").is_some());
+        let mut events = options.events(input.as_bytes());
+        assert!(matches!(events.next(), Ok(Some(nodalia_xml::Event::Start { name, .. })) if name == "wps:shape"));
+        assert!(matches!(events.next(), Ok(Some(nodalia_xml::Event::Start { name, .. })) if name == "w:story"));
+    }
+
+    // Spelling a foreign prefix "wp" must not opt into the drawing vocabulary.
+    let foreign = options.parse(br#"<wp:shape xmlns:wp="urn:foreign"/>"#).expect("foreign element");
+    assert_eq!(foreign.name, "?:shape");
+}
