@@ -8,9 +8,15 @@ formula evaluation and locale-specific formatting stay with their respective eng
 ## Migration
 
 Pin `nodalia-sheet` to version `=1.0.0` and the same full Foundation revision in
-the format workspace and the app. In the generated library catalogue, add
-`nodalia-sheet` alongside the existing pins for the selected source. Keep all reader
-dependencies on that output revision. In Celdas the reader re-exports the types.
+the format workspace and the app. The [reader catalogue](../../status/sheet-libraries.json)
+records the three outputs on `nodalia/libs-sheet`. Each has the corresponding
+[direct snapshot](../../status/direct-libraries.json) as its first parent, so the
+XML and codepage choices remain intact. Later outputs also retain the previous
+output as a second parent. In a clone containing the source and output commits,
+run `python3 scripts/direct_libs.py --sheet` from the repository root to verify
+the manifests, unchanged trees and ordered parents.
+
+Keep all reader dependencies on the app's output revision. In Celdas the reader re-exports the types.
 Letra and Lámina also import them directly. A second source revision would create
 distinct Rust types even with the same version. Inspect `cargo tree -i nodalia-sheet`
 and run the reader and app tests before adopting a snapshot.

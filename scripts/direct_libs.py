@@ -94,12 +94,12 @@ def snapshot(repo: Path, source: str, pins: dict[str, str], previous: str | None
     return git(repo, "commit-tree", tree, *args, "-m", message).decode().strip()
 
 
-def catalog(repo: Path) -> list[dict]:
+def catalog(repo: Path, *, sheet: bool = False) -> list[dict]:
     """The input is always the tracked file in this checkout."""
     folder = repo / "status"
-    path = folder / "direct-libraries.json"
+    path = folder / ("sheet-libraries.json" if sheet else "direct-libraries.json")
     if folder.is_symlink() or path.is_symlink() or not path.is_file():
-        raise ValueError("expected a regular status/direct-libraries.json in this checkout")
+        raise ValueError(f"expected a regular status/{path.name} in this checkout")
     rows = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(rows, list) or not rows:
         raise ValueError("expected a nonempty snapshot list")
@@ -126,9 +126,10 @@ def generate_last(repo: Path, rows: list[dict]) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--generate-last", action="store_true", help="build the pending final row")
+    parser.add_argument("--sheet", action="store_true", help="use the separate nodalia/libs-sheet chain")
     args = parser.parse_args()
     try:
-        rows = catalog(ROOT)
+        rows = catalog(ROOT, sheet=args.sheet)
         if args.generate_last:
             print(generate_last(ROOT, rows))
         else:
