@@ -123,7 +123,7 @@ nodalia-xls = { path = "crates/xls" }
 nodalia-wordmodel = { path = "crates/wordmodel" }
 nodalia-xlsx = { path = "crates/xlsx" }
 nodalia-xcf = { path = "crates/xcf" }
-nodalia-xml = { path = "crates/xml" }
+nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
 nodalia-zip = { path = "crates/zip" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-epub = { path = "crates/epub" }
