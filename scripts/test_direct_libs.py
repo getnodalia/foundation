@@ -17,6 +17,17 @@ XML = b'[package]\nname = "nodalia-xml"\nversion.workspace = true\n'
 
 
 class DirectTests(unittest.TestCase):
+    def test_format_readers_share_the_same_sheet_types(self):
+        manifest = BASE + b'nodalia-sheet = { path = "crates/sheet" }\n'
+        pins = {"nodalia-sheet": "f" * 40, "nodalia-xml": "1" * 40}
+        rendered = dl.render(manifest, pins)
+        self.assertIn(b'nodalia-sheet = { git = "', rendered)
+        self.assertIn(b'nodalia-i18n = { path = "crates/i18n" }', rendered)
+        for name, revision in pins.items():
+            self.assertIn(f'rev = "{revision}", version = "=1.0.0"'.encode(), rendered)
+            dl.validate_target(name, ROOT.replace(b'["xml"]', b'["xml", "sheet"]'),
+                               XML.replace(b"nodalia-xml", name.encode()))
+
     def test_only_selected_paths_change(self):
         for newline in (b"\n", b"\r\n"):
             source = BASE.replace(b"\n", newline)

@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/getnodalia/foundation"
-NAMES = {"nodalia-fonts-build", "nodalia-i18n", "nodalia-xml", "nodalia-codepage"}
+NAMES = {"nodalia-fonts-build", "nodalia-i18n", "nodalia-xml", "nodalia-codepage", "nodalia-sheet"}
 
 
 def revision(value: str) -> str:
