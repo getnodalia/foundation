@@ -1,3 +1,4 @@
+from contextlib import chdir
 import tempfile
 import tomllib
 import unittest
@@ -11,7 +12,8 @@ class StarterTests(unittest.TestCase):
         for documents in (False, True):
             with self.subTest(documents=documents), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp) / "mapa-local"
-                new_app.create(root, documents)
+                with chdir(tmp):
+                    new_app.create(root.name, documents)
 
                 def manifest(member):
                     return tomllib.loads((root / member / "Cargo.toml").read_text(encoding="utf-8"))
@@ -43,7 +45,18 @@ class StarterTests(unittest.TestCase):
             root.mkdir()
             marker = root / "Cargo.toml"
             marker.write_bytes(b"keep")
-            with self.assertRaises(FileExistsError):
-                new_app.create(root, True)
+            with chdir(tmp), self.assertRaises(FileExistsError):
+                new_app.create(root.name, True)
             self.assertEqual(list(root.iterdir()), [marker])
             self.assertEqual(marker.read_bytes(), b"keep")
+
+    def test_only_accepts_a_direct_child(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            sandbox = Path(tmp) / "projects"
+            sandbox.mkdir()
+            with chdir(sandbox):
+                for invalid in ("../outside", "./nested", "a/b", r"a\b", str(sandbox / "absolute")):
+                    with self.subTest(name=invalid), self.assertRaises(ValueError):
+                        new_app.create(invalid)
+            self.assertEqual(list(sandbox.iterdir()), [])
+            self.assertFalse((Path(tmp) / "outside").exists())

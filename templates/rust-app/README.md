@@ -1,12 +1,12 @@
 # Start a Rust app
 
-Run the generator from Foundation with Python 3.11+ and use Rust 1.95+ to build the result.
-Choose a new directory under an existing parent. Generation writes only there, works offline and
+Run the generator from the parent directory of your Foundation checkout with Python 3.11+ and use Rust 1.95+ to build the result.
+Choose a single name in the current directory. Paths are rejected. Generation writes only there, works offline and
 refuses an existing file or directory. The folder name becomes the binary name.
 
 ```sh
-python3 scripts/new_app.py ../mapa
-cd ../mapa
+python3 foundation/scripts/new_app.py mapa
+cd mapa
 cargo test --workspace
 printf 'uno\n\ndos\n' | cargo run --locked --quiet
 ```
@@ -15,11 +15,11 @@ This prints `2`. The example counts non-blank UTF-8 lines and has no external de
 
 ## Documents example
 
-From Foundation, create a second app that combines two independent libraries.
+From the same parent directory, create a second app that combines two independent libraries.
 
 ```sh
-python3 scripts/new_app.py ../mapa-local --documents
-cd ../mapa-local
+python3 foundation/scripts/new_app.py mapa-local --documents
+cd mapa-local
 cargo test --workspace
 printf 'caf\351.jpg\nhttps://example.org/a\n' | cargo run --locked --quiet
 ```

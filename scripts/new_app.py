@@ -57,9 +57,11 @@ app-core = {{ package = "{name}-core", path = "crates/core" }}
     }
 
 
-def create(destination: Path, documents: bool = False) -> None:
-    files = project(destination.name, documents)
-    destination.mkdir()  # Never merge into an existing directory or follow a destination link.
+def create(name: str, documents: bool = False) -> None:
+    # Validate the entire unmodified argument before using it as a single child name.
+    files = project(name, documents)
+    destination = Path.cwd() / name
+    destination.mkdir(mode=0o700)
     for path, content in files.items():
         target = destination / path
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -69,14 +71,14 @@ def create(destination: Path, documents: bool = False) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("destination", type=Path, help="new directory, e.g. ../mapa")
+    parser.add_argument("name", help="new folder in the current directory, e.g. mapa")
     parser.add_argument("--documents", action="store_true", help="inspect Windows-1252 link lists")
     args = parser.parse_args()
     try:
-        create(args.destination, args.documents)
+        create(args.name, args.documents)
     except (OSError, ValueError) as error:
         parser.error(str(error))
-    print(f"Created {args.destination}. Run cargo test --workspace in the new directory.")
+    print(f"Created {args.name}. Run cargo test --workspace in the new directory.")
 
 
 if __name__ == "__main__":
