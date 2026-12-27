@@ -3,6 +3,7 @@ inherited code coming back."""
 
 import contextlib
 import io
+import json
 import os
 import subprocess
 import sys
@@ -163,6 +164,75 @@ class Own(unittest.TestCase):
                 [row] = provenance.measure_own_crates(config, apps, Path(scratch))
         self.assertEqual(row["inherited"], row["tokens"])
         self.assertEqual(row["used_by"], ["forja"])
+
+
+class Consumers(unittest.TestCase):
+    def package(self, version="1.0.0", repo="foundation", digit="a", dependencies=()):
+        rev = digit * 40
+        return {
+            "name": "nodalia-xml", "version": version,
+            "source": f"git+https://github.com/getnodalia/{repo}?rev={rev}#{rev}",
+            "dependencies": list(dependencies),
+        }
+
+    def row(self, *packages):
+        rows = provenance.consumer_rows(provenance.Config(), list(packages))
+        self.assertEqual(len(rows), 1)
+        return rows[0]
+
+    def test_only_one_row_for_the_reexport_and_the_real_crate(self):
+        bridge = self.package("0.1.0", "nodalia-design", "b", ["nodalia-xml 1.0.0"])
+        old = {"name": "svg", "dependencies": ["nodalia-xml 0.1.0"]}
+        new = {"name": "doc", "dependencies": ["nodalia-xml 1.0.0"]}
+        row = self.row(bridge, new, self.package(), old)
+        self.assertEqual(row, {
+            "name": "nodalia-xml", "state": "via-compat",
+            "old_callers": ["svg"], "pins": ["a" * 40],
+        })
+
+    def test_multiple_implementations_are_visible(self):
+        self.assertEqual(self.row(self.package(), self.package("0.1.0"))["state"], "mixed")
+        row = self.row(self.package(), self.package(digit="b"))
+        self.assertEqual(row["state"], "mixed")
+        self.assertEqual(row["pins"], ["a" * 40, "b" * 40])
+
+    def test_refuse_to_infer_provenance_from_the_name_or_major_version(self):
+        for other in [self.package(repo="foundation-fork"), self.package(digit="z"),
+                      dict(self.package(), source="registry+https://example.org"),
+                      dict(self.package(), source=self.package()["source"][:-1] + "b")]:
+            self.assertEqual(self.row(other)["state"], "unverified")
+        wrong = self.package("0.1.0", "nodalia-design", dependencies=["nodalia-xml 2.0.0"])
+        self.assertEqual(self.row(self.package(), wrong)["state"], "unverified")
+        self.assertEqual(self.row(wrong)["state"], "unverified")
+
+    def test_short_and_source_qualified_cargo_ids(self):
+        first = self.package("0.1.0")
+        second = self.package("0.1.0", digit="b")
+        short = {"name": "image", "dependencies": ["nodalia-xml"]}
+        self.assertEqual(self.row(first, short)["old_callers"], ["image"])
+        source = second["source"].partition("#")[0]
+        full = {"name": "audio", "dependencies": [f"nodalia-xml 0.1.0 ({source})"]}
+        row = self.row(first, second, full)
+        self.assertEqual((row["state"], row["old_callers"]), ("legacy", ["audio"]))
+
+    def test_cli_separates_apps_and_rejects_empty_or_missing_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            a, b = Path(tmp, "A.lock"), Path(tmp, "B.lock")
+            for path, version in [(a, "0.1.0"), (b, "1.0.0")]:
+                source = self.package()["source"]
+                path.write_text(f'[[package]]\nname = "nodalia-xml"\nversion = "{version}"\nsource = "{source}"\n', encoding="utf-8")
+            output = io.StringIO()
+            args = ["consumers", "--json", str(a), str(b)]
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(provenance.main(args), 0)
+            rows = json.loads(output.getvalue())
+            self.assertEqual(rows[str(a)][0]["state"], "legacy")
+            self.assertEqual(rows[str(b)][0]["state"], "foundation")
+            with contextlib.redirect_stderr(io.StringIO()):
+                b.write_text("", encoding="utf-8")
+                self.assertEqual(provenance.main(args), 2)
+                b.unlink()
+                self.assertEqual(provenance.main(args), 2)
 
 
 class Judge(unittest.TestCase):

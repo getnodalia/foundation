@@ -42,3 +42,25 @@ only consumers inheriting that entry. A library pinned elsewhere may still intro
 implementation, and types from the two versions are distinct. Check the graph again after the
 change, review the lockfile diff and run the app's gate and the relevant
 [contract tests](../rewrites/). Report both versions if both remain.
+
+### Check a group of applications offline
+
+Run `python3 scripts/provenance.py consumers ../letra/Cargo.lock ../pluma/Cargo.lock`
+from Foundation. Add `--json` for full Foundation commit IDs. The command reads each file
+separately. It needs no downloads and does not change the published provenance figures.
+
+Each row represents one crate listed under `[own]` in the provenance configuration.
+The last column names packages that still request the 0.x interface. Follow those callers
+before removing a compatibility patch. The inventory includes all locked targets and optional
+dependencies. It cannot tell which packages a given binary linked.
+
+| State | Meaning |
+|---|---|
+| `foundation` | One pinned Foundation implementation at version 1 or later |
+| `via-compat` | That implementation plus a pinned 0.x Nodalia Design package whose only dependency is that exact name and version |
+| `legacy` | Only 0.x packages from Foundation |
+| `mixed` | Several Foundation targets or both generations from Foundation |
+| `unverified` | A source, revision or dependency edge needs manual review |
+
+The inventory reports the shape of the dependency graph. Inspect the compatibility package
+at its pinned revision to verify the re-export. Check the source and tests before switching.
