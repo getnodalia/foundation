@@ -17,6 +17,17 @@ XML = b'[package]\nname = "nodalia-xml"\nversion.workspace = true\n'
 
 
 class DirectTests(unittest.TestCase):
+    def test_format_readers_share_the_same_sheet_types(self):
+        manifest = BASE + b'nodalia-sheet = { path = "crates/sheet" }\n'
+        pins = {"nodalia-sheet": "f" * 40, "nodalia-xml": "1" * 40}
+        rendered = dl.render(manifest, pins)
+        self.assertIn(b'nodalia-sheet = { git = "', rendered)
+        self.assertIn(b'nodalia-i18n = { path = "crates/i18n" }', rendered)
+        for name, revision in pins.items():
+            self.assertIn(f'rev = "{revision}", version = "=1.0.0"'.encode(), rendered)
+            dl.validate_target(name, ROOT.replace(b'["xml"]', b'["xml", "sheet"]'),
+                               XML.replace(b"nodalia-xml", name.encode()))
+
     def test_only_selected_paths_change(self):
         for newline in (b"\n", b"\r\n"):
             source = BASE.replace(b"\n", newline)
@@ -59,6 +70,25 @@ class DirectTests(unittest.TestCase):
             (status / "direct-libraries.json").symlink_to(data / "direct-libraries.json")
             with self.assertRaises(ValueError):
                 dl.catalog(root)
+
+    def test_sheet_snapshots_extend_their_own_reader_and_share_one_type_source(self):
+        readers = {(row["app"], row["commit"]) for row in dl.catalog(dl.ROOT)}
+        sheets = dl.catalog(dl.ROOT, sheet=True)
+        self.assertTrue({"celdas", "letra", "lamina"} <= {row["app"] for row in sheets})
+        outputs = set()
+        targets = set()
+        for row in sheets:
+            with self.subTest(app=row["app"]):
+                source = dl.revision(row["source"])
+                self.assertIn((row["app"], source), readers)
+                self.assertEqual(set(row["pins"]), {"nodalia-sheet"})
+                targets.add(dl.revision(row["pins"]["nodalia-sheet"]))
+                commit = dl.revision(row["commit"])
+                self.assertNotEqual(commit, source)
+                self.assertNotIn(commit, outputs)
+                outputs.add(commit)
+        self.assertEqual(len(targets), 1)
+        self.assertTrue(targets.isdisjoint(outputs))
 
     def test_input_ids_are_full_revisions_only(self):
         for value in (None, "", "HEAD", "--help", "a" * 40 + "\n", "../other"):

@@ -1,0 +1,26 @@
+[
+  {
+    "app": "celdas",
+    "source": "0e1ce87d97231331d1cf6068885b5c960641f971",
+    "pins": {
+      "nodalia-sheet": "193e6f9096f6e3662bd0a4afe96cc72f748219bc"
+    },
+    "commit": "b7dffd6f5d5f31de3b021fbe65ba08b61d8646a9"
+  },
+  {
+    "app": "letra",
+    "source": "412a4fa0e166ec5843ba6711e8dac83e9c3c5089",
+    "pins": {
+      "nodalia-sheet": "193e6f9096f6e3662bd0a4afe96cc72f748219bc"
+    },
+    "commit": "11ff7ed7ab1ae26e3f46fc4296ef6edb14104d25"
+  },
+  {
+    "app": "lamina",
+    "source": "2e041daa1642855abbe08364a76a1e5018eca56d",
+    "pins": {
+      "nodalia-sheet": "193e6f9096f6e3662bd0a4afe96cc72f748219bc"
+    },
+    "commit": "06d57d8711cee716da79f4323fe6dcb58f53afc2"
+  }
+]
