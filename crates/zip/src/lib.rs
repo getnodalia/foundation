@@ -4,7 +4,6 @@
 use std::borrow::Cow;
 use std::sync::Arc;
 
-mod deflate;
 mod directory;
 mod writer;
 pub use directory::SeekArchive;

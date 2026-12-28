@@ -15,4 +15,5 @@ test-support = []
 
 [dependencies]
 nodalia-codepage = { path = "../codepage" }
+nodalia-deflate = { path = "../deflate" }
 nodalia-inflate = { path = "../inflate" }

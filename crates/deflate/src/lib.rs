@@ -6,20 +6,16 @@ use std::sync::OnceLock;
 
 use huffman::{Header, Tree};
 
-pub(super) const BLOCK: usize = 256 << 10;
+const BLOCK: usize = 256 << 10;
 
-pub(super) struct Bits<'a> {
-    pub(super) out: &'a mut Vec<u8>,
+struct Bits<'a> {
+    out: &'a mut Vec<u8>,
     pending: u32,
     used: u32,
 }
 
-impl<'a> Bits<'a> {
-    pub(super) fn new(out: &'a mut Vec<u8>) -> Self {
-        Self { out, pending: 0, used: 0 }
-    }
-
-    pub(super) fn align(&mut self) {
+impl Bits<'_> {
+    fn align(&mut self) {
         if self.used != 0 {
             self.out.push(self.pending as u8);
             self.pending = 0;
@@ -207,7 +203,7 @@ fn stored(bits: &mut Bits<'_>, data: &[u8], last: bool) {
     }
 }
 
-pub(super) fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool) {
+fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool) {
     if level == 0 && !data.is_empty() {
         return stored(bits, data, last);
     }
@@ -237,5 +233,93 @@ pub(super) fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool) {
     } else {
         bits.put(u32::from(last) | 2, 3);
         parsed.write(bits, fixed_lit, fixed_dist);
+    }
+}
+
+/// Amount of input held back to choose the final block flag. Callers writing
+/// to an external sink can drain the emitted bytes after every push.
+pub const BLOCK_SIZE: usize = BLOCK;
+
+/// Raw DEFLATE stream. Supply the output buffer on each call. Its complete
+/// bytes may be drained at any time. Partial bits remain in the encoder.
+pub struct Encoder {
+    level: u8,
+    input: Vec<u8>,
+    pending: u32,
+    used: u32,
+}
+
+impl Encoder {
+    /// Level zero stores input. Higher levels increase match search up to nine.
+    pub fn new(level: u8) -> Self {
+        Self { level: level.min(9), input: Vec::new(), pending: 0, used: 0 }
+    }
+
+    fn emit(&mut self, out: &mut Vec<u8>, data: &[u8], last: bool) {
+        let mut bits = Bits { out, pending: self.pending, used: self.used };
+        block(&mut bits, data, self.level, last);
+        if last {
+            bits.align();
+        }
+        self.pending = bits.pending;
+        self.used = bits.used;
+    }
+
+    fn drain(&mut self, out: &mut Vec<u8>, last: bool) {
+        let mut input = std::mem::take(&mut self.input);
+        self.emit(out, &input, last);
+        input.clear();
+        self.input = input;
+    }
+
+    /// Append data. Keep a complete block until another byte arrives, so
+    /// splitting the same input across writes leaves the encoded bytes intact.
+    pub fn push(&mut self, out: &mut Vec<u8>, mut data: &[u8]) {
+        while !data.is_empty() {
+            if self.input.len() == BLOCK {
+                self.drain(out, false);
+            }
+            if self.input.is_empty() && data.len() > BLOCK {
+                let (whole, tail) = data.split_at(BLOCK);
+                self.emit(out, whole, false);
+                data = tail;
+            } else {
+                let (part, tail) = data.split_at(data.len().min(BLOCK - self.input.len()));
+                self.input.extend_from_slice(part);
+                data = tail;
+            }
+        }
+    }
+
+    /// Change effort at the next byte. An unchanged level is a no-op.
+    pub fn set_level(&mut self, out: &mut Vec<u8>, level: u8) {
+        let next = level.min(9);
+        if next != self.level {
+            if !self.input.is_empty() {
+                self.drain(out, false);
+            }
+            self.level = next;
+        }
+    }
+
+    /// Make all prior input decodable without ending the stream. An empty
+    /// non-final stored block supplies the alignment padding (RFC 1951 §3.2.4).
+    pub fn sync(&mut self, out: &mut Vec<u8>) {
+        if !self.input.is_empty() {
+            self.drain(out, false);
+        }
+        if self.used != 0 {
+            let mut bits = Bits { out, pending: self.pending, used: self.used };
+            bits.put(0, 3);
+            bits.align();
+            bits.out.extend_from_slice(&[0, 0, 255, 255]);
+            self.pending = 0;
+            self.used = 0;
+        }
+    }
+
+    /// Append the final block and byte padding, including for empty streams.
+    pub fn finish(mut self, out: &mut Vec<u8>) {
+        self.drain(out, true);
     }
 }

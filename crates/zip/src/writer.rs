@@ -1,7 +1,8 @@
 use std::collections::HashSet;
 use std::io::{self, Write};
 
-use super::{Error, deflate};
+use super::Error;
+use nodalia_deflate::Encoder;
 
 /// How to store one document part.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -48,12 +49,9 @@ fn extra_size(fields: usize) -> u16 {
     if fields == 0 { 0 } else { (4 + 8 * fields) as u16 }
 }
 
-// Serialize into bounded input blocks. A full block stays pending until
-// one more byte arrives, so split writes produce identical final bits.
 struct Sink<'a> {
-    output: deflate::Bits<'a>,
-    input: Vec<u8>,
-    effort: Option<u8>,
+    output: &'a mut Vec<u8>,
+    encoder: Option<Encoder>,
     crc: u32,
     size: u64,
 }
@@ -62,25 +60,10 @@ impl Write for Sink<'_> {
     fn write(&mut self, data: &[u8]) -> io::Result<usize> {
         self.size = self.size.checked_add(data.len() as u64).ok_or_else(|| io::Error::other("ZIP member too long"))?;
         self.crc = nodalia_inflate::extend_crc32(self.crc, data);
-        if let Some(level) = self.effort {
-            let mut rest = data;
-            while !rest.is_empty() {
-                if self.input.len() == deflate::BLOCK {
-                    deflate::block(&mut self.output, &self.input, level, false);
-                    self.input.clear();
-                }
-                if self.input.is_empty() && rest.len() > deflate::BLOCK {
-                    let (whole, tail) = rest.split_at(deflate::BLOCK);
-                    deflate::block(&mut self.output, whole, level, false);
-                    rest = tail;
-                } else {
-                    let (part, tail) = rest.split_at(rest.len().min(deflate::BLOCK - self.input.len()));
-                    self.input.extend_from_slice(part);
-                    rest = tail;
-                }
-            }
+        if let Some(encoder) = &mut self.encoder {
+            encoder.push(self.output, data);
         } else {
-            self.output.out.extend_from_slice(data);
+            self.output.extend_from_slice(data);
         }
         Ok(data.len())
     }
@@ -121,15 +104,14 @@ impl Writer {
         out.resize(local + 30, 0);
         out.extend_from_slice(name.as_bytes());
         let start = out.len();
-        let mut sink = Sink { output: deflate::Bits::new(out), input: Vec::new(), effort: (method == 8).then_some(effort), crc: 0, size: 0 };
+        let mut sink = Sink { output: out, encoder: (method == 8).then(|| Encoder::new(effort)), crc: 0, size: 0 };
         if let Err(e) = produce(&mut sink) {
             self.names.remove(name);
             out.truncate(local);
             return Err(Error::Write(e.to_string()));
         }
-        if let Some(level) = sink.effort {
-            deflate::block(&mut sink.output, &sink.input, level, true);
-            sink.output.align();
+        if let Some(encoder) = sink.encoder {
+            encoder.finish(sink.output);
         }
         let (size, crc) = (sink.size, sink.crc);
         let packed = (out.len() - start) as u64;

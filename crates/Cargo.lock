@@ -519,6 +519,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-deflate"
+version = "1.0.0"
+
+[[package]]
 name = "nodalia-docpath"
 version = "1.0.0"
 
@@ -530,6 +534,14 @@ dependencies = [
  "sha2",
  "skera",
  "skrifa",
+]
+
+[[package]]
+name = "nodalia-gzip"
+version = "1.0.0"
+dependencies = [
+ "nodalia-deflate",
+ "nodalia-inflate",
 ]
 
 [[package]]
@@ -595,6 +607,7 @@ name = "nodalia-zip"
 version = "1.0.0"
 dependencies = [
  "nodalia-codepage",
+ "nodalia-deflate",
  "nodalia-inflate",
 ]
 
