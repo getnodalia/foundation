@@ -105,14 +105,20 @@ impl<'a> Archive<'a> {
     pub fn read_head(&mut self, name: &str, n: usize) -> Result<Option<Vec<u8>>, Error> {
         let Some(index) = self.zip.index_for_name(name) else { return Ok(None) };
         let entry = |msg: String| Error::Entry { name: name.to_string(), msg };
-        let f = self.zip.by_index(index).map_err(|e| entry(e.to_string()))?;
-        // Never more than the entry declares: a shorter entry costs only what it has.
-        let want = (n as u64).min(f.size());
+        let meta = self.zip.by_index_data(index).map_err(|e| entry(e.to_string()))?;
+        let want = (n as u64).min(meta.size());
         if self.budget.remaining() < want {
             return Err(Error::BudgetSpent { name: name.to_string(), limit: self.budget.limit() });
         }
-        let mut out = Vec::with_capacity(n.min(64 * 1024));
-        f.take(want).read_to_end(&mut out).map_err(|e| entry(e.to_string()))?;
+        let out = if !meta.encrypted() && meta.compression() == zip::CompressionMethod::Deflated {
+            let raw = self.zip.by_index_raw(index).map_err(|e| entry(e.to_string()))?;
+            nodalia_inflate::read_zip_prefix(raw, want as usize).map_err(|e| entry(e.to_string()))?
+        } else {
+            let f = self.zip.by_index(index).map_err(|e| entry(e.to_string()))?;
+            let mut bytes = Vec::with_capacity(n.min(64 * 1024));
+            f.take(want).read_to_end(&mut bytes).map_err(|e| entry(e.to_string()))?;
+            bytes
+        };
         self.budget.charge(out.len() as u64).map_err(|e| Error::BudgetSpent { name: name.to_string(), limit: e.limit })?;
         Ok(Some(out))
     }
@@ -169,6 +175,19 @@ impl<'a> Archive<'a> {
 #[cfg(test)]
 mod inflate_tests {
     use super::*;
+    #[test]
+    fn signatures_spend_only_the_requested_bytes() {
+        let mut writer = crate::Writer::new();
+        writer.add("content.xml", &[b'x'; 4096], crate::Compression::Deflated).unwrap();
+        let data = writer.finish().unwrap();
+        let mut archive = Archive::open(&data, Limits { max_entries: 1, max_total_bytes: 20 }).unwrap();
+        assert_eq!(archive.read_head("content.xml", 0).unwrap(), Some(vec![]));
+        assert_eq!(archive.read_head("content.xml", 18).unwrap(), Some(vec![b'x'; 18]));
+        assert!(matches!(archive.read_head("content.xml", 3), Err(Error::BudgetSpent { .. })));
+        assert_eq!(archive.read_head("content.xml", 2).unwrap(), Some(vec![b'x'; 2]));
+        assert_eq!(archive.budget().remaining(), 0);
+    }
+
     #[test]
     fn complete_members_share_budget_and_charge_only_on_success() {
         let mut writer = crate::Writer::new();
