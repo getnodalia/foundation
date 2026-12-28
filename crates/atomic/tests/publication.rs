@@ -255,3 +255,47 @@ fn private_entries_never_redirect_to_a_document() -> io::Result<()> {
     assert_eq!(dir.count()?, 2);
     Ok(())
 }
+
+#[test]
+fn retry_preserves_an_edit_made_after_the_first_rename_attempt() -> io::Result<()> {
+    struct Busy(Cell<u32>);
+    impl AtomicFs for Busy {
+        fn rename(&self, _: &Path, to: &Path) -> io::Result<()> {
+            self.0.set(self.0.get() + 1);
+            fs::write(to, b"saved by another editor")?;
+            Err(ErrorKind::PermissionDenied.into())
+        }
+    }
+
+    let dir = Folder::new()?;
+    let path = dir.0.join("file");
+    fs::write(&path, b"old")?;
+    let busy = Busy(Cell::new(0));
+    let retry = RenameRetry { attempts: 2, first_delay_ms: 0 };
+    let result = WriteOptions::default().atomic_write_custom(&busy, retry, &path, b"stale");
+    assert_eq!(kind(result), Err(ErrorKind::WouldBlock));
+    assert_eq!(busy.0.get(), 1);
+    assert_eq!(fs::read(&path)?, b"saved by another editor");
+    assert_eq!(dir.count()?, 1);
+    Ok(())
+}
+
+#[test]
+fn exclusive_stage_is_gone_before_directory_sync() -> io::Result<()> {
+    struct Observe(Cell<bool>);
+    impl AtomicFs for Observe {
+        fn sync_dir(&self, dir: &Path) -> io::Result<()> {
+            let entries = fs::read_dir(dir)?.collect::<io::Result<Vec<_>>>()?;
+            assert_eq!(entries.len(), 1);
+            assert_eq!(entries[0].file_name(), "published");
+            self.0.set(true);
+            Ok(())
+        }
+    }
+
+    let dir = Folder::new()?;
+    let observe = Observe(Cell::new(false));
+    WriteOptions::default().write_new_custom(&observe, &dir.0.join("published"), b"complete")?;
+    assert!(observe.0.get());
+    Ok(())
+}

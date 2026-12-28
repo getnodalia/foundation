@@ -188,16 +188,23 @@ pub(super) fn save(
         OpenOptions::new().write(true).open(&target)?;
     }
     let creation = if before.is_some() { NewFilePermissions::Private } else { mode };
-    let (pending, mut file) = stage(fs, &target, creation)?;
-    fill(&mut file)?;
-    file.flush()?;
-    #[cfg(unix)]
-    if let Some(info) = &before {
-        restore_mode(&file, info, if options.private_entry { 0o600 } else { 0o777 })?;
-    }
-    fs.sync_file(&file)?;
+    // Keep the staging name guarded, but close its handle before rename or
+    // unlink. Exclusive creation may still need the handle for the copy.
+    let pending = {
+        let (pending, mut file) = stage(fs, &target, creation)?;
+        fill(&mut file)?;
+        file.flush()?;
+        #[cfg(unix)]
+        if let Some(info) = &before {
+            restore_mode(&file, info, if options.private_entry { 0o600 } else { 0o777 })?;
+        }
+        fs.sync_file(&file)?;
+        if retry.is_none() {
+            exclusive(fs, &pending, &mut file, &target, mode)?;
+        }
+        pending
+    };
     if let Some(policy) = retry {
-        drop(file);
         retry_rename(policy, || {
             pending.check()?;
             verify(path, &target, before.as_ref(), options.private_entry)?;
@@ -205,8 +212,6 @@ pub(super) fn save(
         })?;
         pending.published();
     } else {
-        exclusive(fs, &pending, &mut file, &target, mode)?;
-        drop(file);
         drop(pending);
     }
     let _ = fs.sync_dir(parent(&target));
