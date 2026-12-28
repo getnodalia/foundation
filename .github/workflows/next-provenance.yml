@@ -31,7 +31,7 @@ jobs:
               sys.exit("Pin every application by full commit ID")
           before = json.loads(p.STATUS.read_text())
           cache = str(Path(os.environ["RUNNER_TEMP"]) / "provenance")
-          if p.main(["report", "--jobs", "1", "--cache", cache, *[f"--head={a}={h}" for a, h in heads.items()]]):
+          if p.main(["report", "--jobs", "2", "--cache", cache, *[f"--head={a}={h}" for a, h in heads.items()]]):
               sys.exit(1)
           after = json.loads(p.STATUS.read_text())
           if {a: row["commit"] for a, row in after["apps"].items()} != heads or before["tokens_window"] != after["tokens_window"]:
