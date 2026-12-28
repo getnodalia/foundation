@@ -171,7 +171,6 @@ fn probe_handles_displaced_and_partially_marked_zip64() -> Result<(), Error> {
     Ok(())
 }
 
-
 #[test]
 fn indexed_entries_and_overlapping_local_spans() -> Result<(), Error> {
     let mut w = Writer::new();
