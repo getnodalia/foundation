@@ -47,8 +47,7 @@ versions; the mark and the wordmark also come on a plate.
 | `logo/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | Browser and home-screen icons; the SVG favicon follows the system theme |
 | `logo/png/<name>/` | PNG of every variant: marks at 16, 32, 48, 64, 128, 256, 512 and 1024 px, wordmarks, plates and name at 64, 128, 256 and 512 px high; `png/nodalia-social-card.png` |
 
-`nodalia-mark.svg` and `nodalia-wordmark-black.svg` are the masters. `logo/render.py` derives the
-other variants and every PNG from them; run it after changing a master.
+The logo masters use [Arco 1.250](https://github.com/getnodalia/foundation/tree/230b07dc968cd1d6dcfa50edc93f8310b3ea815a/fonts/nodalia-arco), ExtraBold for the mark and Bold for the name. The last part of the right stem is replaced by the original gradient node. Rebuild with `node brand/logo/arco.cjs /path/to/nodalia-arco` using Node, sharp, Python 3 and fontTools. The command writes all SVG variants and all fixed-size exports. They are self-contained and use no external fonts.
 
 The mark is an `n` built from one bar and one arch, with a small square at its foot, the node,
 filled with the only gradient the brand uses. It is drawn on a 64 × 64 grid. The wordmark is lower
