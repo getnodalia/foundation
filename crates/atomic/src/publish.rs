@@ -3,7 +3,7 @@ use std::io::{self, ErrorKind, Seek, Write};
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicUsize, Ordering};
 
-use super::{AtomicFs, NewFilePermissions, RenameRetry, retry_rename};
+use super::{AtomicFs, NewFilePermissions, RenameRetry, WriteOptions, retry_rename};
 
 fn parent(path: &Path) -> &Path {
     path.parent().filter(|p| !p.as_os_str().is_empty()).unwrap_or(Path::new("."))
@@ -18,10 +18,13 @@ fn entry(path: &Path) -> io::Result<Option<Metadata>> {
 }
 
 // Resolve the parent separately so a dangling final link can still be saved through.
-fn resolve(path: &Path, replace: bool) -> io::Result<(PathBuf, Option<Metadata>)> {
+fn resolve(path: &Path, replace: bool, private_entry: bool) -> io::Result<(PathBuf, Option<Metadata>)> {
     let mut current = path.to_owned();
     for _ in 0..32 {
         let name = current.file_name().ok_or_else(|| io::Error::from(ErrorKind::InvalidInput))?;
+        if !current.as_os_str().as_encoded_bytes().ends_with(name.as_encoded_bytes()) {
+            return Err(ErrorKind::InvalidInput.into());
+        }
         let dir = parent(&current).canonicalize()?;
         let target = dir.join(name);
         let Some(info) = entry(&target)? else {
@@ -30,7 +33,7 @@ fn resolve(path: &Path, replace: bool) -> io::Result<(PathBuf, Option<Metadata>)
         if !replace {
             return Err(ErrorKind::AlreadyExists.into());
         }
-        if info.is_symlink() {
+        if info.is_symlink() && !private_entry {
             current = dir.join(fs::read_link(target)?);
         } else if info.is_file() {
             return Ok((target, Some(info)));
@@ -63,8 +66,8 @@ fn unchanged(before: &Metadata, now: &Metadata) -> bool {
     same_file(before, now) && before.len() == now.len() && before.modified().ok() == now.modified().ok() && before.permissions() == now.permissions()
 }
 
-fn verify(path: &Path, target: &Path, before: Option<&Metadata>) -> io::Result<()> {
-    let (resolved, now) = resolve(path, true)?;
+fn verify(path: &Path, target: &Path, before: Option<&Metadata>, private_entry: bool) -> io::Result<()> {
+    let (resolved, now) = resolve(path, true, private_entry)?;
     let matches = match (before, now) {
         (None, None) => true,
         (Some(old), Some(new)) => unchanged(old, &new),
@@ -77,9 +80,9 @@ fn verify(path: &Path, target: &Path, before: Option<&Metadata>) -> io::Result<(
 }
 
 #[cfg(unix)]
-fn restore_mode(file: &File, original: &Metadata) -> io::Result<()> {
+fn restore_mode(file: &File, original: &Metadata, mask: u32) -> io::Result<()> {
     use std::os::unix::fs::PermissionsExt;
-    let mode = original.permissions().mode() & 0o777;
+    let mode = original.permissions().mode() & mask;
     if file.metadata()?.permissions().mode() & 0o777 != mode {
         file.set_permissions(fs::Permissions::from_mode(mode))?;
     }
@@ -144,13 +147,13 @@ fn exclusive_copy(fs: &dyn AtomicFs, source: &mut File, target: &Path, mode: New
     let info = source.metadata()?;
     #[cfg(unix)]
     if mode == NewFilePermissions::PlatformDefault {
-        restore_mode(&output, &info)?;
+        restore_mode(&output, &info, 0o777)?;
     }
     io::copy(source, &mut output)?;
     output.flush()?;
     #[cfg(unix)]
     if mode == NewFilePermissions::Private {
-        restore_mode(&output, &info)?;
+        restore_mode(&output, &info, 0o777)?;
     }
     fs.sync_file(&output)?;
     guard.check()?;
@@ -170,12 +173,13 @@ fn exclusive(fs: &dyn AtomicFs, pending: &Pending, file: &mut File, target: &Pat
 
 pub(super) fn save(
     fs: &dyn AtomicFs,
-    mode: NewFilePermissions,
+    options: &WriteOptions,
     path: &Path,
     retry: Option<RenameRetry>,
     fill: impl FnOnce(&mut File) -> io::Result<()>,
 ) -> io::Result<()> {
-    let (target, before) = resolve(path, retry.is_some())?;
+    let mode = options.permissions;
+    let (target, before) = resolve(path, retry.is_some(), options.private_entry)?;
     if let Some(info) = &before {
         if info.permissions().readonly() {
             return Err(ErrorKind::PermissionDenied.into());
@@ -189,14 +193,14 @@ pub(super) fn save(
     file.flush()?;
     #[cfg(unix)]
     if let Some(info) = &before {
-        restore_mode(&file, info)?;
+        restore_mode(&file, info, if options.private_entry { 0o600 } else { 0o777 })?;
     }
     fs.sync_file(&file)?;
     if let Some(policy) = retry {
         drop(file);
         retry_rename(policy, || {
             pending.check()?;
-            verify(path, &target, before.as_ref())?;
+            verify(path, &target, before.as_ref(), options.private_entry)?;
             fs.rename(&pending.name, &target)
         })?;
         pending.published();

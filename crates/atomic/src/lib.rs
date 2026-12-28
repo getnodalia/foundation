@@ -112,9 +112,16 @@ impl AtomicFs for System {}
 #[non_exhaustive]
 pub struct WriteOptions {
     permissions: NewFilePermissions,
+    private_entry: bool,
 }
 
 impl WriteOptions {
+    /// Settings and recovery preset. Reject a final symlink and limit replacement
+    /// access to the owner's existing read/write bits on Unix.
+    pub fn private() -> Self {
+        Self { permissions: NewFilePermissions::Private, private_entry: true }
+    }
+
     /// Set how newly created files and their stages are opened.
     pub fn with_new_file_permissions(mut self, permissions: NewFilePermissions) -> Self {
         self.permissions = permissions;
@@ -154,7 +161,7 @@ impl WriteOptions {
         path: &Path,
         fill: impl FnOnce(&mut File) -> io::Result<()>,
     ) -> io::Result<()> {
-        publish::save(fs, self.permissions, path, Some(retry), fill)
+        publish::save(fs, self, path, Some(retry), fill)
             .map_err(|error| io::Error::new(error.kind(), format!("{} was not changed by this save: {error}", path.display())))
     }
 
@@ -165,7 +172,7 @@ impl WriteOptions {
 
     /// Stream a new file with injectable operations.
     pub fn write_new_with_custom(&self, fs: &dyn AtomicFs, path: &Path, fill: impl FnOnce(&mut File) -> io::Result<()>) -> io::Result<()> {
-        publish::save(fs, self.permissions, path, None, fill)
+        publish::save(fs, self, path, None, fill)
     }
 }
 

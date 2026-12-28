@@ -18,9 +18,10 @@ handle after the callback returns.
   links. If hard links are unavailable, the exclusive-create fallback copies
   into the reserved name. Readers may see that copy in progress.
 * For settings and recovery select
-  `WriteOptions::default().with_new_file_permissions(NewFilePermissions::Private)`.
+  `WriteOptions::private()` to reject a final symlink and restrict Unix access
+  on replacement too. Use `with_new_file_permissions` for creation alone.
   New documents use ordinary OS creation permissions. Private creation and
-  stages for existing files request 0600 on Unix. Replacement restores the
+  stages for existing files request 0600 on Unix. Ordinary replacement restores the
   previous rwx bits. Ownership, special bits, extended metadata and ACLs
   do not transfer. Windows access depends on directory ACLs.
 * Use a trusted directory. Cleanup runs on ordinary errors and unwinding.

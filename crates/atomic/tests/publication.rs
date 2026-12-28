@@ -234,3 +234,24 @@ fn dangling_links_cycles_and_retargeting() -> io::Result<()> {
     assert_eq!(dir.count()?, 3);
     Ok(())
 }
+
+#[cfg(unix)]
+#[test]
+fn private_entries_never_redirect_to_a_document() -> io::Result<()> {
+    use std::os::unix::fs::{PermissionsExt, symlink};
+    let dir = Folder::new()?;
+    let path = dir.0.join("settings");
+    let doc = dir.0.join("document");
+    fs::write(&doc, b"preserve")?;
+    symlink(&doc, &path)?;
+    let private = WriteOptions::private();
+    assert!(private.atomic_write(&path, b"config").is_err());
+    assert_eq!(fs::read(&doc)?, b"preserve");
+    fs::remove_file(&path)?;
+    fs::write(&path, b"old")?;
+    fs::set_permissions(&path, fs::Permissions::from_mode(0o644))?;
+    private.atomic_write(&path, b"private")?;
+    assert_eq!(fs::metadata(&path)?.permissions().mode() & 0o777, 0o600);
+    assert_eq!(dir.count()?, 2);
+    Ok(())
+}
