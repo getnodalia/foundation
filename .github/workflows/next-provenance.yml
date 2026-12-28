@@ -1,0 +1,46 @@
+name: Measure pinned next revisions
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/next-provenance.yml"
+      - "status/provenance/next-heads.json"
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compare inherited tokens against the recorded baseline
+        run: |
+          python3 -I - <<'PY'
+          import json, os, re, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path("scripts").resolve()))
+          import provenance as p
+
+          heads = json.loads(Path("status/provenance/next-heads.json").read_text())
+          if set(heads) != set(p.Config().apps) or not all(re.fullmatch("[0-9a-f]{40}", h) for h in heads.values()):
+              sys.exit("Pin every application by full commit ID")
+          before = json.loads(p.STATUS.read_text())
+          cache = str(Path(os.environ["RUNNER_TEMP"]) / "provenance")
+          if p.main(["report", "--jobs", "2", "--cache", cache, *[f"--head={a}={h}" for a, h in heads.items()]]):
+              sys.exit(1)
+          after = json.loads(p.STATUS.read_text())
+          if {a: row["commit"] for a, row in after["apps"].items()} != heads or before["tokens_window"] != after["tokens_window"]:
+              sys.exit("Snapshot or match window changed")
+          total, old = p.totals(before)["all"]
+          size, new = p.totals(after)["all"]
+          delta = p.percent(new, size) - p.percent(old, total)
+          result = f"{old:,}/{total:,} → {new:,}/{size:,} ({delta:+.4f} pp)"
+          print(result)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
+              print(result, p.render_summary(after), sep="\n\n", file=out)
+          PY

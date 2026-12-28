@@ -198,6 +198,10 @@ def fetch_commit(repo: str, commit: str, cache: Path) -> Path:
     if re.fullmatch("[0-9a-f]{40}", commit) and (trees / commit).exists():
         return trees / commit
     mirror = cache / "git" / repo.replace("/", "--")
+    # Each pinned revision gets its own shallow boundary. Fetching unrelated
+    # snapshots into one shallow mirror can invalidate Git's shallow file.
+    if re.fullmatch("[0-9a-f]{40}", commit):
+        mirror = mirror / commit
     if not mirror.exists():
         mirror.mkdir(parents=True)
         run("git", "init", "--quiet", "--bare", str(mirror))
@@ -688,7 +692,7 @@ def report(args: argparse.Namespace) -> int:
             name, result = done.result()
             result["counted"] = config.apps[name].get("counted", "base" in config.apps[name])
             apps[name] = result
-            print(f"{name}: {percent(result['inherited'], result['tokens']):.1f} %", file=sys.stderr, flush=True)
+            print(f"{name}: {percent(result['inherited'], result['tokens']):.3f} % ({result['inherited']}/{result['tokens']})", file=sys.stderr, flush=True)
     data = {
         "tokens_window": config.size,
         "apps": apps,
