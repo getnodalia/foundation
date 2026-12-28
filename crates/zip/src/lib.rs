@@ -7,6 +7,7 @@ use std::sync::Arc;
 mod deflate;
 mod directory;
 mod writer;
+pub use directory::SeekArchive;
 pub use writer::{Compression, Writer};
 
 /// Caller-supplied limits, checked before indexing and before decompression.

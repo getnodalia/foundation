@@ -43,7 +43,7 @@ pub(super) struct Directory {
 
 // EOCD can occur inside the comment. Require exactly one candidate whose
 // declared comment fills the remainder. No allocation depends on a count here.
-pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
+fn footer(data: &[u8]) -> Result<(usize, &[u8]), Error> {
     let start = data.len().saturating_sub(22 + usize::from(u16::MAX));
     let mut candidates = data[start..]
         .windows(22)
@@ -54,7 +54,18 @@ pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
     if extra != 0 {
         return Err(Error::TooManyEndRecords(extra + 1));
     }
-    let footer = start + index;
+    Ok((start + index, h))
+}
+
+struct Layout {
+    count: u64,
+    start: u64,
+    end: u64,
+    prefix: u64,
+}
+
+// Both sources pass the same fixed-size records and absolute positions.
+fn layout(h: &[u8], footer: u64, extension: Option<(u64, &[u8])>, limit: u64) -> Result<Layout, Error> {
     if long(h, 4) != 0 || word(h, 8) != word(h, 10) {
         return Err(bad());
     }
@@ -62,13 +73,9 @@ pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
     let mut size = u64::from(long(h, 12));
     let mut offset = u64::from(long(h, 16));
     let mut end = footer;
-    if let Some(loc) = data[..footer].last_chunk::<20>().filter(|v| v.starts_with(b"PK\x06\x07")) {
-        if long(loc, 4) != 0 || long(loc, 16) != 1 {
-            return Err(bad());
-        }
-        let record = address(wide(loc, 8))?;
-        let block = data.get(record..footer - 20).ok_or_else(bad)?;
-        if block.len() < 56 || !block.starts_with(b"PK\x06\x06") || wide(block, 4) != (block.len() - 12) as u64 {
+    if let Some((record, block)) = extension {
+        let span = footer.checked_sub(record).and_then(|n| n.checked_sub(32)).ok_or_else(bad)?;
+        if block.len() < 56 || !block.starts_with(b"PK\x06\x06") || wide(block, 4) != span || span < 44 {
             return Err(bad());
         }
         if wide(block, 16) != 0 || wide(block, 24) != wide(block, 32) {
@@ -88,18 +95,36 @@ pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
     if count > limit {
         return Err(Error::TooManyEntries { declared: count, limit });
     }
-    let start = end.checked_sub(address(size)?).ok_or_else(bad)?;
-    let prefix = start.checked_sub(address(offset)?).ok_or_else(bad)?;
+    let start = end.checked_sub(size).ok_or_else(bad)?;
+    let prefix = start.checked_sub(offset).ok_or_else(bad)?;
     if count > size / 46 {
         return Err(bad());
     }
-    Ok(Directory { count, start, end, prefix })
+    Ok(Layout { count, start, end, prefix })
+}
+
+fn locator(before: &[u8]) -> Result<Option<u64>, Error> {
+    let Some(loc) = before.last_chunk::<20>().filter(|v| v.starts_with(b"PK\x06\x07")) else { return Ok(None) };
+    if long(loc, 4) != 0 || long(loc, 16) != 1 {
+        return Err(bad());
+    }
+    Ok(Some(wide(loc, 8)))
+}
+
+pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
+    let (at, h) = footer(data)?;
+    let extension = match locator(&data[..at])? {
+        Some(pos) => Some((pos, data.get(address(pos)?..at - 20).ok_or_else(bad)?)),
+        None => None,
+    };
+    let dir = layout(h, at as u64, extension, limit)?;
+    Ok(Directory { count: dir.count, start: address(dir.start)?, end: address(dir.end)?, prefix: address(dir.prefix)? })
 }
 
 #[derive(Debug)]
 pub(super) struct Entry<'a> {
     name: Cow<'a, str>,
-    raw: &'a [u8],
+    raw: Cow<'a, [u8]>,
     pub(super) size: u64,
     pub(super) packed: u64,
     pub(super) crc: u32,
@@ -154,8 +179,33 @@ fn member<'a>(rest: &mut &'a [u8]) -> Result<Entry<'a>, Error> {
     } else {
         Cow::Owned(nodalia_codepage::decode(437, raw))
     };
-    Ok(Entry { name, raw, size, packed, crc: long(h, 16), method: word(h, 10), flags, local })
+    Ok(Entry { name, raw: Cow::Borrowed(raw), size, packed, crc: long(h, 16), method: word(h, 10), flags, local })
 }
+
+impl Entry<'_> {
+    fn validate(&self, local: &[u8]) -> Result<(), Error> {
+        if !local.starts_with(b"PK\x03\x04") || word(local, 8) != self.method || word(local, 6) != self.flags {
+            return Err(Error::Member("ZIP header disagreement"));
+        }
+        if self.flags & !0x80e != 0 {
+            return Err(Error::Member("unsupported ZIP flags"));
+        }
+        if self.flags & 8 == 0
+            && (long(local, 14) != self.crc
+                || !agrees(long(local, 18).into(), self.packed, u32::MAX.into())
+                || !agrees(long(local, 22).into(), self.size, u32::MAX.into()))
+        {
+            return Err(Error::Member("ZIP length or CRC disagreement"));
+        }
+        if self.method == 0 && self.size != self.packed {
+            return Err(Error::Member("stored member length mismatch"));
+        }
+        Ok(())
+    }
+}
+
+mod seek;
+pub use seek::SeekArchive;
 
 #[derive(Debug)]
 pub(super) struct Index<'a> {
@@ -221,26 +271,11 @@ impl<'a> Index<'a> {
     fn span(&self, item: &Entry<'_>) -> Result<std::ops::Range<usize>, Error> {
         let mut rest = self.body.get(address(item.local)?..).ok_or_else(bad)?;
         let local = take(&mut rest, 30)?;
-        if !local.starts_with(b"PK\x03\x04") || word(local, 8) != item.method || word(local, 6) != item.flags {
-            return Err(Error::Member("ZIP header disagreement"));
-        }
-        if item.flags & !0x80e != 0 {
-            return Err(Error::Member("unsupported ZIP flags"));
-        }
-        if take(&mut rest, word(local, 26).into())? != item.raw {
+        item.validate(local)?;
+        if take(&mut rest, word(local, 26).into())? != item.raw.as_ref() {
             return Err(Error::Member("ZIP name disagreement"));
         }
         take(&mut rest, word(local, 28).into())?;
-        if item.flags & 8 == 0
-            && (long(local, 14) != item.crc
-                || !agrees(long(local, 18).into(), item.packed, u32::MAX.into())
-                || !agrees(long(local, 22).into(), item.size, u32::MAX.into()))
-        {
-            return Err(Error::Member("ZIP length or CRC disagreement"));
-        }
-        if item.method == 0 && item.size != item.packed {
-            return Err(Error::Member("stored member length mismatch"));
-        }
         let start = self.body.len() - rest.len();
         take(&mut rest, address(item.packed)?)?;
         Ok(start..self.body.len() - rest.len())
