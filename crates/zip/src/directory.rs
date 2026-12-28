@@ -223,3 +223,47 @@ impl<'a> Index<'a> {
         take(&mut rest, address(item.packed)?)
     }
 }
+
+// File probes may be handed an unrelated format, a partial download or a
+// package with a prefix. Inspect candidate counts with constant storage.
+// Directory validation, including all offset checks, stays in locate().
+pub(super) fn probe(data: &[u8], limit: u64) -> Result<(), Error> {
+    const CANDIDATES: usize = 16;
+    let tails = data.windows(22).enumerate().rev().filter(|(_, h)| h.starts_with(b"PK\x05\x06"));
+    for (number, (at, h)) in tails.enumerate() {
+        if number >= CANDIDATES {
+            return Err(Error::TooManyEndRecords(number + 1));
+        }
+        if usize::from(word(h, 20)) > data.len() - at - 22 {
+            continue;
+        }
+        let previous = &data[..at];
+        let count = u64::from(word(h, 8).max(word(h, 10)));
+        if let Some(locator) = previous.last_chunk::<20>().filter(|v| v.starts_with(b"PK\x06\x07")) {
+            let record_end = previous.len() - locator.len();
+            let from = address(wide(locator, 8))?;
+            let area = previous.get(from..record_end).ok_or_else(bad)?;
+            // A self-extracting prefix can move the physical start. Use
+            // the record's own length and its adjacency to the locator.
+            let mut records = area.windows(56).enumerate().rev();
+            let record = records.find(|(pos, r)| r.starts_with(b"PK\x06\x06") && wide(r, 4) == (area.len() - *pos - 12) as u64);
+            let (_, block) = record.ok_or_else(bad)?;
+            let declared = wide(block, 24).max(wide(block, 32));
+            if declared > limit {
+                return Err(Error::TooManyEntries { declared, limit });
+            }
+            if count != u64::from(u16::MAX) && count > limit {
+                return Err(Error::TooManyEntries { declared: count, limit });
+            }
+            return Ok(());
+        }
+        if count == 0 {
+            return Ok(());
+        }
+        let offset = long(h, 16) as usize;
+        if previous.get(offset..).is_some_and(|tail| tail.windows(4).any(|s| s == b"PK\x01\x02")) {
+            return if count > limit { Err(Error::TooManyEntries { declared: count, limit }) } else { Ok(()) };
+        }
+    }
+    Ok(())
+}

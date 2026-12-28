@@ -155,3 +155,23 @@ pub(super) fn footer(out: &mut Vec<u8>, count: u64, size: u64, offset: u64, exte
     long(out, offset);
     word(out, 0);
 }
+
+#[cfg(feature = "test-support")]
+pub(super) fn sample(count: u64) -> Vec<u8> {
+    let mut w = Writer::new();
+    if count > 0 && w.add("a", &[], Compression::Stored).is_err() {
+        return Vec::new();
+    }
+    let mut data = w.data;
+    let start = data.len();
+    let copies = count.min((64 << 20) / (w.central.len().max(1) as u64));
+    for _ in 0..copies {
+        data.extend_from_slice(&w.central);
+    }
+    let size = (data.len() - start) as u64;
+    footer(&mut data, count, size, start as u64, true);
+    // Always exercise the ZIP64 count fields, even with a small fixture.
+    let n = data.len();
+    data[n - 14..n - 10].fill(0xff);
+    data
+}

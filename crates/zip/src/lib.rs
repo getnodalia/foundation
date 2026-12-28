@@ -54,7 +54,7 @@ impl std::fmt::Display for Error {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         match self {
             Self::TooManyEntries { declared, limit } => write!(f, "ZIP has {declared} entries, limit {limit}"),
-            Self::TooManyEndRecords(n) => write!(f, "{n} possible ZIP footers"),
+            Self::TooManyEndRecords(n) => write!(f, "{n} possible ZIP end of central directory records"),
             Self::NotZip(m) | Self::Write(m) => f.write_str(m),
             Self::Limit => f.write_str("ZIP byte limit exceeded"),
             Self::Member(m) => f.write_str(m),
@@ -103,12 +103,30 @@ pub fn check_entry_count(bytes: &[u8], max_entries: u64) -> Result<(), Error> {
     directory::locate(bytes, max_entries).map(|_| ())
 }
 
-/// A synthetic ZIP64 footer with a claimed entry count for caller limit tests.
+/// Inspect entry counts during file identification, before a format has
+/// been selected. A missing or truncated footer is inconclusive, not proof
+/// of validity. Always use [`Archive::open`] for actual package access.
+pub fn probe_entry_count(bytes: &[u8], max_entries: u64) -> Result<(), Error> {
+    directory::probe(bytes, max_entries)
+}
+
+/// Match an exact ODF media type. Accept both stored and deflated forms
+/// and reject ambiguous names before looking up the signature.
+pub fn matches_mimetype(data: &[u8], expected: &[u8], max_entries: u64) -> bool {
+    let size = expected.len() as u64;
+    let limits = Limits { max_entries, max_total_bytes: size };
+    let Ok(mut package) = Archive::open(data, limits) else { return false };
+    if package.has_duplicate_names() || package.declared_size("mimetype") != Some(size) {
+        return false;
+    }
+    matches!(package.read_cow("mimetype", size), Ok(Some(bytes)) if bytes.as_ref() == expected)
+}
+
+/// Synthetic ZIP64 directory for downstream limit tests. Very large
+/// counts are represented by a bounded sample with the full declared count.
 #[cfg(feature = "test-support")]
 pub fn zip64_entry_count_sample(count: u64) -> Vec<u8> {
-    let mut data = Vec::new();
-    writer::footer(&mut data, count, 0, 0, true);
-    data
+    writer::sample(count)
 }
 
 /// Shared immutable index. Clones have independent read allowances.
@@ -133,6 +151,11 @@ impl<'a> Archive<'a> {
     /// True if multiple entries decode to the same name.
     pub fn has_duplicate_names(&self) -> bool {
         self.directory.duplicates
+    }
+
+    /// Whether this exact decoded name is present. No data is read or charged.
+    pub fn contains(&self, name: &str) -> bool {
+        self.directory.find(name).is_some()
     }
 
     /// Uncompressed size in the directory.
