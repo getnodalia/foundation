@@ -17,11 +17,7 @@ fn axis(s: &str, host: u32, limit: u32) -> Option<(Axis, &str)> {
         (i64::from(host).checked_add(delta), false, after[n..].strip_prefix(']')?)
     } else {
         let n = s.bytes().take_while(u8::is_ascii_digit).count();
-        if n == 0 {
-            (Some(i64::from(host)), false, s)
-        } else {
-            (s[..n].parse::<i64>().ok().and_then(|v| v.checked_sub(1)), true, &s[n..])
-        }
+        if n == 0 { (Some(i64::from(host)), false, s) } else { (s[..n].parse::<i64>().ok().and_then(|v| v.checked_sub(1)), true, &s[n..]) }
     };
     let index = value.and_then(|v| u32::try_from(v).ok()).filter(|&v| v < limit);
     Some((Axis { index, absolute }, tail))
