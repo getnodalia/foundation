@@ -5,6 +5,20 @@ This crate owns addresses, selections, values, formula error literals, style cho
 built-in format IDs and the indexed RGB palette. Container parsing, workbook IO,
 formula evaluation and locale-specific formatting stay with their respective engines.
 
+## Reading cells
+
+- `xlsx::scalar` decodes worksheet values and retains invalid values for diagnostics.
+  The ST_Xstring functions process UTF-8 directly and preserve lone surrogates.
+- `biff8::Stream` reads borrowed BIFF record fragments. A chain exceeding 65,536
+  fragments fails as a unit. Formula caches distinguish an empty string from a
+  following STRING record. RK and BoolErr values share the same conversion rules.
+- `ods::value` keeps displayed text separate from a formula's cached result.
+  `ods::placements` validates repeats and spans before yielding row-major rectangles.
+  Charge the application's cell, text and merge budgets before iterating.
+
+These functions operate on extracted content. Container handling, rich text,
+date system selection and the formula evaluator remain in the file adapters.
+
 ## Migration
 
 Pin `nodalia-sheet` to version `=1.0.0` and the same full Foundation revision in
