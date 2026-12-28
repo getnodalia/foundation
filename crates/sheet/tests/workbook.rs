@@ -112,3 +112,16 @@ fn formula_storage_is_distinct_from_its_value() {
         assert_eq!(ods_expression(s), None);
     }
 }
+
+#[test]
+fn odf_references_preserve_anchors_and_ignore_quoted_lookalikes() {
+    let refs = ods_references(r#"IF([.$A1]="a""[.Z9]";SUM([.B$2:.$C$3]);0)"#).collect::<Vec<_>>();
+    let a = Anchor { row: 0, col: 0, col_abs: true, row_abs: false };
+    let b = Anchor { row: 1, col: 1, col_abs: false, row_abs: true };
+    let c = Anchor { row: 2, col: 2, col_abs: true, row_abs: true };
+    assert_eq!(refs, [Ok(RefKind::Cell(a)), Ok(RefKind::Range(b, c))]);
+    for value in ["[.XFE1]", "[.A0]", "[.A1:Book.A2]", "[.A1", "[Other.A1]", "[.A1:.B2:.C3]", "[.A1] + \"", "[.A1] ]"] {
+        assert!(ods_references(value).any(|item| item.is_err()));
+    }
+    assert_eq!(ods_references("[Other.A1]+[.A2]").count(), 1);
+}
