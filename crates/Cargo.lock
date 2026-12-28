@@ -488,6 +488,14 @@ name = "nodalia-codepage"
 version = "1.0.0"
 
 [[package]]
+name = "nodalia-csv"
+version = "1.0.0"
+dependencies = [
+ "nodalia-codepage",
+ "nodalia-sheet",
+]
+
+[[package]]
 name = "nodalia-docpath"
 version = "1.0.0"
 

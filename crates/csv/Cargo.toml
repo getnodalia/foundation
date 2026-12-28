@@ -1,0 +1,19 @@
+[package]
+name = "nodalia-csv"
+description = "Borrowed delimited text records and bounded SYLK import"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+default = ["sylk"]
+sylk = ["dep:nodalia-sheet"]
+
+[dependencies]
+nodalia-codepage = { path = "../codepage" }
+nodalia-sheet = { path = "../sheet", optional = true }
