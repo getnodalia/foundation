@@ -307,7 +307,7 @@ class Configuration(unittest.TestCase):
         config = provenance.Config()
         rev = "a" * 40
         source = f"git+https://github.com/getnodalia/foundation?rev={rev}#{rev}"
-        for name in ("nodalia-inflate", "nodalia-sheet"):
+        for name in ("nodalia-inflate", "nodalia-sheet", "nodalia-csv"):
             current = {"name": name, "source": source, "version": "1.0.0"}
             legacy = {**current, "version": "0.1.0"}
             self.assertEqual(provenance.own_dependencies(config, [current]), {name: rev})
