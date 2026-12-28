@@ -30,6 +30,12 @@ pub struct Cell {
 }
 
 impl Cell {
+    /// Expression body for conventional OpenFormula and Calc prefixes.
+    /// The original attribute remains available in `formula` for round trips.
+    pub fn formula_expression(&self) -> Option<&str> {
+        nodalia_sheet::formula::ods_expression(self.formula.as_deref()?)
+    }
+
     /// Nothing to keep: no value, no text, no formula.
     pub fn is_blank(&self) -> bool {
         self.formula.is_none() && self.text.is_empty() && matches!(self.value_type, None | Some(ValueType::Void)) && self.raw.is_none()

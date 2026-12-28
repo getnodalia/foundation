@@ -34,8 +34,8 @@ mod model;
 pub mod testing;
 
 pub use content::read_content;
-pub use nodalia_sheet::{CellError, CellRef, MAX_COLS, MAX_ROWS, Range, Value};
 pub use model::{Cell, Sheet, ValueType, Workbook, date_serial, duration_days};
+pub use nodalia_sheet::{CellError, CellRef, MAX_COLS, MAX_ROWS, Range, Value};
 
 /// Why a spreadsheet could not be read.
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
@@ -101,21 +101,17 @@ impl Default for Options {
 /// Is this a package whose mimetype is an OpenDocument spreadsheet (or spreadsheet template)?
 pub fn is_ods(bytes: &[u8]) -> bool {
     nodalia_odf::Package::open(bytes, &nodalia_odf::Limits::DEFAULT)
-        .ok()
-        .and_then(|mut p| p.mimetype())
-        .is_some_and(|m| m == nodalia_odf::mime::SPREADSHEET || m == nodalia_odf::mime::SPREADSHEET_TEMPLATE)
+        .is_ok_and(|mut p| nodalia_sheet::container::ods_content(p.mimetype().as_deref()).is_some())
 }
 
 /// Reads a spreadsheet package (`.ods`, `.ots`).
 pub fn read(bytes: &[u8], options: &Options) -> Result<Workbook, Error> {
     let mut package = nodalia_odf::Package::open(bytes, &options.package)?;
-    match package.mimetype().as_deref() {
-        Some(nodalia_odf::mime::SPREADSHEET | nodalia_odf::mime::SPREADSHEET_TEMPLATE) => {}
-        _ => return Err(Error::Invalid("missing or invalid ODS mimetype".into())),
-    }
+    let part = nodalia_sheet::container::ods_content(package.mimetype().as_deref())
+        .ok_or_else(|| Error::Invalid("missing or invalid ODS mimetype".into()))?;
     if package.is_encrypted() {
         return Err(Error::Encrypted);
     }
-    let content = package.read("content.xml")?.ok_or_else(|| Error::Invalid("content.xml is missing".into()))?;
+    let content = package.read(part)?.ok_or_else(|| Error::Invalid("content.xml is missing".into()))?;
     read_content(&content, options)
 }

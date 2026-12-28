@@ -4,9 +4,10 @@
 
 use std::sync::Arc;
 
-use crate::expr::{Anchor, BinOp, Expr, RefKind, Reference, SheetSel, UnOp};
+use crate::expr::{BinOp, Expr, RefKind, Reference, SheetSel, UnOp};
 use crate::ftab::FTAB;
 use crate::{CellError, CellRef};
+use nodalia_sheet::formula::{anchor, area};
 
 /// Formula token bytes decoded at most (Excel's limit is 1,800 per formula).
 const MAX_RGCE: usize = 16 * 1024;
@@ -99,39 +100,6 @@ impl Bytes<'_> {
     }
 }
 
-/// A column field (ColRelU / ColRelNegU): the 14-bit column and the two relative flags.
-fn col_field(v: u16) -> (u16, bool, bool) {
-    (v & 0x3FFF, v & 0x4000 != 0, v & 0x8000 != 0)
-}
-
-/// One end of a reference. In `relative` (RgceLocRel) form the relative parts are offsets
-/// from `base`, wrapped into the BIFF8 grid (65,536 × 256).
-fn anchor(row: u16, col: u16, base: CellRef, relative: bool) -> Anchor {
-    let (c, col_rel, row_rel) = col_field(col);
-    let (r, c) = if relative {
-        let r = if row_rel { (u32::from(row).wrapping_add(base.row)) & 0xFFFF } else { u32::from(row) };
-        // A 14-bit signed offset; adding modulo 256 gives the same column either way.
-        let c = if col_rel { (u32::from(c).wrapping_add(base.col)) & 0xFF } else { u32::from(c) & 0xFF };
-        (r, c)
-    } else {
-        (u32::from(row), u32::from(c) & 0xFF)
-    };
-    Anchor { row: r, col: c, row_abs: !row_rel, col_abs: !col_rel }
-}
-
-/// An area; a range spanning every BIFF8 row (or column) becomes a whole-column (row) ref.
-fn area(r0: u16, r1: u16, c0: u16, c1: u16, base: CellRef, relative: bool) -> RefKind {
-    let a = anchor(r0, c0, base, relative);
-    let b = anchor(r1, c1, base, relative);
-    if a.row == 0 && b.row == 0xFFFF {
-        return RefKind::Cols(a.col, a.col_abs, b.col, b.col_abs);
-    }
-    if a.col == 0 && b.col == 0xFF {
-        return RefKind::Rows(a.row, a.row_abs, b.row, b.row_abs);
-    }
-    RefKind::Range(a, b)
-}
-
 impl Links {
     fn sheet_sel(&self, ixti: u16) -> Result<Option<SheetSel>, Unsupported> {
         let x = self.xti.get(usize::from(ixti)).ok_or(Unsupported("reference to a missing sheet link"))?;
@@ -212,33 +180,13 @@ pub(crate) fn decode(rgce: &[u8], rgcb: &[u8], base: CellRef, mode: Mode, links:
         let id = if ptg & 0x60 != 0 { 0x20 | (ptg & 0x1F) } else { ptg };
         match id {
             0x03..=0x11 => {
-                let op = match id {
-                    0x03 => BinOp::Add,
-                    0x04 => BinOp::Sub,
-                    0x05 => BinOp::Mul,
-                    0x06 => BinOp::Div,
-                    0x07 => BinOp::Pow,
-                    0x08 => BinOp::Concat,
-                    0x09 => BinOp::Lt,
-                    0x0A => BinOp::Le,
-                    0x0B => BinOp::Eq,
-                    0x0C => BinOp::Ge,
-                    0x0D => BinOp::Gt,
-                    0x0E => BinOp::Ne,
-                    0x0F => BinOp::Intersect,
-                    0x10 => BinOp::Union,
-                    _ => BinOp::Range,
-                };
+                let op = BinOp::from_token(id).ok_or(Unsupported("invalid binary operator"))?;
                 let b = pop(&mut stack, &mut kids)?;
                 let a = pop(&mut stack, &mut kids)?;
                 push(&mut stack, kids, Expr::Binary(op, Box::new(a), Box::new(b)))?;
             }
             0x12..=0x14 => {
-                let op = match id {
-                    0x12 => UnOp::Plus,
-                    0x13 => UnOp::Neg,
-                    _ => UnOp::Percent,
-                };
+                let op = UnOp::from_token(id).ok_or(Unsupported("invalid unary operator"))?;
                 let x = pop(&mut stack, &mut kids)?;
                 push(&mut stack, kids, Expr::Unary(op, Box::new(x)))?;
             }

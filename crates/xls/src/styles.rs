@@ -196,18 +196,8 @@ fn read_font(c: &mut Cursor<'_, '_>) -> Option<(Font, u16)> {
     f.strike = flags & 0x0008 != 0;
     // Weights run 100-1000; Excel writes 400 for normal and 700 for bold.
     f.bold = weight >= 600;
-    f.script = match script {
-        1 => Script::Superscript,
-        2 => Script::Subscript,
-        _ => Script::Baseline,
-    };
-    f.underline = match underline {
-        0x01 => Underline::Single,
-        0x02 => Underline::Double,
-        0x21 => Underline::SingleAccounting,
-        0x22 => Underline::DoubleAccounting,
-        _ => Underline::None,
-    };
+    f.script = Script::from_biff(script.into());
+    f.underline = Underline::from_biff(underline.into());
     f.family = Some(family);
     f.charset = Some(charset);
     Some((f, icv))
@@ -224,47 +214,11 @@ pub(crate) fn color(icv: u16, table: &[u32; 64]) -> Color {
 
 /// A border line style from its BIFF8 code (dgLeft and the like); unknown codes are no border.
 pub(crate) fn border_style(dg: u32) -> BorderStyle {
-    match dg {
-        1 => BorderStyle::Thin,
-        2 => BorderStyle::Medium,
-        3 => BorderStyle::Dashed,
-        4 => BorderStyle::Dotted,
-        5 => BorderStyle::Thick,
-        6 => BorderStyle::Double,
-        7 => BorderStyle::Hair,
-        8 => BorderStyle::MediumDashed,
-        9 => BorderStyle::DashDot,
-        10 => BorderStyle::MediumDashDot,
-        11 => BorderStyle::DashDotDot,
-        12 => BorderStyle::MediumDashDotDot,
-        13 => BorderStyle::SlantDashDot,
-        _ => BorderStyle::None,
-    }
+    BorderStyle::from_biff(dg)
 }
 
-/// A fill pattern from its BIFF8 code (fls); unknown codes are no pattern.
 pub(crate) fn pattern(fls: u16) -> Pattern {
-    match fls {
-        0x01 => Pattern::Solid,
-        0x02 => Pattern::Gray50,
-        0x03 => Pattern::Gray75,
-        0x04 => Pattern::Gray25,
-        0x05 => Pattern::DarkHorizontal,
-        0x06 => Pattern::DarkVertical,
-        0x07 => Pattern::DarkDown,
-        0x08 => Pattern::DarkUp,
-        0x09 => Pattern::DarkGrid,
-        0x0A => Pattern::DarkTrellis,
-        0x0B => Pattern::LightHorizontal,
-        0x0C => Pattern::LightVertical,
-        0x0D => Pattern::LightDown,
-        0x0E => Pattern::LightUp,
-        0x0F => Pattern::LightGrid,
-        0x10 => Pattern::LightTrellis,
-        0x11 => Pattern::Gray125,
-        0x12 => Pattern::Gray0625,
-        _ => Pattern::None,
-    }
+    Pattern::from_biff(fls.into())
 }
 
 /// One border side: its style and colour; a side without a style has no colour.
@@ -311,30 +265,10 @@ fn xf_format(xf: &Xf, fonts: &[Font], formats: &HashMap<u16, String>, table: &[u
     let word32 = |i: usize| u32::from_le_bytes([byte(i), byte(i + 1), byte(i + 2), byte(i + 3)]);
     let (a0, rot, a2) = (byte(0), byte(1), byte(2));
     s.align = Alignment {
-        h: match a0 & 0x07 {
-            1 => HAlign::Left,
-            2 => HAlign::Center,
-            3 => HAlign::Right,
-            4 => HAlign::Fill,
-            5 => HAlign::Justify,
-            6 => HAlign::CenterAcross,
-            7 => HAlign::Distributed,
-            _ => HAlign::General,
-        },
-        wrap: a0 & 0x08 != 0,
-        v: match (a0 >> 4) & 0x07 {
-            0 => VAlign::Top,
-            1 => VAlign::Center,
-            3 => VAlign::Justify,
-            4 => VAlign::Distributed,
-            _ => VAlign::Bottom,
-        },
-        rotation: match rot {
-            0..=90 => i16::from(rot),
-            91..=180 => -(i16::from(rot) - 90),
-            255 => 255,
-            _ => 0,
-        },
+        h: HAlign::from_biff(u32::from(a0 & 7)),
+        v: VAlign::from_biff(u32::from((a0 >> 4) & 7)),
+        wrap: a0 & 8 != 0,
+        rotation: nodalia_sheet::styles::rotation(rot),
         indent: a2 & 0x0F,
         shrink: a2 & 0x10 != 0,
     };
