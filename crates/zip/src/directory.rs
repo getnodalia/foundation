@@ -45,9 +45,10 @@ pub(super) struct Directory {
 // declared comment fills the remainder. No allocation depends on a count here.
 pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
     let start = data.len().saturating_sub(22 + usize::from(u16::MAX));
-    let mut candidates = data[start..].windows(22).enumerate().filter(|(index, h)| {
-        h.starts_with(b"PK\x05\x06") && usize::from(word(h, 20)) == data.len() - start - *index - 22
-    });
+    let mut candidates = data[start..]
+        .windows(22)
+        .enumerate()
+        .filter(|(index, h)| h.starts_with(b"PK\x05\x06") && usize::from(word(h, 20)) == data.len() - start - *index - 22);
     let (index, h) = candidates.next().ok_or_else(bad)?;
     let extra = candidates.count();
     if extra != 0 {
