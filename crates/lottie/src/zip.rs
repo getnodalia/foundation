@@ -85,7 +85,7 @@ pub fn try_store(entries: &[(String, Vec<u8>)]) -> Result<Vec<u8>, Error> {
 
 /// Write entries using the selected shared ZIP compression mode.
 pub fn try_store_with_compression(entries: &[(String, Vec<u8>)], compression: Compression) -> Result<Vec<u8>, Error> {
-    let mut writer = Writer::legacy_utf8();
+    let mut writer = Writer::new();
     for (name, bytes) in entries {
         writer.add(name, bytes, compression)?;
     }
