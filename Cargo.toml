@@ -102,7 +102,7 @@ nodalia-pst = { path = "crates/pst" }
 nodalia-quit = { path = "crates/quit" }
 nodalia-rtf = { path = "crates/rtf" }
 nodalia-raw = { path = "crates/raw" }
-nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "507972630d95d6950f8a5736820b43a8f0805f70", version = "=1.0.0" }
+nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "ba6e2d7ed3123195baf1bc93187366bb1c7147b4", version = "=1.0.0" }
 nodalia-sketch = { path = "crates/sketch" }
 nodalia-settings = { path = "crates/settings" }
 nodalia-silhouette-studio = { path = "crates/silhouette-studio" }
@@ -124,7 +124,7 @@ nodalia-wordmodel = { path = "crates/wordmodel" }
 nodalia-xlsx = { path = "crates/xlsx" }
 nodalia-xcf = { path = "crates/xcf" }
 nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
-nodalia-zip = { path = "crates/zip" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "ba6e2d7ed3123195baf1bc93187366bb1c7147b4", version = "=1.0.0" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-epub = { path = "crates/epub" }
 nodalia-ews = { path = "crates/ews" }
