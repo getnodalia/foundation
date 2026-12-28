@@ -57,3 +57,60 @@ fn ods_cached_formats_and_missing_values() {
     assert_eq!(cached_cell(Some("unknown"), None, "shown", true, false), None);
     assert_eq!(cached_cell(None, None, "shown", true, false), Some((Value::text("shown"), None)));
 }
+
+#[test]
+fn spreadsheetml_dates_respect_epoch_wall_time_and_real_month_lengths() {
+    use nodalia_sheet::calendar::xlsx_date;
+    for (date, serial) in [
+        ("1900-01-01", 1.0),
+        ("1900-02-28", 59.0),
+        ("1900-02-29T06:00", 60.25),
+        ("1900-03-01", 61.0),
+        ("1904-01-01", 1462.0),
+        ("9999-12-31", 2958465.0),
+    ] {
+        assert_eq!(xlsx_date(date, false), Some(serial));
+    }
+    assert_eq!(xlsx_date("1904-01-01", true), Some(0.0));
+    assert_eq!(xlsx_date("9999-12-31", true), Some(2957003.0));
+    assert_eq!(xlsx_date("1900-02-29", true), None);
+    assert_eq!(xlsx_date("1903-12-31", true), None);
+    for zone in ["Z", "+00:00", "+14:00", "-05:30", "-14:00", ""] {
+        let stamp = format!(" 2024-01-01T12:00:00.5{zone} ");
+        assert_eq!(xlsx_date(&stamp, false), Some(45292.5 + 0.5 / 86400.0));
+        assert_eq!(xlsx_date(&stamp, true), Some(43830.5 + 0.5 / 86400.0));
+        assert_eq!(xlsx_date(&format!("06:00{zone}"), true), Some(0.25));
+    }
+}
+
+#[test]
+fn spreadsheetml_rejects_malformed_dates_instead_of_normalizing_them() {
+    use nodalia_sheet::calendar::xlsx_date;
+    for bad in [
+        "",
+        "Z",
+        "0002-01-01",
+        "1899-12-31",
+        "2024-00-01",
+        "2023-02-29",
+        "2024-02-30",
+        "2024-04-31",
+        "2024-01-01-02",
+        "2024-01-01T",
+        "T12:00",
+        "12:00:00:00",
+        "00:00:00.",
+        "00:00:60",
+        "24:00",
+        "12:60",
+        "12:00:00ZZ",
+        "12:00+14:01",
+        "12:00-03:60",
+        "12:00:00+garbage",
+        "2024-01-01T12:00:00-15:00",
+        "2024-01-01T12:00:00+02:00Z",
+        "☃☃☃🦀",
+    ] {
+        assert_eq!(xlsx_date(bad, false), None, "{bad}");
+    }
+}

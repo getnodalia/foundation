@@ -18,6 +18,11 @@ fn scalar_preserves_invalid_text_and_distinguishes_omissions() {
     assert_eq!(scalar(Some("s"), Some("4294967296")), Scalar::Invalid("4294967296"));
     assert_eq!(scalar(Some("inlineStr"), Some(" _x0041_ ")), Scalar::Text(" A ".into()));
     assert_eq!(scalar(Some("b"), Some("TRUE")), Scalar::Boolean(true));
+    for raw in ["0", " false ", "FALSE"] {
+        assert_eq!(scalar(Some("b"), Some(raw)), Scalar::Boolean(false));
+    }
+    assert_eq!(scalar(Some("b"), Some(" 2 ")), Scalar::Invalid("2"));
+    assert_eq!(scalar(Some("b"), None), Scalar::Empty);
     assert_eq!(scalar(Some("e"), Some("#n/a")), Scalar::Error(CellError::NA));
     assert_eq!(scalar(Some("d"), Some(" 2026-01-03 ")), Scalar::Date("2026-01-03"));
     assert_eq!(scalar(None, Some("1e9999")), Scalar::Invalid("1e9999"));

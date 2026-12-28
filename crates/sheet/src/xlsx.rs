@@ -32,7 +32,11 @@ pub fn scalar<'a>(kind: Option<&str>, raw: Option<&'a str>) -> Scalar<'a> {
     let word = input.trim();
     match kind {
         Some("inlineStr" | "str") => Text(decode_xstring(input)),
-        Some("b") => Boolean(["true", "TRUE", "1"].contains(&word)),
+        Some("b") => match word {
+            "1" | "true" | "TRUE" => Boolean(true),
+            "0" | "false" | "FALSE" => Boolean(false),
+            _ => Invalid(word),
+        },
         Some("s") => word.parse().map(Index).unwrap_or(Invalid(word)),
         Some("e") => Error(CellError::parse(word).unwrap_or(CellError::Value)),
         _ if word.is_empty() => Empty,
