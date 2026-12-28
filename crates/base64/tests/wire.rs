@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Wire formats shared by image exports and binary commands.
 
-use nodalia_base64::{append, decode, decode_compat, decode_legacy_file, encode};
+use nodalia_base64::{append, decode, decode_compat, decode_legacy_file, decode_padded_blocks, encode};
 
 #[test]
 fn standard_text_and_binary() {
@@ -21,6 +21,7 @@ fn standard_text_and_binary() {
         assert_eq!(decode(text).as_deref(), Some(bytes));
         assert_eq!(decode_compat(text).as_deref(), Some(bytes));
         assert_eq!(decode_legacy_file(text).as_deref(), Some(bytes));
+        assert_eq!(decode_padded_blocks(text).as_deref(), Some(bytes));
     }
 }
 
@@ -38,6 +39,7 @@ fn all_two_byte_tails_round_trip() {
         let bytes = word.to_be_bytes();
         let text = encode(&bytes);
         assert_eq!(decode(&text).as_deref(), Some(bytes.as_slice()));
+        assert_eq!(decode_padded_blocks(&text).as_deref(), Some(bytes.as_slice()));
         assert_eq!(decode_compat(text.trim_end_matches('=')).as_deref(), Some(bytes.as_slice()));
     }
 }
@@ -71,5 +73,20 @@ fn legacy_files_ignore_inner_padding_and_incomplete_final_symbols() {
     assert_eq!(decode_legacy_file("+_=8"), Some(vec![251, 255]));
     for text in ["Zm9v\t", "Zm9v!", "Zm9v=!", "Aé", "Zg=!"] {
         assert_eq!(decode_legacy_file(text), None);
+    }
+}
+
+#[test]
+fn padded_blocks_restart_after_each_group() {
+    assert_eq!(decode_padded_blocks(" \r\n\t\x0c"), Some(vec![]));
+    assert_eq!(decode_padded_blocks("Z\th= =Zm9=\r\nZm9v\x0c"), Some(b"ffofoo".to_vec()));
+    assert_eq!(decode_padded_blocks("Zg==AA=="), Some(vec![102, 0]));
+    assert_eq!(decode_padded_blocks("+/8=//=="), Some(vec![251, 255, 255]));
+}
+
+#[test]
+fn malformed_block_discards_even_a_valid_prefix() {
+    for bad in ["=", "A", "A=", "Zg", "Zg=", "=AAA", "A===", "A=AA", "AA=A", "====", "____", "-///", "Zm9v!", "é", "Zg==\x0b"] {
+        assert_eq!(decode_padded_blocks(&format!("Zm9v{bad}")), None, "{bad:?}");
     }
 }

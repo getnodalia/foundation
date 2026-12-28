@@ -2,7 +2,8 @@
 //! Base64 for embedded images, file data and font manifests.
 //!
 //! Use [`decode`] for new formats. Existing commands use [`decode_compat`] or, where
-//! padding can occur inside the payload, [`decode_legacy_file`]. Strip data URLs at the caller.
+//! padding can occur inside the payload, [`decode_legacy_file`]. Ánima documents store
+//! independently padded groups. Read these with [`decode_padded_blocks`]. Strip data URLs at the caller.
 //!
 //! ```
 //! let mut uri = String::from("data:image/png;base64,");
@@ -62,6 +63,40 @@ pub fn decode(text: &str) -> Option<Vec<u8>> {
         return None;
     }
     unpack(body, Syntax::Canonical)
+}
+
+/// Decode a sequence of independently padded Base64 groups from an Ánima document.
+///
+/// Skip ASCII whitespace, including tabs and form feeds. Each group contains four
+/// standard symbols with up to two trailing padding characters. Unused bits in a
+/// padded group are ignored. A malformed group invalidates the entire payload.
+///
+/// ```
+/// assert_eq!(nodalia_base64::decode_padded_blocks("YQ==\nYg=="), Some(b"ab".to_vec()));
+/// ```
+pub fn decode_padded_blocks(text: &str) -> Option<Vec<u8>> {
+    let digit = |symbol: u8| {
+        let value = INDEX[usize::from(symbol)];
+        (value != INVALID).then_some(value)
+    };
+    let mut symbols = text.bytes().filter(|ch| !ch.is_ascii_whitespace());
+    let mut bytes = Vec::with_capacity((text.len() / 4 * 3).min(64 * 1024));
+    while let Some(first) = symbols.next() {
+        let a = digit(first)?;
+        let b = digit(symbols.next()?)?;
+        let third = symbols.next()?;
+        let fourth = symbols.next()?;
+        bytes.push((a << 2) | (b >> 4));
+        if (third, fourth) == (b'=', b'=') {
+            continue;
+        }
+        let c = digit(third)?;
+        bytes.push((b << 4) | (c >> 2));
+        if fourth != b'=' {
+            bytes.push((c << 6) | digit(fourth)?);
+        }
+    }
+    Some(bytes)
 }
 
 /// Read the historical command syntax used by Lámina. The two alphabets
