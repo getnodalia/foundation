@@ -1,6 +1,6 @@
-//! Decode raw DEFLATE streams (RFC 1951) inside size-limited ZIP entries.
-//! The caller supplies one bounded compressed member, never the rest of the archive.
-//! No dictionary, zlib header, gzip wrapper or archive indexing is involved.
+//! Bounded DEFLATE decoding for ZIP members and zlib-wrapped document data.
+//! The caller supplies exactly one compressed member. Preset dictionaries
+//! and gzip wrappers are unsupported.
 
 use std::io::{self, BufRead, BufReader, Read};
 
@@ -18,7 +18,7 @@ pub enum Error {
     Limit,
     /// The declared length does not match the output.
     Size,
-    /// The output differs from the ZIP directory checksum.
+    /// The output differs from the expected CRC-32 or Adler-32.
     Checksum,
     /// Could not reserve output space.
     Capacity,
@@ -35,8 +35,8 @@ impl std::fmt::Display for Error {
             Self::Input(e) => return write!(f, "reading DEFLATE member: {e}"),
             Self::Invalid => "invalid DEFLATE member",
             Self::Limit => "inflated size exceeds limit",
-            Self::Size => "incorrect ZIP entry size",
-            Self::Checksum => "incorrect ZIP entry CRC",
+            Self::Size => "incorrect decompressed size",
+            Self::Checksum => "incorrect decompressed checksum",
             Self::Capacity => "insufficient space to inflate entry",
         })
     }
@@ -70,6 +70,7 @@ struct Output {
     data: Vec<u8>,
     limit: usize,
     prefix: bool,
+    window: usize,
 }
 
 impl Output {
@@ -108,7 +109,7 @@ impl Output {
     }
 
     fn copy(&mut self, distance: usize, count: usize) -> Result<(), Error> {
-        if distance == 0 || distance > self.data.len() {
+        if distance == 0 || distance > self.window || distance > self.data.len() {
             return Err(Error::Invalid);
         }
         let count = self.chunk(count);
@@ -172,7 +173,11 @@ pub fn read_zip_member(input: impl Read, declared: u64, limit: u64, crc: u32) ->
     if declared > limit {
         return Err(Error::Limit);
     }
-    decode(input, declared, Some(crc))
+    let data = decode(input, declared, false, 32_768)?;
+    if crc32(&data) != crc {
+        return Err(Error::Checksum);
+    }
+    Ok(data)
 }
 
 /// Read exactly the first `wanted` bytes of a raw DEFLATE entry for signature sniffing.
@@ -182,12 +187,47 @@ pub fn read_zip_member(input: impl Read, declared: u64, limit: u64, crc: u32) ->
 /// or stored block. It does not validate the remainder, final size or checksum.
 /// Use [`read_zip_member`] when consuming the entry itself.
 pub fn read_zip_prefix(input: impl Read, wanted: usize) -> Result<Vec<u8>, Error> {
-    decode(input, wanted as u64, None)
+    decode(input, wanted as u64, true, 32_768)
 }
 
-fn decode(input: impl Read, declared: u64, checksum: Option<u32>) -> Result<Vec<u8>, Error> {
+/// Expand one zlib stream (RFC 1950) of known uncompressed size, for example
+/// an OfficeArt metafile. Verify the header, window, exact body boundary and
+/// big-endian Adler-32. No allocation depends on a declared size alone.
+pub fn read_zlib_member(input: &[u8], declared: usize, limit: usize) -> Result<Vec<u8>, Error> {
+    if declared > limit {
+        return Err(Error::Limit);
+    }
+    let (&[cmf, flags], payload) = input.split_first_chunk::<2>().ok_or(Error::Invalid)?;
+    let (body, &trailer) = payload.split_last_chunk::<4>().ok_or(Error::Invalid)?;
+    let header = u16::from_be_bytes([cmf, flags]);
+    if cmf & 15 != 8 || cmf >> 4 > 7 || flags & 0x20 != 0 || !header.is_multiple_of(31) {
+        return Err(Error::Invalid);
+    }
+    let window = 1usize << (8 + (cmf >> 4));
+    let bytes = decode(body, declared as u64, false, window)?;
+    if adler32(&bytes) != u32::from_be_bytes(trailer) {
+        return Err(Error::Checksum);
+    }
+    Ok(bytes)
+}
+
+fn adler32(data: &[u8]) -> u32 {
+    let (mut a, mut b) = (1u32, 0u32);
+    // Even 4096 bytes of 0xff starting at the maximum residues fit in u32.
+    for block in data.chunks(4096) {
+        for &byte in block {
+            a += u32::from(byte);
+            b += a;
+        }
+        a %= 65_521;
+        b %= 65_521;
+    }
+    (b << 16) | a
+}
+
+fn decode(input: impl Read, declared: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
-    let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX), prefix: checksum.is_none() };
+    let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX), prefix, window };
     let mut cached = None;
     while !out.complete() {
         let last = bits.take(1)? != 0;
@@ -210,14 +250,11 @@ fn decode(input: impl Read, declared: u64, checksum: Option<u32>) -> Result<Vec<
             break;
         }
     }
-    if checksum.is_some() && !bits.input.fill_buf()?.is_empty() {
+    if !prefix && !bits.input.fill_buf()?.is_empty() {
         return Err(Error::Invalid);
     }
     if out.data.len() as u64 != declared {
         return Err(Error::Size);
-    }
-    if checksum.is_some_and(|crc| crc32(&out.data) != crc) {
-        return Err(Error::Checksum);
     }
     Ok(out.data)
 }
