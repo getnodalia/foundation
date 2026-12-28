@@ -286,7 +286,12 @@ const CRC_TABLE: [u32; 256] = {
 
 /// ZIP CRC-32 of the uncompressed bytes, shared by readers and writers.
 pub fn crc32(bytes: &[u8]) -> u32 {
-    !bytes.iter().fold(u32::MAX, |v, &byte| (v >> 8) ^ CRC_TABLE[usize::from(v as u8 ^ byte)])
+    extend_crc32(0, bytes)
+}
+
+/// Append bytes to a previously finalized ZIP CRC-32. Start with zero.
+pub fn extend_crc32(previous: u32, bytes: &[u8]) -> u32 {
+    !bytes.iter().fold(!previous, |v, &byte| (v >> 8) ^ CRC_TABLE[usize::from(v as u8 ^ byte)])
 }
 
 #[cfg(test)]

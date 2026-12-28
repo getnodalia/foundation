@@ -195,9 +195,30 @@ impl<'a> Index<'a> {
         self.entries.get(*self.by_name.get(name)?)
     }
 
+    pub(super) fn len(&self) -> usize {
+        self.entries.len()
+    }
+
+    pub(super) fn at(&self, index: usize) -> Option<&str> {
+        self.entries.get(index).map(|entry| entry.name.as_ref())
+    }
+
+    pub(super) fn overlaps(&self) -> Result<bool, Error> {
+        let mut spans = Vec::with_capacity(self.len());
+        for item in &self.entries {
+            spans.push((address(item.local)?, self.span(item)?.end));
+        }
+        spans.sort_unstable();
+        Ok(spans.windows(2).any(|pair| pair[0].1 > pair[1].0))
+    }
+
+    pub(super) fn payload(&self, item: &Entry<'_>) -> Result<&'a [u8], Error> {
+        Ok(&self.body[self.span(item)?])
+    }
+
     // Central sizes are authoritative when bit 3 selects a data descriptor.
     // The local name and coding still have to identify the same member.
-    pub(super) fn payload(&self, item: &Entry<'_>) -> Result<&'a [u8], Error> {
+    fn span(&self, item: &Entry<'_>) -> Result<std::ops::Range<usize>, Error> {
         let mut rest = self.body.get(address(item.local)?..).ok_or_else(bad)?;
         let local = take(&mut rest, 30)?;
         if !local.starts_with(b"PK\x03\x04") || word(local, 8) != item.method || word(local, 6) != item.flags {
@@ -220,7 +241,9 @@ impl<'a> Index<'a> {
         if item.method == 0 && item.size != item.packed {
             return Err(Error::Member("stored member length mismatch"));
         }
-        take(&mut rest, address(item.packed)?)
+        let start = self.body.len() - rest.len();
+        take(&mut rest, address(item.packed)?)?;
+        Ok(start..self.body.len() - rest.len())
     }
 }
 
