@@ -1,0 +1,225 @@
+use std::borrow::Cow;
+use std::collections::HashMap;
+
+use super::Error;
+
+fn bad() -> Error {
+    Error::NotZip("invalid ZIP directory".into())
+}
+
+fn take<'a>(input: &mut &'a [u8], n: usize) -> Result<&'a [u8], Error> {
+    let (a, b) = input.split_at_checked(n).ok_or_else(bad)?;
+    *input = b;
+    Ok(a)
+}
+
+// Fixed offsets below refer to complete headers only.
+fn word(header: &[u8], offset: usize) -> u16 {
+    u16::from_le_bytes([header[offset], header[offset + 1]])
+}
+
+fn long(header: &[u8], offset: usize) -> u32 {
+    u32::from(word(header, offset)) | (u32::from(word(header, offset + 2)) << 16)
+}
+
+fn wide(header: &[u8], offset: usize) -> u64 {
+    u64::from(long(header, offset)) | (u64::from(long(header, offset + 4)) << 32)
+}
+
+fn address(x: u64) -> Result<usize, Error> {
+    usize::try_from(x).map_err(|_| bad())
+}
+
+fn agrees(short: u64, full: u64, sentinel: u64) -> bool {
+    short == sentinel || short == full
+}
+
+pub(super) struct Directory {
+    count: u64,
+    start: usize,
+    end: usize,
+    prefix: usize,
+}
+
+// EOCD can occur inside the comment. Require exactly one candidate whose
+// declared comment fills the remainder. No allocation depends on a count here.
+pub(super) fn locate(data: &[u8], limit: u64) -> Result<Directory, Error> {
+    let start = data.len().saturating_sub(22 + usize::from(u16::MAX));
+    let mut candidates = data[start..]
+        .windows(22)
+        .enumerate()
+        .filter(|(index, h)| h.starts_with(b"PK\x05\x06") && usize::from(word(h, 20)) == data.len() - start - *index - 22);
+    let (index, h) = candidates.next().ok_or_else(bad)?;
+    let extra = candidates.count();
+    if extra != 0 {
+        return Err(Error::TooManyEndRecords(extra + 1));
+    }
+    let footer = start + index;
+    if long(h, 4) != 0 || word(h, 8) != word(h, 10) {
+        return Err(bad());
+    }
+    let mut count = u64::from(word(h, 10));
+    let mut size = u64::from(long(h, 12));
+    let mut offset = u64::from(long(h, 16));
+    let mut end = footer;
+    if let Some(loc) = data[..footer].last_chunk::<20>().filter(|v| v.starts_with(b"PK\x06\x07")) {
+        if long(loc, 4) != 0 || long(loc, 16) != 1 {
+            return Err(bad());
+        }
+        let record = address(wide(loc, 8))?;
+        let block = data.get(record..footer - 20).ok_or_else(bad)?;
+        if block.len() < 56 || !block.starts_with(b"PK\x06\x06") || wide(block, 4) != (block.len() - 12) as u64 {
+            return Err(bad());
+        }
+        if wide(block, 16) != 0 || wide(block, 24) != wide(block, 32) {
+            return Err(bad());
+        }
+        if !agrees(count, wide(block, 32), u16::MAX.into())
+            || !agrees(size, wide(block, 40), u32::MAX.into())
+            || !agrees(offset, wide(block, 48), u32::MAX.into())
+        {
+            return Err(bad());
+        }
+        count = wide(block, 32);
+        size = wide(block, 40);
+        offset = wide(block, 48);
+        end = record;
+    }
+    if count > limit {
+        return Err(Error::TooManyEntries { declared: count, limit });
+    }
+    let start = end.checked_sub(address(size)?).ok_or_else(bad)?;
+    let prefix = start.checked_sub(address(offset)?).ok_or_else(bad)?;
+    if count > size / 46 {
+        return Err(bad());
+    }
+    Ok(Directory { count, start, end, prefix })
+}
+
+#[derive(Debug)]
+pub(super) struct Entry<'a> {
+    name: Cow<'a, str>,
+    raw: &'a [u8],
+    pub(super) size: u64,
+    pub(super) packed: u64,
+    pub(super) crc: u32,
+    pub(super) method: u16,
+    flags: u16,
+    local: u64,
+}
+
+fn extended(short: u32, more: &mut &[u8]) -> Result<u64, Error> {
+    if short == u32::MAX { Ok(wide(take(more, 8)?, 0)) } else { Ok(short.into()) }
+}
+
+fn member<'a>(rest: &mut &'a [u8]) -> Result<Entry<'a>, Error> {
+    let h = take(rest, 46)?;
+    if !h.starts_with(b"PK\x01\x02") {
+        return Err(bad());
+    }
+    let flags = word(h, 8);
+    let raw = take(rest, word(h, 28).into())?;
+    let mut fields = take(rest, word(h, 30).into())?;
+    take(rest, word(h, 32).into())?;
+    let mut more = None;
+    let mut unicode = None;
+    while !fields.is_empty() {
+        let tag = take(&mut fields, 4)?;
+        let value = take(&mut fields, word(tag, 2).into())?;
+        match word(tag, 0) {
+            1 if more.is_some() => return Err(bad()),
+            1 => more = Some(value),
+            0x7075 if flags & 0x800 == 0 && value.len() > 5 && value[0] == 1 => {
+                if unicode.is_some() {
+                    return Err(bad());
+                }
+                unicode = Some(value);
+            }
+            _ => {}
+        }
+    }
+    let mut more = more.unwrap_or_default();
+    let size = extended(long(h, 24), &mut more)?;
+    let packed = extended(long(h, 20), &mut more)?;
+    let local = extended(long(h, 42), &mut more)?;
+    let disk = word(h, 34);
+    let disk = if disk == u16::MAX { long(take(&mut more, 4)?, 0) } else { disk.into() };
+    if disk != 0 {
+        return Err(bad());
+    }
+    let name = if let Some(s) = unicode.filter(|s| long(s, 1) == nodalia_inflate::crc32(raw)) {
+        Cow::Borrowed(str::from_utf8(&s[5..]).map_err(|_| bad())?)
+    } else if flags & 0x800 != 0 || raw.is_ascii() {
+        Cow::Borrowed(str::from_utf8(raw).map_err(|_| bad())?)
+    } else {
+        Cow::Owned(nodalia_codepage::decode(437, raw))
+    };
+    Ok(Entry { name, raw, size, packed, crc: long(h, 16), method: word(h, 10), flags, local })
+}
+
+#[derive(Debug)]
+pub(super) struct Index<'a> {
+    body: &'a [u8],
+    entries: Vec<Entry<'a>>,
+    by_name: HashMap<Cow<'a, str>, usize>,
+    pub(super) duplicates: bool,
+}
+
+impl<'a> Index<'a> {
+    pub(super) fn load(data: &'a [u8], limit: u64) -> Result<Self, Error> {
+        let dir = locate(data, limit)?;
+        let mut rest = &data[dir.start..dir.end];
+        let mut by_name = HashMap::new();
+        let mut entries = Vec::new();
+        let mut duplicates = false;
+        for _ in 0..dir.count {
+            let item = member(&mut rest)?;
+            if let std::collections::hash_map::Entry::Vacant(slot) = by_name.entry(item.name.clone()) {
+                slot.insert(entries.len());
+                entries.push(item);
+            } else {
+                duplicates = true;
+            }
+        }
+        if !rest.is_empty() {
+            return Err(bad());
+        }
+        Ok(Self { body: &data[dir.prefix..dir.start], entries, by_name, duplicates })
+    }
+
+    pub(super) fn names(&self) -> impl Iterator<Item = Cow<'_, str>> {
+        self.entries.iter().map(|item| Cow::Borrowed(item.name.as_ref()))
+    }
+
+    pub(super) fn find(&self, name: &str) -> Option<&Entry<'a>> {
+        self.entries.get(*self.by_name.get(name)?)
+    }
+
+    // Central sizes are authoritative when bit 3 selects a data descriptor.
+    // The local name and coding still have to identify the same member.
+    pub(super) fn payload(&self, item: &Entry<'_>) -> Result<&'a [u8], Error> {
+        let mut rest = self.body.get(address(item.local)?..).ok_or_else(bad)?;
+        let local = take(&mut rest, 30)?;
+        if !local.starts_with(b"PK\x03\x04") || word(local, 8) != item.method || word(local, 6) != item.flags {
+            return Err(Error::Member("ZIP header disagreement"));
+        }
+        if item.flags & !0x80e != 0 {
+            return Err(Error::Member("unsupported ZIP flags"));
+        }
+        if take(&mut rest, word(local, 26).into())? != item.raw {
+            return Err(Error::Member("ZIP name disagreement"));
+        }
+        take(&mut rest, word(local, 28).into())?;
+        if item.flags & 8 == 0
+            && (long(local, 14) != item.crc
+                || !agrees(long(local, 18).into(), item.packed, u32::MAX.into())
+                || !agrees(long(local, 22).into(), item.size, u32::MAX.into()))
+        {
+            return Err(Error::Member("ZIP length or CRC disagreement"));
+        }
+        if item.method == 0 && item.size != item.packed {
+            return Err(Error::Member("stored member length mismatch"));
+        }
+        take(&mut rest, address(item.packed)?)
+    }
+}
