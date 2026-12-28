@@ -102,7 +102,7 @@ nodalia-pst = { path = "crates/pst" }
 nodalia-quit = { path = "crates/quit" }
 nodalia-rtf = { path = "crates/rtf" }
 nodalia-raw = { path = "crates/raw" }
-nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "552c632a657741992f86ca0d3d15eb273dfd881f", version = "=1.0.0" }
+nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "00129624ebe48af2aeb15c1ce334978927fcbb2e", version = "=1.0.0" }
 nodalia-sketch = { path = "crates/sketch" }
 nodalia-settings = { path = "crates/settings" }
 nodalia-silhouette-studio = { path = "crates/silhouette-studio" }
