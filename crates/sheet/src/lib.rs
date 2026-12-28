@@ -26,4 +26,5 @@ pub mod ods;
 pub mod ods_style;
 pub mod recalc;
 pub mod styles;
+pub mod xlsb;
 pub mod xlsx;

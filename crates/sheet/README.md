@@ -13,6 +13,13 @@ formula evaluation and locale-specific formatting stay with their respective eng
   and signed offsets, keeps wall time and respects both Excel epochs. Only XLSX in
   the 1900 system accepts the synthetic 29 February 1900. ODS stays Gregorian.
   The ST_Xstring functions process UTF-8 directly and preserve lone surrogates.
+- `xlsb::Reader` consumes extracted BIFF12 parts. Use one reader per workbook.
+  Read the workbook directory, resolve package relationships, load the optional
+  shared string table, then call `worksheet` once per sheet. Collect events in
+  a provisional sheet and commit it on success. Malformed input reports the
+  byte offset within that part. Consecutive equal inline values share decoded
+  text while each occurrence still counts against the workbook allowance.
+  Formula records expose their saved values only.
 - `biff8::Stream` reads borrowed BIFF record fragments. A chain exceeding 65,536
   fragments fails as a unit. Formula caches distinguish an empty string from a
   following STRING record. RK and BoolErr values share the same conversion rules.
