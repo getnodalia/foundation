@@ -4,7 +4,10 @@
 use crate::CellRef;
 
 mod openformula;
+mod reference;
+
 pub use openformula::{OdsFormula, ods_to_a1};
+pub use reference::Shift;
 
 /// How a SpreadsheetML cell stores its expression.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
@@ -166,11 +169,7 @@ pub struct UnsupportedReference;
 
 fn ods_area(text: &str) -> Option<RefKind> {
     fn cell(s: &str) -> Option<Anchor> {
-        let address = s.strip_prefix('.')?;
-        let pos = CellRef::parse(address)?;
-        let col_abs = address.starts_with('$');
-        let row_abs = address.strip_prefix('$').unwrap_or(address).contains('$');
-        Some(Anchor { row: pos.row, col: pos.col, col_abs, row_abs })
+        Anchor::parse(s.strip_prefix('.')?)
     }
     match text.split_once(':') {
         None => Some(RefKind::Cell(cell(text)?)),

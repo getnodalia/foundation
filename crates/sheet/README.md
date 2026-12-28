@@ -5,6 +5,16 @@ This crate owns addresses, selections, values, formula error literals, style cho
 built-in format IDs and the indexed RGB palette. Container parsing, workbook IO,
 formula evaluation and locale-specific formatting stay with their respective engines.
 
+## References in formulas
+
+Use `formula::Anchor::parse_prefix` to retain each dollar marker and the unconsumed
+suffix. `CellRef::parse` uses the same rules for grid positions. `RefKind::shifted`
+keeps the original endpoint order. Use `Shift::Copy` for fills, `Shift::Move` for
+a block that has already been selected for relocation and `Shift::DefinedName`
+for wrapping relative names. An invalid endpoint rejects the entire reference.
+Both `push_a1` and `push_r1c1` append directly to a caller's string and keep trim
+operators. The host supplies any sheet qualifier.
+
 ## Reading cells
 
 - `xlsx::scalar` decodes worksheet values and retains invalid values for diagnostics.

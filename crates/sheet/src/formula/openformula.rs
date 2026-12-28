@@ -1,10 +1,7 @@
 //! Translate a limited OpenFormula expression into A1 syntax. Only functions with
 //! a known spelling and argument separator are emitted. No workbook lookup occurs.
 
-use std::fmt::Write;
-
-use super::{Anchor, RefKind, ods_area, ods_expression};
-use crate::{MAX_COLS, MAX_ROWS, push_col};
+use super::{Anchor, RefKind, Shift, ods_area, ods_expression};
 
 const MAX_BYTES: usize = 8192;
 const MAX_DEPTH: usize = 32;
@@ -294,17 +291,6 @@ impl Translator<'_, '_> {
 }
 
 fn address(out: &mut String, cell: Anchor, row_offset: u32, col_offset: u32) -> Option<()> {
-    let row = if cell.row_abs { cell.row } else { cell.row.checked_add(row_offset)? };
-    let col = if cell.col_abs { cell.col } else { cell.col.checked_add(col_offset)? };
-    if row >= MAX_ROWS || col >= MAX_COLS {
-        return None;
-    }
-    if cell.col_abs {
-        out.push('$');
-    }
-    push_col(out, col);
-    if cell.row_abs {
-        out.push('$');
-    }
-    write!(out, "{}", row + 1).ok()
+    cell.shifted(i64::from(row_offset), i64::from(col_offset), Shift::Copy)?.push_a1(out);
+    Some(())
 }
