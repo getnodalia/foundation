@@ -8,7 +8,7 @@ use nodalia_sheet::{CellError, CellRef, MAX_COLS, MAX_ROWS, Range, Value};
 use nodalia_xml::{El, Writer};
 
 use crate::features::Features;
-use crate::strings::{StringItem, decode_xstring, encode_xstring};
+use crate::strings::{StringItem, encode_xstring};
 use crate::write::{assemble, list, num, write_streamed};
 
 /// The children of a worksheet in schema order (`CT_Worksheet`).
@@ -413,31 +413,22 @@ impl RowReader {
 }
 
 fn cell(c: &El, at: CellRef) -> Cell {
-    let v = c.child("v").map(|v| v.text());
-    let v = v.as_deref();
-    let value = match c.attr("t").unwrap_or("n") {
-        "s" => match v.map(str::trim) {
-            Some(t) => t.parse().map_or_else(|_| CellValue::Invalid(t.to_string()), CellValue::Shared),
-            None => CellValue::Empty,
-        },
-        "str" => v.map_or(CellValue::Empty, |v| CellValue::Text(decode_xstring(v).into())),
-        "inlineStr" => match c.child("is") {
-            Some(is) => CellValue::Inline(StringItem::read(is)),
-            None => v.map_or(CellValue::Empty, |v| CellValue::Text(decode_xstring(v).into())),
-        },
-        "b" => v.map_or(CellValue::Empty, |v| CellValue::Bool(matches!(v.trim(), "1" | "true" | "TRUE"))),
-        "e" => v.map_or(CellValue::Empty, |v| CellValue::Error(CellError::parse(v.trim()).unwrap_or(CellError::Value))),
-        "d" => match v.map(str::trim).filter(|v| !v.is_empty()) {
-            Some(d) => CellValue::Date(d.to_string()),
-            None => CellValue::Empty,
-        },
-        _ => match v.map(str::trim).filter(|v| !v.is_empty()) {
-            Some(t) => match t.parse::<f64>() {
-                Ok(n) if n.is_finite() => CellValue::Number(if n == 0.0 { 0.0 } else { n }),
-                _ => CellValue::Invalid(t.to_string()),
-            },
-            None => CellValue::Empty,
-        },
+    use nodalia_sheet::xlsx::{Scalar, scalar};
+    let kind = c.attr("t");
+    let value = if let (Some("inlineStr"), Some(item)) = (kind, c.child("is")) {
+        CellValue::Inline(StringItem::read(item))
+    } else {
+        let raw = c.child("v").map(|element| element.text());
+        match scalar(kind, raw.as_deref()) {
+            Scalar::Empty => CellValue::Empty,
+            Scalar::Index(i) => CellValue::Shared(i),
+            Scalar::Number(n) => CellValue::Number(n),
+            Scalar::Text(s) => CellValue::Text(s.into()),
+            Scalar::Boolean(b) => CellValue::Bool(b),
+            Scalar::Error(e) => CellValue::Error(e),
+            Scalar::Date(s) => CellValue::Date(s.to_owned()),
+            Scalar::Invalid(s) => CellValue::Invalid(s.to_owned()),
+        }
     };
     let formula = c.child("f").map(|f| CellFormula {
         kind: match f.attr("t") {

@@ -7,7 +7,7 @@
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
 
-use crate::formula::{Links, Mode, SupBook, Unsupported, Xti, cell_error, decode};
+use crate::formula::{Links, Mode, SupBook, Unsupported, Xti, decode};
 use crate::model::{
     CalcMode, Cell, CellRef, Column, ConditionRule, ConditionalFormat, DefinedName, Formula, Note, Picture, Range, Row, Sheet, Value, View,
     Visibility, Workbook,
@@ -553,11 +553,7 @@ impl SheetState<'_> {
     }
 }
 
-/// RK number ([MS-XLS] 2.5.217): a 30-bit integer or the top of an IEEE double, maybe ×100.
-fn rk(v: u32) -> Value {
-    let n = if v & 2 != 0 { f64::from((v as i32) >> 2) } else { f64::from_bits(u64::from(v & !3) << 32) };
-    Value::number(if v & 1 != 0 { n / 100.0 } else { n })
-}
+use nodalia_sheet::biff8::{bool_err, cached, rk};
 
 /// Attaches every pending formula to its anchor's template. An anchor whose template can't be
 /// read is refused once: its followers re-decode the same template for nothing, so they are
@@ -775,7 +771,7 @@ fn sheet_record(rec: &Record<'_>, st: &mut SheetState<'_>, budget: &mut Budget, 
         0x0205 => {
             let (r, col, x) = (c.u16()?, c.u16()?, c.u16()?);
             let (v, is_err) = (c.u8()?, c.u8()?);
-            let v = if is_err != 0 { Value::Error(cell_error(v)) } else { Value::Bool(v != 0) };
+            let v = bool_err(v, is_err != 0);
             st.put(budget, r, col, x, v)?;
         }
         0x0201 => {
@@ -1025,22 +1021,9 @@ fn formula_cell(c: &mut Cursor<'_, '_>, st: &mut SheetState<'_>, budget: &mut Bu
     let _flags = c.u16()?;
     c.skip(4)?;
     let f = parsed(c)?;
-    let [b0, _, b2, _, _, _, e0, e1] = val;
-    let mut string_result = false;
-    let value = if [e0, e1] == [0xFF, 0xFF] {
-        match b0 {
-            0x00 => {
-                string_result = true;
-                Value::Empty
-            }
-            0x01 => Value::Bool(b2 != 0),
-            0x02 => Value::Error(cell_error(b2)),
-            0x03 => Value::Text(Arc::from("")),
-            _ => Value::Empty,
-        }
-    } else {
-        Value::number(f64::from_le_bytes(val))
-    };
+    let result = cached(val);
+    let string_result = result.is_none();
+    let value = result.unwrap_or_default();
     let Some(pos) = st.pos(r, col) else { return Ok(()) };
     budget.cell()?;
     let format = st.format(x);
