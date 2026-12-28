@@ -16,12 +16,19 @@ formula evaluation and locale-specific formatting stay with their respective eng
   `ods::placements` validates repeats and spans before yielding row-major rectangles.
   Charge the application's cell, text and merge budgets before iterating.
 
-- `formula::ods_to_a1` translates local OpenFormula arithmetic and SUM, COUNT,
-  AVERAGE, MIN and MAX into A1 text for a host parser. Resolve the formula
+- `formula::ods_to_a1` translates local OpenFormula arithmetic, comparisons,
+  IF with both branches, AND, OR, NOT and SUM, COUNT, AVERAGE, MIN and MAX into A1 text for a host parser. Resolve the formula
   namespace before calling it. Pass offsets within a repeated block to adjust
   relative axes. The converter leaves absolute axes fixed and never opens
   external workbooks. Keep the cached result when translation returns `None`
   or the host rejects the expression. Translation alone does not recalculate cells.
+
+- For a repeated block, parse once with `formula::OdsFormula::parse`. Before
+  expansion, `reference_cost(rows, cols)` returns the total number of referenced
+  cells, counting repeated accesses even across overlapping ranges. Apply the
+  workbook budget before rendering a copy with `to_a1(row_offset, col_offset)`.
+  When `is_invariant(rows, cols)` is true the host can share one immutable A1
+  expression across cells, evaluating it separately in every position.
 
 These functions operate on extracted content. Container handling, rich text,
 date system selection and the formula evaluator remain in the file adapters.
