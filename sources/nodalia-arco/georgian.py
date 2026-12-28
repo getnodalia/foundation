@@ -5,9 +5,6 @@ from fontTools.svgLib.path import parse_path
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.misc.transform import Transform
 from fontTools.pens.transformPen import TransformPen
-import sys
-from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'CJK'))
 from cjk import Strokes
 forms={
 'ა':'M17 -1C17 12 35 17 35 31C35 44 29 50 17 50Q-3 50 1 25',

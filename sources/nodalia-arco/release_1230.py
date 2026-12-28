@@ -19,7 +19,7 @@ def shape(path, line, opts=""):
 
 def build(p, out):
     f = TTFont(p, recalcTimestamp=False, checkChecksums=2)
-    assert round(f["head"].fontRevision, 3) == 1.220
+    assert round(f["head"].fontRevision * 1000) == 1220
     orig = f.getBestCmap().copy()
     old = {n: a for n, (a, x) in f["hmtx"].metrics.items()}
     figures(f)

@@ -959,7 +959,7 @@ def surface(c, d):
     if c in [ink, coal, snow, "77859D", "8190A9"] or d.count("M") != 1:
         return []
     if d.count("c") == 4 and d.endswith("Z") and "L" not in d:
-        parts = re.findall(r"[-+]?(?:\d*\.)?\d+(?:e[-+]?\d+)?", d)
+        parts = re.findall(r"[-+]?(?:\d+(?:\.\d+)?|\.\d+)(?:e[-+]?\d+)?", d)
         if len(parts) != 26:
             return []
         x, y, _, _, _, _, r, v = map(float, parts[:8])
@@ -982,7 +982,7 @@ def surface(c, d):
         and d.count("v") == 2
         and d.endswith("Z")
     ):
-        parts = re.findall(r"[-+]?(?:\d*\.)?\d+(?:e[-+]?\d+)?", d)
+        parts = re.findall(r"[-+]?(?:\d+(?:\.\d+)?|\.\d+)(?:e[-+]?\d+)?", d)
         if len(parts) != 22:
             return []
         x, y, w, r, _, _, _, h = map(float, parts[:8])

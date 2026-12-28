@@ -198,7 +198,7 @@ def shape(p, s, kern=True):
 
 def build(src, dest):
     f = TTFont(src, recalcTimestamp=False)
-    assert round(f["head"].fontRevision, 3) == 1.210
+    assert round(f["head"].fontRevision * 1000) == 1210
     mono = "Mono" in src.name
     if mono:
         terminal(f)

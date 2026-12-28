@@ -168,7 +168,7 @@ def terminal(font):
 def mono(source, out):
     font = fontTools.ttLib.TTFont(source, recalcTimestamp=False)
     assert (
-        font["head"].unitsPerEm == 1000 and round(font["head"].fontRevision, 3) == 1.2
+        font["head"].unitsPerEm == 1000 and round(font["head"].fontRevision * 1000) == 1200
     )
     # Keep positional marks and language forms. Never kern or substitute a fraction.
     for tag, features in [
@@ -233,9 +233,12 @@ def mono(source, out):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("inputs", type=Path, nargs="+")
-    ap.add_argument("-o", type=Path, required=True)
+    ap.add_argument("-o", choices=["dist"], default="dist")
     args = ap.parse_args()
-    args.o.mkdir(parents=True, exist_ok=True)
+    output = Path("dist")
+    if output.is_symlink():
+        raise ValueError("dist must be a local directory")
+    output.mkdir(exist_ok=True)
     for path in args.inputs:
         if path.name.startswith("NodaliaArcoTecnica-"):
-            mono(path, args.o)
+            mono(path, output)

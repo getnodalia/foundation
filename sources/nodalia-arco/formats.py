@@ -40,7 +40,10 @@ def convert(path, target):
     original = signature(font)
     mono = "Mono" in path.name
     expected = 2612 if mono else 2196
-    if round(font["head"].fontRevision, 3) == 1.230:
+    revision = round(font["head"].fontRevision * 1000)
+    if revision >= 1240:
+        expected += 271
+    elif revision == 1230:
         expected += 205
     assert len(original) == expected
     if mono:
@@ -75,7 +78,11 @@ def convert(path, target):
 
 
 if __name__ == "__main__":
-    dest = Path(sys.argv[1])
-    dest.mkdir(exist_ok=True, parents=True)
+    if sys.argv[1:2] != ["web"]:
+        raise SystemExit("usage: python formats.py web FONT...")
+    dest = Path("web")
+    if dest.is_symlink():
+        raise ValueError("web must be a local directory")
+    dest.mkdir(exist_ok=True)
     for path in sys.argv[2:]:
         convert(Path(path), dest)

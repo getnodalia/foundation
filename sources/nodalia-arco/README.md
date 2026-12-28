@@ -103,14 +103,4 @@ reader review. It is not in the manifest or the OS package. Use system fallback 
 
 ## Japanese and Chinese study
 
-Run `python cjk.py` beside formats.py to generate a separate preview family
-in TTF, WOFF and WOFF2 along with repertoire.txt. Version 0.120 maps 513 code points.
-It covers U+3041–3096, U+3099–30FF, all 43 letters U+3105–312F, five tone
-marks, U+31A0–31BF, U+31F0–31FF, U+FF61–FF9F, 138 Han, punctuation and spaces.
-Halfwidth kana use a 500-unit advance. Combining voicing marks use
-zero advance and GPOS anchors, including for small Katakana PU. The outlines
-are drawn on a 100 × 100 grid. The preview targets horizontal labels and
-uses a single shared Han form. It has no vertical alternates or regional
-forms. Keep it outside the manifest and OS package pending language review.
-The script checks mapped forms and bounds in each format, shapes labels
-and decomposed voiced kana with HarfBuzz and rejects duplicate outlines.
+Run `python cjk.py` from the sibling `../CJK` directory. The dedicated generator owns the regional masters and vocabulary. The text module keeps only its stroke pen. The CJK proof remains separate from the desktop manifest and requires native-reader review.

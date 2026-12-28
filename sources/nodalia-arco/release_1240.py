@@ -7,7 +7,7 @@ from portable import shape
 
 def build(path,out,web,short=False):
     f=TTFont(path,recalcTimestamp=False)
-    assert round(f['head'].fontRevision,3)==1.230
+    assert round(f['head'].fontRevision * 1000) == 1230
     orig=f.getBestCmap().copy()
     old=dict(f['hmtx'].metrics)
     georgian.expand(f)

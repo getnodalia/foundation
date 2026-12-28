@@ -3,7 +3,11 @@ from pathlib import Path
 from collections import Counter
 import re, json, hashlib
 
-manifest=json.loads(Path("inventory.json").read_text())
+ROOT = Path(__file__).resolve().parent
+manifest = json.loads((ROOT / "inventory.json").read_text(encoding="utf-8"))
+DATA = ROOT / "test18.txt"
+if manifest["file"] != DATA.name or DATA.is_symlink():
+    raise ValueError("Expected the bundled Unicode 18 inventory")
 
 
 def read(path, expected=None):
@@ -37,9 +41,9 @@ def read(path, expected=None):
     return out
 
 
-if hashlib.sha256(Path(manifest["file"]).read_bytes()).hexdigest() != manifest["sha256"]:
+if hashlib.sha256(DATA.read_bytes()).hexdigest() != manifest["sha256"]:
     raise ValueError("Unicode test file does not match inventory.json")
-all_rows=read(manifest["file"],manifest["counts"])
+all_rows=read(DATA,manifest["counts"])
 rows = {k: v for k, v in all_rows.items() if v[2] in ["fully-qualified", "component"]}
 tones = "🏻🏼🏽🏾🏿"
 if __name__ == "__main__":
