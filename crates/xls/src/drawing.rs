@@ -116,7 +116,9 @@ fn metafile(data: &[u8], uids: usize, wmf: bool, inflate_left: &mut usize) -> By
     let body = body.get(..saved.min(body.len()))?;
     let bytes = match *h.get(32)? {
         0x00 => {
-            let out = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(body, size.min(MAX_METAFILE).min(*inflate_left)).ok()?;
+            // A truncated record must not consume a later picture's allowance.
+            let compressed = body.get(..saved)?;
+            let out = nodalia_inflate::read_zlib_member(compressed, size, MAX_METAFILE.min(*inflate_left)).ok()?;
             *inflate_left = inflate_left.saturating_sub(out.len());
             out
         }
@@ -295,6 +297,12 @@ mod tests {
         header.extend_from_slice(&[0x00, 0xFE]);
         let data = [&[0u8; 16][..], &header, &z].concat();
         let mut left = 1500;
+        for (offset, wrong_size) in [(16, 1001u32), (44, z.len() as u32 + 1)] {
+            let mut bad = data.clone();
+            bad[offset..offset + 4].copy_from_slice(&wrong_size.to_le_bytes());
+            assert_eq!(metafile(&bad, 1, false, &mut left), None);
+            assert_eq!(left, 1500);
+        }
         assert_eq!(metafile(&data, 1, false, &mut left).map(|(b, _)| b.len()), Some(1000));
         assert_eq!(left, 500);
         // The second would inflate past what is left: refused, not cut.
