@@ -23,7 +23,7 @@ hayro-syntax = { version = "=0.7.2", default-features = false, features = ["std"
 bytemuck = "1"
 kurbo = "0.13"
 thiserror = "2"
-nodalia-atomic = { path = "crates/atomic" }
+nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51", version = "=1.0.0" }
 nodalia-cms = { path = "crates/cms" }
 nodalia-docpath = { path = "crates/docpath" }
 nodalia-font-catalog = { path = "crates/font-catalog" }
