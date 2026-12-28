@@ -17,6 +17,16 @@ XML = b'[package]\nname = "nodalia-xml"\nversion.workspace = true\n'
 
 
 class DirectTests(unittest.TestCase):
+    def test_file_publication_preserves_other_workspace_pins(self):
+        source = BASE + b'nodalia-atomic = { path = "crates/atomic" }\n'
+        previous = dl.render(source, {"nodalia-i18n": "2" * 40})
+        updated = dl.render(previous, {"nodalia-atomic": "3" * 40})
+        self.assertEqual(previous.splitlines()[:-1], updated.splitlines()[:-1])
+        self.assertIn(b'nodalia-atomic = { git = "', updated)
+        dl.validate_target("nodalia-atomic", ROOT.replace(b"xml", b"atomic"), XML.replace(b"xml", b"atomic"))
+        with self.assertRaises(ValueError):
+            dl.render(updated, {"nodalia-atomic": "4" * 40})
+
     def test_format_readers_share_the_same_sheet_types(self):
         manifest = BASE + b'nodalia-sheet = { path = "crates/sheet" }\n'
         pins = {"nodalia-sheet": "f" * 40, "nodalia-xml": "1" * 40}
