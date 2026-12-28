@@ -12,5 +12,9 @@ workspace = true
 
 [dependencies]
 nodalia-xml = { workspace = true }
-miniz_oxide = "0.8"
+nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "cbae2ec818311543849bf802280f5a1e4efb43cc", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "cbae2ec818311543849bf802280f5a1e4efb43cc", version = "=1.0.0" }
 thiserror = { workspace = true }
+
+[dev-dependencies]
+miniz_oxide = "0.8"

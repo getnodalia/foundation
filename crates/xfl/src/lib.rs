@@ -4,7 +4,7 @@
 //! Implements the parts of the published ZIP format (PKWARE APPNOTE 6.3) that archive tools
 //! write: the end-of-central-directory record (and its ZIP64 form), central directory entries
 //! with ZIP64 sizes, local headers, data descriptors, "stored" and "deflate" entries (inflated
-//! by `miniz_oxide`), UTF-8 names (flag bit 11 or the Info-ZIP Unicode path field) and CP437
+//! by `nodalia-inflate`), UTF-8 names (flag bit 11 or the Info-ZIP Unicode path field) and CP437
 //! names. Self-extracting archives with ZIP data after a program stub are supported whether
 //! their offsets count from the ZIP data or from the start of the file. Encryption, other
 //! compression methods and split archives are refused with a clear error.
@@ -148,67 +148,8 @@ fn extra_field(mut extra: &[u8], id: u16) -> Option<&[u8]> {
     None
 }
 
-/// CRC-32 tables for eight bytes at a time ("slicing by 8"): `TABLES[0]` is the classic
-/// byte table, `TABLES[k][b]` the checksum of byte `b` followed by `k` zero bytes.
-const TABLES: [[u32; 256]; 8] = {
-    let mut t = [[0u32; 256]; 8];
-    let mut i = 0;
-    while i < 256 {
-        let mut c = i as u32;
-        let mut k = 0;
-        while k < 8 {
-            c = if c & 1 != 0 { 0xEDB8_8320 ^ (c >> 1) } else { c >> 1 };
-            k += 1;
-        }
-        t[0][i] = c;
-        i += 1;
-    }
-    let mut k = 1;
-    while k < 8 {
-        let mut i = 0;
-        while i < 256 {
-            let prev = t[k - 1][i];
-            t[k][i] = (prev >> 8) ^ t[0][(prev & 0xff) as usize];
-            i += 1;
-        }
-        k += 1;
-    }
-    t
-};
-
-/// CRC-32 (ISO-HDLC, the zip checksum), eight bytes at a time.
-pub fn crc32(data: &[u8]) -> u32 {
-    let t = &TABLES;
-    let mut c = !0u32;
-    let (blocks, rest) = data.as_chunks::<8>();
-    for b in blocks {
-        let lo = c ^ u32::from_le_bytes([b[0], b[1], b[2], b[3]]);
-        c = t[7][(lo & 0xff) as usize]
-            ^ t[6][((lo >> 8) & 0xff) as usize]
-            ^ t[5][((lo >> 16) & 0xff) as usize]
-            ^ t[4][(lo >> 24) as usize]
-            ^ t[3][b[4] as usize]
-            ^ t[2][b[5] as usize]
-            ^ t[1][b[6] as usize]
-            ^ t[0][b[7] as usize];
-    }
-    for &b in rest {
-        c = t[0][((c ^ b as u32) & 0xff) as usize] ^ (c >> 8);
-    }
-    !c
-}
-
-/// Code page 437, bytes 0x80 to 0xFF: the zip format's name encoding without the UTF-8 flag.
-const CP437: [char; 128] = [
-    'Ç', 'ü', 'é', 'â', 'ä', 'à', 'å', 'ç', 'ê', 'ë', 'è', 'ï', 'î', 'ì', 'Ä', 'Å', //
-    'É', 'æ', 'Æ', 'ô', 'ö', 'ò', 'û', 'ù', 'ÿ', 'Ö', 'Ü', '¢', '£', '¥', '₧', 'ƒ', //
-    'á', 'í', 'ó', 'ú', 'ñ', 'Ñ', 'ª', 'º', '¿', '⌐', '¬', '½', '¼', '¡', '«', '»', //
-    '░', '▒', '▓', '│', '┤', '╡', '╢', '╖', '╕', '╣', '║', '╗', '╝', '╜', '╛', '┐', //
-    '└', '┴', '┬', '├', '─', '┼', '╞', '╟', '╚', '╔', '╩', '╦', '╠', '═', '╬', '╧', //
-    '╨', '╤', '╥', '╙', '╘', '╒', '╓', '╫', '╪', '┘', '┌', '█', '▄', '▌', '▐', '▀', //
-    'α', 'ß', 'Γ', 'π', 'Σ', 'σ', 'µ', 'τ', 'Φ', 'Θ', 'Ω', 'δ', '∞', 'φ', 'ε', '∩', //
-    '≡', '±', '≥', '≤', '⌠', '⌡', '÷', '≈', '°', '∙', '·', '√', 'ⁿ', '²', '■', '\u{a0}',
-];
+/// Shared ZIP checksum, including Unicode path metadata.
+pub use nodalia_inflate::crc32;
 
 /// An entry's name as text: the Info-ZIP Unicode path field when it matches the name, UTF-8
 /// when flag bit 11 says so, else CP437 as the format specifies. Many writers store UTF-8
@@ -225,7 +166,7 @@ fn decode_name(raw: &[u8], utf8: bool, extra: &[u8]) -> Result<String, ZipError>
     match std::str::from_utf8(raw) {
         Ok(s) => Ok(s.to_string()),
         Err(_) if utf8 => Err(ZipError::Damaged("an entry's name is not the UTF-8 it says it is")),
-        Err(_) => Ok(raw.iter().map(|&b| if b < 0x80 { b as char } else { CP437.get((b - 0x80) as usize).copied().unwrap_or('\u{fffd}') }).collect()),
+        Err(_) => Ok(nodalia_codepage::decode(437, raw)),
     }
 }
 
@@ -598,23 +539,25 @@ impl<'a> Archive<'a> {
             return Err(ZipError::TooMuch);
         }
         let raw = get(self.data, e.data, e.comp).ok_or_else(|| ZipError::DamagedEntry(name.into(), "is outside the archive"))?;
-        let out = match e.method {
-            0 => raw.to_vec(),
-            _ => miniz_oxide::inflate::decompress_to_vec_with_limit(raw, e.size.max(1)).map_err(|err| {
-                let why = if err.status == miniz_oxide::inflate::TINFLStatus::HasMoreOutput {
-                    "expands past the size it gives"
-                } else {
-                    "has damaged compressed data"
+        let out = if e.method == 0 {
+            if raw.len() != e.size {
+                return Err(ZipError::DamagedEntry(name.into(), "is not the size it gives"));
+            }
+            if crc32(raw) != e.crc {
+                return Err(ZipError::DamagedEntry(name.into(), "fails its checksum"));
+            }
+            raw.to_vec()
+        } else {
+            nodalia_inflate::read_zip_member(raw, e.size as u64, left, e.crc).map_err(|error| {
+                let why = match error {
+                    nodalia_inflate::Error::Limit => "expands past the size it gives",
+                    nodalia_inflate::Error::Size => "is not the size it gives",
+                    nodalia_inflate::Error::Checksum => "fails its checksum",
+                    _ => "has damaged compressed data",
                 };
                 ZipError::DamagedEntry(name.into(), why)
-            })?,
+            })?
         };
-        if out.len() != e.size {
-            return Err(ZipError::DamagedEntry(name.into(), "is not the size it gives"));
-        }
-        if crc32(&out) != e.crc {
-            return Err(ZipError::DamagedEntry(name.into(), "fails its checksum"));
-        }
         self.budget.set(left - e.size as u64);
         Ok(Some(out))
     }
