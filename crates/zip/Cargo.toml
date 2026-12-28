@@ -11,7 +11,7 @@ repository.workspace = true
 workspace = true
 
 [dependencies]
-nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "5ebcf53af468539243fa0abb52fbb96da3e5e69a", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "04f9601e7012d00bcf0da6129c6bf522285dacd1", version = "=1.0.0" }
 thiserror = { workspace = true }
 # `deflate-flate2` with flate2's default miniz_oxide backend, as nodalia-update pins it (zip's own
 # `deflate` feature would switch a whole app's flate2 to zlib-rs).

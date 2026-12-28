@@ -233,13 +233,14 @@ fn shape(sp: &[u8]) -> Option<PictureShape> {
             }
             // Client anchor: flags, then eight 16-bit values.
             0xF010 => {
+                let flags = u16::from_le_bytes([*body.first()?, *body.get(1)?]) & 3;
                 let mut v = [0u16; 8];
                 for (i, slot) in v.iter_mut().enumerate() {
                     let at = 2 + i * 2;
                     *slot = u16::from_le_bytes([*body.get(at)?, *body.get(at + 1)?]);
                 }
                 let [col1, dx1, row1, dy1, col2, dx2, row2, dy2] = v;
-                anchor = Some(ClientAnchor { col1, dx1, row1, dy1, col2, dx2, row2, dy2 });
+                anchor = Some(ClientAnchor { flags, col1, dx1, row1, dy1, col2, dx2, row2, dy2 });
             }
             _ => {}
         }
@@ -268,10 +269,10 @@ mod tests {
         assert_eq!(store[1], None, "a damaged metafile keeps its slot");
         // A shape with pib 1 and an anchor from B2 (half way across) to D5.
         let opt = rec(0x0013, 0xF00B, &[&0x4104u16.to_le_bytes()[..], &1u32.to_le_bytes()].concat());
-        let anchor_body: Vec<u8> = [0u16, 1, 512, 1, 0, 3, 0, 4, 0].iter().flat_map(|v| v.to_le_bytes()).collect();
+        let anchor_body: Vec<u8> = [0x8002u16, 1, 512, 1, 0, 3, 0, 4, 0].iter().flat_map(|v| v.to_le_bytes()).collect();
         let sp = rec(0x000F, 0xF004, &[opt, rec(0x0000, 0xF010, &anchor_body)].concat());
         let dg = rec(0x000F, 0xF002, &rec(0x000F, 0xF003, &sp));
-        let anchor = ClientAnchor { col1: 1, dx1: 512, row1: 1, dy1: 0, col2: 3, dx2: 0, row2: 4, dy2: 0 };
+        let anchor = ClientAnchor { flags: 2, col1: 1, dx1: 512, row1: 1, dy1: 0, col2: 3, dx2: 0, row2: 4, dy2: 0 };
         assert_eq!(picture_shapes(&dg), vec![PictureShape { pib: 1, anchor }]);
         // Truncated or nonsense drawings give nothing, never a panic.
         for bad in [&[][..], &[0xFF; 8][..], &[0; 70][..]] {

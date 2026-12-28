@@ -133,6 +133,9 @@ pub struct Note {
 /// in 1/256 of the row's height.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub struct ClientAnchor {
+    /// OfficeArtClientAnchorSheet: bit 0 keeps the object in place, bit 1
+    /// keeps its size. Reserved bits are ignored.
+    pub flags: u16,
     pub col1: u16,
     pub dx1: u16,
     pub row1: u16,
