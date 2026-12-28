@@ -179,6 +179,24 @@ impl<'a> Archive<'a> {
     pub fn read(&mut self, name: &str, max: u64) -> Result<Option<Vec<u8>>, Error> {
         let Some(index) = self.zip.index_for_name(name) else { return Ok(None) };
         let entry = |msg: String| Error::Entry { name: name.to_string(), msg };
+        let meta = self.zip.by_index_data(index).map_err(|e| entry(e.to_string()))?;
+        if !meta.encrypted() && meta.compression() == zip::CompressionMethod::Deflated {
+            let declared = meta.size();
+            let checksum = meta.crc32();
+            if declared > max {
+                return Err(Error::EntryTooLarge { name: name.to_string(), limit: max });
+            }
+            if declared > self.budget.remaining() {
+                return Err(Error::BudgetSpent { name: name.to_string(), limit: self.budget.limit() });
+            }
+            let raw = self.zip.by_index_raw(index).map_err(|e| entry(e.to_string()))?;
+            let bytes = nodalia_inflate::read_zip_member(raw, declared, self.budget.remaining(), checksum).map_err(|err| match err {
+                nodalia_inflate::Error::Limit => Error::EntryTooLarge { name: name.to_string(), limit: declared },
+                other => entry(other.to_string()),
+            })?;
+            self.budget.charge(declared).map_err(|e| Error::BudgetSpent { name: name.to_string(), limit: e.limit })?;
+            return Ok(Some(bytes));
+        }
         let f = self.zip.by_index(index).map_err(|e| entry(e.to_string()))?;
         let declared = f.size();
         match read_entry(f, declared, max, &mut self.budget) {
@@ -224,5 +242,22 @@ mod ownership_tests {
         assert!(weak.upgrade().is_some());
         drop(clone);
         assert!(weak.upgrade().is_none());
+    }
+}
+
+#[cfg(test)]
+mod inflate_tests {
+    use super::*;
+    #[test]
+    fn complete_members_share_budget_and_charge_only_on_success() {
+        let mut writer = crate::Writer::new();
+        writer.add("content.xml", b"abcdef", crate::Compression::Deflated).unwrap();
+        let data = writer.finish().unwrap();
+        let mut archive = Archive::open(&data, Limits { max_entries: 2, max_total_bytes: 10 }).unwrap();
+        assert!(matches!(archive.read("content.xml", 5), Err(Error::EntryTooLarge { .. })));
+        assert_eq!(archive.budget().remaining(), 10);
+        assert_eq!(archive.read("content.xml", 6).unwrap().as_deref(), Some(b"abcdef".as_slice()));
+        assert!(matches!(archive.read("content.xml", 6), Err(Error::BudgetSpent { .. })));
+        assert_eq!(archive.budget().remaining(), 4);
     }
 }
