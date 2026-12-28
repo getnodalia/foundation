@@ -299,3 +299,30 @@ fn disk_rejects_bad_counts_headers_and_crc() -> Result<(), Error> {
     assert!(SeekArchive::open(Cursor::new(bytes), 3)?.read("mimetype", 8).is_err());
     Ok(())
 }
+
+#[test]
+fn format_specific_duplicate_rules_keep_one_part_and_count_all_records() -> Result<(), Error> {
+    use nodalia_zip::DuplicatePolicy::{Last, Reject};
+
+    let mut w = Writer::new();
+    w.add("a", b"first", Compression::Stored)?;
+    w.add("b", b"second", Compression::Deflated)?;
+    let mut data = w.finish()?;
+    // Rename the second local and central records without changing the CRC.
+    data[36 + 30] = b'a';
+    let index = data.len() - 23;
+    data[index] = b'a';
+    let limits = Limits { max_entries: 2, max_total_bytes: 6 };
+    let mut first = Archive::open(&data, limits)?;
+    assert_eq!(first.read("a", 6)?.as_deref(), Some(&b"first"[..]));
+    assert!(Archive::open_with_policy(&data, limits, Reject).is_err());
+    let mut last = Archive::open_with_policy(&data, limits, Last)?;
+    assert!(last.has_duplicate_names());
+    assert_eq!(last.len(), 1);
+    assert_eq!(last.declared_size("a"), Some(6));
+    assert_eq!(last.read("a", 6)?.as_deref(), Some(&b"second"[..]));
+    assert_eq!(last.budget().remaining(), 0);
+    let tiny = Limits { max_entries: 1, ..limits };
+    assert!(matches!(Archive::open_with_policy(&data, tiny, Last), Err(Error::TooManyEntries { .. })));
+    Ok(())
+}

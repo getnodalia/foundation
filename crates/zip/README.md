@@ -12,7 +12,9 @@ code pages, CRC and inflater. No platform codecs or external archive libraries.
 - Open with explicit entry and cumulative output limits. The footer and ZIP64 count
   are checked before indexing. Clones share an immutable index and carry separate
   allowances. Duplicate names are reported, with the first name used for lookup.
-  Formats with unique parts should reject duplicates. Names are data, never paths
+  Use open_with_policy and DuplicatePolicy::Reject for unique names or
+  DuplicatePolicy::Last for historical readers such as native Lámina.
+  All records count toward the cap in every mode. Names are data, never paths
   for filesystem extraction.
 - Store and DEFLATE methods, UTF-8 and CP437 names, Unicode path fields, data
   descriptors via the central directory, ZIP64 sizes and offsets. Full reads check

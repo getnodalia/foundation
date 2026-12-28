@@ -162,6 +162,18 @@ pub fn zip64_entry_count_sample(count: u64) -> Vec<u8> {
     writer::sample(count)
 }
 
+/// Selection for formats that historically allow duplicate entry names.
+/// Use a strict duplicate check when the format requires unique parts.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum DuplicatePolicy {
+    /// Keep the first central record, as in [`Archive::open`].
+    First,
+    /// Use the final record for each name, retaining the first listing order.
+    Last,
+    /// Fail when two entries decode to the same name.
+    Reject,
+}
+
 /// Shared immutable index. Clones have independent read allowances.
 #[derive(Clone, Debug)]
 pub struct Archive<'a> {
@@ -172,7 +184,14 @@ pub struct Archive<'a> {
 impl<'a> Archive<'a> {
     /// Locate the central directory and index the names in their original order.
     pub fn open(bytes: &'a [u8], limits: Limits) -> Result<Self, Error> {
-        let directory = directory::Index::load(bytes, limits.max_entries)?;
+        Self::open_with_policy(bytes, limits, DuplicatePolicy::First)
+    }
+
+    /// Apply a format's duplicate rule while building the index. Every
+    /// physical record counts toward the entry limit. A repeated name
+    /// still resolves to one payload and one declared size.
+    pub fn open_with_policy(bytes: &'a [u8], limits: Limits, policy: DuplicatePolicy) -> Result<Self, Error> {
+        let directory = directory::Index::load(bytes, limits.max_entries, policy)?;
         Ok(Self { directory: Arc::new(directory), budget: Budget::new(limits.max_total_bytes) })
     }
 
