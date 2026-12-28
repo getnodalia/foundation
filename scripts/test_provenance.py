@@ -303,6 +303,20 @@ class Check(unittest.TestCase):
 
 
 class Configuration(unittest.TestCase):
+    def test_document_readers_keep_legacy_versions_in_the_inherited_set(self):
+        config = provenance.Config()
+        rev = "a" * 40
+        source = f"git+https://github.com/getnodalia/foundation?rev={rev}#{rev}"
+        for name in ("nodalia-inflate", "nodalia-sheet"):
+            current = {"name": name, "source": source, "version": "1.0.0"}
+            legacy = {**current, "version": "0.1.0"}
+            self.assertEqual(provenance.own_dependencies(config, [current]), {name: rev})
+            self.assertEqual(provenance.inherited_dependencies(config, [current]), set())
+            self.assertEqual(provenance.inherited_dependencies(config, [legacy, current]), {name})
+        archive = {"name": "nodalia-zip", "source": source, "version": "0.1.0"}
+        self.assertEqual(provenance.inherited_dependencies(config, [archive]), {"nodalia-zip"})
+
+
     def test_every_reference_an_app_names_exists(self):
         data = tomllib.loads(provenance.CONFIG.read_text(encoding="utf-8"))
         for name, app in data["apps"].items():
