@@ -17,10 +17,12 @@ pub use cells::*;
 pub use formats::*;
 pub use grid::*;
 
+pub mod arithmetic;
 pub mod biff8;
 pub mod container;
 pub mod formula;
 pub mod ods;
 pub mod ods_style;
+pub mod recalc;
 pub mod styles;
 pub mod xlsx;
