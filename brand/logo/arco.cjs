@@ -1,23 +1,6 @@
-// Rebuild the Nodalia masters from Foundation Arco 1.250. Needs node, sharp, python3 and fontTools.
-const fs=require('node:fs'),path=require('node:path'),sharp=require('sharp');
-const {execFileSync}=require('node:child_process');
-const fonts=path.resolve(process.argv[2]||'../../../fonts/nodalia-arco');
-const [n,...word]=JSON.parse(execFileSync('python3',['-c',`
-import json,sys
-from fontTools.ttLib import TTFont
-from fontTools.pens.svgPathPen import SVGPathPen
-from fontTools.pens.boundsPen import BoundsPen
-out=[]
-for font,chars in [('ExtraBold','n'),('Bold','nodalia')]:
- f=TTFont(sys.argv[1]+'/NodaliaArco-'+font+'.ttf')
- assert f['head'].fontRevision==1.25
- gs=f.getGlyphSet()
- for c in chars:
-  g=gs[f.getBestCmap()[ord(c)]]
-  p=SVGPathPen(gs);b=BoundsPen(gs);g.draw(p);g.draw(b)
-  out.append([p.getCommands(),g.width,b.bounds])
-print(json.dumps(out))
-`,fonts],{encoding:'utf8'}))
+// Rebuild the vector and PNG set with node and sharp. Refresh paths with render.py.
+const fs=require('node:fs'),sharp=require('sharp');
+const [n,...word]=require('./arco-paths.json');
 process.chdir(__dirname);
 const ink='#0B0D13',paper='#F4F5F9',grad='url(#g)';
 const defs='<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8ADBE0"/><stop offset="1" stop-color="#A79BFF"/></linearGradient></defs>';
