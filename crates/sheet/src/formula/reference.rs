@@ -112,11 +112,7 @@ impl RefKind {
                 b.append(out, origin);
             }
             Self::Rows(a, x, b, y) | Self::Cols(a, x, b, y) => {
-                let (axis, base) = if matches!(self, Self::Rows(..)) {
-                    ('R', origin.map(|at| at.row))
-                } else {
-                    ('C', origin.map(|at| at.col))
-                };
+                let (axis, base) = if matches!(self, Self::Rows(..)) { ('R', origin.map(|at| at.row)) } else { ('C', origin.map(|at| at.col)) };
                 push_axis(out, axis, a, x, base);
                 if base.is_none() || sep != ":" || (a, x) != (b, y) {
                     out.push_str(sep);
