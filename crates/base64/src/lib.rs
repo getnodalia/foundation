@@ -14,6 +14,7 @@
 //! ```
 
 const SYMBOLS: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+const URL_SYMBOLS: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
 
 /// Standard RFC 4648 alphabet with padding, on one line.
 pub fn encode(data: &[u8]) -> String {
@@ -22,10 +23,53 @@ pub fn encode(data: &[u8]) -> String {
     text
 }
 
+/// URL-safe Base64 without padding, as used in invitation links.
+///
+/// ```
+/// assert_eq!(nodalia_base64::encode_url_no_pad(&[251, 255]), "-_8");
+/// ```
+pub fn encode_url_no_pad(data: &[u8]) -> String {
+    let mut text = String::new();
+    encode_into::<true>(&mut text, data);
+    text
+}
+
+/// Format canonical Base64 in chunks for streaming writers. For example, a
+/// Serde adapter can pass this value to `Serializer::collect_str`. The destination
+/// may buffer output, but the encoder uses at most 1 KiB of scratch text.
+///
+/// ```
+/// assert_eq!(format!("{}", nodalia_base64::display(b"file")), "ZmlsZQ==");
+/// ```
+pub fn display(data: &[u8]) -> impl std::fmt::Display + '_ {
+    struct Encoded<'a>(&'a [u8]);
+
+    impl std::fmt::Display for Encoded<'_> {
+        fn fmt(&self, out: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+            // Complete triples at each boundary. Only the last chunk can add padding.
+            const CHUNK: usize = 3 * 256;
+            let mut buffer = String::with_capacity(self.0.len().min(CHUNK).div_ceil(3) * 4);
+            for block in self.0.chunks(CHUNK) {
+                buffer.clear();
+                append(&mut buffer, block);
+                out.write_str(&buffer)?;
+            }
+            Ok(())
+        }
+    }
+
+    Encoded(data)
+}
+
 /// Append a complete padded payload without allocating a separate encoded string.
 pub fn append(text: &mut String, data: &[u8]) {
+    encode_into::<false>(text, data);
+}
+
+fn encode_into<const URL: bool>(text: &mut String, data: &[u8]) {
+    let alphabet = if URL { URL_SYMBOLS } else { SYMBOLS };
     text.reserve(data.len().div_ceil(3) * 4);
-    let symbol = |n: u8| char::from(SYMBOLS[usize::from(n & 63)]);
+    let symbol = |n: u8| char::from(alphabet[usize::from(n & 63)]);
     let (triples, tail) = data.as_chunks::<3>();
     for &[a, b, c] in triples {
         text.push(symbol(a >> 2));
@@ -37,8 +81,14 @@ pub fn append(text: &mut String, data: &[u8]) {
         let b = rest.first().copied().unwrap_or_default();
         text.push(symbol(a >> 2));
         text.push(symbol((a << 4) | (b >> 4)));
-        text.push(if rest.is_empty() { '=' } else { symbol(b << 2) });
-        text.push('=');
+        if !rest.is_empty() {
+            text.push(symbol(b << 2));
+        } else if !URL {
+            text.push('=');
+        }
+        if !URL {
+            text.push('=');
+        }
     }
 }
 
