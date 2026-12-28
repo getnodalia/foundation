@@ -1,7 +1,7 @@
 # Nodalia's shared libraries.
 [workspace]
 resolver = "3"
-members = ["base64", "codepage", "docpath", "fonts-build", "i18n", "sheet", "web-api", "web-host", "xml"]
+members = ["base64", "codepage", "docpath", "fonts-build", "i18n", "inflate", "sheet", "web-api", "web-host", "xml"]
 
 [workspace.package]
 version = "1.0.0"

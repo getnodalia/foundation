@@ -524,6 +524,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-inflate"
+version = "1.0.0"
+
+[[package]]
 name = "nodalia-sheet"
 version = "1.0.0"
 
