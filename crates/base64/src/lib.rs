@@ -256,8 +256,22 @@ pub fn decode_workbook(text: &str) -> Option<Vec<u8>> {
     unpack(text, Syntax::Workbook)
 }
 
+/// Read embedded Lottie images. Accept both alphabets and ignore ASCII
+/// whitespace and padding anywhere, but reject a dangling six-bit group.
+///
+/// ```
+/// assert_eq!(nodalia_base64::decode_lottie("-=\t/8_"), Some(vec![251, 255, 63]));
+/// assert_eq!(nodalia_base64::decode_lottie("a=b==\n"), Some(vec![105]));
+/// assert_eq!(nodalia_base64::decode_lottie("YQ==!"), None);
+/// assert_eq!(nodalia_base64::decode_lottie("YWJjZ"), None);
+/// ```
+pub fn decode_lottie(text: &str) -> Option<Vec<u8>> {
+    unpack(text, Syntax::Lottie)
+}
+
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Syntax {
+    Lottie,
     Command,
     LegacyFile,
     Workbook,
@@ -266,17 +280,17 @@ enum Syntax {
 fn unpack(body: &str, syntax: Syntax) -> Option<Vec<u8>> {
     let capacity = body.len() / 4 * 3 + 2;
     // A long workbook field can consist almost entirely of ignored characters.
-    let mut bytes = Vec::with_capacity(if syntax == Syntax::Workbook { capacity.min(64 * 1024) } else { capacity });
+    let mut bytes = Vec::with_capacity(if matches!(syntax, Syntax::Workbook | Syntax::Lottie) { capacity.min(64 * 1024) } else { capacity });
     let mut remaining = 0;
     let mut carry = 0_u8;
     for ch in body.bytes() {
         let mut digit = INDEX[usize::from(ch)];
         if digit == INVALID {
             digit = match (syntax, ch) {
-                (Syntax::Workbook, c) if c == b'=' || c.is_ascii_whitespace() => continue,
+                (Syntax::Workbook | Syntax::Lottie, c) if c == b'=' || c.is_ascii_whitespace() => continue,
                 (Syntax::LegacyFile, b'=') => continue,
-                (Syntax::LegacyFile | Syntax::Command, b'-') => 62,
-                (Syntax::LegacyFile | Syntax::Command, b'_') => 63,
+                (Syntax::LegacyFile | Syntax::Command | Syntax::Lottie, b'-') => 62,
+                (Syntax::LegacyFile | Syntax::Command | Syntax::Lottie, b'_') => 63,
                 (Syntax::LegacyFile | Syntax::Command, b' ' | b'\r' | b'\n') => continue,
                 _ => return None,
             };
@@ -292,7 +306,7 @@ fn unpack(body: &str, syntax: Syntax) -> Option<Vec<u8>> {
         }
     }
     match syntax {
-        Syntax::Command if remaining == 6 => None,
+        Syntax::Command | Syntax::Lottie if remaining == 6 => None,
         _ => Some(bytes),
     }
 }

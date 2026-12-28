@@ -1,4 +1,4 @@
-# ZIP for in-memory documents
+# ZIP for document buffers and seekable files
 
 Independent implementation of the single-disk subset of [APPNOTE](https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT)
 and [RFC 1951](https://www.rfc-editor.org/rfc/rfc1951). The public API follows the
@@ -30,6 +30,10 @@ code pages, CRC and inflater. No platform codecs or external archive libraries.
 - For dotLottie, check has_duplicate_names and has_overlapping_files before
   enumerating indexed names. The overlap check validates local spans without
   expanding any content. Individual and aggregate read limits are distinct.
+- SeekArchive opens a Read + Seek source with a capped tail read, entry
+  limit and 128 MiB directory limit. It rejects duplicate names, reads local
+  headers on demand and streams compressed bytes through a bounded reader.
+  A read limit applies per member. The caller manages cumulative budgets.
 - Excludes encryption, split volumes, central directory signatures and codecs
   other than Store and DEFLATE. The separate legacy preflight API is outside
   this document consumer contract. Keep consumers needing it on their old pin.

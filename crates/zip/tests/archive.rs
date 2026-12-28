@@ -1,7 +1,7 @@
 //! Public contract and cross-implementation fixtures for document archives.
 use std::borrow::Cow;
 
-use nodalia_zip::{Archive, Compression, Error, Limits, Writer, check_entry_count};
+use nodalia_zip::{Archive, Compression, Error, Limits, SeekArchive, Writer, check_entry_count};
 
 const LIMITS: Limits = Limits { max_entries: 100, max_total_bytes: 8 << 20 };
 
@@ -49,6 +49,8 @@ fn independent_streaming_writer_with_zip64_local_header() -> Result<(), Box<dyn 
     );
     let data: Vec<u8> = (0..hex.len()).step_by(2).map(|i| u8::from_str_radix(&hex[i..i + 2], 16)).collect::<Result<_, _>>()?;
     let mut a = Archive::open(&data, LIMITS)?;
+    let mut disk = SeekArchive::open(std::io::Cursor::new(&data), 1)?;
+    assert_eq!(disk.read("dato.xml", 1040)?, Some(b"<t>abc123</t>".repeat(80)));
     assert_eq!(a.read("dato.xml", 1040)?, Some(b"<t>abc123</t>".repeat(80)));
     Ok(())
 }
@@ -132,6 +134,8 @@ fn zip64_threshold_and_count_checks() -> Result<(), Error> {
     let bytes = w.finish()?;
     assert!(matches!(check_entry_count(&bytes, 65535), Err(Error::TooManyEntries { declared: 65536, .. })));
     let mut a = Archive::open(&bytes, Limits { max_entries: 65536, max_total_bytes: 1 })?;
+    let mut disk = SeekArchive::open(std::io::Cursor::new(&bytes), 65536)?;
+    assert_eq!(disk.read("65535", 1)?.as_deref(), Some(&b"x"[..]));
     assert_eq!(a.read("65535", 1)?.as_deref(), Some(&b"x"[..]));
     Ok(())
 }
@@ -240,5 +244,58 @@ fn choose_codes_including_dynamic_header_cost() -> Result<(), Error> {
         assert_eq!((bytes[31] >> 1) & 3, kind);
         assert_eq!(Archive::open(&bytes, LIMITS)?.read("m", u64::MAX)?, Some(input));
     }
+    Ok(())
+}
+
+#[test]
+fn disk_index_and_preview_skip_the_document_body() -> Result<(), Error> {
+    use std::io::{Cursor, Read, Seek, SeekFrom};
+
+    struct Counted<'a>(Cursor<Vec<u8>>, &'a std::cell::Cell<usize>);
+
+    impl Read for Counted<'_> {
+        fn read(&mut self, to: &mut [u8]) -> std::io::Result<usize> {
+            let n = self.0.read(to)?;
+            self.1.set(self.1.get() + n);
+            Ok(n)
+        }
+    }
+
+    impl Seek for Counted<'_> {
+        fn seek(&mut self, pos: SeekFrom) -> std::io::Result<u64> {
+            self.0.seek(pos)
+        }
+    }
+
+    let mut writer = Writer::new();
+    writer.add("document", &vec![23; 2 << 20], Compression::Stored)?;
+    writer.add("preview", &b"png".repeat(300), Compression::Deflated)?;
+    let mut data = vec![0x31; 17];
+    data.extend(writer.finish()?);
+    let read = std::cell::Cell::new(0);
+    let mut disk = SeekArchive::open(Counted(Cursor::new(data), &read), 2)?;
+    assert_eq!(disk.names(), ["document", "preview"]);
+    let after_open = read.get();
+    assert!(matches!(disk.read("document", 1024), Err(Error::EntryTooLarge { .. })));
+    assert_eq!(disk.read("missing", 0)?, None);
+    assert_eq!(read.get(), after_open);
+    assert_eq!(disk.read("preview", 900)?, Some(b"png".repeat(300)));
+    assert!(read.get() < 70_000);
+    Ok(())
+}
+
+#[test]
+fn disk_rejects_bad_counts_headers_and_crc() -> Result<(), Error> {
+    use std::io::Cursor;
+
+    let mut bytes = pack()?;
+    assert!(matches!(SeekArchive::open(Cursor::new(&bytes), 2), Err(Error::TooManyEntries { .. })));
+    bytes[38] ^= 1;
+    let mut disk = SeekArchive::open(Cursor::new(&bytes), 3)?;
+    assert!(disk.read("mimetype", 8).is_err());
+    assert_eq!(disk.read("empty", 0)?, Some(Vec::new()));
+    bytes[38] ^= 1;
+    bytes[30] ^= 1;
+    assert!(SeekArchive::open(Cursor::new(bytes), 3)?.read("mimetype", 8).is_err());
     Ok(())
 }
