@@ -1,0 +1,96 @@
+//! Proleptic Gregorian dates for spreadsheet functions and file import.
+//! Day zero is 1970-01-01. Calendar arithmetic is independent of the host clock.
+
+const ERA: i64 = 146_097;
+const UNIX_ORDINAL: i64 = 719_162; // zero-based from 0001-01-01
+
+const fn year_offsets() -> [u32; 400] {
+    let mut starts = [0; 400];
+    let mut i = 1;
+    while i < 400 {
+        let n = i as u32;
+        starts[i] = 365 * n + n / 4 - n / 100;
+        i += 1;
+    }
+    starts
+}
+const YEARS: [u32; 400] = year_offsets();
+const MONTHS: [[u32; 13]; 2] =
+    [[0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334, 365], [0, 31, 60, 91, 121, 152, 182, 213, 244, 274, 305, 335, 366]];
+
+/// Gregorian leap rule, including year zero.
+pub fn is_leap(year: i32) -> bool {
+    year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)
+}
+
+/// Days in a one-based month, or zero outside January through December.
+pub fn days_in_month(year: i32, month: u32) -> u32 {
+    if !(1..=12).contains(&month) {
+        return 0;
+    }
+    let offsets = &MONTHS[usize::from(is_leap(year))];
+    offsets[month as usize] - offsets[month as usize - 1]
+}
+
+/// Gregorian date to signed Unix day, rejecting invalid dates.
+pub fn unix_day(year: i32, month: u32, day: u32) -> Option<i64> {
+    if day == 0 || day > days_in_month(year, month) {
+        return None;
+    }
+    let index = i64::from(year) - 1;
+    let start = YEARS[index.rem_euclid(400) as usize];
+    let within = MONTHS[usize::from(is_leap(year))][month as usize - 1] + day - 1;
+    Some(index.div_euclid(400) * ERA + i64::from(start + within) - UNIX_ORDINAL)
+}
+
+/// Signed Unix day to Gregorian year, month and day. Only the returned year
+/// saturates outside the i32 range. Month and day follow the actual cycle.
+pub fn civil_from_days(days: i64) -> (i32, u32, u32) {
+    // Split before adding the epoch to support both endpoints of i64.
+    let shifted = days.rem_euclid(ERA) + UNIX_ORDINAL;
+    let era = days.div_euclid(ERA) + shifted / ERA;
+    let offset = (shifted % ERA) as u32;
+    let year = YEARS.partition_point(|&start| start <= offset);
+    let ordinal = offset - YEARS[year - 1];
+    let months = &MONTHS[usize::from(is_leap(year as i32))];
+    let month = months.partition_point(|&start| start <= ordinal);
+    let absolute = era * 400 + year as i64;
+    (absolute.clamp(i64::from(i32::MIN), i64::from(i32::MAX)) as i32, month as u32, ordinal - months[month - 1] + 1)
+}
+
+/// Read an unzoned ODS calendar value in the Excel 1900 system. The flag
+/// distinguishes a date from an explicit time, including midnight. Serial 60
+/// is reserved for Excel compatibility and cannot be expressed as a real date.
+pub fn ods_date(input: &str) -> Option<(f64, bool)> {
+    let field =
+        |s: &str, width: usize| -> Option<u32> { (s.len() == width && s.bytes().all(|b| b.is_ascii_digit())).then(|| s.parse().ok()).flatten() };
+    let (date, time) = input.split_once('T').map_or((input, None), |(d, t)| (d, Some(t)));
+    let (y, rest) = date.split_once('-')?;
+    let (m, d) = rest.split_once('-')?;
+    let year = field(y, 4)? as i32;
+    if year < 1900 {
+        return None;
+    }
+    let days = unix_day(year, field(m, 2)?, field(d, 2)?)? + 25_568;
+    let serial = (days + i64::from(days >= 60)) as f64;
+    let Some(clock) = time else { return Some((serial, false)) };
+    let (h, rest) = clock.split_once(':')?;
+    let (m, seconds) = rest.split_once(':')?;
+    let hours = field(h, 2)?;
+    let minutes = field(m, 2)?;
+    let whole = if let Some((whole, decimal)) = seconds.split_once('.') {
+        if decimal.is_empty() || !decimal.bytes().all(|b| b.is_ascii_digit()) {
+            return None;
+        }
+        whole
+    } else {
+        seconds
+    };
+    field(whole, 2)?;
+    let seconds = seconds.parse::<f64>().ok()?;
+    if hours > 23 || minutes > 59 || seconds >= 60.0 {
+        return None;
+    }
+    let fraction = (f64::from(hours * 3600 + minutes * 60) + seconds) / 86_400.0;
+    Some((serial + fraction, true))
+}

@@ -19,6 +19,7 @@ pub use grid::*;
 
 pub mod arithmetic;
 pub mod biff8;
+pub mod calendar;
 pub mod container;
 pub mod formula;
 pub mod ods;

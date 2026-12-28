@@ -75,6 +75,37 @@ pub fn value(
     }
 }
 
+/// Read an ODS scalar or a cached formula result for a 1900-system workbook.
+/// Return its suggested number format, preserving the difference between
+/// dates and explicit midnight. Unrecognized types and malformed attributes
+/// return `None` so the importer can warn and retain the original text.
+pub fn cached_cell(
+    type_name: Option<&str>,
+    raw: Option<&str>,
+    display: &str,
+    has_paragraph: bool,
+    formula: bool,
+) -> Option<(Value, Option<&'static str>)> {
+    let kind = match type_name {
+        Some(name) => Some(ValueType::parse(name)?),
+        None => None,
+    };
+    let mut format = match kind {
+        Some(ValueType::Percentage) => Some("0.00%"),
+        Some(ValueType::Time) => Some("[h]:mm:ss.000"),
+        _ => None,
+    };
+    if matches!(kind, Some(ValueType::Float | ValueType::Percentage | ValueType::Currency)) && raw.is_some_and(|s| s.trim() != s) {
+        return None;
+    }
+    let scalar = value(kind, raw, display, has_paragraph, formula, |date| {
+        let parsed = crate::calendar::ods_date(date)?;
+        format = Some(if parsed.1 { "yyyy-mm-dd hh:mm:ss.000" } else { "yyyy-mm-dd" });
+        Some(parsed)
+    })?;
+    Some((scalar, format))
+}
+
 fn digits(s: &str) -> bool {
     !s.is_empty() && s.bytes().all(|c| c.is_ascii_digit())
 }
