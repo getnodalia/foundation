@@ -91,7 +91,7 @@ commit = "7f3060e5bce78d21ea70e0d5eacb96edce15dfbe"
 [own]
 crates = [
     "nodalia-base64", "nodalia-codepage", "nodalia-docpath", "nodalia-fonts-build", "nodalia-i18n",
-    "nodalia-web-api", "nodalia-web-host", "nodalia-xml",
+    "nodalia-inflate", "nodalia-sheet", "nodalia-web-api", "nodalia-web-host", "nodalia-xml",
 ]
 refs = ["nodalia-libs", "nodalia-toma", "egui"]
 
