@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Base64 for embedded images, file data and font manifests.
 //!
-//! Use [`decode`] for new formats. Existing commands use [`decode_compat`] or, where
+//! Use [`decode`] for new formats and [`decode_wrapped`] for size-limited clipboard data.
+//! Existing commands use [`decode_compat`] or, where
 //! padding can occur inside the payload, [`decode_legacy_file`]. Ánima documents store
 //! independently padded groups. Read these with [`decode_padded_blocks`]. For Celdas
 //! use [`decode_workbook`]. Strip data URLs at the caller.
@@ -56,14 +57,92 @@ const INDEX: [u8; 256] = {
 /// Read a canonical padded payload. Reject whitespace, alternate symbols, misplaced
 /// or missing padding, incomplete octets and nonzero unused bits.
 pub fn decode(text: &str) -> Option<Vec<u8>> {
-    if !text.len().is_multiple_of(4) {
+    decode_groups::<false>(text, usize::MAX)
+}
+
+/// Read standard Base64 with optional line breaks and padding, up to `limit` bytes.
+/// Ignore ASCII whitespace, even inside a group. Padding must be complete or
+/// entirely absent. Reject unused bits and alternate alphabets just as [`decode`]
+/// does. Check the exact output length before allocating. Never copy the input.
+///
+/// ```
+/// assert_eq!(nodalia_base64::decode_wrapped("Y W\nI", 2), Some(b"ab".to_vec()));
+/// assert_eq!(nodalia_base64::decode_wrapped("YWI=", 1), None);
+/// ```
+pub fn decode_wrapped(text: &str, limit: usize) -> Option<Vec<u8>> {
+    decode_groups::<true>(text, limit)
+}
+
+fn decode_groups<const WRAPPED: bool>(text: &str, limit: usize) -> Option<Vec<u8>> {
+    let (symbols, padding) = if WRAPPED {
+        let max = limit.div_ceil(3).saturating_mul(4);
+        let visible = text.bytes().filter(|b| !b.is_ascii_whitespace());
+        let count = if text.len() <= max { visible.clone().count() } else { visible.clone().take(max.saturating_add(1)).count() };
+        if count > max {
+            return None;
+        }
+        let padding = visible.rev().take(3).take_while(|b| *b == b'=').count();
+        (count, padding)
+    } else {
+        (text.len(), text.len() - text.trim_end_matches('=').len())
+    };
+    if padding > 2 || (!WRAPPED || padding != 0) && !symbols.is_multiple_of(4) {
         return None;
     }
-    let body = text.trim_end_matches('=');
-    if text.len() - body.len() > 2 {
+    let digits = symbols - padding;
+    let tail = digits % 4;
+    let length = digits / 4 * 3 + tail.saturating_sub(1);
+    if tail == 1 || length > limit {
         return None;
     }
-    unpack(body, Syntax::Canonical)
+    let mut out = Vec::new();
+    out.try_reserve_exact(length).ok()?;
+    let mut input = text.as_bytes();
+    for _ in 0..digits / 4 {
+        let (&[a, b, c, d], rest) = input.split_first_chunk::<4>()?;
+        let [a, b, c, d] = [a, b, c, d].map(|ch| INDEX[usize::from(ch)]);
+        if a | b | c | d == INVALID {
+            if !WRAPPED {
+                return None;
+            }
+            // Only a group split by whitespace needs a byte-by-byte read.
+            let [a, b, c, d] = [digit::<true>(&mut input)?, digit::<true>(&mut input)?, digit::<true>(&mut input)?, digit::<true>(&mut input)?];
+            out.extend_from_slice(&triple(a, b, c, d));
+        } else {
+            input = rest;
+            out.extend_from_slice(&triple(a, b, c, d));
+        }
+    }
+    if tail != 0 {
+        let a = digit::<WRAPPED>(&mut input)?;
+        let b = digit::<WRAPPED>(&mut input)?;
+        out.push((a << 2) | (b >> 4));
+        if tail == 3 {
+            let c = digit::<WRAPPED>(&mut input)?;
+            if c & 3 != 0 {
+                return None;
+            }
+            out.push((b << 4) | (c >> 2));
+        } else if b & 15 != 0 {
+            return None;
+        }
+    }
+    Some(out)
+}
+
+fn triple(a: u8, b: u8, c: u8, d: u8) -> [u8; 3] {
+    [(a << 2) | (b >> 4), (b << 4) | (c >> 2), (c << 6) | d]
+}
+
+fn digit<const WRAPPED: bool>(input: &mut &[u8]) -> Option<u8> {
+    loop {
+        let (&ch, rest) = input.split_first()?;
+        *input = rest;
+        if !WRAPPED || !ch.is_ascii_whitespace() {
+            let value = INDEX[usize::from(ch)];
+            return (value != INVALID).then_some(value);
+        }
+    }
 }
 
 /// Decode a sequence of independently padded Base64 groups from an Ánima document.
@@ -129,7 +208,6 @@ pub fn decode_workbook(text: &str) -> Option<Vec<u8>> {
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Syntax {
-    Canonical,
     Command,
     LegacyFile,
     Workbook,
@@ -164,8 +242,7 @@ fn unpack(body: &str, syntax: Syntax) -> Option<Vec<u8>> {
         }
     }
     match syntax {
-        Syntax::Canonical if carry != 0 => None,
-        Syntax::Canonical | Syntax::Command if remaining == 6 => None,
+        Syntax::Command if remaining == 6 => None,
         _ => Some(bytes),
     }
 }
