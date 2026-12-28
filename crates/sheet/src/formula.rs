@@ -3,6 +3,9 @@
 
 use crate::CellRef;
 
+mod openformula;
+pub use openformula::ods_to_a1;
+
 /// How a SpreadsheetML cell stores its expression.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
 pub enum FormulaKind {
