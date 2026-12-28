@@ -122,7 +122,7 @@ pub fn records(text: &str, delim: char, quote: char, max_records: usize, max_fie
 pub fn sniff_delimiter(text: &str, quote: char) -> u8 {
     let mut best = (false, 0);
     let mut result = b',';
-    for delimiter in [b',', b';', b'\t'] {
+    for delimiter in *b",;\t" {
         let mut cursor = Cursor::new(text, char::from(delimiter), quote);
         let (mut low, mut high, mut seen) = (usize::MAX, 0, 0);
         while seen < 20 && cursor.chars.peek().is_some() {
