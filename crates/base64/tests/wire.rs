@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Wire formats shared by image exports and binary commands.
 
-use nodalia_base64::{append, decode, decode_compat, decode_legacy_file, decode_padded_blocks, encode};
+use nodalia_base64::{append, decode, decode_compat, decode_legacy_file, decode_padded_blocks, decode_workbook, encode};
 
 #[test]
 fn standard_text_and_binary() {
@@ -39,6 +39,7 @@ fn all_two_byte_tails_round_trip() {
         let bytes = word.to_be_bytes();
         let text = encode(&bytes);
         assert_eq!(decode(&text).as_deref(), Some(bytes.as_slice()));
+        assert_eq!(decode_workbook(&text).as_deref(), Some(bytes.as_slice()));
         assert_eq!(decode_padded_blocks(&text).as_deref(), Some(bytes.as_slice()));
         assert_eq!(decode_compat(text.trim_end_matches('=')).as_deref(), Some(bytes.as_slice()));
     }
@@ -88,5 +89,18 @@ fn padded_blocks_restart_after_each_group() {
 fn malformed_block_discards_even_a_valid_prefix() {
     for bad in ["=", "A", "A=", "Zg", "Zg=", "=AAA", "A===", "A=AA", "AA=A", "====", "____", "-///", "Zm9v!", "é", "Zg==\x0b"] {
         assert_eq!(decode_padded_blocks(&format!("Zm9v{bad}")), None, "{bad:?}");
+    }
+}
+
+#[test]
+fn workbook_blobs_keep_one_stream_across_padding() {
+    for s in ["YWJj", " Y\tW\rJ\nj\x0c", "==Y=W==J=j=Z", "YW==Jj", "YWJjA"] {
+        assert_eq!(decode_workbook(s).as_deref(), Some(b"abc".as_slice()), "{s:?}");
+    }
+    assert_eq!(decode_workbook("+/8"), Some(vec![251, 255]));
+    assert_eq!(decode_workbook("Zh=="), Some(vec![102]));
+    assert_eq!(decode_workbook("=A="), Some(vec![]));
+    for s in ["-w==", "__8=", "YWJj_", "YWJj\x0b", "YWJj\u{a0}", "data:,YWJj", "YWJj!"] {
+        assert_eq!(decode_workbook(s), None, "{s:?}");
     }
 }

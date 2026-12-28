@@ -3,7 +3,8 @@
 //!
 //! Use [`decode`] for new formats. Existing commands use [`decode_compat`] or, where
 //! padding can occur inside the payload, [`decode_legacy_file`]. Ánima documents store
-//! independently padded groups. Read these with [`decode_padded_blocks`]. Strip data URLs at the caller.
+//! independently padded groups. Read these with [`decode_padded_blocks`]. For Celdas
+//! use [`decode_workbook`]. Strip data URLs at the caller.
 //!
 //! ```
 //! let mut uri = String::from("data:image/png;base64,");
@@ -113,28 +114,42 @@ pub fn decode_legacy_file(text: &str) -> Option<Vec<u8>> {
     unpack(text, Syntax::LegacyFile)
 }
 
+/// Decode Celdas workbook blobs and command payloads with the standard alphabet.
+/// Ignore padding anywhere and ASCII whitespace as defined by Rust. Validate
+/// even the last symbol, then discard any bits that do not fill a byte. A
+/// padding character never resets the stream, unlike [`decode_padded_blocks`].
+///
+/// ```
+/// assert_eq!(nodalia_base64::decode_workbook("Y=\tWJ\x0cjZ"), Some(b"abc".to_vec()));
+/// assert_eq!(nodalia_base64::decode_workbook("-_8="), None);
+/// ```
+pub fn decode_workbook(text: &str) -> Option<Vec<u8>> {
+    unpack(text, Syntax::Workbook)
+}
+
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Syntax {
     Canonical,
     Command,
     LegacyFile,
+    Workbook,
 }
 
 fn unpack(body: &str, syntax: Syntax) -> Option<Vec<u8>> {
-    let mut bytes = Vec::with_capacity(body.len() / 4 * 3 + 2);
+    let capacity = body.len() / 4 * 3 + 2;
+    // A long workbook field can consist almost entirely of ignored characters.
+    let mut bytes = Vec::with_capacity(if syntax == Syntax::Workbook { capacity.min(64 * 1024) } else { capacity });
     let mut remaining = 0;
     let mut carry = 0_u8;
     for ch in body.bytes() {
         let mut digit = INDEX[usize::from(ch)];
         if digit == INVALID {
-            if syntax == Syntax::Canonical {
-                return None;
-            }
-            digit = match ch {
-                b'=' if syntax == Syntax::LegacyFile => continue,
-                b'-' => 62,
-                b'_' => 63,
-                b' ' | b'\r' | b'\n' => continue,
+            digit = match (syntax, ch) {
+                (Syntax::Workbook, c) if c == b'=' || c.is_ascii_whitespace() => continue,
+                (Syntax::LegacyFile, b'=') => continue,
+                (Syntax::LegacyFile | Syntax::Command, b'-') => 62,
+                (Syntax::LegacyFile | Syntax::Command, b'_') => 63,
+                (Syntax::LegacyFile | Syntax::Command, b' ' | b'\r' | b'\n') => continue,
                 _ => return None,
             };
         }
