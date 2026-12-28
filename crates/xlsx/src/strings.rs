@@ -147,68 +147,7 @@ pub fn rich_text(e: &El) -> String {
     decode_xstring(&s)
 }
 
-fn is_escape(chars: &[char], i: usize) -> bool {
-    chars.get(i) == Some(&'_')
-        && chars.get(i + 1) == Some(&'x')
-        && chars.get(i + 6) == Some(&'_')
-        && (i + 2..i + 6).all(|k| chars.get(k).is_some_and(char::is_ascii_hexdigit))
-}
-
-fn escape_unit(chars: &[char], i: usize) -> Option<u32> {
-    let hex: String = chars.get(i + 2..i + 6)?.iter().collect();
-    u32::from_str_radix(&hex, 16).ok()
-}
-
-/// Text for a `<t>` or `<v>`: characters XML cannot carry and control characters other than tab
-/// and line feed become `_xHHHH_`, and a literal `_xHHHH_` is protected with `_x005F_`. The
-/// result still needs XML escaping.
-pub fn encode_xstring(s: &str) -> String {
-    let chars: Vec<char> = s.chars().collect();
-    let mut o = String::with_capacity(s.len());
-    for (i, &c) in chars.iter().enumerate() {
-        if is_escape(&chars, i) {
-            o.push_str("_x005F_");
-        } else if !nodalia_xml::is_xml_char(c) || (c.is_control() && !matches!(c, '\t' | '\n')) {
-            o.push_str(&format!("_x{:04X}_", c as u32 & 0xFFFF));
-        } else {
-            o.push(c);
-        }
-    }
-    o
-}
-
-/// The inverse of [`encode_xstring`]. Two escapes that form a UTF-16 surrogate pair are one
-/// character; an escape that is no character on its own stays as written.
-pub fn decode_xstring(s: &str) -> String {
-    if !s.contains("_x") {
-        return s.to_string();
-    }
-    let chars: Vec<char> = s.chars().collect();
-    let mut o = String::with_capacity(s.len());
-    let mut i = 0;
-    while let Some(&c) = chars.get(i) {
-        if is_escape(&chars, i) {
-            let unit = escape_unit(&chars, i);
-            if let Some(ch) = unit.and_then(char::from_u32) {
-                o.push(ch);
-                i += 7;
-                continue;
-            }
-            let pair = unit.filter(|h| (0xD800..=0xDBFF).contains(h) && is_escape(&chars, i + 7)).and_then(|high| {
-                let low = escape_unit(&chars, i + 7).filter(|l| (0xDC00..=0xDFFF).contains(l))?;
-                char::from_u32(0x10000 + ((high - 0xD800) << 10) + (low - 0xDC00))
-            });
-            if let Some(ch) = pair {
-                o.push(ch);
-                i += 14;
-                continue;
-            }
-        }
-        o.push(c);
-        i += 1;
-    }
-    o
-}
+pub use nodalia_sheet::xlsx::{decode_xstring, encode_xstring};
 
 #[cfg(test)]
 mod tests {
