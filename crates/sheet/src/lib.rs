@@ -18,5 +18,8 @@ pub use formats::*;
 pub use grid::*;
 
 pub mod biff8;
+pub mod container;
+pub mod formula;
 pub mod ods;
+pub mod styles;
 pub mod xlsx;
