@@ -122,3 +122,55 @@ pub fn ods_expression(raw: &str) -> Option<&str> {
     let body = source.strip_prefix("of:=").or_else(|| source.strip_prefix("oooc:=")).or_else(|| source.strip_prefix('='))?.trim();
     (!body.is_empty()).then_some(body)
 }
+
+/// Extract local cell and rectangular references in an OpenFormula expression.
+/// Accept a bare expression body, without the namespace marker. Quoted string
+/// literals are skipped. The iterator stops with an error on an external,
+/// unsupported or incomplete reference; callers must discard partial results.
+pub fn ods_references(expression: &str) -> impl Iterator<Item = Result<RefKind, UnsupportedReference>> + '_ {
+    let mut chars = expression.char_indices().peekable();
+    let mut finished = false;
+    std::iter::from_fn(move || {
+        if finished {
+            return None;
+        }
+        let mut quoted = false;
+        while let Some((at, ch)) = chars.next() {
+            match ch {
+                '"' if quoted && chars.next_if(|(_, c)| *c == '"').is_some() => {}
+                '"' => quoted = !quoted,
+                '[' if !quoted => {
+                    let end = chars.by_ref().find(|(_, c)| *c == ']').map(|(i, _)| i);
+                    let item = end.and_then(|end| ods_area(&expression[at + 1..end]));
+                    finished = item.is_none();
+                    return Some(item.ok_or(UnsupportedReference));
+                }
+                ']' if !quoted => {
+                    finished = true;
+                    return Some(Err(UnsupportedReference));
+                }
+                _ => {}
+            }
+        }
+        finished = true;
+        quoted.then_some(Err(UnsupportedReference))
+    })
+}
+
+/// The formula may contain references outside the supported local A1 subset.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct UnsupportedReference;
+
+fn ods_area(text: &str) -> Option<RefKind> {
+    fn cell(s: &str) -> Option<Anchor> {
+        let address = s.strip_prefix('.')?;
+        let pos = CellRef::parse(address)?;
+        let col_abs = address.starts_with('$');
+        let row_abs = address.strip_prefix('$').unwrap_or(address).contains('$');
+        Some(Anchor { row: pos.row, col: pos.col, col_abs, row_abs })
+    }
+    match text.split_once(':') {
+        None => Some(RefKind::Cell(cell(text)?)),
+        Some((a, b)) => Some(RefKind::Range(cell(a)?, cell(b)?)),
+    }
+}
