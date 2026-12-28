@@ -620,51 +620,8 @@ mod streaming_writer_tests {
 /// ZIP compression modes for native archive members.
 pub use nodalia_zip::Compression;
 
-/// A native ZIP reader for seekable sources that should not be copied into memory first.
-pub struct SeekArchive<R: std::io::Read + std::io::Seek> {
-    inner: zip::ZipArchive<R>,
-}
-
-impl<R: std::io::Read + std::io::Seek> SeekArchive<R> {
-    pub fn open(reader: R, max_entries: u64) -> Result<Self, nodalia_zip::Error> {
-        let inner = zip::ZipArchive::new(reader).map_err(|e| nodalia_zip::Error::NotZip(e.to_string()))?;
-        let count = inner.len() as u64;
-        if count > max_entries {
-            return Err(nodalia_zip::Error::TooManyEntries { declared: count, limit: max_entries });
-        }
-        Ok(Self { inner })
-    }
-
-    pub fn contains(&self, name: &str) -> bool {
-        self.inner.index_for_name(name).is_some()
-    }
-
-    pub fn names(&self) -> Vec<String> {
-        self.inner.file_names().filter_map(Result::ok).map(|n| n.into_owned()).collect()
-    }
-
-    pub fn declared_size(&mut self, name: &str) -> Option<u64> {
-        self.inner.index_for_name(name).and_then(|i| self.inner.by_index_raw(i).ok().map(|f| f.size()))
-    }
-
-    pub fn read(&mut self, name: &str, max_bytes: u64) -> Result<Option<Vec<u8>>, nodalia_zip::Error> {
-        let Some(index) = self.inner.index_for_name(name) else { return Ok(None) };
-        let mut file = self.inner.by_index(index).map_err(|e| nodalia_zip::Error::Entry { name: name.to_owned(), msg: e.to_string() })?;
-        if file.size() > max_bytes {
-            return Err(nodalia_zip::Error::EntryTooLarge { name: name.to_owned(), limit: max_bytes });
-        }
-        let mut bytes = Vec::new();
-        let mut limited = std::io::Read::take(&mut file, max_bytes.saturating_add(1));
-        let read = std::io::Read::read_to_end(&mut limited, &mut bytes);
-        if let Err(error) = read {
-            return Err(nodalia_zip::Error::Entry { name: name.to_owned(), msg: error.to_string() });
-        }
-        if bytes.len() as u64 > max_bytes {
-            return Err(nodalia_zip::Error::EntryTooLarge { name: name.to_owned(), limit: max_bytes });
-        }
-        Ok(Some(bytes))
-    }
-}
+/// Seekable ZIP input for native files and thumbnails.
+pub use nodalia_zip::SeekArchive;
 
 /// Shared access contract implemented by in-memory and seekable native archive readers.
 pub trait NativeArchive {
@@ -704,7 +661,7 @@ impl<R: std::io::Read + std::io::Seek> NativeArchive for SeekArchive<R> {
         SeekArchive::declared_size(self, name)
     }
     fn compressed_size(&mut self, name: &str) -> Option<u64> {
-        self.inner.index_for_name(name).and_then(|i| self.inner.by_index_raw(i).ok().map(|f| f.compressed_size()))
+        SeekArchive::compressed_size(self, name)
     }
     fn read_member(&mut self, name: &str, max_bytes: u64) -> Result<Option<Vec<u8>>, nodalia_zip::Error> {
         SeekArchive::read(self, name, max_bytes)
