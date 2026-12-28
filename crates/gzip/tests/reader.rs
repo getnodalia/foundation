@@ -1,0 +1,95 @@
+//! Single-member gzip reads at field, symbol and output boundaries.
+
+use nodalia_gzip::{Gz, GzDecoder};
+use std::io::{self, Read, Write};
+
+// RFC 1952, stored DEFLATE block, ASCII "123456789" and its standard CRC.
+const SAMPLE: &[u8] = &[31, 139, 8, 0, 0, 0, 0, 0, 0, 255, 1, 9, 0, 246, 255, 49, 50, 51, 52, 53, 54, 55, 56, 57, 38, 57, 244, 203, 9, 0, 0, 0];
+
+fn decode(bytes: &[u8]) -> io::Result<Vec<u8>> {
+    let mut output = Vec::new();
+    GzDecoder::new(bytes).read_to_end(&mut output)?;
+    Ok(output)
+}
+
+#[test]
+fn truncated_and_corrupt_members_do_not_report_eof() -> io::Result<()> {
+    for n in 0..SAMPLE.len() {
+        assert!(decode(&SAMPLE[..n]).is_err(), "truncated at {n}");
+    }
+    for i in [0, 1, 2, 3, 11, 14, 17, 24, 28] {
+        let mut bad = SAMPLE.to_vec();
+        bad[i] ^= 128;
+        let mut stream = GzDecoder::new(bad.as_slice());
+        assert!(stream.read_to_end(&mut Vec::new()).is_err());
+        assert!(stream.read(&mut [0]).is_err());
+    }
+    assert_eq!(decode(&[SAMPLE, SAMPLE].concat())?, b"123456789");
+    Ok(())
+}
+
+#[test]
+fn optional_header_fields_span_input_buffers() -> io::Result<()> {
+    let mut bytes = SAMPLE[..10].to_vec();
+    bytes[3] = 31;
+    bytes.extend_from_slice(&513u16.to_le_bytes());
+    bytes.extend_from_slice(&[0; 513]);
+    bytes.extend_from_slice(&[b'x'; 9000]);
+    bytes.extend_from_slice(b".pluma\0comment\0");
+    bytes.extend_from_slice(&(nodalia_inflate::crc32(&bytes) as u16).to_le_bytes());
+    bytes.extend_from_slice(&SAMPLE[10..]);
+    assert_eq!(decode(&bytes)?, b"123456789");
+    bytes[42] ^= 1;
+    assert!(decode(&bytes).is_err());
+    assert!(decode(&bytes[..1000]).is_err());
+    Ok(())
+}
+
+struct OneByte<'a>(&'a [u8]);
+impl Read for OneByte<'_> {
+    fn read(&mut self, buf: &mut [u8]) -> io::Result<usize> {
+        let n = buf.len().min(1);
+        self.0.read(&mut buf[..n])
+    }
+}
+
+#[test]
+fn matches_survive_tiny_reads_compaction_and_mode_changes() -> io::Result<()> {
+    let mut bytes = Vec::new();
+    let mut writer = Gz::new(&mut bytes)?;
+    let data = b"abc123456789".repeat(28000);
+    writer.write_all(&data)?;
+    writer.packed(true)?;
+    writer.write_all(&data[..65536])?;
+    writer.packed(false)?;
+    writer.write_all(b"tail")?;
+    writer.finish()?;
+    let expected = [data.as_slice(), &data[..65536], b"tail"].concat();
+    for size in [1, 17, 257, 32768, 65537] {
+        let mut source = GzDecoder::new(OneByte(&bytes));
+        let mut scratch = vec![0; size];
+        let mut offset = 0;
+        loop {
+            let n = source.read(&mut scratch)?;
+            if n == 0 {
+                break;
+            }
+            assert_eq!(scratch[..n], expected[offset..offset + n]);
+            offset += n;
+        }
+        assert_eq!(offset, expected.len());
+        assert_eq!(source.read(&mut scratch)?, 0);
+    }
+    Ok(())
+}
+
+#[test]
+fn prefix_limit_does_not_consume_or_validate_the_trailer() -> io::Result<()> {
+    let mut reader = GzDecoder::new(&SAMPLE[..24]);
+    let mut prefix = Vec::new();
+    assert_eq!(reader.read(&mut [])?, 0);
+    (&mut reader).take(4).read_to_end(&mut prefix)?;
+    assert_eq!(prefix, b"1234");
+    assert!(reader.read_to_end(&mut Vec::new()).is_err());
+    Ok(())
+}

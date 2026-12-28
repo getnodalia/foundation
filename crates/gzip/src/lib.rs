@@ -1,4 +1,4 @@
-//! Single-member gzip output for document writers (RFC 1952).
+//! Single-member gzip input and output for documents (RFC 1952).
 //!
 //! Call [Gz::finish] to write the trailer and flush the sink. Dropping an
 //! unfinished writer performs no I/O. Discard its output on any I/O failure.
@@ -6,6 +6,7 @@
 use std::io::{self, Write};
 
 use nodalia_deflate::{BLOCK_SIZE, Encoder};
+pub use nodalia_inflate::GzDecoder;
 
 const DEFAULT_LEVEL: u8 = 6;
 

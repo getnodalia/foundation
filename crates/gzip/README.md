@@ -1,4 +1,4 @@
-# Streaming gzip output
+# Streaming gzip
 
 The writer emits one RFC 1952 member with a fixed header, CRC-32 and ISIZE.
 The DEFLATE encoder is shared with the document ZIP writer. Input may arrive
@@ -14,4 +14,11 @@ compressed representation. `finish` is required even for empty input. It
 writes the final block and trailer, then flushes the sink. Discard a failed
 stream. Dropping the writer does not attempt to repair or finalize it.
 
-The crate only encodes. Readers retain their own decompressed size budgets.
+## Reading
+
+Use `GzDecoder::new` with a reader positioned at the gzip header. It handles
+one member and ignores any subsequent members. Limit expanded input at the
+document boundary with `Read::take`. Read to EOF to validate the CRC and
+size. A prefix cannot establish integrity. The reader keeps a 32 KiB history
+window plus a 32 KiB batch and at most 257 pending match bytes. Optional
+metadata is consumed incrementally. No allocation uses ISIZE.

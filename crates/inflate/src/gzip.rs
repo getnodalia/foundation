@@ -1,0 +1,206 @@
+//! Single-member RFC 1952 input. Share the raw decoder's alphabet validation,
+//! token handling and overlapping match copies with the exact-size readers.
+
+use super::{Bits, Error, FIXED, Output, Tree, crc32, dynamic, extend_crc32};
+use std::io::{self, BufRead, BufReader, Read};
+
+const WINDOW: usize = 32768;
+const BATCH: usize = 32768;
+// At most one match can span the last requested byte.
+const CAPACITY: usize = WINDOW + BATCH + 257;
+
+enum State {
+    Header,
+    Block,
+    Stored(usize),
+    Fixed,
+    Dynamic(Box<(Tree, Tree)>),
+    Trailer,
+    Done,
+    Failed,
+}
+
+/// Incrementally decode one gzip member. Read until EOF to verify the CRC
+/// and length. Use [Read::take] to bound output for untrusted input. The
+/// decoder may buffer compressed bytes beyond the first member and does
+/// not concatenate additional members.
+pub struct GzDecoder<R> {
+    bits: Bits<R>,
+    state: State,
+    last: bool,
+    history: Output,
+    cursor: usize,
+    crc: u32,
+    size: u32,
+}
+
+impl<R: Read> GzDecoder<R> {
+    /// Start a stream. The first nonempty read validates the header.
+    pub fn new(input: R) -> Self {
+        Self {
+            bits: Bits { input: BufReader::new(input), word: 0, left: 0 },
+            state: State::Header,
+            last: false,
+            history: Output { data: Vec::new(), limit: CAPACITY, prefix: false, window: WINDOW },
+            cursor: 0,
+            crc: 0,
+            size: 0,
+        }
+    }
+
+    fn next_block(&self) -> State {
+        if self.last { State::Trailer } else { State::Block }
+    }
+
+    fn block(&mut self) -> Result<State, Error> {
+        self.last = self.bits.take(1)? != 0;
+        match self.bits.take(2)? {
+            0 => {
+                self.bits.word = 0;
+                self.bits.left = 0;
+                let len = self.bits.take(16)?;
+                if self.bits.take(16)? != !len {
+                    return Err(Error::Invalid);
+                }
+                Ok(State::Stored(usize::from(len)))
+            }
+            1 => Ok(State::Fixed),
+            2 => Ok(State::Dynamic(Box::new(dynamic(&mut self.bits)?))),
+            _ => Err(Error::Invalid),
+        }
+    }
+
+    // Keep at least one history window, compacting only once per batch even
+    // for callers reading one byte at a time.
+    fn fill(&mut self, wanted: usize) -> Result<(), Error> {
+        if self.cursor >= WINDOW + BATCH {
+            let start = self.cursor - WINDOW;
+            self.history.data.copy_within(start.., 0);
+            self.history.data.truncate(WINDOW);
+            self.cursor = WINDOW;
+        }
+        let end = self.cursor + wanted.min(WINDOW + BATCH - self.cursor);
+        while self.history.data.len() < end {
+            match &mut self.state {
+                State::Header => {
+                    header(&mut self.bits.input)?;
+                    self.state = State::Block;
+                }
+                State::Block => self.state = self.block()?,
+                State::Stored(left) => {
+                    let start = self.history.data.len();
+                    let n = (*left).min(end - start);
+                    self.history.space(n)?;
+                    self.history.data.resize(start + n, 0);
+                    self.bits.input.read_exact(&mut self.history.data[start..])?;
+                    *left -= n;
+                    if *left == 0 {
+                        self.state = self.next_block();
+                    }
+                }
+                State::Fixed | State::Dynamic(_) => {
+                    let (lit, dist) = match &self.state {
+                        State::Dynamic(tables) => tables.as_ref(),
+                        _ => FIXED.as_ref().map_err(|_| Error::Invalid)?,
+                    };
+                    if self.history.token(&mut self.bits, lit, dist)? {
+                        self.state = self.next_block();
+                    }
+                }
+                State::Trailer => {
+                    // The running checksum counts bytes delivered to the caller.
+                    if self.history.data.len() != self.cursor {
+                        break;
+                    }
+                    let mut trailer = [0; 8];
+                    self.bits.input.read_exact(&mut trailer)?;
+                    if trailer[..4] != self.crc.to_le_bytes() {
+                        return Err(Error::Checksum);
+                    }
+                    if trailer[4..] != self.size.to_le_bytes() {
+                        return Err(Error::Size);
+                    }
+                    self.state = State::Done;
+                }
+                State::Done => break,
+                State::Failed => return Err(Error::Invalid),
+            }
+        }
+        Ok(())
+    }
+}
+
+impl<R: Read> Read for GzDecoder<R> {
+    fn read(&mut self, dst: &mut [u8]) -> io::Result<usize> {
+        if dst.is_empty() {
+            return Ok(0);
+        }
+        if matches!(self.state, State::Failed) {
+            return Err(io::Error::from(io::ErrorKind::InvalidData));
+        }
+        if self.cursor == self.history.data.len() {
+            self.fill(dst.len()).map_err(|e| {
+                self.state = State::Failed;
+                match e {
+                    Error::Input(error) => error,
+                    _ => io::Error::new(io::ErrorKind::InvalidData, e),
+                }
+            })?;
+        }
+        let n = dst.len().min(self.history.data.len() - self.cursor);
+        dst[..n].copy_from_slice(&self.history.data[self.cursor..self.cursor + n]);
+        self.cursor += n;
+        self.crc = extend_crc32(self.crc, &dst[..n]);
+        self.size = self.size.wrapping_add(n as u32);
+        Ok(n)
+    }
+}
+
+fn header(reader: &mut impl BufRead) -> Result<(), Error> {
+    let mut fixed = [0; 10];
+    reader.read_exact(&mut fixed)?;
+    let flags = fixed[3];
+    if fixed[..3] != [31, 139, 8] || flags & 0xe0 != 0 {
+        return Err(Error::Invalid);
+    }
+    let mut crc = crc32(&fixed);
+    if flags & 4 != 0 {
+        let mut size = [0; 2];
+        reader.read_exact(&mut size)?;
+        crc = extend_crc32(crc, &size);
+        let mut left = usize::from(u16::from_le_bytes(size));
+        let mut buffer = [0; 512];
+        while left > 0 {
+            let n = left.min(buffer.len());
+            reader.read_exact(&mut buffer[..n])?;
+            crc = extend_crc32(crc, &buffer[..n]);
+            left -= n;
+        }
+    }
+    for mask in [8, 16] {
+        if flags & mask == 0 {
+            continue;
+        }
+        loop {
+            let bytes = reader.fill_buf()?;
+            if bytes.is_empty() {
+                return Err(Error::Invalid);
+            }
+            let nul = bytes.iter().position(|&b| b == 0);
+            let n = nul.map_or(bytes.len(), |i| i + 1);
+            crc = extend_crc32(crc, &bytes[..n]);
+            reader.consume(n);
+            if nul.is_some() {
+                break;
+            }
+        }
+    }
+    if flags & 2 != 0 {
+        let mut low = [0; 2];
+        reader.read_exact(&mut low)?;
+        if low != (crc as u16).to_le_bytes() {
+            return Err(Error::Checksum);
+        }
+    }
+    Ok(())
+}
