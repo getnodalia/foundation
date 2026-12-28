@@ -104,3 +104,42 @@ fn workbook_blobs_keep_one_stream_across_padding() {
         assert_eq!(decode_workbook(s), None, "{s:?}");
     }
 }
+
+#[test]
+fn wrapped_input_is_bounded_before_decoding() {
+    use nodalia_base64::decode_wrapped;
+    for n in 0..=128 {
+        let bytes: Vec<_> = (0..n).map(|i| (i * 173) as u8).collect();
+        let text = encode(&bytes);
+        for input in [&text[..], text.trim_end_matches('=')] {
+            for width in 1..=9 {
+                let mut wrapped = String::new();
+                for (i, ch) in input.chars().enumerate() {
+                    if i % width == 0 {
+                        wrapped.push_str(" \t\r\n\x0c");
+                    }
+                    wrapped.push(ch);
+                }
+                wrapped.push(' ');
+                assert_eq!(decode_wrapped(&wrapped, n).as_deref(), Some(bytes.as_slice()));
+                if n != 0 {
+                    assert_eq!(decode_wrapped(&wrapped, n - 1), None);
+                }
+                assert_eq!(decode_wrapped(input, usize::MAX).as_deref(), Some(bytes.as_slice()));
+            }
+        }
+    }
+}
+
+#[test]
+fn wrapped_input_does_not_repair_malformed_groups() {
+    use nodalia_base64::decode_wrapped;
+    for s in ["A", "A===", "A\tA=", "AA=A", "AA= = =", "Zg==AA==", "AA===", "Zh", "Zm9", "Zh==", "Zm9=", "-_8", "AA\x0bA", "AA\u{a0}A", "A!AA"] {
+        assert_eq!(decode_wrapped(s, 8), None, "{s:?}");
+        assert_eq!(decode_wrapped(&format!("Zm9v{s}"), 8), None, "{s:?}");
+    }
+    assert_eq!(decode_wrapped("\t  \n", 0), Some(vec![]));
+    assert_eq!(decode_wrapped("YQ = =", 1), Some(vec![97]));
+    assert_eq!(decode_wrapped("YWJjZA==", 3), None);
+    assert_eq!(decode_wrapped("Zm9v", 1), None);
+}
