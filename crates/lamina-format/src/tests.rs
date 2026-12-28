@@ -52,7 +52,7 @@ fn a_package_holds_mimetype_then_manifest_then_members_in_order() {
             .map(|(n, m)| (n.to_string(), m))
     );
     // The mimetype is the first, stored member, readable in place.
-    assert_eq!(nodalia_zip::stored_mimetype(&bytes), Some(MIMETYPE.as_bytes()));
+    assert!(nodalia_zip::matches_mimetype(&bytes, MIMETYPE.as_bytes(), 32));
     let (m, mut p) = Package::open_manifest::<Deck>(&bytes, MAX_MANIFEST).unwrap();
     assert_eq!((m.format.as_str(), m.version, m.generator.as_str(), m.presentation.width), (FORMAT, VERSION, "Test 1", 960.0));
     assert_eq!(p.read(&media_entry(8)).unwrap(), svg);

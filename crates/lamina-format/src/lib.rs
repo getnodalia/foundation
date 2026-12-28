@@ -16,8 +16,6 @@ mod manifest;
 #[cfg(test)]
 mod tests;
 
-use std::io::{Cursor, Read};
-
 pub use finite::Finite;
 pub use manifest::parse_manifest;
 
@@ -140,8 +138,7 @@ pub fn write<T: serde::Serialize>(presentation: &T, generator: &str, members: &[
     let mut z = nodalia_zip::Writer::new();
     z.add(MIMETYPE_ENTRY, MIMETYPE.as_bytes(), Stored).map_err(w)?;
     let m = Manifest { format: FORMAT.to_string(), version: VERSION, generator: generator.to_string(), presentation };
-    let json = serde_json::to_vec(&Finite(&m)).map_err(|e| FormatError::Write(e.to_string()))?;
-    z.add(MANIFEST_ENTRY, &json, Deflated).map_err(w)?;
+    z.add_with(MANIFEST_ENTRY, Deflated, |out| serde_json::to_writer(out, &Finite(&m)).map_err(std::io::Error::other)).map_err(w)?;
     for member in members {
         let compression = if is_compressed(member.content_type) { Stored } else { Deflated };
         z.add(member.name, member.bytes, compression).map_err(w)?;
@@ -151,13 +148,18 @@ pub fn write<T: serde::Serialize>(presentation: &T, generator: &str, members: &[
 
 /// A package open for reading. Nothing is inflated until a member is read.
 pub struct Package<'a> {
-    zip: zip::ZipArchive<Cursor<&'a [u8]>>,
+    zip: nodalia_zip::Archive<'a>,
 }
 
 impl<'a> Package<'a> {
     /// Index `bytes` as a ZIP.
     pub fn open(bytes: &'a [u8]) -> Result<Self> {
-        let zip = zip::ZipArchive::new(Cursor::new(bytes)).map_err(|e| FormatError::NotOurs(e.to_string()))?;
+        // Allow both sets of binary parts plus the media type and manifest.
+        let limits = nodalia_zip::Limits { max_entries: 2 * MAX_MEDIA_ITEMS as u64 + 2, max_total_bytes: u64::MAX };
+        let zip = nodalia_zip::Archive::open(bytes, limits).map_err(|e| FormatError::NotOurs(e.to_string()))?;
+        if zip.has_duplicate_names() {
+            return Err(FormatError::Damaged("duplicate ZIP member".into()));
+        }
         Ok(Package { zip })
     }
 
@@ -178,12 +180,12 @@ impl<'a> Package<'a> {
 
     /// Whether the package has a member named `name`.
     pub fn contains(&self, name: &str) -> bool {
-        self.zip.index_for_name(name).is_some()
+        self.zip.contains(name)
     }
 
     /// The size `name` declares, inflated; `None` when there is no such readable member.
     pub fn declared_size(&mut self, name: &str) -> Option<u64> {
-        self.zip.by_name(name).ok().map(|f| f.size())
+        self.zip.declared_size(name)
     }
 
     /// Read one member within [`MAX_ENTRY`].
@@ -197,9 +199,8 @@ impl<'a> Package<'a> {
         self.read_counted(name, max, &mut 0)
     }
 
-    /// [`Package::read_max`] within `left` (and [`MAX_ENTRY`]), charging `left` for every byte
-    /// inflated, including those inflated before a decode or CRC error, so a member that fails
-    /// late still spends the shared budget it used.
+    /// Reserve the declared size before decoding. A corrupt or truncated
+    /// part still spends its reservation, including on a failed CRC check.
     pub fn read_charged(&mut self, name: &str, left: &mut u64) -> Result<Vec<u8>> {
         let mut spent = 0;
         let out = self.read_counted(name, (*left).min(MAX_ENTRY), &mut spent);
@@ -207,20 +208,13 @@ impl<'a> Package<'a> {
         out
     }
 
-    /// [`Package::read_max`], adding the bytes inflated to `spent` whether or not the read succeeds.
     fn read_counted(&mut self, name: &str, max: u64, spent: &mut u64) -> Result<Vec<u8>> {
-        let f = self.zip.by_name(name).map_err(|e| FormatError::Damaged(format!("{name}: {e}")))?;
-        if f.size() > max {
+        let missing = || FormatError::Damaged(format!("{name}: missing ZIP member"));
+        let size = self.zip.declared_size(name).ok_or_else(missing)?;
+        if size > max {
             return Err(FormatError::Damaged(format!("{name} is too large")));
         }
-        let mut out = Vec::with_capacity(usize::try_from(f.size().min(64 << 20)).unwrap_or(0));
-        let mut f = f.take(max.saturating_add(1));
-        let read = f.read_to_end(&mut out);
-        *spent = spent.saturating_add(out.len() as u64);
-        read.map_err(|e| FormatError::Damaged(format!("{name}: {e}")))?;
-        if out.len() as u64 > max {
-            return Err(FormatError::Damaged(format!("{name} is too large")));
-        }
-        Ok(out)
+        *spent = spent.saturating_add(size);
+        self.zip.read(name, max).map_err(|e| FormatError::Damaged(format!("{name}: {e}")))?.ok_or_else(missing)
     }
 }

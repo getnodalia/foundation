@@ -15,4 +15,6 @@ nodalia-zip = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 thiserror = { workspace = true }
+
+[dev-dependencies]
 zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
