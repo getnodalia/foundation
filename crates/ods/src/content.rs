@@ -7,7 +7,9 @@ use nodalia_xml::{Canonical, Doctype, Event, Options as XmlOptions};
 use crate::model::{Cell, Sheet, ValueType, Workbook};
 use crate::{Error, Options};
 
-const NAMESPACES: &[(&str, &str)] = &[
+pub(crate) const NAMESPACES: &[(&str, &str)] = &[
+    ("style", "urn:oasis:names:tc:opendocument:xmlns:style:1.0"),
+    ("fo", "urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"),
     ("office", "urn:oasis:names:tc:opendocument:xmlns:office:1.0"),
     ("table", "urn:oasis:names:tc:opendocument:xmlns:table:1.0"),
     ("text", "urn:oasis:names:tc:opendocument:xmlns:text:1.0"),
@@ -121,6 +123,7 @@ pub fn read_content(bytes: &[u8], options: &Options) -> Result<Workbook, Error> 
         text: 0,
         spreadsheet_seen: false,
     };
+    let mut styles = crate::cell_styles::Styles::default();
     let mut root_seen = false;
     while let Some(event) = events.next().map_err(xml_error)? {
         match event {
@@ -131,9 +134,17 @@ pub fn read_content(bytes: &[u8], options: &Options) -> Result<Workbook, Error> 
                     }
                     root_seen = true;
                 }
+                if import.stack.len() <= 3 {
+                    styles.start(import.stack.len(), &name, &attrs, true)?;
+                }
                 import.start(&name, &attrs)?;
             }
-            Event::End { .. } => import.end()?,
+            Event::End { .. } => {
+                import.end()?;
+                if import.stack.len() <= 2 {
+                    styles.end(import.stack.len(), true, &mut import.wb.styles)?;
+                }
+            }
             Event::Text(t) | Event::CData(t) => import.append(&t)?,
             Event::Pi { .. } | Event::Comment(_) => {}
         }

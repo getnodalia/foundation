@@ -8,8 +8,9 @@
 //! `number-rows-spanned`) as ranges. [`Cell::value`] gives the value a cell shows, with dates
 //! and durations as serial numbers.
 //!
-//! Formulas are kept as text (`of:=SUM([.A1:.A3])`), not translated. Styles, charts, pictures,
-//! annotations and settings are not read. An encrypted package is [`Error::Encrypted`]: decrypt
+//! Formulas are kept as text (`of:=SUM([.A1:.A3])`), not translated. Automatic cell styles are retained.
+//! Use `read_styled` to include common styles and family defaults from `styles.xml`.
+//! Charts, pictures, annotations and settings are not read. An encrypted package is [`Error::Encrypted`]: decrypt
 //! it with `nodalia_odf::crypt::decrypt` first.
 //!
 //! The XML is read strictly, as the source reader did: unbalanced markup, a document type
@@ -28,6 +29,7 @@
 //! # }
 //! ```
 
+mod cell_styles;
 mod content;
 mod model;
 #[doc(hidden)]
@@ -106,6 +108,17 @@ pub fn is_ods(bytes: &[u8]) -> bool {
 
 /// Reads a spreadsheet package (`.ods`, `.ots`).
 pub fn read(bytes: &[u8], options: &Options) -> Result<Workbook, Error> {
+    read_package(bytes, options, false)
+}
+
+/// Read automatic and common table-cell styles. Resolve the properties
+/// using `book.styles.resolve(cell.style.as_deref())`. The extra styles part
+/// is charged to the same archive budget as the document body.
+pub fn read_styled(bytes: &[u8], options: &Options) -> Result<Workbook, Error> {
+    read_package(bytes, options, true)
+}
+
+fn read_package(bytes: &[u8], options: &Options, with_styles: bool) -> Result<Workbook, Error> {
     let mut package = nodalia_odf::Package::open(bytes, &options.package)?;
     let part = nodalia_sheet::container::ods_content(package.mimetype().as_deref())
         .ok_or_else(|| Error::Invalid("missing or invalid ODS mimetype".into()))?;
@@ -113,5 +126,10 @@ pub fn read(bytes: &[u8], options: &Options) -> Result<Workbook, Error> {
         return Err(Error::Encrypted);
     }
     let content = package.read(part)?.ok_or_else(|| Error::Invalid("content.xml is missing".into()))?;
-    read_content(&content, options)
+    let mut book = read_content(&content, options)?;
+    drop(content);
+    if with_styles && let Some(styles) = package.read("styles.xml")? {
+        cell_styles::named(&styles, &mut book.styles)?;
+    }
+    Ok(book)
 }

@@ -36,6 +36,14 @@ impl Cell {
         nodalia_sheet::formula::ods_expression(self.formula.as_deref()?)
     }
 
+    /// Local OpenFormula cell and range references in source order. Discard
+    /// any partial list if the iterator reports an unsupported reference.
+    pub fn formula_references(
+        &self,
+    ) -> Option<impl Iterator<Item = Result<nodalia_sheet::formula::RefKind, nodalia_sheet::formula::UnsupportedReference>> + '_> {
+        Some(nodalia_sheet::formula::ods_references(self.formula_expression()?))
+    }
+
     /// Nothing to keep: no value, no text, no formula.
     pub fn is_blank(&self) -> bool {
         self.formula.is_none() && self.text.is_empty() && matches!(self.value_type, None | Some(ValueType::Void)) && self.raw.is_none()
@@ -64,6 +72,8 @@ pub struct Sheet {
 /// The tables of a spreadsheet document, in order.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Workbook {
+    /// Automatic table-cell styles, plus common styles when loaded with read_styled.
+    pub styles: nodalia_sheet::ods_style::Catalog,
     pub sheets: Vec<Sheet>,
     /// [`Options::truncate_text`](crate::Options::truncate_text) cut the text short: the cells
     /// after the point where it passed `max_text` were left out.
