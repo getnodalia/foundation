@@ -58,20 +58,19 @@ impl Report {
     }
 }
 
-/// The root-level stream called `name` (compared as compound files compare names).
-fn root_stream(cf: &nodalia_cfb::CompoundFile<'_>, name: &str) -> Option<usize> {
-    cf.child(0, name).filter(|&id| cf.entry(id).is_some_and(|e| e.kind == nodalia_cfb::EntryKind::Stream))
+use nodalia_sheet::container::{ExcelStream, excel_stream};
+
+fn workbook_entry(cf: &nodalia_cfb::CompoundFile<'_>) -> Option<ExcelStream<usize>> {
+    excel_stream(|name| cf.child(0, name).filter(|&id| cf.entry(id).is_some_and(|e| e.kind == nodalia_cfb::EntryKind::Stream)))
 }
 
 /// The Workbook stream of a compound file, or why there is none.
 fn workbook_stream(bytes: &[u8]) -> Result<Vec<u8>, Error> {
     let cf = nodalia_cfb::CompoundFile::open(bytes).map_err(|e| invalid(e.to_string()))?;
-    let Some(id) = root_stream(&cf, "Workbook") else {
-        return Err(if root_stream(&cf, "Book").is_some() {
-            Error::Biff5
-        } else {
-            invalid("the file has no Workbook stream, so it is not an Excel workbook")
-        });
+    let id = match workbook_entry(&cf) {
+        Some(ExcelStream::Workbook(id)) => id,
+        Some(ExcelStream::Legacy) => return Err(Error::Biff5),
+        None => return Err(invalid("the file has no Workbook stream, so it is not an Excel workbook")),
     };
     cf.read_capped(id, MAX_STREAM).map_err(|e| match e {
         nodalia_cfb::Error::LimitExceeded(_) => Error::TooLarge("the Workbook stream is larger than 1 GiB".into()),
@@ -82,7 +81,7 @@ fn workbook_stream(bytes: &[u8]) -> Result<Vec<u8>, Error> {
 /// Whether the bytes are a compound file holding an Excel workbook stream (BIFF8 `Workbook`
 /// or BIFF5 `Book`). The stream itself is not read.
 pub fn is_xls(bytes: &[u8]) -> bool {
-    nodalia_cfb::CompoundFile::open(bytes).is_ok_and(|cf| root_stream(&cf, "Workbook").or_else(|| root_stream(&cf, "Book")).is_some())
+    nodalia_cfb::CompoundFile::open(bytes).is_ok_and(|cf| workbook_entry(&cf).is_some())
 }
 
 /// Most shared formulas one sheet expands, and the longest template text one attach may

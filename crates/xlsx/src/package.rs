@@ -1,6 +1,7 @@
 //! The OPC package of a workbook and the parts this crate reads from it.
 
 use nodalia_opc::{ContentTypes, LazyPackage, Rels};
+use nodalia_sheet::container::{WorkbookPart, binary_strings, office_document};
 use nodalia_xml::{El, Options, UnknownEntity};
 
 use nodalia_drawingml::chart::Chart;
@@ -44,20 +45,14 @@ impl<'a> Package<'a> {
     pub fn open(bytes: &'a [u8], limits: &Limits) -> Result<Package<'a>, Error> {
         let mut opc = LazyPackage::open(bytes, &limits.package)?;
         let root = opc.rels("")?;
-        let documents: Vec<_> = root.all("officeDocument").collect();
-        let mut binary = None;
-        let workbook_part = match documents.first() {
-            Some(rel) if !rel.external && rel.target.to_ascii_lowercase().ends_with(".bin") => {
+        let part = office_document(root.all("officeDocument").map(|r| (r.target.as_str(), r.external))).map_err(xlsb::invalid)?;
+        let (workbook_part, binary) = match part {
+            WorkbookPart::Xml(path) => (path.to_owned(), None),
+            WorkbookPart::Binary(path) => {
                 let types = opc.read_limited("[Content_Types].xml", MAX_CONTENT_TYPES)?.map(|b| ContentTypes::parse(&b)).unwrap_or_default();
-                if documents.len() != 1 {
-                    return Err(xlsb::invalid("expected one workbook relationship"));
-                }
-                xlsb::check_type(&types, &rel.target, xlsb::MAIN)?;
-                binary = Some(types);
-                rel.target.clone()
+                xlsb::check_type(&types, path, xlsb::MAIN)?;
+                (path.to_owned(), Some(types))
             }
-            Some(rel) if !rel.external => rel.target.clone(),
-            _ => "xl/workbook.xml".to_string(),
         };
         Ok(Package {
             opc,
@@ -169,21 +164,14 @@ impl<'a> Package<'a> {
     pub fn shared_strings(&mut self) -> Result<Vec<StringItem>, Error> {
         let rels = self.workbook_rels()?;
         if self.binary.is_some() {
-            let found: Vec<_> = rels.all("sharedStrings").collect();
-            let Some(rel) = found.first() else {
+            let Some(path) = binary_strings(rels.all("sharedStrings").map(|r| (r.target.as_str(), r.external))).map_err(xlsb::invalid)? else {
                 self.binary_strings = Some(0);
                 return Ok(Vec::new());
             };
-            if found.len() > 1 {
-                return Err(xlsb::invalid("multiple shared-string relationships"));
-            }
-            if rel.external {
-                return Err(xlsb::invalid("external shared-string relationship"));
-            }
             if let Some(types) = &self.binary {
-                xlsb::check_type(types, &rel.target, xlsb::STRINGS)?;
+                xlsb::check_type(types, path, xlsb::STRINGS)?;
             }
-            let bytes = self.required(&rel.target)?;
+            let bytes = self.required(path)?;
             let strings = xlsb::shared_strings(&bytes, &self.limits, &self.budget, &mut self.warnings)?;
             self.binary_strings = Some(strings.len());
             return Ok(strings);

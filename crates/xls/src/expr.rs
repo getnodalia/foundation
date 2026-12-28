@@ -7,24 +7,7 @@ use nodalia_sheet::{push_col, quote_sheet, sheet_needs_quotes};
 
 use crate::CellError;
 
-/// One end of a reference, with `$` anchors.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub(crate) struct Anchor {
-    pub row: u32,
-    pub col: u32,
-    pub row_abs: bool,
-    pub col_abs: bool,
-}
-
-#[derive(Clone, Debug, PartialEq, Eq)]
-pub(crate) enum RefKind {
-    Cell(Anchor),
-    Range(Anchor, Anchor),
-    /// Whole rows `3:5` as (row, absolute) pairs.
-    Rows(u32, bool, u32, bool),
-    /// Whole columns `A:C`.
-    Cols(u32, bool, u32, bool),
-}
+pub(crate) use nodalia_sheet::formula::{Anchor, BinOp, RefKind, UnOp};
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) enum SheetSel {
@@ -39,57 +22,6 @@ pub(crate) enum SheetSel {
 pub(crate) struct Reference {
     pub sheet: SheetSel,
     pub kind: RefKind,
-}
-
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub(crate) enum UnOp {
-    Neg,
-    Plus,
-    Percent,
-}
-
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub(crate) enum BinOp {
-    Add,
-    Sub,
-    Mul,
-    Div,
-    Pow,
-    Concat,
-    Eq,
-    Ne,
-    Lt,
-    Gt,
-    Le,
-    Ge,
-    /// `:` between two references.
-    Range,
-    /// `,` inside parentheses.
-    Union,
-    /// A space between two references.
-    Intersect,
-}
-
-impl BinOp {
-    fn symbol(self) -> &'static str {
-        match self {
-            BinOp::Add => "+",
-            BinOp::Sub => "-",
-            BinOp::Mul => "*",
-            BinOp::Div => "/",
-            BinOp::Pow => "^",
-            BinOp::Concat => "&",
-            BinOp::Eq => "=",
-            BinOp::Ne => "<>",
-            BinOp::Lt => "<",
-            BinOp::Gt => ">",
-            BinOp::Le => "<=",
-            BinOp::Ge => ">=",
-            BinOp::Range => ":",
-            BinOp::Union => ",",
-            BinOp::Intersect => " ",
-        }
-    }
 }
 
 /// A formula's syntax tree. The decoder bounds its depth, so printing and dropping it recurse
