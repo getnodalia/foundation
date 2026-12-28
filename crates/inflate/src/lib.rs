@@ -1,11 +1,13 @@
 //! Bounded DEFLATE decoding for ZIP members and zlib-wrapped document data.
-//! The caller supplies exactly one compressed member. Preset dictionaries
-//! and gzip wrappers are unsupported.
+//! ZIP and zlib readers require an exact member. Gzip supports incremental
+//! reads of a single member. Preset dictionaries are unsupported.
 
 use std::io::{self, BufRead, BufReader, Read};
 
 mod codes;
+mod gzip;
 use codes::{Tree, dynamic, fixed};
+pub use gzip::GzDecoder;
 
 /// A member could not be decoded and verified.
 #[derive(Debug)]
@@ -138,28 +140,36 @@ impl Output {
             if self.complete() {
                 return Ok(());
             }
-            match literals.symbol(bits)? {
-                byte @ 0..=255 => {
-                    self.space(1)?;
-                    self.data.push(byte as u8);
-                }
-                256 => return Ok(()),
-                token @ 257..=285 => {
-                    let count = length(bits, token)?;
-                    let code = distances.symbol(bits)?;
-                    let distance = match code {
-                        0..=3 => usize::from(code) + 1,
-                        4..=29 => {
-                            let extra = (code / 2 - 1) as u8;
-                            1 + (usize::from(2 + code % 2) << extra) + usize::from(bits.take(extra)?)
-                        }
-                        _ => return Err(Error::Invalid),
-                    };
-                    self.copy(distance, count)?;
-                }
-                _ => return Err(Error::Invalid),
+            if self.token(bits, literals, distances)? {
+                return Ok(());
             }
         }
+    }
+
+    // Consume one symbol or complete match. Only the end marker returns true.
+    fn token<R: Read>(&mut self, bits: &mut Bits<R>, literals: &Tree, distances: &Tree) -> Result<bool, Error> {
+        match literals.symbol(bits)? {
+            byte @ 0..=255 => {
+                self.space(1)?;
+                self.data.push(byte as u8);
+            }
+            256 => return Ok(true),
+            token @ 257..=285 => {
+                let count = length(bits, token)?;
+                let code = distances.symbol(bits)?;
+                let distance = match code {
+                    0..=3 => usize::from(code) + 1,
+                    4..=29 => {
+                        let extra = (code / 2 - 1) as u8;
+                        1 + (usize::from(2 + code % 2) << extra) + usize::from(bits.take(extra)?)
+                    }
+                    _ => return Err(Error::Invalid),
+                };
+                self.copy(distance, count)?;
+            }
+            _ => return Err(Error::Invalid),
+        }
+        Ok(false)
     }
 }
 
@@ -235,12 +245,13 @@ fn adler32(data: &[u8]) -> u32 {
     (b << 16) | a
 }
 
+// The fixed alphabets are the same across all ZIP, gzip and zlib
+// records. Stored and dynamic blocks never trigger initialization.
+static FIXED: std::sync::LazyLock<Result<(Tree, Tree), Error>> = std::sync::LazyLock::new(fixed);
+
 fn decode(input: impl Read, declared: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
     let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX), prefix, window };
-    // The fixed alphabets are the same across all ZIP entries and zlib
-    // records. Stored and dynamic blocks never trigger initialization.
-    static FIXED: std::sync::LazyLock<Result<(Tree, Tree), Error>> = std::sync::LazyLock::new(fixed);
     while !out.complete() {
         let last = bits.take(1)? != 0;
         match bits.take(2)? {
