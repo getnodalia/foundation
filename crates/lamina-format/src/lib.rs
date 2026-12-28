@@ -209,7 +209,7 @@ impl<'a> Package<'a> {
     }
 
     fn read_counted(&mut self, name: &str, max: u64, spent: &mut u64) -> Result<Vec<u8>> {
-        let missing = || FormatError::Damaged(format!("{name}: missing ZIP member"));
+        let missing = || FormatError::Damaged(format!("{name}: specified file not found in archive"));
         let size = self.zip.declared_size(name).ok_or_else(missing)?;
         if size > max {
             return Err(FormatError::Damaged(format!("{name} is too large")));
