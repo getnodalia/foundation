@@ -156,10 +156,10 @@ impl<'a> Package<'a> {
     pub fn open(bytes: &'a [u8]) -> Result<Self> {
         // Allow both sets of binary parts plus the media type and manifest.
         let limits = nodalia_zip::Limits { max_entries: 2 * MAX_MEDIA_ITEMS as u64 + 2, max_total_bytes: u64::MAX };
-        let zip = nodalia_zip::Archive::open(bytes, limits).map_err(|e| FormatError::NotOurs(e.to_string()))?;
-        if zip.has_duplicate_names() {
-            return Err(FormatError::Damaged("duplicate ZIP member".into()));
-        }
+        // The historical native loader recovers the last physical record
+        // once per name. The model still reports missing chart sidecars.
+        let zip = nodalia_zip::Archive::open_with_policy(bytes, limits, nodalia_zip::DuplicatePolicy::Last)
+            .map_err(|e| FormatError::NotOurs(e.to_string()))?;
         Ok(Package { zip })
     }
 
