@@ -1,13 +1,32 @@
-//! RFC 1951 fixed codes with a bounded 32 KiB match search. Write into
-//! the final archive. Never stage the entire uncompressed member.
+//! DEFLATE blocks with a bounded 32 KiB match search, one-position
+//! lookahead and a choice of stored, fixed or dynamic coding.
 
-struct Bits<'a> {
-    out: &'a mut Vec<u8>,
+mod huffman;
+use std::sync::OnceLock;
+
+use huffman::{Header, Tree};
+
+pub(super) const BLOCK: usize = 256 << 10;
+
+pub(super) struct Bits<'a> {
+    pub(super) out: &'a mut Vec<u8>,
     pending: u32,
     used: u32,
 }
 
-impl Bits<'_> {
+impl<'a> Bits<'a> {
+    pub(super) fn new(out: &'a mut Vec<u8>) -> Self {
+        Self { out, pending: 0, used: 0 }
+    }
+
+    pub(super) fn align(&mut self) {
+        if self.used != 0 {
+            self.out.push(self.pending as u8);
+            self.pending = 0;
+            self.used = 0;
+        }
+    }
+
     fn put(&mut self, value: u32, count: u32) {
         self.pending |= (value & ((1 << count) - 1)) << self.used;
         self.used += count;
@@ -20,36 +39,6 @@ impl Bits<'_> {
 
     fn code(&mut self, value: u32, count: u32) {
         self.put(value.reverse_bits() >> (32 - count), count);
-    }
-
-    fn symbol(&mut self, n: u32) {
-        match n {
-            0..=143 => self.code(48 + n, 8),
-            144..=255 => self.code(400 + n - 144, 9),
-            256..=279 => self.code(n - 256, 7),
-            _ => self.code(192 + n - 280, 8),
-        }
-    }
-
-    fn repeat(&mut self, length: u32, distance: u32) {
-        match length {
-            3..=10 => self.symbol(257 + length - 3),
-            258 => self.symbol(285),
-            _ => {
-                let v = length - 3;
-                let bits = v.ilog2() - 2;
-                self.symbol(257 + bits * 4 + (v >> bits));
-                self.put(v, bits);
-            }
-        }
-        let v = distance - 1;
-        if v < 4 {
-            self.code(v, 5);
-        } else {
-            let bits = v.ilog2() - 1;
-            self.code(bits * 2 + (v >> bits), 5);
-            self.put(v, bits);
-        }
     }
 }
 
@@ -112,47 +101,141 @@ impl History {
     }
 }
 
-fn fixed(out: &mut Vec<u8>, data: &[u8], depth: usize) {
-    let mut history = History::new(data.len());
-    let mut bits = Bits { out, pending: 0, used: 0 };
-    bits.put(3, 3);
-    let mut at = 0;
-    while at < data.len() {
-        let (n, distance) = history.best(data, at, depth);
-        if distance == 0 {
-            bits.symbol(u32::from(data[at]));
-            at += 1;
-        } else {
-            bits.repeat(n as u32, distance as u32);
-            for i in at + 1..at + n {
-                history.insert(data, i);
-            }
-            at += n;
+fn length_code(length: u32) -> (usize, u32) {
+    match length {
+        3..=10 => (257 + length as usize - 3, 0),
+        258 => (285, 0),
+        _ => {
+            let v = length - 3;
+            let bits = v.ilog2() - 2;
+            (257 + (bits * 4 + (v >> bits)) as usize, bits)
         }
-    }
-    bits.symbol(256);
-    if bits.used != 0 {
-        bits.out.push(bits.pending as u8);
     }
 }
 
-pub(super) fn append(out: &mut Vec<u8>, data: &[u8], level: u8) {
-    let start = out.len();
-    let chunk = usize::from(u16::MAX);
-    if level != 0 || data.is_empty() {
-        fixed(out, data, 1 << (level / 2));
-        if data.is_empty() || out.len() - start <= data.len() + 5 * data.len().div_ceil(chunk) {
-            return;
+fn distance_code(distance: u32) -> (usize, u32) {
+    let v = distance - 1;
+    let bits = if v < 4 { 0 } else { v.ilog2() - 1 };
+    ((bits * 2 + (v >> bits)) as usize, bits)
+}
+
+struct Parse {
+    // A zero distance stores a literal. Otherwise the pair is a length and distance.
+    items: Vec<(u16, u16)>,
+    literal: [u32; 286],
+    distance: [u32; 30],
+    extra: usize,
+}
+
+impl Parse {
+    fn new(data: &[u8], level: u8) -> Self {
+        let depth = 1 << level;
+        let mut history = History::new(data.len());
+        let mut result = Self { items: Vec::with_capacity(data.len().min(4096)), literal: [0; 286], distance: [0; 30], extra: 0 };
+        let mut at = 0;
+        let mut next = None;
+        while at < data.len() {
+            let (len, dist) = next.take().unwrap_or_else(|| history.best(data, at, depth));
+            let look = dist != 0 && level >= 4 && len < depth.min(258);
+            if look {
+                let candidate = history.best(data, at + 1, depth);
+                if candidate.0 > len {
+                    next = Some(candidate);
+                }
+            }
+            if dist == 0 || next.is_some() {
+                result.items.push((data[at].into(), 0));
+                result.literal[usize::from(data[at])] += 1;
+                at += 1;
+            } else {
+                let (l, a) = length_code(len as u32);
+                let (d, b) = distance_code(dist as u32);
+                result.items.push((len as u16, dist as u16));
+                result.literal[l] += 1;
+                result.distance[d] += 1;
+                result.extra += (a + b) as usize;
+                for i in at + 1 + usize::from(look)..at + len {
+                    history.insert(data, i);
+                }
+                at += len;
+            }
         }
-        out.truncate(start);
+        result.literal[256] = 1;
+        result
     }
-    // Retain method 8 even for incompressible images: use raw DEFLATE blocks.
-    let mut blocks = data.chunks(chunk).peekable();
+
+    fn cost(&self, lit: &Tree, dist: &Tree) -> usize {
+        lit.cost(&self.literal) + dist.cost(&self.distance) + self.extra
+    }
+
+    fn write(&self, bits: &mut Bits<'_>, literal: &Tree, distance: &Tree) {
+        for &(value, back) in &self.items {
+            if back == 0 {
+                literal.emit(bits, value.into());
+            } else {
+                let (l, a) = length_code(value.into());
+                let (d, b) = distance_code(back.into());
+                literal.emit(bits, l);
+                bits.put(u32::from(value) - 3, a);
+                distance.emit(bits, d);
+                bits.put(u32::from(back) - 1, b);
+            }
+        }
+        literal.emit(bits, 256);
+    }
+}
+
+fn fixed() -> &'static (Tree, Tree) {
+    static TABLES: OnceLock<(Tree, Tree)> = OnceLock::new();
+    TABLES.get_or_init(|| {
+        let mut sizes = vec![8; 288];
+        sizes[144..256].fill(9);
+        sizes[256..280].fill(7);
+        (Tree::from_lengths(sizes), Tree::from_lengths(vec![5; 32]))
+    })
+}
+
+fn stored(bits: &mut Bits<'_>, data: &[u8], last: bool) {
+    let mut blocks = data.chunks(usize::from(u16::MAX)).peekable();
     while let Some(block) = blocks.next() {
         let len = block.len() as u16;
-        out.push(u8::from(blocks.peek().is_none()));
-        out.extend_from_slice(&len.to_le_bytes());
-        out.extend_from_slice(&(!len).to_le_bytes());
-        out.extend_from_slice(block);
+        bits.put(u32::from(last && blocks.peek().is_none()), 3);
+        bits.align();
+        bits.out.extend_from_slice(&len.to_le_bytes());
+        bits.out.extend_from_slice(&(!len).to_le_bytes());
+        bits.out.extend_from_slice(block);
+    }
+}
+
+pub(super) fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool) {
+    if level == 0 && !data.is_empty() {
+        return stored(bits, data, last);
+    }
+    let parsed = Parse::new(data, level);
+    let (fixed_lit, fixed_dist) = fixed();
+    let mut cost = parsed.cost(fixed_lit, fixed_dist);
+    let mut dynamic = None;
+    if data.len() >= 256 {
+        let lit = Tree::build(&parsed.literal, 15);
+        let dist = Tree::build(&parsed.distance, 15);
+        let header = Header::new(&lit, &dist);
+        let with_header = header.cost + parsed.cost(&lit, &dist);
+        if with_header < cost {
+            cost = with_header;
+            dynamic = Some((lit, dist, header));
+        }
+    }
+    let chunks = data.len().div_ceil(usize::from(u16::MAX));
+    let compressed = (bits.used as usize + 3 + cost).div_ceil(8);
+    let raw = (bits.used as usize + 3).div_ceil(8) + chunks * 5 + data.len() - 1;
+    if !data.is_empty() && compressed > raw {
+        stored(bits, data, last);
+    } else if let Some((lit, dist, header)) = dynamic {
+        bits.put(u32::from(last) | 4, 3);
+        header.write(bits, &lit, &dist);
+        parsed.write(bits, &lit, &dist);
+    } else {
+        bits.put(u32::from(last) | 2, 3);
+        parsed.write(bits, fixed_lit, fixed_dist);
     }
 }

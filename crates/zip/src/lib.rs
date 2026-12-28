@@ -32,6 +32,27 @@ pub enum Error {
     TooManyEndRecords(usize),
     /// Inconsistent or unsupported ZIP metadata.
     NotZip(String),
+    /// A named entry failed to load.
+    Entry {
+        /// Entry name.
+        name: String,
+        /// Reader diagnostic.
+        msg: String,
+    },
+    /// A part exceeded its individual cap.
+    EntryTooLarge {
+        /// Entry name.
+        name: String,
+        /// Maximum permitted size.
+        limit: u64,
+    },
+    /// A read would exceed the cumulative allowance.
+    BudgetSpent {
+        /// Entry name.
+        name: String,
+        /// Unspent bytes.
+        remaining: u64,
+    },
     /// Size or allocation limit.
     Limit,
     /// Invalid or unsupported member data.
@@ -46,7 +67,15 @@ impl Error {
     /// Whether a limit was reached.
     pub fn is_limit(&self) -> bool {
         use nodalia_inflate::Error::{Capacity, Limit};
-        matches!(self, Self::TooManyEntries { .. } | Self::TooManyEndRecords(_) | Self::Limit | Self::Inflate(Limit | Capacity))
+        matches!(
+            self,
+            Self::TooManyEntries { .. }
+                | Self::TooManyEndRecords(_)
+                | Self::EntryTooLarge { .. }
+                | Self::BudgetSpent { .. }
+                | Self::Limit
+                | Self::Inflate(Limit | Capacity)
+        )
     }
 }
 
@@ -56,6 +85,9 @@ impl std::fmt::Display for Error {
             Self::TooManyEntries { declared, limit } => write!(f, "ZIP has {declared} entries, limit {limit}"),
             Self::TooManyEndRecords(n) => write!(f, "{n} possible ZIP end of central directory records"),
             Self::NotZip(m) | Self::Write(m) => f.write_str(m),
+            Self::Entry { name, msg } => write!(f, "ZIP member {name}: {msg}"),
+            Self::EntryTooLarge { name, limit } => write!(f, "ZIP member {name} exceeds {limit} bytes"),
+            Self::BudgetSpent { name, remaining } => write!(f, "ZIP member {name} exceeds remaining {remaining} bytes"),
             Self::Limit => f.write_str("ZIP byte limit exceeded"),
             Self::Member(m) => f.write_str(m),
             Self::Inflate(e) => write!(f, "{e}"),
@@ -143,6 +175,32 @@ impl<'a> Archive<'a> {
         Ok(Self { directory: Arc::new(directory), budget: Budget::new(limits.max_total_bytes) })
     }
 
+    /// Number of distinct names in directory order.
+    pub fn len(&self) -> usize {
+        self.directory.len()
+    }
+
+    /// Whether there are no entries.
+    pub fn is_empty(&self) -> bool {
+        self.len() == 0
+    }
+
+    /// Decoded entry name at a zero-based index.
+    pub fn entry_name(&self, index: usize) -> Result<Option<String>, Error> {
+        Ok(self.directory.at(index).map(str::to_owned))
+    }
+
+    /// Whether the entry uses a trailing directory separator.
+    pub fn entry_is_dir(&self, index: usize) -> Result<Option<bool>, Error> {
+        Ok(self.directory.at(index).map(|name| name.ends_with(['/', '\\'])))
+    }
+
+    /// Validate local headers and check distinct entries for overlapping
+    /// headers or compressed data. Check duplicate names separately.
+    pub fn has_overlapping_files(&self) -> Result<bool, Error> {
+        self.directory.overlaps()
+    }
+
     /// One name per distinct entry, in directory order.
     pub fn names(&self) -> impl Iterator<Item = Cow<'_, str>> {
         self.directory.names()
@@ -182,10 +240,14 @@ impl<'a> Archive<'a> {
     /// caller explicitly requests ownership. Missing names cost nothing.
     pub fn read_cow(&mut self, name: &str, max: u64) -> Result<Option<Cow<'a, [u8]>>, Error> {
         let Some(entry) = self.directory.find(name) else { return Ok(None) };
-        let limit = max.min(self.budget.remaining());
-        if entry.size > limit {
-            return Err(Error::Limit);
+        if entry.size > max {
+            return Err(Error::EntryTooLarge { name: name.into(), limit: max });
         }
+        let remaining = self.budget.remaining();
+        if entry.size > remaining {
+            return Err(Error::BudgetSpent { name: name.into(), remaining });
+        }
+        let limit = max.min(remaining);
         let bytes = self.directory.payload(entry)?;
         let result = match entry.method {
             0 if nodalia_inflate::crc32(bytes) == entry.crc => Cow::Borrowed(bytes),
@@ -209,8 +271,9 @@ impl<'a> Archive<'a> {
         if entry.size <= wanted as u64 {
             return self.read(name, wanted as u64);
         }
-        if wanted as u64 > self.budget.remaining() {
-            return Err(Error::Limit);
+        let remaining = self.budget.remaining();
+        if wanted as u64 > remaining {
+            return Err(Error::BudgetSpent { name: name.into(), remaining });
         }
         let bytes = self.directory.payload(entry)?;
         let head = match entry.method {

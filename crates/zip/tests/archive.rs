@@ -25,7 +25,9 @@ fn borrow_stored_parts_and_charge_only_completed_reads() -> Result<(), Error> {
     assert!(a.compressed_size("café.xml").is_some_and(|s| s < 600));
     assert!(matches!(a.read_cow("mimetype", 8)?, Some(Cow::Borrowed(v)) if v == b"text/foo"));
     let mut clone = a.clone();
-    assert!(matches!(a.read("café.xml", u64::MAX), Err(Error::Limit)));
+    assert!(matches!(a.read("café.xml", 9), Err(Error::EntryTooLarge { limit: 9, .. })));
+    assert!(matches!(a.read("café.xml", u64::MAX), Err(Error::BudgetSpent { remaining: 4, .. })));
+    assert!(matches!(a.read_head("café.xml", 5), Err(Error::BudgetSpent { remaining: 4, .. })));
     assert_eq!(a.read_head("café.xml", 4)?.as_deref(), Some(&b"x<a/"[..]));
     assert_eq!(a.budget().remaining(), 0);
     assert_eq!(clone.budget().used(), 8);
@@ -166,5 +168,77 @@ fn probe_handles_displaced_and_partially_marked_zip64() -> Result<(), Error> {
     data[end + 12..end + 16].fill(0xff);
     probe_entry_count(&data, 17)?;
     assert!(matches!(probe_entry_count(&data, 16), Err(Error::TooManyEntries { declared: 17, .. })));
+    Ok(())
+}
+
+#[test]
+fn indexed_entries_and_overlapping_local_spans() -> Result<(), Error> {
+    let mut w = Writer::new();
+    w.add("a/", b"", Compression::Stored)?;
+    w.add("a/b", b"ok", Compression::Stored)?;
+    let mut data = w.finish()?;
+    let a = Archive::open(&data, LIMITS)?;
+    assert_eq!(a.len(), 2);
+    assert_eq!(a.entry_name(1)?.as_deref(), Some("a/b"));
+    assert_eq!(a.entry_is_dir(0)?, Some(true));
+    assert_eq!(a.entry_is_dir(1)?, Some(false));
+    assert_eq!(a.entry_is_dir(2)?, None);
+    assert!(!a.has_overlapping_files()?);
+    assert_eq!(a.budget().used(), 0);
+    let central = 32 + 33 + 2;
+    for offset in [18, 22, central + 20, central + 24] {
+        data[offset] = 1;
+    }
+    assert!(Archive::open(&data, LIMITS)?.has_overlapping_files()?);
+    Ok(())
+}
+
+#[test]
+fn streaming_is_atomic_and_independent_of_chunking() -> Result<(), Error> {
+    let block = 256 << 10;
+    let input = b"abcd".repeat(block / 2 + 1);
+    for method in [Compression::Stored, Compression::Deflated, Compression::Level(0)] {
+        let mut reference = Writer::new();
+        let mut streamed = Writer::new();
+        for (i, len) in [0, block, input.len()].into_iter().enumerate() {
+            let name = i.to_string();
+            let bytes = &input[..len];
+            reference.add(&name, bytes, method)?;
+            let failed = streamed.add_with(&name, method, |out| {
+                out.write_all(bytes)?;
+                Err(std::io::Error::other("cancelled"))
+            });
+            assert!(failed.is_err());
+            streamed.add_with(&name, method, |out| {
+                for part in bytes.chunks(257) {
+                    out.write_all(part)?;
+                    out.flush()?;
+                }
+                Ok(())
+            })?;
+        }
+        let bytes = streamed.finish()?;
+        assert_eq!(bytes, reference.finish()?);
+        assert_eq!(Archive::open(&bytes, LIMITS)?.read("2", u64::MAX)?.as_deref(), Some(input.as_slice()));
+    }
+    Ok(())
+}
+
+#[test]
+fn choose_codes_including_dynamic_header_cost() -> Result<(), Error> {
+    let mut state = 1u32;
+    let noise = (0..8192)
+        .map(|_| {
+            state = state.wrapping_mul(1664525).wrapping_add(1013904223);
+            (state >> 24) as u8
+        })
+        .collect();
+    for (input, kind) in [(noise, 0), (b"abc".to_vec(), 1), (b"slide".repeat(9000), 2)] {
+        let mut w = Writer::new();
+        w.add("m", &input, Compression::Deflated)?;
+        let bytes = w.finish()?;
+        assert_eq!((bytes[31] >> 1) & 3, kind);
+        assert_eq!(Archive::open(&bytes, LIMITS)?.read("m", u64::MAX)?, Some(input));
+    }
     Ok(())
 }

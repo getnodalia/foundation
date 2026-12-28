@@ -1,4 +1,5 @@
 use std::collections::HashSet;
+use std::io::{self, Write};
 
 use super::{Error, deflate};
 
@@ -47,6 +48,48 @@ fn extra_size(fields: usize) -> u16 {
     if fields == 0 { 0 } else { (4 + 8 * fields) as u16 }
 }
 
+// Serialize into bounded input blocks. A full block stays pending until
+// one more byte arrives, so split writes produce identical final bits.
+struct Sink<'a> {
+    output: deflate::Bits<'a>,
+    input: Vec<u8>,
+    effort: Option<u8>,
+    crc: u32,
+    size: u64,
+}
+
+impl Write for Sink<'_> {
+    fn write(&mut self, data: &[u8]) -> io::Result<usize> {
+        self.size = self.size.checked_add(data.len() as u64).ok_or_else(|| io::Error::other("ZIP member too long"))?;
+        self.crc = nodalia_inflate::extend_crc32(self.crc, data);
+        if let Some(level) = self.effort {
+            let mut rest = data;
+            while !rest.is_empty() {
+                if self.input.len() == deflate::BLOCK {
+                    deflate::block(&mut self.output, &self.input, level, false);
+                    self.input.clear();
+                }
+                if self.input.is_empty() && rest.len() > deflate::BLOCK {
+                    let (whole, tail) = rest.split_at(deflate::BLOCK);
+                    deflate::block(&mut self.output, whole, level, false);
+                    rest = tail;
+                } else {
+                    let (part, tail) = rest.split_at(rest.len().min(deflate::BLOCK - self.input.len()));
+                    self.input.extend_from_slice(part);
+                    rest = tail;
+                }
+            }
+        } else {
+            self.output.out.extend_from_slice(data);
+        }
+        Ok(data.len())
+    }
+
+    fn flush(&mut self) -> io::Result<()> {
+        Ok(())
+    }
+}
+
 impl Writer {
     /// Start an empty archive.
     pub fn new() -> Self {
@@ -55,6 +98,12 @@ impl Writer {
 
     /// Append a member. Input names must be distinct and fit in the ZIP name field.
     pub fn add(&mut self, name: &str, data: &[u8], compression: Compression) -> Result<(), Error> {
+        self.add_with(name, compression, |stream| stream.write_all(data))
+    }
+
+    /// Serialize a member in bounded chunks, rolling back all output and the
+    /// reserved name if the producer fails.
+    pub fn add_with(&mut self, name: &str, compression: Compression, produce: impl FnOnce(&mut dyn Write) -> io::Result<()>) -> Result<(), Error> {
         if name.is_empty() || name.len() > usize::from(u16::MAX) || name.contains('\0') {
             return Err(Error::Write("invalid ZIP name".into()));
         }
@@ -68,38 +117,42 @@ impl Writer {
             return Err(Error::Write("duplicate ZIP name".into()));
         }
         let local = self.data.len();
-        let size = data.len() as u64;
-        let large = size >= 1 << 31;
-        let far = local as u64 >= u64::from(u32::MAX);
-        let version = if large || far { 45 } else { 20 };
-        let crc = nodalia_inflate::crc32(data);
         let out = &mut self.data;
-        out.extend_from_slice(b"PK\x03\x04");
-        word(out, version);
-        word(out, 0x800);
-        word(out, method);
-        word(out, 0);
-        word(out, 33);
-        long(out, crc.into());
-        long(out, u64::MAX);
-        long(out, if large { u64::MAX } else { size });
-        word(out, name.len() as u16);
-        word(out, extra_size(2 * usize::from(large)));
+        out.resize(local + 30, 0);
         out.extend_from_slice(name.as_bytes());
-        if large {
-            extra(out, &[size, 0]);
-        }
         let start = out.len();
-        if method == 0 {
-            out.extend_from_slice(data);
-        } else {
-            deflate::append(out, data, effort);
+        let mut sink = Sink { output: deflate::Bits::new(out), input: Vec::new(), effort: (method == 8).then_some(effort), crc: 0, size: 0 };
+        if let Err(e) = produce(&mut sink) {
+            self.names.remove(name);
+            out.truncate(local);
+            return Err(Error::Write(e.to_string()));
         }
+        if let Some(level) = sink.effort {
+            deflate::block(&mut sink.output, &sink.input, level, true);
+            sink.output.align();
+        }
+        let (size, crc) = (sink.size, sink.crc);
         let packed = (out.len() - start) as u64;
+        let large = size >= 1 << 31 || packed >= u64::from(u32::MAX);
+        let far = local as u64 >= u64::from(u32::MAX);
+        let version: u16 = if large || far { 45 } else { 20 };
+        let h = &mut out[local..local + 30];
+        h[..4].copy_from_slice(b"PK\x03\x04");
+        h[4..6].copy_from_slice(&version.to_le_bytes());
+        h[7] = 8; // UTF-8 flag, bit 11.
+        h[8] = method;
+        h[12] = 33; // First representable DOS date, 1980-01-01.
+        h[14..18].copy_from_slice(&crc.to_le_bytes());
+        h[26..28].copy_from_slice(&(name.len() as u16).to_le_bytes());
         if large {
-            out[start - 8..start].copy_from_slice(&packed.to_le_bytes());
+            h[18..26].fill(0xff);
+            h[28] = 20;
+            let mut extension = Vec::new();
+            extra(&mut extension, &[size, packed]);
+            out.splice(start..start, extension);
         } else {
-            out[local + 18..local + 22].copy_from_slice(&(packed as u32).to_le_bytes());
+            h[18..22].copy_from_slice(&(packed as u32).to_le_bytes());
+            h[22..26].copy_from_slice(&(size as u32).to_le_bytes());
         }
         let central = &mut self.central;
         central.extend_from_slice(b"PK\x01\x02");
