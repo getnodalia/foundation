@@ -114,11 +114,21 @@ impl Output {
         }
         let count = self.chunk(count);
         self.space(count)?;
-        // Recompute the source on each step. An overlapping match repeats
-        // bytes just emitted, including runs with a distance of one.
-        for _ in 0..count {
-            let value = self.data[self.data.len() - distance];
-            self.data.push(value);
+        let start = self.data.len() - distance;
+        if distance == 1 {
+            let byte = self.data[start];
+            self.data.resize(self.data.len() + count, byte);
+        } else {
+            // Each batch appends whole repetitions of the original pattern
+            // until the final (possibly partial) copy. The source grows in
+            // place, so even a 258-byte match at distance two needs only
+            // eight batches. space() reserved the entire match up front.
+            let mut left = count;
+            while left != 0 {
+                let n = left.min(self.data.len() - start);
+                self.data.extend_from_within(start..start + n);
+                left -= n;
+            }
         }
         Ok(())
     }
@@ -228,16 +238,15 @@ fn adler32(data: &[u8]) -> u32 {
 fn decode(input: impl Read, declared: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
     let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX), prefix, window };
-    let mut cached = None;
+    // The fixed alphabets are the same across all ZIP entries and zlib
+    // records. Stored and dynamic blocks never trigger initialization.
+    static FIXED: std::sync::LazyLock<Result<(Tree, Tree), Error>> = std::sync::LazyLock::new(fixed);
     while !out.complete() {
         let last = bits.take(1)? != 0;
         match bits.take(2)? {
             0 => out.stored(&mut bits)?,
             1 => {
-                if cached.is_none() {
-                    cached = Some(fixed()?);
-                }
-                let (lit, dist) = cached.as_ref().ok_or(Error::Invalid)?;
+                let (lit, dist) = FIXED.as_ref().map_err(|_| Error::Invalid)?;
                 out.compressed(&mut bits, lit, dist)?;
             }
             2 => {
@@ -277,4 +286,46 @@ const CRC_TABLE: [u32; 256] = {
 
 fn crc32(bytes: &[u8]) -> u32 {
     !bytes.iter().fold(u32::MAX, |v, &byte| (v >> 8) ^ CRC_TABLE[usize::from(v as u8 ^ byte)])
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{Error, Output};
+
+    #[test]
+    fn matches_repeat_the_original_period_for_every_length_and_prefix() -> Result<(), Error> {
+        let seed: Vec<_> = (0..32_768u32).map(|i| (i ^ (i >> 8)) as u8).collect();
+        let mut out = Output { data: seed.clone(), limit: seed.len() + 258, prefix: false, window: seed.len() };
+        for distance in (1..=258).chain([259, 512, 4095, 8192, 32_767, 32_768]) {
+            let pattern = &seed[seed.len() - distance..];
+            let expected: Vec<_> = pattern.iter().copied().cycle().take(258).collect();
+            for len in 0..=258 {
+                out.data.truncate(seed.len());
+                out.limit = seed.len() + len;
+                out.prefix = true;
+                out.copy(distance, 258)?;
+                assert_eq!(&out.data[seed.len()..], &expected[..len]);
+                if len >= 3 {
+                    out.data.truncate(seed.len());
+                    out.prefix = false;
+                    out.copy(distance, len)?;
+                    assert_eq!(&out.data[seed.len()..], &expected[..len]);
+                }
+            }
+        }
+        assert_eq!(&out.data[..seed.len()], seed);
+        Ok(())
+    }
+
+    #[test]
+    fn match_errors_leave_history_intact() {
+        let mut out = Output { data: vec![11, 12, 13], limit: 6, prefix: false, window: 2 };
+        for distance in [0, 3, 4, usize::MAX] {
+            assert!(matches!(out.copy(distance, 3), Err(Error::Invalid)));
+        }
+        for distance in [1, 2] {
+            assert!(matches!(out.copy(distance, 4), Err(Error::Limit)));
+        }
+        assert_eq!(out.data, [11, 12, 13]);
+    }
 }
