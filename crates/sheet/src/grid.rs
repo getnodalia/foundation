@@ -1,5 +1,7 @@
 use std::fmt::{self, Write};
 
+use crate::formula::Anchor;
+
 /// Height of the modern Excel grid.
 pub const MAX_ROWS: u32 = 1 << 20;
 /// Width of the modern Excel grid.
@@ -80,6 +82,28 @@ fn token(s: &str, limit: usize, accept: fn(&u8) -> bool) -> Option<(&str, &str)>
     (1..=limit).contains(&len).then(|| s.split_at(len))
 }
 
+impl Anchor {
+    /// Read one A1 endpoint and return the untouched suffix of the formula.
+    /// Both dollar markers are optional and independent.
+    pub fn parse_prefix(s: &str) -> Option<(Self, &str)> {
+        let col_abs = s.starts_with('$');
+        let (letters, rest) = token(unanchor(s), 3, u8::is_ascii_alphabetic)?;
+        let row_abs = rest.starts_with('$');
+        let (digits, suffix) = token(unanchor(rest), 7, u8::is_ascii_digit)?;
+        let row = row_index(digits)?;
+        let col = col_from_letters(letters)?;
+        Some((Self { row, col, row_abs, col_abs }, suffix))
+    }
+
+    /// Parse a complete A1 endpoint including its copy rules.
+    pub fn parse(s: &str) -> Option<Self> {
+        let (anchor, "") = Self::parse_prefix(s)? else {
+            return None;
+        };
+        Some(anchor)
+    }
+}
+
 impl CellRef {
     /// Store offsets without applying a file format's bounds.
     pub const fn new(row: u32, col: u32) -> Self {
@@ -88,9 +112,8 @@ impl CellRef {
 
     /// Parse the first address of a formula, retaining the unconsumed suffix.
     pub fn parse_prefix(s: &str) -> Option<(Self, &str)> {
-        let (letters, rest) = token(unanchor(s), 3, u8::is_ascii_alphabetic)?;
-        let (digits, suffix) = token(unanchor(rest), 7, u8::is_ascii_digit)?;
-        Some((Self::new(row_index(digits)?, col_from_letters(letters)?), suffix))
+        let (anchor, suffix) = Anchor::parse_prefix(s)?;
+        Some((Self::new(anchor.row, anchor.col), suffix))
     }
 
     /// Parse a whole A1 address. Absolute markers do not affect its position.
