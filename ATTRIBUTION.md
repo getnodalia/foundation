@@ -119,3 +119,6 @@ for provenance and reuse, but consumers that must not embed Adobe fonts filter t
 (8 of the 51 faces, 2,594,420 bytes) and keep the remaining 43. DeckCraft already applies that
 filter; FigCraft adds it in its own build. Filtering is a consumer obligation and does not change
 the manifest or these pinned hashes.
+
+## Arco and Nodalia Emoji
+The Nodalia Project Authors, SIL OFL 1.1. See fonts/nodalia-{arco,arco-mono,arco-tecnica,arco-east,emoji}/OFL.txt. The Emoji sequence data includes the Unicode notice in fonts/nodalia-emoji/UNICODE-LICENSE.txt. Source code with a separate SPDX notice retains its licence.

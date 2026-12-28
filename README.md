@@ -25,7 +25,7 @@ This library is meant to have the following:
 | `fonts/latin-manifest.txt` | Opt-in Latin presentation catalog, same eight-field format: 16 families and 51 faces (about 19.5 MiB). Not in the default `FONTS` or `embed` payload. |
 | `fonts/simplified-chinese-manifest.txt` | Opt-in native-only Simplified Chinese row, same eight-field format. Not in `FONTS` or the embed payload. |
 | `fonts/math-manifest.txt` | Opt-in native-only math font row (equations), same eight-field format. Not in `FONTS` or the embed payload. |
-| `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco and Nodalia Arco Técnica, 24 faces (about 11.4 MiB), same eight-field format. Not in `FONTS` or the embed payload. |
+| `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco, Técnica and Mono, 36 faces, same eight-field format. Not in `FONTS` or the embed payload. |
 | `sources/nodalia-arco` | The code that draws and builds them. |
 | `ATTRIBUTION.md` | Authors, pinned sources and licences. |
 | `crates/nodalia-fonts` | Rust: the default and opt-in Latin manifests as static tables, finding a checkout (`NODALIA_FONTS_DIR`), loading them, and `embed` / `embed-latin` features that compile the fonts in. |
@@ -97,10 +97,9 @@ family filter in its own build. The catalog and its hashes do not depend on any 
 |---|---|---|---|
 | Nodalia Arco | Light, Regular, Medium, SemiBold, Bold, ExtraBold, each with its italic | The system and the apps | OFL-1.1 |
 | Nodalia Arco Técnica | the same twelve | The engineering apps: squarer, slashed zero, 1 l I told apart, tolerancing signs | OFL-1.1 |
+| Nodalia Arco Mono | the same twelve | Code, terminal and fixed cells | OFL-1.1 |
 
-Both cover Latin (Vietnamese included), Cyrillic and Greek. Arabic, Hebrew, Georgian, Korean,
-Chinese and Japanese keep the families above, as fallbacks behind Arco. They are drawn from
-scratch in [`sources/nodalia-arco`](sources/nodalia-arco); no outline comes from another font.
+See [release notes](fonts/RELEASE.md) for native script coverage, the East Asian proofs, the Nodalia Emoji colour font and the build steps.
 
 ## How the apps use it
 

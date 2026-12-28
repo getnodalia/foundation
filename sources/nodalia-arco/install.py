@@ -4,7 +4,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from face import WEIGHTS
+WEIGHTS = ("Light","Regular","Medium","SemiBold","Bold","ExtraBold")
 
 ROOT = Path(__file__).resolve().parents[2]
 HEAD = """# Nodalia's own typefaces (opt-in). Same format as fonts/manifest.txt:
@@ -19,6 +19,6 @@ for family, folder, ps in (("Nodalia Arco", "nodalia-arco", "NodaliaArco"), ("No
             to = ROOT / "fonts" / folder / name
             shutil.copyfile(Path(sys.argv[1]) / name, to)
             digest = hashlib.sha256(to.read_bytes()).hexdigest()
-            rows.append(" | ".join((family, style, "fonts/%s/%s" % (folder, name), "Latn,Cyrl,Grek,Hebr", "OFL-1.1", "fonts/%s/OFL.txt" % folder, digest,
+            rows.append(" | ".join((family, style, "fonts/%s/%s" % (folder, name), "Latn,Cyrl,Grek,Hebr,Geor", "OFL-1.1", "fonts/%s/OFL.txt" % folder, digest,
                                     "https://github.com/getnodalia/foundation/tree/nodalia/fonts/sources/nodalia-arco")))
 (ROOT / "fonts" / "nodalia-manifest.txt").write_text(HEAD + "\n".join(rows) + "\n", encoding="utf-8")
