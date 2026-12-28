@@ -15,70 +15,7 @@ fn spelling<T: Copy>(table: &[(&str, T)], s: &str) -> Option<T> {
     table.iter().find(|(n, _)| *n == s).map(|(_, t)| *t)
 }
 
-const UNDERLINES: &[(&str, Underline)] = &[
-    ("single", Underline::Single),
-    ("double", Underline::Double),
-    ("singleAccounting", Underline::SingleAccounting),
-    ("doubleAccounting", Underline::DoubleAccounting),
-    ("none", Underline::None),
-];
-const SCRIPTS: &[(&str, Script)] = &[("superscript", Script::Superscript), ("subscript", Script::Subscript), ("baseline", Script::Baseline)];
 const SCHEMES: &[(&str, FontScheme)] = &[("major", FontScheme::Major), ("minor", FontScheme::Minor), ("none", FontScheme::None)];
-const PATTERNS: &[(&str, Pattern)] = &[
-    ("solid", Pattern::Solid),
-    ("mediumGray", Pattern::Gray50),
-    ("darkGray", Pattern::Gray75),
-    ("lightGray", Pattern::Gray25),
-    ("gray125", Pattern::Gray125),
-    ("gray0625", Pattern::Gray0625),
-    ("darkHorizontal", Pattern::DarkHorizontal),
-    ("darkVertical", Pattern::DarkVertical),
-    ("darkDown", Pattern::DarkDown),
-    ("darkUp", Pattern::DarkUp),
-    ("darkGrid", Pattern::DarkGrid),
-    ("darkTrellis", Pattern::DarkTrellis),
-    ("lightHorizontal", Pattern::LightHorizontal),
-    ("lightVertical", Pattern::LightVertical),
-    ("lightDown", Pattern::LightDown),
-    ("lightUp", Pattern::LightUp),
-    ("lightGrid", Pattern::LightGrid),
-    ("lightTrellis", Pattern::LightTrellis),
-    ("none", Pattern::None),
-];
-const BORDER_STYLES: &[(&str, BorderStyle)] = &[
-    ("thin", BorderStyle::Thin),
-    ("medium", BorderStyle::Medium),
-    ("thick", BorderStyle::Thick),
-    ("dashed", BorderStyle::Dashed),
-    ("dotted", BorderStyle::Dotted),
-    ("double", BorderStyle::Double),
-    ("hair", BorderStyle::Hair),
-    ("mediumDashed", BorderStyle::MediumDashed),
-    ("dashDot", BorderStyle::DashDot),
-    ("mediumDashDot", BorderStyle::MediumDashDot),
-    ("dashDotDot", BorderStyle::DashDotDot),
-    ("mediumDashDotDot", BorderStyle::MediumDashDotDot),
-    ("slantDashDot", BorderStyle::SlantDashDot),
-    ("none", BorderStyle::None),
-];
-const HALIGNS: &[(&str, HAlign)] = &[
-    ("left", HAlign::Left),
-    ("center", HAlign::Center),
-    ("right", HAlign::Right),
-    ("fill", HAlign::Fill),
-    ("justify", HAlign::Justify),
-    ("centerContinuous", HAlign::CenterAcross),
-    ("distributed", HAlign::Distributed),
-    ("general", HAlign::General),
-];
-const VALIGNS: &[(&str, VAlign)] = &[
-    ("top", VAlign::Top),
-    ("center", VAlign::Center),
-    ("justify", VAlign::Justify),
-    ("distributed", VAlign::Distributed),
-    ("bottom", VAlign::Bottom),
-];
-
 /// `<name/>` for true, `<name val="0"/>` for false.
 fn bool_el(name: &str, on: bool) -> El {
     if on { El::new(name) } else { El::new(name).with_attr("val", "0") }
@@ -113,7 +50,7 @@ impl Color {
         let source = if e.flag("auto", false) {
             ColorSource::Auto
         } else if let Some(rgb) = e.attr("rgb") {
-            parse_argb(rgb).map_or(ColorSource::Auto, ColorSource::Rgb)
+            nodalia_sheet::styles::argb(rgb).map_or(ColorSource::Auto, ColorSource::Rgb)
         } else if let Some(t) = e.attr_u32("theme") {
             ColorSource::Theme(t)
         } else if let Some(i) = e.attr_u32("indexed") {
@@ -145,16 +82,6 @@ impl Color {
             ColorSource::Indexed(i) => palette.get(i as usize).copied(),
             ColorSource::Auto | ColorSource::Theme(_) => None,
         }
-    }
-}
-
-fn parse_argb(s: &str) -> Option<u32> {
-    let h = s.trim().trim_start_matches('#');
-    let v = u32::from_str_radix(h, 16).ok().filter(|_| h.bytes().all(|b| b.is_ascii_hexdigit()))?;
-    match h.len() {
-        8 => Some(v),
-        6 => Some(0xFF00_0000 | v),
-        _ => None,
     }
 }
 
@@ -201,8 +128,8 @@ impl Font {
             shadow: flag("shadow"),
             condense: flag("condense"),
             extend: flag("extend"),
-            underline: e.child("u").map(|u| spelling(UNDERLINES, u.attr("val").unwrap_or("single")).unwrap_or(Underline::Single)),
-            vert_align: val("vertAlign").map(|v| spelling(SCRIPTS, v).unwrap_or(Script::Baseline)),
+            underline: e.child("u").map(|u| Underline::from_xml(u.attr("val").unwrap_or("single")).unwrap_or(Underline::Single)),
+            vert_align: val("vertAlign").map(|v| Script::from_xml(v).unwrap_or(Script::Baseline)),
             color: e.child("color").map(Color::read),
             family: e.child("family").and_then(|c| c.attr_u32("val")),
             charset: e.child("charset").and_then(|c| c.attr_u32("val")),
@@ -230,9 +157,9 @@ impl Font {
         }
         let val = |n: &str, v: &str| El::new(n).with_attr("val", v);
         if let Some(u) = self.underline {
-            e.push(if u == Underline::Single { El::new("u") } else { val("u", spelled(UNDERLINES, u).unwrap_or("none")) });
+            e.push(if u == Underline::Single { El::new("u") } else { val("u", u.xml_name()) });
         }
-        if let Some(v) = self.vert_align.and_then(|v| spelled(SCRIPTS, v)) {
+        if let Some(v) = self.vert_align.map(Script::xml_name) {
             e.push(val("vertAlign", v));
         }
         if let Some(sz) = self.size {
@@ -313,7 +240,7 @@ impl Fill {
         }
         let Some(p) = e.child("patternFill") else { return Fill::default() };
         Fill::Pattern(PatternFill {
-            pattern: p.attr("patternType").map(|t| spelling(PATTERNS, t).unwrap_or(Pattern::None)),
+            pattern: p.attr("patternType").map(|t| Pattern::from_xml(t).unwrap_or(Pattern::None)),
             fg: p.child("fgColor").map(Color::read),
             bg: p.child("bgColor").map(Color::read),
         })
@@ -324,7 +251,7 @@ impl Fill {
         let inner = match self {
             Fill::Pattern(p) => {
                 let mut e = El::new("patternFill");
-                set(&mut e, "patternType", p.pattern.and_then(|t| spelled(PATTERNS, t)).map(str::to_string));
+                set(&mut e, "patternType", p.pattern.map(Pattern::xml_name).map(str::to_string));
                 for (n, c) in [("fgColor", &p.fg), ("bgColor", &p.bg)] {
                     if let Some(c) = c {
                         e.push(c.to_el(n));
@@ -357,14 +284,14 @@ pub struct BorderEdge {
 
 impl BorderEdge {
     fn read(e: &El) -> BorderEdge {
-        let style = e.attr("style").and_then(|s| spelling(BORDER_STYLES, s)).unwrap_or_default();
+        let style = e.attr("style").and_then(BorderStyle::from_xml).unwrap_or_default();
         BorderEdge { style, color: e.child("color").map(Color::read) }
     }
 
     fn to_el(self, name: &str) -> El {
         let mut e = El::new(name);
         if self.style != BorderStyle::None {
-            set(&mut e, "style", spelled(BORDER_STYLES, self.style).map(str::to_string));
+            set(&mut e, "style", Some(self.style.xml_name().to_owned()));
         }
         if let Some(c) = self.color {
             e.push(c.to_el("color"));
@@ -448,8 +375,8 @@ pub struct Alignment {
 impl Alignment {
     pub fn read(a: &El) -> Alignment {
         Alignment {
-            horizontal: a.attr("horizontal").map(|h| spelling(HALIGNS, h).unwrap_or(HAlign::General)),
-            vertical: a.attr("vertical").map(|v| spelling(VALIGNS, v).unwrap_or(VAlign::Bottom)),
+            horizontal: a.attr("horizontal").map(|h| HAlign::from_xml(h).unwrap_or(HAlign::General)),
+            vertical: a.attr("vertical").map(|v| VAlign::from_xml(v).unwrap_or(VAlign::Bottom)),
             text_rotation: a.attr_u32("textRotation"),
             wrap_text: a.flag("wrapText", false),
             shrink_to_fit: a.flag("shrinkToFit", false),
@@ -462,8 +389,8 @@ impl Alignment {
     /// `<alignment>`.
     pub fn to_el(&self) -> El {
         let mut e = El::new("alignment");
-        set(&mut e, "horizontal", self.horizontal.and_then(|h| spelled(HALIGNS, h)).map(str::to_string));
-        set(&mut e, "vertical", self.vertical.and_then(|v| spelled(VALIGNS, v)).map(str::to_string));
+        set(&mut e, "horizontal", self.horizontal.map(HAlign::xml_name).map(str::to_string));
+        set(&mut e, "vertical", self.vertical.map(VAlign::xml_name).map(str::to_string));
         set(&mut e, "textRotation", self.text_rotation.map(|v| v.to_string()));
         set(&mut e, "wrapText", flag(self.wrap_text));
         set(&mut e, "indent", self.indent.map(|v| v.to_string()));

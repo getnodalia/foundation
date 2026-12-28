@@ -98,16 +98,7 @@ impl CellValue {
     }
 }
 
-/// `<f>`'s `t` (18.18.6).
-#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
-pub enum FormulaKind {
-    #[default]
-    Normal,
-    Shared,
-    Array,
-    /// A what-if data table: `r1`, `r2` and its flags are in [`CellFormula::attrs`].
-    DataTable,
-}
+pub use nodalia_sheet::formula::FormulaKind;
 
 /// A cell's `<f>`.
 #[derive(Clone, Debug, Default, PartialEq)]
@@ -334,12 +325,7 @@ fn write_cell(w: &mut Writer, c: &Cell) {
     }
     t.open();
     if let Some(f) = &c.formula {
-        let kind = match f.kind {
-            FormulaKind::Normal => None,
-            FormulaKind::Shared => Some("shared"),
-            FormulaKind::Array => Some("array"),
-            FormulaKind::DataTable => Some("dataTable"),
-        };
+        let kind = f.kind.xml_name();
         let mut t = w.tag("f").attr_opt("t", kind).attr_opt("ref", f.range.map(|r| r.a1())).attr_opt("si", f.shared_index);
         for (k, v) in f.attrs.iter().filter(|(k, _)| !matches!(k.as_str(), "t" | "ref" | "si") && nodalia_xml::is_name(k)) {
             t = t.attr(k, v);
@@ -433,12 +419,7 @@ fn cell(c: &El, at: CellRef) -> Cell {
         }
     };
     let formula = c.child("f").map(|f| CellFormula {
-        kind: match f.attr("t") {
-            Some("shared") => FormulaKind::Shared,
-            Some("array") => FormulaKind::Array,
-            Some("dataTable") => FormulaKind::DataTable,
-            _ => FormulaKind::Normal,
-        },
+        kind: FormulaKind::from_xml(f.attr("t")),
         text: f.text().trim().to_string(),
         shared_index: f.attr_u32("si"),
         range: f.attr("ref").and_then(Range::parse),
