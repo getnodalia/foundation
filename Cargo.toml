@@ -55,7 +55,7 @@ thiserror = "2"
 nodalia-gzip = { path = "crates/gzip" }
 nodalia-celdas-format = { path = "crates/celdas-format" }
 nodalia-aaf = { path = "crates/aaf" }
-nodalia-atomic = { path = "crates/atomic" }
+nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51", version = "=1.0.0" }
 nodalia-xtask = { path = "crates/xtask" }
 nodalia-captions = { path = "crates/captions" }
 nodalia-cfb = { path = "crates/cfb" }
