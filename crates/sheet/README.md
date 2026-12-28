@@ -8,6 +8,10 @@ formula evaluation and locale-specific formatting stay with their respective eng
 ## Reading cells
 
 - `xlsx::scalar` decodes worksheet values and retains invalid values for diagnostics.
+  A missing Boolean stays empty and an invalid one is reported separately from false.
+  Use `calendar::xlsx_date` for the date or time payload. It checks Gregorian dates
+  and signed offsets, keeps wall time and respects both Excel epochs. Only XLSX in
+  the 1900 system accepts the synthetic 29 February 1900. ODS stays Gregorian.
   The ST_Xstring functions process UTF-8 directly and preserve lone surrogates.
 - `biff8::Stream` reads borrowed BIFF record fragments. A chain exceeding 65,536
   fragments fails as a unit. Formula caches distinguish an empty string from a

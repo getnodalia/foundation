@@ -58,24 +58,31 @@ pub fn civil_from_days(days: i64) -> (i32, u32, u32) {
     (absolute.clamp(i64::from(i32::MIN), i64::from(i32::MAX)) as i32, month as u32, ordinal - months[month - 1] + 1)
 }
 
-/// Read an unzoned ODS calendar value in the Excel 1900 system. The flag
-/// distinguishes a date from an explicit time, including midnight. Serial 60
-/// is reserved for Excel compatibility and cannot be expressed as a real date.
-pub fn ods_date(input: &str) -> Option<(f64, bool)> {
-    let field =
-        |s: &str, width: usize| -> Option<u32> { (s.len() == width && s.bytes().all(|b| b.is_ascii_digit())).then(|| s.parse().ok()).flatten() };
-    let (date, time) = input.split_once('T').map_or((input, None), |(d, t)| (d, Some(t)));
-    let (y, rest) = date.split_once('-')?;
-    let (m, d) = rest.split_once('-')?;
-    let year = field(y, 4)? as i32;
+fn field(s: &str, width: usize) -> Option<u32> {
+    (s.len() == width && s.bytes().all(|b| b.is_ascii_digit())).then(|| s.parse().ok()).flatten()
+}
+
+fn date_fields(date: &str) -> Option<(i32, u32, u32)> {
+    let (year, rest) = date.split_once('-')?;
+    let (month, day) = rest.split_once('-')?;
+    Some((field(year, 4)? as i32, field(month, 2)?, field(day, 2)?))
+}
+
+fn serial_1900(year: i32, month: u32, day: u32) -> Option<f64> {
     if year < 1900 {
         return None;
     }
-    let days = unix_day(year, field(m, 2)?, field(d, 2)?)? + 25_568;
-    let serial = (days + i64::from(days >= 60)) as f64;
-    let Some(clock) = time else { return Some((serial, false)) };
+    let days = unix_day(year, month, day)? + 25_568;
+    Some((days + i64::from(days >= 60)) as f64)
+}
+
+fn clock_fraction(clock: &str, require_seconds: bool) -> Option<f64> {
     let (h, rest) = clock.split_once(':')?;
-    let (m, seconds) = rest.split_once(':')?;
+    let (m, seconds) = match rest.split_once(':') {
+        Some(parts) => parts,
+        None if !require_seconds => (rest, "00"),
+        None => return None,
+    };
     let hours = field(h, 2)?;
     let minutes = field(m, 2)?;
     let whole = if let Some((whole, decimal)) = seconds.split_once('.') {
@@ -91,6 +98,60 @@ pub fn ods_date(input: &str) -> Option<(f64, bool)> {
     if hours > 23 || minutes > 59 || seconds >= 60.0 {
         return None;
     }
-    let fraction = (f64::from(hours * 3600 + minutes * 60) + seconds) / 86_400.0;
-    Some((serial + fraction, true))
+    Some((f64::from(hours * 3600 + minutes * 60) + seconds) / 86_400.0)
+}
+
+/// Read an unzoned ODS calendar value in the Excel 1900 system. The flag
+/// distinguishes a date from an explicit time, including midnight. Serial 60
+/// is reserved for Excel compatibility and cannot be expressed as a real date.
+pub fn ods_date(input: &str) -> Option<(f64, bool)> {
+    let (date, time) = input.split_once('T').map_or((input, None), |(d, t)| (d, Some(t)));
+    let (year, month, day) = date_fields(date)?;
+    let serial = serial_1900(year, month, day)?;
+    match time {
+        Some(t) => Some((serial + clock_fraction(t, true)?, true)),
+        None => Some((serial, false)),
+    }
+}
+
+// A worksheet serial holds wall time. Validate a zone suffix before dropping
+// it, without applying the local machine's time zone.
+fn without_zone(input: &str) -> Option<&str> {
+    if let Some(bare) = input.strip_suffix('Z') {
+        return Some(bare);
+    }
+    let Some((bare, offset)) = input.split_at_checked(input.len().saturating_sub(6)) else { return Some(input) };
+    let Some(zone) = offset.strip_prefix(['+', '-']) else { return Some(input) };
+    // A date alone also has a '-' six characters from the end.
+    let Some((h, m)) = zone.split_once(':') else { return Some(input) };
+    let (hours, minutes) = (field(h, 2)?, field(m, 2)?);
+    (minutes < 60 && hours * 60 + minutes <= 14 * 60).then_some(bare)
+}
+
+/// Convert a SpreadsheetML ISO date, time or timestamp to a worksheet serial.
+/// `date_1904` selects 1904-01-01 as day zero. Only the default Excel system
+/// accepts its synthetic 1900-02-29. A valid Z or ±hh:mm suffix preserves
+/// the displayed wall time. An absent seconds field means zero.
+pub fn xlsx_date(input: &str, date_1904: bool) -> Option<f64> {
+    let bare = without_zone(input.trim())?;
+    let (date, time) = match bare.split_once('T') {
+        Some((d, t)) => (d, Some(t)),
+        None if bare.contains(':') => return clock_fraction(bare, false),
+        None => (bare, None),
+    };
+    let (year, month, day) = date_fields(date)?;
+    let serial = if date_1904 {
+        if year < 1904 {
+            return None;
+        }
+        (unix_day(year, month, day)? + 24_107) as f64
+    } else if (year, month, day) == (1900, 2, 29) {
+        60.0
+    } else {
+        serial_1900(year, month, day)?
+    };
+    match time {
+        Some(t) => Some(serial + clock_fraction(t, false)?),
+        None => Some(serial),
+    }
 }
