@@ -1,3 +1,5 @@
+//! SYLK placement, forward formula resolution and damaged record cases.
+
 #![cfg(feature = "sylk")]
 
 use nodalia_csv::sylk::{Error, Value, r1c1_formula_to_a1, read};

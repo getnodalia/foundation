@@ -1,3 +1,5 @@
+//! Delimited text ownership, parser bounds and export compatibility.
+
 use nodalia_csv::{decode, decode_text, field_len, parse_records, push_field, records, sniff_delimiter, visit_rows};
 use std::borrow::Cow;
 
