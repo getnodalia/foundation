@@ -133,3 +133,38 @@ fn zip64_threshold_and_count_checks() -> Result<(), Error> {
     assert_eq!(a.read("65535", 1)?.as_deref(), Some(&b"x"[..]));
     Ok(())
 }
+
+#[test]
+fn format_probe_is_distinct_from_package_validation() -> Result<(), Error> {
+    use nodalia_zip::{matches_mimetype, probe_entry_count};
+
+    for input in [b"".as_slice(), b"plain text", b"PK\x05\x06"] {
+        probe_entry_count(input, 0)?;
+        assert!(Archive::open(input, LIMITS).is_err());
+    }
+    let bytes = pack()?;
+    assert!(matches_mimetype(&bytes, b"text/foo", 3));
+    assert!(!matches_mimetype(&bytes, b"text/fo", 3));
+    assert!(!matches_mimetype(&bytes, b"text/foo", 2));
+    assert!(matches!(probe_entry_count(&bytes, 2), Err(Error::TooManyEntries { declared: 3, .. })));
+    let zip = Archive::open(&bytes, LIMITS)?;
+    assert!(zip.contains("café.xml"));
+    assert!(!zip.contains("other"));
+    assert_eq!(zip.budget().used(), 0);
+    Ok(())
+}
+
+#[cfg(feature = "test-support")]
+#[test]
+fn probe_handles_displaced_and_partially_marked_zip64() -> Result<(), Error> {
+    use nodalia_zip::{probe_entry_count, zip64_entry_count_sample};
+
+    let mut data = vec![0x31; 51];
+    data.extend_from_slice(&zip64_entry_count_sample(17));
+    let end = data.len() - 22;
+    data[end + 8..end + 12].copy_from_slice(&[1, 0, 1, 0]);
+    data[end + 12..end + 16].fill(0xff);
+    probe_entry_count(&data, 17)?;
+    assert!(matches!(probe_entry_count(&data, 16), Err(Error::TooManyEntries { declared: 17, .. })));
+    Ok(())
+}
