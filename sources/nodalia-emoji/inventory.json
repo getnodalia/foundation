@@ -1,0 +1,11 @@
+{
+  "version": "18.0",
+  "file": "test18.txt",
+  "sha256": "8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a",
+  "counts": {
+    "fully-qualified": 3963,
+    "component": 9,
+    "minimally-qualified": 1029,
+    "unqualified": 243
+  }
+}
