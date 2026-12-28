@@ -57,9 +57,8 @@ def convert(path, target):
         assert not any(
             t.FeatureTag == "kern" for t in font["GPOS"].table.FeatureList.FeatureRecord
         )
-        data = subprocess.check_output(
-            ["hb-shape", "--output-format=json", str(path), "Il1O0=>{}[] áΩЖ─█⠉"]
-        )
+        from portable import shape
+        data = shape(path, ["Il1O0=>{}[] áΩЖ─█⠉"])[0]
         assert all(
             g["ax"] == 640 and g["g"] != ".notdef"
             for g in __import__("json").loads(data)

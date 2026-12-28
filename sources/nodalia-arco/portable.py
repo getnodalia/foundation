@@ -2,7 +2,7 @@
 """Use native Linux libbrotli and HarfBuzz when their CLIs are absent."""
 import ctypes as C
 from ctypes.util import find_library
-import shutil,json,subprocess
+import json
 from fontTools.ttLib import TTFont
 class Brotli:
     MODE_FONT=2
@@ -24,8 +24,6 @@ class Brotli:
         return buf.raw[:n.value]
 
 def shape(path, strings):
-    if shutil.which("hb-shape"):
-        return subprocess.check_output(["hb-shape","--output-format=json",str(path)],input='\n'.join(strings)+'\n',text=True).splitlines()
     hb=C.CDLL(find_library("harfbuzz"))
     P,U,I,S=C.c_void_p,C.c_uint,C.c_int,C.c_char_p
     def fn(name,restype,*argtypes):
