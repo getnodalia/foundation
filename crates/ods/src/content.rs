@@ -1,6 +1,7 @@
 //! `content.xml`: the document body's tables, read as a stream of events.
 
-use nodalia_sheet::{CellRef, MAX_COLS, MAX_ROWS, Range};
+use nodalia_sheet::ods::{LayoutError, placements};
+use nodalia_sheet::{CellRef, MAX_COLS, MAX_ROWS};
 use nodalia_xml::{Canonical, Doctype, Event, Options as XmlOptions};
 
 use crate::model::{Cell, Sheet, ValueType, Workbook};
@@ -432,24 +433,24 @@ impl Import<'_> {
                 self.options.max_text >> 20
             )));
         }
-        let last_col = entry.col.checked_add(entry.repeat - 1).and_then(|c| c.checked_add(entry.width - 1));
-        let last_row = end.checked_add(entry.height - 1);
-        if last_col.is_none_or(|c| c >= MAX_COLS) || last_row.is_none_or(|r| r > MAX_ROWS) {
-            return Err(Error::TooLarge("a merged cell reaches outside the grid".into()));
+        let layout_error = |err| match err {
+            LayoutError::Bounds => Error::TooLarge("a merged cell reaches outside the grid".into()),
+            LayoutError::Overlap => Error::Invalid("repeated cells have overlapping merges".into()),
+        };
+        // Validate the full span even if the text budget retained only part of it.
+        if rows.start != end - row_repeat || rows.end != end {
+            let _ =
+                placements(CellRef::new(end - row_repeat, entry.col), row_repeat, entry.repeat, entry.height, entry.width).map_err(layout_error)?;
         }
-        if merged && ((entry.repeat > 1 && entry.width > 1) || (row_repeat > 1 && entry.height > 1)) {
-            return Err(Error::Invalid("repeated cells have overlapping merges".into()));
-        }
+        let block =
+            placements(CellRef::new(rows.start, entry.col), rows.end - rows.start, entry.repeat, entry.height, entry.width).map_err(layout_error)?;
         let Some(sheet) = self.sheet.as_mut() else { return Ok(()) };
-        for r in rows {
-            for c in entry.col..entry.col + entry.repeat {
-                let at = CellRef::new(r, c);
-                if !entry.cell.is_blank() {
-                    sheet.sheet.cells.insert(at, entry.cell.clone());
-                }
-                if merged {
-                    sheet.sheet.merges.push(Range::new(at, CellRef::new(r + entry.height - 1, c + entry.width - 1)));
-                }
+        for area in block {
+            if !entry.cell.is_blank() {
+                sheet.sheet.cells.insert(area.first, entry.cell.clone());
+            }
+            if merged {
+                sheet.sheet.merges.push(area);
             }
         }
         Ok(())

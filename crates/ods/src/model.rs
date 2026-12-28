@@ -4,37 +4,7 @@ use std::collections::BTreeMap;
 
 use nodalia_sheet::{CellRef, Range, Value};
 
-/// `office:value-type` (ODF 1.3 Part 3, 19.389), and `calcext:value-type="error"`.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum ValueType {
-    Float,
-    Percentage,
-    Currency,
-    Date,
-    Time,
-    Boolean,
-    String,
-    Void,
-    /// LibreOffice's error result of a formula; the error text is the cell's text.
-    Error,
-}
-
-impl ValueType {
-    pub(crate) fn parse(s: &str) -> Option<ValueType> {
-        Some(match s {
-            "float" => ValueType::Float,
-            "percentage" => ValueType::Percentage,
-            "currency" => ValueType::Currency,
-            "date" => ValueType::Date,
-            "time" => ValueType::Time,
-            "boolean" => ValueType::Boolean,
-            "string" => ValueType::String,
-            "void" => ValueType::Void,
-            "error" => ValueType::Error,
-            _ => return None,
-        })
-    }
-}
+pub use nodalia_sheet::ods::{ValueType, duration_days};
 
 /// One `table:table-cell` or `table:covered-table-cell`.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -70,23 +40,7 @@ impl Cell {
     /// `None` when the type's value is missing or unreadable, or the cell is a formula without a
     /// cached result: the caller decides what to show (the text, [`Cell::raw`]).
     pub fn value(&self) -> Option<Value> {
-        let raw = self.raw.as_deref();
-        match self.value_type {
-            Some(ValueType::Float | ValueType::Percentage | ValueType::Currency) => {
-                raw.and_then(|s| s.trim().parse::<f64>().ok()).filter(|n| n.is_finite()).map(Value::Number)
-            }
-            Some(ValueType::Boolean) => match raw {
-                Some("true" | "1") => Some(Value::Bool(true)),
-                Some("false" | "0") => Some(Value::Bool(false)),
-                _ => None,
-            },
-            Some(ValueType::String) if raw.is_some() || self.paragraphs > 0 || self.formula.is_none() => Some(Value::text(raw.unwrap_or(&self.text))),
-            Some(ValueType::Void) if self.formula.is_none() => Some(Value::Empty),
-            Some(ValueType::Date) => raw.and_then(date_serial).map(|(n, _)| Value::Number(n)),
-            Some(ValueType::Time) => raw.and_then(duration_days).map(Value::Number),
-            None if self.formula.is_none() => Some(if self.text.is_empty() { Value::Empty } else { Value::text(self.text.as_str()) }),
-            _ => None,
-        }
+        nodalia_sheet::ods::value(self.value_type, self.raw.as_deref(), &self.text, self.paragraphs != 0, self.formula.is_some(), date_serial)
     }
 }
 
@@ -175,39 +129,6 @@ pub fn date_serial(s: &str) -> Option<(f64, bool)> {
         return None;
     }
     Some((serial + (f64::from(h) * 3600.0 + f64::from(m) * 60.0 + sec) / 86400.0, true))
-}
-
-/// An `office:time-value`, an ISO 8601 duration (`PT36H05M10.5S`, `P2DT1H`, `-PT1H`), in days.
-/// At most 2,958,465 days (the last day spreadsheets count).
-pub fn duration_days(s: &str) -> Option<f64> {
-    let (negative, s) = s.strip_prefix('-').map_or((false, s), |s| (true, s));
-    let mut rest = s.strip_prefix('P')?;
-    let mut total = 0.0;
-    let mut any = false;
-    if let Some((days, tail)) = rest.split_once('D') {
-        total += digits(days)?.parse::<f64>().ok()? * 86400.0;
-        rest = tail;
-        any = true;
-    }
-    if let Some(mut time) = rest.strip_prefix('T') {
-        let mut time_any = false;
-        for (unit, factor) in [('H', 3600.0), ('M', 60.0), ('S', 1.0)] {
-            if let Some((n, tail)) = time.split_once(unit) {
-                let value = if unit == 'S' { decimal(n)? } else { digits(n)?.parse::<f64>().ok()? };
-                total += value * factor;
-                time = tail;
-                time_any = true;
-            }
-        }
-        if !time.is_empty() || !time_any {
-            return None;
-        }
-        any = true;
-    } else if !rest.is_empty() {
-        return None;
-    }
-    let days = total / 86400.0;
-    (any && days.is_finite() && days <= 2_958_465.0).then_some(if negative { -days } else { days })
 }
 
 #[cfg(test)]

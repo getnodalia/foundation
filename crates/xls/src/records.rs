@@ -3,58 +3,24 @@
 
 use crate::Error;
 
-/// `Continue` record type.
-pub(crate) const CONTINUE: u16 = 0x003C;
-/// Characters in one string at most (Excel's cell limit is 32,767; the SST may hold longer).
+pub(crate) use nodalia_sheet::biff8::Record;
+use nodalia_sheet::biff8::{Fault, Stream};
+
 const MAX_CHARS: usize = 1 << 20;
-/// `Continue` records gathered for one record at most.
-const MAX_PARTS: usize = 1 << 16;
 
-/// One record and the payloads of the `Continue` records that follow it.
-pub(crate) struct Record<'a> {
-    pub id: u16,
-    pub parts: Vec<&'a [u8]>,
-}
-
-/// Iterates over the records of a stream starting at `pos`.
-pub(crate) struct Records<'a> {
-    stream: &'a [u8],
-    pos: usize,
-}
+pub(crate) struct Records<'a>(Stream<'a>);
 
 impl<'a> Records<'a> {
     pub fn new(stream: &'a [u8], pos: usize) -> Self {
-        Records { stream, pos }
+        Self(Stream::new(stream, pos))
     }
 
-    fn raw(&mut self) -> Result<Option<(u16, &'a [u8])>, Error> {
-        if self.pos >= self.stream.len() {
-            return Ok(None);
-        }
-        let head = self.stream.get(self.pos..self.pos.saturating_add(4)).ok_or_else(|| Error::Invalid("truncated record header".into()))?;
-        let id = u16::from_le_bytes([head.first().copied().unwrap_or(0), head.get(1).copied().unwrap_or(0)]);
-        let len = usize::from(u16::from_le_bytes([head.get(2).copied().unwrap_or(0), head.get(3).copied().unwrap_or(0)]));
-        let start = self.pos + 4;
-        let data = self.stream.get(start..start.saturating_add(len)).ok_or_else(|| Error::Invalid("truncated record".into()))?;
-        self.pos = start + len;
-        Ok(Some((id, data)))
-    }
-
-    fn peek_id(&self) -> Option<u16> {
-        let h = self.stream.get(self.pos..self.pos.checked_add(2)?)?;
-        Some(u16::from_le_bytes([*h.first()?, *h.get(1)?]))
-    }
-
-    /// The next record with its `Continue` records, or `None` at the end of the stream.
     pub fn next_record(&mut self) -> Result<Option<Record<'a>>, Error> {
-        let Some((id, data)) = self.raw()? else { return Ok(None) };
-        let mut parts = vec![data];
-        while self.peek_id() == Some(CONTINUE) && parts.len() < MAX_PARTS {
-            if let Some((_, more)) = self.raw()? {
-                parts.push(more);
-            }
-        }
-        Ok(Some(Record { id, parts }))
+        self.0.read().map_err(|why| match why {
+            Fault::Header => Error::Invalid("truncated record header".into()),
+            Fault::Payload => Error::Invalid("truncated record".into()),
+            Fault::Fragments => Error::TooLarge("too many BIFF continuation records".into()),
+        })
     }
 }
 
