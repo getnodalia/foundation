@@ -69,9 +69,18 @@ impl<R: Read> Bits<R> {
 struct Output {
     data: Vec<u8>,
     limit: usize,
+    prefix: bool,
 }
 
 impl Output {
+    fn complete(&self) -> bool {
+        self.prefix && self.data.len() == self.limit
+    }
+
+    fn chunk(&self, count: usize) -> usize {
+        if self.prefix { count.min(self.limit - self.data.len()) } else { count }
+    }
+
     fn space(&mut self, count: usize) -> Result<(), Error> {
         if count > self.limit - self.data.len() {
             return Err(Error::Limit);
@@ -91,8 +100,9 @@ impl Output {
             return Err(Error::Invalid);
         }
         let start = self.data.len();
-        self.space(len.into())?;
-        self.data.resize(start + usize::from(len), 0);
+        let count = self.chunk(len.into());
+        self.space(count)?;
+        self.data.resize(start + count, 0);
         bits.input.read_exact(&mut self.data[start..])?;
         Ok(())
     }
@@ -101,6 +111,7 @@ impl Output {
         if distance == 0 || distance > self.data.len() {
             return Err(Error::Invalid);
         }
+        let count = self.chunk(count);
         self.space(count)?;
         // Recompute the source on each step. An overlapping match repeats
         // bytes just emitted, including runs with a distance of one.
@@ -113,6 +124,9 @@ impl Output {
 
     fn compressed<R: Read>(&mut self, bits: &mut Bits<R>, literals: &Tree, distances: &Tree) -> Result<(), Error> {
         loop {
+            if self.complete() {
+                return Ok(());
+            }
             match literals.symbol(bits)? {
                 byte @ 0..=255 => {
                     self.space(1)?;
@@ -158,10 +172,24 @@ pub fn read_zip_member(input: impl Read, declared: u64, limit: u64, crc: u32) ->
     if declared > limit {
         return Err(Error::Limit);
     }
+    decode(input, declared, Some(crc))
+}
+
+/// Read exactly the first `wanted` bytes of a raw DEFLATE entry for signature sniffing.
+///
+/// The caller must bound the compressed input to the entry and check its declared
+/// size and remaining output budget before calling. This may stop inside a match
+/// or stored block. It does not validate the remainder, final size or checksum.
+/// Use [`read_zip_member`] when consuming the entry itself.
+pub fn read_zip_prefix(input: impl Read, wanted: usize) -> Result<Vec<u8>, Error> {
+    decode(input, wanted as u64, None)
+}
+
+fn decode(input: impl Read, declared: u64, checksum: Option<u32>) -> Result<Vec<u8>, Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
-    let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX) };
+    let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX), prefix: checksum.is_none() };
     let mut cached = None;
-    loop {
+    while !out.complete() {
         let last = bits.take(1)? != 0;
         match bits.take(2)? {
             0 => out.stored(&mut bits)?,
@@ -182,13 +210,13 @@ pub fn read_zip_member(input: impl Read, declared: u64, limit: u64, crc: u32) ->
             break;
         }
     }
-    if !bits.input.fill_buf()?.is_empty() {
+    if checksum.is_some() && !bits.input.fill_buf()?.is_empty() {
         return Err(Error::Invalid);
     }
     if out.data.len() as u64 != declared {
         return Err(Error::Size);
     }
-    if crc32(&out.data) != crc {
+    if checksum.is_some_and(|crc| crc32(&out.data) != crc) {
         return Err(Error::Checksum);
     }
     Ok(out.data)
