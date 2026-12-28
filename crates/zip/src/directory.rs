@@ -1,7 +1,7 @@
 use std::borrow::Cow;
 use std::collections::HashMap;
 
-use super::Error;
+use super::{DuplicatePolicy, Error};
 
 fn bad() -> Error {
     Error::NotZip("invalid ZIP directory".into())
@@ -216,7 +216,9 @@ pub(super) struct Index<'a> {
 }
 
 impl<'a> Index<'a> {
-    pub(super) fn load(data: &'a [u8], limit: u64) -> Result<Self, Error> {
+    pub(super) fn load(data: &'a [u8], limit: u64, policy: DuplicatePolicy) -> Result<Self, Error> {
+        use std::collections::hash_map::Entry as Slot;
+
         let dir = locate(data, limit)?;
         let mut rest = &data[dir.start..dir.end];
         let mut by_name = HashMap::new();
@@ -224,11 +226,19 @@ impl<'a> Index<'a> {
         let mut duplicates = false;
         for _ in 0..dir.count {
             let item = member(&mut rest)?;
-            if let std::collections::hash_map::Entry::Vacant(slot) = by_name.entry(item.name.clone()) {
-                slot.insert(entries.len());
-                entries.push(item);
-            } else {
-                duplicates = true;
+            match by_name.entry(item.name.clone()) {
+                Slot::Vacant(slot) => {
+                    slot.insert(entries.len());
+                    entries.push(item);
+                }
+                Slot::Occupied(slot) => {
+                    duplicates = true;
+                    match policy {
+                        DuplicatePolicy::Reject => return Err(Error::NotZip("duplicate ZIP member".into())),
+                        DuplicatePolicy::Last => entries[*slot.get()] = item,
+                        DuplicatePolicy::First => {}
+                    }
+                }
             }
         }
         if !rest.is_empty() {
