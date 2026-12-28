@@ -42,3 +42,15 @@ code pages, CRC and inflater. No platform codecs or external archive libraries.
 
 Run cargo test -p nodalia-zip --all-features in the crates workspace. Tests include
 a synthetic non-seekable Python zipfile stream and a 65,536-entry ZIP64 archive.
+
+For the bidirectional Python compatibility test, run these from crates:
+
+```sh
+cargo build --locked --release -p nodalia-zip --example repack
+python3 zip/tests/interop.py target/release/examples/repack
+```
+
+The Python standard library supplies the original archive and verifies each
+decoded part, its CRC, name, order and method at all ten levels. The probe
+uses synthetic inputs, writes no extracted files and requires no production
+dependency. The size report describes only these examples.

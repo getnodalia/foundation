@@ -89,6 +89,12 @@ jobs:
           cargo test --locked --workspace --all-features
           cargo clippy --locked --workspace --all-features --target wasm32-unknown-unknown -- -D warnings
           cargo test --locked -p nodalia-web-api -p nodalia-web-host --target wasm32-unknown-unknown
+      - name: ZIP interchange with Python
+        working-directory: crates
+        run: |
+          set -euo pipefail
+          cargo build --locked --release -p nodalia-zip --example repack
+          python3 zip/tests/interop.py target/release/examples/repack
       - name: Black-box tests
         run: |
           set -euo pipefail
