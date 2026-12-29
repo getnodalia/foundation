@@ -15,8 +15,9 @@ nodalia-xml = { workspace = true }
 quick-xml = { version = "0.41", default-features = false }
 # Probing and bounding raster images embedded in a parsed tree (`tree`).
 nodalia-image-codecs = { workspace = true, optional = true }
-# SVGZ (gzip), pure-Rust backend.
-flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+# Multi-member SVGZ with a single bounded output budget.
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "2f542886d99919d89a8a5cb36d4bb2ea21eea70a", version = "=1.0.0" }
+nodalia-gzip = { git = "https://github.com/getnodalia/foundation", rev = "2f542886d99919d89a8a5cb36d4bb2ea21eea70a", version = "=1.0.0" }
 kurbo = { workspace = true }
 roxmltree = "0.21.2"
 thiserror = { workspace = true }
