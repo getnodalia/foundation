@@ -150,16 +150,17 @@ que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pr
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
 | `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee R2000 y pocas entidades, sin conectar |
 | `indd` (InDesign) | por crear | Pliego | Pendiente |
-| `egui`, el motor de interfaz (oleada 4) | Nodalia UI (Nodui) | Las apps con interfaz egui | En desarrollo |
+| `egui`, el motor de interfaz (oleada 4) | NodUI | Las apps con interfaz egui | En desarrollo |
 
 El núcleo geométrico es el trabajo más largo (meses o años). Las librerías de la oleada 2 siguen la
 misma regla: una sola reescritura para todas las apps que la usan (por ejemplo `nodalia-dxf`, en
 Forja, Pluma y Vortia).
 
-### Oleada 4: Nodalia UI sin egui
+### Oleada 4: NodUI sin egui
 
-La lleva el trabajo de Nodalia UI, pieza a pieza sobre `nodalia-ui-core`. Su detalle está en
-`docs/framework/` del repositorio `nodalia-ui`.
+NodUI sustituye los componentes de egui pieza a pieza sobre `nodalia-ui-core`. El plan se encuentra en
+[el repositorio de NodUI](https://github.com/getnodalia/nodui). Los informes conservan el identificador
+`nodalia-ui` para poder comparar las mediciones anteriores.
 
 ### Oleada 5: las apps, módulo a módulo
 
