@@ -7,7 +7,7 @@ use std::io::{self, BufRead, BufReader, Read};
 mod codes;
 mod gzip;
 use codes::{Tree, dynamic, fixed};
-pub use gzip::{GzDecoder, ZlibDecoder, read_gzip_members};
+pub use gzip::{GzDecoder, GzipFeed, ZlibDecoder, read_gzip_members};
 
 /// A member could not be decoded and verified.
 #[derive(Debug)]
