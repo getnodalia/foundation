@@ -4,6 +4,9 @@
 use super::{Bits, Error, FIXED, Output, Tree, crc32, dynamic, extend_crc32};
 use std::io::{self, BufRead, BufReader, Read};
 
+mod feed;
+pub use feed::GzipFeed;
+
 const WINDOW: usize = 32768;
 const BATCH: usize = 32768;
 // At most one match can span the last requested byte.
@@ -137,7 +140,7 @@ impl<R: Read> GzDecoder<R> {
 
     // Keep at least one history window, compacting only once per batch even
     // for callers reading one byte at a time.
-    fn fill(&mut self, wanted: usize) -> Result<(), Error> {
+    fn fill(&mut self, wanted: usize, ready: impl Fn(&State, &BufReader<R>) -> bool) -> Result<(), Error> {
         if self.cursor >= WINDOW + BATCH {
             let start = self.cursor - WINDOW;
             self.history.data.copy_within(start.., 0);
@@ -145,7 +148,7 @@ impl<R: Read> GzDecoder<R> {
             self.cursor = WINDOW;
         }
         let end = self.cursor + wanted.min(WINDOW + BATCH - self.cursor);
-        while self.history.data.len() < end {
+        while self.history.data.len() < end && ready(&self.state, &self.bits.input) {
             match &mut self.state {
                 State::Header => {
                     match self.check {
@@ -212,7 +215,7 @@ impl<R: Read> Read for GzDecoder<R> {
             if let State::Failed(error) = &mut self.state {
                 return Err(error.take().unwrap_or_else(|| io::ErrorKind::InvalidData.into()));
             }
-            if let Err(failure) = self.fill(dst.len()) {
+            if let Err(failure) = self.fill(dst.len(), |_, _| true) {
                 let error = match failure {
                     Error::Input(error) => error,
                     other => io::Error::new(io::ErrorKind::InvalidData, other),
