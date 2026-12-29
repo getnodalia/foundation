@@ -11,5 +11,6 @@ repository.workspace = true
 workspace = true
 
 [dependencies]
-nodalia-inflate = { path = "../inflate" }
-nodalia-zlib = { path = "../zlib" }
+# Consumers on the existing ZIP revision share its compression crates.
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "83bee0628092e499c8a262cfd37320ba5d55ef10", version = "=1.0.0" }
+nodalia-zlib = { git = "https://github.com/getnodalia/foundation", rev = "83bee0628092e499c8a262cfd37320ba5d55ef10", version = "=1.0.0" }

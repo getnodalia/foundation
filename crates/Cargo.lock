@@ -523,6 +523,11 @@ name = "nodalia-deflate"
 version = "1.0.0"
 
 [[package]]
+name = "nodalia-deflate"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10#83bee0628092e499c8a262cfd37320ba5d55ef10"
+
+[[package]]
 name = "nodalia-docpath"
 version = "1.0.0"
 
@@ -540,8 +545,8 @@ dependencies = [
 name = "nodalia-gzip"
 version = "1.0.0"
 dependencies = [
- "nodalia-deflate",
- "nodalia-inflate",
+ "nodalia-deflate 1.0.0",
+ "nodalia-inflate 1.0.0",
 ]
 
 [[package]]
@@ -571,12 +576,17 @@ name = "nodalia-inflate"
 version = "1.0.0"
 
 [[package]]
+name = "nodalia-inflate"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10#83bee0628092e499c8a262cfd37320ba5d55ef10"
+
+[[package]]
 name = "nodalia-pluma-format"
 version = "1.0.0"
 dependencies = [
  "nodalia-base64",
  "nodalia-gzip",
- "nodalia-inflate",
+ "nodalia-inflate 1.0.0",
  "serde",
  "serde_json",
  "thiserror",
@@ -586,8 +596,8 @@ dependencies = [
 name = "nodalia-raster"
 version = "1.0.0"
 dependencies = [
- "nodalia-inflate",
- "nodalia-zlib",
+ "nodalia-inflate 1.0.0 (git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10)",
+ "nodalia-zlib 1.0.0 (git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10)",
 ]
 
 [[package]]
@@ -627,16 +637,25 @@ name = "nodalia-zip"
 version = "1.0.0"
 dependencies = [
  "nodalia-codepage",
- "nodalia-deflate",
- "nodalia-inflate",
+ "nodalia-deflate 1.0.0",
+ "nodalia-inflate 1.0.0",
 ]
 
 [[package]]
 name = "nodalia-zlib"
 version = "1.0.0"
 dependencies = [
- "nodalia-deflate",
- "nodalia-inflate",
+ "nodalia-deflate 1.0.0",
+ "nodalia-inflate 1.0.0",
+]
+
+[[package]]
+name = "nodalia-zlib"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10#83bee0628092e499c8a262cfd37320ba5d55ef10"
+dependencies = [
+ "nodalia-deflate 1.0.0 (git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10)",
+ "nodalia-inflate 1.0.0 (git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10)",
 ]
 
 [[package]]
