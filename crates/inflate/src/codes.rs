@@ -7,6 +7,7 @@ pub(super) struct Tree {
     counts: [u16; 16],
     symbols: [u16; 288],
     depth: usize,
+    shortest: u8,
 }
 
 enum Alphabet {
@@ -17,12 +18,13 @@ enum Alphabet {
 
 impl Tree {
     fn new(widths: &[u8], alphabet: Alphabet) -> Result<Self, Error> {
-        let mut tree = Self { counts: [0; 16], symbols: [0; 288], depth: 0 };
+        let mut tree = Self { counts: [0; 16], symbols: [0; 288], depth: 0, shortest: 16 };
         for &width in widths {
             let width = usize::from(width);
             if width > 0 {
                 *tree.counts.get_mut(width).ok_or(Error::Invalid)? += 1;
                 tree.depth = tree.depth.max(width);
+                tree.shortest = tree.shortest.min(width as u8);
             }
         }
         let mut slots = 1usize;
@@ -50,15 +52,23 @@ impl Tree {
 
     pub(super) fn symbol<R: Read>(&self, bits: &mut Bits<R>) -> Result<u16, Error> {
         let mut skip = 0;
-        let mut offset = 0;
-        for len in 1..=self.depth {
-            offset = 2 * offset + usize::from(bits.take(1)?);
+        if self.depth == 0 {
+            return Err(Error::Invalid);
+        }
+        // Every symbol requires at least this many bits. Read them together
+        // without looking into the next record, even on a short final code.
+        let first = self.shortest;
+        let mut offset = usize::from(bits.take(first)?.reverse_bits() >> (16 - first));
+        for len in usize::from(first)..=self.depth {
             let count = usize::from(self.counts[len]);
             if offset < count {
                 return Ok(self.symbols[skip + offset]);
             }
+            if len == self.depth {
+                break;
+            }
             skip += count;
-            offset -= count;
+            offset = 2 * (offset - count) + usize::from(bits.take(1)?);
         }
         Err(Error::Invalid)
     }
@@ -117,5 +127,33 @@ mod tests {
         assert!(Tree::new(&[1], Alphabet::Literals).is_ok());
         assert!(Tree::new(&[0], Alphabet::Distances).is_ok());
         assert!(Tree::new(&[0], Alphabet::Literals).is_err());
+    }
+
+    #[test]
+    fn fixed_symbols_consume_only_their_own_bits() -> Result<(), Error> {
+        let (lit, dist) = fixed()?;
+        // RFC 1951 section 3.2.6. A second code may already be buffered.
+        for value in 0u16..288 {
+            let (code, len) = match value {
+                0..=143 => (48 + value, 8),
+                144..=255 => (400 + value - 144, 9),
+                256..=279 => (value - 256, 7),
+                _ => (192 + value - 280, 8),
+            };
+            for following in 0u16..32 {
+                let both = (code << 5) | following;
+                let word = u32::from(both.reverse_bits() >> (16 - len - 5));
+                let mut bits = Bits { input: std::io::BufReader::new(std::io::empty()), word, left: len + 5 };
+                assert_eq!(lit.symbol(&mut bits)?, value);
+                assert_eq!(bits.left, 5);
+                assert_eq!(dist.symbol(&mut bits)?, following);
+                assert_eq!(bits.left, 0);
+            }
+        }
+        let empty = Tree::new(&[0], Alphabet::Distances)?;
+        let mut bits = Bits { input: std::io::BufReader::new(std::io::empty()), word: 1, left: 1 };
+        assert!(matches!(empty.symbol(&mut bits), Err(Error::Invalid)));
+        assert_eq!(bits.left, 1);
+        Ok(())
     }
 }
