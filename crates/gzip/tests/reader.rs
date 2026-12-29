@@ -93,3 +93,45 @@ fn prefix_limit_does_not_consume_or_validate_the_trailer() -> io::Result<()> {
     assert!(reader.read_to_end(&mut Vec::new()).is_err());
     Ok(())
 }
+
+#[test]
+fn truncated_stored_prefix_is_independent_of_read_size() {
+    for cut in 15..=24 {
+        for size in [1, 4, 256, 65536] {
+            let mut reader = GzDecoder::new(&SAMPLE[..cut]);
+            let mut buf = vec![0; size];
+            let mut got = Vec::new();
+            while let Ok(n) = reader.read(&mut buf) {
+                assert_ne!(n, 0, "missing trailer must fail");
+                got.extend_from_slice(&buf[..n]);
+            }
+            assert_eq!(got, &SAMPLE[15..cut]);
+            assert!(reader.read(&mut [0]).is_err());
+        }
+    }
+}
+
+#[test]
+fn incomplete_huffman_prefix_survives_a_large_read() -> io::Result<()> {
+    let source = b"document prefix, followed by many other fields ".repeat(17);
+    let mut member = Vec::new();
+    let mut writer = Gz::new(&mut member)?;
+    writer.write_all(&source)?;
+    writer.finish()?;
+    assert_ne!(member[10] & 6, 0);
+    for cut in 10..member.len() {
+        let partial = |size| -> io::Result<Vec<u8>> {
+            let mut reader = GzDecoder::new(&member[..cut]);
+            let mut out = Vec::new();
+            let mut buf = vec![0; size];
+            while let Ok(n) = reader.read(&mut buf) {
+                assert_ne!(n, 0);
+                out.extend_from_slice(&buf[..n]);
+            }
+            assert!(source.starts_with(&out));
+            Ok(out)
+        };
+        assert_eq!(partial(1)?, partial(4096)?, "cut {cut}");
+    }
+    Ok(())
+}
