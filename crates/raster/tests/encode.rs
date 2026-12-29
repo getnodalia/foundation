@@ -1,6 +1,6 @@
 //! Check PNG framing, channel conversion and colour declarations.
 use nodalia_inflate::read_zlib_member;
-use nodalia_raster::encode::{Color, premultiplied_rgba8};
+use nodalia_raster::encode::{Color, mapped_rgba8, premultiplied_rgba8, rgba8};
 use nodalia_raster::filters::FilterError;
 use nodalia_raster::png::chunks;
 
@@ -45,4 +45,43 @@ fn colors_precede_data_and_profile_is_lossless() -> Result<(), FilterError> {
     let png = premultiplied_rgba8(1, 1, &[0; 4], Color::Srgb)?;
     assert_eq!(chunks(&png).nth(1), Some((b"sRGB".as_slice(), [0].as_slice())));
     Ok(())
+}
+
+#[test]
+fn straight_samples_keep_hidden_rgb_and_partial_alpha() -> Result<(), FilterError> {
+    for px in [[222, 17, 198, 0], [187, 230, 128, 1], [9, 10, 11, 255]] {
+        let png = rgba8(1, 1, &px, Color::Untagged)?;
+        let data = chunks(&png).find(|(k, _)| *k == b"IDAT").map(|(_, data)| data).unwrap_or_default();
+        assert_eq!(read_zlib_member(data, 5, 5).ok(), Some([&[0][..], &px].concat()));
+    }
+    Ok(())
+}
+
+#[test]
+fn mapped_pixels_visit_once_in_order_and_match_borrowed_samples() -> Result<(), FilterError> {
+    let source: Vec<u32> = (0..257 * 31).map(|i: u32| i.wrapping_mul(123456789)).collect();
+    let packed: Vec<_> = source.iter().flat_map(|i| i.to_le_bytes()).collect();
+    let mut count = 0;
+    let png = mapped_rgba8(257, 31, &source, Color::Srgb, |pixel| {
+        assert_eq!(*pixel, source[count]);
+        count += 1;
+        pixel.to_le_bytes()
+    })?;
+    assert_eq!(count, source.len());
+    assert_eq!(png, rgba8(257, 31, &packed, Color::Srgb)?);
+    Ok(())
+}
+
+#[test]
+fn malformed_input_never_calls_the_converter() {
+    let mut calls = 0;
+    for (w, h) in [(0, 1), (1, 0), (2, 2), (1, 3), (1, 1), (u32::MAX, u32::MAX)] {
+        let png = mapped_rgba8(w, h, &[1, 2], Color::Untagged, |_| {
+            calls += 1;
+            [0; 4]
+        });
+        assert_eq!(png, Err(FilterError::Geometry));
+        assert_eq!(rgba8(w, h, &[0; 8], Color::Untagged), Err(FilterError::Geometry));
+    }
+    assert_eq!(calls, 0);
 }

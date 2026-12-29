@@ -1,7 +1,7 @@
-//! Non-interlaced RGBA8 PNG export from a premultiplied rendering surface.
-//! Unpremultiply into the scanline workspace instead of cloning the surface.
+//! Non-interlaced PNG export. Borrow straight samples directly or convert
+//! a rendered surface into the scanline workspace without cloning it.
 
-use crate::filters::{FilterError, filter_generated_rows};
+use crate::filters::{FilterError, filter_generated_rows, filter_rows};
 use nodalia_inflate::{crc32, extend_crc32};
 
 /// Colour tags for a rendered PNG, written before any image data.
@@ -50,29 +50,77 @@ fn color_chunks(out: &mut Vec<u8>, color: Color<'_>) -> Result<(), FilterError> 
     Ok(())
 }
 
-fn straighten(src: &[u8], dst: &mut [u8]) {
-    for (&[r, g, b, a], pixel) in src.as_chunks::<4>().0.iter().zip(dst.as_chunks_mut::<4>().0) {
-        *pixel = match a {
-            0 => [0; 4],
-            255 => [r, g, b, a],
-            _ => {
-                let alpha = u32::from(a);
-                let un = |v| ((u32::from(v) * 255 + alpha / 2) / alpha).min(255) as u8;
-                [un(r), un(g), un(b), a]
-            }
-        };
+fn straighten(&[r, g, b, a]: &[u8; 4]) -> [u8; 4] {
+    match a {
+        0 => [0; 4],
+        255 => [r, g, b, a],
+        _ => {
+            let alpha = u32::from(a);
+            let un = |v| ((u32::from(v) * 255 + alpha / 2) / alpha).min(255) as u8;
+            [un(r), un(g), un(b), a]
+        }
     }
 }
 
-/// Encode exactly width × height premultiplied RGBA pixels in row order.
-/// Reject invalid dimensions or length before allocating any row buffers.
-/// Fully transparent pixels become transparent black. The compressor spans
-/// all rows and IDAT chunks, retaining no second full pixel surface.
+/// Encode a premultiplied RGBA surface in row order. Fully transparent
+/// pixels become transparent black. For straight samples use [`rgba8`].
 pub fn premultiplied_rgba8(width: u32, height: u32, pixels: &[u8], color: Color<'_>) -> Result<Vec<u8>, FilterError> {
-    let stride = (width as usize).checked_mul(4).ok_or(FilterError::Geometry)?;
-    if width == 0 || height == 0 || width > i32::MAX as u32 || height > i32::MAX as u32 || stride.checked_mul(height as usize) != Some(pixels.len()) {
+    let (pixels, tail) = pixels.as_chunks::<4>();
+    if !tail.is_empty() {
         return Err(FilterError::Geometry);
     }
+    mapped_rgba8(width, height, pixels, color, straighten)
+}
+
+/// Encode packed, straight RGBA8 bytes. The exact length must match the
+/// dimensions. Even RGB beneath zero alpha survives a round trip.
+pub fn rgba8(width: u32, height: u32, pixels: &[u8], color: Color<'_>) -> Result<Vec<u8>, FilterError> {
+    let stride = checked_stride(width, height, pixels.len())?;
+    write(width, height, color, |emit| filter_rows(pixels, stride, 4, emit))
+}
+
+/// Convert one source element per pixel to straight RGBA8 in row order.
+/// Dimensions and length are checked before the first call to `convert`.
+/// Four temporary rows suffice regardless of the image height.
+pub fn mapped_rgba8<T>(
+    width: u32,
+    height: u32,
+    pixels: &[T],
+    color: Color<'_>,
+    mut convert: impl FnMut(&T) -> [u8; 4],
+) -> Result<Vec<u8>, FilterError> {
+    let len = pixels.len().checked_mul(4).ok_or(FilterError::Geometry)?;
+    let stride = checked_stride(width, height, len)?;
+    let w = width as usize;
+    write(width, height, color, |emit| {
+        filter_generated_rows(
+            height as usize,
+            stride,
+            4,
+            |y, row| {
+                for (dst, src) in row.as_chunks_mut::<4>().0.iter_mut().zip(&pixels[y * w..(y + 1) * w]) {
+                    *dst = convert(src);
+                }
+            },
+            emit,
+        )
+    })
+}
+
+fn checked_stride(width: u32, height: u32, len: usize) -> Result<usize, FilterError> {
+    let stride = (width as usize).checked_mul(4).ok_or(FilterError::Geometry)?;
+    if width == 0 || height == 0 || width > i32::MAX as u32 || height > i32::MAX as u32 || stride.checked_mul(height as usize) != Some(len) {
+        return Err(FilterError::Geometry);
+    }
+    Ok(stride)
+}
+
+fn write(
+    width: u32,
+    height: u32,
+    color: Color<'_>,
+    filter: impl FnOnce(&mut dyn FnMut(u8, &[u8])) -> Result<(), FilterError>,
+) -> Result<Vec<u8>, FilterError> {
     let mut out = b"\x89PNG\r\n\x1a\n".to_vec();
     let mut header = [0; 13];
     header[..4].copy_from_slice(&width.to_be_bytes());
@@ -89,19 +137,13 @@ pub fn premultiplied_rgba8(width: u32, height: u32, pixels: &[u8], color: Color<
         }
         pending.clear();
     };
-    filter_generated_rows(
-        height as usize,
-        stride,
-        4,
-        |y, row| straighten(&pixels[y * stride..(y + 1) * stride], row),
-        |tag, row| {
-            encoder.push(&mut pending, &[tag]);
-            encoder.push(&mut pending, row);
-            if pending.len() >= LIMIT {
-                flush(&mut pending);
-            }
-        },
-    )?;
+    filter(&mut |tag, row| {
+        encoder.push(&mut pending, &[tag]);
+        encoder.push(&mut pending, row);
+        if pending.len() >= LIMIT {
+            flush(&mut pending);
+        }
+    })?;
     encoder.finish(&mut pending);
     flush(&mut pending);
     chunk(&mut out, b"IEND", &[]);
