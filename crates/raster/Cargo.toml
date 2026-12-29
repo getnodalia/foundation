@@ -12,3 +12,4 @@ workspace = true
 
 [dependencies]
 nodalia-inflate = { path = "../inflate" }
+nodalia-zlib = { path = "../zlib" }

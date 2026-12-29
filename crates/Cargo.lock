@@ -587,6 +587,7 @@ name = "nodalia-raster"
 version = "1.0.0"
 dependencies = [
  "nodalia-inflate",
+ "nodalia-zlib",
 ]
 
 [[package]]

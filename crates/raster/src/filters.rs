@@ -36,15 +36,27 @@ fn consider<'a>(tag: u8, choice: &mut (u64, u8), best: &mut &'a mut [u8], work: 
 /// sub-byte pixels. A caller can feed each borrowed result into a compressor.
 /// Minimize the sum of absolute signed residuals, keeping the lowest tag on
 /// ties. The two scratch rows are reused across the pass.
-pub fn filter_rows(bytes: &[u8], stride: usize, distance: usize, mut emit: impl FnMut(u8, &[u8])) -> Result<(), FilterError> {
-    if !valid_stride(stride, distance) || !bytes.len().is_multiple_of(stride) {
+pub fn filter_rows(bytes: &[u8], stride: usize, distance: usize, emit: impl FnMut(u8, &[u8])) -> Result<(), FilterError> {
+    filter_band(bytes, None, stride, distance, emit)
+}
+
+/// Filter a band independently, using the last unfiltered scanline of the
+/// previous band for prediction. Pass None for the first band in each pass.
+/// The result is identical to filtering the contiguous pass with [`filter_rows`].
+pub fn filter_band<'a>(
+    bytes: &'a [u8],
+    mut previous: Option<&'a [u8]>,
+    stride: usize,
+    distance: usize,
+    mut emit: impl FnMut(u8, &[u8]),
+) -> Result<(), FilterError> {
+    if previous.is_some_and(|p| p.len() != stride) || !valid_stride(stride, distance) || !bytes.len().is_multiple_of(stride) {
         return Err(FilterError::Geometry);
     }
     if bytes.is_empty() {
         return Ok(());
     }
     let mut scratch = reserve_rows(stride, 2)?;
-    let mut previous = None;
     for row in bytes.chunks_exact(stride) {
         filter_line(row, previous.replace(row), distance, &mut scratch, &mut emit);
     }
