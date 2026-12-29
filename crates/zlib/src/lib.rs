@@ -41,18 +41,22 @@ impl Encoder {
     }
 
     /// End the stream and append the big-endian Adler-32 trailer.
-    pub fn finish(mut self, out: &mut Vec<u8>) {
+    pub fn finish(self, out: &mut Vec<u8>) {
+        self.finish_with(out, &[]);
+    }
+
+    /// Finish with a borrowed final band, including it in the trailer checksum.
+    pub fn finish_with(mut self, out: &mut Vec<u8>, bytes: &[u8]) {
         self.start(out);
-        self.inner.finish(out);
-        out.extend_from_slice(&self.checksum.to_be_bytes());
+        let checksum = nodalia_inflate::extend_adler32(self.checksum, bytes);
+        self.inner.finish_with(out, bytes);
+        out.extend_from_slice(&checksum.to_be_bytes());
     }
 }
 
 /// Encode one in-memory resource. No timestamp or metadata is added.
 pub fn compress(data: &[u8], level: u8) -> Vec<u8> {
     let mut buffer = Vec::new();
-    let mut writer = Encoder::new(level);
-    writer.push(&mut buffer, data);
-    writer.finish(&mut buffer);
+    Encoder::new(level).finish_with(&mut buffer, data);
     buffer
 }

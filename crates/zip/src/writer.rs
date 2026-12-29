@@ -81,12 +81,35 @@ impl Writer {
 
     /// Append a member. Input names must be distinct and fit in the ZIP name field.
     pub fn add(&mut self, name: &str, data: &[u8], compression: Compression) -> Result<(), Error> {
-        self.add_with(name, compression, |stream| stream.write_all(data))
+        self.append(name, compression, |out, encoder| {
+            if let Some(encoder) = encoder {
+                encoder.finish_with(out, data);
+            } else {
+                out.extend_from_slice(data);
+            }
+            Ok((data.len() as u64, nodalia_inflate::crc32(data)))
+        })
     }
 
     /// Serialize a member in bounded chunks, rolling back all output and the
     /// reserved name if the producer fails.
     pub fn add_with(&mut self, name: &str, compression: Compression, produce: impl FnOnce(&mut dyn Write) -> io::Result<()>) -> Result<(), Error> {
+        self.append(name, compression, |out, encoder| {
+            let mut sink = Sink { output: out, encoder, crc: 0, size: 0 };
+            produce(&mut sink)?;
+            if let Some(encoder) = sink.encoder {
+                encoder.finish(sink.output);
+            }
+            Ok((sink.size, sink.crc))
+        })
+    }
+
+    fn append(
+        &mut self,
+        name: &str,
+        compression: Compression,
+        write: impl FnOnce(&mut Vec<u8>, Option<Encoder>) -> io::Result<(u64, u32)>,
+    ) -> Result<(), Error> {
         if name.is_empty() || name.len() > usize::from(u16::MAX) || name.contains('\0') {
             return Err(Error::Write("invalid ZIP name".into()));
         }
@@ -104,16 +127,15 @@ impl Writer {
         out.resize(local + 30, 0);
         out.extend_from_slice(name.as_bytes());
         let start = out.len();
-        let mut sink = Sink { output: out, encoder: (method == 8).then(|| Encoder::new(effort)), crc: 0, size: 0 };
-        if let Err(e) = produce(&mut sink) {
-            self.names.remove(name);
-            out.truncate(local);
-            return Err(Error::Write(e.to_string()));
-        }
-        if let Some(encoder) = sink.encoder {
-            encoder.finish(sink.output);
-        }
-        let (size, crc) = (sink.size, sink.crc);
+        let encoder = (method == 8).then(|| Encoder::new(effort));
+        let (size, crc) = match write(out, encoder) {
+            Ok(info) => info,
+            Err(e) => {
+                self.names.remove(name);
+                out.truncate(local);
+                return Err(Error::Write(e.to_string()));
+            }
+        };
         let packed = (out.len() - start) as u64;
         let large = size >= 1 << 31 || packed >= u64::from(u32::MAX);
         let far = local as u64 >= u64::from(u32::MAX);
@@ -209,4 +231,50 @@ pub(super) fn sample(count: u64) -> Vec<u8> {
     let n = data.len();
     data[n - 14..n - 10].fill(0xff);
     data
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{Compression, Error, Writer};
+
+    #[test]
+    fn borrowed_and_streamed_entries_build_the_same_archive() -> Result<(), Error> {
+        let data = b"RGB".repeat(90000);
+        let mut direct = Writer::new();
+        let mut chunks = Writer::new();
+        for (i, method) in [Compression::Stored, Compression::Level(0), Compression::Deflated, Compression::Level(9)].into_iter().enumerate() {
+            for (j, bytes) in [b"".as_slice(), b"hello", data.as_slice()].into_iter().enumerate() {
+                let name = format!("f/{i}/{j}");
+                direct.add(&name, bytes, method)?;
+                chunks.add_with(&name, method, |out| {
+                    for chunk in bytes.chunks(8191) {
+                        out.write_all(chunk)?;
+                    }
+                    Ok(())
+                })?;
+            }
+        }
+        assert!(direct.finish()? == chunks.finish()?);
+        Ok(())
+    }
+
+    #[test]
+    fn failed_stream_can_be_replaced_with_a_borrowed_entry() -> Result<(), Error> {
+        let mut direct = Writer::new();
+        let mut retry = Writer::new();
+        let data = vec![0x78; nodalia_deflate::BLOCK_SIZE + 1];
+        for writer in [&mut direct, &mut retry] {
+            writer.add("first", b"prefix", Compression::Stored)?;
+        }
+        let failed = retry.add_with("second", Compression::Deflated, |out| {
+            out.write_all(&data)?;
+            Err(std::io::Error::other("cancelled"))
+        });
+        assert!(failed.is_err());
+        for writer in [&mut direct, &mut retry] {
+            writer.add("second", b"replacement", Compression::Deflated)?;
+        }
+        assert!(direct.finish()? == retry.finish()?);
+        Ok(())
+    }
 }

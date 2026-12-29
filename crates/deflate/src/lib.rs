@@ -91,6 +91,32 @@ impl<const FILTER: bool> History<FILTER> {
             self.back[slot..slot + first].fill(1);
             self.back[..count - first].fill(1);
             from = stop;
+        } else if end - from >= 96 && (2..=24).contains(&distance) {
+            // Every complete triple inside a long overlapping match also
+            // occurred one period earlier. Even when two triples hash to
+            // the same bucket, their predecessor gaps repeat each period.
+            // Start the chain normally, then update bucket heads using the
+            // final period and overwrite its temporary gaps with the real
+            // ones. Keep wrapping ranges on the scalar path.
+            let stop = end - 2;
+            let slot = from & (self.back.len() - 1);
+            let count = stop - from;
+            if slot + count <= self.back.len() {
+                for i in from..from + distance {
+                    self.insert(data, i);
+                }
+                for i in stop - distance..stop {
+                    self.insert(data, i);
+                }
+                let links = &mut self.back[slot..slot + count];
+                let mut filled = distance;
+                while filled < count {
+                    let n = filled.min(count - filled);
+                    links.copy_within(..n, filled);
+                    filled += n;
+                }
+                from = stop;
+            }
         }
         for i in from..end {
             self.insert(data, i);
@@ -413,23 +439,31 @@ impl Encoder {
         self.input = input;
     }
 
+    // Emit all but the last block directly from the caller's slice once
+    // any partial block from the previous call has been filled.
+    fn push_blocks<'a>(&mut self, out: &mut Vec<u8>, mut data: &'a [u8]) -> &'a [u8] {
+        if !self.input.is_empty() {
+            let (part, tail) = data.split_at(data.len().min(BLOCK - self.input.len()));
+            self.input.extend_from_slice(part);
+            if tail.is_empty() {
+                return tail;
+            }
+            self.drain(out, false);
+            data = tail;
+        }
+        while data.len() > BLOCK {
+            let (whole, tail) = data.split_at(BLOCK);
+            self.emit(out, whole, false);
+            data = tail;
+        }
+        data
+    }
+
     /// Append data. Keep a complete block until another byte arrives, so
     /// splitting the same input across writes leaves the encoded bytes intact.
-    pub fn push(&mut self, out: &mut Vec<u8>, mut data: &[u8]) {
-        while !data.is_empty() {
-            if self.input.len() == BLOCK {
-                self.drain(out, false);
-            }
-            if self.input.is_empty() && data.len() > BLOCK {
-                let (whole, tail) = data.split_at(BLOCK);
-                self.emit(out, whole, false);
-                data = tail;
-            } else {
-                let (part, tail) = data.split_at(data.len().min(BLOCK - self.input.len()));
-                self.input.extend_from_slice(part);
-                data = tail;
-            }
-        }
+    pub fn push(&mut self, out: &mut Vec<u8>, data: &[u8]) {
+        let tail = self.push_blocks(out, data);
+        self.input.extend_from_slice(tail);
     }
 
     /// Change effort at the next byte. An unchanged level is a no-op.
@@ -460,8 +494,19 @@ impl Encoder {
     }
 
     /// Append the final block and byte padding, including for empty streams.
-    pub fn finish(mut self, out: &mut Vec<u8>) {
-        self.drain(out, true);
+    pub fn finish(self, out: &mut Vec<u8>) {
+        self.finish_with(out, &[]);
+    }
+
+    /// Append the final bytes and end the stream. With no pending input
+    /// the entire slice is borrowed, including its last block.
+    pub fn finish_with(mut self, out: &mut Vec<u8>, data: &[u8]) {
+        let tail = self.push_blocks(out, data);
+        if self.input.is_empty() {
+            self.emit(out, tail, true);
+        } else {
+            self.drain(out, true);
+        }
     }
 }
 
@@ -469,9 +514,7 @@ impl Encoder {
 /// Use [Encoder] for chunked input or to drain complete bytes as you go.
 pub fn compress(data: &[u8], level: u8) -> Vec<u8> {
     let mut out = Vec::new();
-    let mut writer = Encoder::new(level);
-    writer.push(&mut out, data);
-    writer.finish(&mut out);
+    Encoder::new(level).finish_with(&mut out, data);
     out
 }
 
@@ -509,6 +552,64 @@ mod tests {
             assert_eq!(bulk.latest, scalar.latest);
             assert_eq!(bulk.seen, scalar.seen);
             assert_eq!(bulk.back, scalar.back);
+        }
+    }
+
+    #[test]
+    fn periodic_match_links_equal_scalar_history() {
+        fn check<const FILTER: bool>(at: usize, period: usize, len: usize, skip: usize) {
+            let end = at + len;
+            let mut data = vec![0; end + 2];
+            for (i, byte) in data[..end].iter_mut().enumerate() {
+                // Repeated triples at several phases exercise shared buckets.
+                *byte = if i % period < 4 { 92 } else { (i % period) as u8 };
+            }
+            let mut bulk = History::<FILTER>::new(data.len());
+            let mut scalar = History::<FILTER>::new(data.len());
+            for i in at - period..at + skip {
+                bulk.insert(&data, i);
+            }
+            bulk.finish_match(&data, at + skip, end, period);
+            for i in at - period..end {
+                scalar.insert(&data, i);
+            }
+            assert_eq!(bulk.latest, scalar.latest);
+            assert_eq!(bulk.seen, scalar.seen);
+            assert_eq!(bulk.back, scalar.back);
+        }
+        for period in 2..=25 {
+            for len in [96, 97, 98, 127, 257, 258] {
+                for skip in [1, 2] {
+                    check::<false>(64, period, len, skip);
+                    check::<true>(WINDOW - 123, period, len, skip);
+                    check::<true>(WINDOW + 1, period, len, skip);
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn final_slice_preserves_partial_and_exact_block_boundaries() {
+        let input: Vec<_> = (0..=255u8).cycle().take(2 * BLOCK + 1).collect();
+        for level in [0, 6] {
+            for len in [0, 1, BLOCK - 1, BLOCK, BLOCK + 1, 2 * BLOCK, input.len()] {
+                let (data, _) = input.split_at(len);
+                let mut expected = Vec::new();
+                let mut encoder = Encoder::new(level);
+                for part in data.chunks(8191) {
+                    encoder.push(&mut expected, part);
+                }
+                encoder.finish(&mut expected);
+                for split in [0, 1, BLOCK - 1, BLOCK, BLOCK + 1, len] {
+                    if split <= len {
+                        let mut out = Vec::new();
+                        let mut encoder = Encoder::new(level);
+                        encoder.push(&mut out, &data[..split]);
+                        encoder.finish_with(&mut out, &data[split..]);
+                        assert!(out == expected, "level {level}, length {len}, split {split}");
+                    }
+                }
+            }
         }
     }
 
