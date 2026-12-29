@@ -220,7 +220,9 @@ impl<R: Read> GzDecoder<R> {
                         State::Dynamic(tables) => tables.as_ref(),
                         _ => FIXED.as_ref().map_err(|_| Error::Invalid)?,
                     };
-                    if self.history.token(&mut self.bits, lit, dist)? {
+                    let before = self.history.data.len();
+                    self.history.buffered(&mut self.bits, lit, dist, end)?;
+                    if self.history.data.len() == before && self.history.token(&mut self.bits, lit, dist)? {
                         self.state = self.next_block();
                     }
                 }
