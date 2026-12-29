@@ -583,6 +583,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-raster"
+version = "1.0.0"
+dependencies = [
+ "nodalia-inflate",
+]
+
+[[package]]
 name = "nodalia-sheet"
 version = "1.0.0"
 
