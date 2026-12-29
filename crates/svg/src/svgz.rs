@@ -6,7 +6,6 @@
 //! both.
 
 use std::borrow::Cow;
-use std::io::Read as _;
 
 use crate::sniff::is_svgz;
 
@@ -37,36 +36,10 @@ pub fn inflate(bytes: &[u8], limit: usize) -> Result<Cow<'_, [u8]>, Error> {
     if !is_svgz(bytes) {
         return if bytes.len() > limit { Err(Error::TooLarge(limit)) } else { Ok(Cow::Borrowed(bytes)) };
     }
-    let mut out = Vec::new();
-    let mut rest = bytes;
-    let mut first = true;
-    while is_svgz(rest) {
-        let kept = out.len();
-        let room = u64::try_from(limit.saturating_sub(kept)).unwrap_or(u64::MAX).saturating_add(1);
-        let mut member = flate2::bufread::GzDecoder::new(rest);
-        // A valid header identifies a member even if its body or trailer is damaged.
-        let recognized = member.header().is_some();
-        let read = member.by_ref().take(room).read_to_end(&mut out);
-        if out.len() > limit {
-            return Err(Error::TooLarge(limit));
-        }
-        match read {
-            Ok(_) => {}
-            Err(e) if first || recognized => return Err(Error::Corrupt(e.to_string())),
-            // Trailing bytes that only start like a member: not part of the file.
-            Err(_) => {
-                out.truncate(kept);
-                break;
-            }
-        }
-        let after = member.into_inner();
-        // Every member read takes bytes; one that takes none would never end.
-        if after.len() >= rest.len() {
-            break;
-        }
-        rest = after;
-        first = false;
-    }
+    let out = nodalia_inflate::read_gzip_prefix(bytes, limit as u64).map_err(|error| match error {
+        nodalia_inflate::Error::Limit => Error::TooLarge(limit),
+        other => Error::Corrupt(other.to_string()),
+    })?;
     if is_svgz(&out) {
         return Err(Error::Nested(out.len()));
     }
@@ -75,11 +48,16 @@ pub fn inflate(bytes: &[u8], limit: usize) -> Result<Cow<'_, [u8]>, Error> {
 
 /// SVG text as SVGZ (gzip).
 pub fn compress(svg: &[u8]) -> Vec<u8> {
-    use std::io::Write as _;
-    let mut gz = flate2::write::GzEncoder::new(Vec::with_capacity(svg.len() / 4), flate2::Compression::default());
-    // Writing to a Vec cannot fail.
-    let _ = gz.write_all(svg);
-    gz.finish().unwrap_or_default()
+    fn encode(svg: &[u8]) -> std::io::Result<Vec<u8>> {
+        use std::io::Write as _;
+        let mut bytes = Vec::with_capacity(svg.len() / 4);
+        let mut gz = nodalia_gzip::Gz::new(&mut bytes)?;
+        gz.write_all(svg)?;
+        gz.finish()?;
+        Ok(bytes)
+    }
+    // A Vec sink cannot fail. Never return partial output on error.
+    encode(svg).unwrap_or_default()
 }
 
 /// SVG text from the bytes of an SVG or SVGZ file: [`inflate`] within `limit`, then [`decode`].
