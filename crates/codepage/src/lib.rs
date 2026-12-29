@@ -13,6 +13,7 @@
 //! ```
 
 pub mod dos;
+pub mod text;
 mod windows;
 
 /// The DOS pages with their own upper half in [`oem_byte`].
@@ -122,10 +123,21 @@ pub fn decode(code_page: u16, bytes: &[u8]) -> String {
 
 /// [`decode`], appending to `out`.
 pub fn decode_into(code_page: u16, bytes: &[u8], out: &mut String) {
+    append(code_page, bytes, out, false);
+}
+
+fn append(code_page: u16, bytes: &[u8], out: &mut String, keep_c1: bool) {
     let table = (code_page != SYMBOL_CODE_PAGE).then(|| upper(code_page));
     out.reserve(bytes.len());
     let push_each = |part: &[u8], out: &mut String| match table {
-        Some(table) => part.iter().for_each(|&b| out.push(if b.is_ascii() { char::from(b) } else { entry(table, b) })),
+        Some(table) => {
+            for &b in part {
+                let c = if b.is_ascii() { char::from(b) } else { entry(table, b) };
+                // Web text assigns C1 controls to unused positions below 0xA0.
+                // Document pages keep the original mapping for those bytes.
+                out.push(if keep_c1 && b < 0xa0 && c == char::REPLACEMENT_CHARACTER { char::from(b) } else { c });
+            }
+        }
         None => part.iter().for_each(|&b| out.push(code_page_byte(SYMBOL_CODE_PAGE, b))),
     };
     // ASCII is UTF-8, so this never takes the fallback.
