@@ -12,8 +12,8 @@ workspace = true
 
 [dependencies]
 nodalia-xml = { workspace = true }
-nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "cbae2ec818311543849bf802280f5a1e4efb43cc", version = "=1.0.0" }
-nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "cbae2ec818311543849bf802280f5a1e4efb43cc", version = "=1.0.0" }
+nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "781e5761a21654dcc54772056ea9e7a0d16f4984", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "781e5761a21654dcc54772056ea9e7a0d16f4984", version = "=1.0.0" }
 thiserror = { workspace = true }
 
 [dev-dependencies]
