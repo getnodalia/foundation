@@ -324,6 +324,19 @@ fn header(reader: &mut impl BufRead) -> Result<(), Error> {
 /// has its own DEFLATE window, header and checksum. Empty input, a truncated
 /// member and non-gzip trailing bytes are errors. Never preallocate from ISIZE.
 pub fn read_gzip_members(input: &[u8], limit: u64) -> Result<Vec<u8>, Error> {
+    members(input, limit, false)
+}
+
+/// Decode consecutive gzip members at the start of a padded document.
+/// The first header is required. After a verified member, bytes that do not
+/// form another valid header are ignored. Once a header is accepted, any
+/// invalid body or trailer fails the whole document. The output limit applies
+/// to the sum of all members. For strict input use [read_gzip_members].
+pub fn read_gzip_prefix(input: &[u8], limit: u64) -> Result<Vec<u8>, Error> {
+    members(input, limit, true)
+}
+
+fn members(input: &[u8], limit: u64, allow_tail: bool) -> Result<Vec<u8>, Error> {
     let mut decoder = GzDecoder::new(input);
     let mut output = Vec::new();
     let mut scratch = [0; 16384];
@@ -350,12 +363,44 @@ pub fn read_gzip_members(input: &[u8], limit: u64) -> Result<Vec<u8>, Error> {
         decoder.check = Check::Gzip { crc: 0, size: 0 };
         decoder.cursor = 0;
         decoder.history.data.clear();
-        decoder.state = State::Header;
+        decoder.state = if allow_tail {
+            // Validate only the header here. Decoder errors after that point
+            // belong to a real member and must never be treated as padding.
+            if header(&mut decoder.bits.input).is_err() {
+                return Ok(output);
+            }
+            State::Block
+        } else {
+            State::Header
+        };
     }
 }
 #[cfg(test)]
 mod tests {
-    use super::{DeflateDecoder, Read, io};
+    use super::{DeflateDecoder, Error, Read, io, read_gzip_members, read_gzip_prefix};
+
+    #[test]
+    fn padded_documents_still_require_complete_members() -> Result<(), Error> {
+        // Python gzip.compress(b"svg", mtime=0).
+        let member = [31, 139, 8, 0, 0, 0, 0, 0, 0, 255, 43, 46, 75, 7, 0, 144, 37, 69, 3, 3, 0, 0, 0];
+        let mut data = member.repeat(2);
+        assert!(read_gzip_prefix(&[], 0).is_err());
+        assert!(read_gzip_prefix(&member[..9], 3).is_err());
+        assert_eq!(read_gzip_members(&data, 6)?, b"svgsvg");
+        assert!(matches!(read_gzip_prefix(&data, 5), Err(Error::Limit)));
+        for tail in [&[0; 20][..], &member[..9], &[31, 139, 255, 255]] {
+            let padded = [data.as_slice(), tail].concat();
+            assert!(read_gzip_members(&padded, 6).is_err());
+            assert_eq!(read_gzip_prefix(&padded, 6)?, b"svgsvg");
+        }
+        // Every truncation following a valid second header is an error.
+        for end in member.len() + 10..data.len() {
+            assert!(read_gzip_prefix(&data[..end], 6).is_err());
+        }
+        data[member.len() + 15] ^= 1;
+        assert!(read_gzip_prefix(&data, 6).is_err());
+        Ok(())
+    }
 
     #[test]
     fn exact_record_requires_end_of_output_and_end_of_input() -> io::Result<()> {
