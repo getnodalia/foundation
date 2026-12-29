@@ -375,14 +375,70 @@ pub fn crc32(bytes: &[u8]) -> u32 {
     extend_crc32(0, bytes)
 }
 
+// Slice k advances one byte through k extra zero bytes. Keep the compact
+// implementation in WebAssembly modules where download size matters.
+#[cfg(not(target_arch = "wasm32"))]
+static CRC_SLICES: [[u32; 256]; 8] = {
+    let mut slices = [CRC_TABLE; 8];
+    let mut k = 1;
+    while k < 8 {
+        let mut i = 0;
+        while i < 256 {
+            let v = slices[k - 1][i];
+            slices[k][i] = (v >> 8) ^ CRC_TABLE[(v & 255) as usize];
+            i += 1;
+        }
+        k += 1;
+    }
+    slices
+};
+
 /// Append bytes to a previously finalized ZIP CRC-32. Start with zero.
 pub fn extend_crc32(previous: u32, bytes: &[u8]) -> u32 {
-    !bytes.iter().fold(!previous, |v, &byte| (v >> 8) ^ CRC_TABLE[usize::from(v as u8 ^ byte)])
+    let mut state = !previous;
+    #[cfg(not(target_arch = "wasm32"))]
+    let bytes = {
+        let (groups, tail) = bytes.as_chunks::<8>();
+        for &[a, b, c, d, e, f, g, h] in groups {
+            let [p, q, r, s] = (state ^ u32::from_le_bytes([a, b, c, d])).to_le_bytes();
+            state = CRC_SLICES[7][usize::from(p)]
+                ^ CRC_SLICES[6][usize::from(q)]
+                ^ CRC_SLICES[5][usize::from(r)]
+                ^ CRC_SLICES[4][usize::from(s)]
+                ^ CRC_SLICES[3][usize::from(e)]
+                ^ CRC_SLICES[2][usize::from(f)]
+                ^ CRC_SLICES[1][usize::from(g)]
+                ^ CRC_SLICES[0][usize::from(h)];
+        }
+        tail
+    };
+    for &byte in bytes {
+        state = (state >> 8) ^ CRC_TABLE[usize::from(state as u8 ^ byte)];
+    }
+    !state
 }
 
 #[cfg(test)]
 mod tests {
-    use super::{Error, Output};
+    use super::{Error, Output, crc32, extend_crc32};
+
+    #[test]
+    fn sliced_crc_matches_the_polynomial_at_all_alignments() {
+        assert_eq!(crc32(b"123456789"), 0xcbf4_3926);
+        let data: Vec<_> = (0..=255u8).cycle().take(524).collect();
+        for start in 0..8 {
+            let mut state = u32::MAX;
+            let bytes = &data[start..];
+            for (i, &byte) in bytes.iter().enumerate() {
+                state ^= u32::from(byte);
+                for _ in 0..8 {
+                    state = (state >> 1) ^ if state & 1 == 0 { 0 } else { 0xedb8_8320 };
+                }
+                let cut = i / 2;
+                assert_eq!(extend_crc32(crc32(&bytes[..cut]), &bytes[cut..=i]), !state);
+            }
+        }
+    }
 
     #[test]
     fn matches_repeat_the_original_period_for_every_length_and_prefix() -> Result<(), Error> {
