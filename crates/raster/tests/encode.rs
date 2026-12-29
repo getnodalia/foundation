@@ -1,6 +1,6 @@
 //! Check PNG framing, channel conversion and colour declarations.
 use nodalia_inflate::read_zlib_member;
-use nodalia_raster::encode::{Color, mapped_rgba8, premultiplied_rgba8, rgba8};
+use nodalia_raster::encode::{Color, Layout, mapped_rgba8, premultiplied_rgba8, rgba8, samples8, samples16};
 use nodalia_raster::filters::FilterError;
 use nodalia_raster::png::chunks;
 
@@ -84,4 +84,31 @@ fn malformed_input_never_calls_the_converter() {
         assert_eq!(rgba8(w, h, &[0; 8], Color::Untagged), Err(FilterError::Geometry));
     }
     assert_eq!(calls, 0);
+}
+
+#[test]
+fn packed_samples_preserve_channels_and_network_byte_order() -> Result<(), FilterError> {
+    for (layout, count, kind) in [(Layout::Gray, 1, 0), (Layout::GrayAlpha, 2, 4), (Layout::Rgb, 3, 2), (Layout::Rgba, 4, 6)] {
+        let bytes = &[0xab, 0x45, 0x67, 0][..count];
+        let words = &[0xabcdu16, 0x4567, 0x6789, 0x0001][..count];
+        let small = samples8(1, 2, layout, &bytes.repeat(2), Color::Untagged)?;
+        let large = samples16(1, 2, layout, &words.repeat(2), Color::Untagged)?;
+        let network: Vec<_> = words.iter().flat_map(|v| v.to_be_bytes()).collect();
+        for (png, depth, row) in [(&small, 8, bytes), (&large, 16, network.as_slice())] {
+            let list: Vec<_> = chunks(png).collect();
+            assert_eq!(list.len(), 3);
+            assert_eq!(&list[0].1[8..], &[depth, kind, 0, 0, 0]);
+            let expected = [&[0][..], row, &[2], &vec![0; row.len()]].concat();
+            assert_eq!(read_zlib_member(list[1].1, expected.len(), expected.len()).ok(), Some(expected));
+        }
+    }
+    Ok(())
+}
+
+#[test]
+fn packed_samples_reject_bad_lengths_and_dimensions() {
+    for (width, height) in [(0, 2), (2, 0), (1, 1), (2, 3), (u32::MAX, u32::MAX)] {
+        assert_eq!(samples8(width, height, Layout::Rgb, &[0; 6], Color::Srgb), Err(FilterError::Geometry));
+        assert_eq!(samples16(width, height, Layout::Rgb, &[0; 6], Color::Srgb), Err(FilterError::Geometry));
+    }
 }
