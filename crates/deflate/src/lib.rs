@@ -40,15 +40,17 @@ impl Bits<'_> {
 
 const WINDOW: usize = 32768;
 
-struct History {
-    latest: Vec<usize>,
+struct History<const FILTER: bool> {
+    latest: Vec<u32>,
+    shift: u32,
+    seen: Vec<u64>,
     back: Vec<u16>,
 }
 
-impl History {
+impl<const FILTER: bool> History<FILTER> {
     fn new(size: usize) -> Self {
         let n = size.clamp(16, WINDOW).next_power_of_two();
-        Self { latest: vec![usize::MAX; n], back: vec![0; n] }
+        Self { latest: vec![u32::MAX; n], shift: 32 - n.ilog2(), seen: if FILTER { vec![0; n / 2] } else { Vec::new() }, back: vec![0; n] }
     }
 
     // Only three-byte prefixes enter the chain. Zero denotes end of chain.
@@ -57,13 +59,42 @@ impl History {
             return 0;
         }
         let key = u32::from_le_bytes([data[at], data[at + 1], data[at + 2], 0]).wrapping_mul(0x9e37_79b1);
-        let bucket = (key >> (32 - self.latest.len().ilog2())) as usize;
-        let old = std::mem::replace(&mut self.latest[bucket], at);
-        let delta = at.wrapping_sub(old);
-        let distance = if old != usize::MAX && delta <= WINDOW { delta } else { 0 };
+        let bucket = (key >> self.shift) as usize;
+        // Positions are relative to one 256 KiB block.
+        let old = std::mem::replace(&mut self.latest[bucket], at as u32);
+        let delta = at.wrapping_sub(old as usize);
+        let distance = if delta <= WINDOW && delta <= at { delta } else { 0 };
         let slot = at & (self.back.len() - 1);
         self.back[slot] = distance as u16;
-        distance
+        if !FILTER {
+            return distance;
+        }
+        // A missing bit proves this prefix has never occurred in the block.
+        // Keep all chain links anyway so a later lookup has the same depth.
+        let word = (key as usize >> 6) & (self.seen.len() - 1);
+        let mask = 1u64 << (key & 63);
+        let found = self.seen[word] & mask;
+        self.seen[word] |= mask;
+        if found == 0 { 0 } else { distance }
+    }
+
+    // A distance-one match repeats a single byte. All internal triples have
+    // the same bucket and a predecessor exactly one byte away. Set the links
+    // together, leaving the two triples crossing the end to normal insertion.
+    fn finish_match(&mut self, data: &[u8], mut from: usize, end: usize, distance: usize) {
+        if distance == 1 && end - from >= 16 {
+            let stop = end - 2;
+            self.insert(data, stop - 1);
+            let slot = from & (self.back.len() - 1);
+            let count = stop - from;
+            let first = count.min(self.back.len() - slot);
+            self.back[slot..slot + first].fill(1);
+            self.back[..count - first].fill(1);
+            from = stop;
+        }
+        for i in from..end {
+            self.insert(data, i);
+        }
     }
 
     fn best(&mut self, data: &[u8], at: usize, depth: usize) -> (usize, usize) {
@@ -76,10 +107,7 @@ impl History {
             }
             let start = at - distance;
             if data[start + best.0] == data[at + best.0] {
-                let mut n = 0;
-                while n < max && data[start + n] == data[at + n] {
-                    n += 1;
-                }
+                let n = common_prefix(&data[start..start + max], &data[at..at + max]);
                 if n > best.0 && (n > 3 || distance <= 4096) {
                     best = (n, distance);
                     if n == max {
@@ -95,6 +123,20 @@ impl History {
         }
         best
     }
+}
+
+// Compare unaligned words safely. Little-endian order puts the earliest
+// differing byte in the lowest nonzero byte, including on big-endian hosts.
+fn common_prefix(left: &[u8], right: &[u8]) -> usize {
+    let (a, tail) = left.as_chunks::<8>();
+    let (b, rest) = right.as_chunks::<8>();
+    for (i, (&x, &y)) in a.iter().zip(b).enumerate() {
+        let diff = u64::from_le_bytes(x) ^ u64::from_le_bytes(y);
+        if diff != 0 {
+            return i * 8 + diff.trailing_zeros() as usize / 8;
+        }
+    }
+    a.len() * 8 + tail.iter().zip(rest).take_while(|(x, y)| x == y).count()
 }
 
 fn length_code(length: u32) -> (usize, u32) {
@@ -119,8 +161,23 @@ fn distance_code(distance: u32) -> (usize, u32) {
 type Item = (u16, u16);
 
 fn parse(data: &[u8], level: u8) -> Vec<Item> {
+    // Broad alphabets often cause long walks through unrelated triples.
+    // The sample only chooses a lookup strategy, never a compression level.
+    if data.len() >= 8192 {
+        let mut alphabet = [false; 256];
+        for &b in &data[..512] {
+            alphabet[usize::from(b)] = true;
+        }
+        if alphabet.iter().filter(|&&b| b).count() >= 192 {
+            return parse_block::<true>(data, level);
+        }
+    }
+    parse_block::<false>(data, level)
+}
+
+fn parse_block<const FILTER: bool>(data: &[u8], level: u8) -> Vec<Item> {
     let depth = 1 << level;
-    let mut history = History::new(data.len());
+    let mut history = History::<FILTER>::new(data.len());
     let mut result = Vec::with_capacity(data.len().min(4096));
     let mut at = 0;
     let mut next = None;
@@ -138,9 +195,7 @@ fn parse(data: &[u8], level: u8) -> Vec<Item> {
             at += 1;
         } else {
             result.push((len as u16, dist as u16));
-            for i in at + 1 + usize::from(look)..at + len {
-                history.insert(data, i);
-            }
+            history.finish_match(data, at + 1 + usize::from(look), at + len, dist);
             at += len;
         }
     }
@@ -423,6 +478,55 @@ pub fn compress(data: &[u8], level: u8) -> Vec<u8> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn word_comparison_stops_at_every_possible_match_end() {
+        let bytes = [0x51; 259];
+        for n in 0..=258 {
+            let mut other = bytes;
+            other[n] ^= 0x80;
+            assert_eq!(common_prefix(&bytes[1..], &other[..258]), n);
+            assert_eq!(common_prefix(&bytes[1..1 + n], &other[..n]), n);
+        }
+    }
+
+    #[test]
+    fn bulk_links_match_scalar_insertions_across_the_window_edge() {
+        let mut data = vec![0x34; WINDOW + 300];
+        let at = WINDOW - 81;
+        let end = at + 258;
+        data[end..end + 2].copy_from_slice(&[21, 92]);
+        for skip in [1, 2] {
+            let mut bulk = History::<true>::new(data.len());
+            let mut scalar = History::<true>::new(data.len());
+            for i in 0..at + skip {
+                bulk.insert(&data, i);
+            }
+            bulk.finish_match(&data, at + skip, end, 1);
+            for i in 0..end {
+                scalar.insert(&data, i);
+            }
+            assert_eq!(bulk.latest, scalar.latest);
+            assert_eq!(bulk.seen, scalar.seen);
+            assert_eq!(bulk.back, scalar.back);
+        }
+    }
+
+    #[test]
+    fn prefix_filter_never_changes_the_match_parse() {
+        let mut value = 17u32;
+        let mut bytes = vec![0; WINDOW * 2 + 257];
+        for (i, byte) in bytes.iter_mut().enumerate() {
+            value ^= value << 13;
+            value ^= value >> 17;
+            value ^= value << 5;
+            *byte = if i % 997 < 90 { 0 } else { value as u8 };
+        }
+        bytes.copy_within(5..5 + 4096, WINDOW + 5);
+        for effort in [1, 4, 6, 9] {
+            assert_eq!(parse_block::<true>(&bytes, effort), parse_block::<false>(&bytes, effort));
+        }
+    }
 
     #[test]
     fn tables_pay_for_their_boundaries() {
