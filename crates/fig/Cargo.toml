@@ -17,11 +17,13 @@ kurbo = { workspace = true }
 serde_json = { workspace = true }
 thiserror = { workspace = true }
 nodalia-zip = { workspace = true }
-# The canvas chunks are deflate or zlib streams.
-flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+nodalia-inflate = { workspace = true }
+nodalia-deflate = { workspace = true }
 ruzstd = { version = "0.9", default-features = false, features = ["std"] }
 
 [dev-dependencies]
+# Independent raw and zlib fixture writer.
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
 # The tests build archives, hostile ones included, by hand.
 zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
 nodalia-zip = { workspace = true, features = ["test-support"] }

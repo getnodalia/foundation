@@ -1,6 +1,6 @@
 //! `canvas.fig`: the header, the chunks and their compression.
 
-use std::io::{Read, Write};
+use std::io::Read;
 
 use nodalia_kiwi::Schema;
 
@@ -75,36 +75,66 @@ pub fn chunks(canvas: &[u8]) -> Result<Vec<&[u8]>, Error> {
 /// Decompress a chunk: zstd (by its magic number), else raw deflate, else zlib. A chunk that
 /// unpacks to more than `max` bytes is refused.
 pub fn inflate(data: &[u8], max: u64) -> Result<Vec<u8>, Error> {
-    let capped = |r: &mut dyn Read| -> Option<Vec<u8>> {
-        let mut out = Vec::new();
-        r.take(max.saturating_add(1)).read_to_end(&mut out).ok()?;
-        (out.len() as u64 <= max).then_some(out)
-    };
     if data.starts_with(&[0x28, 0xB5, 0x2F, 0xFD]) {
         let mut src = data;
-        let mut dec = ruzstd::decoding::StreamingDecoder::new(&mut src).map_err(|e| corrupt(format!("zstd: {e}")))?;
-        return capped(&mut dec).ok_or_else(|| corrupt("damaged or oversized zstd chunk"));
+        let dec = ruzstd::decoding::StreamingDecoder::new(&mut src).map_err(|e| corrupt(format!("zstd: {e}")))?;
+        let mut out = Vec::new();
+        if dec.take(max.saturating_add(1)).read_to_end(&mut out).is_err() || out.len() as u64 > max {
+            return Err(corrupt("damaged or oversized zstd chunk"));
+        }
+        return Ok(out);
     }
-    capped(&mut flate2::read::DeflateDecoder::new(data))
-        .or_else(|| capped(&mut flate2::read::ZlibDecoder::new(data)))
-        .ok_or_else(|| corrupt("damaged or oversized deflate chunk"))
+    // A length prefix delimits exactly one stream. Try raw first because a
+    // stored block may also start with a plausible zlib header. The wrapped
+    // reader verifies the header and Adler trailer before returning data.
+    match nodalia_inflate::read_deflate(data, max) {
+        Ok(bytes) => Ok(bytes),
+        Err(nodalia_inflate::Error::Capacity) => Err(Error::TooLarge),
+        Err(_) => {
+            let limit = usize::try_from(max).unwrap_or(usize::MAX);
+            match nodalia_inflate::read_zlib_bounded_record(data, limit) {
+                Ok((bytes, [])) => Ok(bytes),
+                _ => Err(corrupt("damaged or oversized deflate chunk")),
+            }
+        }
+    }
 }
 
 /// `canvas.fig` of a design file: [`DESIGN_HEADER`], [`VERSION`] and the two chunks (the encoded
 /// schema and message), each raw-deflated after its length.
 pub fn encode_canvas(schema: &[u8], message: &[u8]) -> Result<Vec<u8>, Error> {
+    if schema.len() as u64 > MAX_SCHEMA || message.len() as u64 > MAX_CHUNK {
+        return Err(Error::TooLarge);
+    }
     let mut out = DESIGN_HEADER.to_vec();
     out.extend_from_slice(&VERSION.to_le_bytes());
-    for chunk in [schema, message] {
-        let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(chunk).map_err(|e| Error::Io(e.to_string()))?;
-        let c = z.finish().map_err(|e| Error::Io(e.to_string()))?;
-        let len = u32::try_from(c.len()).map_err(|_| Error::TooLarge)?;
-        out.extend_from_slice(&len.to_le_bytes());
-        out.extend_from_slice(&c);
+    append_chunk(&mut out, schema)?;
+    append_chunk(&mut out, message)?;
+    Ok(out)
+}
+
+// Reserve the length prefix and write directly into the canvas so even a
+// large message needs no second copy of its compressed bytes. Check the
+// canvas limit throughout the write, including the final partial block.
+fn append_chunk(out: &mut Vec<u8>, mut data: &[u8]) -> Result<(), Error> {
+    const STRIDE: usize = 4 * nodalia_deflate::BLOCK_SIZE;
+    let prefix = out.len();
+    out.extend_from_slice(&[0; 4]);
+    let start = out.len();
+    let mut encoder = nodalia_deflate::Encoder::new(6);
+    while data.len() > STRIDE {
+        let (part, tail) = data.split_at(STRIDE);
+        encoder.push(out, part);
+        if out.len() as u64 > MAX_CANVAS {
+            return Err(Error::TooLarge);
+        }
+        data = tail;
     }
+    encoder.finish_with(out, data);
     if out.len() as u64 > MAX_CANVAS {
         return Err(Error::TooLarge);
     }
-    Ok(out)
+    let size = u32::try_from(out.len() - start).map_err(|_| Error::TooLarge)?;
+    out.get_mut(prefix..start).ok_or(Error::TooLarge)?.copy_from_slice(&size.to_le_bytes());
+    Ok(())
 }
