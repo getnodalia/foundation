@@ -8,6 +8,9 @@
 //! geometry model. Like Animate files in the wild, a damaged suffix ends parsing while keeping
 //! the valid prefix. The segment cap bounds output allocation.
 
+mod outlines;
+pub use outlines::{Command, StyleIndex};
+
 /// Most segments parsed from one edge attribute.
 pub const MAX_EDGE_SEGMENTS: usize = 2_000_000;
 
@@ -58,8 +61,17 @@ fn number(input: &[u8], at: &mut usize) -> Option<f32> {
     if matches!(input.get(*at), Some(b'-' | b'+')) {
         *at += 1;
     }
-    while input.get(*at).is_some_and(|b| b.is_ascii_digit() || matches!(b, b'.' | b'e' | b'E')) {
+    while input.get(*at).is_some_and(|b| b.is_ascii_digit() || *b == b'.') {
         *at += 1;
+    }
+    if matches!(input.get(*at), Some(b'e' | b'E')) {
+        *at += 1;
+        if matches!(input.get(*at), Some(b'-' | b'+')) {
+            *at += 1;
+        }
+        while input.get(*at).is_some_and(u8::is_ascii_digit) {
+            *at += 1;
+        }
     }
     std::str::from_utf8(input.get(start..*at)?).ok()?.parse::<f32>().ok().filter(|v| v.is_finite())
 }
@@ -73,6 +85,11 @@ fn point(input: &[u8], at: &mut usize) -> Option<Point> {
 /// Stops at the first unknown or malformed command, preserving the valid prefix. The current
 /// point starts at the origin. Move and selection commands do not produce segments.
 pub fn parse_edge_segments(source: &str) -> Vec<Segment> {
+    map_edge_segments(source, std::convert::identity)
+}
+
+/// Parse into the caller's geometry type directly, retaining the segment bound.
+pub fn map_edge_segments<T>(source: &str, mut map: impl FnMut(Segment) -> T) -> Vec<T> {
     let input = source.as_bytes();
     let mut at = 0;
     let mut current = Point::default();
@@ -86,14 +103,14 @@ pub fn parse_edge_segments(source: &str) -> Vec<Segment> {
             },
             b'|' | b'/' => match point(input, &mut at) {
                 Some(to) => {
-                    segments.push(Segment { from: current, control: None, to });
+                    segments.push(map(Segment { from: current, control: None, to }));
                     current = to;
                 }
                 None => break,
             },
             b'[' | b']' => match (point(input, &mut at), point(input, &mut at)) {
                 (Some(control), Some(to)) => {
-                    segments.push(Segment { from: current, control: Some(control), to });
+                    segments.push(map(Segment { from: current, control: Some(control), to }));
                     current = to;
                 }
                 _ => break,
@@ -132,6 +149,12 @@ mod tests {
         assert_eq!(segments.len(), 1);
         assert_eq!(segments[0].from, Point { x: 0.525, y: -1.0 });
         assert_eq!(segments[0].to, Point { x: -0.025, y: 0.0 });
+    }
+
+    #[test]
+    fn signed_exponents_do_not_swallow_the_next_coordinate() {
+        let coords = map_edge_segments("!0 0|2e+2-2E-1|3e+ 4", |s| s.to);
+        assert_eq!(coords, [Point { x: 10.0, y: -0.01 }]);
     }
 
     #[test]
