@@ -21,6 +21,39 @@ pub enum Color<'a> {
     },
 }
 
+/// Channel order for tightly packed, straight (unassociated) PNG samples.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Layout {
+    /// One intensity sample per pixel.
+    Gray,
+    /// Intensity followed by opacity.
+    GrayAlpha,
+    /// Red, green, blue.
+    Rgb,
+    /// Red, green, blue, opacity.
+    Rgba,
+}
+
+impl Layout {
+    fn channels(self) -> usize {
+        match self {
+            Self::Gray => 1,
+            Self::GrayAlpha => 2,
+            Self::Rgb => 3,
+            Self::Rgba => 4,
+        }
+    }
+
+    fn color_type(self) -> u8 {
+        match self {
+            Self::Gray => 0,
+            Self::GrayAlpha => 4,
+            Self::Rgb => 2,
+            Self::Rgba => 6,
+        }
+    }
+}
+
 const LIMIT: usize = 1 << 20;
 
 fn chunk(out: &mut Vec<u8>, kind: &[u8; 4], bytes: &[u8]) {
@@ -75,8 +108,38 @@ pub fn premultiplied_rgba8(width: u32, height: u32, pixels: &[u8], color: Color<
 /// Encode packed, straight RGBA8 bytes. The exact length must match the
 /// dimensions. Even RGB beneath zero alpha survives a round trip.
 pub fn rgba8(width: u32, height: u32, pixels: &[u8], color: Color<'_>) -> Result<Vec<u8>, FilterError> {
-    let stride = checked_stride(width, height, pixels.len())?;
-    write(width, height, color, |emit| filter_rows(pixels, stride, 4, emit))
+    samples8(width, height, Layout::Rgba, pixels, color)
+}
+
+/// Encode packed 8-bit samples without converting to RGBA. The number of
+/// samples must be exactly width × height × channels, with no row padding.
+pub fn samples8(width: u32, height: u32, layout: Layout, samples: &[u8], color: Color<'_>) -> Result<Vec<u8>, FilterError> {
+    let distance = layout.channels();
+    let stride = checked_stride(width, height, distance, samples.len())?;
+    write(width, height, layout, 8, color, |emit| filter_rows(samples, stride, distance, emit))
+}
+
+/// Encode native 16-bit samples at full precision. Only the current row is
+/// converted to PNG byte order. The input is never swapped in place.
+pub fn samples16(width: u32, height: u32, layout: Layout, samples: &[u16], color: Color<'_>) -> Result<Vec<u8>, FilterError> {
+    let distance = layout.channels() * 2;
+    let len = samples.len().checked_mul(2).ok_or(FilterError::Geometry)?;
+    let stride = checked_stride(width, height, distance, len)?;
+    let count = stride / 2;
+    write(width, height, layout, 16, color, |emit| {
+        filter_generated_rows(
+            height as usize,
+            stride,
+            distance,
+            |y, row| {
+                let source = &samples[y * count..(y + 1) * count];
+                for (dst, sample) in row.as_chunks_mut::<2>().0.iter_mut().zip(source) {
+                    *dst = sample.to_be_bytes();
+                }
+            },
+            emit,
+        )
+    })
 }
 
 /// Convert one source element per pixel to straight RGBA8 in row order.
@@ -90,9 +153,9 @@ pub fn mapped_rgba8<T>(
     mut convert: impl FnMut(&T) -> [u8; 4],
 ) -> Result<Vec<u8>, FilterError> {
     let len = pixels.len().checked_mul(4).ok_or(FilterError::Geometry)?;
-    let stride = checked_stride(width, height, len)?;
+    let stride = checked_stride(width, height, 4, len)?;
     let w = width as usize;
-    write(width, height, color, |emit| {
+    write(width, height, Layout::Rgba, 8, color, |emit| {
         filter_generated_rows(
             height as usize,
             stride,
@@ -107,8 +170,8 @@ pub fn mapped_rgba8<T>(
     })
 }
 
-fn checked_stride(width: u32, height: u32, len: usize) -> Result<usize, FilterError> {
-    let stride = (width as usize).checked_mul(4).ok_or(FilterError::Geometry)?;
+fn checked_stride(width: u32, height: u32, distance: usize, len: usize) -> Result<usize, FilterError> {
+    let stride = (width as usize).checked_mul(distance).ok_or(FilterError::Geometry)?;
     if width == 0 || height == 0 || width > i32::MAX as u32 || height > i32::MAX as u32 || stride.checked_mul(height as usize) != Some(len) {
         return Err(FilterError::Geometry);
     }
@@ -118,6 +181,8 @@ fn checked_stride(width: u32, height: u32, len: usize) -> Result<usize, FilterEr
 fn write(
     width: u32,
     height: u32,
+    layout: Layout,
+    depth: u8,
     color: Color<'_>,
     filter: impl FnOnce(&mut dyn FnMut(u8, &[u8])) -> Result<(), FilterError>,
 ) -> Result<Vec<u8>, FilterError> {
@@ -125,7 +190,7 @@ fn write(
     let mut header = [0; 13];
     header[..4].copy_from_slice(&width.to_be_bytes());
     header[4..8].copy_from_slice(&height.to_be_bytes());
-    header[8..10].copy_from_slice(&[8, 6]);
+    header[8..10].copy_from_slice(&[depth, layout.color_type()]);
     chunk(&mut out, b"IHDR", &header);
     color_chunks(&mut out, color)?;
 
