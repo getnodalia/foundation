@@ -115,70 +115,162 @@ fn distance_code(distance: u32) -> (usize, u32) {
     ((bits * 2 + (v >> bits)) as usize, bits)
 }
 
-struct Parse {
-    // A zero distance stores a literal. Otherwise the pair is a length and distance.
-    items: Vec<(u16, u16)>,
+// A zero distance stores a literal. Otherwise the pair is a length and distance.
+type Item = (u16, u16);
+
+fn parse(data: &[u8], level: u8) -> Vec<Item> {
+    let depth = 1 << level;
+    let mut history = History::new(data.len());
+    let mut result = Vec::with_capacity(data.len().min(4096));
+    let mut at = 0;
+    let mut next = None;
+    while at < data.len() {
+        let (len, dist) = next.take().unwrap_or_else(|| history.best(data, at, depth));
+        let look = dist != 0 && level >= 4 && len < depth.min(258);
+        if look {
+            let candidate = history.best(data, at + 1, depth);
+            if candidate.0 > len {
+                next = Some(candidate);
+            }
+        }
+        if dist == 0 || next.is_some() {
+            result.push((data[at].into(), 0));
+            at += 1;
+        } else {
+            result.push((len as u16, dist as u16));
+            for i in at + 1 + usize::from(look)..at + len {
+                history.insert(data, i);
+            }
+            at += len;
+        }
+    }
+    result
+}
+
+struct Counts {
     literal: [u32; 286],
     distance: [u32; 30],
     extra: usize,
 }
 
-impl Parse {
-    fn new(data: &[u8], level: u8) -> Self {
-        let depth = 1 << level;
-        let mut history = History::new(data.len());
-        let mut result = Self { items: Vec::with_capacity(data.len().min(4096)), literal: [0; 286], distance: [0; 30], extra: 0 };
-        let mut at = 0;
-        let mut next = None;
-        while at < data.len() {
-            let (len, dist) = next.take().unwrap_or_else(|| history.best(data, at, depth));
-            let look = dist != 0 && level >= 4 && len < depth.min(258);
-            if look {
-                let candidate = history.best(data, at + 1, depth);
-                if candidate.0 > len {
-                    next = Some(candidate);
-                }
-            }
-            if dist == 0 || next.is_some() {
-                result.items.push((data[at].into(), 0));
-                result.literal[usize::from(data[at])] += 1;
-                at += 1;
-            } else {
-                let (l, a) = length_code(len as u32);
-                let (d, b) = distance_code(dist as u32);
-                result.items.push((len as u16, dist as u16));
-                result.literal[l] += 1;
-                result.distance[d] += 1;
-                result.extra += (a + b) as usize;
-                for i in at + 1 + usize::from(look)..at + len {
-                    history.insert(data, i);
-                }
-                at += len;
-            }
+impl Counts {
+    // Each child includes its own end marker. A merged block needs just one.
+    fn combine(&mut self, other: &Self) {
+        for (total, n) in self.literal.iter_mut().zip(&other.literal) {
+            *total += n;
         }
-        result.literal[256] = 1;
-        result
+        self.literal[256] = 1;
+        for (total, n) in self.distance.iter_mut().zip(&other.distance) {
+            *total += n;
+        }
+        self.extra += other.extra;
     }
-
     fn cost(&self, lit: &Tree, dist: &Tree) -> usize {
         lit.cost(&self.literal) + dist.cost(&self.distance) + self.extra
     }
 
-    fn write(&self, bits: &mut Bits<'_>, literal: &Tree, distance: &Tree) {
-        for &(value, back) in &self.items {
-            if back == 0 {
-                literal.emit(bits, value.into());
+    fn frequencies(items: &[Item]) -> Self {
+        let mut stats = Self { literal: [0; 286], distance: [0; 30], extra: 0 };
+        for &(value, distance) in items {
+            if distance == 0 {
+                stats.literal[usize::from(value)] += 1;
             } else {
                 let (l, a) = length_code(value.into());
-                let (d, b) = distance_code(back.into());
-                literal.emit(bits, l);
-                bits.put(u32::from(value) - 3, a);
-                distance.emit(bits, d);
-                bits.put(u32::from(back) - 1, b);
+                let (d, b) = distance_code(distance.into());
+                stats.literal[l] += 1;
+                stats.distance[d] += 1;
+                stats.extra += (a + b) as usize;
             }
         }
-        literal.emit(bits, 256);
+        stats.literal[256] = 1;
+        stats
     }
+}
+
+fn write_items(items: &[Item], bits: &mut Bits<'_>, literal: &Tree, distance: &Tree) {
+    for &(value, back) in items {
+        if back == 0 {
+            literal.emit(bits, value.into());
+        } else {
+            let (l, a) = length_code(value.into());
+            let (d, b) = distance_code(back.into());
+            literal.emit(bits, l);
+            bits.put(u32::from(value) - 3, a);
+            distance.emit(bits, d);
+            bits.put(u32::from(back) - 1, b);
+        }
+    }
+    literal.emit(bits, 256);
+}
+
+struct Tables {
+    literal: Tree,
+    distance: Tree,
+    header: Header,
+}
+
+struct Segment<'a> {
+    items: &'a [Item],
+    tables: Option<Tables>,
+    bits: usize,
+}
+
+impl<'a> Segment<'a> {
+    // Account for the block flags, trees and terminators, not just symbol cost.
+    fn new(items: &'a [Item], stats: &Counts, adaptive: bool) -> Self {
+        let (lit, dist) = fixed();
+        let mut bits = 3 + stats.cost(lit, dist);
+        let mut tables = None;
+        if adaptive {
+            let literal = Tree::build(&stats.literal, 15);
+            let distance = Tree::build(&stats.distance, 15);
+            let header = Header::new(&literal, &distance);
+            let cost = 3 + header.cost + stats.cost(&literal, &distance);
+            if cost < bits {
+                bits = cost;
+                tables = Some(Tables { literal, distance, header });
+            }
+        }
+        Self { bits, items, tables }
+    }
+
+    fn emit(self, bits: &mut Bits<'_>, last: bool) {
+        if let Some(t) = self.tables {
+            bits.put(u32::from(last) | 4, 3);
+            t.header.write(bits, &t.literal, &t.distance);
+            write_items(self.items, bits, &t.literal, &t.distance);
+        } else {
+            bits.put(u32::from(last) | 2, 3);
+            let (lit, dist) = fixed();
+            write_items(self.items, bits, lit, dist);
+        }
+    }
+}
+
+// Level 9 compares complete Huffman descriptions at each node, retaining
+// the parent on ties. The leaves share one match parse. No boundary can
+// split a match or reset its history. At most 128 leaves per input block.
+const SPLIT_AT: usize = 4096;
+
+fn partition<'a>(items: &'a [Item], plan: &mut Vec<Segment<'a>>) -> (Counts, usize) {
+    let start = plan.len();
+    let (counts, split_cost) = if items.len() >= SPLIT_AT {
+        let (left, right) = items.split_at(items.len() / 2);
+        let (mut counts, a) = partition(left, plan);
+        let (rest, b) = partition(right, plan);
+        counts.combine(&rest);
+        (counts, a + b)
+    } else {
+        (Counts::frequencies(items), usize::MAX)
+    };
+    let whole = Segment::new(items, &counts, true);
+    if split_cost < whole.bits {
+        return (counts, split_cost);
+    }
+    let cost = whole.bits;
+    plan.truncate(start);
+    plan.push(whole);
+    (counts, cost)
 }
 
 fn fixed() -> &'static (Tree, Tree) {
@@ -207,32 +299,26 @@ fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool) {
     if level == 0 && !data.is_empty() {
         return stored(bits, data, last);
     }
-    let parsed = Parse::new(data, level);
-    let (fixed_lit, fixed_dist) = fixed();
-    let mut cost = parsed.cost(fixed_lit, fixed_dist);
-    let mut dynamic = None;
-    if data.len() >= 256 {
-        let lit = Tree::build(&parsed.literal, 15);
-        let dist = Tree::build(&parsed.distance, 15);
-        let header = Header::new(&lit, &dist);
-        let with_header = header.cost + parsed.cost(&lit, &dist);
-        if with_header < cost {
-            cost = with_header;
-            dynamic = Some((lit, dist, header));
-        }
-    }
+    let items = parse(data, level);
+    let mut segments = Vec::new();
+    let (cost, single) = if level == 9 && items.len() >= SPLIT_AT {
+        (partition(&items, &mut segments).1, None)
+    } else {
+        let whole = Segment::new(&items, &Counts::frequencies(&items), data.len() >= 256);
+        (whole.bits, Some(whole))
+    };
     let chunks = data.len().div_ceil(usize::from(u16::MAX));
-    let compressed = (bits.used as usize + 3 + cost).div_ceil(8);
+    let compressed = (bits.used as usize + cost).div_ceil(8);
     let raw = (bits.used as usize + 3).div_ceil(8) + chunks * 5 + data.len() - 1;
     if !data.is_empty() && compressed > raw {
         stored(bits, data, last);
-    } else if let Some((lit, dist, header)) = dynamic {
-        bits.put(u32::from(last) | 4, 3);
-        header.write(bits, &lit, &dist);
-        parsed.write(bits, &lit, &dist);
+    } else if let Some(single) = single {
+        single.emit(bits, last);
     } else {
-        bits.put(u32::from(last) | 2, 3);
-        parsed.write(bits, fixed_lit, fixed_dist);
+        let count = segments.len();
+        for (index, segment) in segments.into_iter().enumerate() {
+            segment.emit(bits, last && index + 1 == count);
+        }
     }
 }
 
@@ -321,5 +407,49 @@ impl Encoder {
     /// Append the final block and byte padding, including for empty streams.
     pub fn finish(mut self, out: &mut Vec<u8>) {
         self.drain(out, true);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn tables_pay_for_their_boundaries() {
+        let items: Vec<_> = (0..SPLIT_AT * 4)
+            .map(|i| {
+                let base = if i < SPLIT_AT * 2 { 0 } else { 160 };
+                (base + (i % 32) as u16, 0)
+            })
+            .collect();
+        let all = Counts::frequencies(&items);
+        let mut plan = Vec::new();
+        let (sum, cost) = partition(&items, &mut plan);
+        assert_eq!(sum.literal, all.literal);
+        assert_eq!(sum.distance, all.distance);
+        assert_eq!(sum.extra, all.extra);
+        assert_eq!(plan.len(), 2);
+        assert!(cost < Segment::new(&items, &all, true).bits);
+        let mut output = Vec::new();
+        let mut bits = Bits { out: &mut output, pending: 1, used: 1 };
+        for segment in plan {
+            segment.emit(&mut bits, false);
+        }
+        assert_eq!(bits.out.len() * 8 + bits.used as usize, 1 + cost);
+    }
+
+    #[test]
+    fn uniform_data_does_not_pay_for_redundant_trees() {
+        let mut items = vec![(0, 0); SPLIT_AT * 2];
+        for i in (0..items.len()).step_by(4) {
+            items[i] = (258, 1);
+        }
+        let mut plan = Vec::new();
+        let (sum, cost) = partition(&items, &mut plan);
+        let stats = Counts::frequencies(&items);
+        assert_eq!(sum.distance, stats.distance);
+        assert_eq!(sum.extra, stats.extra);
+        assert_eq!(cost, Segment::new(&items, &stats, true).bits);
+        assert_eq!(plan.len(), 1);
     }
 }

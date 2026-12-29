@@ -201,3 +201,29 @@ fn raw_streams_require_a_complete_member_within_budget() -> Result<(), Box<dyn s
     }
     Ok(())
 }
+
+#[test]
+fn high_effort_streams_survive_partition_and_write_boundaries() -> Result<(), Box<dyn std::error::Error>> {
+    use nodalia_deflate::Encoder;
+    let mut input = Vec::new();
+    let mut v = 81923u32;
+    for base in [0u8, 128, 64, 192, 32, 96, 0, 192] {
+        for _ in 0..41000 {
+            v = v.wrapping_mul(1664525).wrapping_add(1013904223);
+            input.push(base + (v >> 27) as u8);
+        }
+    }
+    let encode = |stride| {
+        let mut writer = Encoder::new(9);
+        let mut out = Vec::new();
+        for part in input.chunks(stride) {
+            writer.push(&mut out, part);
+        }
+        writer.finish(&mut out);
+        out
+    };
+    let encoded = encode(input.len());
+    assert!(encoded == encode(113));
+    assert!(nodalia_inflate::read_deflate(encoded.as_slice(), input.len() as u64)? == input);
+    Ok(())
+}
