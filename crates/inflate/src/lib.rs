@@ -1,13 +1,13 @@
 //! Bounded DEFLATE decoding for ZIP members and zlib-wrapped document data.
-//! ZIP and zlib readers require an exact member. Gzip supports incremental
-//! reads of a single member. Preset dictionaries are unsupported.
+//! Raw DEFLATE, zlib and gzip support incremental single-member reads.
+//! Preset dictionaries are unsupported.
 
 use std::io::{self, BufRead, BufReader, Read};
 
 mod codes;
 mod gzip;
 use codes::{Tree, dynamic, fixed};
-pub use gzip::{GzDecoder, GzipFeed, ZlibDecoder, read_gzip_members};
+pub use gzip::{DeflateDecoder, GzDecoder, GzipFeed, ZlibDecoder, read_gzip_members};
 
 /// A member could not be decoded and verified.
 #[derive(Debug)]

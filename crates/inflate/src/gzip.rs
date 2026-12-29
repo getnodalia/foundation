@@ -1,4 +1,4 @@
-//! Single-member RFC 1950 and RFC 1952 input. Share the raw decoder's alphabet validation,
+//! Single-member RFC 1950, RFC 1951 and RFC 1952 input. Share the raw decoder's alphabet validation,
 //! token handling and overlapping match copies with the exact-size readers.
 
 use super::{Bits, Error, FIXED, Output, Tree, crc32, dynamic, extend_crc32};
@@ -24,6 +24,7 @@ enum State {
 }
 
 enum Check {
+    Raw,
     Gzip { crc: u32, size: u32 },
     Zlib(u32),
 }
@@ -31,6 +32,7 @@ enum Check {
 impl Check {
     fn update(&mut self, data: &[u8]) {
         match self {
+            Self::Raw => {}
             Self::Gzip { crc, size } => {
                 *crc = extend_crc32(*crc, data);
                 *size = size.wrapping_add(data.len() as u32);
@@ -41,6 +43,7 @@ impl Check {
 
     fn trailer(&self, reader: &mut impl Read) -> Result<(), Error> {
         match self {
+            Self::Raw => {}
             Self::Gzip { crc, size } => {
                 let mut trailer = [0; 8];
                 reader.read_exact(&mut trailer)?;
@@ -60,6 +63,32 @@ impl Check {
             }
         }
         Ok(())
+    }
+}
+
+/// Incrementally decode a single raw DEFLATE record (RFC 1951).
+///
+/// Provide input restricted to the compressed record and bound the output at
+/// the caller. There is no checksum in raw DEFLATE. When reading ZIP entries,
+/// verify the uncompressed length and CRC-32 from the containing archive.
+pub struct DeflateDecoder<R>(GzDecoder<R>);
+
+impl<R: Read> DeflateDecoder<R> {
+    /// Start a raw record. Input can be read ahead into an internal buffer.
+    pub fn new(input: R) -> Self {
+        Self(GzDecoder { check: Check::Raw, ..GzDecoder::new(input) })
+    }
+
+    /// Reject a truncated stream, unread output or any bytes after its final
+    /// block. Call this after reading the expected number of decoded bytes.
+    pub fn finish_exact(self) -> io::Result<()> {
+        self.0.finish_record("excess DEFLATE data")
+    }
+}
+
+impl<R: Read> Read for DeflateDecoder<R> {
+    fn read(&mut self, dst: &mut [u8]) -> io::Result<usize> {
+        self.0.read(dst)
     }
 }
 
@@ -109,9 +138,13 @@ impl<R: Read> GzDecoder<R> {
     /// Verify that the requested bytes are the entire decoded payload and
     /// that there is no data after this member, including buffered input.
     /// Use with a reader bounded to exactly one independently framed record.
-    pub fn finish_exact(mut self) -> io::Result<()> {
+    pub fn finish_exact(self) -> io::Result<()> {
+        self.finish_record("excess gzip data")
+    }
+
+    fn finish_record(mut self, message: &'static str) -> io::Result<()> {
         if self.read(&mut [0])? != 0 || !self.bits.input.fill_buf()?.is_empty() {
-            return Err(io::Error::new(io::ErrorKind::InvalidData, "excess gzip data"));
+            return Err(io::Error::new(io::ErrorKind::InvalidData, message));
         }
         Ok(())
     }
@@ -152,6 +185,7 @@ impl<R: Read> GzDecoder<R> {
             match &mut self.state {
                 State::Header => {
                     match self.check {
+                        Check::Raw => {}
                         Check::Gzip { .. } => header(&mut self.bits.input)?,
                         Check::Zlib(_) => {
                             let mut pair = [0; 2];
@@ -317,5 +351,48 @@ pub fn read_gzip_members(input: &[u8], limit: u64) -> Result<Vec<u8>, Error> {
         decoder.cursor = 0;
         decoder.history.data.clear();
         decoder.state = State::Header;
+    }
+}
+#[cfg(test)]
+mod tests {
+    use super::{DeflateDecoder, Read, io};
+
+    #[test]
+    fn exact_record_requires_end_of_output_and_end_of_input() -> io::Result<()> {
+        // "hello" as a fixed block, then as two stored blocks.
+        for bytes in [&[203, 72, 205, 201, 201, 7, 0][..], &[0, 2, 0, 253, 255, b'h', b'e', 1, 3, 0, 252, 255, b'l', b'l', b'o']] {
+            let mut reader = DeflateDecoder::new(bytes);
+            let mut five = [0; 5];
+            assert_eq!(reader.read(&mut [])?, 0);
+            for slot in &mut five {
+                reader.read_exact(std::slice::from_mut(slot))?;
+            }
+            assert_eq!(&five, b"hello");
+            reader.finish_exact()?;
+
+            let mut short = DeflateDecoder::new(bytes);
+            short.read_exact(&mut five[..4])?;
+            assert!(short.finish_exact().is_err());
+            for n in 0..bytes.len() {
+                let mut cut = DeflateDecoder::new(&bytes[..n]);
+                let mut out = Vec::new();
+                assert!(cut.read_to_end(&mut out).is_err());
+                assert!(b"hello".starts_with(&out));
+                assert!(cut.finish_exact().is_err());
+            }
+            let extra = [bytes, &[0]].concat();
+            let mut padded = DeflateDecoder::new(extra.as_slice());
+            padded.read_exact(&mut five)?;
+            assert!(padded.finish_exact().is_err());
+        }
+        DeflateDecoder::new(&[3, 0][..]).finish_exact()
+    }
+
+    #[test]
+    fn a_bounded_reader_leaves_the_following_record_alone() -> io::Result<()> {
+        let mut input = &[3, 0, 3, 0][..];
+        DeflateDecoder::new(input.by_ref().take(2)).finish_exact()?;
+        assert_eq!(input, &[3, 0]);
+        DeflateDecoder::new(input).finish_exact()
     }
 }
