@@ -116,7 +116,7 @@ fn metafile(data: &[u8], uids: usize, wmf: bool, inflate_left: &mut usize) -> By
     let body = body.get(..saved.min(body.len()))?;
     let bytes = match *h.get(32)? {
         0x00 => {
-            let out = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(body, size.min(MAX_METAFILE).min(*inflate_left)).ok()?;
+            let out = nodalia_inflate::read_zlib_member(body.get(..saved)?, size, MAX_METAFILE.min(*inflate_left)).ok()?;
             *inflate_left = inflate_left.saturating_sub(out.len());
             out
         }
@@ -281,6 +281,25 @@ mod tests {
             let _ = picture_shapes(bad);
             let _ = blip_store(bad);
         }
+    }
+
+    #[test]
+    fn compressed_metafiles_require_the_complete_record_and_declared_size() {
+        let mut data = vec![0; 16 + 34];
+        data[16..20].copy_from_slice(&1u32.to_le_bytes());
+        data[44..48].copy_from_slice(&9u32.to_le_bytes());
+        data.extend_from_slice(&[0x78, 0x9c, 0x4b, 0x04, 0, 0, 0x62, 0, 0x62]);
+        let mut left = 2;
+        assert_eq!(metafile(&data[..58], 1, false, &mut left), None);
+        data[16] = 2;
+        assert_eq!(metafile(&data, 1, false, &mut left), None);
+        data[16] = 1;
+        data[44] = 10;
+        assert_eq!(metafile(&data, 1, false, &mut left), None);
+        assert_eq!(left, 2);
+        data[44] = 9;
+        assert_eq!(metafile(&data, 1, false, &mut left), Some((vec![b'a'], "image/x-emf")));
+        assert_eq!(left, 1);
     }
 
     #[test]

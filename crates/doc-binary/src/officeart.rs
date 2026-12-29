@@ -202,7 +202,9 @@ pub(crate) fn blip(rec: &Rec, limit: usize, work: &mut Decode) -> Option<Blip> {
                 if !work.charge(want.max(raw.len()), "metafile") {
                     return None;
                 }
-                miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(raw, want).ok()?
+                // Older Word files may omit cbSize or pad the end of the record.
+                // Keep the document charge even if the checksum fails.
+                nodalia_inflate::read_zlib_bounded_record(raw.get(..cb_save)?, want).ok()?.0
             } else {
                 if raw.len() > cap {
                     return None;
@@ -549,4 +551,26 @@ pub(crate) fn content(blob: &[u8]) -> Content<'_> {
         }
     }
     out
+}
+
+#[cfg(test)]
+mod compressed_tests {
+    use super::{Decode, Rec, blip, rt};
+
+    #[test]
+    fn padded_metafiles_verify_integrity_and_charge_failed_reads() {
+        let mut data = vec![0; 16 + 34];
+        data[44..48].copy_from_slice(&11u32.to_le_bytes());
+        data.extend_from_slice(&[0x78, 0x9c, 0x4b, 0x04, 0, 0, 0x62, 0, 0x62, 0, 0]);
+        let read = |bytes: &[u8], work: &mut Decode| blip(&Rec { inst: 0x3D4, typ: rt::BLIP_EMF, body: bytes }, 8, work).map(|p| p.bytes);
+        let mut work = Decode::new(22);
+        assert_eq!(read(&data, &mut work), Some(vec![b'a']));
+        assert_eq!(work.left, 11);
+        data[58] ^= 1;
+        assert!(read(&data, &mut work).is_none());
+        assert_eq!(work.left, 0);
+        data[58] ^= 1;
+        assert!(read(&data, &mut work).is_none());
+        assert!(read(&data[..59], &mut Decode::new(22)).is_none());
+    }
 }

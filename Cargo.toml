@@ -59,7 +59,7 @@ nodalia-atomic = { path = "crates/atomic" }
 nodalia-xtask = { path = "crates/xtask" }
 nodalia-captions = { path = "crates/captions" }
 nodalia-cfb = { path = "crates/cfb" }
-nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "30da75716bad8c2dd1158f6d56dde28cb2c94724", version = "=1.0.0" }
+nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "4582fe5e3b48617c25c013f89de046fdff0b28cd", version = "=1.0.0" }
 nodalia-cms = { path = "crates/cms" }
 nodalia-cloud = { path = "crates/cloud" }
 nodalia-cloud-local = { path = "crates/cloud-local" }
@@ -195,7 +195,8 @@ nodalia-xlsx = { path = "crates/xlsx" }
 indd = { git = "https://github.com/getnodalia/foundation", rev = "7f3060e5bce78d21ea70e0d5eacb96edce15dfbe" }
 nodalia-xcf = { path = "crates/xcf" }
 nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "cb91aceff7e97a477858d699b5f41c0f68e7ed1b", version = "=1.0.0" }
-nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "30da75716bad8c2dd1158f6d56dde28cb2c94724", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "4582fe5e3b48617c25c013f89de046fdff0b28cd", version = "=1.0.0" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "4582fe5e3b48617c25c013f89de046fdff0b28cd", version = "=1.0.0" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-sniff = { path = "crates/sniff" }
 nodalia-tar = { path = "crates/tar" }

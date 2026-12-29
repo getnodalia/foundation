@@ -9,81 +9,23 @@ use encoding_rs::Encoding;
 /// Most bytes looked at to guess a legacy encoding.
 pub const SNIFF_BYTES: usize = 1 << 20;
 
-/// Most bytes [`is_text`] looks at.
-pub const IS_TEXT_BYTES: usize = 64 << 10;
+pub use nodalia_codepage::text::{IS_TEXT_BYTES, is_text};
 
-fn utf16(b: &[u8], le: bool) -> String {
-    let units: Vec<u16> = b.as_chunks::<2>().0.iter().map(|c| if le { u16::from_le_bytes(*c) } else { u16::from_be_bytes(*c) }).collect();
-    String::from_utf16_lossy(&units)
+/// Read marked Unicode, unmarked UTF-16 or UTF-8 before asking the legacy detector.
+pub fn decode(bytes: &[u8]) -> String {
+    nodalia_codepage::text::unicode(bytes).unwrap_or_else(|| legacy(bytes))
 }
 
-/// UTF-16 without a BOM, told by its zero bytes in the first 512: `Some(true)` little-endian,
-/// `Some(false)` big-endian.
-fn unmarked_utf16(b: &[u8]) -> Option<bool> {
-    if b.len() < 4 || !b.len().is_multiple_of(2) {
-        return None;
-    }
-    let sample = b.get(..b.len().min(512))?;
-    let even_zero = sample.iter().step_by(2).filter(|x| **x == 0).count();
-    let odd_zero = sample.iter().skip(1).step_by(2).filter(|x| **x == 0).count();
-    let half = sample.len() / 2;
-    if odd_zero * 10 >= half * 4 && even_zero * 10 < half {
-        return Some(true);
-    }
-    if even_zero * 10 >= half * 4 && odd_zero * 10 < half {
-        return Some(false);
-    }
-    None
+/// Read a named text file. Validate the label even if the bytes start with a BOM.
+/// The mark takes priority over a recognized label, exactly once.
+pub fn decode_as(bytes: &[u8], label: &str) -> Option<String> {
+    let named = Encoding::for_label(label.trim().as_bytes())?;
+    let (enc, start) = Encoding::for_bom(bytes).unwrap_or((named, 0));
+    Some(text_body(enc, bytes.get(start..)?))
 }
 
-/// Does `b` look like plain text (a playlist, a log, a config file), rather than a binary
-/// file?
-///
-/// Text has a BOM, or reads as UTF-16 by its zero bytes, or has no NUL byte and next to no
-/// other control characters in its first [`IS_TEXT_BYTES`]. PDFs are refused by their
-/// signature (they start as text). An empty file is text.
-pub fn is_text(b: &[u8]) -> bool {
-    if b.starts_with(&[0xEF, 0xBB, 0xBF]) || b.starts_with(&[0xFF, 0xFE]) || b.starts_with(&[0xFE, 0xFF]) {
-        return true;
-    }
-    if b.starts_with(b"%PDF-") {
-        return false;
-    }
-    let sample = b.get(..b.len().min(IS_TEXT_BYTES)).unwrap_or(b);
-    // Tab, line feed, form feed, carriage return, DOS end-of-file (^Z) and escape appear in text;
-    // other controls in more than 1 of 100 characters mean binary.
-    let odd = |c: u32| c == 0 || (c < 0x20 && !matches!(c, 0x09 | 0x0A | 0x0C | 0x0D | 0x1A | 0x1B)) || c == 0x7F;
-    if let Some(le) = unmarked_utf16(sample) {
-        let units = sample.as_chunks::<2>().0;
-        let n = units.iter().filter(|c| odd(u32::from(if le { u16::from_le_bytes(**c) } else { u16::from_be_bytes(**c) }))).count();
-        return n.saturating_mul(100) <= units.len();
-    }
-    if sample.contains(&0) {
-        return false;
-    }
-    sample.iter().filter(|c| odd(u32::from(**c))).count().saturating_mul(100) <= sample.len()
-}
-
-/// Text from bytes that name no encoding: a BOM first (UTF-8, UTF-16 LE or BE; it is dropped),
-/// then UTF-16 without a BOM (by its zero bytes), then UTF-8 when the bytes are valid UTF-8, and
-/// the legacy encoding they look like ([`legacy`]) as the last resort.
-pub fn decode(b: &[u8]) -> String {
-    if let Some(rest) = b.strip_prefix(&[0xEF, 0xBB, 0xBF]) {
-        return String::from_utf8_lossy(rest).into_owned();
-    }
-    if let Some(rest) = b.strip_prefix(&[0xFF, 0xFE]) {
-        return utf16(rest, true);
-    }
-    if let Some(rest) = b.strip_prefix(&[0xFE, 0xFF]) {
-        return utf16(rest, false);
-    }
-    if let Some(le) = unmarked_utf16(b) {
-        return utf16(b, le);
-    }
-    match std::str::from_utf8(b) {
-        Ok(s) => s.to_string(),
-        Err(_) => legacy(b),
-    }
+fn text_body(enc: &'static Encoding, bytes: &[u8]) -> String {
+    nodalia_codepage::text::decode_canonical(enc.name(), bytes).unwrap_or_else(|| enc.decode_without_bom_handling(bytes).0.into_owned())
 }
 
 /// The name of the legacy encoding bytes that aren't UTF-8 look like (`chardetng`, the
@@ -103,7 +45,7 @@ fn guess(b: &[u8]) -> &'static Encoding {
 /// Bytes that aren't UTF-8, read in the legacy encoding they look like ([`legacy_label`]).
 /// What the encoding has no character for is U+FFFD.
 pub fn legacy(b: &[u8]) -> String {
-    guess(b).decode_without_bom_handling(b).0.into_owned()
+    text_body(guess(b), b)
 }
 
 #[cfg(test)]
