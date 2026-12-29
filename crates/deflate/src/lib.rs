@@ -53,14 +53,18 @@ impl<const FILTER: bool> History<FILTER> {
         Self { latest: vec![u32::MAX; n], shift: 32 - n.ilog2(), seen: if FILTER { vec![0; n / 2] } else { Vec::new() }, back: vec![0; n] }
     }
 
+    fn key(&self, data: &[u8], at: usize) -> (u32, usize) {
+        let key = u32::from_le_bytes([data[at], data[at + 1], data[at + 2], 0]).wrapping_mul(0x9e37_79b1);
+        (key, (key >> self.shift) as usize)
+    }
+
     // Only three-byte prefixes enter the chain. Zero denotes end of chain.
     fn insert(&mut self, data: &[u8], at: usize) -> usize {
         if data.len() - at < 3 {
             return 0;
         }
-        let key = u32::from_le_bytes([data[at], data[at + 1], data[at + 2], 0]).wrapping_mul(0x9e37_79b1);
-        let bucket = (key >> self.shift) as usize;
-        // Positions are relative to one 256 KiB block.
+        let (key, bucket) = self.key(data, at);
+        // Positions are relative to the current block and its history.
         let old = std::mem::replace(&mut self.latest[bucket], at as u32);
         let delta = at.wrapping_sub(old as usize);
         let distance = if delta <= WINDOW && delta <= at { delta } else { 0 };
@@ -123,9 +127,38 @@ impl<const FILTER: bool> History<FILTER> {
         }
     }
 
+    // A longer match must include the first mismatching byte. Probe the
+    // triple ending there to skip unrelated candidates sharing the initial
+    // prefix. Only use triples already inserted, including on overlaps.
+    // None keeps the old chain. Some(0) means no longer match exists.
+    fn next_longer(&self, data: &[u8], at: usize, len: usize, distance: usize) -> Option<usize> {
+        let shift = len - 2;
+        if shift > distance {
+            return None;
+        }
+        let pos = at + shift;
+        let (_, bucket) = self.key(data, pos);
+        let head = self.latest[bucket];
+        if head == u32::MAX {
+            return Some(0);
+        }
+        let mut next = pos - head as usize;
+        // Bound the extra work to one link. If the bucket is still busy
+        // with nearer candidates, stay on the original chain instead.
+        if next <= distance {
+            let prev = self.back[head as usize & (self.back.len() - 1)];
+            if prev == 0 {
+                return Some(0);
+            }
+            next += usize::from(prev);
+        }
+        (next > distance).then_some(next)
+    }
+
     fn best(&mut self, data: &[u8], at: usize, depth: usize) -> (usize, usize) {
         let mut distance = self.insert(data, at);
         let mut best = (2, 0);
+        let mut offset = 0;
         let max = (data.len() - at).min(258);
         for _ in 0..depth {
             if distance == 0 || distance > WINDOW || distance > at {
@@ -139,9 +172,16 @@ impl<const FILTER: bool> History<FILTER> {
                     if n == max {
                         break;
                     }
+                    if n >= 5
+                        && let Some(next) = self.next_longer(data, at, n, distance)
+                    {
+                        offset = n - 2;
+                        distance = next;
+                        continue;
+                    }
                 }
             }
-            let back = self.back[start & (self.back.len() - 1)];
+            let back = self.back[(start + offset) & (self.back.len() - 1)];
             if back == 0 || distance == WINDOW {
                 break;
             }
@@ -186,7 +226,7 @@ fn distance_code(distance: u32) -> (usize, u32) {
 // A zero distance stores a literal. Otherwise the pair is a length and distance.
 type Item = (u16, u16);
 
-fn parse(data: &[u8], level: u8) -> Vec<Item> {
+fn parse(data: &[u8], level: u8, prefix: usize) -> Vec<Item> {
     // Broad alphabets often cause long walks through unrelated triples.
     // The sample only chooses a lookup strategy, never a compression level.
     if data.len() >= 8192 {
@@ -195,17 +235,20 @@ fn parse(data: &[u8], level: u8) -> Vec<Item> {
             alphabet[usize::from(b)] = true;
         }
         if alphabet.iter().filter(|&&b| b).count() >= 192 {
-            return parse_block::<true>(data, level);
+            return parse_block::<true>(data, level, prefix);
         }
     }
-    parse_block::<false>(data, level)
+    parse_block::<false>(data, level, prefix)
 }
 
-fn parse_block<const FILTER: bool>(data: &[u8], level: u8) -> Vec<Item> {
+fn parse_block<const FILTER: bool>(data: &[u8], level: u8, prefix: usize) -> Vec<Item> {
     let depth = 1 << level;
     let mut history = History::<FILTER>::new(data.len());
     let mut result = Vec::with_capacity(data.len().min(4096));
-    let mut at = 0;
+    for i in 0..prefix {
+        history.insert(data, i);
+    }
+    let mut at = prefix;
     let mut next = None;
     while at < data.len() {
         let (len, dist) = next.take().unwrap_or_else(|| history.best(data, at, depth));
@@ -328,7 +371,7 @@ impl<'a> Segment<'a> {
     }
 }
 
-// Level 9 compares complete Huffman descriptions at each node, retaining
+// Compare complete Huffman descriptions at each node, retaining
 // the parent on ties. The leaves share one match parse. No boundary can
 // split a match or reset its history. At most 128 leaves per input block.
 const SPLIT_AT: usize = 4096;
@@ -376,13 +419,17 @@ fn stored(bits: &mut Bits<'_>, data: &[u8], last: bool) {
     }
 }
 
-fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool) {
+fn block(bits: &mut Bits<'_>, data: &[u8], level: u8, last: bool, prefix: usize) {
     if level == 0 && !data.is_empty() {
         return stored(bits, data, last);
     }
-    let items = parse(data, level);
+    let items = parse(data, level, prefix);
+    let data = &data[prefix..];
     let mut segments = Vec::new();
-    let (cost, single) = if level == 9 && items.len() >= SPLIT_AT {
+    // At default effort, compare trees only for blocks where matches
+    // already halve the item count. Avoid extra tree builds for noise.
+    let adaptive = level == 9 || (level >= 6 && items.len() <= data.len() / 2);
+    let (cost, single) = if adaptive && items.len() >= SPLIT_AT {
         (partition(&items, &mut segments).1, None)
     } else {
         let whole = Segment::new(&items, &Counts::frequencies(&items), data.len() >= 256);
@@ -409,9 +456,13 @@ pub const BLOCK_SIZE: usize = BLOCK;
 
 /// Raw DEFLATE stream. Supply the output buffer on each call. Its complete
 /// bytes may be drained at any time. Partial bits remain in the encoder.
+/// At levels 4–9 the last 32 KiB of a full block may prefix the pending
+/// input as match history. A sync or level change drops this history.
 pub struct Encoder {
     level: u8,
     input: Vec<u8>,
+    // Bytes already emitted at the front of the current slice.
+    prefix: usize,
     pending: u32,
     used: u32,
 }
@@ -419,12 +470,12 @@ pub struct Encoder {
 impl Encoder {
     /// Level zero stores input. Higher levels increase match search up to nine.
     pub fn new(level: u8) -> Self {
-        Self { level: level.min(9), input: Vec::new(), pending: 0, used: 0 }
+        Self { level: level.min(9), input: Vec::new(), prefix: 0, pending: 0, used: 0 }
     }
 
     fn emit(&mut self, out: &mut Vec<u8>, data: &[u8], last: bool) {
         let mut bits = Bits { out, pending: self.pending, used: self.used };
-        block(&mut bits, data, self.level, last);
+        block(&mut bits, data, self.level, last, self.prefix);
         if last {
             bits.align();
         }
@@ -432,29 +483,45 @@ impl Encoder {
         self.used = bits.used;
     }
 
-    fn drain(&mut self, out: &mut Vec<u8>, last: bool) {
+    fn drain(&mut self, out: &mut Vec<u8>, last: bool, keep: usize) {
         let mut input = std::mem::take(&mut self.input);
         self.emit(out, &input, last);
-        input.clear();
+        if keep != 0 {
+            let start = input.len() - keep;
+            input.copy_within(start.., 0);
+        }
+        input.truncate(keep);
+        self.prefix = keep;
         self.input = input;
     }
 
     // Emit all but the last block directly from the caller's slice once
     // any partial block from the previous call has been filled.
     fn push_blocks<'a>(&mut self, out: &mut Vec<u8>, mut data: &'a [u8]) -> &'a [u8] {
-        if !self.input.is_empty() {
-            let (part, tail) = data.split_at(data.len().min(BLOCK - self.input.len()));
-            self.input.extend_from_slice(part);
-            if tail.is_empty() {
-                return tail;
+        let keep = if self.level >= 4 { WINDOW } else { 0 };
+        // If a write spans a boundary, its own bytes can usually supply
+        // the next dictionary. Otherwise carry the window in the buffer.
+        while !self.input.is_empty() {
+            let need = BLOCK + self.prefix - self.input.len();
+            if data.len() <= need {
+                self.input.extend_from_slice(data);
+                return &[];
             }
-            self.drain(out, false);
-            data = tail;
+            self.input.extend_from_slice(&data[..need]);
+            if need >= keep {
+                self.drain(out, false, 0);
+                self.prefix = keep;
+                data = &data[need - keep..];
+                break;
+            }
+            self.drain(out, false, keep);
+            data = &data[need..];
         }
-        while data.len() > BLOCK {
-            let (whole, tail) = data.split_at(BLOCK);
-            self.emit(out, whole, false);
-            data = tail;
+        while data.len() > BLOCK + self.prefix {
+            let end = BLOCK + self.prefix;
+            self.emit(out, &data[..end], false);
+            self.prefix = keep;
+            data = &data[end - keep..];
         }
         data
     }
@@ -471,7 +538,7 @@ impl Encoder {
         let next = level.min(9);
         if next != self.level {
             if !self.input.is_empty() {
-                self.drain(out, false);
+                self.drain(out, false, 0);
             }
             self.level = next;
         }
@@ -481,7 +548,7 @@ impl Encoder {
     /// non-final stored block supplies the alignment padding (RFC 1951 §3.2.4).
     pub fn sync(&mut self, out: &mut Vec<u8>) {
         if !self.input.is_empty() {
-            self.drain(out, false);
+            self.drain(out, false, 0);
         }
         if self.used != 0 {
             let mut bits = Bits { out, pending: self.pending, used: self.used };
@@ -505,7 +572,7 @@ impl Encoder {
         if self.input.is_empty() {
             self.emit(out, tail, true);
         } else {
-            self.drain(out, true);
+            self.drain(out, true, 0);
         }
     }
 }
@@ -614,6 +681,61 @@ mod tests {
     }
 
     #[test]
+    fn longer_chain_agrees_with_exhaustive_search() {
+        let mut data = Vec::new();
+        for i in 0..96u8 {
+            data.extend_from_slice(b"recurring-header");
+            data.extend_from_slice(&[i % 7, i % 5, i % 11]);
+        }
+        data.extend_from_slice(&[42; 300]);
+        let mut history = History::<true>::new(data.len());
+        for at in 0..data.len() {
+            let limit = (data.len() - at).min(258);
+            let mut best = (2, 0);
+            for distance in 1..=at {
+                let pos = at - distance;
+                let n = common_prefix(&data[pos..pos + limit], &data[at..at + limit]);
+                if n > best.0 {
+                    best = (n, distance);
+                }
+                if n == limit {
+                    break;
+                }
+            }
+            assert_eq!(history.best(&data, at, data.len()), best, "position {at}");
+        }
+    }
+
+    #[test]
+    fn a_full_window_survives_write_boundaries_but_not_sync() {
+        let mut seed = 7u32;
+        let mut bytes = vec![0; BLOCK + WINDOW];
+        for byte in &mut bytes[..BLOCK] {
+            seed ^= seed << 13;
+            seed ^= seed >> 17;
+            seed ^= seed << 5;
+            *byte = seed as u8;
+        }
+        bytes.copy_within(BLOCK - WINDOW..BLOCK, BLOCK);
+        let packed = compress(&bytes, 6);
+        assert!(packed.len() < BLOCK + 1024);
+        for split in [1, BLOCK - WINDOW, BLOCK - 3, BLOCK, BLOCK + 1] {
+            let mut encoder = Encoder::new(6);
+            let mut out = Vec::new();
+            encoder.push(&mut out, &bytes[..split]);
+            encoder.finish_with(&mut out, &bytes[split..]);
+            assert!(out == packed, "split {split}");
+        }
+        let mut encoder = Encoder::new(6);
+        let mut out = Vec::new();
+        encoder.push(&mut out, &bytes);
+        encoder.sync(&mut out);
+        let boundary = out.len();
+        encoder.finish_with(&mut out, &bytes[BLOCK..]);
+        assert!(out.len() >= boundary + WINDOW);
+    }
+
+    #[test]
     fn prefix_filter_never_changes_the_match_parse() {
         let mut value = 17u32;
         let mut bytes = vec![0; WINDOW * 2 + 257];
@@ -625,7 +747,7 @@ mod tests {
         }
         bytes.copy_within(5..5 + 4096, WINDOW + 5);
         for effort in [1, 4, 6, 9] {
-            assert_eq!(parse_block::<true>(&bytes, effort), parse_block::<false>(&bytes, effort));
+            assert_eq!(parse_block::<true>(&bytes, effort, 0), parse_block::<false>(&bytes, effort, 0));
         }
     }
 
