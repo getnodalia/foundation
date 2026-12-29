@@ -6,12 +6,13 @@
 /// references) are ignored. Returns the group of each cell and the size of each group.
 /// A singleton can still read itself, so callers should check self-references separately.
 ///
-/// Uses a path-based search with explicit frames. Each vertex enters the active path
-/// once and each edge is inspected once, even in a deeply nested circular workbook.
+/// Ordered formulas need only the result vectors. For unresolved forward references,
+/// use a path-based search with explicit frames, even in a deeply nested circular
+/// workbook. Only the first unresolved edge of a root is checked twice.
 pub fn components(reads: &[Vec<usize>]) -> (Vec<usize>, Vec<usize>) {
     const UNSET: usize = usize::MAX;
     let mut group = vec![UNSET; reads.len()];
-    let mut position = vec![UNSET; reads.len()];
+    let mut position = Vec::new();
     let mut sizes = Vec::new();
     let mut active = Vec::new();
     let mut boundaries = Vec::new();
@@ -21,7 +22,18 @@ pub fn components(reads: &[Vec<usize>]) -> (Vec<usize>, Vec<usize>) {
         if group[start] != UNSET {
             continue;
         }
-        frames.push((start, reads[start].iter()));
+        // At a new root, all earlier cells have finished. Skip resolved edges,
+        // missing references and self-reads. None can join this root to another cell.
+        let row = &reads[start];
+        let Some(first) = row.iter().position(|&next| next != start && next < reads.len() && group[next] == UNSET) else {
+            group[start] = sizes.len();
+            sizes.push(1);
+            continue;
+        };
+        if position.is_empty() {
+            position.resize(reads.len(), UNSET);
+        }
+        frames.push((start, row[first..].iter()));
         while let Some((cell, neighbors)) = frames.last_mut() {
             let current = *cell;
             if position[current] == UNSET {
@@ -67,6 +79,12 @@ mod tests {
         let edges = [vec![1, 2, 1], vec![3], vec![1], vec![1], vec![4], vec![usize::MAX]];
         assert_eq!(components(&edges), (vec![2, 0, 1, 0, 3, 4], vec![2, 1, 1, 1, 1]));
         assert_eq!(components(&[]), (vec![], vec![]));
+    }
+
+    #[test]
+    fn ordered_rows_can_surround_unresolved_cycles() {
+        let edges = [vec![], vec![1, 0, usize::MAX], vec![1, 2, 3, 4], vec![2], vec![0], vec![4, 3, 2, 1, 0]];
+        assert_eq!(components(&edges), (vec![0, 1, 3, 3, 2, 4], vec![1, 1, 1, 2, 1]));
     }
 
     #[test]
