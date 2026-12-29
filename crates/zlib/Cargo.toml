@@ -1,0 +1,15 @@
+[package]
+name = "nodalia-zlib"
+description = "Zlib streams for document channels, PDF and image data"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+nodalia-deflate = { path = "../deflate" }
+nodalia-inflate = { path = "../inflate" }

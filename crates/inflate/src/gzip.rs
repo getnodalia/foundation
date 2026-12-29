@@ -1,4 +1,4 @@
-//! Single-member RFC 1952 input. Share the raw decoder's alphabet validation,
+//! Single-member RFC 1950 and RFC 1952 input. Share the raw decoder's alphabet validation,
 //! token handling and overlapping match copies with the exact-size readers.
 
 use super::{Bits, Error, FIXED, Output, Tree, crc32, dynamic, extend_crc32};
@@ -20,6 +20,63 @@ enum State {
     Failed(Option<io::Error>),
 }
 
+enum Check {
+    Gzip { crc: u32, size: u32 },
+    Zlib(u32),
+}
+
+impl Check {
+    fn update(&mut self, data: &[u8]) {
+        match self {
+            Self::Gzip { crc, size } => {
+                *crc = extend_crc32(*crc, data);
+                *size = size.wrapping_add(data.len() as u32);
+            }
+            Self::Zlib(sum) => *sum = super::extend_adler32(*sum, data),
+        }
+    }
+
+    fn trailer(&self, reader: &mut impl Read) -> Result<(), Error> {
+        match self {
+            Self::Gzip { crc, size } => {
+                let mut trailer = [0; 8];
+                reader.read_exact(&mut trailer)?;
+                if trailer[..4] != crc.to_le_bytes() {
+                    return Err(Error::Checksum);
+                }
+                if trailer[4..] != size.to_le_bytes() {
+                    return Err(Error::Size);
+                }
+            }
+            Self::Zlib(adler) => {
+                let mut trailer = [0; 4];
+                reader.read_exact(&mut trailer)?;
+                if trailer != adler.to_be_bytes() {
+                    return Err(Error::Checksum);
+                }
+            }
+        }
+        Ok(())
+    }
+}
+
+/// Read one zlib stream without retaining its entire output. Read to EOF
+/// for Adler validation. Bound untrusted output and any accepted padding.
+/// The reader can buffer input beyond the end of the record.
+pub struct ZlibDecoder<R>(GzDecoder<R>);
+
+impl<R: Read> ZlibDecoder<R> {
+    /// Start a decoder with a window constrained by the RFC 1950 header.
+    pub fn new(input: R) -> Self {
+        Self(GzDecoder { check: Check::Zlib(1), ..GzDecoder::new(input) })
+    }
+}
+impl<R: Read> Read for ZlibDecoder<R> {
+    fn read(&mut self, dst: &mut [u8]) -> io::Result<usize> {
+        self.0.read(dst)
+    }
+}
+
 /// Incrementally decode one gzip member. Read until EOF to verify the CRC
 /// and length. Use [Read::take] to bound output for untrusted input. The
 /// decoder may buffer compressed bytes beyond the first member and does
@@ -30,8 +87,7 @@ pub struct GzDecoder<R> {
     last: bool,
     history: Output,
     cursor: usize,
-    crc: u32,
-    size: u32,
+    check: Check,
 }
 
 impl<R: Read> GzDecoder<R> {
@@ -43,8 +99,7 @@ impl<R: Read> GzDecoder<R> {
             last: false,
             history: Output { data: Vec::new(), limit: CAPACITY, prefix: false, window: WINDOW },
             cursor: 0,
-            crc: 0,
-            size: 0,
+            check: Check::Gzip { crc: 0, size: 0 },
         }
     }
 
@@ -93,7 +148,14 @@ impl<R: Read> GzDecoder<R> {
         while self.history.data.len() < end {
             match &mut self.state {
                 State::Header => {
-                    header(&mut self.bits.input)?;
+                    match self.check {
+                        Check::Gzip { .. } => header(&mut self.bits.input)?,
+                        Check::Zlib(_) => {
+                            let mut pair = [0; 2];
+                            self.bits.input.read_exact(&mut pair)?;
+                            self.history.window = super::zlib_window(pair)?;
+                        }
+                    }
                     self.state = State::Block;
                 }
                 State::Block => self.state = self.block()?,
@@ -130,14 +192,7 @@ impl<R: Read> GzDecoder<R> {
                     if self.history.data.len() != self.cursor {
                         break;
                     }
-                    let mut trailer = [0; 8];
-                    self.bits.input.read_exact(&mut trailer)?;
-                    if trailer[..4] != self.crc.to_le_bytes() {
-                        return Err(Error::Checksum);
-                    }
-                    if trailer[4..] != self.size.to_le_bytes() {
-                        return Err(Error::Size);
-                    }
+                    self.check.trailer(&mut self.bits.input)?;
                     self.state = State::Done;
                 }
                 State::Done => break,
@@ -174,8 +229,7 @@ impl<R: Read> Read for GzDecoder<R> {
         let n = dst.len().min(self.history.data.len() - self.cursor);
         dst[..n].copy_from_slice(&self.history.data[self.cursor..self.cursor + n]);
         self.cursor += n;
-        self.crc = extend_crc32(self.crc, &dst[..n]);
-        self.size = self.size.wrapping_add(n as u32);
+        self.check.update(&dst[..n]);
         Ok(n)
     }
 }
@@ -256,8 +310,7 @@ pub fn read_gzip_members(input: &[u8], limit: u64) -> Result<Vec<u8>, Error> {
         decoder.bits.word = 0;
         decoder.bits.left = 0;
         decoder.last = false;
-        decoder.crc = 0;
-        decoder.size = 0;
+        decoder.check = Check::Gzip { crc: 0, size: 0 };
         decoder.cursor = 0;
         decoder.history.data.clear();
         decoder.state = State::Header;

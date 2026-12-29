@@ -12,6 +12,7 @@ has no better home. Today:
 | File publication | [atomic](../crates/atomic) | Stage documents beside their target, detect intervening edits and publish completed writes. Use private creation for settings and recovery. |
 | Raw DEFLATE and gzip output | [deflate](../crates/deflate) and [gzip](../crates/gzip) | ZIP and gzip share the block encoder. Use Gz for streamed documents. Mark already compressed ranges with packed(true) and finish the stream before publishing. |
 | Pluma document envelopes | [pluma-format](../crates/pluma-format) | Read and write versions 1 to 4. Use Contents to skip previews and PDFs. Share a tail budget with Entries and validate compressed input through EOF. |
+| Zlib image and PDF streams | [zlib](../crates/zlib) | Encode complete resources or feed one band at a time. Bound decoded bytes and read to EOF to verify Adler-32. Use the record reader for embedded data with a following field. |
 | Document ZIP containers | [zip](../crates/zip) | Read single-disk archives with explicit limits. Reuse the directory for lookups and borrow stored parts. Write reproducible stored or DEFLATE entries. |
 | CSV and TSV records, legacy SYLK workbooks | [csv](../crates/csv) | Use the borrowed row visitor for imports. Disable the default SYLK feature for delimited text alone. |
 | Spreadsheet addresses, ranges, cell values and style indices | [sheet](../crates/sheet) | Pin the same revision in readers and in applications exchanging these types. See the [migration notes](../crates/sheet/README.md). |
