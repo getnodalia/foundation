@@ -214,18 +214,18 @@ pub fn read_zip_prefix(input: impl Read, wanted: usize) -> Result<Vec<u8>, Error
 /// an OfficeArt metafile. Verify the header, window, exact body boundary and
 /// big-endian Adler-32. No allocation depends on a declared size alone.
 pub fn read_zlib_member(input: &[u8], declared: usize, limit: usize) -> Result<Vec<u8>, Error> {
-    let (decoded, rest) = read_zlib_record(input, declared, limit)?;
-    if !rest.is_empty() {
-        return Err(Error::Invalid);
+    let (payload, window) = zlib_header(input, declared, limit)?;
+    // The exact API reserves the last four bytes first. A byte inserted
+    // before the trailer is a framing error, not a bad Adler checksum.
+    let (body, &trailer) = payload.split_last_chunk::<4>().ok_or(Error::Invalid)?;
+    let bytes = decode(body, declared as u64, false, window)?;
+    if adler32(&bytes) != u32::from_be_bytes(trailer) {
+        return Err(Error::Checksum);
     }
-    Ok(decoded)
+    Ok(bytes)
 }
 
-/// Read one complete zlib record followed by other binary data, for example
-/// the last tile of an XCF layer. Return the bytes after the verified Adler
-/// trailer even if the buffered reader has already read ahead into them.
-/// Use [read_zlib_member] when the container supplies an exact input boundary.
-pub fn read_zlib_record(input: &[u8], declared: usize, limit: usize) -> Result<(Vec<u8>, &[u8]), Error> {
+fn zlib_header(input: &[u8], declared: usize, limit: usize) -> Result<(&[u8], usize), Error> {
     if declared > limit {
         return Err(Error::Limit);
     }
@@ -235,6 +235,15 @@ pub fn read_zlib_record(input: &[u8], declared: usize, limit: usize) -> Result<(
         return Err(Error::Invalid);
     }
     let window = 1usize << (8 + (cmf >> 4));
+    Ok((payload, window))
+}
+
+/// Read one complete zlib record followed by other binary data, for example
+/// the last tile of an XCF layer. Return the bytes after the verified Adler
+/// trailer even if the buffered reader has already read ahead into them.
+/// Use [read_zlib_member] when the container supplies an exact input boundary.
+pub fn read_zlib_record(input: &[u8], declared: usize, limit: usize) -> Result<(Vec<u8>, &[u8]), Error> {
+    let (payload, window) = zlib_header(input, declared, limit)?;
     let mut bits = Bits { input: BufReader::new(payload), word: 0, left: 0 };
     let bytes = blocks(&mut bits, declared as u64, false, window)?;
     if bytes.len() != declared {
