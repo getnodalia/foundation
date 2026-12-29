@@ -624,6 +624,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-zlib"
+version = "1.0.0"
+dependencies = [
+ "nodalia-deflate",
+ "nodalia-inflate",
+]
+
+[[package]]
 name = "nu-ansi-term"
 version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"

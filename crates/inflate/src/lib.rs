@@ -7,7 +7,7 @@ use std::io::{self, BufRead, BufReader, Read};
 mod codes;
 mod gzip;
 use codes::{Tree, dynamic, fixed};
-pub use gzip::{GzDecoder, read_gzip_members};
+pub use gzip::{GzDecoder, ZlibDecoder, read_gzip_members};
 
 /// A member could not be decoded and verified.
 #[derive(Debug)]
@@ -230,12 +230,15 @@ fn zlib_header(input: &[u8], declared: usize, limit: usize) -> Result<(&[u8], us
         return Err(Error::Limit);
     }
     let (&[cmf, flags], payload) = input.split_first_chunk::<2>().ok_or(Error::Invalid)?;
+    Ok((payload, zlib_window([cmf, flags])?))
+}
+
+fn zlib_window([cmf, flags]: [u8; 2]) -> Result<usize, Error> {
     let header = u16::from_be_bytes([cmf, flags]);
     if cmf & 15 != 8 || cmf >> 4 > 7 || flags & 0x20 != 0 || !header.is_multiple_of(31) {
         return Err(Error::Invalid);
     }
-    let window = 1usize << (8 + (cmf >> 4));
-    Ok((payload, window))
+    Ok(1usize << (8 + (cmf >> 4)))
 }
 
 /// Read one complete zlib record followed by other binary data, for example
@@ -259,7 +262,12 @@ pub fn read_zlib_record(input: &[u8], declared: usize, limit: usize) -> Result<(
 }
 
 fn adler32(data: &[u8]) -> u32 {
-    let (mut a, mut b) = (1u32, 0u32);
+    extend_adler32(1, data)
+}
+
+/// Extend an RFC 1950 checksum with the next uncompressed bytes. Start at 1.
+pub fn extend_adler32(previous: u32, data: &[u8]) -> u32 {
+    let (mut a, mut b) = (previous & 0xffff, previous >> 16);
     // Even 4096 bytes of 0xff starting at the maximum residues fit in u32.
     for block in data.chunks(4096) {
         for &byte in block {
