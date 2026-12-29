@@ -196,6 +196,7 @@ indd = { git = "https://github.com/getnodalia/foundation", rev = "7f3060e5bce78d
 nodalia-xcf = { path = "crates/xcf" }
 nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "cb91aceff7e97a477858d699b5f41c0f68e7ed1b", version = "=1.0.0" }
 nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "4582fe5e3b48617c25c013f89de046fdff0b28cd", version = "=1.0.0" }
+nodalia-zlib = { git = "https://github.com/getnodalia/foundation", rev = "4582fe5e3b48617c25c013f89de046fdff0b28cd", version = "=1.0.0" }
 nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "4582fe5e3b48617c25c013f89de046fdff0b28cd", version = "=1.0.0" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-sniff = { path = "crates/sniff" }

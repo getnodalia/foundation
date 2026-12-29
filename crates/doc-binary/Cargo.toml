@@ -14,6 +14,7 @@ workspace = true
 nodalia-cfb = { workspace = true }
 nodalia-codepage = { workspace = true }
 nodalia-inflate = { workspace = true }
+nodalia-zlib = { workspace = true }
 nodalia-wordmodel = { workspace = true }
 chrono = { version = "0.4.45", default-features = false, features = ["std"] }
 image = { version = "0.25", default-features = false, features = ["png", "bmp"] }

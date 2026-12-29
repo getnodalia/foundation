@@ -91,7 +91,7 @@ impl Blip {
                 body.extend_from_slice(b);
             }
             Blip::Metafile(b, _) => {
-                let packed = miniz_oxide::deflate::compress_to_vec_zlib(b, 6);
+                let packed = nodalia_zlib::compress(b, 6);
                 // OfficeArtMetafileHeader: cbSize, rcBounds, ptSize (EMUs), cbSave, compression
                 // (0 = deflate), filter (0xFE = none).
                 body.extend_from_slice(&(b.len() as u32).to_le_bytes());
@@ -207,5 +207,27 @@ impl Pictures {
         self.data.extend_from_slice(&sp);
         self.data.extend_from_slice(&fbse);
         u32::try_from(at).ok()
+    }
+}
+
+#[cfg(test)]
+mod metafile_tests {
+    use super::{BLIP_EMF, BLIP_WMF, Blip};
+
+    #[test]
+    fn metafile_payloads_are_readable_by_an_independent_zlib_decoder() {
+        let bytes = b"vector data".repeat(24000);
+        for (emf, (typ, inst)) in [(true, BLIP_EMF), (false, BLIP_WMF)] {
+            let record = Blip::Metafile(bytes.clone(), emf).record(190500, 254000);
+            assert_eq!(record[..2], (inst << 4).to_le_bytes());
+            assert_eq!(record[2..4], typ.to_le_bytes());
+            assert_eq!(record[4..8], ((record.len() - 8) as u32).to_le_bytes());
+            assert_eq!(record[24..28], (bytes.len() as u32).to_le_bytes());
+            let payload = &record[58..];
+            assert_eq!(record[52..56], (payload.len() as u32).to_le_bytes());
+            assert_eq!(record[56..58], [0, 0xFE]);
+            let decoded = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(payload, bytes.len()).ok();
+            assert_eq!(decoded.as_deref(), Some(bytes.as_slice()));
+        }
     }
 }
