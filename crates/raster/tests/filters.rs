@@ -114,3 +114,22 @@ fn invalid_or_empty_generated_passes_do_not_call_the_producer() {
         assert_eq!((reads, writes), (0, 0));
     }
 }
+
+#[test]
+fn band_boundaries_do_not_reset_the_predictor() -> Result<(), FilterError> {
+    use nodalia_raster::filters::filter_band;
+    let data: Vec<u8> = (0..1932).map(|i| (i / 42 + i % 5) as u8).collect();
+    let mut whole = Vec::new();
+    filter_rows(&data, 42, 6, |tag, row| whole.push((tag, row.to_vec())))?;
+    for n in 1..=46 {
+        let mut split = Vec::new();
+        let mut above = None;
+        for band in data.chunks(42 * n) {
+            filter_band(band, above, 42, 6, |tag, row| split.push((tag, row.to_vec())))?;
+            above = band.last_chunk::<42>().map(|r| r.as_slice());
+        }
+        assert_eq!(split, whole);
+    }
+    assert_eq!(filter_band(&data, Some(&[1; 41]), 42, 6, |_, _| {}), Err(FilterError::Geometry));
+    Ok(())
+}
