@@ -111,3 +111,53 @@ fn only_progressive_frames_with_finer_secondary_sampling_are_flagged() {
     frame[3] = 192;
     assert!(!jpeg::progressive_finer_than_first(&frame));
 }
+
+#[test]
+fn replacing_density_preserves_all_other_bytes_and_stops_at_iend() {
+    let both = [tagged(&[TEXT, RETINA, TEXT, RETINA]), b"tail".to_vec()].concat();
+    let axes = [0u8, 0, 0, 9, 112, 72, 89, 115, 0, 0, 22, 37, 0, 0, 11, 19, 1, 212, 176, 133, 166];
+    let expected = [tagged(&[&axes, TEXT, TEXT]), b"tail".to_vec()].concat();
+    assert_eq!(png::with_density(&both, 5669, 2835), Some(expected.clone()));
+    assert_eq!(png::with_density(&expected, 5669, 2835), Some(expected.clone()));
+    assert_eq!(png::chunks(&expected).count(), 6);
+    assert_eq!(png::with_density(PIXEL, 0, 1), None);
+    assert_eq!(png::with_density(&tagged(&[&TEXT.repeat(4096)]), 1, 1), None);
+    for end in 0..PIXEL.len() {
+        assert_eq!(png::with_density(&PIXEL[..end], 72, 72), None);
+    }
+}
+
+#[test]
+fn cmyk_retains_other_app0_records_and_scan_bytes() {
+    let jfif = b"\xff\xe0\x00\x10JFIF\0\x01\x01\x02\x00\x64\x00\x32\0\0".as_slice();
+    let start = b"\xff\xd8\xff\xff\x01".as_slice();
+    let other = b"\xff\xe0\x00\x07JFXX\0\xff\xee\x00\x07Adobe";
+    let tail = b"\xff\xda\x00\x08sample";
+    let mut image = [start, jfif, other, jfif, tail, jfif].concat();
+    let ptr = image.as_ptr();
+    assert_eq!(jpeg::segments(&image).count(), 4);
+    assert_eq!(jpeg::jfif_dpi(&jfif[4..]), Some((254., 127.)));
+    jpeg::strip_jfif(&mut image);
+    assert_eq!(image.as_ptr(), ptr);
+    assert_eq!(image, [start, other, tail, jfif].concat());
+    jpeg::strip_jfif(&mut image);
+    assert_eq!(image, [start, other, tail, jfif].concat());
+}
+
+#[test]
+fn complete_segments_do_not_expose_a_truncated_header_probe() {
+    let b = b"\xff\xd8\xff\xe0\x00\x10JFIF\0\x01\x01\x01\x00\x48\x00\x60";
+    assert_eq!(jpeg::dpi(b), Some((72., 96.)));
+    for end in 0..=b.len() {
+        let mut v = b[..end].to_vec();
+        assert_eq!(jpeg::segments(&v).count(), 0);
+        jpeg::strip_jfif(&mut v);
+        assert_eq!(v, &b[..end]);
+    }
+    for prefix in [b"XX", b"\xff\xd9", b"\xff\xda"] {
+        let mut v = [prefix.as_slice(), &b[2..], b"\0\0"].concat();
+        let clone = v.clone();
+        jpeg::strip_jfif(&mut v);
+        assert_eq!(v, clone);
+    }
+}
