@@ -30,7 +30,7 @@ nodalia-aaf = { path = "crates/aaf" }
 nodalia-atomic = { path = "crates/atomic" }
 nodalia-captions = { path = "crates/captions" }
 nodalia-cfb = { path = "crates/cfb" }
-nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "71fe2d7daf538712e1c54a8497d052e7ec724158", version = "=1.0.0" }
+nodalia-codepage = { git = "https://github.com/getnodalia/foundation", rev = "9f09da8ffa49fe9b8b11adc97184da47ce8a70ec", version = "=1.0.0" }
 nodalia-cms = { path = "crates/cms" }
 nodalia-crs = { path = "crates/crs" }
 nodalia-crw = { path = "crates/crw" }
