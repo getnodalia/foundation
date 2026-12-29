@@ -246,19 +246,41 @@ fn zlib_window([cmf, flags]: [u8; 2]) -> Result<usize, Error> {
 /// trailer even if the buffered reader has already read ahead into them.
 /// Use [read_zlib_member] when the container supplies an exact input boundary.
 pub fn read_zlib_record(input: &[u8], declared: usize, limit: usize) -> Result<(Vec<u8>, &[u8]), Error> {
-    let (payload, window) = zlib_header(input, declared, limit)?;
-    let mut bits = Bits { input: BufReader::new(payload), word: 0, left: 0 };
-    let bytes = blocks(&mut bits, declared as u64, false, window)?;
-    if bytes.len() != declared {
+    zlib_record(input, limit, Some(declared))
+}
+
+/// Decode a zlib record whose expanded size is not stored in the container.
+/// Enforce `limit` while decoding and return all bytes following the Adler-32
+/// trailer. A shorter complete stream is valid, a truncated one is not.
+pub fn read_zlib_bounded_record(input: &[u8], limit: usize) -> Result<(Vec<u8>, &[u8]), Error> {
+    zlib_record(input, limit, None)
+}
+
+fn zlib_record(input: &[u8], limit: usize, expected: Option<usize>) -> Result<(Vec<u8>, &[u8]), Error> {
+    let (payload, window) = zlib_header(input, expected.unwrap_or(0), limit)?;
+    let (bytes, tail) = record(payload, expected.unwrap_or(limit), window)?;
+    if expected.is_some_and(|size| size != bytes.len()) {
         return Err(Error::Size);
     }
-    let mut checksum = [0; 4];
-    bits.input.read_exact(&mut checksum)?;
+    let (&checksum, remaining) = tail.split_first_chunk::<4>().ok_or(Error::Invalid)?;
     if adler32(&bytes) != u32::from_be_bytes(checksum) {
         return Err(Error::Checksum);
     }
+    Ok((bytes, remaining))
+}
+
+/// Read the first raw DEFLATE stream and return any bytes after its last
+/// block. For an exact compressed extent, prefer [read_deflate].
+pub fn read_deflate_record(input: &[u8], limit: usize) -> Result<(Vec<u8>, &[u8]), Error> {
+    record(input, limit, 32_768)
+}
+
+fn record(input: &[u8], limit: usize, window: usize) -> Result<(Vec<u8>, &[u8]), Error> {
+    let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
+    let bytes = blocks(&mut bits, limit as u64, false, window)?;
+    // The logical end precedes any bytes already buffered for the next field.
     let remaining = bits.input.buffer().len() + bits.input.get_ref().len();
-    Ok((bytes, &payload[payload.len() - remaining..]))
+    Ok((bytes, &input[input.len() - remaining..]))
 }
 
 fn adler32(data: &[u8]) -> u32 {
@@ -402,7 +424,7 @@ mod tests {
 
 #[cfg(test)]
 mod record_tests {
-    use super::{Error, read_zlib_member, read_zlib_record};
+    use super::{Error, read_deflate_record, read_zlib_bounded_record, read_zlib_member, read_zlib_record};
 
     // RFC 1950 wrapper around a fixed Huffman block encoding "hello".
     const HELLO: &[u8] = &[120, 156, 203, 72, 205, 201, 201, 7, 0, 6, 44, 2, 21];
@@ -421,6 +443,32 @@ mod record_tests {
         let bytes = [HELLO, HELLO].concat();
         let (_, remaining) = read_zlib_record(&bytes, 5, 5)?;
         assert_eq!(read_zlib_member(remaining, 5, 5)?, b"hello");
+        Ok(())
+    }
+
+    #[test]
+    fn bounded_records_preserve_following_instructions() -> Result<(), Error> {
+        let raw = &HELLO[2..9];
+        for size in [0, 1, 8191, 8192, 20000] {
+            let suffix = vec![37; size];
+            for framed in [false, true] {
+                let data = if framed { HELLO } else { raw };
+                let decode = if framed { read_zlib_bounded_record } else { read_deflate_record };
+                let bytes = [data, &suffix].concat();
+                let (pixels, rest) = decode(&bytes, 10)?;
+                assert_eq!(pixels, b"hello");
+                assert_eq!(rest, suffix);
+                assert!(matches!(decode(&bytes, 4), Err(Error::Limit)));
+                for cut in 0..data.len() {
+                    assert!(decode(&data[..cut], 5).is_err());
+                }
+            }
+        }
+        let empty = [0x78, 0x9c, 3, 0, 0, 0, 0, 1, 42];
+        assert_eq!(read_zlib_bounded_record(&empty, 0)?, (Vec::new(), &[42][..]));
+        let mut bad = HELLO.to_vec();
+        bad[12] ^= 1;
+        assert!(matches!(read_zlib_bounded_record(&bad, 5), Err(Error::Checksum)));
         Ok(())
     }
 

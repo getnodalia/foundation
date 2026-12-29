@@ -4,7 +4,7 @@
 //! For large documents, append each band with [Encoder::push]. Complete
 //! bytes can be drained after any push. Call [Encoder::finish] exactly once.
 
-pub use nodalia_inflate::{Error, ZlibDecoder, read_zlib_member, read_zlib_record};
+pub use nodalia_inflate::{Error, ZlibDecoder, read_zlib_bounded_record, read_zlib_member, read_zlib_record};
 
 /// An RFC 1950 writer. It retains at most one raw block for the final flag.
 pub struct Encoder {

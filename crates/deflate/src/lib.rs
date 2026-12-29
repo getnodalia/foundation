@@ -410,6 +410,16 @@ impl Encoder {
     }
 }
 
+/// Encode one in-memory resource as a complete raw RFC 1951 stream.
+/// Use [Encoder] for chunked input or to drain complete bytes as you go.
+pub fn compress(data: &[u8], level: u8) -> Vec<u8> {
+    let mut out = Vec::new();
+    let mut writer = Encoder::new(level);
+    writer.push(&mut out, data);
+    writer.finish(&mut out);
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
