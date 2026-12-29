@@ -17,7 +17,7 @@ nodalia-sheet = { workspace = true }
 md5 = { workspace = true }
 sha1 = { version = "0.10", default-features = false }
 # zlib-wrapped metafiles in the drawing group.
-nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "30da75716bad8c2dd1158f6d56dde28cb2c94724", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "ae8bec72e7a5fff3a36fb013a3dbf9ed98c8fe62", version = "=1.0.0" }
 thiserror = { workspace = true }
 
 [dev-dependencies]
