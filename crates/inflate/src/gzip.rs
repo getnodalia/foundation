@@ -17,7 +17,7 @@ enum State {
     Dynamic(Box<(Tree, Tree)>),
     Trailer,
     Done,
-    Failed,
+    Failed(Option<io::Error>),
 }
 
 /// Incrementally decode one gzip member. Read until EOF to verify the CRC
@@ -88,12 +88,20 @@ impl<R: Read> GzDecoder<R> {
                 }
                 State::Block => self.state = self.block()?,
                 State::Stored(left) => {
-                    let start = self.history.data.len();
-                    let n = (*left).min(end - start);
-                    self.history.space(n)?;
-                    self.history.data.resize(start + n, 0);
-                    self.bits.input.read_exact(&mut self.history.data[start..])?;
-                    *left -= n;
+                    // Commit only bytes actually received. A cut-off stored
+                    // block must never expose uninitialised or padded bytes.
+                    let n = (*left).min(end - self.history.data.len());
+                    if n > 0 {
+                        let chunk = self.bits.input.fill_buf()?;
+                        if chunk.is_empty() {
+                            return Err(io::Error::from(io::ErrorKind::UnexpectedEof).into());
+                        }
+                        let take = n.min(chunk.len());
+                        self.history.space(take)?;
+                        self.history.data.extend_from_slice(&chunk[..take]);
+                        self.bits.input.consume(take);
+                        *left -= take;
+                    }
                     if *left == 0 {
                         self.state = self.next_block();
                     }
@@ -123,7 +131,7 @@ impl<R: Read> GzDecoder<R> {
                     self.state = State::Done;
                 }
                 State::Done => break,
-                State::Failed => return Err(Error::Invalid),
+                State::Failed(_) => return Err(Error::Invalid),
             }
         }
         Ok(())
@@ -135,17 +143,23 @@ impl<R: Read> Read for GzDecoder<R> {
         if dst.is_empty() {
             return Ok(0);
         }
-        if matches!(self.state, State::Failed) {
-            return Err(io::Error::from(io::ErrorKind::InvalidData));
-        }
         if self.cursor == self.history.data.len() {
-            self.fill(dst.len()).map_err(|e| {
-                self.state = State::Failed;
-                match e {
+            if let State::Failed(error) = &mut self.state {
+                return Err(error.take().unwrap_or_else(|| io::ErrorKind::InvalidData.into()));
+            }
+            if let Err(failure) = self.fill(dst.len()) {
+                let error = match failure {
                     Error::Input(error) => error,
-                    _ => io::Error::new(io::ErrorKind::InvalidData, e),
+                    other => io::Error::new(io::ErrorKind::InvalidData, other),
+                };
+                if self.cursor == self.history.data.len() {
+                    self.state = State::Failed(None);
+                    return Err(error);
                 }
-            })?;
+                // Read cannot return bytes and an error together. Deliver the
+                // good prefix first, then fail all subsequent nonempty reads.
+                self.state = State::Failed(Some(error));
+            }
         }
         let n = dst.len().min(self.history.data.len() - self.cursor);
         dst[..n].copy_from_slice(&self.history.data[self.cursor..self.cursor + n]);
