@@ -47,6 +47,12 @@ fn independent_bands_and_small_reads_share_one_stream() -> Result<(), Box<dyn st
         }
         encoder.finish(&mut pieces);
         assert!(pieces == whole);
+        let mut final_band = Vec::new();
+        let mut encoder = Encoder::new(level);
+        let (first, rest) = pixels.split_at(7603);
+        encoder.push(&mut final_band, first);
+        encoder.finish_with(&mut final_band, rest);
+        assert!(final_band == whole);
         assert!(read_zlib_member(&whole, pixels.len(), pixels.len())? == pixels);
         let mut decoder = ZlibDecoder::new(whole.as_slice());
         let mut n = 0;
