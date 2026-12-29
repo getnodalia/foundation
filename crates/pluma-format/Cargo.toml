@@ -1,0 +1,21 @@
+[package]
+name = "nodalia-pluma-format"
+description = "Pluma document envelopes, embedded assets and streaming JSON"
+edition.workspace = true
+rust-version.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+nodalia-base64 = { path = "../base64" }
+nodalia-inflate = { path = "../inflate" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dev-dependencies]
+nodalia-gzip = { path = "../gzip" }

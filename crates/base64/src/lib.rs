@@ -13,6 +13,8 @@
 //! assert_eq!(uri, "data:image/png;base64,iVBORw==");
 //! ```
 
+pub mod inline;
+
 const SYMBOLS: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
 const URL_SYMBOLS: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
 
