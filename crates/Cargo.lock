@@ -571,6 +571,18 @@ name = "nodalia-inflate"
 version = "1.0.0"
 
 [[package]]
+name = "nodalia-pluma-format"
+version = "1.0.0"
+dependencies = [
+ "nodalia-base64",
+ "nodalia-gzip",
+ "nodalia-inflate",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "nodalia-sheet"
 version = "1.0.0"
 
