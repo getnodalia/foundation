@@ -22,3 +22,10 @@ document boundary with `Read::take`. Read to EOF to validate the CRC and
 size. A prefix cannot establish integrity. The reader keeps a 32 KiB history
 window plus a 32 KiB batch and at most 257 pending match bytes. Optional
 metadata is consumed incrementally. No allocation uses ISIZE.
+
+For framed records such as an image tile, read the expected bytes and call
+`finish_exact` on a decoder whose source is bounded to that record. This
+checks for excess output, verifies the trailer and rejects any extra bytes,
+including a second gzip member. For SVGZ, `nodalia_inflate::read_gzip_members`
+accepts concatenated members with one cumulative size limit. Do not pass an
+open-ended connection to a check that requires end of input.
