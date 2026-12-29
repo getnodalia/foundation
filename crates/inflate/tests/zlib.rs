@@ -9,8 +9,10 @@ const DYNAMIC: &str = concat!(
 );
 
 fn fixture(hex: &str) -> Vec<u8> {
-    hex.as_bytes()
-        .chunks_exact(2)
+    let (pairs, rest) = hex.as_bytes().as_chunks::<2>();
+    assert!(rest.is_empty(), "incomplete byte in zlib fixture");
+    pairs
+        .iter()
         .map(|pair| {
             let digit = |c: u8| char::from(c).to_digit(16).unwrap_or_default() as u8;
             (digit(pair[0]) << 4) | digit(pair[1])

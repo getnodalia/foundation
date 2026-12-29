@@ -214,21 +214,48 @@ pub fn read_zip_prefix(input: impl Read, wanted: usize) -> Result<Vec<u8>, Error
 /// an OfficeArt metafile. Verify the header, window, exact body boundary and
 /// big-endian Adler-32. No allocation depends on a declared size alone.
 pub fn read_zlib_member(input: &[u8], declared: usize, limit: usize) -> Result<Vec<u8>, Error> {
-    if declared > limit {
-        return Err(Error::Limit);
-    }
-    let (&[cmf, flags], payload) = input.split_first_chunk::<2>().ok_or(Error::Invalid)?;
+    let (payload, window) = zlib_header(input, declared, limit)?;
+    // The exact API reserves the last four bytes first. A byte inserted
+    // before the trailer is a framing error, not a bad Adler checksum.
     let (body, &trailer) = payload.split_last_chunk::<4>().ok_or(Error::Invalid)?;
-    let header = u16::from_be_bytes([cmf, flags]);
-    if cmf & 15 != 8 || cmf >> 4 > 7 || flags & 0x20 != 0 || !header.is_multiple_of(31) {
-        return Err(Error::Invalid);
-    }
-    let window = 1usize << (8 + (cmf >> 4));
     let bytes = decode(body, declared as u64, false, window)?;
     if adler32(&bytes) != u32::from_be_bytes(trailer) {
         return Err(Error::Checksum);
     }
     Ok(bytes)
+}
+
+fn zlib_header(input: &[u8], declared: usize, limit: usize) -> Result<(&[u8], usize), Error> {
+    if declared > limit {
+        return Err(Error::Limit);
+    }
+    let (&[cmf, flags], payload) = input.split_first_chunk::<2>().ok_or(Error::Invalid)?;
+    let header = u16::from_be_bytes([cmf, flags]);
+    if cmf & 15 != 8 || cmf >> 4 > 7 || flags & 0x20 != 0 || !header.is_multiple_of(31) {
+        return Err(Error::Invalid);
+    }
+    let window = 1usize << (8 + (cmf >> 4));
+    Ok((payload, window))
+}
+
+/// Read one complete zlib record followed by other binary data, for example
+/// the last tile of an XCF layer. Return the bytes after the verified Adler
+/// trailer even if the buffered reader has already read ahead into them.
+/// Use [read_zlib_member] when the container supplies an exact input boundary.
+pub fn read_zlib_record(input: &[u8], declared: usize, limit: usize) -> Result<(Vec<u8>, &[u8]), Error> {
+    let (payload, window) = zlib_header(input, declared, limit)?;
+    let mut bits = Bits { input: BufReader::new(payload), word: 0, left: 0 };
+    let bytes = blocks(&mut bits, declared as u64, false, window)?;
+    if bytes.len() != declared {
+        return Err(Error::Size);
+    }
+    let mut checksum = [0; 4];
+    bits.input.read_exact(&mut checksum)?;
+    if adler32(&bytes) != u32::from_be_bytes(checksum) {
+        return Err(Error::Checksum);
+    }
+    let remaining = bits.input.buffer().len() + bits.input.get_ref().len();
+    Ok((bytes, &payload[payload.len() - remaining..]))
 }
 
 fn adler32(data: &[u8]) -> u32 {
@@ -267,27 +294,32 @@ pub fn read_deflate(input: impl Read, limit: u64) -> Result<Vec<u8>, Error> {
 
 fn bounded(input: impl Read, budget: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
+    let data = blocks(&mut bits, budget, prefix, window)?;
+    if !prefix && !bits.input.fill_buf()?.is_empty() {
+        return Err(Error::Invalid);
+    }
+    Ok(data)
+}
+
+fn blocks(bits: &mut Bits<impl Read>, budget: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut out = Output { data: Vec::new(), limit: usize::try_from(budget).unwrap_or(usize::MAX), prefix, window };
     while !out.complete() {
         let last = bits.take(1)? != 0;
         match bits.take(2)? {
-            0 => out.stored(&mut bits)?,
+            0 => out.stored(bits)?,
             1 => {
                 let (lit, dist) = FIXED.as_ref().map_err(|_| Error::Invalid)?;
-                out.compressed(&mut bits, lit, dist)?;
+                out.compressed(bits, lit, dist)?;
             }
             2 => {
-                let (lit, dist) = dynamic(&mut bits)?;
-                out.compressed(&mut bits, &lit, &dist)?;
+                let (lit, dist) = dynamic(bits)?;
+                out.compressed(bits, &lit, &dist)?;
             }
             _ => return Err(Error::Invalid),
         }
         if last {
             break;
         }
-    }
-    if !prefix && !bits.input.fill_buf()?.is_empty() {
-        return Err(Error::Invalid);
     }
     Ok(out.data)
 }
@@ -357,5 +389,44 @@ mod tests {
             assert!(matches!(out.copy(distance, 4), Err(Error::Limit)));
         }
         assert_eq!(out.data, [11, 12, 13]);
+    }
+}
+
+#[cfg(test)]
+mod record_tests {
+    use super::{Error, read_zlib_member, read_zlib_record};
+
+    // RFC 1950 wrapper around a fixed Huffman block encoding "hello".
+    const HELLO: &[u8] = &[120, 156, 203, 72, 205, 201, 201, 7, 0, 6, 44, 2, 21];
+
+    #[test]
+    fn exact_and_embedded_boundaries() -> Result<(), Error> {
+        assert_eq!(read_zlib_member(HELLO, 5, 5)?, b"hello");
+        for size in [0, 1, 7, 8191, 8192, 9000, 64000] {
+            let suffix = vec![42; size];
+            let bytes = [HELLO, &suffix].concat();
+            let (out, remaining) = read_zlib_record(&bytes, 5, 5)?;
+            assert_eq!(out, b"hello");
+            assert_eq!(remaining, suffix);
+            assert_eq!(read_zlib_member(&bytes, 5, 5).is_ok(), size == 0);
+        }
+        let bytes = [HELLO, HELLO].concat();
+        let (_, remaining) = read_zlib_record(&bytes, 5, 5)?;
+        assert_eq!(read_zlib_member(remaining, 5, 5)?, b"hello");
+        Ok(())
+    }
+
+    #[test]
+    fn embedded_records_still_check_size_and_checksum() {
+        for n in 0..HELLO.len() {
+            assert!(read_zlib_record(&HELLO[..n], 5, 5).is_err());
+        }
+        let mut bad = HELLO.to_vec();
+        bad[12] ^= 1;
+        bad.extend_from_slice(HELLO);
+        assert!(matches!(read_zlib_record(&bad, 5, 5), Err(Error::Checksum)));
+        assert!(matches!(read_zlib_record(HELLO, 5, 4), Err(Error::Limit)));
+        assert!(matches!(read_zlib_record(HELLO, 4, 8), Err(Error::Limit)));
+        assert!(matches!(read_zlib_record(HELLO, 6, 8), Err(Error::Size)));
     }
 }
