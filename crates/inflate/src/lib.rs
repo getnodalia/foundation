@@ -149,6 +149,7 @@ impl Output {
 
     fn compressed<R: Read>(&mut self, bits: &mut Bits<R>, literals: &Tree, distances: &Tree) -> Result<(), Error> {
         loop {
+            self.buffered(bits, literals, distances, self.limit)?;
             if self.complete() {
                 return Ok(());
             }
@@ -156,6 +157,62 @@ impl Output {
                 return Ok(());
             }
         }
+    }
+
+    // A literal or a complete match fits in 48 bits (15 + 5 + 15 + 13).
+    // Only inspect bytes already buffered. Fall back without consuming
+    // anything when a code needs the full canonical table.
+    fn buffered<R: Read>(&mut self, bits: &mut Bits<R>, literals: &Tree, distances: &Tree, end: usize) -> Result<(), Error> {
+        let buf = bits.input.buffer();
+        let Some(&next) = buf.first_chunk::<8>() else {
+            return Ok(());
+        };
+        let mut word = (u64::from_le_bytes(next) << bits.left) | u64::from(bits.word);
+        let mut used = 0usize;
+        let mut available = 64;
+        while self.data.len() < end {
+            let Some((token, mut width)) = literals.peek(word) else {
+                break;
+            };
+            match token {
+                byte @ 0..=255 => {
+                    self.space(1)?;
+                    self.data.push(byte as u8);
+                }
+                256 => break,
+                count => {
+                    let Some((distance, size)) = distances.peek(word >> width) else { break };
+                    width += size;
+                    self.copy(distance, count - 256)?;
+                }
+            }
+            word >>= width;
+            used += usize::from(width);
+            available -= width;
+            if available < codes::MATCH_BITS {
+                let pos = used - usize::from(bits.left);
+                let Some(&next) = buf[pos / 8..].first_chunk::<8>() else { break };
+                let shift = (pos % 8) as u8;
+                word = u64::from_le_bytes(next) >> shift;
+                available = 64 - shift;
+            }
+        }
+        // Leave all lookahead in the BufReader. Keep only the unused
+        // high bits of the last consumed byte, including at a trailer.
+        if used < usize::from(bits.left) {
+            bits.word >>= used;
+            bits.left -= used as u8;
+            return Ok(());
+        }
+        let pos = used - usize::from(bits.left);
+        bits.word = 0;
+        bits.left = 0;
+        if !pos.is_multiple_of(8) {
+            bits.left = 8 - (pos % 8) as u8;
+            bits.word = u32::from(buf[pos / 8] >> (pos % 8));
+        }
+        bits.input.consume(pos.div_ceil(8));
+        Ok(())
     }
 
     // Consume one symbol or complete match. Only the end marker returns true.
@@ -167,33 +224,19 @@ impl Output {
             }
             256 => return Ok(true),
             token @ 257..=285 => {
-                let count = length(bits, token)?;
+                let (base, extra) = codes::length_base(token);
+                let count = usize::from(base + bits.take(extra)?);
                 let code = distances.symbol(bits)?;
-                let distance = match code {
-                    0..=3 => usize::from(code) + 1,
-                    4..=29 => {
-                        let extra = (code / 2 - 1) as u8;
-                        1 + (usize::from(2 + code % 2) << extra) + usize::from(bits.take(extra)?)
-                    }
-                    _ => return Err(Error::Invalid),
-                };
+                if code > 29 {
+                    return Err(Error::Invalid);
+                }
+                let (base, extra) = codes::distance_base(code);
+                let distance = usize::from(base + bits.take(extra)?);
                 self.copy(distance, count)?;
             }
             _ => return Err(Error::Invalid),
         }
         Ok(false)
-    }
-}
-
-fn length<R: Read>(bits: &mut Bits<R>, token: u16) -> Result<usize, Error> {
-    let n = token - 257;
-    match n {
-        0..=7 => Ok(usize::from(n) + 3),
-        28 => Ok(258),
-        _ => {
-            let extra = (n / 4 - 1) as u8;
-            Ok(3 + (usize::from(4 + n % 4) << extra) + usize::from(bits.take(extra)?))
-        }
     }
 }
 
@@ -545,6 +588,29 @@ mod record_tests {
         let bytes = [HELLO, HELLO].concat();
         let (_, remaining) = read_zlib_record(&bytes, 5, 5)?;
         assert_eq!(read_zlib_member(remaining, 5, 5)?, b"hello");
+        Ok(())
+    }
+
+    #[test]
+    fn buffered_matches_respect_prefix_limits_and_leave_the_tail() -> Result<(), Error> {
+        // Raw zlib compression of b"nodalia-svgz-" repeated 45 times.
+        let stream = [203, 203, 79, 73, 204, 201, 76, 212, 45, 46, 75, 175, 210, 205, 27, 229, 140, 114, 200, 228, 0, 0];
+        let plain = b"nodalia-svgz-".repeat(45);
+        let suffix = b"following record";
+        let input = [stream.as_slice(), suffix].concat();
+        for n in 0..plain.len() {
+            assert_eq!(super::read_zip_prefix(input.as_slice(), n)?, &plain[..n]);
+            assert!(matches!(read_deflate_record(&input, n), Err(Error::Limit)));
+        }
+        assert_eq!(read_deflate_record(&input, plain.len())?, (plain.clone(), suffix.as_slice()));
+        for cut in 0..stream.len() {
+            assert!(read_deflate_record(&stream[..cut], plain.len()).is_err());
+        }
+        // Exercise both the canonical and the fast reader on the same bytes.
+        for size in 1..=stream.len() {
+            let mut bits = super::Bits { input: std::io::BufReader::with_capacity(size, stream.as_slice()), word: 0, left: 0 };
+            assert_eq!(super::blocks(&mut bits, plain.len() as u64, false, 32768)?, plain);
+        }
         Ok(())
     }
 

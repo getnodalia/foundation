@@ -1,24 +1,71 @@
 use super::{Bits, Error};
 use std::io::Read;
 
+const LOOK: u8 = 9;
+const ENTRIES: usize = 1 << LOOK;
+// Two short codes plus the longest length and distance extensions.
+pub(super) const MATCH_BITS: u8 = 2 * LOOK + 5 + 13;
+
 // Canonical prefix codes are contiguous within each bit width. Store
 // symbols by length and then by symbol number, without a 32K lookup table.
 pub(super) struct Tree {
+    // Each entry packs a base, an extra-bit count and a code width. A zero
+    // entry needs the canonical decoder (a long or invalid code).
+    short: [u32; ENTRIES],
     counts: [u16; 16],
     symbols: [u16; 288],
     depth: usize,
     shortest: u8,
 }
 
+#[derive(Clone, Copy)]
 enum Alphabet {
     Lengths,
     Literals,
     Distances,
 }
 
+// RFC 1951 §3.2.5. Both paths use the same bases and extension widths.
+pub(super) fn length_base(token: u16) -> (u16, u8) {
+    let n = token - 257;
+    match n {
+        0..=7 => (n + 3, 0),
+        28 => (258, 0),
+        _ => {
+            let extra = (n / 4 - 1) as u8;
+            (3 + ((4 + n % 4) << extra), extra)
+        }
+    }
+}
+
+pub(super) fn distance_base(code: u16) -> (u16, u8) {
+    if code <= 3 {
+        return (code + 1, 0);
+    }
+    let extra = (code / 2 - 1) as u8;
+    (1 + ((2 + code % 2) << extra), extra)
+}
+
+impl Alphabet {
+    // Pack the bases once per alphabet. Keep 0..=256 for literals and
+    // end-of-block, so lengths start at 256 + 3. Reserved codes stay zero.
+    fn entry(self, symbol: u16, width: usize) -> u32 {
+        let (base, extra) = match (self, symbol) {
+            (Self::Literals, 0..=256) => (symbol, 0),
+            (Self::Literals, 257..=285) => {
+                let (base, extra) = length_base(symbol);
+                (256 + base, extra)
+            }
+            (Self::Distances, 0..=29) => distance_base(symbol),
+            _ => return 0,
+        };
+        (u32::from(base) << 8) | (u32::from(extra) << 4) | width as u32
+    }
+}
+
 impl Tree {
     fn new(widths: &[u8], alphabet: Alphabet) -> Result<Self, Error> {
-        let mut tree = Self { counts: [0; 16], symbols: [0; 288], depth: 0, shortest: 16 };
+        let mut tree = Self { short: [0; ENTRIES], counts: [0; 16], symbols: [0; 288], depth: 0, shortest: 16 };
         for &width in widths {
             let width = usize::from(width);
             if width > 0 {
@@ -47,7 +94,35 @@ impl Tree {
                 *at += 1;
             }
         }
+        if matches!(alphabet, Alphabet::Lengths) {
+            return Ok(tree);
+        }
+        // Enumerate in canonical order, with the first bit of each
+        // code in the low bit, as it occurs in the DEFLATE byte stream.
+        let mut code = 0u16;
+        let mut index = 0;
+        for width in 1..=tree.depth.min(usize::from(LOOK)) {
+            code <<= 1;
+            for _ in 0..tree.counts[width] {
+                let key = usize::from(code.reverse_bits() >> (16 - width));
+                let packed = alphabet.entry(tree.symbols[index], width);
+                for slot in tree.short[key..].iter_mut().step_by(1 << width) {
+                    *slot = packed;
+                }
+                index += 1;
+                code += 1;
+            }
+        }
         Ok(tree)
+    }
+
+    #[inline]
+    pub(super) fn peek(&self, word: u64) -> Option<(usize, u8)> {
+        let entry = self.short[word as usize & (ENTRIES - 1)];
+        let width = (entry & 15) as u8;
+        let extra = (entry >> 4 & 15) as u8;
+        let value = (entry >> 8) as usize + ((word >> width) as usize & ((1 << extra) - 1));
+        (entry != 0).then_some((value, width + extra))
     }
 
     pub(super) fn symbol<R: Read>(&self, bits: &mut Bits<R>) -> Result<u16, Error> {
@@ -127,6 +202,42 @@ mod tests {
         assert!(Tree::new(&[1], Alphabet::Literals).is_ok());
         assert!(Tree::new(&[0], Alphabet::Distances).is_ok());
         assert!(Tree::new(&[0], Alphabet::Literals).is_err());
+    }
+
+    #[test]
+    fn short_codes_preserve_reserved_values_and_extensions() -> Result<(), Error> {
+        let (lit, dist) = fixed()?;
+        // Compare every index with the full decoder at both extremes of
+        // the remaining bits, including the longest distance extensions.
+        for key in 0..ENTRIES {
+            for high in [0u64, u64::MAX << LOOK] {
+                let word = high | key as u64;
+                let input = || Bits { input: std::io::BufReader::new(std::io::empty()), word: word as u32, left: 32 };
+                let mut bits = input();
+                let value = match lit.symbol(&mut bits)? {
+                    byte @ 0..=256 => Some(usize::from(byte)),
+                    token @ 257..=285 => {
+                        let (base, extra) = length_base(token);
+                        Some(256 + usize::from(base + bits.take(extra)?))
+                    }
+                    _ => None,
+                };
+                assert_eq!(lit.peek(word), value.map(|v| (v, 32 - bits.left)));
+                let mut bits = input();
+                let code = dist.symbol(&mut bits)?;
+                if code < 30 {
+                    let (base, extra) = distance_base(code);
+                    let value = usize::from(base + bits.take(extra)?);
+                    assert_eq!(dist.peek(word), Some((value, 32 - bits.left)));
+                } else {
+                    assert_eq!(dist.peek(word), None);
+                }
+            }
+        }
+        // A complete tree with two codes one bit beyond the lookup.
+        let long = Tree::new(&[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10], Alphabet::Literals)?;
+        assert_eq!(long.peek(0x1ff), None);
+        Ok(())
     }
 
     #[test]
