@@ -1,5 +1,6 @@
-//! Image metadata for placing pictures without a pixel decoder.
+//! Adaptive PNG filtering and image metadata for document layout.
 //! Scales and fallback sizes are application policy.
 
+pub mod filters;
 pub mod jpeg;
 pub mod png;
