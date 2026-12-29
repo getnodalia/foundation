@@ -102,11 +102,23 @@ impl Output {
         if bits.take(16)? != !len {
             return Err(Error::Invalid);
         }
-        let start = self.data.len();
-        let count = self.chunk(len.into());
-        self.space(count)?;
-        self.data.resize(start + count, 0);
-        bits.input.read_exact(&mut self.data[start..])?;
+        let mut left = self.chunk(len.into());
+        self.space(left)?;
+        // A truncated stored block must expose only bytes actually read. Extending
+        // with zeroes up front would make them indistinguishable from real data.
+        while left > 0 {
+            let buf = match bits.input.fill_buf() {
+                Err(e) if e.kind() == io::ErrorKind::Interrupted => continue,
+                result => result?,
+            };
+            if buf.is_empty() {
+                return Err(io::Error::from(io::ErrorKind::UnexpectedEof).into());
+            }
+            let n = left.min(buf.len());
+            self.data.extend_from_slice(&buf[..n]);
+            bits.input.consume(n);
+            left -= n;
+        }
         Ok(())
     }
 
@@ -275,6 +287,35 @@ pub fn read_deflate_record(input: &[u8], limit: usize) -> Result<(Vec<u8>, &[u8]
     record(input, limit, 32_768)
 }
 
+/// Damage found while reading a raw record for document recovery.
+#[derive(Debug)]
+pub struct DecodeFailure {
+    /// Reason decoding stopped. Limits and allocation failures are always fatal.
+    pub error: Error,
+    /// Unverified prefix produced before malformed or incomplete input.
+    /// Always empty for a size limit or allocation failure.
+    pub partial: Vec<u8>,
+}
+
+/// Decode one raw DEFLATE record, retaining the prefix on damage for viewers
+/// that explicitly support partial rendering. Ignore bytes after the final block.
+/// No checksum is present. Do not use partial bytes as a verified archive member.
+/// For strict callers use [read_deflate_record] or [read_zip_member].
+pub fn recover_deflate_record(input: &[u8], limit: usize) -> Result<Vec<u8>, DecodeFailure> {
+    let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
+    let mut out = Output { data: Vec::new(), limit, prefix: false, window: 32_768 };
+    match read_blocks(&mut bits, &mut out) {
+        Ok(()) => Ok(out.data),
+        Err(error) => {
+            let partial = match error {
+                Error::Invalid | Error::Input(_) => out.data,
+                _ => Vec::new(),
+            };
+            Err(DecodeFailure { error, partial })
+        }
+    }
+}
+
 fn record(input: &[u8], limit: usize, window: usize) -> Result<(Vec<u8>, &[u8]), Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
     let bytes = blocks(&mut bits, limit as u64, false, window)?;
@@ -333,6 +374,11 @@ fn bounded(input: impl Read, budget: u64, prefix: bool, window: usize) -> Result
 
 fn blocks(bits: &mut Bits<impl Read>, budget: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut out = Output { data: Vec::new(), limit: usize::try_from(budget).unwrap_or(usize::MAX), prefix, window };
+    read_blocks(bits, &mut out)?;
+    Ok(out.data)
+}
+
+fn read_blocks(bits: &mut Bits<impl Read>, out: &mut Output) -> Result<(), Error> {
     while !out.complete() {
         let last = bits.take(1)? != 0;
         match bits.take(2)? {
@@ -351,7 +397,7 @@ fn blocks(bits: &mut Bits<impl Read>, budget: u64, prefix: bool, window: usize) 
             break;
         }
     }
-    Ok(out.data)
+    Ok(())
 }
 
 const CRC_TABLE: [u32; 256] = {
@@ -540,5 +586,46 @@ mod record_tests {
         assert!(matches!(read_zlib_record(HELLO, 5, 4), Err(Error::Limit)));
         assert!(matches!(read_zlib_record(HELLO, 4, 8), Err(Error::Limit)));
         assert!(matches!(read_zlib_record(HELLO, 6, 8), Err(Error::Size)));
+    }
+}
+
+#[cfg(test)]
+mod recovery_tests {
+    use super::{Error, read_deflate_record, recover_deflate_record};
+
+    #[test]
+    fn stored_blocks_keep_only_available_bytes_across_buffers() -> Result<(), Error> {
+        let data: Vec<_> = (0..20_000).map(|i| (i % 251) as u8).collect();
+        let mut raw = vec![1, 0x20, 0x4e, 0xdf, 0xb1];
+        raw.extend_from_slice(&data);
+        for n in [0, 1, 8186, 8187, 8192, 16384, 19999] {
+            let cut = &raw[..5 + n];
+            assert!(read_deflate_record(cut, data.len()).is_err());
+            let failure = recover_deflate_record(cut, data.len()).err().ok_or(Error::Invalid)?;
+            assert!(matches!(failure.error, Error::Input(ref e) if e.kind() == std::io::ErrorKind::UnexpectedEof));
+            assert_eq!(failure.partial, &data[..n]);
+        }
+        raw.extend_from_slice(b"endstream");
+        assert_eq!(recover_deflate_record(&raw, data.len()).ok(), Some(data));
+        Ok(())
+    }
+
+    #[test]
+    fn damage_and_output_limits_stay_distinct() -> Result<(), Error> {
+        // A complete stored block followed by a reserved block type.
+        let raw = [0, 2, 0, 253, 255, b'A', b'B', 7];
+        let damage = recover_deflate_record(&raw, 2).err().ok_or(Error::Invalid)?;
+        assert!(matches!(damage.error, Error::Invalid));
+        assert_eq!(damage.partial, b"AB");
+        // Append another stored block instead. A limit must hide even the valid prefix.
+        let more = [&raw[..7], &[1, 1, 0, 254, 255, b'C']].concat();
+        for n in 0..3 {
+            let limit = recover_deflate_record(&more, n).err().ok_or(Error::Invalid)?;
+            assert!(matches!(limit.error, Error::Limit));
+            assert!(limit.partial.is_empty());
+        }
+        assert_eq!(recover_deflate_record(&more, 3).ok().as_deref(), Some(&b"ABC"[..]));
+        assert_eq!(recover_deflate_record(&[3, 0], 0).ok(), Some(Vec::new()));
+        Ok(())
     }
 }
