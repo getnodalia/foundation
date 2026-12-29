@@ -1,6 +1,6 @@
 //! Screen Video (FLV codec 3 / SWF SCREENVIDEOPACKET) key-frame decoding.
 //! The packet excludes the FLV video-tag codec byte. Blocks and rows are bottom-up;
-//! output is straight RGBA8 in top-down row order. No inter-frame state or container I/O.
+//! output is straight RGBA8 in top-down row order. No inter-frame state or filesystem I/O.
 
 /// One decoded top-down RGBA8 picture.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -11,6 +11,65 @@ pub struct Frame {
     pub height: u32,
     /// Four bytes per pixel, alpha always 255.
     pub rgba: Vec<u8>,
+}
+
+/// Reason a first-frame preview could not be extracted from FLV.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum PreviewError {
+    /// Invalid header or a truncated tag.
+    Container,
+    /// No video tag within the caller's scan limit.
+    ScanLimit,
+    /// The first video tag uses another FLV codec.
+    Codec(u8),
+    /// A frame depending on a previous picture cannot start a preview.
+    NotKeyframe,
+    /// A malformed picture or one exceeding the caller's size limits.
+    Picture,
+}
+
+/// Read the first video tag in an FLV file. Skip at most `max_tags` tags
+/// including audio and script data, without allocating for their payloads.
+/// Use [decode_keyframe] for bare Screen Video packets such as SWF frames.
+pub fn flv_preview(data: &[u8], max_tags: usize, max_edge: u32, max_rgba_bytes: usize) -> Result<Frame, PreviewError> {
+    use PreviewError::Container;
+    let (header, _) = data.split_first_chunk::<9>().ok_or(Container)?;
+    let offset = u32::from_be_bytes([header[5], header[6], header[7], header[8]]) as usize;
+    if !header.starts_with(b"FLV") || offset < header.len() {
+        return Err(Container);
+    }
+    let mut rest = data.get(offset..).ok_or(Container)?;
+    for _ in 0..max_tags {
+        // PreviousTagSize, then TagType, DataSize (24-bit), timestamp and stream id.
+        let (tag, payload) = rest.get(4..).and_then(|bytes| bytes.split_first_chunk::<11>()).ok_or(Container)?;
+        let size = u32::from_be_bytes([0, tag[1], tag[2], tag[3]]) as usize;
+        let (body, next) = payload.split_at_checked(size).ok_or(Container)?;
+        if tag[0] & 0x1f == 9 {
+            let (&flags, packet) = body.split_first().ok_or(Container)?;
+            if flags & 15 != 3 {
+                return Err(PreviewError::Codec(flags & 15));
+            }
+            if flags >> 4 != 1 {
+                return Err(PreviewError::NotKeyframe);
+            }
+            return decode_keyframe(packet, max_edge, max_rgba_bytes).ok_or(PreviewError::Picture);
+        }
+        rest = next;
+    }
+    Err(PreviewError::ScanLimit)
+}
+
+// A block length must cover exactly one zlib stream. A zero length
+// denotes a reference to the previous picture, invalid in a key frame.
+fn take_block<'a>(rest: &mut &'a [u8]) -> Option<&'a [u8]> {
+    let (&size, payload) = rest.split_first_chunk::<2>()?;
+    let size = usize::from(u16::from_be_bytes(size));
+    if size < 8 {
+        return None;
+    }
+    let (block, tail) = payload.split_at_checked(size)?;
+    *rest = tail;
+    Some(block)
 }
 
 /// Decodes a complete key frame within caller axis and RGBA allocation limits.
@@ -29,31 +88,27 @@ pub fn decode_keyframe(p: &[u8], max_edge: u32, max_rgba_bytes: usize) -> Option
     if bytes > max_rgba_bytes {
         return None;
     }
-    let mut rgba = vec![0u8; bytes];
-    let mut at = 4usize;
-    // Block rows from the bottom of the picture.
-    for by in 0..h.div_ceil(bh) {
-        for bx in 0..w.div_ceil(bw) {
-            let (x0, y0) = (bx * bw, by * bh);
+    // Check framing before allocating a potentially large output for a
+    // short or damaged packet. Bytes following the final block are legal.
+    let mut blocks = p.get(4..)?;
+    let mut check = blocks;
+    for _ in 0..h.div_ceil(bh) * w.div_ceil(bw) {
+        take_block(&mut check)?;
+    }
+    let mut rgba = Vec::new();
+    rgba.try_reserve_exact(bytes).ok()?;
+    rgba.resize(bytes, 0);
+    for y0 in (0..h).step_by(bh) {
+        for x0 in (0..w).step_by(bw) {
             let (cw, ch) = (bw.min(w - x0), bh.min(h - y0));
-            let size = usize::from(u16::from_be_bytes([*p.get(at)?, *p.get(at + 1)?]));
-            let packed = p.get(at + 2..at + 2 + size)?;
-            at += 2 + size;
-            if size == 0 {
-                // An unchanged block can't be in a key frame.
-                return None;
-            }
             let want = cw * ch * 3;
-            let bgr = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(packed, want).ok()?;
-            if bgr.len() != want {
-                return None;
-            }
+            let bgr = nodalia_inflate::read_zlib_member(take_block(&mut blocks)?, want, want).ok()?;
             for (row, line) in bgr.chunks_exact(cw * 3).enumerate() {
-                // Rows count up from the bottom; the bitmap's rows count down from the top.
                 let y = h - 1 - (y0 + row);
-                for (col, px) in line.as_chunks::<3>().0.iter().enumerate() {
-                    let i = (y * w + x0 + col) * 4;
-                    rgba.get_mut(i..i + 4)?.copy_from_slice(&[px[2], px[1], px[0], 255]);
+                let start = (y * w + x0) * 4;
+                let dst = rgba.get_mut(start..start + cw * 4)?;
+                for (out, &[b, g, r]) in dst.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<3>().0) {
+                    *out = [r, g, b, 255];
                 }
             }
         }
@@ -106,7 +161,7 @@ mod tests {
         assert!(decode_keyframe(&p, 39, usize::MAX).is_none());
         assert!(decode_keyframe(&p, 40, 40 * 20 * 4 - 1).is_none());
         for cut in 0..p.len() {
-            let _ = decode_keyframe(&p[..cut], 40, 40 * 20 * 4);
+            assert!(decode_keyframe(&p[..cut], 40, 40 * 20 * 4).is_none());
         }
         let mut unchanged = p.clone();
         unchanged[4..6].fill(0);
@@ -126,5 +181,16 @@ mod tests {
             assert_eq!(decode_keyframe(&p, 16, 1024).is_some(), length == 16 * 16 * 3);
             assert!(decode_keyframe(&p[..6], 16, 1024).is_none());
         }
+    }
+
+    #[test]
+    fn bytes_after_the_packet_are_distinct_from_bytes_inside_a_block() {
+        let mut p = packet(8, 8, 16, |_, _| [7, 9, 15]);
+        let len = (p.len() - 6) as u16;
+        p.push(0);
+        assert!(decode_keyframe(&p, 8, 256).is_some());
+        p[4..6].copy_from_slice(&(len + 1).to_be_bytes());
+        assert!(decode_keyframe(&p, 8, 256).is_none());
+        assert!(decode_keyframe(&[15, 255, 15, 255, 0, 0], 4095, usize::MAX).is_none());
     }
 }

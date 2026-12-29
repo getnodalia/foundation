@@ -194,6 +194,7 @@ nodalia-sniff = { path = "crates/sniff" }
 nodalia-tar = { path = "crates/tar" }
 nodalia-epub = { path = "crates/epub" }
 nodalia-ews = { path = "crates/ews" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "781e5761a21654dcc54772056ea9e7a0d16f4984", version = "=1.0.0" }
 nodalia-video = { path = "crates/video" }
 nodalia-web-api = { path = "crates/web-api" }
 nodalia-window = { path = "crates/window" }

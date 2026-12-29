@@ -15,7 +15,7 @@ workspace = true
 
 [features]
 # FLV codec 3 / SWF Screen Video key frames.
-screen-video = ["dep:miniz_oxide"]
+screen-video = ["dep:nodalia-inflate"]
 # Every codec feature turns on one codec module; none is on by default.
 # DNxHD / DNxHR (SMPTE ST 2019-1): decoder and encoder.
 dnx = []
@@ -66,7 +66,7 @@ av1-large-encode = ["av1-encode", "dep:rav1e"]
 threads = ["dep:rayon", "rav1e?/threading"]
 
 [dependencies]
-miniz_oxide = { workspace = true, optional = true }
+nodalia-inflate = { workspace = true, optional = true }
 nodalia-media = { workspace = true }
 nodalia-jpeg = { workspace = true, optional = true }
 thiserror = { workspace = true }
@@ -76,6 +76,8 @@ rayon = { workspace = true, optional = true }
 rav1e = { version = "0.8", default-features = false, optional = true }
 
 [dev-dependencies]
+# Independent Screen Video test fixtures.
+miniz_oxide = { workspace = true }
 nodalia-media-testkit = { workspace = true }
 # The AVI muxer, for the MPEG-4 Part 2 encoder's end-to-end test.
 nodalia-media = { workspace = true, features = ["avi"] }
