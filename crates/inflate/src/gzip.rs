@@ -48,6 +48,16 @@ impl<R: Read> GzDecoder<R> {
         }
     }
 
+    /// Verify that the requested bytes are the entire decoded payload and
+    /// that there is no data after this member, including buffered input.
+    /// Use with a reader bounded to exactly one independently framed record.
+    pub fn finish_exact(mut self) -> io::Result<()> {
+        if self.read(&mut [0])? != 0 || !self.bits.input.fill_buf()?.is_empty() {
+            return Err(io::Error::new(io::ErrorKind::InvalidData, "excess gzip data"));
+        }
+        Ok(())
+    }
+
     fn next_block(&self) -> State {
         if self.last { State::Trailer } else { State::Block }
     }
@@ -217,4 +227,39 @@ fn header(reader: &mut impl BufRead) -> Result<(), Error> {
         }
     }
     Ok(())
+}
+
+/// Decode all RFC 1952 members within a single output budget. Every member
+/// has its own DEFLATE window, header and checksum. Empty input, a truncated
+/// member and non-gzip trailing bytes are errors. Never preallocate from ISIZE.
+pub fn read_gzip_members(input: &[u8], limit: u64) -> Result<Vec<u8>, Error> {
+    let mut decoder = GzDecoder::new(input);
+    let mut output = Vec::new();
+    let mut scratch = [0; 16384];
+    loop {
+        let left = limit.saturating_sub(output.len() as u64);
+        let wanted = (scratch.len() as u64).min(left.saturating_add(1)) as usize;
+        let n = decoder.read(&mut scratch[..wanted])?;
+        if n > 0 {
+            if n as u64 > left {
+                return Err(Error::Limit);
+            }
+            output.try_reserve(n).map_err(|_| Error::Capacity)?;
+            output.extend_from_slice(&scratch[..n]);
+            continue;
+        }
+        if decoder.bits.input.fill_buf()?.is_empty() {
+            return Ok(output);
+        }
+        // Keep the buffered compressed bytes and allocated history storage.
+        // No bit, distance or checksum from one member survives into the next.
+        decoder.bits.word = 0;
+        decoder.bits.left = 0;
+        decoder.last = false;
+        decoder.crc = 0;
+        decoder.size = 0;
+        decoder.cursor = 0;
+        decoder.history.data.clear();
+        decoder.state = State::Header;
+    }
 }

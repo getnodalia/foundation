@@ -7,7 +7,7 @@ use std::io::{self, BufRead, BufReader, Read};
 mod codes;
 mod gzip;
 use codes::{Tree, dynamic, fixed};
-pub use gzip::GzDecoder;
+pub use gzip::{GzDecoder, read_gzip_members};
 
 /// A member could not be decoded and verified.
 #[derive(Debug)]
@@ -250,8 +250,24 @@ fn adler32(data: &[u8]) -> u32 {
 static FIXED: std::sync::LazyLock<Result<(Tree, Tree), Error>> = std::sync::LazyLock::new(fixed);
 
 fn decode(input: impl Read, declared: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
+    let bytes = bounded(input, declared, prefix, window)?;
+    if bytes.len() as u64 != declared {
+        return Err(Error::Size);
+    }
+    Ok(bytes)
+}
+
+/// Decode one complete raw RFC 1951 stream of unknown output size. Enforce
+/// the limit for every literal, stored range and back reference. No trailing
+/// bytes are accepted. Raw streams have no integrity check. For container
+/// entries prefer a reader that also verifies the declared size and checksum.
+pub fn read_deflate(input: impl Read, limit: u64) -> Result<Vec<u8>, Error> {
+    bounded(input, limit, false, 32768)
+}
+
+fn bounded(input: impl Read, budget: u64, prefix: bool, window: usize) -> Result<Vec<u8>, Error> {
     let mut bits = Bits { input: BufReader::new(input), word: 0, left: 0 };
-    let mut out = Output { data: Vec::new(), limit: usize::try_from(declared).unwrap_or(usize::MAX), prefix, window };
+    let mut out = Output { data: Vec::new(), limit: usize::try_from(budget).unwrap_or(usize::MAX), prefix, window };
     while !out.complete() {
         let last = bits.take(1)? != 0;
         match bits.take(2)? {
@@ -272,9 +288,6 @@ fn decode(input: impl Read, declared: u64, prefix: bool, window: usize) -> Resul
     }
     if !prefix && !bits.input.fill_buf()?.is_empty() {
         return Err(Error::Invalid);
-    }
-    if out.data.len() as u64 != declared {
-        return Err(Error::Size);
     }
     Ok(out.data)
 }

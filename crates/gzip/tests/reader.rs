@@ -135,3 +135,69 @@ fn incomplete_huffman_prefix_survives_a_large_read() -> io::Result<()> {
     }
     Ok(())
 }
+
+#[test]
+fn explicit_record_end_checks_buffered_and_unbuffered_bytes() -> io::Result<()> {
+    for suffix in [&[][..], b"x", SAMPLE] {
+        let bytes = [SAMPLE, suffix].concat();
+        for input in [&mut bytes.as_slice() as &mut dyn Read, &mut OneByte(&bytes) as &mut dyn Read] {
+            let mut reader = GzDecoder::new(input);
+            reader.read_exact(&mut [0; 9])?;
+            assert_eq!(reader.finish_exact().is_ok(), suffix.is_empty());
+        }
+    }
+    let mut reader = GzDecoder::new(SAMPLE);
+    reader.read_exact(&mut [0; 8])?;
+    assert!(reader.finish_exact().is_err());
+    let mut reader = GzDecoder::new(&SAMPLE[..27]);
+    reader.read_exact(&mut [0; 9])?;
+    assert!(reader.finish_exact().is_err());
+    Ok(())
+}
+
+#[test]
+fn concatenation_checks_every_trailer_and_tracks_one_limit() -> Result<(), Box<dyn std::error::Error>> {
+    use nodalia_inflate::{Error, read_gzip_members};
+    let mut archive = Vec::new();
+    let mut plain = Vec::new();
+    for data in [&[][..], b"svg", &b"abc".repeat(93000), b"", b"end", b""] {
+        let mut writer = Gz::new(&mut archive)?;
+        writer.write_all(data)?;
+        writer.finish()?;
+        plain.extend_from_slice(data);
+        let limit = plain.len() as u64;
+        assert!(read_gzip_members(&archive, limit)? == plain);
+        if limit > 0 {
+            assert!(matches!(read_gzip_members(&archive, limit - 1), Err(Error::Limit)));
+        }
+        let mut corrupt = archive.clone();
+        let checksum = corrupt.len() - 8;
+        corrupt[checksum] ^= 1;
+        assert!(read_gzip_members(&corrupt, limit).is_err());
+        assert!(read_gzip_members(&archive[..archive.len() - 1], limit).is_err());
+    }
+    archive.push(0);
+    assert!(read_gzip_members(&archive, u64::MAX).is_err());
+    assert!(read_gzip_members(&[], 0).is_err());
+    assert_eq!(read_gzip_members(&SAMPLE.repeat(2000), 18000)?, b"123456789".repeat(2000));
+    Ok(())
+}
+
+#[test]
+fn raw_streams_require_a_complete_member_within_budget() -> Result<(), Box<dyn std::error::Error>> {
+    use nodalia_inflate::{Error, read_deflate};
+    let bytes = b"outline and metrics".repeat(22000);
+    for level in [0, 6, 9] {
+        let mut deflater = nodalia_deflate::Encoder::new(level);
+        let mut coded = Vec::new();
+        deflater.push(&mut coded, &bytes);
+        deflater.finish(&mut coded);
+        let length = bytes.len() as u64;
+        assert!(read_deflate(coded.as_slice(), length)? == bytes);
+        assert!(matches!(read_deflate(coded.as_slice(), length - 1), Err(Error::Limit)));
+        assert!(read_deflate(&coded[..coded.len() - 1], length).is_err());
+        coded.push(0);
+        assert!(read_deflate(coded.as_slice(), length).is_err());
+    }
+    Ok(())
+}
