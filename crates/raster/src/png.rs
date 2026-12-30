@@ -1,6 +1,6 @@
-//! PNG resolution in pixels per metre. Skip image data and unrelated
-//! ancillary chunks by their lengths. Only fixed-size metadata needs a CRC.
+//! PNG image decoding, colour declarations and physical resolution.
 
+pub mod color;
 pub mod decode;
 
 use crate::resolution::{INCH, to_ppm};
