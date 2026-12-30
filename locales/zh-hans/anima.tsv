@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	已添加一个点。按 {undo} 撤销。
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	已添加形状提示 {letter}：将其拖到此处的边缘上，再拖到补间最后一个关键帧上对应的边缘上。
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	已将图形元件“{name}”添加到库。将其拖到舞台上即可放置。
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	已添加：菜单会启动此 AppImage，并打开你的 .anima、.fla 和 .xfl 文件
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	已添加：菜单会启动此 AppImage，并打开你的 .ani、.fla 和 .xfl 文件
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	添加到视图中心的当前图层上（按 Enter，或拖到舞台上）
 	Adds the brushes in a brush set file to yours	将笔刷集文件中的笔刷添加到你的笔刷中
 	Adjust Color	调整颜色
@@ -1729,7 +1729,7 @@
 	Start	开始
 	Start Screen	起始屏幕
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	在形状内部开始一根骨骼，或在元件实例上开始，并拖动到其移动的实例。
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	像其他应用一样从菜单启动，并双击 .anima、.fla 和 .xfl 文件以打开。只会改变你自己的数据文件夹；偏好设置 › 关于 可将其移除。
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	像其他应用一样从菜单启动，并双击 .ani、.fla 和 .xfl 文件以打开。只会改变你自己的数据文件夹；偏好设置 › 关于 可将其移除。
 	Starting the graphics card…	正在启动显卡…
 	Starting…	正在启动…
 	Startup	启动
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima 文档
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima 是 Nodalia 应用。采用 MIT 或 Apache 2.0 许可证的自由软件。
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima 是自由软件：可选择 MIT 或 Apache-2.0。
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima 已位于你的应用程序菜单中，并可打开 .anima、.fla 与 .xfl 文件。偏好设置 › 关于 可将其移除。
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima 可打开 .anima、.fla 与 .xfl 文档，并可导入 SVG 绘图、PNG 与 JPEG 图像，以及 WAV、Ogg 与 MP3 声音
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima 已位于你的应用程序菜单中，并可打开 .ani、.fla 与 .xfl 文件。偏好设置 › 关于 可将其移除。
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima 可打开 .ani、.fla 与 .xfl 文档，并可导入 SVG 绘图、PNG 与 JPEG 图像，以及 WAV、Ogg 与 MP3 声音
 	Ánima opens one document at a time; drop the others on their own	Ánima 一次只能打开一个文档；请将其他文档分别拖放
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima 会先尝试此计算机上的最佳方式，若某种方式不可用则尝试下一种。
 	Ánima {version}	Ánima {version}

@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Dodana je tačka. {undo} za poništavanje.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Dodan je savjet oblika {letter}: prevucite ga na ivicu ovdje, pa na odgovarajuću ivicu na posljednjem ključnom kadru međukadra.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Grafički simbol „{name}” dodat je u biblioteku. Prevucite ga na pozornicu da ga postavite.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Dodano: meni pokreće ovaj AppImage i otvara vaše .anima, .fla i .xfl datoteke
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Dodano: meni pokreće ovaj AppImage i otvara vaše .ani, .fla i .xfl datoteke
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Dodaje ga u središte prikaza, na aktivnom sloju (Enter ili prevucite na pozornicu)
 	Adds the brushes in a brush set file to yours	Dodaje kistove iz datoteke skupa kistova vašim
 	Adjust Color	Podesi boju
@@ -1729,7 +1729,7 @@
 	Start	Početak
 	Start Screen	Početni ekran
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Počnite kost unutar oblika, ili na instanci simbola i povucite do instance koju pomjera.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Pokrenite je iz menija kao bilo koju aplikaciju, a .anima, .fla i .xfl datoteke otvarajte dvostrukim klikom. Mijenja se samo vaša fascikla podataka; Postavke › O aplikaciji je ponovo uklanja.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Pokrenite je iz menija kao bilo koju aplikaciju, a .ani, .fla i .xfl datoteke otvarajte dvostrukim klikom. Mijenja se samo vaša fascikla podataka; Postavke › O aplikaciji je ponovo uklanja.
 	Starting the graphics card…	Pokretanje grafičke kartice…
 	Starting…	Pokretanje…
 	Startup	Pokretanje
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima dokument
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima je Nodalia aplikacija. Slobodan softver pod licencom MIT ili Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima je slobodan softver: MIT ILI Apache-2.0, po vašem izboru.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima je u meniju aplikacija i otvara datoteke .anima, .fla i .xfl. Postavke › O aplikaciji je uklanjaju.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima otvara dokumente .anima, .fla i .xfl, uvozi SVG crteže, PNG i JPEG slike, te WAV, Ogg i MP3 zvukove
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima je u meniju aplikacija i otvara datoteke .ani, .fla i .xfl. Postavke › O aplikaciji je uklanjaju.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima otvara dokumente .ani, .fla i .xfl, uvozi SVG crteže, PNG i JPEG slike, te WAV, Ogg i MP3 zvukove
 	Ánima opens one document at a time; drop the others on their own	Ánima otvara jedan dokument istovremeno; ostale ispustite zasebno
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima prvo proba najbolji način za ovaj računar, a sljedeći ako prvi ne radi.
 	Ánima {version}	Ánima {version}

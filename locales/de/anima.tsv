@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Punkt hinzugefügt. {undo} zum Rückgängigmachen.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Formhinweis {letter} hinzugefügt: Ziehen Sie ihn hier auf eine Kante, dann auf die passende Kante im letzten Schlüsselbild des Tweens.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Grafiksymbol „{name}“ zur Bibliothek hinzugefügt. Ziehen Sie es auf die Bühne, um es zu platzieren.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Hinzugefügt: Das Menü startet dieses AppImage, und es öffnet Ihre .anima-, .fla- und .xfl-Dateien
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Hinzugefügt: Das Menü startet dieses AppImage, und es öffnet Ihre .ani-, .fla- und .xfl-Dateien
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Fügt es in der Mitte der Ansicht auf der aktiven Ebene hinzu (Eingabe oder auf die Bühne ziehen)
 	Adds the brushes in a brush set file to yours	Fügt die Pinsel aus einer Pinselsatzdatei Ihren Pinseln hinzu
 	Adjust Color	Farbe anpassen
@@ -1729,7 +1729,7 @@
 	Start	Start
 	Start Screen	Startbildschirm
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Beginnen Sie einen Knochen innerhalb einer Form oder auf einer Symbolinstanz und ziehen Sie zu der Instanz, die er bewegt.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Starten Sie es wie jede andere App über das Menü und öffnen Sie .anima-, .fla- und .xfl-Dateien per Doppelklick. Nur Ihr eigener Datenordner ändert sich; Einstellungen › Info entfernt ihn wieder.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Starten Sie es wie jede andere App über das Menü und öffnen Sie .ani-, .fla- und .xfl-Dateien per Doppelklick. Nur Ihr eigener Datenordner ändert sich; Einstellungen › Info entfernt ihn wieder.
 	Starting the graphics card…	Grafikkarte wird gestartet…
 	Starting…	Wird gestartet…
 	Startup	Start
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima-Dokument
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima ist eine Nodalia-App. Freie Software unter der MIT- oder Apache-2.0-Lizenz.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima ist freie Software: MIT OR Apache-2.0, nach Wahl.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima ist in Ihrem Anwendungsmenü und öffnet .anima-, .fla- und .xfl-Dateien. Einstellungen › Info entfernt sie.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima öffnet .anima-, .fla- und .xfl-Dokumente und importiert SVG-Zeichnungen, PNG- und JPEG-Bilder sowie WAV-, Ogg- und MP3-Töne
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima ist in Ihrem Anwendungsmenü und öffnet .ani-, .fla- und .xfl-Dateien. Einstellungen › Info entfernt sie.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima öffnet .ani-, .fla- und .xfl-Dokumente und importiert SVG-Zeichnungen, PNG- und JPEG-Bilder sowie WAV-, Ogg- und MP3-Töne
 	Ánima opens one document at a time; drop the others on their own	Ánima öffnet jeweils ein Dokument; legen Sie die anderen einzeln ab
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima probiert zuerst den besten Weg für diesen Computer und, falls ein Weg nicht funktioniert, den nächsten.
 	Ánima {version}	Ánima {version}

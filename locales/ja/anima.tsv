@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	ポイントを追加しました。{undo}で元に戻す。
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	シェイプヒント {letter} を追加しました。ここのエッジにドラッグし、次にトゥイーンの最後のキーフレームで対応するエッジへドラッグしてください。
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	グラフィックシンボル「{name}」をライブラリに追加しました。ステージにドラッグして配置します。
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	追加済み：このAppImageからメニューで起動し、.anima、.fla、.xfl ファイルを開きます
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	追加済み：このAppImageからメニューで起動し、.ani、.fla、.xfl ファイルを開きます
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	アクティブレイヤーの、ビューの中央に追加します（Enter、またはステージへドラッグ）
 	Adds the brushes in a brush set file to yours	ブラシセットファイルのブラシを自分のブラシに追加します
 	Adjust Color	色を調整
@@ -1729,7 +1729,7 @@
 	Start	開始
 	Start Screen	スタート画面
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	シェイプの内側、またはシンボルのインスタンス上でボーンを開始し、動かすインスタンスまでドラッグします。
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	他のアプリと同じようにメニューから起動し、.anima、.fla、.xfl ファイルをダブルクリックして開けます。変更されるのは自分のデータフォルダーだけです。環境設定 › バージョン情報 から削除できます。
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	他のアプリと同じようにメニューから起動し、.ani、.fla、.xfl ファイルをダブルクリックして開けます。変更されるのは自分のデータフォルダーだけです。環境設定 › バージョン情報 から削除できます。
 	Starting the graphics card…	グラフィックカードを起動中…
 	Starting…	起動中…
 	Startup	起動
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima ドキュメント
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima は Nodalia のアプリです。MIT または Apache 2.0 ライセンスのフリーソフトウェアです。
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima はフリーソフトウェアです：MIT OR Apache-2.0（いずれか選択）。
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima はアプリケーションメニューに登録され、.anima、.fla、.xfl ファイルを開きます。環境設定 › バージョン情報 から削除できます。
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima は .anima、.fla、.xfl のドキュメントを開き、SVG の図形、PNG と JPEG の画像、WAV、Ogg、MP3 のサウンドを読み込みます
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima はアプリケーションメニューに登録され、.ani、.fla、.xfl ファイルを開きます。環境設定 › バージョン情報 から削除できます。
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima は .ani、.fla、.xfl のドキュメントを開き、SVG の図形、PNG と JPEG の画像、WAV、Ogg、MP3 のサウンドを読み込みます
 	Ánima opens one document at a time; drop the others on their own	Ánima は一度に 1 つのドキュメントを開きます。ほかのドキュメントはそれぞれ単独でドロップしてください
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima は、まずこのコンピューターに最適な方法を試し、うまくいかなければ次の方法を試します。
 	Ánima {version}	Ánima {version}

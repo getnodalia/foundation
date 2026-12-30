@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Добавена е точка. {undo} за отмяна.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Добавена е подсказка за форма {letter}: влачете я върху ръб тук, после върху съответстващия ръб в последния ключов кадър на прехода.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Графичният символ „{name}“ е добавен към библиотеката. Влачете го на сцената, за да го поставите.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Добавено: менюто стартира този AppImage и отваря файловете ви .anima, .fla и .xfl
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Добавено: менюто стартира този AppImage и отваря файловете ви .ani, .fla и .xfl
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Добавя го в центъра на изгледа, в активния слой (Enter или го влачете на сцената)
 	Adds the brushes in a brush set file to yours	Добавя четките от файл с набор четки към вашите
 	Adjust Color	Коригиране на цвета
@@ -1729,7 +1729,7 @@
 	Start	Начало
 	Start Screen	Начален екран
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Започнете кост във форма или върху екземпляр на символ и влачете до екземпляра, който тя мести.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Стартирайте го от менюто като всяко приложение и отваряйте файловете .anima, .fla и .xfl с двойно щракване. Променя се само вашата папка с данни; „Предпочитания › Относно“ я премахва отново.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Стартирайте го от менюто като всяко приложение и отваряйте файловете .ani, .fla и .xfl с двойно щракване. Променя се само вашата папка с данни; „Предпочитания › Относно“ я премахва отново.
 	Starting the graphics card…	Стартиране на графичната карта…
 	Starting…	Стартиране…
 	Startup	Стартиране
@@ -2245,8 +2245,8 @@
 	Ánima document	Документ на Ánima
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima е приложение на Nodalia. Свободен софтуер под лиценз MIT или Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima е свободен софтуер: MIT OR Apache-2.0, по ваш избор.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima е в менюто ви с приложения и отваря файлове .anima, .fla и .xfl. „Предпочитания › Относно“ я премахва.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima отваря документи .anima, .fla и .xfl и импортира рисунки SVG, изображения PNG и JPEG и звуци WAV, Ogg и MP3
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima е в менюто ви с приложения и отваря файлове .ani, .fla и .xfl. „Предпочитания › Относно“ я премахва.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima отваря документи .ani, .fla и .xfl и импортира рисунки SVG, изображения PNG и JPEG и звуци WAV, Ogg и MP3
 	Ánima opens one document at a time; drop the others on their own	Ánima отваря по един документ наведнъж; пуснете останалите, всеки в собствен прозорец
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima първо опитва най-добрия начин за този компютър, а следващия, ако някой начин не работи.
 	Ánima {version}	Ánima {version}
