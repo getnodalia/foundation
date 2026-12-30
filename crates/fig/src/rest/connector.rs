@@ -71,13 +71,9 @@ impl<'a> Mapper<'a> {
             let end = match e.get("endpointNodeID").and_then(guid).filter(|g| g != NO_STYLE) {
                 Some(id) => {
                     let n = *self.nodes.get(&id)?;
-                    // Only siblings share the connector's coordinates.
-                    if n.get("parentIndex").and_then(|p| p.get("guid")).and_then(guid) != parent {
-                        return None;
-                    }
                     let (w, h) = n.get("size").map_or((0.0, 0.0), |s| (num(s, "x").unwrap_or(0.0), num(s, "y").unwrap_or(0.0)));
                     let at = e.get("relativePosition").and_then(|r| Some((num(r, "x")?, num(r, "y")?)));
-                    let t = n.get("transform").and_then(matrix).unwrap_or_default();
+                    let t = self.in_space_of(n, parent.as_deref())?;
                     // An automatic magnet (`AUTO`: the side is picked when the connector is drawn;
                     // `CENTER`: the end aims at the layer's middle) attaches to the side facing the
                     // other end, as a board connector drawn here does; the file's `relativePosition`
@@ -133,6 +129,34 @@ impl<'a> Mapper<'a> {
         middle(&path).map(|m| m - b.origin().to_vec2())
     }
 
+    /// `n`'s transform in the coordinates of the layer `parent` (the connector's own parent):
+    /// its own for a sibling, else through both layers' places on their page. None for a layer
+    /// on another page, under a parent that is missing, or in a space that can't be inverted.
+    fn in_space_of(&self, n: &Kv, parent: Option<&str>) -> Option<Affine> {
+        let own = n.get("transform").and_then(matrix).unwrap_or_default();
+        if n.get("parentIndex").and_then(|p| p.get("guid")).and_then(guid).as_deref() == parent {
+            return Some(own);
+        }
+        let (page, node) = self.on_page(n)?;
+        let (other, space) = self.on_page(self.nodes.get(parent?)?)?;
+        let det = space.determinant();
+        (page == other && det.is_finite() && det.abs() > 1e-12).then(|| space.inverse() * node)
+    }
+
+    /// The page `n` is on and `n`'s transform on it (bounded, so a parent cycle ends).
+    fn on_page(&self, n: &Kv) -> Option<(String, Affine)> {
+        let mut at = n;
+        let mut to_page = Affine::IDENTITY;
+        for _ in 0..super::MAX_DEPTH {
+            if at.get("type").and_then(Kv::str) == Some("CANVAS") {
+                return Some((at.get("guid").and_then(guid)?, to_page));
+            }
+            to_page = at.get("transform").and_then(matrix).unwrap_or_default() * to_page;
+            at = self.nodes.get(&at.get("parentIndex").and_then(|p| p.get("guid")).and_then(guid)?)?;
+        }
+        None
+    }
+
     /// The line's paint, weight, cap and dashes, which a connector keeps in its generated line
     /// record rather than on itself: without a saved snapshot the routed line took none of them and
     /// drew nothing (#1807). The connector's own values, when it has any, win.
@@ -151,6 +175,11 @@ impl<'a> Mapper<'a> {
         stroke(&mut line, &style, self.outlined_stroke);
         if v.get("dashPattern").is_some() {
             line.remove("strokeDashes");
+        }
+        // A connector with no paints of its own says weight 0 on itself: the drawn weight is the
+        // record's.
+        if v.get("strokePaints").is_none() && o.get("strokeWeight").and_then(Value::as_f64) == Some(0.0) && line.contains_key("strokeWeight") {
+            o.remove("strokeWeight");
         }
         for (key, value) in line {
             o.entry(key).or_insert(value);

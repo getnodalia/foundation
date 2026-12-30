@@ -554,6 +554,72 @@ fn connectors_are_routed_by_the_callers_geometry() {
 }
 
 #[test]
+fn a_connector_reaches_layers_in_other_frames() {
+    let end = |n: u64| o(vec![("endpointNodeID", g(n)), ("magnet", e("LEFT"))]);
+    let free = o(vec![("position", xy(0.0, 0.0))]);
+    let connector = |id: u64, parent: u64, from: Kv<'static>, to: Kv<'static>| {
+        node(id, Some((parent, "z")), "CONNECTOR", "Line", vec![("connectorStart", from), ("connectorEnd", to), ("connectorLineStyle", e("ELBOWED"))])
+    };
+    let frame = |id: u64, x, y| node(id, Some((1, "!")), "FRAME", "F", vec![("size", xy(200.0, 200.0)), ("transform", at(x, y))]);
+    let rect =
+        |id: u64, parent: u64| node(id, Some((parent, "!")), "RECTANGLE", "Box", vec![("size", xy(40.0, 20.0)), ("transform", at(10.0, 20.0))]);
+    let nodes = vec![
+        node(0, None, "DOCUMENT", "D", vec![]),
+        node(1, Some((0, "!")), "CANVAS", "P", vec![]),
+        node(8, Some((0, "\"")), "CANVAS", "Other", vec![]),
+        frame(2, 100.0, 100.0),
+        rect(3, 2),
+        frame(4, 50.0, 0.0),
+        node(9, Some((8, "!")), "RECTANGLE", "Far", vec![("size", xy(4.0, 4.0))]),
+        // From the page, from inside another frame, and to a layer on another page.
+        connector(5, 1, free.clone(), end(3)),
+        connector(6, 4, free.clone(), end(3)),
+        connector(7, 1, free, end(9)),
+    ];
+    let msg = o(vec![("nodeChanges", arr(nodes))]);
+    let geometry = Recording::default();
+    let out = to_rest(&msg, "x", &Options { geometry: &geometry, ..Options::default() });
+    let calls = geometry.0.borrow();
+    let ends: Vec<&RouteEnd> = calls.iter().map(|c| &c.1).collect();
+    assert_eq!(
+        ends,
+        [
+            &RouteEnd::Box(kurbo::Rect::new(60.0, 120.0, 100.0, 140.0), Side::Left),
+            &RouteEnd::Box(kurbo::Rect::new(110.0, 120.0, 150.0, 140.0), Side::Left)
+        ],
+        "{:?}",
+        out.warnings
+    );
+    assert!(out.warnings.iter().any(|w| w.contains("can't be placed")), "{:?}", out.warnings);
+}
+
+#[test]
+fn a_connector_takes_the_weight_of_its_generated_line() {
+    let at_end = |x: f64| o(vec![("position", xy(x, 0.0))]);
+    let row =
+        o(vec![("guidPath", o(vec![("guids", arr(vec![o(vec![("sessionID", u(40_000_000)), ("localID", u(0))])]))])), ("strokeWeight", f(4.0))]);
+    let nodes = vec![
+        node(0, None, "DOCUMENT", "D", vec![]),
+        node(1, Some((0, "!")), "CANVAS", "P", vec![]),
+        node(
+            2,
+            Some((1, "!")),
+            "CONNECTOR",
+            "Line",
+            vec![
+                ("connectorStart", at_end(0.0)),
+                ("connectorEnd", at_end(50.0)),
+                // What files hold: the layer says 0, the line's record says what is drawn.
+                ("strokeWeight", f(0.0)),
+                ("nodeGenerationData", o(vec![("overrides", arr(vec![row]))])),
+            ],
+        ),
+    ];
+    let msg = o(vec![("nodeChanges", arr(nodes))]);
+    assert_eq!(named(&mapped(&msg).json, "Line")["strokeWeight"], json!(4.0));
+}
+
+#[test]
 fn the_outlined_stroke_note_is_read_only_under_the_key_given() {
     let plugin = o(vec![("pluginID", s("writer")), ("key", s("stroke")), ("value", s("{\"weight\":3}"))]);
     let nodes = vec![
