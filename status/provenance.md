@@ -144,15 +144,18 @@ Cada app cambia de pin cuando el crate nuevo pasa sus pruebas.
 
 ### Oleada 3: motores de ingeniería
 
+El objetivo (2026-12-30) es que todas las apps usen NodUI, con código y motores propios, y lleguen a
+la paridad industrial con sus alternativas.
+
 Cada motor externo se sustituye **una sola vez**. El motor propio vive en un único crate y las apps
 que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pruebas de cada una.
 
 | Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-30) |
 | --- | --- | --- | --- |
-| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 111 de 122 casos de los niveles 1 a 5 y 7 a 10 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
-| Lectura STEP de `solidcore` y `cadmpeg` | por crear | Torno, Vortia | Pendiente |
+| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 144 de 156 casos de los niveles 1 a 11 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
+| Lectura STEP de `solidcore` y `cadmpeg` | `nodalia-step` (Torno, `crates/step`) | Torno, Vortia | Sin conectar; lee los archivos de prueba de Torno y el sólido de 32 de los 33 del NIST (el otro solo tiene malla); no mide volúmenes con caras de forma libre (2026-12-30) |
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
-| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee de R2000 casi todo lo que usa Forja (faltan tablas, multidirectrices, sólidos y R2004 o posterior); contrastado con la especificación ODA y con 11 archivos R2000 públicos; sin conectar (2026-12-30) |
+| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee de R2000 a R2018 (faltan tablas, multidirectrices, sólidos, versiones anteriores a R2000 y la escritura); contrastado con la especificación ODA y con archivos públicos; sin conectar (2026-12-30) |
 | `indd` (InDesign) | por crear | Pliego | Pendiente |
 | `egui`, el motor de interfaz (oleada 4) | NodUI | Las apps con interfaz egui | En desarrollo |
 
