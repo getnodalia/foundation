@@ -6,4 +6,5 @@ pub mod encode;
 pub mod filters;
 pub mod jpeg;
 pub mod png;
+pub mod reduce;
 pub mod resolution;
