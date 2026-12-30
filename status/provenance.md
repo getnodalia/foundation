@@ -152,7 +152,7 @@ que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pr
 | `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 111 de 122 casos de los niveles 1 a 5 y 7 a 10 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
 | Lectura STEP de `solidcore` y `cadmpeg` | por crear | Torno, Vortia | Pendiente |
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
-| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee de R2000 casi todo lo que usa Forja (faltan tablas, multidirectrices, sólidos y R2004 o posterior); solo probado con archivos generados; sin conectar (2026-12-30) |
+| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee de R2000 casi todo lo que usa Forja (faltan tablas, multidirectrices, sólidos y R2004 o posterior); contrastado con la especificación ODA y con 11 archivos R2000 públicos; sin conectar (2026-12-30) |
 | `indd` (InDesign) | por crear | Pliego | Pendiente |
 | `egui`, el motor de interfaz (oleada 4) | NodUI | Las apps con interfaz egui | En desarrollo |
 
