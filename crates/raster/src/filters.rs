@@ -13,7 +13,8 @@ fn score(row: &[u8]) -> u64 {
     row.iter().map(|&v| u64::from((v as i8).unsigned_abs())).sum()
 }
 
-fn predict(left: u8, above: u8, diagonal: u8) -> u8 {
+#[inline]
+pub(crate) fn predict(left: u8, above: u8, diagonal: u8) -> u8 {
     // Distances from the Paeth estimate to left, above and upper left.
     let x = i16::from(above) - i16::from(diagonal);
     let y = i16::from(left) - i16::from(diagonal);

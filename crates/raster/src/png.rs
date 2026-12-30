@@ -1,6 +1,8 @@
 //! PNG resolution in pixels per metre. Skip image data and unrelated
 //! ancillary chunks by their lengths. Only fixed-size metadata needs a CRC.
 
+pub mod decode;
+
 use crate::resolution::{INCH, to_ppm};
 use nodalia_inflate::crc32;
 

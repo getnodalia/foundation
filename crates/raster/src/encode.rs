@@ -35,7 +35,7 @@ pub enum Layout {
 }
 
 impl Layout {
-    fn channels(self) -> usize {
+    pub(crate) fn channels(self) -> usize {
         match self {
             Self::Gray => 1,
             Self::GrayAlpha => 2,
