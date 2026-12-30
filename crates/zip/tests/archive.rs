@@ -70,6 +70,17 @@ fn bounded_counts_and_unambiguous_end() -> Result<(), Error> {
 }
 
 #[test]
+fn a_short_tail_after_the_archive_is_skipped() -> Result<(), Error> {
+    let mut data = pack()?;
+    data.push(b'\n');
+    assert_eq!(Archive::open(&data, LIMITS)?.read("mimetype", 8)?, pack().and_then(|p| Archive::open(&p, LIMITS)?.read("mimetype", 8))?);
+    assert!(SeekArchive::open(std::io::Cursor::new(&data), 8)?.read("mimetype", 8)?.is_some());
+    data.resize(data.len() + 4096, 0);
+    assert!(Archive::open(&data, LIMITS).is_err());
+    Ok(())
+}
+
+#[test]
 fn a_bad_member_does_not_spend_the_allowance_or_hide_the_rest() -> Result<(), Error> {
     let mut data = pack()?;
     data[38] ^= 1;

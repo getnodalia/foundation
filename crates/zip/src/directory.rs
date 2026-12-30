@@ -41,16 +41,27 @@ pub(super) struct Directory {
     prefix: usize,
 }
 
+// Bytes some downloads and mail gateways leave after the archive. Other ZIP
+// readers skip them.
+const MAX_TRAILING: usize = 4096;
+
 // EOCD can occur inside the comment. Require exactly one candidate whose
-// declared comment fills the remainder. No allocation depends on a count here.
+// declared comment fills the remainder; only when there is none, exactly one
+// that leaves a short tail. No allocation depends on a count here.
 fn footer(data: &[u8]) -> Result<(usize, &[u8]), Error> {
-    let start = data.len().saturating_sub(22 + usize::from(u16::MAX));
-    let mut candidates = data[start..]
-        .windows(22)
-        .enumerate()
-        .filter(|(index, h)| h.starts_with(b"PK\x05\x06") && usize::from(word(h, 20)) == data.len() - start - *index - 22);
-    let (index, h) = candidates.next().ok_or_else(bad)?;
-    let extra = candidates.count();
+    let start = data.len().saturating_sub(22 + usize::from(u16::MAX) + MAX_TRAILING);
+    let find = |tail: usize| {
+        let mut candidates = data[start..].windows(22).enumerate().filter(move |(index, h)| {
+            h.starts_with(b"PK\x05\x06") && (data.len() - start - *index - 22).checked_sub(usize::from(word(h, 20))).is_some_and(|n| n <= tail)
+        });
+        let first = candidates.next();
+        (first, candidates.count())
+    };
+    let (mut first, mut extra) = find(0);
+    if first.is_none() {
+        (first, extra) = find(MAX_TRAILING);
+    }
+    let (index, h) = first.ok_or_else(bad)?;
     if extra != 0 {
         return Err(Error::TooManyEndRecords(extra + 1));
     }

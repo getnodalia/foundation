@@ -12,8 +12,8 @@ fn io(error: std::io::Error) -> Error {
 
 fn locate(source: &mut (impl Read + Seek), limit: u64) -> Result<Layout, Error> {
     let len = source.seek(SeekFrom::End(0)).map_err(io)?;
-    // Include a potential locator even with the longest possible comment.
-    let bytes = len.min(22 + u64::from(u16::MAX) + 20);
+    // Include a potential locator even with the longest possible comment and tail.
+    let bytes = len.min(22 + u64::from(u16::MAX) + super::MAX_TRAILING as u64 + 20);
     let offset = len - bytes;
     source.seek(SeekFrom::Start(offset)).map_err(io)?;
     let mut tail = vec![0; bytes as usize];
