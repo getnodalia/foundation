@@ -149,7 +149,7 @@ que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pr
 
 | Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-30) |
 | --- | --- | --- | --- |
-| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 79 de 86 casos de los niveles 1 a 5, 8 y 10 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
+| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 97 de 107 casos de los niveles 1 a 5, 7, 8 y 10 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
 | Lectura STEP de `solidcore` y `cadmpeg` | por crear | Torno, Vortia | Pendiente |
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
 | `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee R2000 y pocas entidades, sin conectar |
