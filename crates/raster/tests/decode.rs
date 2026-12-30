@@ -170,3 +170,22 @@ fn validation_checks_filtered_indices_and_the_end_of_each_stream() -> Result<(),
     let gray = encode::samples8(8193, 2, Layout::Gray, &[128; 16386], Color::Untagged).map_err(|_| Error::Invalid)?;
     Decoder::new(&gray, 16386, 16386)?.validate()
 }
+
+#[test]
+fn damaged_transparency_names_cannot_silently_change_opacity() {
+    let mut gray = header(1, 1, 8, 0, 0);
+    let at = gray.len() + 4;
+    chunk(&mut gray, b"tRNS", &[0, 37]);
+    let good = png(gray, &[0, 37]);
+    assert_eq!(pixels(&good), Ok(vec![37, 0]));
+    for byte in at..at + 4 {
+        for bit in 0..8 {
+            let mut damaged = good.clone();
+            damaged[byte] ^= 1 << bit;
+            assert!(pixels(&damaged).is_err());
+        }
+    }
+    let mut gray = header(1, 1, 8, 0, 0);
+    chunk(&mut gray, b"vpAg", &[123]);
+    assert_eq!(pixels(&png(gray, &[0, 37])), Ok(vec![37]));
+}
