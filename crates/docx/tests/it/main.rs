@@ -45,6 +45,7 @@ mod section_text_direction;
 mod section_valign;
 mod settings_merge;
 mod strict_drawings;
+mod style_without_id;
 mod table_indent;
 mod text_alignment;
 mod text_boxes;
