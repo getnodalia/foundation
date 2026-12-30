@@ -167,7 +167,7 @@ nodalia-xlsx = { path = "crates/xlsx" }
 indd = { git = "https://github.com/getnodalia/foundation", rev = "7f3060e5bce78d21ea70e0d5eacb96edce15dfbe" }
 nodalia-xcf = { path = "crates/xcf" }
 nodalia-xml = { path = "crates/xml" }
-nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "83bee0628092e499c8a262cfd37320ba5d55ef10", version = "=1.0.0" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "0ec60b5d4e89fd01408dc5faff44452a079abfec", version = "=1.0.0" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-epub = { path = "crates/epub" }
 nodalia-ews = { path = "crates/ews" }
