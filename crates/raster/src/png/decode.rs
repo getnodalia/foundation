@@ -4,7 +4,7 @@
 
 use super::{SIGNATURE, chunk};
 use crate::{encode::Layout, filters::predict};
-use nodalia_inflate::{ZlibDecoder, crc32};
+use nodalia_inflate::{ZlibDecoder, crc32, extend_crc32};
 use std::io::{self, Read};
 
 /// Why an image could not be decoded.
@@ -39,6 +39,8 @@ struct Data<B> {
     bytes: B,
     next: usize,
     payload: std::ops::Range<usize>,
+    // Running and expected IDAT CRC for a progressive read.
+    check: Option<(u32, u32)>,
 }
 
 impl<B: AsRef<[u8]>> Read for Data<B> {
@@ -53,10 +55,22 @@ impl<B: AsRef<[u8]>> Read for Data<B> {
             self.next = bytes.len() - tail.len();
             let end = self.next - 4;
             self.payload = end - c.data.len()..end;
+            if let Some(check) = &mut self.check {
+                *check = (crc32(c.kind), c.crc);
+                if self.payload.is_empty() && check.0 != check.1 {
+                    return Err(io::ErrorKind::InvalidData.into());
+                }
+            }
         }
         let mut src = bytes.get(self.payload.clone()).ok_or(io::ErrorKind::InvalidData)?;
         let n = src.read(buf)?;
         self.payload.start += n;
+        if let Some((sum, expected)) = &mut self.check {
+            *sum = extend_crc32(*sum, &buf[..n]);
+            if self.payload.is_empty() && *sum != *expected {
+                return Err(io::ErrorKind::InvalidData.into());
+            }
+        }
         Ok(n)
     }
 }
@@ -74,6 +88,10 @@ impl<'a> Decoder<'a> {
     /// limit on expanded samples before reading a single compressed pixel.
     /// Metadata is left to the host. APNG needs a frame-aware reader.
     pub fn new(bytes: &'a [u8], max_pixels: u64, max_bytes: u64) -> Result<Self, Error> {
+        Self::inspect(bytes, max_pixels, max_bytes, false)
+    }
+
+    fn inspect(bytes: &'a [u8], max_pixels: u64, max_bytes: u64, progressive: bool) -> Result<Self, Error> {
         let mut rest = bytes.strip_prefix(SIGNATURE).ok_or(Invalid)?;
         let header = chunk(&mut rest).ok_or(Invalid)?;
         if header.kind != b"IHDR" || crc32(header.tagged) != header.crc {
@@ -103,7 +121,7 @@ impl<'a> Decoder<'a> {
             len: 0,
             icc: false,
         };
-        let compressed = image.scan(rest)?;
+        let compressed = image.scan(rest, progressive)?;
         image.samples.layout = match (kind, image.samples.alpha.is_empty()) {
             (0, true) => Layout::Gray,
             (0 | 4, _) => Layout::GrayAlpha,
@@ -125,7 +143,7 @@ impl<'a> Decoder<'a> {
         Ok(image)
     }
 
-    fn scan(&mut self, mut rest: &'a [u8]) -> Result<u64, Error> {
+    fn scan(&mut self, mut rest: &'a [u8], progressive: bool) -> Result<u64, Error> {
         let mut closed = false;
         let mut total = 0u64;
         loop {
@@ -142,7 +160,8 @@ impl<'a> Decoder<'a> {
             // transparent pixels opaque. Valid extensions remain skippable.
             let metadata =
                 matches!(c.kind, b"gAMA" | b"cHRM" | b"sRGB" | b"iCCP" | b"cICP" | b"pHYs" | b"tEXt" | b"zTXt" | b"iTXt" | b"eXIf" | b"tIME");
-            if !metadata && crc32(c.tagged) != c.crc {
+            let deferred = metadata || (progressive && c.kind == b"IDAT");
+            if !deferred && crc32(c.tagged) != c.crc {
                 return Err(Error::Checksum);
             }
             match c.kind {
@@ -301,7 +320,7 @@ impl<'a> Decoder<'a> {
     }
 
     fn read_pixels(&self, out: &mut Target<'_>) -> Result<(), Error> {
-        let mut input = ZlibDecoder::new(Data { bytes: self.data, next: 0, payload: 0..0 });
+        let mut input = ZlibDecoder::new(Data { bytes: self.data, next: 0, payload: 0..0, check: None });
         let (w, h) = (self.width as usize, self.height as usize);
         // Full-width direct samples can use the destination for prediction
         // history. Delay the endian swap until the final row is complete.
@@ -457,8 +476,25 @@ impl<B: AsRef<[u8]>> Rows<B> {
     /// [Decoder::new]. The source must keep returning the same bytes.
     /// Adam7 requires a full destination and returns [Error::Unsupported].
     pub fn new(bytes: B, max_pixels: u64, max_bytes: u64) -> Result<Self, Error> {
+        Self::open(bytes, max_pixels, max_bytes, false)
+    }
+
+    /// Check IDAT payloads as zlib consumes them. Like [Self::new], this
+    /// verifies the chunk framing and all colour-critical metadata first.
+    /// A damaged payload can fail during [Self::read_row] with [Error::Invalid].
+    /// Treat all rows as provisional until the last row succeeds.
+    pub fn progressive(bytes: B, max_pixels: u64, max_bytes: u64) -> Result<Self, Error> {
+        Self::open(bytes, max_pixels, max_bytes, true)
+    }
+
+    fn open(bytes: B, max_pixels: u64, max_bytes: u64, progressive: bool) -> Result<Self, Error> {
         let source = bytes.as_ref();
-        let image = Decoder::new(source, max_pixels, max_bytes)?;
+        let image = match Decoder::inspect(source, max_pixels, max_bytes, progressive) {
+            // Callers may delegate unsupported layouts or metadata tails
+            // to a compatibility decoder. Keep checksums strict on that path.
+            Err(Invalid | Unsupported) if progressive => Decoder::new(source, max_pixels, max_bytes)?,
+            result => result?,
+        };
         if image.interlace {
             return Err(Unsupported);
         }
@@ -469,7 +505,7 @@ impl<B: AsRef<[u8]>> Rows<B> {
         let s = image.samples;
         let samples = Samples { depth: s.depth, kind: s.kind, layout: s.layout, palette: s.palette.to_vec(), alpha: s.alpha.to_vec() };
         Ok(Self {
-            input: Some(ZlibDecoder::new(Data { bytes, next, payload: 0..0 })),
+            input: Some(ZlibDecoder::new(Data { bytes, next, payload: 0..0, check: progressive.then_some((0, 0)) })),
             samples,
             prior: zeros(packed)?,
             row: zeros(packed)?,
@@ -607,6 +643,37 @@ fn horizontal<const N: usize, const PAETH: bool>(row: &mut [u8], prior: &[u8]) {
     }
 }
 
+// A zero Paeth residual repeats the upper sample when left and corner
+// coincide. That equality then holds for the whole zero run. A constant
+// upper neighbour instead propagates the sample on the left. Both cases
+// are common between edges in RGBA artwork.
+fn paeth_runs(row: &mut [u8], prior: &[u8]) {
+    let mut left = [0; 4];
+    let mut corner = [0; 4];
+    for (block, up) in row.chunks_mut(32).zip(prior.chunks(32)) {
+        let above = up.as_chunks::<4>().0;
+        if block == [0; 32] {
+            if left == corner {
+                block.copy_from_slice(up);
+                left = above[7];
+                corner = left;
+                continue;
+            }
+            if above.iter().all(|v| *v == corner) {
+                block.as_chunks_mut::<4>().0.fill(left);
+                continue;
+            }
+        }
+        for (pixel, &u) in block.as_chunks_mut::<4>().0.iter_mut().zip(above) {
+            for i in 0..4 {
+                pixel[i] = pixel[i].wrapping_add(predict(left[i], u[i], corner[i]));
+            }
+            left = *pixel;
+            corner = u;
+        }
+    }
+}
+
 fn reconstruct<const PAETH: bool>(row: &mut [u8], prior: &[u8], distance: usize) -> Result<(), Error> {
     match distance {
         1 => horizontal::<1, PAETH>(row, prior),
@@ -630,6 +697,7 @@ fn unfilter(tag: u8, row: &mut [u8], prior: &[u8], distance: usize) -> Result<()
             }
         }
         3 => reconstruct::<false>(row, prior, distance)?,
+        4 if distance == 4 && row.as_chunks::<32>().0.iter().take(8).any(|block| *block == [0; 32]) => paeth_runs(row, prior),
         4 => reconstruct::<true>(row, prior, distance)?,
         _ => return Err(Invalid),
     }

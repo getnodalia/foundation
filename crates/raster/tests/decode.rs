@@ -247,3 +247,88 @@ fn last_row_requires_exact_zlib_and_valid_checksums() -> Result<(), Error> {
     }
     Ok(())
 }
+
+#[test]
+fn progressive_crc_is_checked_by_the_last_row() -> Result<(), Error> {
+    let mut raw = vec![0; 251 * 250];
+    let mut seed = 1u32;
+    for line in raw.as_chunks_mut::<251>().0 {
+        for v in &mut line[1..] {
+            seed = seed.wrapping_mul(1664525).wrapping_add(1013904223);
+            *v = (seed >> 24) as u8;
+        }
+    }
+    let payload = nodalia_zlib::compress(&raw, 6);
+    assert!(payload.len() > 32768);
+    let mut bytes = header(250, 250, 8, 0, 0);
+    chunk(&mut bytes, b"IDAT", &payload);
+    let checksum = bytes.len() - 1;
+    chunk(&mut bytes, b"IDAT", &[]);
+    let empty = bytes.len() - 1;
+    chunk(&mut bytes, b"IEND", &[]);
+    let mut reader = Rows::progressive(&bytes, 62500, 62500)?;
+    let mut row = [0; 250];
+    for line in raw.as_chunks::<251>().0 {
+        assert!(reader.read_row(&mut row)?);
+        assert_eq!(row, line[1..]);
+    }
+    for at in [checksum, empty] {
+        let mut bad = bytes.clone();
+        bad[at] ^= 1;
+        assert!(matches!(Rows::new(&bad, 62500, 62500), Err(Error::Checksum)));
+        let mut reader = Rows::progressive(&bad, 62500, 62500)?;
+        assert!(reader.read_row(&mut row)?);
+        assert!((1..250).any(|_| reader.read_row(&mut row).is_err()));
+        bad.truncate(bad.len() - 12);
+        assert!(matches!(Rows::progressive(&bad, 62500, 62500), Err(Error::Checksum)));
+    }
+    Ok(())
+}
+
+#[test]
+fn paeth_runs_follow_the_scalar_predictor_across_edges_and_tails() -> Result<(), Error> {
+    for w in 8..=81u8 {
+        let n = usize::from(w) * 4;
+        let mut raw = vec![];
+        let mut want = vec![0u8; n];
+        for y in 0..12usize {
+            raw.push(4);
+            for x in 0..n {
+                let residual = match y {
+                    0 => {
+                        if x < 4 {
+                            (11 * x + 9) as u8
+                        } else {
+                            0
+                        }
+                    }
+                    1 => {
+                        if x == 0 {
+                            57
+                        } else {
+                            0
+                        }
+                    }
+                    2 | 3 | 5 | 9 => 0,
+                    _ if (x + y) % 89 < 5 => (7 * x + y) as u8,
+                    _ => 0,
+                };
+                raw.push(residual);
+                let up = want[y * n + x];
+                let (left, corner) = if x < 4 { (0, 0) } else { (want[(y + 1) * n + x - 4], want[y * n + x - 4]) };
+                let p = i32::from(left) + i32::from(up) - i32::from(corner);
+                let predictor = [left, up, corner].into_iter().min_by_key(|&v| (p - i32::from(v)).abs()).ok_or(Error::Invalid)?;
+                want.push(residual.wrapping_add(predictor));
+            }
+        }
+        let bytes = png(header(w, 12, 8, 6, 0), &raw);
+        let mut rows = Rows::progressive(&bytes, 1024, 4096)?;
+        let mut got = vec![0; 12 * n];
+        for dst in got.chunks_exact_mut(n) {
+            assert!(rows.read_row(dst)?);
+        }
+        assert_eq!(got, want[n..]);
+        assert_eq!(pixels(&bytes)?, got);
+    }
+    Ok(())
+}
