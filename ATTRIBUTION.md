@@ -5,8 +5,8 @@ upstream sources (checked by `craft-fonts-tests`, which verifies each SHA-256 in
 lists it: `fonts/manifest.txt` for the default embedded set, `fonts/latin-manifest.txt` for the
 opt-in Latin presentation faces, `fonts/simplified-chinese-manifest.txt` for the opt-in
 native-only Simplified Chinese face, `fonts/math-manifest.txt` for the opt-in native-only
-math face, and `fonts/nodalia-manifest.txt`, `fonts/nodalia-korean-manifest.txt` and
-`fonts/nodalia-arabic-manifest.txt` for Nodalia's own typefaces, which have no upstream: they are drawn and built in `sources/nodalia-arco`).
+math face, and `fonts/nodalia-manifest.txt`, `fonts/nodalia-korean-manifest.txt`,
+`fonts/nodalia-arabic-manifest.txt` and `fonts/nodalia-armenian-manifest.txt` for Nodalia's own typefaces, which have no upstream: they are drawn and built in `sources/nodalia-arco`).
 
 | File | Family / style | Author | Source (pinned) | Licence |
 |---|---|---|---|---|
