@@ -30,7 +30,7 @@ fn scaled(bytes: [u8; 4]) -> f32 {
     u32::from_be_bytes(bytes) as f32 / 100_000.0
 }
 
-fn profile(data: &[u8]) -> Option<&[u8]> {
+pub(super) fn profile(data: &[u8]) -> Option<&[u8]> {
     let n = data.iter().take(80).position(|&b| b == 0)?;
     let name = &data[..n];
     if name.is_empty()
