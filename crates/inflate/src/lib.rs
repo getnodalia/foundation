@@ -171,21 +171,30 @@ impl Output {
         let mut used = 0usize;
         let mut available = 64;
         while self.data.len() < end {
-            let Some((token, mut width)) = literals.peek(word) else {
-                break;
+            let width = if end - self.data.len() >= 4
+                && let Some(bytes) = literals.quad(word)
+            {
+                self.space(4)?;
+                self.data.extend_from_slice(&bytes);
+                32
+            } else {
+                let Some((token, mut width)) = literals.peek(word) else {
+                    break;
+                };
+                match token {
+                    byte @ 0..=255 => {
+                        self.space(1)?;
+                        self.data.push(byte as u8);
+                    }
+                    256 => break,
+                    count => {
+                        let Some((distance, size)) = distances.peek(word >> width) else { break };
+                        width += size;
+                        self.copy(distance, count - 256)?;
+                    }
+                }
+                width
             };
-            match token {
-                byte @ 0..=255 => {
-                    self.space(1)?;
-                    self.data.push(byte as u8);
-                }
-                256 => break,
-                count => {
-                    let Some((distance, size)) = distances.peek(word >> width) else { break };
-                    width += size;
-                    self.copy(distance, count - 256)?;
-                }
-            }
             word >>= width;
             used += usize::from(width);
             available -= width;
@@ -376,7 +385,27 @@ pub fn extend_adler32(previous: u32, data: &[u8]) -> u32 {
     let (mut a, mut b) = (previous & 0xffff, previous >> 16);
     // Even 4096 bytes of 0xff starting at the maximum residues fit in u32.
     for block in data.chunks(4096) {
-        for &byte in block {
+        let mut tail = block;
+        if block.len() >= 64 {
+            // Independent partial sums avoid one loop-carried dependency per
+            // byte. The previous groups contribute eight times to B.
+            let (groups, rest) = block.as_chunks::<8>();
+            tail = rest;
+            let mut lanes = [0u32; 8];
+            let mut prefix = [0u32; 8];
+            for group in groups {
+                for i in 0..8 {
+                    prefix[i] += lanes[i];
+                    lanes[i] += u32::from(group[i]);
+                }
+            }
+            b += 8 * (prefix.into_iter().sum::<u32>() + a * groups.len() as u32);
+            for (i, total) in lanes.into_iter().enumerate() {
+                a += total;
+                b += (8 - i as u32) * total;
+            }
+        }
+        for &byte in tail {
             a += u32::from(byte);
             b += a;
         }
@@ -510,6 +539,25 @@ pub fn extend_crc32(previous: u32, bytes: &[u8]) -> u32 {
 #[cfg(test)]
 mod tests {
     use super::{Error, Output, crc32, extend_crc32};
+
+    #[test]
+    fn adler_groups_match_scalar_at_block_and_row_boundaries() {
+        let bytes: Vec<_> = (0..=255u8).cycle().take(8300).collect();
+        for input in [&bytes[..], &[255; 8300][..]] {
+            for len in (0..=80).chain(4080..=4112).chain(8180..=8220) {
+                let data = &input[..len];
+                let (mut a, mut b) = (65520u32, 65520u32);
+                for &v in data {
+                    a = (a + u32::from(v)) % 65521;
+                    b = (b + a) % 65521;
+                }
+                for cut in [0, len / 3, len.saturating_sub(7), len] {
+                    let before = super::extend_adler32(0xfff0_fff0, &data[..cut]);
+                    assert_eq!(super::extend_adler32(before, &data[cut..]), a | (b << 16));
+                }
+            }
+        }
+    }
 
     #[test]
     fn sliced_crc_matches_the_polynomial_at_all_alignments() {
