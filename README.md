@@ -26,6 +26,7 @@ This library is meant to have the following:
 | `fonts/simplified-chinese-manifest.txt` | Opt-in native-only Simplified Chinese row, same eight-field format. Not in `FONTS` or the embed payload. |
 | `fonts/math-manifest.txt` | Opt-in native-only math font row (equations), same eight-field format. Not in `FONTS` or the embed payload. |
 | `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco, Técnica and Mono, 36 faces, same eight-field format. Not in `FONTS` or the embed payload. |
+| `fonts/nodalia-korean-manifest.txt` | Opt-in: Nodalia Arco KR and Mono KR, the Korean that stands behind Arco, 12 faces of about 570 KB. Not in `FONTS` or the embed payload. |
 | `sources/nodalia-arco` | The code that draws and builds them. |
 | `ATTRIBUTION.md` | Authors, pinned sources and licences. |
 | `crates/nodalia-fonts` | Rust: the default and opt-in Latin manifests as static tables, finding a checkout (`NODALIA_FONTS_DIR`), loading them, and `embed` / `embed-latin` features that compile the fonts in. |
@@ -98,6 +99,8 @@ family filter in its own build. The catalog and its hashes do not depend on any 
 | Nodalia Arco | Light, Regular, Medium, SemiBold, Bold, ExtraBold, each with its italic | The system and the apps | OFL-1.1 |
 | Nodalia Arco Técnica | the same twelve | The engineering apps: squarer, slashed zero, 1 l I told apart, tolerancing signs | OFL-1.1 |
 | Nodalia Arco Mono | the same twelve | Code, terminal and fixed cells | OFL-1.1 |
+| Nodalia Arco KR | the six upright weights | Korean behind Arco and Técnica: the 11,172 modern syllables and the letters on their own | OFL-1.1 |
+| Nodalia Arco Mono KR | the six upright weights | The same behind Arco Mono, two cells wide | OFL-1.1 |
 
 See [release notes](fonts/RELEASE.md) for native script coverage, the East Asian proofs, the Nodalia Emoji colour font and the build steps.
 

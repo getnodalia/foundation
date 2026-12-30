@@ -196,6 +196,9 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
 - **Figures** are tabular without asking, so numbers line up in tables and do not jump while they
   change. `pnum` gives the proportional ones where the text engine has features.
 - **A missing file is compatible**: an older checkout has no such manifest; keep the current faces.
+- **Korean** is in `fonts/nodalia-korean-manifest.txt`, in files of its own: put Nodalia Arco KR after Arco (or Mono KR
+  after Mono) and before the other Korean face. It has Hangul only: punctuation and Latin come from Arco, hanja from
+  the face behind it. Embed the Regular and one bold (1.1 MiB), or read it from the system.
 
 ## Optional native-only manifest
 
