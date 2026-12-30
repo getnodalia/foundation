@@ -116,6 +116,19 @@ impl Tree {
         Ok(tree)
     }
 
+    // Nearly uniform alphabets (noisy images and already compressed data)
+    // can provide four literals without serial shifts. Only consume when
+    // all four entries are eight-bit literals, never a length or end code.
+    #[inline]
+    pub(super) fn quad(&self, word: u64) -> Option<[u8; 4]> {
+        if self.counts[8] < 200 {
+            return None;
+        }
+        let get = |at: u32| self.short[(word >> at) as usize & (ENTRIES - 1)];
+        let entries = [get(0), get(8), get(16), get(24)];
+        if entries.iter().all(|&v| v & !0xff00 == 8) { Some(entries.map(|v| (v >> 8) as u8)) } else { None }
+    }
+
     #[inline]
     pub(super) fn peek(&self, word: u64) -> Option<(usize, u8)> {
         let entry = self.short[word as usize & (ENTRIES - 1)];
@@ -194,6 +207,32 @@ pub(super) fn dynamic<R: Read>(bits: &mut Bits<R>) -> Result<(Tree, Tree), Error
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn four_literals_require_eight_bits_each_and_never_consume_control_codes() -> Result<(), Error> {
+        // 255 byte codes and two nine-bit symbols sharing the last prefix.
+        let mut lengths = [8; 257];
+        lengths[255..].fill(9);
+        let tree = Tree::new(&lengths, Alphabet::Literals)?;
+        for i in 0..=254u8 {
+            let bytes = [i, 0, 254, i];
+            let encoded = u32::from_le_bytes(bytes.map(u8::reverse_bits));
+            for next in [0, 1] {
+                assert_eq!(tree.quad(u64::from(encoded) | (next << 32)), Some(bytes));
+            }
+        }
+        // Give the end marker and one length the same width as the literals.
+        let mut control = [8; 258];
+        control[254..256].fill(0);
+        let control = Tree::new(&control, Alphabet::Literals)?;
+        for i in 0..4 {
+            assert_eq!(tree.quad(255 << (8 * i)), None);
+            for symbol in [254u8, 255] {
+                assert_eq!(control.quad(u64::from(symbol.reverse_bits()) << (8 * i)), None);
+            }
+        }
+        Ok(())
+    }
+
     #[test]
     fn tree_rules() {
         assert!(Tree::new(&[1, 1, 1], Alphabet::Literals).is_err());
