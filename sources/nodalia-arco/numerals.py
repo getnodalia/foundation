@@ -85,7 +85,7 @@ def figures(f):
                 g.coordinates[i] = (round(x), round(y))
             if mono and not cut:
                 xs = [x for x, y in g.coordinates]
-                dx = max(26 - min(xs), min(0, 614 - max(xs)))
+                dx = max(26 - min(xs), min(0, aw - 26 - max(xs)))
                 g.coordinates.translate((dx, 0))
             if cut:
                 g.coordinates = GlyphCoordinates(

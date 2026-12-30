@@ -17,6 +17,8 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `greek_more.py` | The Greek forms mathematics uses, the old numerals, polytonic Greek |
 | `pictorial.py` | Arrows, mathematical brackets, shapes, superior and inferior letters, fractions, Roman and circled numerals, more currency and punctuation |
 | `languages.py` | Cyrillic beyond Russian, old Latin letters |
+| `mono.py`, `cells.py` | Nodalia Arco Mono: letters drawn for a 600-unit cell, and the frames, blocks, Braille and prompt signs of a terminal |
+| `release_mono.py` | Finishes the Mono: open 6 and 9, interface signs, extra letters, Hebrew, Georgian, hints |
 | `spacing.py` | Side bearings and kerning, measured from the white between shapes |
 | `build.py` | Outlines to TrueType, names, metrics and OpenType features |
 | `check.py` | Checks on finished files: specks, direction, heights, figures, features |
@@ -42,6 +44,23 @@ python release_1230.py rev final230
 python formats.py web final230/*.ttf
 python install.py final230
 ```
+
+## Mono 1.300
+
+Mono is now drawn for its cell instead of being narrowed from the technical face. A letter that has
+to be narrower is drawn first with the stem it will lose, so every weight keeps its thickness (m, w,
+M, W and @ included), and the letters that are too narrow for the cell have drawings of their own.
+The cell is 600 units, 6 % narrower than before. It maps 2,953 code points: all of 1.250's, the
+sextants (U+1FB00) and the prompt separators (U+E0A0, U+E0A2, U+E0B0 to U+E0B7). The zero is slashed; ss01 or zero
+gives the dotted one. Arco and Técnica stay at 1.250.
+
+```sh
+python mono.py masters                       # 12 files, about eight minutes on 4 cores
+python release_mono.py masters desktop web   # hints and compression, with its own checks
+```
+
+The commands above that take `mono.py source/... -o dist` are 1.250's; that converter is in the
+history of this file.
 
 ## 1.230
 

@@ -22,8 +22,8 @@ def add_symbol(f, c, mono):
     p = TTGlyphPen(None)
     weight = f["OS/2"].usWeightClass
     width = 1.85 + (weight - 400) * 0.00225
-    scale = 28 if mono else 33
-    advance = 640 if mono else 768
+    advance = f["hmtx"]["space"][0] if mono else 768
+    scale = advance * 0.04375 if mono else 33
 
     def point(x, y):
         return advance / 2 + (x - 12) * scale, 342 + (12 - y) * scale

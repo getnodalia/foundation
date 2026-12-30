@@ -169,8 +169,8 @@ def expand(f):
         width = hi - lo
         pad = round(49 + stem * 0.08)
         if mono:
-            sx = min(564 / width, 1)
-            aw = 640
+            aw = f["hmtx"]["space"][0]
+            sx = min((aw - 76) / width, 1)
         else:
             sx = 1
             aw = round(width) + 2 * pad

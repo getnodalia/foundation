@@ -899,7 +899,8 @@ fn simplified_chinese_opt_in_row_is_exact_and_not_in_the_default_manifest() {
         "the opt-in LXGW face must not be in the default FONTS table or embed payload"
     );
     let default =
-        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt")).unwrap();
+        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt"))
+            .unwrap();
     assert!(
         !default.contains("LXGW") && !default.contains("simplified-chinese"),
         "the default font manifest must not list the opt-in Chinese face"
@@ -1456,7 +1457,8 @@ fn latin_opt_in_manifest_holds_the_reviewed_catalog() {
     );
 
     let default =
-        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt")).unwrap();
+        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt"))
+            .unwrap();
     assert!(
         !default.contains("latin-manifest"),
         "the default font manifest must not list the opt-in Latin faces"
@@ -1784,7 +1786,11 @@ const MATH_MANIFEST: &str = "fonts/math-manifest.txt";
 #[test]
 fn math_opt_in_row_is_exact_hashed_and_not_in_the_default_manifest() {
     let entries = optional_entries(MATH_MANIFEST);
-    assert_eq!(entries.len(), 1, "{MATH_MANIFEST} must hold exactly the one reviewed math row");
+    assert_eq!(
+        entries.len(),
+        1,
+        "{MATH_MANIFEST} must hold exactly the one reviewed math row"
+    );
     let e = &entries[0];
     assert_eq!(e.family, "STIX Two Math");
     assert_eq!(e.style, "Regular");
@@ -1796,20 +1802,35 @@ fn math_opt_in_row_is_exact_hashed_and_not_in_the_default_manifest() {
         "https://github.com/stipub/stixfonts/tree/744a22a4dd626cd14d75728aef34fc8ad7c85db0/fonts/static_otf"
     );
     let data = bytes_from_entry(e);
-    assert_eq!(hex_digest(&Sha256::digest(&data)), e.sha256, "{}: the file changed", e.file);
-    assert!(data.len() <= 2 * 1024 * 1024, "{}: {} bytes", e.file, data.len());
+    assert_eq!(
+        hex_digest(&Sha256::digest(&data)),
+        e.sha256,
+        "{}: the file changed",
+        e.file
+    );
+    assert!(
+        data.len() <= 2 * 1024 * 1024,
+        "{}: {} bytes",
+        e.file,
+        data.len()
+    );
     assert!(
         data.windows(4).take(4096).any(|w| w == b"MATH"),
         "{}: no MATH table in the table directory",
         e.file
     );
-    let licence = std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file)).unwrap();
+    let licence =
+        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file)).unwrap();
     assert!(licence.contains("SIL OPEN FONT LICENSE Version 1.1"));
     assert!(licence.contains("The STIX Fonts Project Authors"));
     assert!(!FONTS.iter().any(|f| f.family == e.family.as_str()));
     let default =
-        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt")).unwrap();
-    assert!(!default.contains("STIX"), "the default font manifest must not list the math face");
+        std::fs::read_to_string(nodalia_fonts_tests::repo_root().join("fonts/manifest.txt"))
+            .unwrap();
+    assert!(
+        !default.contains("STIX"),
+        "the default font manifest must not list the math face"
+    );
 }
 
 /// Nodalia's own faces: Nodalia Arco for the system and the apps, Nodalia Arco Técnica for the
@@ -1925,15 +1946,23 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
     for e in optional_entries(NODALIA_MANIFEST) {
         let data = bytes_from_entry(&e);
         let font = FontRef::new(&data).unwrap();
-        for c in ARCO_TEXT.chars().chain("ქართულიᲥᲐᲠᲗᲣᲚᲘ⎋⌕⏏⌤⟳⟲⏱⤒⤓⎇⏯⏷⏶⭘❯⎵".chars()) {
+        for c in ARCO_TEXT
+            .chars()
+            .chain("ქართულიᲥᲐᲠᲗᲣᲚᲘ⎋⌕⏏⌤⟳⟲⏱⤒⤓⎇⏯⏷⏶⭘❯⎵".chars())
+        {
             assert_glyph_outline(&font, &e.file, c);
         }
         let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
         let advance = |c| metrics.advance_width(font.charmap().map(c).unwrap());
         if e.family == "Nodalia Arco Mono" {
-            for code in (32..=126).chain(0x2500..=0x259f).chain(0x2800..=0x28ff) {
+            for code in (32..=126)
+                .chain(0x2500..=0x259f)
+                .chain(0x2800..=0x28ff)
+                .chain([0xe0a0, 0xe0a2])
+                .chain(0xe0b0..=0xe0b7)
+            {
                 let c = char::from_u32(code).unwrap();
-                assert_eq!(advance(c), Some(640.0), "{}: {c}", e.file);
+                assert_eq!(advance(c), Some(600.0), "{}: {c}", e.file);
             }
         }
         for c in "123456789+−×÷=<>€$£¥".chars() {
