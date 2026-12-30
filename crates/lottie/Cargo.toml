@@ -11,7 +11,7 @@ repository.workspace = true
 workspace = true
 
 [dependencies]
-nodalia-base64 = { git = "https://github.com/getnodalia/foundation", rev = "781e5761a21654dcc54772056ea9e7a0d16f4984", version = "=1.0.0" }
+nodalia-base64 = { git = "https://github.com/getnodalia/foundation", rev = "bc35b75cd241775d17b2132714d3c434517b5b5e", version = "=1.0.0" }
 nodalia-zip = { workspace = true }
 serde_json = { workspace = true }
 thiserror = { workspace = true }
