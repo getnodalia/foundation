@@ -39,37 +39,41 @@ Límites, para no engañarse:
 
 ## Estado
 
+**Medición del 2026-12-30** sobre la rama `next` de las 21 apps: **95,5 %** (línea base del 24-12:
+97,1 %). De los 1,56 puntos de bajada, unos 0,9 son código heredado quitado y el resto, código nuevo
+añadido, que diluye la proporción. La cifra incluye el trabajo aún sin publicar en `next`.
+
 <!-- summary -->
 | Grupo | Tokens | Heredados | % heredado |
 |---|--:|--:|--:|
-| Apps (bases e interfaz) | 98.667.983 | 95.064.054 | 96,3 % |
-| Librerías compartidas | 9.985.624 | 9.985.624 | 100,0 % |
+| Apps (bases e interfaz) | 99.647.713 | 94.212.907 | 94,5 % |
+| Librerías compartidas | 9.892.955 | 9.716.845 | 98,2 % |
 | Motores externos | 16.252.349 | 16.252.349 | 100,0 % |
-| **Total** | 124.905.956 | 121.302.027 | 97,1 % |
+| **Total** | 125.793.017 | 120.182.101 | 95,5 % |
 
 | App | Tokens | Heredados | % heredado | Commit |
 |---|--:|--:|--:|---|
-| pluma | 16.082.687 | 16.020.667 | 99,6 % | `35fb5245` |
-| torno | 15.899.905 | 15.619.276 | 98,2 % | `8f453788` |
-| lienzo | 10.683.688 | 10.632.331 | 99,5 % | `ae750da2` |
-| orbe | 10.960.967 | 10.435.218 | 95,2 % | `5d91060d` |
-| pulso | 6.272.642 | 6.173.744 | 98,4 % | `b1ccffa0` |
-| papel | 5.731.127 | 5.687.043 | 99,2 % | `56502e87` |
-| trama | 4.167.480 | 4.111.740 | 98,7 % | `b9c7fd08` |
-| luz | 4.066.536 | 4.049.195 | 99,6 % | `a57431d9` |
-| toma | 3.751.691 | 3.690.952 | 98,4 % | `c08df7a1` |
-| letra | 3.467.768 | 3.326.007 | 95,9 % | `a5417028` |
-| pliego | 3.292.905 | 3.159.268 | 95,9 % | `0aa8fb3b` |
-| forja | 3.300.872 | 2.728.532 | 82,7 % | `b766807f` |
-| celdas | 2.988.022 | 2.525.014 | 84,5 % | `b7cf86e3` |
-| anima | 2.021.488 | 1.998.688 | 98,9 % | `e5b2c1c5` |
-| lamina | 1.938.936 | 1.779.876 | 91,8 % | `2cb2c487` |
-| buzon | 1.609.056 | 1.582.471 | 98,3 % | `1c003e1d` |
-| nodalia-ui | 935.324 | 639.683 | 68,4 % | `7977e172` |
-| brujula | 843.443 | 455.957 | 54,1 % | `ca7765b7` |
-| tienda | 324.096 | 314.507 | 97,0 % | `418908c3` |
-| vinilo | 329.350 | 133.885 | 40,7 % | `361b83c4` |
-| vortia | 1.246.704 | 31.474 | 2,5 % | `3c5ef854` |
+| pluma | 16.086.223 | 16.001.356 | 99,5 % | `d917a8f0` |
+| torno | 16.098.221 | 15.140.602 | 94,1 % | `efbfcf54` |
+| lienzo | 10.682.114 | 10.605.535 | 99,3 % | `79c0bf5a` |
+| orbe | 11.368.875 | 10.435.284 | 91,8 % | `05e4d5eb` |
+| pulso | 6.277.964 | 6.173.162 | 98,3 % | `2019509d` |
+| papel | 5.735.770 | 5.684.611 | 99,1 % | `ab5f7451` |
+| trama | 4.176.227 | 4.105.658 | 98,3 % | `6fd09206` |
+| luz | 4.070.888 | 4.042.277 | 99,3 % | `786cd974` |
+| toma | 3.786.378 | 3.690.281 | 97,5 % | `44580f64` |
+| letra | 3.469.685 | 3.325.550 | 95,8 % | `89fbc158` |
+| pliego | 3.302.209 | 3.158.075 | 95,6 % | `c180a11b` |
+| forja | 3.331.229 | 2.727.783 | 81,9 % | `61a73ee6` |
+| celdas | 3.184.392 | 2.454.570 | 77,1 % | `306edf8b` |
+| anima | 2.026.280 | 1.995.631 | 98,5 % | `bacfbfac` |
+| lamina | 1.960.061 | 1.773.726 | 90,5 % | `ddbdb40b` |
+| buzon | 1.569.200 | 1.408.053 | 89,7 % | `c426405d` |
+| nodalia-ui | 990.758 | 639.669 | 64,6 % | `aa923882` |
+| brujula | 898.844 | 456.009 | 50,7 % | `f4ded564` |
+| tienda | 324.096 | 314.507 | 97,0 % | `e2c4b88d` |
+| vinilo | 308.299 | 80.568 | 26,1 % | `a8539bb1` |
+| vortia | 1.314.764 | 32.611 | 2,5 % | `9b189d81` |
 
 | Motor | Tokens | Usado por |
 |---|--:|---|
@@ -143,9 +147,9 @@ Cada app cambia de pin cuando el crate nuevo pasa sus pruebas.
 Cada motor externo se sustituye **una sola vez**. El motor propio vive en un único crate y las apps
 que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pruebas de cada una.
 
-| Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-24) |
+| Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-30) |
 | --- | --- | --- | --- |
-| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 41 de 41 casos de los niveles 1 a 3 (de 12) de la escalera de pruebas de Torno |
+| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 79 de 86 casos de los niveles 1 a 5, 8 y 10 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
 | Lectura STEP de `solidcore` y `cadmpeg` | por crear | Torno, Vortia | Pendiente |
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
 | `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee R2000 y pocas entidades, sin conectar |
@@ -171,139 +175,144 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 ## Librerías heredadas en uso
 
 <!-- libraries -->
-| Librería | Apps que la usan | Tokens |
-|---|---|--:|
-| nodalia-i18n | 12: celdas, forja, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 37.408 |
-| nodalia-fonts-build | 12: celdas, forja, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 24.921 |
-| nodalia-ui | 11: celdas, forja, lamina, letra, luz, papel, pliego, pluma, pulso, toma, trama | 454.339 |
-| nodalia-docpath | 9: forja, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 7.692 |
-| nodalia-pdf | 8: celdas, forja, lamina, letra, lienzo, pliego, pluma, pulso | 302.257 |
-| nodalia-xml | 8: anima, celdas, forja, lamina, letra, pluma, toma, trama | 37.799 |
-| nodalia-web-api | 8: celdas, forja, lamina, letra, papel, pluma, toma, trama | 4.939 |
-| nodalia-print | 7: celdas, lamina, letra, lienzo, papel, pliego, pluma | 79.567 |
-| nodalia-jpeg | 7: anima, forja, lamina, letra, lienzo, pluma, toma | 50.312 |
-| nodalia-window | 7: celdas, forja, letra, luz, pliego, pluma, trama | 31.650 |
-| nodalia-codepage | 7: anima, celdas, forja, lamina, letra, pluma, vortia | 9.193 |
-| nodalia-web-host | 7: celdas, forja, lamina, letra, papel, toma, trama | 5.217 |
-| nodalia-tiff | 6: anima, forja, lamina, letra, pluma, toma | 37.745 |
-| nodalia-image-codecs | 5: anima, forja, lamina, letra, pluma | 422.835 |
-| nodalia-metadata | 5: anima, forja, lamina, letra, pluma | 141.504 |
-| nodalia-mime | 5: anima, forja, lamina, letra, pluma | 43.825 |
-| nodalia-zip | 5: anima, celdas, lamina, letra, trama | 16.740 |
-| nodalia-media | 4: anima, lamina, pulso, toma | 267.189 |
-| nodalia-proof | 4: forja, letra, pluma, trama | 200.860 |
-| nodalia-keymap | 4: papel, pliego, pluma, trama | 155.548 |
-| nodalia-font-catalog | 4: forja, letra, toma, trama | 27.599 |
-| nodalia-cfb | 4: celdas, lamina, letra, toma | 21.672 |
-| nodalia-video | 3: anima, lamina, toma | 1.311.914 |
-| nodalia-audio | 3: anima, lamina, toma | 377.231 |
-| nodalia-drawingml | 3: celdas, lamina, letra | 184.660 |
-| nodalia-metafile | 3: lamina, letra, pluma | 146.298 |
-| nodalia-dxf | 3: forja, pluma, vortia | 109.374 |
-| nodalia-svg | 3: forja, lamina, pluma | 80.268 |
-| nodalia-xlsx | 3: celdas, lamina, letra | 76.264 |
-| nodalia-dds | 3: lamina, letra, pluma | 21.233 |
-| nodalia-atomic | 3: letra, pliego, trama | 13.679 |
-| nodalia-opc | 3: celdas, lamina, letra | 12.634 |
-| nodalia-sheet | 3: celdas, lamina, letra | 4.170 |
-| nodalia-quit | 3: papel, pulso, trama | 2.067 |
-| nodalia-psd | 2: pluma, toma | 300.688 |
-| vectorcraft-pathops | 2: lamina, pluma | 82.015 |
-| nodalia-rtf | 2: lamina, letra | 71.412 |
-| nodalia-xls | 2: celdas, letra | 66.778 |
-| nodalia-math | 2: lamina, letra | 61.828 |
-| nodalia-menu | 2: papel, trama | 52.239 |
-| nodalia-stream-codecs | 2: celdas, pluma | 40.687 |
-| vectorcraft-geom | 2: lamina, pluma | 40.460 |
-| nodalia-html | 2: anima, letra | 34.357 |
-| nodalia-font-store | 2: letra, trama | 33.400 |
-| nodalia-offcrypto | 2: celdas, letra | 14.493 |
-| nodalia-gif | 2: anima, pluma | 11.271 |
-| nodalia-csv | 2: celdas, lamina | 8.570 |
-| nodalia-jsonrpc | 2: forja, toma | 4.190 |
-| nodalia-raw | 1: toma | 425.991 |
-| nodalia-docx | 1: letra | 420.573 |
-| toma-av1 | 1: pulso | 394.716 |
-| nodalia-odf | 1: letra | 294.727 |
-| nodalia-wordmodel | 1: letra | 184.174 |
-| toma-interchange | 1: pulso | 152.949 |
-| toma-codecs | 1: pulso | 151.528 |
-| nodalia-doc-binary | 1: letra | 150.534 |
-| toma-h264 | 1: pulso | 114.940 |
-| nodalia-ps | 1: pluma | 108.007 |
-| nodalia-prepress | 1: pliego | 105.654 |
-| nodalia-timeline | 1: toma | 99.726 |
-| toma-project | 1: pulso | 96.092 |
-| toma-vp9 | 1: pulso | 94.177 |
-| toma-hevc | 1: pulso | 88.730 |
-| nodalia-affinity | 1: pluma | 81.017 |
-| toma-h264enc | 1: pulso | 78.955 |
-| nodalia-fig | 1: trama | 74.561 |
-| toma-opus | 1: pulso | 68.655 |
-| nodalia-captions | 1: toma | 65.843 |
-| nodalia-cms | 1: pliego | 65.346 |
-| toma-media | 1: pulso | 61.170 |
-| nodalia-aaf | 1: toma | 56.033 |
-| toma-dnx | 1: pulso | 54.316 |
-| nodalia-exr | 1: toma | 50.603 |
-| toma-aac | 1: pulso | 49.231 |
-| nodalia-sketch | 1: trama | 43.036 |
-| toma-mxf | 1: pulso | 42.056 |
-| toma-mpeg2v | 1: pulso | 38.387 |
-| nodalia-flow | 1: letra | 37.582 |
-| nodalia-xfl | 1: anima | 33.466 |
-| toma-vp8 | 1: pulso | 33.386 |
-| toma-dng | 1: pulso | 30.891 |
-| nodalia-time | 1: toma | 29.968 |
-| nodalia-dwg | 1: forja | 28.555 |
-| toma-prores | 1: pulso | 27.599 |
-| nodalia-markdown | 1: letra | 26.416 |
-| nodalia-latex | 1: letra | 25.884 |
-| nodalia-lottie | 1: anima | 23.859 |
-| toma-color | 1: pulso | 23.779 |
-| toma-mpegts | 1: pulso | 23.596 |
-| nodalia-crw | 1: luz | 22.947 |
-| toma-ac3 | 1: pulso | 22.579 |
-| toma-apv | 1: pulso | 21.160 |
-| nodalia-eps | 1: pluma | 16.961 |
-| nodalia-pluma-format | 1: pluma | 16.308 |
-| nodalia-settings | 1: trama | 16.109 |
-| nodalia-plotter | 1: pluma | 15.872 |
-| nodalia-dpx | 1: toma | 15.761 |
-| toma-frame | 1: pulso | 15.499 |
-| nodalia-tga | 1: toma | 12.643 |
-| toma-isobmff | 1: pulso | 12.474 |
-| nodalia-penpot | 1: trama | 12.307 |
-| toma-mpa | 1: pulso | 11.653 |
-| nodalia-mcp-server | 1: letra | 11.630 |
-| nodalia-webp | 1: anima | 11.147 |
-| nodalia-jxl | 1: pluma | 10.773 |
-| toma-avi | 1: pulso | 10.565 |
-| nodalia-ods | 1: letra | 10.554 |
-| nodalia-kiwi | 1: trama | 10.031 |
-| toma-cfb | 1: pulso | 9.704 |
-| nodalia-vectordrawable | 1: trama | 8.982 |
-| nodalia-shx | 1: forja | 8.945 |
-| nodalia-trama-format | 1: trama | 8.825 |
-| nodalia-figma-rest | 1: trama | 8.428 |
-| toma-time | 1: pulso | 8.415 |
-| nodalia-lienzo-format | 1: lienzo | 7.118 |
-| nodalia-dialogs | 1: pliego | 6.558 |
-| nodalia-lamina-format | 1: lamina | 6.180 |
-| toma-matroska | 1: pulso | 6.002 |
-| toma-ogg | 1: pulso | 5.681 |
-| nodalia-y4m | 1: toma | 5.328 |
-| nodalia-ecproj-format | 1: pulso | 3.164 |
-| nodalia-mcp | 1: forja | 2.527 |
-| nodalia-fcproj-format | 1: toma | 2.174 |
-| nodalia-control-protocol | 1: toma | 2.153 |
-| toma-geom | 1: pulso | 1.981 |
-| nodalia-anima-format | 1: anima | 1.861 |
-| nodalia-gzip | 1: pluma | 1.593 |
-| nodalia-ssip | 1: letra | 1.330 |
-| nodalia-celdas-format | 1: celdas | 1.195 |
-| nodalia-palette | 1: anima | 762 |
-| toma-bitstream | 1: pulso | 46 |
+| Librería | Apps que la usan | Tokens | Heredados |
+|---|---|--:|--:|
+| nodalia-ui | 11: celdas, forja, lamina, letra, luz, papel, pliego, pluma, pulso, toma, trama | 416.260 | 416.260 |
+| nodalia-pdf | 8: celdas, forja, lamina, letra, lienzo, pliego, pluma, pulso | 302.257 | 302.257 |
+| nodalia-print | 7: celdas, lamina, letra, lienzo, papel, pliego, pluma | 79.567 | 79.567 |
+| nodalia-window | 7: celdas, forja, letra, luz, pliego, pluma, trama | 31.650 | 31.650 |
+| nodalia-jpeg | 7: anima, forja, lamina, letra, lienzo, pluma, toma | 21.981 | 21.981 |
+| nodalia-tiff | 6: anima, forja, lamina, letra, pluma, toma | 31.012 | 31.012 |
+| nodalia-image-codecs | 5: anima, forja, lamina, letra, pluma | 350.895 | 350.895 |
+| nodalia-metadata | 5: anima, forja, lamina, letra, pluma | 129.181 | 129.181 |
+| nodalia-media | 4: anima, lamina, pulso, toma | 267.189 | 267.189 |
+| nodalia-proof | 4: forja, letra, pluma, trama | 200.860 | 200.860 |
+| nodalia-keymap | 4: papel, pliego, pluma, trama | 155.548 | 155.548 |
+| nodalia-font-catalog | 4: forja, letra, toma, trama | 36.725 | 36.725 |
+| nodalia-cfb | 4: celdas, lamina, letra, toma | 21.672 | 21.672 |
+| nodalia-video | 3: anima, lamina, toma | 1.245.357 | 1.245.357 |
+| nodalia-audio | 3: anima, lamina, toma | 377.231 | 377.231 |
+| nodalia-metafile | 3: lamina, letra, pluma | 146.298 | 146.298 |
+| nodalia-dxf | 3: forja, pluma, vortia | 109.374 | 109.374 |
+| nodalia-svg | 3: forja, lamina, pluma | 109.094 | 109.094 |
+| nodalia-dds | 3: lamina, letra, pluma | 21.233 | 21.233 |
+| nodalia-opc | 3: celdas, lamina, letra | 12.634 | 12.634 |
+| nodalia-quit | 3: papel, pulso, trama | 2.067 | 2.067 |
+| nodalia-psd | 2: pluma, toma | 300.688 | 300.688 |
+| nodalia-drawingml | 2: lamina, letra | 198.737 | 198.737 |
+| nodalia-xlsx | 2: lamina, letra | 130.534 | 130.534 |
+| vectorcraft-pathops | 2: lamina, pluma | 82.015 | 82.015 |
+| nodalia-rtf | 2: lamina, letra | 71.412 | 71.412 |
+| nodalia-xls | 2: celdas, letra | 65.298 | 65.298 |
+| nodalia-math | 2: lamina, letra | 61.828 | 61.828 |
+| nodalia-font-store | 2: letra, trama | 56.225 | 56.225 |
+| nodalia-menu | 2: papel, trama | 52.239 | 52.239 |
+| nodalia-stream-codecs | 2: celdas, pluma | 40.687 | 40.687 |
+| vectorcraft-geom | 2: lamina, pluma | 40.460 | 40.460 |
+| nodalia-html | 2: anima, letra | 34.357 | 34.357 |
+| nodalia-offcrypto | 2: celdas, letra | 14.493 | 14.493 |
+| nodalia-gif | 2: anima, pluma | 11.271 | 11.271 |
+| nodalia-jsonrpc | 2: forja, toma | 4.190 | 4.190 |
+| nodalia-raw | 1: toma | 425.991 | 425.991 |
+| nodalia-docx | 1: letra | 420.573 | 420.573 |
+| toma-av1 | 1: pulso | 394.716 | 394.716 |
+| nodalia-odf | 1: letra | 294.727 | 294.727 |
+| nodalia-wordmodel | 1: letra | 184.174 | 184.174 |
+| toma-interchange | 1: pulso | 152.949 | 152.949 |
+| toma-codecs | 1: pulso | 151.528 | 151.528 |
+| nodalia-doc-binary | 1: letra | 151.081 | 151.081 |
+| toma-h264 | 1: pulso | 114.940 | 114.940 |
+| nodalia-ps | 1: pluma | 108.007 | 108.007 |
+| nodalia-prepress | 1: pliego | 105.654 | 105.654 |
+| nodalia-timeline | 1: toma | 99.726 | 99.726 |
+| toma-project | 1: pulso | 96.092 | 96.092 |
+| toma-vp9 | 1: pulso | 94.177 | 94.177 |
+| toma-hevc | 1: pulso | 88.730 | 88.730 |
+| nodalia-affinity | 1: pluma | 81.017 | 81.017 |
+| toma-h264enc | 1: pulso | 78.955 | 78.955 |
+| nodalia-fig | 1: trama | 74.704 | 74.704 |
+| toma-opus | 1: pulso | 68.655 | 68.655 |
+| nodalia-captions | 1: toma | 65.843 | 65.843 |
+| nodalia-cms | 1: pliego | 65.346 | 65.346 |
+| toma-media | 1: pulso | 61.170 | 61.170 |
+| nodalia-aaf | 1: toma | 56.033 | 56.033 |
+| toma-dnx | 1: pulso | 54.316 | 54.316 |
+| nodalia-exr | 1: toma | 50.603 | 50.603 |
+| toma-aac | 1: pulso | 49.231 | 49.231 |
+| nodalia-mime | 1: letra | 43.284 | 43.284 |
+| nodalia-sketch | 1: trama | 43.036 | 43.036 |
+| toma-mxf | 1: pulso | 42.056 | 42.056 |
+| toma-mpeg2v | 1: pulso | 38.387 | 38.387 |
+| nodalia-flow | 1: letra | 37.582 | 37.582 |
+| nodalia-xfl | 1: anima | 34.209 | 34.209 |
+| toma-vp8 | 1: pulso | 33.386 | 33.386 |
+| toma-dng | 1: pulso | 30.891 | 30.891 |
+| nodalia-time | 1: toma | 29.968 | 29.968 |
+| nodalia-dwg | 1: forja | 28.555 | 28.555 |
+| toma-prores | 1: pulso | 27.599 | 27.599 |
+| nodalia-markdown | 1: letra | 26.416 | 26.416 |
+| nodalia-latex | 1: letra | 25.884 | 25.884 |
+| toma-color | 1: pulso | 23.779 | 23.779 |
+| toma-mpegts | 1: pulso | 23.596 | 23.596 |
+| nodalia-lottie | 1: anima | 23.407 | 23.407 |
+| nodalia-crw | 1: luz | 22.947 | 22.947 |
+| toma-ac3 | 1: pulso | 22.579 | 22.579 |
+| toma-apv | 1: pulso | 21.160 | 21.160 |
+| nodalia-eps | 1: pluma | 16.961 | 16.961 |
+| nodalia-settings | 1: trama | 16.109 | 16.109 |
+| nodalia-plotter | 1: pluma | 15.872 | 15.872 |
+| nodalia-dpx | 1: toma | 15.761 | 15.761 |
+| toma-frame | 1: pulso | 15.499 | 15.499 |
+| nodalia-tga | 1: toma | 12.643 | 12.643 |
+| toma-isobmff | 1: pulso | 12.474 | 12.474 |
+| nodalia-penpot | 1: trama | 12.307 | 12.307 |
+| toma-mpa | 1: pulso | 11.653 | 11.653 |
+| nodalia-mcp-server | 1: letra | 11.630 | 11.630 |
+| nodalia-ods | 1: letra | 11.291 | 11.291 |
+| nodalia-webp | 1: anima | 11.147 | 11.147 |
+| nodalia-jxl | 1: pluma | 10.773 | 10.773 |
+| toma-avi | 1: pulso | 10.565 | 10.565 |
+| nodalia-kiwi | 1: trama | 10.031 | 10.031 |
+| toma-cfb | 1: pulso | 9.704 | 9.704 |
+| nodalia-vectordrawable | 1: trama | 8.982 | 8.982 |
+| nodalia-shx | 1: forja | 8.945 | 8.945 |
+| nodalia-figma-rest | 1: trama | 8.428 | 8.428 |
+| toma-time | 1: pulso | 8.415 | 8.415 |
+| nodalia-trama-format | 1: trama | 8.255 | 8.255 |
+| nodalia-lienzo-format | 1: lienzo | 7.118 | 7.118 |
+| nodalia-dialogs | 1: pliego | 6.558 | 6.558 |
+| nodalia-lamina-format | 1: lamina | 6.074 | 6.074 |
+| toma-matroska | 1: pulso | 6.002 | 6.002 |
+| toma-ogg | 1: pulso | 5.681 | 5.681 |
+| nodalia-y4m | 1: toma | 5.328 | 5.328 |
+| nodalia-ecproj-format | 1: pulso | 3.164 | 3.164 |
+| nodalia-mcp | 1: forja | 2.527 | 2.527 |
+| nodalia-fcproj-format | 1: toma | 2.174 | 2.174 |
+| nodalia-control-protocol | 1: toma | 2.153 | 2.153 |
+| toma-geom | 1: pulso | 1.981 | 1.981 |
+| nodalia-anima-format | 1: anima | 1.861 | 1.861 |
+| nodalia-ssip | 1: letra | 1.330 | 1.330 |
+| nodalia-celdas-format | 1: celdas | 1.195 | 1.195 |
+| nodalia-palette | 1: anima | 762 | 762 |
+| toma-bitstream | 1: pulso | 46 | 46 |
+| nodalia-atomic | 5: anima, lamina, letra, pliego, trama | 6.205 | 314 |
+| nodalia-base64 | 10: anima, celdas, forja, lamina, letra, luz, papel, pluma, toma, trama | 4.338 | 0 |
+| nodalia-codepage | 8: anima, celdas, forja, lamina, letra, pluma, trama, vortia | 8.980 | 4.347 |
+| nodalia-csv | 2: celdas, lamina | 5.633 | 127 |
+| nodalia-deflate | 11: anima, celdas, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, trama | 7.812 | 104 |
+| nodalia-docpath | 9: forja, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 6.462 | 535 |
+| nodalia-fonts-build | 12: celdas, forja, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 13.218 | 1.247 |
+| nodalia-gzip | 2: lamina, pluma | 4.056 | 122 |
+| nodalia-i18n | 12: celdas, forja, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 24.885 | 1.706 |
+| nodalia-inflate | 12: anima, celdas, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 17.880 | 113 |
+| nodalia-pluma-format | 1: pluma | 7.569 | 1.280 |
+| nodalia-raster | 4: lamina, lienzo, pluma, trama | 27.836 | 462 |
+| nodalia-sheet | 3: celdas, lamina, letra | 11.565 | 389 |
+| nodalia-web-api | 8: celdas, forja, lamina, letra, papel, pluma, toma, trama | 2.983 | 276 |
+| nodalia-web-host | 7: celdas, forja, lamina, letra, papel, toma, trama | 3.586 | 530 |
+| nodalia-xml | 9: anima, celdas, forja, lamina, letra, luz, pluma, toma, trama | 23.614 | 3.493 |
+| nodalia-zip | 5: anima, celdas, lamina, letra, trama | 13.601 | 223 |
+| nodalia-zlib | 8: lamina, letra, lienzo, luz, papel, pluma, pulso, trama | 1.155 | 0 |
 <!-- /libraries -->
 
 ## Registro de ciclos

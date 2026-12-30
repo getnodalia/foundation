@@ -202,8 +202,10 @@ def fetch_commit(repo: str, commit: str, cache: Path) -> Path:
     # snapshots into one shallow mirror can invalidate Git's shallow file.
     if re.fullmatch("[0-9a-f]{40}", commit):
         mirror = mirror / commit
-    if not mirror.exists():
-        mirror.mkdir(parents=True)
+    # A branch name uses the repository's own directory, which already exists once a pinned
+    # revision of it has been fetched below it.
+    if not (mirror / "HEAD").exists():
+        mirror.mkdir(parents=True, exist_ok=True)
         run("git", "init", "--quiet", "--bare", str(mirror))
     url = f"https://github.com/{repo}"
     run("git", "-C", str(mirror), "fetch", "--quiet", "--depth", "1", url, commit)

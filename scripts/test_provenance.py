@@ -328,6 +328,16 @@ class Configuration(unittest.TestCase):
 
 
 class Fetch(unittest.TestCase):
+    def test_a_branch_is_fetched_after_a_pinned_commit_of_the_same_repository(self):
+        with tempfile.TemporaryDirectory() as scratch:
+            cache = Path(scratch)
+            (cache / "git" / "owner--app" / ("a" * 40)).mkdir(parents=True)
+            sha = "b" * 40
+            (cache / "trees" / "owner--app" / sha).mkdir(parents=True)
+            with mock.patch.object(provenance, "run", return_value=sha) as run:
+                provenance.fetch_commit("owner/app", "next", cache)
+            self.assertEqual(run.call_args_list[0].args[:2], ("git", "init"))
+
     def test_lfs_filter_of_the_machine_is_not_run(self):
         # CI runners have git-lfs installed, and a reference tree may track files in LFS. The bare
         # mirror has no LFS objects, so running the filter would fail; the pointers are enough.
