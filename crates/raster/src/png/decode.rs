@@ -22,6 +22,52 @@ pub enum Error {
 
 use Error::{Invalid, Limit, Unsupported};
 
+/// Expanded output of a static PNG before allocating or decoding pixels.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Header {
+    /// Width in pixels.
+    pub width: u32,
+    /// Height in pixels.
+    pub height: u32,
+    /// Channels after unpacking a palette or a transparency key.
+    pub layout: Layout,
+    /// True for 16-bit samples. Other depths expand to one byte per sample.
+    pub deep: bool,
+    /// Adam7 images require a complete destination.
+    pub interlaced: bool,
+    /// A pre-image EXIF chunk may require orientation handling by the host.
+    pub has_exif: bool,
+}
+
+impl Header {
+    /// Output bytes per pixel in the native sample layout.
+    pub fn bytes_per_pixel(self) -> u64 {
+        self.layout.channels() as u64 * if self.deep { 2 } else { 1 }
+    }
+}
+
+/// Read the output layout up to the first IDAT header. This needs
+/// neither its payload nor a pixel allocation. A successful result says
+/// nothing about the validity of the image data or trailing chunks.
+pub fn header(bytes: &[u8]) -> Result<Header, Error> {
+    let (image, _) = Decoder::parse(bytes, u64::MAX, Scan::Header)?;
+    Ok(Header {
+        width: image.width,
+        height: image.height,
+        layout: image.layout(),
+        deep: image.is_16_bit(),
+        interlaced: image.interlace,
+        has_exif: image.exif,
+    })
+}
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Scan {
+    Header,
+    Eager,
+    Progressive,
+}
+
 /// One static image. No pixel allocation is made during inspection.
 pub struct Decoder<'a> {
     width: u32,
@@ -31,6 +77,7 @@ pub struct Decoder<'a> {
     data: &'a [u8],
     len: usize,
     icc: bool,
+    exif: bool,
 }
 
 // Offsets let the input be a borrow, an owned file or a shared buffer.
@@ -92,6 +139,25 @@ impl<'a> Decoder<'a> {
     }
 
     fn inspect(bytes: &'a [u8], max_pixels: u64, max_bytes: u64, progressive: bool) -> Result<Self, Error> {
+        let mode = if progressive { Scan::Progressive } else { Scan::Eager };
+        let (mut image, compressed) = Self::parse(bytes, max_pixels, mode)?;
+        let count = u64::from(image.width) * u64::from(image.height);
+        let stride = image.samples.layout.channels() * image.samples.sample_bytes();
+        let size = count.checked_mul(stride as u64).ok_or(Limit)?;
+        if size > max_bytes {
+            return Err(Limit);
+        }
+        image.len = usize::try_from(size).map_err(|_| Limit)?;
+        // DEFLATE cannot expand beyond 1032:1. Even the packed pixels
+        // alone (before filter tags and padding) must fit that envelope.
+        let packed = count.checked_mul(image.samples.bits() as u64).ok_or(Limit)?.div_ceil(8);
+        if packed > compressed.saturating_mul(1100) {
+            return Err(Invalid);
+        }
+        Ok(image)
+    }
+
+    fn parse(bytes: &'a [u8], max_pixels: u64, mode: Scan) -> Result<(Self, u64), Error> {
         let mut rest = bytes.strip_prefix(SIGNATURE).ok_or(Invalid)?;
         let header = chunk(&mut rest).ok_or(Invalid)?;
         if header.kind != b"IHDR" || crc32(header.tagged) != header.crc {
@@ -120,33 +186,28 @@ impl<'a> Decoder<'a> {
             data: &[],
             len: 0,
             icc: false,
+            exif: false,
         };
-        let compressed = image.scan(rest, progressive)?;
+        let compressed = image.scan(rest, mode)?;
         image.samples.layout = match (kind, image.samples.alpha.is_empty()) {
             (0, true) => Layout::Gray,
             (0 | 4, _) => Layout::GrayAlpha,
             (2 | 3, true) => Layout::Rgb,
             _ => Layout::Rgba,
         };
-        let stride = image.samples.layout.channels() * image.samples.sample_bytes();
-        let size = count.checked_mul(stride as u64).ok_or(Limit)?;
-        if size > max_bytes {
-            return Err(Limit);
-        }
-        image.len = usize::try_from(size).map_err(|_| Limit)?;
-        // DEFLATE cannot expand beyond 1032:1. Even the packed pixels
-        // alone (before filter tags and padding) must fit that envelope.
-        let packed = count.checked_mul(image.samples.bits() as u64).ok_or(Limit)?.div_ceil(8);
-        if packed > compressed.saturating_mul(1100) {
-            return Err(Invalid);
-        }
-        Ok(image)
+        Ok((image, compressed))
     }
 
-    fn scan(&mut self, mut rest: &'a [u8], progressive: bool) -> Result<u64, Error> {
+    fn scan(&mut self, mut rest: &'a [u8], mode: Scan) -> Result<u64, Error> {
         let mut closed = false;
         let mut total = 0u64;
         loop {
+            if mode == Scan::Header && rest.get(4..8) == Some(b"IDAT") {
+                if rest[0] >= 128 || (self.samples.kind == 3 && self.samples.palette.is_empty()) {
+                    return Err(Invalid);
+                }
+                return Ok(0);
+            }
             let start = rest;
             let c = chunk(&mut rest).ok_or(Invalid)?;
             if c.data.len() > i32::MAX as usize || !c.kind.iter().all(u8::is_ascii_alphabetic) || c.kind[2].is_ascii_lowercase() {
@@ -160,7 +221,7 @@ impl<'a> Decoder<'a> {
             // transparent pixels opaque. Valid extensions remain skippable.
             let metadata =
                 matches!(c.kind, b"gAMA" | b"cHRM" | b"sRGB" | b"iCCP" | b"cICP" | b"pHYs" | b"tEXt" | b"zTXt" | b"iTXt" | b"eXIf" | b"tIME");
-            let deferred = metadata || (progressive && c.kind == b"IDAT");
+            let deferred = metadata || (mode == Scan::Progressive && c.kind == b"IDAT");
             if !deferred && crc32(c.tagged) != c.crc {
                 return Err(Error::Checksum);
             }
@@ -207,6 +268,7 @@ impl<'a> Decoder<'a> {
                 b"IEND" => return if c.data.is_empty() && rest.is_empty() && total != 0 { Ok(total) } else { Err(Invalid) },
                 b"acTL" | b"fcTL" | b"fdAT" => return Err(Unsupported),
                 b"iCCP" => self.icc = true,
+                b"eXIf" if self.data.is_empty() => self.exif = true,
                 _ if c.kind[0].is_ascii_uppercase() => return Err(Unsupported),
                 _ => {}
             }

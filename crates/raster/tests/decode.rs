@@ -332,3 +332,40 @@ fn paeth_runs_follow_the_scalar_predictor_across_edges_and_tails() -> Result<(),
     }
     Ok(())
 }
+
+#[test]
+fn preflight_accounts_for_transparency_without_touching_pixels() -> Result<(), Error> {
+    use nodalia_raster::png::decode::header as inspect;
+    for (depth, kind, alpha, layout, bpp) in [
+        (1, 0, &[0, 1][..], Layout::GrayAlpha, 2),
+        (16, 2, &[0, 0, 1, 1, 2, 2][..], Layout::Rgba, 8),
+        (8, 2, &[][..], Layout::Rgb, 3),
+        (2, 3, &[42][..], Layout::Rgba, 4),
+        (16, 4, &[][..], Layout::GrayAlpha, 4),
+    ] {
+        let mut file = header(17, 11, depth, kind, 1);
+        if kind == 3 {
+            chunk(&mut file, b"PLTE", &[9, 8, 7]);
+        }
+        if !alpha.is_empty() {
+            chunk(&mut file, b"tRNS", alpha);
+        }
+        let crc = file.len() - 1;
+        file.extend_from_slice(b"\0\0\x01\0IDAT");
+        let probe = inspect(&file)?;
+        assert!(probe.interlaced && !probe.has_exif);
+        assert_eq!((probe.width, probe.height, probe.layout, probe.bytes_per_pixel()), (17, 11, layout, bpp));
+        assert!(Decoder::new(&file, u64::MAX, u64::MAX).is_err());
+        file[crc] ^= 1;
+        assert!(inspect(&file).is_err());
+    }
+    let mut oriented = header(1, 1, 8, 2, 0);
+    chunk(&mut oriented, b"eXIf", b"II");
+    oriented.extend_from_slice(b"\0\0\0\0IDAT");
+    let probe = inspect(&oriented)?;
+    assert!(!probe.interlaced && probe.has_exif);
+    let mut bad = header(1, 1, 1, 3, 0);
+    bad.extend_from_slice(b"\0\0\0\0IDAT");
+    assert_eq!(inspect(&bad), Err(Error::Invalid));
+    Ok(())
+}
