@@ -1,11 +1,12 @@
 # SPDX-License-Identifier: OFL-1.1
-"""Mono 1.310: 1.250's drawings, with m, w, M and W as heavy as the rest from Medium up.
+"""Mono 1.320: 1.250's drawings, with m, w, M and W as heavy as the rest from Medium up.
 
     python bold_wide.py MONO_1250_DIR DESKTOP_DIR WEB_DIR
 
 1.250 thinned these four until their strokes fitted the cell, so a bold m was barely heavier than a
 regular one. They keep 1.250's construction (refine_1220.py) with wider strokes; the arch of m keeps
-its height, so its counters stay open. Accented and Greek or Cyrillic twins follow. Everything else
+its height, so its counters stay open. Accented and Greek or Cyrillic twins follow. fuller.py then
+widens the strokes of @, the wide Cyrillic letters and a few more, in every weight. Everything else
 keeps its outline, advance and hints. It also gains the sextants and prompt separators, which 1.300
 had and terminals draw on the cell."""
 
@@ -26,9 +27,10 @@ import build as B
 import cells
 from arco_compact import compress
 from face import WEIGHTS, Face
+from fuller import fuller
 from screen import hint
 
-VERSION = "1.310"
+VERSION = "1.320"
 CELL = 640
 STEM = {500: 103, 600: 118, 700: 132, 800: 148}     # 1.250's own table
 WIDE = {500: (94, 94, 88, 88), 600: (108, 108, 98, 100), 700: (122, 122, 106, 112), 800: (132, 134, 114, 122)}   # m, M, w, W
@@ -148,6 +150,7 @@ def run(job):
     t = f["glyf"]
     was = {n: t[n].program.getBytecode() for n in f.getGlyphOrder() if t[n].numberOfContours > 0}
     changed = heavier(f)
+    changed |= fuller(f)
     extra = terminal(f)
     # hint() writes every program anew; only the changed letters keep the new one
     for n in f.getGlyphOrder():
