@@ -7,7 +7,7 @@ use skrifa::instance::{LocationRef, Size};
 use skrifa::outline::{DrawSettings, OutlinePen};
 use skrifa::raw::tables::os2::SelectionFlags;
 use skrifa::raw::{ReadError, TableProvider};
-use skrifa::{FontRef, MetadataProvider, string::StringId};
+use skrifa::{FontRef, MetadataProvider, Tag, string::StringId};
 
 fn bytes(f: &Font) -> Vec<u8> {
     std::fs::read(nodalia_fonts_tests::repo_root().join(f.file))
@@ -2037,6 +2037,90 @@ fn nodalia_arco_korean_has_every_syllable_in_every_weight_at_one_width() {
         }
         for c in "가힣쀍뷁한글쌍닭꽃없밟ㄱㅎㅏㅣ".chars() {
             assert_glyph_outline(&font, &e.file, c);
+        }
+    }
+}
+
+const ARABIC_MANIFEST: &str = "fonts/nodalia-arabic-manifest.txt";
+
+/// The Arabic that stands behind Arco and Arco Mono: every letter of Arabic, Persian and Kurdish with the forms
+/// it joins with, in every weight, and one cell each in the Mono.
+#[test]
+fn nodalia_arco_arabic_has_its_letters_and_forms_in_every_weight() {
+    let entries = optional_entries(ARABIC_MANIFEST);
+    let mut want = Vec::new();
+    for (family, dir, ps) in [
+        (
+            "Nodalia Arco Arabic",
+            "nodalia-arco-arabic",
+            "NodaliaArcoArabic",
+        ),
+        (
+            "Nodalia Arco Mono Arabic",
+            "nodalia-arco-mono-arabic",
+            "NodaliaArcoMonoArabic",
+        ),
+    ] {
+        for (weight, _) in ARCO_WEIGHTS {
+            want.push((
+                family.to_owned(),
+                weight.to_owned(),
+                format!("fonts/{dir}/{ps}-{weight}.ttf"),
+            ));
+        }
+    }
+    let got: Vec<_> = entries
+        .iter()
+        .map(|e| (e.family.clone(), e.style.clone(), e.file.clone()))
+        .collect();
+    assert_eq!(got, want);
+    for e in &entries {
+        assert_eq!(e.licence, "OFL-1.1");
+        assert!(!FONTS.iter().any(|f| f.family == e.family.as_str()));
+        let data = bytes_from_entry(e);
+        assert_eq!(
+            hex_digest(&Sha256::digest(&data)),
+            e.sha256,
+            "{}: the file changed",
+            e.file
+        );
+        let licence =
+            std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file))
+                .unwrap();
+        assert!(licence.contains("The Nodalia Project Authors"));
+        let font = FontRef::new(&data).unwrap();
+        let weight = ARCO_WEIGHTS.iter().find(|(w, _)| *w == e.style).unwrap().1;
+        assert_eq!(font.attributes().weight, Weight::new(weight), "{}", e.file);
+        let line = font.metrics(Size::unscaled(), LocationRef::default());
+        assert_eq!((line.ascent, line.descent), (970.0, -260.0), "{}", e.file);
+        // Arabic, Persian (پ چ ژ ک گ ی ۀ) and Kurdish (ڤ ڵ ڕ ۆ ێ ە), figures, marks and punctuation.
+        for c in "ءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهوىيپچژکگیۀڤڵڕۆێە٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹،؛؟٪ًٌٍَُِّْ".chars()
+        {
+            assert_glyph_outline(&font, &e.file, c);
+        }
+        // The joined forms, by their old code points: lam with alef takes two cells.
+        let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
+        for u in 0xFE80..=0xFEFC_u32 {
+            let c = char::from_u32(u).unwrap();
+            assert_glyph_outline(&font, &e.file, c);
+            if e.family == "Nodalia Arco Mono Arabic" {
+                let cells = if u >= 0xFEF5 { 1200.0 } else { 600.0 };
+                let glyph = font.charmap().map(c).unwrap();
+                assert_eq!(metrics.advance_width(glyph), Some(cells), "{}: {c}", e.file);
+            }
+        }
+        let gsub = font.gsub().unwrap();
+        let features = gsub.feature_list().unwrap();
+        for tag in [b"init", b"medi", b"fina", b"rlig"] {
+            assert!(
+                features
+                    .feature_records()
+                    .iter()
+                    .any(|r| r.feature_tag() == Tag::new(tag)),
+                "{}: no {}",
+                e.file,
+                String::from_utf8_lossy(tag)
+            );
         }
     }
 }
