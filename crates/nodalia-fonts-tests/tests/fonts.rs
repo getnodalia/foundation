@@ -1976,7 +1976,7 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
     }
 }
 
-/// Where a glyph's straight edges cross a height.
+/// Where a glyph's edges cross a height.
 struct Crossings {
     y: f32,
     start: (f32, f32),
@@ -1996,11 +1996,18 @@ impl OutlinePen for Crossings {
         }
         self.from = (x, y);
     }
-    fn quad_to(&mut self, _: f32, _: f32, x: f32, y: f32) {
-        self.from = (x, y);
+    fn quad_to(&mut self, cx: f32, cy: f32, x: f32, y: f32) {
+        let (x0, y0) = self.from;
+        for k in 1..=16 {
+            let t = k as f32 / 16.0;
+            let mix = |a: f32, b: f32, c: f32| {
+                (1.0 - t) * (1.0 - t) * a + 2.0 * t * (1.0 - t) * b + t * t * c
+            };
+            self.line_to(mix(x0, cx, x), mix(y0, cy, y));
+        }
     }
-    fn curve_to(&mut self, _: f32, _: f32, _: f32, _: f32, x: f32, y: f32) {
-        self.from = (x, y);
+    fn curve_to(&mut self, _: f32, _: f32, _: f32, _: f32, _: f32, _: f32) {
+        unreachable!("a TrueType outline has no cubic curves");
     }
     fn close(&mut self) {
         let (x, y) = self.start;
@@ -2008,45 +2015,76 @@ impl OutlinePen for Crossings {
     }
 }
 
+/// The width of the first stroke of a letter of the Mono at a height.
+fn mono_stroke(style: &str, c: char, y: f32) -> f32 {
+    let e = optional_entries(NODALIA_MANIFEST)
+        .into_iter()
+        .find(|e| e.family == "Nodalia Arco Mono" && e.style == style)
+        .unwrap();
+    let data = bytes_from_entry(&e);
+    let font = FontRef::new(&data).unwrap();
+    let mut pen = Crossings {
+        y,
+        start: (0.0, 0.0),
+        from: (0.0, 0.0),
+        at: Vec::new(),
+    };
+    let glyph = font.charmap().map(c).unwrap();
+    font.outline_glyphs()
+        .get(glyph)
+        .unwrap()
+        .draw(
+            DrawSettings::unhinted(Size::unscaled(), LocationRef::default()),
+            &mut pen,
+        )
+        .unwrap();
+    pen.at.sort_by(f32::total_cmp);
+    assert!(pen.at.len() >= 4, "{style} {c}: {:?}", pen.at);
+    pen.at[1] - pen.at[0]
+}
+
+/// 1.250 narrowed @ and the wide Cyrillic letters to fit the cell, which left their strokes thinner than the
+/// text around them in every weight.
+#[test]
+fn nodalia_arco_mono_keeps_its_narrowed_letters_as_heavy_as_the_rest() {
+    for weight in [
+        "Light",
+        "Regular",
+        "Medium",
+        "SemiBold",
+        "Bold",
+        "ExtraBold",
+    ] {
+        for style in [weight.to_owned(), format!("{weight} Italic")] {
+            let style = style.replace("Regular Italic", "Italic");
+            let m = mono_stroke(&style, 'm', 150.3);
+            for (letters, y, least) in [
+                ("ШЩЮЫЊ", 640.3, 0.82),
+                ("шщюыњ", 470.3, 0.82),
+                ("@", 350.3, 0.64),
+            ] {
+                for c in letters.chars() {
+                    let now = mono_stroke(&style, c, y);
+                    assert!(now >= m * least, "{style} {c}: {now} beside an m of {m}");
+                }
+            }
+        }
+    }
+}
+
 /// 1.250 thinned m, w, M and W to fit the cell, so a bold m was barely heavier than a regular one.
 #[test]
 fn nodalia_arco_mono_keeps_its_wide_letters_bold() {
-    let stem = |style: &str, c: char, y: f32| {
-        let e = optional_entries(NODALIA_MANIFEST)
-            .into_iter()
-            .find(|e| e.family == "Nodalia Arco Mono" && e.style == style)
-            .unwrap();
-        let data = bytes_from_entry(&e);
-        let font = FontRef::new(&data).unwrap();
-        let mut pen = Crossings {
-            y,
-            start: (0.0, 0.0),
-            from: (0.0, 0.0),
-            at: Vec::new(),
-        };
-        let glyph = font.charmap().map(c).unwrap();
-        font.outline_glyphs()
-            .get(glyph)
-            .unwrap()
-            .draw(
-                DrawSettings::unhinted(Size::unscaled(), LocationRef::default()),
-                &mut pen,
-            )
-            .unwrap();
-        pen.at.sort_by(f32::total_cmp);
-        assert!(pen.at.len() >= 4, "{style} {c}: {:?}", pen.at);
-        pen.at[1] - pen.at[0]
-    };
     for (c, y, least) in [
         ('m', 150.3, 1.6),
         ('M', 150.3, 1.6),
         ('w', 350.3, 1.4),
         ('W', 450.3, 1.4),
     ] {
-        let mut last = stem("Regular", c, y);
+        let mut last = mono_stroke("Regular", c, y);
         let regular = last;
         for style in ["Medium", "SemiBold", "Bold"] {
-            let now = stem(style, c, y);
+            let now = mono_stroke(style, c, y);
             assert!(now > last * 1.05, "{style} {c}: {now} after {last}");
             last = now;
         }

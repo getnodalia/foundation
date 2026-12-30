@@ -18,7 +18,8 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `pictorial.py` | Arrows, mathematical brackets, shapes, superior and inferior letters, fractions, Roman and circled numerals, more currency and punctuation |
 | `languages.py` | Cyrillic beyond Russian, old Latin letters |
 | `mono.py` | Nodalia Arco Mono from the technical face, on a 640-unit cell |
-| `bold_wide.py`, `cells.py` | Mono 1.310: m, w, M and W as heavy as the rest in the bold weights, and the frames, blocks and prompt signs of a terminal |
+| `bold_wide.py`, `cells.py` | Mono 1.320: m, w, M and W as heavy as the rest in the bold weights, and the frames, blocks and prompt signs of a terminal |
+| `fuller.py` | Wider strokes for the letters the Mono had narrowed to fit its cell: @, wide Cyrillic, æ, œ, ש |
 | `jamo.py`, `korean.py` | Nodalia Arco KR and Mono KR: the letters of Hangul drawn for the box each one gets in a syllable, and the 11,172 syllables made of them |
 | `korean_check.py` | A heavier Korean must keep every stroke apart and every eye open, as in the light one |
 | `arabic.py`, `arabic_font.py` | Nodalia Arco Arabic and Mono Arabic: the bodies of the letters in their four forms, then dots, marks, figures, joining and mark placement |
@@ -50,12 +51,15 @@ python formats.py web final230/*.ttf
 python install.py final230
 ```
 
-## Mono 1.310
+## Mono 1.320
 
-Mono is 1.250's again: its drawings, its 640-unit cell and its hints. 1.300, which drew the letters
-anew on a narrower cell, is withdrawn. One thing changes: from Medium up, m, w, M and W (with their
+Mono is 1.250's: its drawings, its 640-unit cell and its hints. 1.300, which drew the letters
+anew on a narrower cell, is withdrawn. Two things change. From Medium up, m, w, M and W (with their
 accented forms and the Greek and Cyrillic M) have wider strokes. 1.250 thinned them to fit the cell,
-so a bold m was barely heavier than a regular one. The sextants (U+1FB00 to U+1FB3B) and the prompt
+so a bold m was barely heavier than a regular one. And 1.320 widens, in every
+weight, the strokes of the letters 1.250 had narrowed to fit: @, Ш Щ Ж Ю Ы Љ Њ Ф and their lower
+case, Җ, Ҵ, Ԝ, Ɯ, æ, œ and ש. The drawings are the same; only their upright strokes grow
+(`fuller.py`), inside the width they had. The sextants (U+1FB00 to U+1FB3B) and the prompt
 separators (U+E0A0, U+E0A2, U+E0B0 to U+E0B7) that 1.300 brought stay, drawn for this cell: 2,953
 code points.
 

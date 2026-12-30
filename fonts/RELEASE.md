@@ -1,4 +1,4 @@
-# Nodalia Arco 1.250, Nodalia Arco Mono 1.310, Nodalia Arco KR 1.000, Nodalia Arco Arabic 1.000, Nodalia Arco Armenian 1.000 (their Mono siblings 1.100) and Nodalia Emoji 1.0
+# Nodalia Arco 1.250, Nodalia Arco Mono 1.320, Nodalia Arco KR 1.000, Nodalia Arco Arabic 1.000, Nodalia Arco Armenian 1.000 (their Mono siblings 1.100) and Nodalia Emoji 1.0
 
 The 36 static SFNTs in nodalia-manifest.txt belong to the three Arco families. The system uses Arco as sans and Arco Mono for fixed cells. Engineering uses Técnica and Mono. Install the OFL alongside the faces. The nodalia-arco crate selects UI roles in a host toolkit and leaves content fonts to the application.
 
