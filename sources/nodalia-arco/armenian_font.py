@@ -12,8 +12,7 @@ from armenian import lettering
 from face import WEIGHTS, Face
 from geom import affine
 
-arco.VERSION = "1.000"
-CELL = 600
+CELL = 640
 MONO = {"Light": 62, "Regular": 82, "Medium": 100, "SemiBold": 116, "Bold": 131, "ExtraBold": 145}
 
 
@@ -25,6 +24,7 @@ def sides(f, stem):
 
 
 def build(out, wname, mono=False):
+    arco.VERSION = "1.100" if mono else "1.000"
     stem = MONO[wname] if mono else WEIGHTS[wname][1]
     f = Face(stem)
     G = lettering(f)
