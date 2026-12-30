@@ -124,9 +124,9 @@ nodalia-wordmodel = { path = "crates/wordmodel" }
 nodalia-xlsx = { path = "crates/xlsx" }
 nodalia-xcf = { path = "crates/xcf" }
 nodalia-xml = { path = "crates/xml" }
-nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "e00fd5605cf70bde5dc90f188b0a6180998098ee", version = "=1.0.0" }
-nodalia-deflate = { git = "https://github.com/getnodalia/foundation", rev = "e00fd5605cf70bde5dc90f188b0a6180998098ee", version = "=1.0.0" }
-nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "e00fd5605cf70bde5dc90f188b0a6180998098ee", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "49daaebdfef235ae64d6da9dd937d2c9fe538c07", version = "=1.0.0" }
+nodalia-deflate = { git = "https://github.com/getnodalia/foundation", rev = "49daaebdfef235ae64d6da9dd937d2c9fe538c07", version = "=1.0.0" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "49daaebdfef235ae64d6da9dd937d2c9fe538c07", version = "=1.0.0" }
 nodalia-y4m = { path = "crates/y4m" }
 nodalia-epub = { path = "crates/epub" }
 nodalia-ews = { path = "crates/ews" }
