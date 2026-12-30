@@ -50,15 +50,43 @@ impl Header {
 /// neither its payload nor a pixel allocation. A successful result says
 /// nothing about the validity of the image data or trailing chunks.
 pub fn header(bytes: &[u8]) -> Result<Header, Error> {
+    Ok(prefix(bytes)?.header)
+}
+
+/// Borrowed indexed colour table. Entries without an alpha byte are opaque.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Palette<'a> {
+    /// RGB triples in file order, including unused entries.
+    pub colors: &'a [[u8; 3]],
+    /// One opacity per leading entry, or empty when tRNS is absent.
+    pub alpha: &'a [u8],
+}
+
+/// Stored and expanded layouts up to the first IDAT, without pixel allocation.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Prefix<'a> {
+    /// The expanded output.
+    pub header: Header,
+    /// Number of bits used per pixel on disk before filtering or compression.
+    pub stored_bits: u8,
+    /// Only for indexed images. Truecolour files can have a suggested palette.
+    pub palette: Option<Palette<'a>>,
+}
+
+/// Read structural checksums and palette data. As with [header], the
+/// compressed stream and any trailing metadata still need validation.
+pub fn prefix(bytes: &[u8]) -> Result<Prefix<'_>, Error> {
     let (image, _) = Decoder::parse(bytes, u64::MAX, Scan::Header)?;
-    Ok(Header {
+    let header = Header {
         width: image.width,
         height: image.height,
         layout: image.layout(),
         deep: image.is_16_bit(),
         interlaced: image.interlace,
         has_exif: image.exif,
-    })
+    };
+    let palette = (image.samples.kind == 3).then_some(Palette { colors: image.samples.palette.as_chunks::<3>().0, alpha: image.samples.alpha });
+    Ok(Prefix { header, stored_bits: image.samples.bits() as u8, palette })
 }
 
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -608,17 +636,42 @@ impl<B: AsRef<[u8]>> Rows<B> {
         if dst.len() != self.line {
             return Err(Invalid);
         }
+        let deep = self.is_16_bit();
+        self.next_row(&mut Target::Bytes(dst))?;
+        if deep && cfg!(target_endian = "little") {
+            for word in dst.as_chunks_mut::<2>().0 {
+                word.swap(0, 1);
+            }
+        }
+        Ok(true)
+    }
+
+    /// Like [Self::read_row], returning straight RGBA8 in exactly width × 4
+    /// bytes. Match [Decoder::read_rgba8_into] for packed and deep samples.
+    /// The last row verifies the entire compressed stream before success.
+    pub fn read_rgba8(&mut self, dst: &mut [u8]) -> Result<bool, Error> {
+        if self.left == 0 {
+            return Ok(false);
+        }
+        if (self.width as usize).checked_mul(4) != Some(dst.len()) {
+            return Err(Invalid);
+        }
+        let layout = self.layout();
+        let deep = self.is_16_bit();
+        if layout == Layout::Rgba && !deep {
+            return self.read_row(dst);
+        }
+        self.next_row(&mut Target::Rgba { dst, layout, deep })?;
+        Ok(true)
+    }
+
+    fn next_row(&mut self, target: &mut Target<'_>) -> Result<(), Error> {
         let mut input = self.input.take().ok_or(Invalid)?;
         let mut tag = [0];
         input.read_exact(&mut tag).map_err(|_| Invalid)?;
         input.read_exact(&mut self.row).map_err(|_| Invalid)?;
         unfilter(tag[0], &mut self.row, &self.prior, self.samples.bits().div_ceil(8))?;
-        self.samples.scatter(&self.row, 0, 1, self.width as usize, &mut Target::Bytes(dst))?;
-        if self.is_16_bit() && cfg!(target_endian = "little") {
-            for word in dst.as_chunks_mut::<2>().0 {
-                word.swap(0, 1);
-            }
-        }
+        self.samples.scatter(&self.row, 0, 1, self.width as usize, target)?;
         std::mem::swap(&mut self.prior, &mut self.row);
         if self.left == 1 {
             input.finish_exact().map_err(|_| Invalid)?;
@@ -626,7 +679,7 @@ impl<B: AsRef<[u8]>> Rows<B> {
             self.input = Some(input);
         }
         self.left -= 1;
-        Ok(true)
+        Ok(())
     }
 }
 

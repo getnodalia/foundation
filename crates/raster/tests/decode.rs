@@ -369,3 +369,77 @@ fn preflight_accounts_for_transparency_without_touching_pixels() -> Result<(), E
     assert_eq!(inspect(&bad), Err(Error::Invalid));
     Ok(())
 }
+
+#[test]
+fn palette_prefix_and_rgba_rows_share_sample_conversion() -> Result<(), Error> {
+    use nodalia_raster::png::decode::prefix;
+    let mut head = header(3, 1, 2, 3, 0);
+    chunk(&mut head, b"PLTE", &[1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    chunk(&mut head, b"tRNS", &[0, 118]);
+    let bytes = png(head, &[0, 0b0001_1011]);
+    let info = prefix(&bytes)?;
+    assert_eq!(info.stored_bits, 2);
+    let palette = info.palette.ok_or(Error::Invalid)?;
+    assert_eq!(palette.colors, &[[1, 2, 3], [4, 5, 6], [7, 8, 9]]);
+    assert_eq!(palette.alpha, &[0, 118]);
+    let mut rows = Rows::progressive(&bytes, 3, 12)?;
+    let mut line = [0; 12];
+    assert_eq!(rows.read_rgba8(&mut line[..11]), Err(Error::Invalid));
+    assert!(rows.read_rgba8(&mut line)?);
+    assert_eq!(line, [1, 2, 3, 0, 4, 5, 6, 118, 7, 8, 9, 255]);
+    assert!(!rows.read_rgba8(&mut [])?);
+    Ok(())
+}
+
+#[test]
+fn direct_rows_round_deep_words_and_check_the_last_payload() -> Result<(), Error> {
+    let mut bytes =
+        encode::samples16(2, 2, Layout::GrayAlpha, &[128, 0, 129, 65535, 65535, 128, 51400, 129], Color::Untagged).map_err(|_| Error::Invalid)?;
+    let mut dst = [0; 16];
+    let mut rows = Rows::progressive(&bytes, 4, 16)?;
+    for line in dst.as_chunks_mut::<8>().0 {
+        assert!(rows.read_rgba8(line)?);
+    }
+    assert_eq!(dst, [0, 0, 0, 0, 1, 1, 1, 255, 255, 255, 255, 0, 200, 200, 200, 1]);
+    let crc = bytes.len() - 13;
+    bytes[crc] ^= 1;
+    let mut rows = Rows::progressive(&bytes, 4, 16)?;
+    assert!(rows.read_rgba8(&mut dst[..8]).is_err() || rows.read_rgba8(&mut dst[8..]).is_err());
+    Ok(())
+}
+
+#[test]
+fn static_metadata_shares_one_budget_and_distinguishes_late_exif() -> Result<(), Error> {
+    use nodalia_raster::png::metadata::inspect;
+    let mut bytes = header(1, 1, 8, 0, 0);
+    let profile = [b"profile\0\0".as_slice(), &nodalia_zlib::compress(b"abcd", 6)].concat();
+    chunk(&mut bytes, b"iCCP", &profile);
+    chunk(&mut bytes, b"pHYs", &[0, 0, 0, 1, 0, 0, 0, 2, 1]);
+    chunk(&mut bytes, b"IDAT", &nodalia_zlib::compress(&[0, 23], 6));
+    chunk(&mut bytes, b"eXIf", b"xyz");
+    chunk(&mut bytes, b"IEND", &[]);
+    let (info, meta) = inspect(&bytes, 7)?;
+    assert_eq!(info.stored_bits, 8);
+    assert!(!info.header.has_exif && meta.late_exif);
+    assert_eq!(meta.density, Some((1, 2)));
+    assert_eq!(meta.icc.as_deref(), Some(b"abcd".as_slice()));
+    assert_eq!(meta.exif.as_deref(), Some(b"xyz".as_slice()));
+    assert_eq!(inspect(&bytes, 6), Err(Error::Limit));
+    assert_eq!(inspect(&bytes, 2), Err(Error::Limit));
+    let end = bytes.len() - 13;
+    bytes[end] ^= 1;
+    assert_eq!(inspect(&bytes, 7), Err(Error::Checksum));
+    Ok(())
+}
+
+#[test]
+fn ambiguous_metadata_and_animation_require_a_compatibility_reader() {
+    use nodalia_raster::png::metadata::inspect;
+    for kind in [b"acTL", b"eXIf"] {
+        let mut bytes = header(1, 1, 8, 0, 0);
+        chunk(&mut bytes, b"eXIf", b"first");
+        chunk(&mut bytes, kind, b"second");
+        let bytes = png(bytes, &[0, 1]);
+        assert_eq!(inspect(&bytes, 64), Err(Error::Unsupported));
+    }
+}

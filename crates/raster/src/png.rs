@@ -2,6 +2,7 @@
 
 pub mod color;
 pub mod decode;
+pub mod metadata;
 pub mod write;
 
 use crate::resolution::{INCH, to_ppm};
