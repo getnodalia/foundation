@@ -598,7 +598,12 @@ impl PropCtx {
                     }
                 }
                 "w:jc" => t.align = k.attr("w:val").map(align),
-                "w:tblInd" => t.indent = tw(k, "w:w"),
+                // Only a length is an indent: `nil` is none, and Word ignores `pct` and `auto`.
+                "w:tblInd" => match k.attr("w:type").unwrap_or("dxa") {
+                    "dxa" => t.indent = tw(k, "w:w"),
+                    "nil" => t.indent = Some(0.0),
+                    _ => {}
+                },
                 "w:tblBorders" => t.borders = Some(self.borders(k)),
                 "w:shd" => t.shading = self.shd_fill(k),
                 "w:tblLayout" => t.fixed = k.attr("w:type") == Some("fixed"),
