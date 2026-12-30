@@ -51,3 +51,17 @@ fn deep_thumbnail_keeps_colour_and_alpha_independent() -> Result<(), DecodeError
     assert_eq!(thumbnail8(rows()?, (1, 1)), Err(DecodeError::Invalid));
     Ok(())
 }
+
+#[test]
+fn an_exact_block_boundary_never_counts_a_pixel_twice() -> Result<(), DecodeError> {
+    // At 125/24, computing the right edge as 23 * step + step in f32
+    // produces 125.00001. Pixel 125 belongs only to the next cell.
+    let mut line = [0; 250];
+    line[125] = 252;
+    let bytes = encode::samples8(250, 1, Layout::Gray, &line, Color::Untagged).map_err(|_| DecodeError::Invalid)?;
+    let result = thumbnail8(Rows::progressive(bytes, 250, 250)?, (48, 1))?;
+    assert_eq!(result[23], 0);
+    assert_eq!(result[24], 42);
+    assert_eq!(result.iter().filter(|&&c| c != 0).count(), 1);
+    Ok(())
+}

@@ -100,10 +100,7 @@ use crate::png::decode::{Error as DecodeError, Rows};
 // Assign each source pixel to the output cell containing its top-left
 // corner. Round each boundary once, sharing it between adjacent cells.
 fn edge(index: u32, input: u32, output: u32) -> usize {
-    if index == output {
-        return input as usize;
-    }
-    ((index as f32 * (input as f32 / output as f32)).ceil() as usize).min(input as usize)
+    (u64::from(index) * u64::from(input)).div_ceil(u64::from(output)) as usize
 }
 
 /// Consume a fresh static PNG reader, keeping just one native input row
@@ -124,12 +121,22 @@ pub fn thumbnail16<B: AsRef<[u8]>>(rows: Rows<B>, to: (u32, u32)) -> Result<Vec<
     thumbnail(rows, to, |v| v as u16)
 }
 
-fn thumbnail<B: AsRef<[u8]>, T>(mut rows: Rows<B>, to: (u32, u32), sample: impl Fn(u64) -> T) -> Result<Vec<T>, DecodeError> {
+fn thumbnail<B: AsRef<[u8]>, T>(rows: Rows<B>, to: (u32, u32), sample: impl Fn(u64) -> T) -> Result<Vec<T>, DecodeError> {
+    use crate::encode::Layout;
+    match rows.layout() {
+        Layout::Gray => average::<1, _, _>(rows, to, sample),
+        Layout::GrayAlpha => average::<2, _, _>(rows, to, sample),
+        Layout::Rgb => average::<3, _, _>(rows, to, sample),
+        Layout::Rgba => average::<4, _, _>(rows, to, sample),
+    }
+}
+
+fn average<const C: usize, B: AsRef<[u8]>, T>(mut rows: Rows<B>, to: (u32, u32), sample: impl Fn(u64) -> T) -> Result<Vec<T>, DecodeError> {
     use DecodeError::{Invalid, Limit};
     let (w, h) = rows.dimensions();
     let (nw, nh) = to;
     check((w, h), to).map_err(|e| if e == Error::Geometry { Invalid } else { Limit })?;
-    let channels = rows.layout().channels();
+    let channels = C;
     let bytes = if rows.is_16_bit() { 2 } else { 1 };
     let stride = (nw as usize).checked_mul(channels).ok_or(Limit)?;
     let mut output = reserved(stride.checked_mul(nh as usize).ok_or(Limit)?).map_err(|_| Limit)?;
@@ -149,14 +156,14 @@ fn thumbnail<B: AsRef<[u8]>, T>(mut rows: Rows<B>, to: (u32, u32), sample: impl 
             for (bounds, pixel) in ends.windows(2).zip(sums.chunks_exact_mut(channels)) {
                 let part = &buf[bounds[0] * channels * bytes..bounds[1] * channels * bytes];
                 if bytes == 1 {
-                    for p in part.chunks_exact(channels) {
-                        for (sum, &v) in pixel.iter_mut().zip(p) {
+                    for p in part.as_chunks::<C>().0 {
+                        for (sum, &v) in pixel[..C].iter_mut().zip(p) {
                             *sum += u64::from(v);
                         }
                     }
                 } else {
-                    for p in part.as_chunks::<2>().0.chunks_exact(channels) {
-                        for (sum, &v) in pixel.iter_mut().zip(p) {
+                    for p in part.as_chunks::<2>().0.as_chunks::<C>().0 {
+                        for (sum, &v) in pixel[..C].iter_mut().zip(p) {
                             *sum += u64::from(u16::from_ne_bytes(v));
                         }
                     }
