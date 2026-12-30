@@ -10,8 +10,10 @@ use std::io::{self, Read};
 /// Why an image could not be decoded.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Error {
-    /// Invalid structure, checksum, samples or compressed stream.
+    /// Invalid structure, samples or compressed stream.
     Invalid,
+    /// A damaged chunk could change pixel values or hide transparency.
+    Checksum,
     /// Dimensions, scratch space or the output exceed the caller's budget.
     Limit,
     /// Requires an animation or extension-aware reader.
@@ -128,10 +130,13 @@ impl<'a> Decoder<'a> {
             if c.kind != b"IDAT" && !self.data.is_empty() {
                 closed = true;
             }
-            // Hosts may ignore damaged ancillary metadata. All chunks
-            // that determine pixel values are checked here.
-            if (c.kind[0].is_ascii_uppercase() || c.kind == b"tRNS") && crc32(c.tagged) != c.crc {
-                return Err(Invalid);
+            // Only defer known metadata to the host. A damaged tRNS tag
+            // can otherwise look like an unknown ancillary chunk and turn
+            // transparent pixels opaque. Valid extensions remain skippable.
+            let metadata =
+                matches!(c.kind, b"gAMA" | b"cHRM" | b"sRGB" | b"iCCP" | b"cICP" | b"pHYs" | b"tEXt" | b"zTXt" | b"iTXt" | b"eXIf" | b"tIME");
+            if !metadata && crc32(c.tagged) != c.crc {
+                return Err(Error::Checksum);
             }
             match c.kind {
                 b"IHDR" => return Err(Invalid),
