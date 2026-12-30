@@ -17,8 +17,8 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `greek_more.py` | The Greek forms mathematics uses, the old numerals, polytonic Greek |
 | `pictorial.py` | Arrows, mathematical brackets, shapes, superior and inferior letters, fractions, Roman and circled numerals, more currency and punctuation |
 | `languages.py` | Cyrillic beyond Russian, old Latin letters |
-| `mono.py`, `cells.py` | Nodalia Arco Mono: letters drawn for a 600-unit cell, and the frames, blocks, Braille and prompt signs of a terminal |
-| `release_mono.py` | Finishes the Mono: open 6 and 9, interface signs, extra letters, Hebrew, Georgian, hints |
+| `mono.py` | Nodalia Arco Mono from the technical face, on a 640-unit cell |
+| `bold_wide.py`, `cells.py` | Mono 1.310: m, w, M and W as heavy as the rest in the bold weights, and the frames, blocks and prompt signs of a terminal |
 | `jamo.py`, `korean.py` | Nodalia Arco KR and Mono KR: the letters of Hangul drawn for the box each one gets in a syllable, and the 11,172 syllables made of them |
 | `korean_check.py` | A heavier Korean must keep every stroke apart and every eye open, as in the light one |
 | `arabic.py`, `arabic_font.py` | Nodalia Arco Arabic and Mono Arabic: the bodies of the letters in their four forms, then dots, marks, figures, joining and mark placement |
@@ -50,24 +50,21 @@ python formats.py web final230/*.ttf
 python install.py final230
 ```
 
-## Mono 1.300
+## Mono 1.310
 
-Mono is now drawn for its cell instead of being narrowed from the technical face. A letter that has
-to be narrower is drawn first with the stem it will lose, so every weight keeps its thickness (m, w,
-M, W and @ included), and the letters that are too narrow for the cell have drawings of their own.
-The cell is 600 units, 6 % narrower than before. It maps 2,953 code points: all of 1.250's, the
-sextants (U+1FB00) and the prompt separators (U+E0A0, U+E0A2, U+E0B0 to U+E0B7). The zero is slashed; ss01 or zero
-gives the dotted one. Arco and Técnica stay at 1.250.
+Mono is 1.250's again: its drawings, its 640-unit cell and its hints. 1.300, which drew the letters
+anew on a narrower cell, is withdrawn. One thing changes: from Medium up, m, w, M and W (with their
+accented forms and the Greek and Cyrillic M) have wider strokes. 1.250 thinned them to fit the cell,
+so a bold m was barely heavier than a regular one. The sextants (U+1FB00 to U+1FB3B) and the prompt
+separators (U+E0A0, U+E0A2, U+E0B0 to U+E0B7) that 1.300 brought stay, drawn for this cell: 2,953
+code points.
 
 ```sh
-python mono.py masters                       # 12 files, about eight minutes on 4 cores
-python release_mono.py masters desktop web   # hints and compression, with its own checks
+mkdir mono1250 && git -C ../.. archive 25874e8326 fonts/nodalia-arco-mono | tar -x -C mono1250
+python bold_wide.py mono1250/fonts/nodalia-arco-mono desktop web   # a few seconds; checks that nothing else moved
 ```
 
-The commands above that take `mono.py source/... -o dist` are 1.250's; that converter is in the
-history of this file.
-
-## Korean 1.000
+## Korean 1.000, Mono KR 1.100
 
 ```sh
 python korean.py kr                          # 12 files, about half a minute
@@ -78,10 +75,10 @@ python install.py kr korean
 
 A syllable is a composite of the letters it holds. Each letter is drawn for its box, with the pen of
 the weight thinned where the syllable is crowded, and a drawing used twice is kept once: 787 drawings
-make the 11,172 syllables. A syllable is 920 units wide, or 1,200 in the Mono, which is two cells.
+make the 11,172 syllables. A syllable is 920 units wide, or 1,280 in the Mono, which is two cells.
 `hangul.py` makes the older one-weight proof in `fonts/nodalia-arco-east`.
 
-## Arabic 1.000
+## Arabic 1.000, Mono Arabic 1.100
 
 ```sh
 python arabic_font.py ar                     # 12 files, a few seconds
@@ -94,7 +91,7 @@ plus its dots, so letters that share a body share its drawing. In the Mono a for
 drawn with the stem it will lose when it is narrowed, and a narrow one gets a longer join. Arabic, Persian and
 Kurdish are covered; Urdu, Pashto and Sindhi are not.
 
-## Armenian 1.000
+## Armenian 1.000, Mono Armenian 1.100
 
 ```sh
 python armenian_font.py hy                   # 12 files, about 20 seconds

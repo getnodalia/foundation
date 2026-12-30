@@ -17,9 +17,9 @@ import build as arco
 from face import WEIGHTS, Face, OV  # noqa: F401
 from jamo import ADV, FOOT, LEAD, SIDE, SPLIT, TOP, Hangul
 
-arco.VERSION = "1.000"
 
-MONO_ADV, MONO_SCALE = 1200, 1.14
+CELL = 640
+MONO_ADV, MONO_SCALE = 2 * CELL, 1.18
 COMPAT_CONSONANTS = "ㄱㄲㄳㄴㄵㄶㄷㄸㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅃㅄㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
 COMPAT_VOWELS = "ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"
 
@@ -64,6 +64,7 @@ def scaled(p, k, dx, dy):
 
 
 def build(out, wname, mono):
+    arco.VERSION = "1.100" if mono else "1.000"
     stem = WEIGHTS[wname][1] + (4 if mono and wname in ("Light", "Regular", "Medium") else 0)
     k = MONO_SCALE if mono else 1.0
     f = Face(stem / k, tech=mono)
@@ -76,7 +77,7 @@ def build(out, wname, mono):
     for q in (((60, 0), (60, 700), (440, 700), (440, 0)), ((130, 70), (370, 70), (370, 630), (130, 630))):
         pen.moveTo(q[0]); [pen.lineTo(z) for z in q[1:]]; pen.closePath()
     glyphs[".notdef"], glyphs["space"] = pen.glyph(), TTGlyphPen(None).glyph()
-    metrics[".notdef"], metrics["space"] = (600 if mono else 500, 60), (600 if mono else 260, 0)
+    metrics[".notdef"], metrics["space"] = (CELL if mono else 500, 60), (CELL if mono else 260, 0)
     cmap[0x20] = cmap[0xA0] = "space"
     late = []
 
@@ -102,7 +103,7 @@ def build(out, wname, mono):
         order.append(n); glyphs[n] = g; metrics[n] = (adv, 0); cmap[u] = n
     order += late
     fam, ps = ("Nodalia Arco Mono KR", "NodaliaArcoMonoKR") if mono else ("Nodalia Arco KR", "NodaliaArcoKR")
-    return arco.finish(out, fam, ps, wname, False, f, order, glyphs, metrics, cmap, "languagesystem DFLT dflt; languagesystem hang dflt;", 600 if mono else 0) + (len(late),)
+    return arco.finish(out, fam, ps, wname, False, f, order, glyphs, metrics, cmap, "languagesystem DFLT dflt; languagesystem hang dflt;", CELL if mono else 0) + (len(late),)
 
 
 if __name__ == "__main__":

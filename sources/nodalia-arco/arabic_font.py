@@ -1,6 +1,6 @@
 """Nodalia Arco Arabic and Nodalia Arco Mono Arabic: Arabic, Persian and Kurdish, to stand behind Arco and Arco Mono.
 
-In the Mono each form takes one cell of 600 and lam with alef two. A form that has to be narrower is first drawn
+In the Mono each form takes one cell of 640 and lam with alef two. A form that has to be narrower is first drawn
 with the stem it will lose, and one that is too narrow gets a longer join, so the pen stays the same.
 
     python3 arabic_font.py out [Regular Bold ...]"""
@@ -17,7 +17,6 @@ from arabic import DEEP, LAP, STEM, Arabic
 from face import WEIGHTS, Face
 from geom import affine, clip, minus, poly, rect, shift, union
 
-arco.VERSION = "1.000"
 # letter: (body, forms, dots above, dots below, rider)     forms: d = joins on both sides, r = only on the right, u = none
 L = {
     "ا": ("alef", "r"), "ب": ("beh", "d", 0, 1), "ت": ("beh", "d", 2), "ث": ("beh", "d", 3), "پ": ("beh", "d", 0, 3), "ج": ("hah", "d", 0, 1), "چ": ("hah", "d", 0, 3),
@@ -145,7 +144,7 @@ def digits(a):
     return {k: (v, round(w)) for k, v in G.items()}
 
 
-CELL = 600
+CELL = 640
 WIDES = (1.0, 1.08, 1.17, 1.28, 1.40, 1.55, 1.72, 1.95)
 
 
@@ -158,6 +157,7 @@ def widened(stem, k):
 
 
 def build(out, wname, mono=False):
+    arco.VERSION = "1.100" if mono else "1.000"
     stem = WEIGHTS[wname][1]
     if mono:
         stem = {"Light": 62, "Regular": 82, "Medium": 100, "SemiBold": 116, "Bold": 131, "ExtraBold": 145}[wname]

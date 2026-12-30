@@ -1962,7 +1962,7 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
                 .chain(0xe0b0..=0xe0b7)
             {
                 let c = char::from_u32(code).unwrap();
-                assert_eq!(advance(c), Some(600.0), "{}: {c}", e.file);
+                assert_eq!(advance(c), Some(640.0), "{}: {c}", e.file);
             }
         }
         for c in "123456789+−×÷=<>€$£¥".chars() {
@@ -1973,6 +1973,84 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
                 e.file
             );
         }
+    }
+}
+
+/// Where a glyph's straight edges cross a height.
+struct Crossings {
+    y: f32,
+    start: (f32, f32),
+    from: (f32, f32),
+    at: Vec<f32>,
+}
+
+impl OutlinePen for Crossings {
+    fn move_to(&mut self, x: f32, y: f32) {
+        self.start = (x, y);
+        self.from = (x, y);
+    }
+    fn line_to(&mut self, x: f32, y: f32) {
+        let (x0, y0) = self.from;
+        if (y0 <= self.y) != (y <= self.y) {
+            self.at.push(x0 + (x - x0) * (self.y - y0) / (y - y0));
+        }
+        self.from = (x, y);
+    }
+    fn quad_to(&mut self, _: f32, _: f32, x: f32, y: f32) {
+        self.from = (x, y);
+    }
+    fn curve_to(&mut self, _: f32, _: f32, _: f32, _: f32, x: f32, y: f32) {
+        self.from = (x, y);
+    }
+    fn close(&mut self) {
+        let (x, y) = self.start;
+        self.line_to(x, y);
+    }
+}
+
+/// 1.250 thinned m, w, M and W to fit the cell, so a bold m was barely heavier than a regular one.
+#[test]
+fn nodalia_arco_mono_keeps_its_wide_letters_bold() {
+    let stem = |style: &str, c: char, y: f32| {
+        let e = optional_entries(NODALIA_MANIFEST)
+            .into_iter()
+            .find(|e| e.family == "Nodalia Arco Mono" && e.style == style)
+            .unwrap();
+        let data = bytes_from_entry(&e);
+        let font = FontRef::new(&data).unwrap();
+        let mut pen = Crossings {
+            y,
+            start: (0.0, 0.0),
+            from: (0.0, 0.0),
+            at: Vec::new(),
+        };
+        let glyph = font.charmap().map(c).unwrap();
+        font.outline_glyphs()
+            .get(glyph)
+            .unwrap()
+            .draw(
+                DrawSettings::unhinted(Size::unscaled(), LocationRef::default()),
+                &mut pen,
+            )
+            .unwrap();
+        pen.at.sort_by(f32::total_cmp);
+        assert!(pen.at.len() >= 4, "{style} {c}: {:?}", pen.at);
+        pen.at[1] - pen.at[0]
+    };
+    for (c, y, least) in [
+        ('m', 150.3, 1.6),
+        ('M', 150.3, 1.6),
+        ('w', 350.3, 1.4),
+        ('W', 450.3, 1.4),
+    ] {
+        let mut last = stem("Regular", c, y);
+        let regular = last;
+        for style in ["Medium", "SemiBold", "Bold"] {
+            let now = stem(style, c, y);
+            assert!(now > last * 1.05, "{style} {c}: {now} after {last}");
+            last = now;
+        }
+        assert!(last > regular * least, "Bold {c}: {last} from {regular}");
     }
 }
 
@@ -2027,7 +2105,7 @@ fn nodalia_arco_korean_has_every_syllable_in_every_weight_at_one_width() {
         let line = font.metrics(Size::unscaled(), LocationRef::default());
         assert_eq!((line.ascent, line.descent), (970.0, -260.0), "{}", e.file);
         let cell = if e.family == "Nodalia Arco Mono KR" {
-            1200.0
+            1280.0
         } else {
             920.0
         };
@@ -2104,7 +2182,7 @@ fn nodalia_arco_arabic_has_its_letters_and_forms_in_every_weight() {
             let c = char::from_u32(u).unwrap();
             assert_glyph_outline(&font, &e.file, c);
             if e.family == "Nodalia Arco Mono Arabic" {
-                let cells = if u >= 0xFEF5 { 1200.0 } else { 600.0 };
+                let cells = if u >= 0xFEF5 { 1280.0 } else { 640.0 };
                 let glyph = font.charmap().map(c).unwrap();
                 assert_eq!(metrics.advance_width(glyph), Some(cells), "{}: {c}", e.file);
             }
@@ -2186,7 +2264,7 @@ fn nodalia_arco_armenian_has_both_cases_in_every_weight() {
             assert_glyph_outline(&font, &e.file, c);
             if e.family == "Nodalia Arco Mono Armenian" {
                 let glyph = font.charmap().map(c).unwrap();
-                assert_eq!(metrics.advance_width(glyph), Some(600.0), "{}: {c}", e.file);
+                assert_eq!(metrics.advance_width(glyph), Some(640.0), "{}: {c}", e.file);
             }
         }
     }
