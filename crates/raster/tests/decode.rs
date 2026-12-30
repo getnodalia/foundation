@@ -135,3 +135,38 @@ fn chunk_order_and_extensions_are_not_silently_discarded() {
     assert!(Decoder::new(&png(head, &[0, 1]), 1, 1).is_ok_and(|r| r.has_icc()));
     assert_eq!(pixels(&png(header(1, 1, 4, 3, 0), &[0, 1])), Err(Error::Invalid));
 }
+
+#[test]
+fn direct_rgba_checks_the_expanded_budget_and_preserves_hidden_colour() -> Result<(), Error> {
+    let mut head = header(2, 1, 16, 2, 0);
+    chunk(&mut head, b"tRNS", &[0, 128, 0, 129, 255, 255]);
+    let bytes = png(head, &[0, 0, 128, 0, 129, 255, 255, 0, 128, 0, 130, 255, 255]);
+    let r = Decoder::new(&bytes, 2, 16)?;
+    r.validate()?;
+    assert_eq!(r.rgba8(8)?, [0, 1, 255, 0, 0, 1, 255, 255]);
+    assert_eq!(r.rgba8(7), Err(Error::Limit));
+    assert_eq!(r.read_rgba8_into(&mut [0; 9]), Err(Error::Invalid));
+    let mut buf = [1; 8];
+    r.read_premultiplied_rgba8_into(&mut buf)?;
+    assert_eq!(buf, [0, 0, 0, 0, 0, 1, 255, 255]);
+    let gray = png(header(2, 1, 8, 4, 0), &[0, 127, 128, 128, 128]);
+    Decoder::new(&gray, 2, 4)?.read_premultiplied_rgba8_into(&mut buf)?;
+    assert_eq!(buf, [64, 64, 64, 128, 64, 64, 64, 128]);
+    Ok(())
+}
+
+#[test]
+fn validation_checks_filtered_indices_and_the_end_of_each_stream() -> Result<(), Error> {
+    let mut head = header(3, 1, 8, 3, 0);
+    chunk(&mut head, b"PLTE", &[0, 0, 0, 10, 20, 30]);
+    for (delta, expected) in [(0, Ok(())), (1, Err(Error::Invalid))] {
+        let bytes = png(head.clone(), &[1, 0, 1, delta]);
+        assert_eq!(Decoder::new(&bytes, 3, 9)?.validate(), expected);
+    }
+    for raw in [&[5, 0][..], &[0], &[0, 3, 4]] {
+        let bytes = png(header(1, 1, 8, 0, 0), raw);
+        assert_eq!(Decoder::new(&bytes, 1, 1)?.validate(), Err(Error::Invalid));
+    }
+    let gray = encode::samples8(8193, 2, Layout::Gray, &[128; 16386], Color::Untagged).map_err(|_| Error::Invalid)?;
+    Decoder::new(&gray, 16386, 16386)?.validate()
+}

@@ -252,6 +252,57 @@ impl<'a> Decoder<'a> {
         Ok(out)
     }
 
+    /// Validate every filter tag, palette index, compressed byte and
+    /// checksum without allocating a destination. Only indexed images
+    /// need unfiltering, since every non-indexed sample pattern is legal.
+    pub fn validate(&self) -> Result<(), Error> {
+        self.read_pixels(&mut Target::Discard)
+    }
+
+    fn rgba_len(&self) -> Result<usize, Error> {
+        (self.width as usize).checked_mul(self.height as usize).and_then(|n| n.checked_mul(4)).ok_or(Limit)
+    }
+
+    /// Convert stored samples directly to straight RGBA8 in row order.
+    /// The output budget is independent of the source sample budget.
+    pub fn rgba8(&self, max_bytes: u64) -> Result<Vec<u8>, Error> {
+        let len = self.rgba_len()?;
+        if len as u64 > max_bytes {
+            return Err(Limit);
+        }
+        let mut bytes = zeros(len)?;
+        self.read_rgba8_into(&mut bytes)?;
+        Ok(bytes)
+    }
+
+    /// Fill a packed RGBA8 surface without retaining a second decoded image.
+    /// Colour keys are evaluated before rounding 16-bit channels. On failure
+    /// discard the destination, which may contain a partially decoded image.
+    pub fn read_rgba8_into(&self, dst: &mut [u8]) -> Result<(), Error> {
+        if self.rgba_len()? != dst.len() {
+            return Err(Invalid);
+        }
+        if self.layout == Layout::Rgba && !self.is_16_bit() {
+            return self.read_into(dst);
+        }
+        self.read_pixels(&mut Target::Rgba { dst, layout: self.layout, deep: self.is_16_bit() })
+    }
+
+    /// Decode to premultiplied RGBA8, rounding to the nearest byte.
+    /// As for [Self::read_rgba8_into], discard the destination on failure.
+    pub fn read_premultiplied_rgba8_into(&self, dst: &mut [u8]) -> Result<(), Error> {
+        self.read_rgba8_into(dst)?;
+        for [r, g, b, a] in dst.as_chunks_mut::<4>().0 {
+            if *a != 255 {
+                let premultiply = |v: u8| ((u16::from(v) * u16::from(*a) + 127) / 255) as u8;
+                *r = premultiply(*r);
+                *g = premultiply(*g);
+                *b = premultiply(*b);
+            }
+        }
+        Ok(())
+    }
+
     fn read_pixels(&self, out: &mut Target<'_>) -> Result<(), Error> {
         let mut input = ZlibDecoder::new(Data { chunks: self.data, current: &[] });
         let (w, h) = (self.width as usize, self.height as usize);
@@ -291,8 +342,10 @@ impl<'a> Decoder<'a> {
             }
             return input.finish_exact().map_err(|_| Invalid);
         }
-        let mut prior = zeros(self.row_size(w)?)?;
-        let mut row = zeros(prior.len())?;
+        let skip = matches!(out, Target::Discard) && self.kind != 3;
+        let width = self.row_size(w)?;
+        let mut prior = zeros(if skip { 0 } else { width })?;
+        let mut row = zeros(if skip { width.min(8192) } else { width })?;
         let passes = if self.interlace { &ADAM7[..] } else { &[(0, 0, 1, 1)][..] };
         for &(x, y, dx, dy) in passes {
             if x >= w || y >= h {
@@ -300,10 +353,24 @@ impl<'a> Decoder<'a> {
             }
             let n = (w - x).div_ceil(dx);
             let len = self.row_size(n)?;
-            prior[..len].fill(0);
+            if !skip {
+                prior[..len].fill(0);
+            }
             for line in (y..h).step_by(dy) {
                 let mut tag = [0];
                 input.read_exact(&mut tag).map_err(|_| Invalid)?;
+                if skip {
+                    if tag[0] > 4 {
+                        return Err(Invalid);
+                    }
+                    let mut left = len;
+                    while left != 0 {
+                        let count = left.min(row.len());
+                        input.read_exact(&mut row[..count]).map_err(|_| Invalid)?;
+                        left -= count;
+                    }
+                    continue;
+                }
                 input.read_exact(&mut row[..len]).map_err(|_| Invalid)?;
                 unfilter(tag[0], &mut row[..len], &prior[..len], self.bits().div_ceil(8))?;
                 self.scatter(&row[..len], line * w + x, dx, n, out)?;
@@ -341,12 +408,14 @@ impl<'a> Decoder<'a> {
                 }
             } else {
                 let pixel = &row[i * stored..(i + 1) * stored];
-                out.put(offset, pixel);
-                if !self.alpha.is_empty() {
+                if self.alpha.is_empty() {
+                    out.put(offset, pixel);
+                } else {
                     let a =
                         if self.depth == 16 { pixel == self.alpha } else { pixel.iter().copied().eq(self.alpha.iter().skip(1).step_by(2).copied()) };
-                    let value = if a { 0 } else { 255 };
-                    out.put(offset + stored, &[value; 2][..self.sample_bytes()]);
+                    let mut complete = [if a { 0 } else { 255 }; 8];
+                    complete[..stored].copy_from_slice(pixel);
+                    out.put(offset, &complete[..stride]);
                 }
             }
         }
@@ -366,11 +435,35 @@ fn zeros<T: Default + Clone>(len: usize) -> Result<Vec<T>, Error> {
 enum Target<'a> {
     Bytes(&'a mut [u8]),
     Words(&'a mut [u16]),
+    Discard,
+    Rgba { dst: &'a mut [u8], layout: Layout, deep: bool },
 }
 
 impl Target<'_> {
     fn put(&mut self, start: usize, data: &[u8]) {
         match self {
+            Self::Discard => {}
+            Self::Rgba { dst, layout, deep } => {
+                let stride = layout.channels() * if *deep { 2 } else { 1 };
+                let start = start / stride * 4;
+                for (pixel, src) in dst[start..].as_chunks_mut::<4>().0.iter_mut().zip(data.chunks_exact(stride)) {
+                    let value = |channel: usize| {
+                        if *deep {
+                            let i = 2 * channel;
+                            let word = u16::from_be_bytes([src[i], src[i + 1]]);
+                            ((u32::from(word) + 128) / 257) as u8
+                        } else {
+                            src[channel]
+                        }
+                    };
+                    *pixel = match layout {
+                        Layout::Gray => [value(0), value(0), value(0), 255],
+                        Layout::GrayAlpha => [value(0), value(0), value(0), value(1)],
+                        Layout::Rgb => [value(0), value(1), value(2), 255],
+                        Layout::Rgba => [value(0), value(1), value(2), value(3)],
+                    };
+                }
+            }
             Self::Bytes(buf) => {
                 let dst = &mut buf[start..start + data.len()];
                 dst.copy_from_slice(data);
