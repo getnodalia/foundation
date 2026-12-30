@@ -44,7 +44,7 @@ impl Layout {
         }
     }
 
-    fn color_type(self) -> u8 {
+    pub(crate) fn color_type(self) -> u8 {
         match self {
             Self::Gray => 0,
             Self::GrayAlpha => 4,

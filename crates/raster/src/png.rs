@@ -2,6 +2,7 @@
 
 pub mod color;
 pub mod decode;
+pub mod write;
 
 use crate::resolution::{INCH, to_ppm};
 use nodalia_inflate::crc32;
