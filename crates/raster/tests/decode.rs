@@ -1,7 +1,7 @@
 //! PNG conformance probes with explicit packed samples and filter residuals.
 use nodalia_inflate::crc32;
 use nodalia_raster::encode::{self, Color, Layout};
-use nodalia_raster::png::decode::{Decoder, Error};
+use nodalia_raster::png::decode::{Decoder, Error, Rows};
 
 fn chunk(out: &mut Vec<u8>, name: &[u8; 4], body: &[u8]) {
     out.extend_from_slice(&(body.len() as u32).to_be_bytes());
@@ -188,4 +188,62 @@ fn damaged_transparency_names_cannot_silently_change_opacity() {
     let mut gray = header(1, 1, 8, 0, 0);
     chunk(&mut gray, b"vpAg", &[123]);
     assert_eq!(pixels(&png(gray, &[0, 37])), Ok(vec![37]));
+}
+
+#[test]
+fn resume_rows_with_predictors_palette_and_transparency() -> Result<(), Error> {
+    let mut head = header(3, 3, 2, 3, 0);
+    chunk(&mut head, b"PLTE", &[1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    chunk(&mut head, b"tRNS", &[0, 118]);
+    let bytes = png(head, &[0, 0x18, 2, 0x0c, 4, 0x60]);
+    let expected = pixels(&bytes)?;
+    assert!(matches!(Rows::new(&bytes, 9, 35), Err(Error::Limit)));
+    let mut rows = Rows::new(bytes, 9, 36)?;
+    assert_eq!(rows.dimensions(), (3, 3));
+    assert_eq!(rows.row_bytes(), 12);
+    assert_eq!(rows.layout(), Layout::Rgba);
+    assert!(!rows.is_16_bit());
+    assert_eq!(rows.read_row(&mut [0; 11]), Err(Error::Invalid));
+    let mut row = [0; 12];
+    for &want in expected.as_chunks::<12>().0 {
+        assert!(rows.read_row(&mut row)?);
+        assert_eq!(want, row);
+    }
+    assert!(!rows.read_row(&mut [])?);
+    Ok(())
+}
+
+#[test]
+fn native_rows_do_not_swap_the_predictor_history() -> Result<(), Error> {
+    let bytes = png(header(2, 2, 16, 0, 0), &[0, 1, 2, 3, 4, 2, 1, 1, 2, 2]);
+    let mut rows = Rows::new(bytes.as_slice(), 4, 8)?;
+    assert!(rows.is_16_bit());
+    let mut out = [0; 4];
+    for want in [[258u16, 772], [515, 1286]] {
+        assert!(rows.read_row(&mut out)?);
+        assert_eq!(out, want.map(u16::to_ne_bytes).concat().as_slice());
+    }
+    assert!(!rows.read_row(&mut out)?);
+    Ok(())
+}
+
+#[test]
+fn last_row_requires_exact_zlib_and_valid_checksums() -> Result<(), Error> {
+    let head = header(1, 1, 8, 0, 0);
+    let adam = png(header(1, 1, 8, 0, 1), &[0, 1]);
+    assert!(matches!(Rows::new(adam, 1, 1), Err(Error::Unsupported)));
+    let mut damaged = png(head.clone(), &[0, 9]);
+    damaged[41] ^= 1;
+    assert!(matches!(Rows::new(damaged, 1, 1), Err(Error::Checksum)));
+    let mut z = nodalia_zlib::compress(&[0, 7], 6);
+    let mut extra = z.clone();
+    extra.push(0);
+    let end = z.len() - 1;
+    z[end] ^= 1;
+    for data in [z, extra, nodalia_zlib::compress(&[0, 7, 3], 6), nodalia_zlib::compress(&[5, 7], 6)] {
+        let mut rows = Rows::new(finish(head.clone(), &data), 1, 1)?;
+        assert_eq!(rows.read_row(&mut [0]), Err(Error::Invalid));
+        assert_eq!(rows.read_row(&mut [0]), Err(Error::Invalid));
+    }
+    Ok(())
 }
