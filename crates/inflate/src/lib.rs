@@ -132,6 +132,15 @@ impl Output {
         if distance == 1 {
             let byte = self.data[start];
             self.data.resize(self.data.len() + count, byte);
+        } else if distance == 4 && count >= 32 {
+            // A repeated four-byte pixel or residual. Fill in one pass
+            // rather than doubling the initialized range repeatedly.
+            let pattern = [self.data[start], self.data[start + 1], self.data[start + 2], self.data[start + 3]];
+            let offset = self.data.len();
+            self.data.resize(offset + count, 0);
+            let (whole, tail) = self.data[offset..].as_chunks_mut::<4>();
+            whole.fill(pattern);
+            tail.copy_from_slice(&pattern[..tail.len()]);
         } else {
             // Each batch appends whole repetitions of the original pattern
             // until the final (possibly partial) copy. The source grows in
@@ -164,6 +173,34 @@ impl Output {
     // anything when a code needs the full canonical table.
     fn buffered<R: Read>(&mut self, bits: &mut Bits<R>, literals: &Tree, distances: &Tree, end: usize) -> Result<(), Error> {
         let buf = bits.input.buffer();
+        // A run of short literals consumes whole bytes and keeps the
+        // same bit alignment. Stop before any nine-bit code, including
+        // end-of-block, and let the normal decoder handle the boundary.
+        if let Some(gap) = literals.long_literal
+            && buf.len() >= 16
+            && end - self.data.len() >= 16
+        {
+            let input = &buf[..buf.len().min(end - self.data.len())];
+            let mut used = 0;
+            let mut carry = bits.word;
+            for &chunk in input.as_chunks::<16>().0 {
+                let word = (u128::from_le_bytes(chunk) << bits.left) | u128::from(carry);
+                if word.to_le_bytes().contains(&255) {
+                    break;
+                }
+                let ranks = word.reverse_bits().swap_bytes().to_le_bytes();
+                let bytes = ranks.map(|v| v.wrapping_add(u8::from(v >= gap)));
+                self.space(16)?;
+                self.data.extend_from_slice(&bytes);
+                carry = u32::from(chunk[15]) >> (8 - bits.left);
+                used += 16;
+            }
+            if used != 0 {
+                bits.word = carry;
+                bits.input.consume(used);
+                return Ok(());
+            }
+        }
         let Some(&next) = buf.first_chunk::<8>() else {
             return Ok(());
         };
@@ -190,7 +227,19 @@ impl Output {
                     count => {
                         let Some((distance, size)) = distances.peek(word >> width) else { break };
                         width += size;
-                        self.copy(distance, count - 256)?;
+                        // Flat regions can repeat the same full-length
+                        // match many times. Compare only complete tokens
+                        // in the lookahead, and stay inside this batch.
+                        let mut len = count - 256;
+                        if len == 258 && width <= 12 && end - self.data.len() >= 516 {
+                            let repeated = (word ^ (word >> width)).trailing_zeros() as u8;
+                            let bits = available.min(63);
+                            let copies = 1 + repeated.min(bits - width) / width;
+                            let n = usize::from(copies).min((end - self.data.len()) / 258);
+                            width *= n as u8;
+                            len *= n;
+                        }
+                        self.copy(distance, len)?;
                     }
                 }
                 width
@@ -198,6 +247,9 @@ impl Output {
             word >>= width;
             used += usize::from(width);
             available -= width;
+            if literals.long_literal.is_some() && used >= 128 {
+                break;
+            }
             if available < codes::MATCH_BITS {
                 let pos = used - usize::from(bits.left);
                 let Some(&next) = buf[pos / 8..].first_chunk::<8>() else { break };
@@ -385,6 +437,13 @@ pub fn extend_adler32(previous: u32, data: &[u8]) -> u32 {
     let (mut a, mut b) = (previous & 0xffff, previous >> 16);
     // Even 4096 bytes of 0xff starting at the maximum residues fit in u32.
     for block in data.chunks(4096) {
+        // Filtered flat regions contain long all-zero spans. A is
+        // unchanged and each zero contributes the same A to B.
+        if block.len() >= 128 && block.as_chunks::<64>().0.iter().all(|v| *v == [0; 64]) && block.as_chunks::<64>().1.iter().all(|v| *v == 0) {
+            b = (b + a * block.len() as u32) % 65521;
+            a %= 65521;
+            continue;
+        }
         let mut tail = block;
         if block.len() >= 64 {
             // Independent partial sums avoid one loop-carried dependency per
@@ -496,10 +555,10 @@ pub fn crc32(bytes: &[u8]) -> u32 {
 // Slice k advances one byte through k extra zero bytes. Keep the compact
 // implementation in WebAssembly modules where download size matters.
 #[cfg(not(target_arch = "wasm32"))]
-static CRC_SLICES: [[u32; 256]; 8] = {
-    let mut slices = [CRC_TABLE; 8];
+static CRC_SLICES: [[u32; 256]; 16] = {
+    let mut slices = [CRC_TABLE; 16];
     let mut k = 1;
-    while k < 8 {
+    while k < 16 {
         let mut i = 0;
         while i < 256 {
             let v = slices[k - 1][i];
@@ -516,17 +575,16 @@ pub fn extend_crc32(previous: u32, bytes: &[u8]) -> u32 {
     let mut state = !previous;
     #[cfg(not(target_arch = "wasm32"))]
     let bytes = {
-        let (groups, tail) = bytes.as_chunks::<8>();
-        for &[a, b, c, d, e, f, g, h] in groups {
-            let [p, q, r, s] = (state ^ u32::from_le_bytes([a, b, c, d])).to_le_bytes();
-            state = CRC_SLICES[7][usize::from(p)]
-                ^ CRC_SLICES[6][usize::from(q)]
-                ^ CRC_SLICES[5][usize::from(r)]
-                ^ CRC_SLICES[4][usize::from(s)]
-                ^ CRC_SLICES[3][usize::from(e)]
-                ^ CRC_SLICES[2][usize::from(f)]
-                ^ CRC_SLICES[1][usize::from(g)]
-                ^ CRC_SLICES[0][usize::from(h)];
+        let (groups, tail) = bytes.as_chunks::<16>();
+        for block in groups {
+            let mut bytes = *block;
+            for (dst, mix) in bytes.iter_mut().zip(state.to_le_bytes()) {
+                *dst ^= mix;
+            }
+            state = 0;
+            for (slice, byte) in CRC_SLICES.iter().rev().zip(bytes) {
+                state ^= slice[usize::from(byte)];
+            }
         }
         tail
     };
@@ -543,8 +601,8 @@ mod tests {
     #[test]
     fn adler_groups_match_scalar_at_block_and_row_boundaries() {
         let bytes: Vec<_> = (0..=255u8).cycle().take(8300).collect();
-        for input in [&bytes[..], &[255; 8300][..]] {
-            for len in (0..=80).chain(4080..=4112).chain(8180..=8220) {
+        for input in [&bytes[..], &[255; 8300][..], &[0; 8300][..]] {
+            for len in (0..=150).chain(4080..=4112).chain(8180..=8220) {
                 let data = &input[..len];
                 let (mut a, mut b) = (65520u32, 65520u32);
                 for &v in data {
@@ -563,7 +621,7 @@ mod tests {
     fn sliced_crc_matches_the_polynomial_at_all_alignments() {
         assert_eq!(crc32(b"123456789"), 0xcbf4_3926);
         let data: Vec<_> = (0..=255u8).cycle().take(524).collect();
-        for start in 0..8 {
+        for start in 0..16 {
             let mut state = u32::MAX;
             let bytes = &data[start..];
             for (i, &byte) in bytes.iter().enumerate() {

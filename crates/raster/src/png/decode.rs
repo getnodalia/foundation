@@ -623,6 +623,16 @@ impl Target<'_> {
 }
 
 fn sub(row: &mut [u8], distance: usize) {
+    if distance == 4 {
+        let mut last = [0u8; 4];
+        for px in row.as_chunks_mut::<4>().0 {
+            for i in 0..4 {
+                last[i] = last[i].wrapping_add(px[i]);
+            }
+            *px = last;
+        }
+        return;
+    }
     for i in distance..row.len() {
         row[i] = row[i].wrapping_add(row[i - distance]);
     }
@@ -674,6 +684,46 @@ fn paeth_runs(row: &mut [u8], prior: &[u8]) {
     }
 }
 
+// On a ramp the vertical difference can be constant. The first
+// pixel gives that difference. Check every other byte before writing:
+// if the left and corner coincide, Paeth chooses up. If up equals
+// the corner it chooses left. If left equals up it chooses that byte.
+// These identities remain exact even at byte wraparound.
+fn vertical_delta(row: &mut [u8], prior: &[u8]) -> bool {
+    let Some((&delta, rest)) = row.split_first_chunk::<4>() else { return false };
+    if delta == [0; 4] {
+        return false;
+    }
+    let (groups, tail) = rest.as_chunks::<16>();
+    let (upper, above_tail) = prior[4..].as_chunks::<16>();
+    let (corner, corner_tail) = prior[..rest.len()].as_chunks::<16>();
+    for ((residual, up), prev) in groups.iter().zip(upper).zip(corner) {
+        let mut valid = true;
+        for i in 0..16 {
+            let dx = up[i].wrapping_sub(prev[i]);
+            let dy = delta[i % 4];
+            let r = residual[i];
+            valid &= ((r == 0) & ((dy == 0) | (dx == 0))) | ((dx == dy) & (r == dy));
+        }
+        if !valid {
+            return false;
+        }
+    }
+    for (i, &r) in tail.iter().enumerate() {
+        let dx = above_tail[i].wrapping_sub(corner_tail[i]);
+        let dy = delta[i % 4];
+        if !(r == 0 && (dy == 0 || dx == 0) || dx == dy && r == dy) {
+            return false;
+        }
+    }
+    for (pixel, up) in row.as_chunks_mut::<4>().0.iter_mut().zip(prior.as_chunks::<4>().0) {
+        for i in 0..4 {
+            pixel[i] = up[i].wrapping_add(delta[i]);
+        }
+    }
+    true
+}
+
 fn reconstruct<const PAETH: bool>(row: &mut [u8], prior: &[u8], distance: usize) -> Result<(), Error> {
     match distance {
         1 => horizontal::<1, PAETH>(row, prior),
@@ -697,9 +747,41 @@ fn unfilter(tag: u8, row: &mut [u8], prior: &[u8], distance: usize) -> Result<()
             }
         }
         3 => reconstruct::<false>(row, prior, distance)?,
+        4 if distance == 4 && row.len() >= 68 && vertical_delta(row, prior) => {}
         4 if distance == 4 && row.as_chunks::<32>().0.iter().take(8).any(|block| *block == [0; 32]) => paeth_runs(row, prior),
         4 => reconstruct::<true>(row, prior, distance)?,
         _ => return Err(Invalid),
     }
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{horizontal, vertical_delta};
+
+    #[test]
+    fn constant_vertical_offsets_match_paeth_or_leave_the_row_untouched() {
+        for width in 17..64 {
+            for dy in [1u8, 17, 127, 128, 191, 255] {
+                let mut up = vec![];
+                let mut residuals = vec![];
+                for x in 0..width {
+                    up.extend_from_slice(&[x as u8, 17, dy.wrapping_mul(x as u8), 255]);
+                    residuals.extend_from_slice(&[0, if x == 0 { dy } else { 0 }, dy, 0]);
+                }
+                let mut reference = residuals.clone();
+                horizontal::<4, true>(&mut reference, &up);
+                let mut row = residuals.clone();
+                assert!(vertical_delta(&mut row, &up));
+                assert_eq!(row, reference);
+                for at in [4, 17, row.len() - 2, row.len() - 1] {
+                    let mut changed = residuals.clone();
+                    changed[at] ^= 1;
+                    let mut out = changed.clone();
+                    assert!(!vertical_delta(&mut out, &up));
+                    assert_eq!(out, changed);
+                }
+            }
+        }
+    }
 }

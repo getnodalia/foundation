@@ -16,6 +16,7 @@ pub(super) struct Tree {
     symbols: [u16; 288],
     depth: usize,
     shortest: u8,
+    pub(super) long_literal: Option<u8>,
 }
 
 #[derive(Clone, Copy)]
@@ -65,7 +66,7 @@ impl Alphabet {
 
 impl Tree {
     fn new(widths: &[u8], alphabet: Alphabet) -> Result<Self, Error> {
-        let mut tree = Self { short: [0; ENTRIES], counts: [0; 16], symbols: [0; 288], depth: 0, shortest: 16 };
+        let mut tree = Self { short: [0; ENTRIES], counts: [0; 16], symbols: [0; 288], depth: 0, shortest: 16, long_literal: None };
         for &width in widths {
             let width = usize::from(width);
             if width > 0 {
@@ -96,6 +97,12 @@ impl Tree {
         }
         if matches!(alphabet, Alphabet::Lengths) {
             return Ok(tree);
+        }
+        // A common near-uniform alphabet uses eight bits for every
+        // literal except one. Its two nine-bit codes (the missing
+        // literal and end-of-block) both start with eight one bits.
+        if matches!(alphabet, Alphabet::Literals) && widths.len() == 257 && tree.counts[8] == 255 && widths[256] == 9 && tree.counts[9] == 2 {
+            tree.long_literal = widths[..256].iter().position(|&w| w == 9).map(|i| i as u8);
         }
         // Enumerate in canonical order, with the first bit of each
         // code in the low bit, as it occurs in the DEFLATE byte stream.
@@ -228,6 +235,60 @@ mod tests {
             assert_eq!(tree.quad(255 << (8 * i)), None);
             for symbol in [254u8, 255] {
                 assert_eq!(control.quad(u64::from(symbol.reverse_bits()) << (8 * i)), None);
+            }
+        }
+        Ok(())
+    }
+
+    #[test]
+    fn short_literal_batches_leave_the_long_code_intact() -> Result<(), Error> {
+        use super::super::Output;
+        use std::io::{BufRead, BufReader};
+        let dist = Tree::new(&[1], Alphabet::Distances)?;
+        for gap in [0u8, 1, 128, 254, 255] {
+            let mut widths = [8; 257];
+            widths[usize::from(gap)] = 9;
+            widths[256] = 9;
+            let tree = Tree::new(&widths, Alphabet::Literals)?;
+            for left in 0..8 {
+                // Thirty-two short symbols, then the end marker and padding.
+                let ranks = std::array::from_fn::<u8, 32, _>(|i| ((i * 73 + left as usize) % 255) as u8);
+                let mut wire = ranks.map(u8::reverse_bits).to_vec();
+                wire.extend_from_slice(&[255, 1, 0, 0, 0, 0, 0, 0, 0]);
+                let bytes: Vec<_> = wire.windows(2).map(|p| (u16::from_le_bytes([p[0], p[1]]) >> left) as u8).collect();
+                let mut bits = Bits { input: BufReader::new(&bytes[..]), word: u32::from(wire[0]) & ((1 << left) - 1), left };
+                bits.input.fill_buf()?;
+                let mut out = Output { data: vec![], limit: 48, prefix: false, window: 32768 };
+                out.buffered(&mut bits, &tree, &dist, 48)?;
+                assert_eq!(out.data, ranks.map(|v| v + u8::from(v >= gap)));
+                assert_eq!(bits.left, left);
+                assert_eq!(tree.symbol(&mut bits)?, 256);
+            }
+        }
+        Ok(())
+    }
+
+    #[test]
+    fn repeated_matches_stop_before_end_and_respect_the_prefix() -> Result<(), Error> {
+        use super::super::Output;
+        use std::io::{BufRead, BufReader};
+        let mut widths = [0; 286];
+        widths[256] = 1;
+        widths[285] = 1;
+        let lit = Tree::new(&widths, Alphabet::Literals)?;
+        let dist = Tree::new(&[1], Alphabet::Distances)?;
+        // 60 pairs of (258 bytes, distance one), then an end code.
+        let mut input = [0x55u8; 16];
+        input[15] = 0xac;
+        let full = 1 + 60 * 258;
+        for limit in [515, 516, 517, 518, 4096, full - 1, full] {
+            let mut bits = Bits { input: BufReader::new(&input[..]), word: 0, left: 0 };
+            bits.input.fill_buf()?;
+            let mut out = Output { data: vec![37], limit, prefix: limit != full, window: 32768 };
+            out.compressed(&mut bits, &lit, &dist)?;
+            assert_eq!(out.data, vec![37; limit]);
+            if limit == full {
+                assert_eq!(bits.take(7)?, 0x56);
             }
         }
         Ok(())
