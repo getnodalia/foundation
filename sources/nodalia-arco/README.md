@@ -19,6 +19,8 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `languages.py` | Cyrillic beyond Russian, old Latin letters |
 | `mono.py`, `cells.py` | Nodalia Arco Mono: letters drawn for a 600-unit cell, and the frames, blocks, Braille and prompt signs of a terminal |
 | `release_mono.py` | Finishes the Mono: open 6 and 9, interface signs, extra letters, Hebrew, Georgian, hints |
+| `jamo.py`, `korean.py` | Nodalia Arco KR and Mono KR: the letters of Hangul drawn for the box each one gets in a syllable, and the 11,172 syllables made of them |
+| `korean_check.py` | A heavier Korean must keep every stroke apart and every eye open, as in the light one |
 | `spacing.py` | Side bearings and kerning, measured from the white between shapes |
 | `build.py` | Outlines to TrueType, names, metrics and OpenType features |
 | `check.py` | Checks on finished files: specks, direction, heights, figures, features |
@@ -61,6 +63,20 @@ python release_mono.py masters desktop web   # hints and compression, with its o
 
 The commands above that take `mono.py source/... -o dist` are 1.250's; that converter is in the
 history of this file.
+
+## Korean 1.000
+
+```sh
+python korean.py kr                          # 12 files, about half a minute
+python korean_check.py 1 kr/NodaliaArcoKR-*.ttf       # every syllable, against the light one
+python korean_check.py 1 kr/NodaliaArcoMonoKR-*.ttf
+python install.py kr korean
+```
+
+A syllable is a composite of the letters it holds. Each letter is drawn for its box, with the pen of
+the weight thinned where the syllable is crowded, and a drawing used twice is kept once: 787 drawings
+make the 11,172 syllables. A syllable is 920 units wide, or 1,200 in the Mono, which is two cells.
+`hangul.py` makes the older one-weight proof in `fonts/nodalia-arco-east`.
 
 ## 1.230
 

@@ -1975,3 +1975,68 @@ fn nodalia_arco_covers_its_languages_and_lines_up_figures() {
         }
     }
 }
+
+const KOREAN_MANIFEST: &str = "fonts/nodalia-korean-manifest.txt";
+
+/// The Korean that stands behind Arco and Arco Mono: every modern syllable, in every weight, as wide as the
+/// line and the cell of the face in front of it expect.
+#[test]
+fn nodalia_arco_korean_has_every_syllable_in_every_weight_at_one_width() {
+    let entries = optional_entries(KOREAN_MANIFEST);
+    let mut want = Vec::new();
+    for (family, dir, ps) in [
+        ("Nodalia Arco KR", "nodalia-arco-kr", "NodaliaArcoKR"),
+        (
+            "Nodalia Arco Mono KR",
+            "nodalia-arco-mono-kr",
+            "NodaliaArcoMonoKR",
+        ),
+    ] {
+        for (weight, _) in ARCO_WEIGHTS {
+            want.push((
+                family.to_owned(),
+                weight.to_owned(),
+                format!("fonts/{dir}/{ps}-{weight}.ttf"),
+            ));
+        }
+    }
+    let got: Vec<_> = entries
+        .iter()
+        .map(|e| (e.family.clone(), e.style.clone(), e.file.clone()))
+        .collect();
+    assert_eq!(got, want);
+    for e in &entries {
+        assert_eq!(e.licence, "OFL-1.1");
+        assert!(!FONTS.iter().any(|f| f.family == e.family.as_str()));
+        let data = bytes_from_entry(e);
+        assert_eq!(
+            hex_digest(&Sha256::digest(&data)),
+            e.sha256,
+            "{}: the file changed",
+            e.file
+        );
+        assert!(data.len() <= 640 * 1024, "{}: {} bytes", e.file, data.len());
+        let licence =
+            std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file))
+                .unwrap();
+        assert!(licence.contains("The Nodalia Project Authors"));
+        let font = FontRef::new(&data).unwrap();
+        let weight = ARCO_WEIGHTS.iter().find(|(w, _)| *w == e.style).unwrap().1;
+        assert_eq!(font.attributes().weight, Weight::new(weight), "{}", e.file);
+        let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
+        let line = font.metrics(Size::unscaled(), LocationRef::default());
+        assert_eq!((line.ascent, line.descent), (970.0, -260.0), "{}", e.file);
+        let cell = if e.family == "Nodalia Arco Mono KR" {
+            1200.0
+        } else {
+            920.0
+        };
+        for c in ('가'..='힣').chain('ㄱ'..='ㅣ') {
+            let glyph = font.charmap().map(c).unwrap_or_default();
+            assert_eq!(metrics.advance_width(glyph), Some(cell), "{}: {c}", e.file);
+        }
+        for c in "가힣쀍뷁한글쌍닭꽃없밟ㄱㅎㅏㅣ".chars() {
+            assert_glyph_outline(&font, &e.file, c);
+        }
+    }
+}
