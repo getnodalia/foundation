@@ -21,6 +21,8 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `release_mono.py` | Finishes the Mono: open 6 and 9, interface signs, extra letters, Hebrew, Georgian, hints |
 | `jamo.py`, `korean.py` | Nodalia Arco KR and Mono KR: the letters of Hangul drawn for the box each one gets in a syllable, and the 11,172 syllables made of them |
 | `korean_check.py` | A heavier Korean must keep every stroke apart and every eye open, as in the light one |
+| `arabic.py`, `arabic_font.py` | Nodalia Arco Arabic and Mono Arabic: the bodies of the letters in their four forms, then dots, marks, figures, joining and mark placement |
+| `arabic_check.py` | A heavier Arabic must keep every stroke, dot and eye of the light one, and every join must reach its neighbour |
 | `spacing.py` | Side bearings and kerning, measured from the white between shapes |
 | `build.py` | Outlines to TrueType, names, metrics and OpenType features |
 | `check.py` | Checks on finished files: specks, direction, heights, figures, features |
@@ -77,6 +79,19 @@ A syllable is a composite of the letters it holds. Each letter is drawn for its 
 the weight thinned where the syllable is crowded, and a drawing used twice is kept once: 787 drawings
 make the 11,172 syllables. A syllable is 920 units wide, or 1,200 in the Mono, which is two cells.
 `hangul.py` makes the older one-weight proof in `fonts/nodalia-arco-east`.
+
+## Arabic 1.000
+
+```sh
+python arabic_font.py ar                     # 12 files, a few seconds
+python arabic_check.py ar/*.ttf              # every form, against the light one
+python install.py ar arabic
+```
+
+One low, flat line of joining with Arco's pen, straight stems and square dots. A letter is a body (`arabic.py`)
+plus its dots, so letters that share a body share its drawing. In the Mono a form takes one cell: a wide one is
+drawn with the stem it will lose when it is narrowed, and a narrow one gets a longer join. Arabic, Persian and
+Kurdish are covered; Urdu, Pashto and Sindhi are not.
 
 ## 1.230
 

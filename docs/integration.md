@@ -199,6 +199,10 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
 - **Korean** is in `fonts/nodalia-korean-manifest.txt`, in files of its own: put Nodalia Arco KR after Arco (or Mono KR
   after Mono) and before the other Korean face. It has Hangul only: punctuation and Latin come from Arco, hanja from
   the face behind it. Embed the Regular and one bold (1.1 MiB), or read it from the system.
+- **Arabic** is in `fonts/nodalia-arabic-manifest.txt`, the same way, for Arabic, Persian and Kurdish. It needs a text
+  engine that shapes (`init`, `medi`, `fina`, `rlig`, `mark`); one that does not can ask for the presentation forms
+  U+FE80 to U+FEFC, which are mapped. Latin and the common punctuation come from Arco. Urdu, Pashto and Sindhi need
+  letters it does not have: keep the other Arabic face behind it.
 
 ## Optional native-only manifest
 
