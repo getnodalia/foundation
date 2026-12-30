@@ -100,6 +100,8 @@ def place(f):
     s, t, g = f.s, f.t, f.g
     def mid(ch):
         b = G[ch].shape.bounds
+        if ch in f.mids:
+            return f.mids[ch]
         fix = {"a": (b[0] + b[2]) / 2 - (0 if f.slant else 6), "g": (f.bw) / 2, "u": f.nw / 2, "ư": f.nw / 2, "ơ": f.ow / 2, "Ơ": f.Ow / 2,
                "Ư": (556 + g * 0.9) / 2, "h": s / 2, "d": f.bw / 2, "e": f.ow / 2 - 2, "c": f.ow / 2 - 16, "C": f.Ow / 2 + 4, "G": f.Ow / 2 + 4,
                "L": (f.sc / 2 + 60), "l": s / 2 if not f.tech else 127, "ь": 0, "R": 240 + g * .4, "E": 236 + g * .45, "к": 230 + g * .4, "г": 190 + g * .4,
@@ -108,8 +110,8 @@ def place(f):
         if f.tech and ch in ("I", "І", "Ι"):
             return (b[0] + b[2]) / 2
         return fix.get(ch, (b[0] + b[2]) / 2)
-    foot = {"a": (442 + g * 0.8) - s * 0.62 if not f.slant else f.bw - s * 0.62, "e": f.ow * 0.62, "u": f.nw - s * 0.62, "i": s * 0.5 if not f.tech else 200, "A": 636 + g * 0.8 - f.sc * 0.7,
-            "E": 450 + g * 0.95 - f.sc * 0.8, "I": f.sc * 0.5 if not f.tech else 160, "U": (556 + g * 0.9) * 0.58, "o": f.ow * 0.56, "O": f.Ow * 0.56}
+    foot = {**{"a": (442 + g * 0.8) - s * 0.62 if not f.slant else f.bw - s * 0.62, "e": f.ow * 0.62, "u": f.nw - s * 0.62, "i": s * 0.5 if not f.tech else 200, "A": 636 + g * 0.8 - f.sc * 0.7,
+            "E": 450 + g * 0.95 - f.sc * 0.8, "I": f.sc * 0.5 if not f.tech else 160, "U": (556 + g * 0.9) * 0.58, "o": f.ow * 0.56, "O": f.Ow * 0.56}, **f.feet}
     dotless = {"i": "ı", "j": "ȷ", "і": "ı"}
     top = lambda ch: G[ch].shape.bounds[3]
     capital = lambda ch: ch.isupper()
@@ -140,7 +142,7 @@ def place(f):
             y = X + 138 + 40
         if ch in ALT_CARON:
             b = G[base].shape.bounds
-            x = {"ď": f.bw + 46, "ľ": s + 48 + (100 if f.tech else 0), "ť": 74 + s + 66, "Ľ": 210 + g * 0.3}[ch]
+            x = f.beside.get(ch) or {"ď": f.bw + 46, "ľ": s + 48 + (100 if f.tech else 0), "ť": 74 + s + 66, "Ľ": 210 + g * 0.3}[ch]
             hi = A if ch != "ť" else A + 24
             hi = C if ch == "Ľ" else hi
             parts.append(clip(f.dg(x - 14, hi - 196, x + 34, hi, s * 0.62, s * 0.98), rect(-900, 0, 2000, hi)))
@@ -180,7 +182,7 @@ def place(f):
                 parts.append(shift(M[m], x, 0))
             elif m in BELOW:
                 x = {"y": cx + 118, "Y": cx, "g": cx, "k": 230 + g * .4, "K": 290, "r": s / 2, "l": s / 2 if not f.tech else 190, "L": 230, "R": 270, "a": cx + 10,
-                     "h": f.nw / 2, "b": f.bw / 2, "t": cx + 40, "T": cx, "n": f.nw / 2}.get(base, cx)
+                     "h": f.nw / 2, "b": f.bw / 2, "t": cx + 40, "T": cx, "n": f.nw / 2, **f.unders}.get(base, cx)
                 parts.append(shift(M[m], x, 0))
         G[ch] = type(g0)(union(parts), g0.zone, like=body)
         f.anchor[ch] = cx

@@ -39,6 +39,8 @@ class Face:
         self.w = max(0.56, 0.82 - 0.0030 * g)   # a curve where it leaves a stem
         self.step = 51 - max(g, 0) * 0.08               # and how far below the stem's end it does
         self.nd = self.s * 1.24 - g * 0.14      # side of the node
+        self.wide = 1.0         # a letter drawn to be narrowed later: its nodes are drawn this much wider
+        self.mids, self.feet, self.unders, self.beside = {}, {}, {}, {}   # where marks go on letters drawn anew
         self.G = {}
 
     # ---- pens
@@ -71,6 +73,12 @@ class Face:
         r = a * (0.30 if not self.tech else 0.12)
         q = r * 0.4477
         x0, y0, x1, y1 = cx - a, cy - a, cx + a, cy + a
+        if self.wide != 1.0:
+            return affine(self._node(x0, y0, x1, y1, r, q), a=self.wide, e=cx * (1 - self.wide))
+        return self._node(x0, y0, x1, y1, r, q)
+
+    @staticmethod
+    def _node(x0, y0, x1, y1, r, q):
         p = Path()
         p.moveTo(x0 + r, y0); p.lineTo(x1 - r, y0); p.cubicTo(x1 - q, y0, x1, y0 + q, x1, y0 + r)
         p.lineTo(x1, y1 - r); p.cubicTo(x1, y1 - q, x1 - q, y1, x1 - r, y1)

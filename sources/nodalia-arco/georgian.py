@@ -64,7 +64,7 @@ class GeorgianPen(Strokes):
                 (self.pen.lineTo if j else self.pen.moveTo)(pt)
             self.pen.closePath()
 
-def draw(c,path,weight,slant,mono,tech,cap):
+def draw(c,path,weight,slant,mono,tech,cap,cell=0):
     pen=TTGlyphPen(None)
     b=BoundsPen(None)
     parse_path(path,b)
@@ -80,13 +80,13 @@ def draw(c,path,weight,slant,mono,tech,cap):
         y=(550-stem)/50
         dy=(850-542+stem/2)/10
     x=(9.85 if tech else 9.5)*(1.14 if cap else 1)
-    if mono:x=min(x,(558-stem)/(r-l))
+    if mono:x=min(x,(cell-82-stem)/(r-l))
     parse_path(path,GeorgianPen(pen,stem/10,y/10,0,dy,x/y))
     g=pen.glyph()
     a=g.coordinates
     lo=min(q[0] for q in a);hi=max(q[0] for q in a)
     pad=round(47+stem*.08+(10 if tech else 0))
-    advance=640 if mono else hi-lo+2*pad
+    advance=cell if mono else hi-lo+2*pad
     sx=min(1,(advance-72)/(hi-lo))
     for j,(u,v) in enumerate(a):
         a[j]=(round((u-(hi+lo)/2)*sx+advance/2+slant*(v-320)),v)
@@ -105,7 +105,7 @@ def expand(f):
             cp=ord(ch.upper() if cap else ch)
             assert cp not in f.getBestCmap(),cp
             name='uni%04X'%cp
-            g,aw=draw(ch,path,weight,.169 if ital else 0,mono,'Tecnica' in tag,cap)
+            g,aw=draw(ch,path,weight,.169 if ital else 0,mono,'Tecnica' in tag,cap,f['hmtx']['space'][0])
             assert -330<=g.yMin and g.yMax<960 and g.numberOfContours>0
             assert name not in table
             table[name]=g

@@ -252,7 +252,7 @@ def extras(f, m):
 
 
 def build(out, tech, wname, italic):
-    wclass, stem = WEIGHTS[wname]
+    stem = WEIGHTS[wname][1]
     slant = SLANT if italic else 0.0
     lean = round(slant * X / 2)     # an italic leans about the middle of the lowercase
     f = draw(stem, tech, slant)
@@ -281,6 +281,14 @@ def build(out, tech, wname, italic):
             cmap[ord(ch)] = n
     for code, ch in ALIAS.items():
         cmap[code] = names[ch]
+    fam = "Nodalia Arco Técnica" if tech else "Nodalia Arco"
+    ps = "NodaliaArcoTecnica" if tech else "NodaliaArco"
+    return finish(out, fam, ps, wname, italic, f, order, glyphs, metrics, cmap, features(f, m, names, italic))
+
+
+def finish(out, fam, ps, wname, italic, f, order, glyphs, metrics, cmap, fea, mono=0):
+    """Puts the drawn glyphs in a font file."""
+    wclass = WEIGHTS[wname][0]
     fb = FontBuilder(UPM, isTTF=True)
     fb.setupGlyphOrder(order)
     fb.setupCharacterMap(cmap)
@@ -288,8 +296,6 @@ def build(out, tech, wname, italic):
     glyf = fb.font["glyf"]
     fb.setupHorizontalMetrics({n: (w, getattr(glyf[n], "xMin", 0) or 0) for n, (w, _) in metrics.items()})
     fb.setupHorizontalHeader(ascent=ASC, descent=-DESC, lineGap=0, caretSlopeRise=1000 if italic else 1, caretSlopeRun=round(SLANT * 1000) if italic else 0)
-    fam = "Nodalia Arco Técnica" if tech else "Nodalia Arco"
-    ps = "NodaliaArcoTecnica" if tech else "NodaliaArco"
     ribbi = wname in ("Regular", "Bold")
     style = (wname + (" Italic" if italic else "")).replace("Regular Italic", "Italic")
     nm = {"copyright": COPYRIGHT, "familyName": fam if ribbi else fam + " " + wname,
@@ -316,7 +322,10 @@ def build(out, tech, wname, italic):
     fb.font["head"].flags = 0b11
     fb.font["head"].created = fb.font["head"].modified = 3849120000    # fixed, so builds repeat byte for byte
     fb.font.recalcTimestamp = False
-    fea = features(f, m, names, italic)
+    if mono:
+        pan.bProportion = 9
+        fb.font["post"].isFixedPitch = 1
+        fb.font["OS/2"].xAvgCharWidth = mono
     addOpenTypeFeaturesFromString(fb.font, fea)
     from fontTools.ttLib import newTable
     gasp = fb.font["gasp"] = newTable("gasp"); gasp.gaspRange = {0xFFFF: 0x000A}
