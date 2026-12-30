@@ -1,0 +1,53 @@
+//! Geometry, rounding and input integrity for reduced rasters.
+use nodalia_raster::{
+    encode::{self, Color, Layout},
+    png::decode::{Error as DecodeError, Rows},
+    reduce::{Error, thumbnail8, thumbnail16, triangle_rgba8},
+};
+
+#[test]
+fn triangle_rounds_once_and_normalizes_edges() -> Result<(), Error> {
+    let source = [0, 255, 1, 0, 100, 0, 3, 255, 200, 255, 5, 0];
+    assert_eq!(triangle_rgba8(&source, (3, 1), (2, 1))?, [38, 159, 2, 96, 163, 159, 4, 96]);
+    assert_eq!(triangle_rgba8(&source, (1, 3), (1, 2))?, [38, 159, 2, 96, 163, 159, 4, 96]);
+    assert_eq!(triangle_rgba8(&[0; 4], (1, 1), (1, 1))?, [0; 4]);
+    let grid = [[0; 4], [0; 4], [0; 4], [1; 4]].concat();
+    assert_eq!(triangle_rgba8(&grid, (2, 2), (1, 1))?, [0; 4]);
+    Ok(())
+}
+
+#[test]
+fn invalid_inputs_fail_before_allocating() {
+    assert_eq!(triangle_rgba8(&[], (1, 1), (1, 1)), Err(Error::Geometry));
+    assert_eq!(triangle_rgba8(&[1; 4], (1, 1), (0, 1)), Err(Error::Geometry));
+    assert_eq!(triangle_rgba8(&[1; 4], (1, 1), (2, 1)), Err(Error::Geometry));
+    assert_eq!(triangle_rgba8(&[], (u32::MAX, 1), (1, 1)), Err(Error::Limit));
+}
+
+#[test]
+fn thumbnail_shares_boundaries_and_validates_the_last_row() -> Result<(), DecodeError> {
+    let mut bytes =
+        encode::samples8(5, 2, Layout::Gray, &[0, 10, 20, 30, 40, 1, 11, 21, 31, 41], Color::Untagged).map_err(|_| DecodeError::Invalid)?;
+    let rows = || Rows::progressive(bytes.as_slice(), 10, 10);
+    assert_eq!(thumbnail8(rows()?, (2, 1))?, [11, 36]);
+    assert_eq!(thumbnail8(rows()?, (5, 1))?, [1, 11, 21, 31, 41]);
+    assert_eq!(thumbnail16(rows()?, (1, 1)), Err(DecodeError::Invalid));
+    assert_eq!(thumbnail8(rows()?, (6, 1)), Err(DecodeError::Invalid));
+    let mut partial = rows()?;
+    partial.read_row(&mut [0; 5])?;
+    assert_eq!(thumbnail8(partial, (1, 1)), Err(DecodeError::Invalid));
+    let end = bytes.len() - 13;
+    bytes[end] ^= 1;
+    assert!(Rows::progressive(bytes, 10, 10).and_then(|r| thumbnail8(r, (1, 1))).is_err());
+    Ok(())
+}
+
+#[test]
+fn deep_thumbnail_keeps_colour_and_alpha_independent() -> Result<(), DecodeError> {
+    let data = [65535, 0, 0, 255, 60000, 65535];
+    let bytes = encode::samples16(3, 1, Layout::GrayAlpha, &data, Color::Untagged).map_err(|_| DecodeError::Invalid)?;
+    let rows = || Rows::progressive(bytes.as_slice(), 3, 12);
+    assert_eq!(thumbnail16(rows()?, (2, 1))?, [32768, 128, 60000, 65535]);
+    assert_eq!(thumbnail8(rows()?, (1, 1)), Err(DecodeError::Invalid));
+    Ok(())
+}
