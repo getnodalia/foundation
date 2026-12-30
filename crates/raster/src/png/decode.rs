@@ -26,36 +26,47 @@ use Error::{Invalid, Limit, Unsupported};
 pub struct Decoder<'a> {
     width: u32,
     height: u32,
-    depth: usize,
-    kind: u8,
+    samples: Samples<&'a [u8]>,
     interlace: bool,
-    palette: &'a [u8],
-    alpha: &'a [u8],
     data: &'a [u8],
-    layout: Layout,
     len: usize,
     icc: bool,
 }
 
-// Compressed bytes across consecutive, already checked chunks. No list of
-// offsets to allocate, even for an IDAT sequence split one byte at a time.
-struct Data<'a> {
-    chunks: &'a [u8],
-    current: &'a [u8],
+// Offsets let the input be a borrow, an owned file or a shared buffer.
+// No table of offsets, even for IDATs split into one-byte fragments.
+struct Data<B> {
+    bytes: B,
+    next: usize,
+    payload: std::ops::Range<usize>,
 }
 
-impl Read for Data<'_> {
+impl<B: AsRef<[u8]>> Read for Data<B> {
     fn read(&mut self, buf: &mut [u8]) -> io::Result<usize> {
-        while self.current.is_empty() {
-            let Some(c) = chunk(&mut self.chunks) else { return Ok(0) };
+        let bytes = self.bytes.as_ref();
+        while self.payload.is_empty() {
+            let Some(mut tail) = bytes.get(self.next..) else { return Err(io::ErrorKind::InvalidData.into()) };
+            let Some(c) = chunk(&mut tail) else { return Ok(0) };
             if c.kind != b"IDAT" {
-                self.chunks = &[];
                 return Ok(0);
             }
-            self.current = c.data;
+            self.next = bytes.len() - tail.len();
+            let end = self.next - 4;
+            self.payload = end - c.data.len()..end;
         }
-        self.current.read(buf)
+        let mut src = bytes.get(self.payload.clone()).ok_or(io::ErrorKind::InvalidData)?;
+        let n = src.read(buf)?;
+        self.payload.start += n;
+        Ok(n)
     }
+}
+
+struct Samples<P> {
+    depth: usize,
+    kind: u8,
+    layout: Layout,
+    palette: P,
+    alpha: P,
 }
 
 impl<'a> Decoder<'a> {
@@ -86,24 +97,20 @@ impl<'a> Decoder<'a> {
         let mut image = Self {
             width,
             height,
-            depth: usize::from(depth),
-            kind,
+            samples: Samples { depth: usize::from(depth), kind, layout: Layout::Gray, palette: &[], alpha: &[] },
             interlace: interlace == 1,
-            palette: &[],
-            alpha: &[],
             data: &[],
-            layout: Layout::Gray,
             len: 0,
             icc: false,
         };
         let compressed = image.scan(rest)?;
-        image.layout = match (kind, image.alpha.is_empty()) {
+        image.samples.layout = match (kind, image.samples.alpha.is_empty()) {
             (0, true) => Layout::Gray,
             (0 | 4, _) => Layout::GrayAlpha,
             (2 | 3, true) => Layout::Rgb,
             _ => Layout::Rgba,
         };
-        let stride = image.layout.channels() * image.sample_bytes();
+        let stride = image.samples.layout.channels() * image.samples.sample_bytes();
         let size = count.checked_mul(stride as u64).ok_or(Limit)?;
         if size > max_bytes {
             return Err(Limit);
@@ -111,7 +118,7 @@ impl<'a> Decoder<'a> {
         image.len = usize::try_from(size).map_err(|_| Limit)?;
         // DEFLATE cannot expand beyond 1032:1. Even the packed pixels
         // alone (before filter tags and padding) must fit that envelope.
-        let packed = count.checked_mul(image.bits() as u64).ok_or(Limit)?.div_ceil(8);
+        let packed = count.checked_mul(image.samples.bits() as u64).ok_or(Limit)?.div_ceil(8);
         if packed > compressed.saturating_mul(1100) {
             return Err(Invalid);
         }
@@ -141,36 +148,36 @@ impl<'a> Decoder<'a> {
             match c.kind {
                 b"IHDR" => return Err(Invalid),
                 b"PLTE" => {
-                    if !self.palette.is_empty()
-                        || !self.alpha.is_empty()
+                    if !self.samples.palette.is_empty()
+                        || !self.samples.alpha.is_empty()
                         || !self.data.is_empty()
-                        || matches!(self.kind, 0 | 4)
+                        || matches!(self.samples.kind, 0 | 4)
                         || c.data.is_empty()
                         || !c.data.len().is_multiple_of(3)
                         || c.data.len() > 768
-                        || (self.kind == 3 && c.data.len() / 3 > 1 << self.depth)
+                        || (self.samples.kind == 3 && c.data.len() / 3 > 1 << self.samples.depth)
                     {
                         return Err(Invalid);
                     }
-                    self.palette = c.data;
+                    self.samples.palette = c.data;
                 }
                 b"tRNS" => {
-                    if !self.alpha.is_empty() || !self.data.is_empty() {
+                    if !self.samples.alpha.is_empty() || !self.data.is_empty() {
                         return Err(Invalid);
                     }
-                    match self.kind {
-                        3 if !c.data.is_empty() && c.data.len() <= self.palette.len() / 3 => {}
-                        0 | 2 if c.data.len() == self.stored_channels() * 2 => {
-                            if c.data.as_chunks::<2>().0.iter().any(|&v| usize::from(u16::from_be_bytes(v)) >= 1usize << self.depth) {
+                    match self.samples.kind {
+                        3 if !c.data.is_empty() && c.data.len() <= self.samples.palette.len() / 3 => {}
+                        0 | 2 if c.data.len() == self.samples.stored_channels() * 2 => {
+                            if c.data.as_chunks::<2>().0.iter().any(|&v| usize::from(u16::from_be_bytes(v)) >= 1usize << self.samples.depth) {
                                 return Err(Invalid);
                             }
                         }
                         _ => return Err(Invalid),
                     }
-                    self.alpha = c.data;
+                    self.samples.alpha = c.data;
                 }
                 b"IDAT" => {
-                    if closed || (self.kind == 3 && self.palette.is_empty()) {
+                    if closed || (self.samples.kind == 3 && self.samples.palette.is_empty()) {
                         return Err(Invalid);
                     }
                     if self.data.is_empty() {
@@ -187,32 +194,17 @@ impl<'a> Decoder<'a> {
         }
     }
 
-    fn stored_channels(&self) -> usize {
-        match self.kind {
-            0 | 3 => 1,
-            2 => 3,
-            4 => 2,
-            _ => 4,
-        }
-    }
-    fn bits(&self) -> usize {
-        self.stored_channels() * self.depth
-    }
-    fn sample_bytes(&self) -> usize {
-        if self.depth == 16 { 2 } else { 1 }
-    }
-
     /// Dimensions in pixels.
     pub fn dimensions(&self) -> (u32, u32) {
         (self.width, self.height)
     }
     /// Channels after unpacking PLTE and tRNS.
     pub fn layout(&self) -> Layout {
-        self.layout
+        self.samples.layout
     }
     /// True for 16-bit samples. Lower depths are expanded to eight bits.
     pub fn is_16_bit(&self) -> bool {
-        self.depth == 16
+        self.samples.depth == 16
     }
     /// Whether a host that needs colour management must read an iCCP chunk.
     pub fn has_icc(&self) -> bool {
@@ -287,10 +279,10 @@ impl<'a> Decoder<'a> {
         if self.rgba_len()? != dst.len() {
             return Err(Invalid);
         }
-        if self.layout == Layout::Rgba && !self.is_16_bit() {
+        if self.samples.layout == Layout::Rgba && !self.is_16_bit() {
             return self.read_into(dst);
         }
-        self.read_pixels(&mut Target::Rgba { dst, layout: self.layout, deep: self.is_16_bit() })
+        self.read_pixels(&mut Target::Rgba { dst, layout: self.samples.layout, deep: self.is_16_bit() })
     }
 
     /// Decode to premultiplied RGBA8, rounding to the nearest byte.
@@ -309,18 +301,18 @@ impl<'a> Decoder<'a> {
     }
 
     fn read_pixels(&self, out: &mut Target<'_>) -> Result<(), Error> {
-        let mut input = ZlibDecoder::new(Data { chunks: self.data, current: &[] });
+        let mut input = ZlibDecoder::new(Data { bytes: self.data, next: 0, payload: 0..0 });
         let (w, h) = (self.width as usize, self.height as usize);
         // Full-width direct samples can use the destination for prediction
         // history. Delay the endian swap until the final row is complete.
         if !self.interlace
-            && self.kind != 3
-            && self.depth >= 8
-            && self.alpha.is_empty()
+            && self.samples.kind != 3
+            && self.samples.depth >= 8
+            && self.samples.alpha.is_empty()
             && let Target::Bytes(bytes) = out
         {
             let stride = self.row_size(w)?;
-            let distance = self.bits() / 8;
+            let distance = self.samples.bits() / 8;
             let mut rows = bytes.chunks_exact_mut(stride);
             if let Some(first) = rows.next() {
                 let mut tag = [0];
@@ -347,7 +339,7 @@ impl<'a> Decoder<'a> {
             }
             return input.finish_exact().map_err(|_| Invalid);
         }
-        let skip = matches!(out, Target::Discard) && self.kind != 3;
+        let skip = matches!(out, Target::Discard) && self.samples.kind != 3;
         let width = self.row_size(w)?;
         let mut prior = zeros(if skip { 0 } else { width })?;
         let mut row = zeros(if skip { width.min(8192) } else { width })?;
@@ -377,8 +369,8 @@ impl<'a> Decoder<'a> {
                     continue;
                 }
                 input.read_exact(&mut row[..len]).map_err(|_| Invalid)?;
-                unfilter(tag[0], &mut row[..len], &prior[..len], self.bits().div_ceil(8))?;
-                self.scatter(&row[..len], line * w + x, dx, n, out)?;
+                unfilter(tag[0], &mut row[..len], &prior[..len], self.samples.bits().div_ceil(8))?;
+                self.samples.scatter(&row[..len], line * w + x, dx, n, out)?;
                 std::mem::swap(&mut prior, &mut row);
             }
         }
@@ -386,13 +378,32 @@ impl<'a> Decoder<'a> {
     }
 
     fn row_size(&self, width: usize) -> Result<usize, Error> {
-        usize::try_from((width as u64 * self.bits() as u64).div_ceil(8)).map_err(|_| Limit)
+        usize::try_from((width as u64 * self.samples.bits() as u64).div_ceil(8)).map_err(|_| Limit)
+    }
+}
+
+impl<P: AsRef<[u8]>> Samples<P> {
+    fn stored_channels(&self) -> usize {
+        match self.kind {
+            0 | 3 => 1,
+            2 => 3,
+            4 => 2,
+            _ => 4,
+        }
+    }
+    fn bits(&self) -> usize {
+        self.stored_channels() * self.depth
+    }
+    fn sample_bytes(&self) -> usize {
+        if self.depth == 16 { 2 } else { 1 }
     }
 
     fn scatter(&self, row: &[u8], start: usize, step: usize, count: usize, out: &mut Target<'_>) -> Result<(), Error> {
+        let palette = self.palette.as_ref();
+        let alpha = self.alpha.as_ref();
         let channels = self.layout.channels();
         let stride = channels * self.sample_bytes();
-        if self.depth >= 8 && self.kind != 3 && self.alpha.is_empty() && step == 1 {
+        if self.depth >= 8 && self.kind != 3 && alpha.is_empty() && step == 1 {
             out.put(start * stride, row);
             return Ok(());
         }
@@ -404,20 +415,19 @@ impl<'a> Decoder<'a> {
                 let mask = (1usize << self.depth) - 1;
                 let v = usize::from(row[i / per] >> ((per - 1 - i % per) * self.depth)) & mask;
                 if self.kind == 3 {
-                    let rgb = self.palette.get(v * 3..v * 3 + 3).ok_or(Invalid)?;
-                    let a = self.alpha.get(v).copied().unwrap_or(255);
+                    let rgb = palette.get(v * 3..v * 3 + 3).ok_or(Invalid)?;
+                    let a = alpha.get(v).copied().unwrap_or(255);
                     out.put(offset, &[rgb[0], rgb[1], rgb[2], a][..channels]);
                 } else {
-                    let a = if self.alpha == [0, v as u8] { 0 } else { 255 };
+                    let a = if alpha == [0, v as u8] { 0 } else { 255 };
                     out.put(offset, &[(v * 255 / mask) as u8, a][..channels]);
                 }
             } else {
                 let pixel = &row[i * stored..(i + 1) * stored];
-                if self.alpha.is_empty() {
+                if alpha.is_empty() {
                     out.put(offset, pixel);
                 } else {
-                    let a =
-                        if self.depth == 16 { pixel == self.alpha } else { pixel.iter().copied().eq(self.alpha.iter().skip(1).step_by(2).copied()) };
+                    let a = if self.depth == 16 { pixel == alpha } else { pixel.iter().copied().eq(alpha.iter().skip(1).step_by(2).copied()) };
                     let mut complete = [if a { 0 } else { 255 }; 8];
                     complete[..stored].copy_from_slice(pixel);
                     out.put(offset, &complete[..stride]);
@@ -425,6 +435,100 @@ impl<'a> Decoder<'a> {
             }
         }
         Ok(())
+    }
+}
+
+/// Pausable, top-to-bottom decoder for static, non-interlaced images.
+/// Holds the input handle, a zlib window, two packed rows and at most
+/// 1024 bytes of palette and transparency. No full-size pixel allocation.
+pub struct Rows<B> {
+    input: Option<ZlibDecoder<Data<B>>>,
+    samples: Samples<Vec<u8>>,
+    prior: Vec<u8>,
+    row: Vec<u8>,
+    width: u32,
+    height: u32,
+    left: u32,
+    line: usize,
+}
+
+impl<B: AsRef<[u8]>> Rows<B> {
+    /// Apply the same framing, checksum and expanded output budgets as
+    /// [Decoder::new]. The source must keep returning the same bytes.
+    /// Adam7 requires a full destination and returns [Error::Unsupported].
+    pub fn new(bytes: B, max_pixels: u64, max_bytes: u64) -> Result<Self, Error> {
+        let source = bytes.as_ref();
+        let image = Decoder::new(source, max_pixels, max_bytes)?;
+        if image.interlace {
+            return Err(Unsupported);
+        }
+        let packed = image.row_size(image.width as usize)?;
+        let (width, height) = image.dimensions();
+        let next = source.len() - image.data.len();
+        let line = image.len / height as usize;
+        let s = image.samples;
+        let samples = Samples { depth: s.depth, kind: s.kind, layout: s.layout, palette: s.palette.to_vec(), alpha: s.alpha.to_vec() };
+        Ok(Self {
+            input: Some(ZlibDecoder::new(Data { bytes, next, payload: 0..0 })),
+            samples,
+            prior: zeros(packed)?,
+            row: zeros(packed)?,
+            width,
+            height,
+            left: height,
+            line,
+        })
+    }
+
+    /// Original dimensions, independent of how many rows remain.
+    pub fn dimensions(&self) -> (u32, u32) {
+        (self.width, self.height)
+    }
+
+    /// Number of bytes in one unpacked row.
+    pub fn row_bytes(&self) -> usize {
+        self.line
+    }
+
+    /// Channels after unpacking PLTE and tRNS.
+    pub fn layout(&self) -> Layout {
+        self.samples.layout
+    }
+
+    /// True for samples returned as native-endian 16-bit words.
+    pub fn is_16_bit(&self) -> bool {
+        self.samples.depth == 16
+    }
+
+    /// Fill exactly one row. The last row verifies the zlib trailer and
+    /// rejects excess data before returning true. Subsequent calls return
+    /// false. Discard all rows on error, including already delivered rows.
+    pub fn read_row(&mut self, dst: &mut [u8]) -> Result<bool, Error> {
+        if self.left == 0 {
+            return Ok(false);
+        }
+        if dst.len() != self.line {
+            return Err(Invalid);
+        }
+        let mut input = self.input.take().ok_or(Invalid)?;
+        let mut tag = [0];
+        input.read_exact(&mut tag).map_err(|_| Invalid)?;
+        input.read_exact(&mut self.row).map_err(|_| Invalid)?;
+        unfilter(tag[0], &mut self.row, &self.prior, self.samples.bits().div_ceil(8))?;
+        self.samples.scatter(&self.row, 0, 1, self.width as usize, &mut Target::Bytes(dst))?;
+        if self.is_16_bit() && cfg!(target_endian = "little") {
+            for word in dst.as_chunks_mut::<2>().0 {
+                word.swap(0, 1);
+            }
+        }
+        std::mem::swap(&mut self.prior, &mut self.row);
+        if self.left == 1 {
+            input.finish_exact().map_err(|_| Invalid)?;
+        } else {
+            self.input = Some(input);
+        }
+        self.left -= 1;
+        Ok(true)
     }
 }
 
