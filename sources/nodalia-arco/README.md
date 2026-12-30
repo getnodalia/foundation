@@ -22,7 +22,8 @@ leaves it with a notch, flat cuts, and a square node for the dots.
 | `jamo.py`, `korean.py` | Nodalia Arco KR and Mono KR: the letters of Hangul drawn for the box each one gets in a syllable, and the 11,172 syllables made of them |
 | `korean_check.py` | A heavier Korean must keep every stroke apart and every eye open, as in the light one |
 | `arabic.py`, `arabic_font.py` | Nodalia Arco Arabic and Mono Arabic: the bodies of the letters in their four forms, then dots, marks, figures, joining and mark placement |
-| `arabic_check.py` | A heavier Arabic must keep every stroke, dot and eye of the light one, and every join must reach its neighbour |
+| `armenian.py`, `armenian_font.py` | Nodalia Arco Armenian and Mono Armenian, made of Arco's own stems, arches and bowls |
+| `arabic_check.py` | A heavier Arabic or Armenian must keep every stroke, dot and eye of the light one, and every Arabic join must reach its neighbour |
 | `spacing.py` | Side bearings and kerning, measured from the white between shapes |
 | `build.py` | Outlines to TrueType, names, metrics and OpenType features |
 | `check.py` | Checks on finished files: specks, direction, heights, figures, features |
@@ -92,6 +93,17 @@ One low, flat line of joining with Arco's pen, straight stems and square dots. A
 plus its dots, so letters that share a body share its drawing. In the Mono a form takes one cell: a wide one is
 drawn with the stem it will lose when it is narrowed, and a narrow one gets a longer join. Arabic, Persian and
 Kurdish are covered; Urdu, Pashto and Sindhi are not.
+
+## Armenian 1.000
+
+```sh
+python armenian_font.py hy                   # 12 files, about 20 seconds
+python arabic_check.py hy/*.ttf              # every letter, against the light one
+python install.py hy armenian
+```
+
+Most small letters are an n, an h or a u of Arco with a longer stem or a foot; the capitals are its U and the same
+shape turned over. In the Mono a letter wider than its cell is drawn with the stem it will lose, then narrowed.
 
 ## 1.230
 

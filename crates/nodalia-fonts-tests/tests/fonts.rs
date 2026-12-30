@@ -2124,3 +2124,70 @@ fn nodalia_arco_arabic_has_its_letters_and_forms_in_every_weight() {
         }
     }
 }
+
+const ARMENIAN_MANIFEST: &str = "fonts/nodalia-armenian-manifest.txt";
+
+/// The Armenian that stands behind Arco and Arco Mono: both cases, its own punctuation and the dram, in every
+/// weight, and one cell each in the Mono.
+#[test]
+fn nodalia_arco_armenian_has_both_cases_in_every_weight() {
+    let entries = optional_entries(ARMENIAN_MANIFEST);
+    let mut want = Vec::new();
+    for (family, dir, ps) in [
+        (
+            "Nodalia Arco Armenian",
+            "nodalia-arco-armenian",
+            "NodaliaArcoArmenian",
+        ),
+        (
+            "Nodalia Arco Mono Armenian",
+            "nodalia-arco-mono-armenian",
+            "NodaliaArcoMonoArmenian",
+        ),
+    ] {
+        for (weight, _) in ARCO_WEIGHTS {
+            want.push((
+                family.to_owned(),
+                weight.to_owned(),
+                format!("fonts/{dir}/{ps}-{weight}.ttf"),
+            ));
+        }
+    }
+    let got: Vec<_> = entries
+        .iter()
+        .map(|e| (e.family.clone(), e.style.clone(), e.file.clone()))
+        .collect();
+    assert_eq!(got, want);
+    for e in &entries {
+        assert_eq!(e.licence, "OFL-1.1");
+        assert!(!FONTS.iter().any(|f| f.family == e.family.as_str()));
+        let data = bytes_from_entry(e);
+        assert_eq!(
+            hex_digest(&Sha256::digest(&data)),
+            e.sha256,
+            "{}: the file changed",
+            e.file
+        );
+        let licence =
+            std::fs::read_to_string(nodalia_fonts_tests::repo_root().join(&e.licence_file))
+                .unwrap();
+        assert!(licence.contains("The Nodalia Project Authors"));
+        let font = FontRef::new(&data).unwrap();
+        let weight = ARCO_WEIGHTS.iter().find(|(w, _)| *w == e.style).unwrap().1;
+        assert_eq!(font.attributes().weight, Weight::new(weight), "{}", e.file);
+        let line = font.metrics(Size::unscaled(), LocationRef::default());
+        assert_eq!((line.ascent, line.descent), (970.0, -260.0), "{}", e.file);
+        let metrics = font.glyph_metrics(Size::unscaled(), LocationRef::default());
+        for c in ('Ա'..='Ֆ')
+            .chain('ՙ'..='՟')
+            .chain('ա'..='և')
+            .chain(['։', '֊', '֏'])
+        {
+            assert_glyph_outline(&font, &e.file, c);
+            if e.family == "Nodalia Arco Mono Armenian" {
+                let glyph = font.charmap().map(c).unwrap();
+                assert_eq!(metrics.advance_width(glyph), Some(600.0), "{}: {c}", e.file);
+            }
+        }
+    }
+}

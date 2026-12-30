@@ -203,6 +203,7 @@ const MANIFESTS: &[(&str, &[(&str, &str)])] = &[
   engine that shapes (`init`, `medi`, `fina`, `rlig`, `mark`); one that does not can ask for the presentation forms
   U+FE80 to U+FEFC, which are mapped. Latin and the common punctuation come from Arco. Urdu, Pashto and Sindhi need
   letters it does not have: keep the other Arabic face behind it.
+- **Armenian** is in `fonts/nodalia-armenian-manifest.txt`, the same way: 87 characters, no features needed.
 
 ## Optional native-only manifest
 

@@ -28,6 +28,7 @@ This library is meant to have the following:
 | `fonts/nodalia-manifest.txt` | Opt-in: Nodalia's own typefaces, Nodalia Arco, Técnica and Mono, 36 faces, same eight-field format. Not in `FONTS` or the embed payload. |
 | `fonts/nodalia-korean-manifest.txt` | Opt-in: Nodalia Arco KR and Mono KR, the Korean that stands behind Arco, 12 faces of about 570 KB. Not in `FONTS` or the embed payload. |
 | `fonts/nodalia-arabic-manifest.txt` | Opt-in: Nodalia Arco Arabic and Mono Arabic, the Arabic that stands behind Arco, 12 faces of about 32 KB. Not in `FONTS` or the embed payload. |
+| `fonts/nodalia-armenian-manifest.txt` | Opt-in: Nodalia Arco Armenian and Mono Armenian, the Armenian that stands behind Arco, 12 faces of about 10 KB. Not in `FONTS` or the embed payload. |
 | `sources/nodalia-arco` | The code that draws and builds them. |
 | `ATTRIBUTION.md` | Authors, pinned sources and licences. |
 | `crates/nodalia-fonts` | Rust: the default and opt-in Latin manifests as static tables, finding a checkout (`NODALIA_FONTS_DIR`), loading them, and `embed` / `embed-latin` features that compile the fonts in. |
@@ -104,6 +105,8 @@ family filter in its own build. The catalog and its hashes do not depend on any 
 | Nodalia Arco Mono KR | the six upright weights | The same behind Arco Mono, two cells wide | OFL-1.1 |
 | Nodalia Arco Arabic | the six upright weights | Arabic, Persian and Kurdish behind Arco and Técnica, with joined forms, vowel marks and both sets of figures | OFL-1.1 |
 | Nodalia Arco Mono Arabic | the six upright weights | The same behind Arco Mono: one cell a letter, two for lam with alef | OFL-1.1 |
+| Nodalia Arco Armenian | the six upright weights | Armenian behind Arco and Técnica: both cases, its punctuation and the dram sign | OFL-1.1 |
+| Nodalia Arco Mono Armenian | the six upright weights | The same behind Arco Mono, one cell a letter | OFL-1.1 |
 
 See [release notes](fonts/RELEASE.md) for native script coverage, the East Asian proofs, the Nodalia Emoji colour font and the build steps.
 

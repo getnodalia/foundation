@@ -31,6 +31,7 @@ for path in sorted(sys.argv[1:], key=lambda p: "Light" not in p):
     gs, hmtx, glyf = f.getGlyphSet(), f["hmtx"], f["glyf"]
     mono = "Mono" in path
     said = []
+    kinds = f["GDEF"].table.GlyphClassDef.classDefs if "GDEF" in f else {}
     for n in f.getGlyphOrder()[2:]:
         w = hmtx[n][0]
         if not getattr(glyf[n], "numberOfContours", 0):
@@ -44,7 +45,7 @@ for path in sorted(sys.argv[1:], key=lambda p: "Light" not in p):
         joins = (n.endswith((".medi", ".fina")), n.endswith((".medi", ".init")))
         if joins[0] and g.xMax < w or joins[1] and g.xMin > 0:
             said.append(n + " does not reach its neighbour")
-        if mono and w not in ((0,) if n in f["GDEF"].table.GlyphClassDef.classDefs and f["GDEF"].table.GlyphClassDef.classDefs[n] == 3 else (1200,) if n.startswith("lam_") else (600,)):
+        if mono and w not in ((0,) if kinds.get(n) == 3 else (1200,) if n.startswith("lam_") else (600,)):
             said.append("%s is %d wide" % (n, w))
     print(path.split("/")[-1], len(said), "; ".join(said)[:1500])
     bad += len(said)

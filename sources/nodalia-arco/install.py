@@ -2,7 +2,8 @@
 
     python install.py OUT_DIR           # Arco, Técnica and Mono, fonts/nodalia-manifest.txt
     python install.py OUT_DIR korean    # the Korean companions, fonts/nodalia-korean-manifest.txt
-    python install.py OUT_DIR arabic    # the Arabic ones, fonts/nodalia-arabic-manifest.txt"""
+    python install.py OUT_DIR arabic    # the Arabic ones, fonts/nodalia-arabic-manifest.txt
+    python install.py OUT_DIR armenian  # the Armenian ones, fonts/nodalia-armenian-manifest.txt"""
 import hashlib
 import shutil
 import sys
@@ -21,6 +22,7 @@ SETS = {
     "arco": (ARCO, "Latn,Cyrl,Grek,Hebr,Geor", "nodalia-manifest.txt"),
     "korean": ((("Nodalia Arco KR", "nodalia-arco-kr", "NodaliaArcoKR"), ("Nodalia Arco Mono KR", "nodalia-arco-mono-kr", "NodaliaArcoMonoKR")), "Hang", "nodalia-korean-manifest.txt"),
     "arabic": ((("Nodalia Arco Arabic", "nodalia-arco-arabic", "NodaliaArcoArabic"), ("Nodalia Arco Mono Arabic", "nodalia-arco-mono-arabic", "NodaliaArcoMonoArabic")), "Arab", "nodalia-arabic-manifest.txt"),
+    "armenian": ((("Nodalia Arco Armenian", "nodalia-arco-armenian", "NodaliaArcoArmenian"), ("Nodalia Arco Mono Armenian", "nodalia-arco-mono-armenian", "NodaliaArcoMonoArmenian")), "Armn", "nodalia-armenian-manifest.txt"),
 }
 WHICH = sys.argv[2] if len(sys.argv) > 2 else "arco"
 FAMILIES, SCRIPTS, MANIFEST = SETS[WHICH]
