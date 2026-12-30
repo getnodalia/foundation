@@ -129,7 +129,10 @@ impl Reader<'_> {
         // Built-in styles' behaviour (gallery, priority, visibility), written back as is.
         sheet.latent_styles = root.child("w:latentStyles").map(|l| l.to_xml()).filter(|x| x.len() <= MAX_LATENT_STYLES_XML);
         for s in root.children("w:style").take(10_000) {
-            let Some(raw_id) = s.attr("w:styleId").filter(|i| !i.is_empty()) else { continue };
+            // Some generators (SQL Server Reporting Services) write no `w:styleId` and refer to the
+            // style by its name, as Word accepts.
+            let named = || s.child_val("w:name").filter(|n| !n.is_empty() && !taken.iter().any(|t| t == n));
+            let Some(raw_id) = s.attr("w:styleId").filter(|i| !i.is_empty()).or_else(named) else { continue };
             let id = self.pc.style_id(raw_id);
             let kind = match s.attr("w:type").unwrap_or("paragraph") {
                 "character" => StyleKind::Character,
