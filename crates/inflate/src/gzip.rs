@@ -102,6 +102,12 @@ impl<R: Read> ZlibDecoder<R> {
     pub fn new(input: R) -> Self {
         Self(GzDecoder { check: Check::Zlib(1), ..GzDecoder::new(input) })
     }
+
+    /// Require exactly the expected output, a valid Adler checksum and no
+    /// further bytes (including buffered input) in the supplied record.
+    pub fn finish_exact(self) -> io::Result<()> {
+        self.0.finish_record("excess zlib data")
+    }
 }
 impl<R: Read> Read for ZlibDecoder<R> {
     fn read(&mut self, dst: &mut [u8]) -> io::Result<usize> {

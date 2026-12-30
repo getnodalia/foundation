@@ -1,0 +1,137 @@
+//! PNG conformance probes with explicit packed samples and filter residuals.
+use nodalia_inflate::crc32;
+use nodalia_raster::encode::{self, Color, Layout};
+use nodalia_raster::png::decode::{Decoder, Error};
+
+fn chunk(out: &mut Vec<u8>, name: &[u8; 4], body: &[u8]) {
+    out.extend_from_slice(&(body.len() as u32).to_be_bytes());
+    let start = out.len();
+    out.extend_from_slice(name);
+    out.extend_from_slice(body);
+    out.extend_from_slice(&crc32(&out[start..]).to_be_bytes());
+}
+
+fn header(w: u8, h: u8, depth: u8, kind: u8, interlace: u8) -> Vec<u8> {
+    let mut out = b"\x89PNG\r\n\x1a\n".to_vec();
+    chunk(&mut out, b"IHDR", &[0, 0, 0, w, 0, 0, 0, h, depth, kind, 0, 0, interlace]);
+    out
+}
+
+fn finish(mut out: Vec<u8>, data: &[u8]) -> Vec<u8> {
+    for b in data {
+        chunk(&mut out, b"IDAT", &[*b]);
+        chunk(&mut out, b"IDAT", &[]);
+    }
+    chunk(&mut out, b"IEND", &[]);
+    out
+}
+
+fn png(head: Vec<u8>, rows: &[u8]) -> Vec<u8> {
+    finish(head, &nodalia_zlib::compress(rows, 6))
+}
+
+fn pixels(bytes: &[u8]) -> Result<Vec<u8>, Error> {
+    Decoder::new(bytes, 1024, 4096)?.samples8()
+}
+
+#[test]
+fn filters_wrap_and_read_across_single_byte_chunks() {
+    let rows = [0, 255, 1, 1, 250, 10, 2, 7, 253, 3, 5, 7, 4, 0, 250];
+    // Average predicts 0 and 3. Paeth predicts 5 and 10.
+    let bytes = png(header(2, 5, 8, 0, 0), &rows);
+    assert_eq!(pixels(&bytes), Ok(vec![255, 1, 250, 4, 1, 1, 5, 10, 5, 4]));
+}
+
+#[test]
+fn adam7_restarts_prediction_even_with_missing_passes() {
+    // 3x3 grayscale, top-left then top-right, bottom even columns,
+    // odd columns, finally the complete middle row.
+    let bytes = png(header(3, 3, 8, 0, 1), &[2, 1, 2, 3, 2, 7, 9, 2, 2, 2, 6, 2, 4, 5, 6]);
+    assert_eq!(pixels(&bytes), Ok((1..=9).collect()));
+}
+
+#[test]
+fn packed_palette_ignores_padding_and_defaults_alpha() -> Result<(), Error> {
+    let mut head = header(3, 1, 2, 3, 0);
+    chunk(&mut head, b"PLTE", &[1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    chunk(&mut head, b"tRNS", &[0, 118]);
+    let bytes = png(head.clone(), &[0, 0b0001_1011]);
+    let reader = Decoder::new(&bytes, 3, 12)?;
+    assert_eq!(reader.dimensions(), (3, 1));
+    assert_eq!(reader.layout(), Layout::Rgba);
+    assert_eq!(reader.samples8()?, [1, 2, 3, 0, 4, 5, 6, 118, 7, 8, 9, 255]);
+    assert_eq!(pixels(&png(head, &[0, 0xff])), Err(Error::Invalid));
+    assert!(matches!(Decoder::new(&bytes, 3, 11), Err(Error::Limit)));
+    assert!(matches!(Decoder::new(&bytes, 2, 12), Err(Error::Limit)));
+    assert_eq!(reader.read_into(&mut [0; 11]), Err(Error::Invalid));
+    Ok(())
+}
+
+#[test]
+fn colour_keys_are_compared_at_original_precision() -> Result<(), Error> {
+    let mut head = header(3, 1, 2, 0, 0);
+    chunk(&mut head, b"tRNS", &[0, 1]);
+    assert_eq!(pixels(&png(head, &[0, 0b0110_1100]))?, [85, 0, 170, 255, 255, 255]);
+    let mut head = header(2, 1, 8, 2, 0);
+    chunk(&mut head, b"tRNS", &[0, 7, 0, 9, 0, 11]);
+    assert_eq!(pixels(&png(head, &[0, 7, 9, 11, 7, 9, 12]))?, [7, 9, 11, 0, 7, 9, 12, 255]);
+    let mut head = header(2, 1, 16, 0, 0);
+    chunk(&mut head, b"tRNS", &[1, 2]);
+    let bytes = png(head, &[0, 1, 2, 1, 3]);
+    let decoder = Decoder::new(&bytes, 2, 8)?;
+    assert_eq!(decoder.samples16()?, [258, 0, 259, 65535]);
+    let mut raw = [0; 8];
+    decoder.read_into(&mut raw)?;
+    assert_eq!(raw, [258u16, 0, 259, 65535].map(u16::to_ne_bytes).concat().as_slice());
+    Ok(())
+}
+
+#[test]
+fn native_layouts_survive_row_and_window_boundaries() -> Result<(), Error> {
+    for (layout, n) in [(Layout::Gray, 1), (Layout::GrayAlpha, 2), (Layout::Rgb, 3), (Layout::Rgba, 4)] {
+        let data: Vec<_> = (0..257 * 137 * n).map(|i| (i as u16).wrapping_mul(65521)).collect();
+        let bytes = encode::samples16(257, 137, layout, &data, Color::Untagged).map_err(|_| Error::Invalid)?;
+        let reader = Decoder::new(&bytes, 257 * 137, data.len() as u64 * 2)?;
+        assert_eq!(reader.layout(), layout);
+        assert!(reader.samples16()? == data);
+        assert_eq!(reader.samples8(), Err(Error::Invalid));
+    }
+    Ok(())
+}
+
+#[test]
+fn malformed_or_incomplete_images_never_return_partial_pixels() {
+    let head = header(1, 1, 8, 0, 0);
+    let bytes = png(head.clone(), &[0, 123]);
+    for end in 0..bytes.len() {
+        assert!(pixels(&bytes[..end]).is_err());
+    }
+    for rows in [&[0][..], &[5, 123], &[0, 123, 4]] {
+        assert!(pixels(&png(head.clone(), rows)).is_err());
+    }
+    let mut bad_crc = bytes.clone();
+    bad_crc[41] ^= 1;
+    assert!(pixels(&bad_crc).is_err());
+    let mut z = nodalia_zlib::compress(&[0, 123], 6);
+    z.push(1);
+    assert!(pixels(&finish(head.clone(), &z)).is_err());
+    z.pop();
+    let end = z.len() - 1;
+    z[end] ^= 1;
+    assert!(pixels(&finish(head, &z)).is_err());
+}
+
+#[test]
+fn chunk_order_and_extensions_are_not_silently_discarded() {
+    let mut head = header(1, 1, 8, 0, 0);
+    chunk(&mut head, b"IDAT", &[]);
+    chunk(&mut head, b"tEXt", b"A\0B");
+    assert_eq!(pixels(&png(head, &[0, 1])), Err(Error::Invalid));
+    let mut head = header(1, 1, 8, 0, 0);
+    chunk(&mut head, b"acTL", &[0, 0, 0, 1, 0, 0, 0, 0]);
+    assert_eq!(pixels(&png(head, &[0, 1])), Err(Error::Unsupported));
+    let mut head = header(1, 1, 8, 0, 0);
+    chunk(&mut head, b"iCCP", &[1, 0, 0]);
+    assert!(Decoder::new(&png(head, &[0, 1]), 1, 1).is_ok_and(|r| r.has_icc()));
+    assert_eq!(pixels(&png(header(1, 1, 4, 3, 0), &[0, 1])), Err(Error::Invalid));
+}
