@@ -108,3 +108,32 @@ fn packed_16_bit_masks_round_to_nearest_and_ignore_row_padding() -> Result<(), E
     assert!(matches!(Decoder::bmp(&b), Err(Error::Unsupported)));
     Ok(())
 }
+
+#[test]
+fn rle8_accepts_dword_padding_only_at_the_end_of_a_row() -> Result<(), Error> {
+    // ImageMagick writes the zero indices of a padded scanline as part of
+    // the RLE8 stream. They may share a run with the last visible pixel.
+    let stream = [2, 1, 2, 0, 0, 0, 3, 2, 1, 0, 0, 0, 0, 1];
+    let b = file(3, 2, 8, 1, &COLORS, &stream);
+    let expected = [2, 2, 2, 1, 1, 0].map(|i| COLORS[i].to_be_bytes());
+    assert_eq!(Decoder::bmp(&b)?.samples8(18)?, expected.iter().flat_map(|p| &p[1..]).copied().collect::<Vec<_>>());
+    // A run of zeros can split at the 255-pixel packet limit.
+    let split = file(253, 1, 8, 1, &COLORS, &[255, 0, 1, 0, 0, 0, 0, 1]);
+    let mut surface = [42; 253 * 4];
+    Decoder::bmp(&split)?.read_rgba8_into(&mut surface)?;
+    assert_eq!(surface, [[17, 34, 51, 255]; 253].as_flattened());
+    for bytes in [
+        &[4, 1, 0, 0, 0, 1][..], // nonzero overflow
+        &[5, 0, 0, 0, 0, 1],     // past the aligned width
+        &[4, 0, 0, 1],           // missing explicit end of line
+        &[4, 0, 1, 0, 0, 0, 0, 1],
+    ] {
+        let b = file(3, 1, 8, 1, &COLORS, bytes);
+        assert_eq!(Decoder::bmp(&b)?.check_payload(), Err(Error::Invalid));
+    }
+    for stream in [&[2, 0, 0, 0, 0, 1][..], &[2, 0, 2, 1, 0, 0, 0, 1]] {
+        let b = file(1, 1, 8, 1, &COLORS, stream);
+        assert_eq!(Decoder::bmp(&b)?.check_payload(), Err(Error::Invalid));
+    }
+    Ok(())
+}
