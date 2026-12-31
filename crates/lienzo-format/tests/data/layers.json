@@ -1,0 +1,169 @@
+{
+  "format_version": 1,
+  "generator": "lienzo-format 0.11.0",
+  "document": {
+    "id": 1,
+    "name": "layers.lie",
+    "size": {
+      "width": 24,
+      "height": 18
+    },
+    "resolution_dpi": 72.0,
+    "mode": "Rgb",
+    "depth": "U8",
+    "icc_profile": null,
+    "layers": [
+      {
+        "id": 2,
+        "name": "Background",
+        "visible": true,
+        "locks": {
+          "transparency": true,
+          "pixels": false,
+          "position": true,
+          "artboard": false,
+          "all": false
+        },
+        "blend": "Normal",
+        "opacity": 1.0,
+        "fill_opacity": 1.0,
+        "clipped": false,
+        "mask": null,
+        "vector_mask": null,
+        "effects": {
+          "enabled": true,
+          "items": [],
+          "psd_raw": null,
+          "reference": null
+        },
+        "label": "None",
+        "content": {
+          "kind": "raster",
+          "surface": {
+            "format": {
+              "mode": "Rgb",
+              "sample": "U8",
+              "alpha": true
+            },
+            "default": "00000000",
+            "tiles": [
+              {
+                "tx": 0,
+                "ty": 0,
+                "hash": "368a5bd4c1e39abe293d4706aa6507a48f214c4d8bfb905065431de0926a3de5"
+              }
+            ]
+          }
+        },
+        "psd_blocks": [],
+        "psd_id": null,
+        "fill_cache": null,
+        "link_group": null,
+        "video": null
+      },
+      {
+        "id": 3,
+        "name": "Azul [ñ]",
+        "visible": true,
+        "locks": {
+          "transparency": false,
+          "pixels": false,
+          "position": false,
+          "artboard": false,
+          "all": false
+        },
+        "blend": "Normal",
+        "opacity": 1.0,
+        "fill_opacity": 1.0,
+        "clipped": false,
+        "mask": null,
+        "vector_mask": null,
+        "effects": {
+          "enabled": true,
+          "items": [],
+          "psd_raw": null,
+          "reference": null
+        },
+        "label": "None",
+        "content": {
+          "kind": "raster",
+          "surface": {
+            "format": {
+              "mode": "Rgb",
+              "sample": "U8",
+              "alpha": true
+            },
+            "default": "00000000",
+            "tiles": []
+          }
+        },
+        "psd_blocks": [],
+        "psd_id": null,
+        "fill_cache": null,
+        "link_group": null,
+        "video": null
+      }
+    ],
+    "channels": [],
+    "guides": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "ruler_origin": [
+      0.0,
+      0.0
+    ],
+    "selection": null,
+    "metadata": {
+      "xmp": null,
+      "exif": null,
+      "psd_resources": [],
+      "psd_global_blocks": []
+    },
+    "global_light": {
+      "angle": 120.0,
+      "altitude": 30.0
+    },
+    "paths": [],
+    "work_path": null,
+    "clipping_path": null,
+    "quick_mask": null,
+    "patterns": [],
+    "color_table": null,
+    "duotone": null,
+    "layer_comps": [],
+    "last_applied_comp": null,
+    "last_document_state": null,
+    "variables": {
+      "defs": [],
+      "data_sets": [],
+      "active": null
+    },
+    "timeline": null,
+    "measurement": {
+      "scale": {
+        "pixel_length": 1.0,
+        "logical_length": 1.0,
+        "units": "pixels"
+      },
+      "count_groups": [],
+      "active_count_group": 0,
+      "ruler": null
+    },
+    "notes": [],
+    "text_styles": {
+      "character": [],
+      "paragraph": [],
+      "basic": {
+        "id": 0,
+        "name": "Basic Paragraph",
+        "para_attrs": {},
+        "char_attrs": {}
+      },
+      "psd_raw": null
+    }
+  },
+  "thumbnail": "thumb.png",
+  "composite": "composite/preview.png",
+  "full_composite": "composite/full.png"
+}

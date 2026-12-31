@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "generator": "nodalia-lienzo-format 0.1.0",
+  "document": {
+    "name": "Viñeta \"[azul, índigo]\" \\ ☀",
+    "tiles": [
+      {
+        "tx": -8,
+        "ty": 2,
+        "hash": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "tx": 0,
+        "ty": -1,
+        "hash": "b11bb11bb11bb11bb11bb11bb11bb11bb11bb11bb11bb11bb11bb11bb11bb11b"
+      }
+    ]
+  },
+  "thumbnail": "thumb.png",
+  "composite": null
+}
