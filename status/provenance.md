@@ -152,10 +152,10 @@ que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pr
 
 | Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-30) |
 | --- | --- | --- | --- |
-| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 144 de 156 casos de los niveles 1 a 11 (de 12) de la escalera de pruebas de Torno (2026-12-30) |
+| `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 160 de 170 casos de la escalera de pruebas de Torno (2026-12-31) |
 | Lectura STEP de `solidcore` y `cadmpeg` | `nodalia-step` (Torno, `crates/step`) | Torno, Vortia | Sin conectar; lee los archivos de prueba de Torno y el sólido de 32 de los 33 del NIST (el otro solo tiene malla); no mide volúmenes con caras de forma libre (2026-12-30) |
 | `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
-| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Lee de R2000 a R2018 (faltan tablas, multidirectrices, sólidos, versiones anteriores a R2000 y la escritura); contrastado con la especificación ODA y con archivos públicos; sin conectar (2026-12-30) |
+| `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Conectado en Forja (`next`) para leer: se usa cuando cubre el archivo entero (17 de 84 archivos públicos) y si no, sigue el antiguo. Lee de R2000 a R2018; faltan cotas asociativas, tablas, multidirectrices, objetos mecánicos, sólidos, versiones anteriores a R2000 y la escritura (2026-12-31) |
 | `indd` (InDesign) | por crear | Pliego | Pendiente |
 | `egui`, el motor de interfaz (oleada 4) | NodUI | Las apps con interfaz egui | En desarrollo |
 
