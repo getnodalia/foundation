@@ -1,7 +1,18 @@
-//! Windows uncompressed scanlines. Never infer opacity from the high
+//! Windows scanlines and indexed runs. Never infer opacity from the high
 //! byte of BI_RGB. Profiles and unusual masks stay with the host reader.
 use super::{Decoder, Error, Layout, Source};
 use Error::{Invalid, Limit, Unsupported};
+
+mod rle;
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Encoding {
+    Plain,
+    Rgba,
+    Rgb555,
+    Rgb565,
+    Rle(usize),
+}
 
 pub(super) struct Bitmap<'a> {
     bytes: &'a [u8],
@@ -9,7 +20,7 @@ pub(super) struct Bitmap<'a> {
     stride: usize,
     top_down: bool,
     bits: u16,
-    alpha: bool,
+    encoding: Encoding,
     table: &'a [u8],
 }
 
@@ -37,18 +48,25 @@ pub(super) fn parse(b: &[u8]) -> Result<Decoder<'_>, Error> {
     }
     let height = signed.unsigned_abs();
     let bits = short(28)?;
-    let alpha = match (bits, word(30)?) {
-        (1 | 4 | 8 | 24 | 32, 0) => false,
-        (32, 3) => {
+    let encoding = match (bits, word(30)?) {
+        (1 | 4 | 8 | 24 | 32, 0) => Encoding::Plain,
+        (16, 0) => Encoding::Rgb555,
+        (8, 1) | (4, 2) => {
+            if signed < 0 {
+                return Err(Invalid);
+            }
+            Encoding::Rle(word(34)? as usize)
+        }
+        (16 | 32, 3) => {
             if dib == 40 {
                 end += 12;
             }
-            if [word(54)?, word(58)?, word(62)?] != [0xff0000, 0xff00, 0xff] {
-                return Err(Unsupported);
-            }
-            match if dib >= 56 { word(66)? } else { 0 } {
-                0 => false,
-                0xff000000 => true,
+            let alpha = if dib >= 56 { word(66)? } else { 0 };
+            match (bits, word(54)?, word(58)?, word(62)?, alpha) {
+                (16, 0x7c00, 0x03e0, 0x001f, 0) => Encoding::Rgb555,
+                (16, 0xf800, 0x07e0, 0x001f, 0) => Encoding::Rgb565,
+                (32, 0xff0000, 0xff00, 0xff, 0) => Encoding::Plain,
+                (32, 0xff0000, 0xff00, 0xff, 0xff000000) => Encoding::Rgba,
                 _ => return Err(Unsupported),
             }
         }
@@ -71,8 +89,8 @@ pub(super) fn parse(b: &[u8]) -> Result<Decoder<'_>, Error> {
         return Err(Invalid);
     }
     let stride = usize::try_from((u64::from(width) * u64::from(bits)).div_ceil(32) * 4).map_err(|_| Limit)?;
-    let source = Source::Bmp(Bitmap { bytes: b, offset, stride, top_down: signed < 0, bits, alpha, table });
-    Ok(Decoder { width, height, layout: if alpha { Layout::Rgba } else { Layout::Rgb }, source })
+    let source = Source::Bmp(Bitmap { bytes: b, offset, stride, top_down: signed < 0, bits, encoding, table });
+    Ok(Decoder { width, height, layout: if encoding == Encoding::Rgba { Layout::Rgba } else { Layout::Rgb }, source })
 }
 
 impl<'a> Bitmap<'a> {
@@ -80,12 +98,22 @@ impl<'a> Bitmap<'a> {
         (!self.table.is_empty()).then(|| self.table.as_chunks::<4>().0.iter().map(|&[b, g, r, _]| [r, g, b]).collect())
     }
 
-    pub(super) fn extent(&self, height: u32) -> Result<&'a [u8], Error> {
+    pub(super) fn check_payload(&self, width: u32, height: u32) -> Result<(), Error> {
+        if let Encoding::Rle(size) = self.encoding {
+            return self.rle(width, height, size)?.check();
+        }
+        self.extent(height).map(|_| ())
+    }
+
+    fn extent(&self, height: u32) -> Result<&'a [u8], Error> {
         let length = self.stride.checked_mul(height as usize).ok_or(Limit)?;
         self.bytes.get(self.offset..).and_then(|b| b.get(..length)).ok_or(Invalid)
     }
 
     pub(super) fn read(&self, width: u32, height: u32, channels: usize, out: &mut [u8]) -> Result<(), Error> {
+        if let Encoding::Rle(size) = self.encoding {
+            return self.rle(width, height, size)?.read(channels, out);
+        }
         let bytes = self.extent(height)?;
         let mut lines = bytes.chunks_exact(self.stride);
         let table = self.table.as_chunks::<4>().0;
@@ -97,7 +125,19 @@ impl<'a> Bitmap<'a> {
                 }
             } else if self.bits == 32 && channels == 4 {
                 for (p, &[b, g, r, a]) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<4>().0) {
-                    *p = [r, g, b, if self.alpha { a } else { 255 }];
+                    *p = [r, g, b, if self.encoding == Encoding::Rgba { a } else { 255 }];
+                }
+            } else if self.bits == 16 {
+                let six = self.encoding == Encoding::Rgb565;
+                for (p, &pair) in row.chunks_exact_mut(channels).zip(line.as_chunks::<2>().0) {
+                    let value = u16::from_le_bytes(pair);
+                    let five = |v: u16| (((v & 31) * 255 + 15) / 31) as u8;
+                    let r = five(value >> if six { 11 } else { 10 });
+                    let g = if six { ((((value >> 5) & 63) * 255 + 31) / 63) as u8 } else { five(value >> 5) };
+                    p[..3].copy_from_slice(&[r, g, five(value)]);
+                    if channels == 4 {
+                        p[3] = 255;
+                    }
                 }
             } else if self.bits >= 24 {
                 for (p, src) in row.chunks_exact_mut(channels).zip(line.chunks_exact(usize::from(self.bits / 8))) {
