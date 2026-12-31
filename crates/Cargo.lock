@@ -571,6 +571,15 @@ name = "nodalia-inflate"
 version = "1.0.0"
 
 [[package]]
+name = "nodalia-lienzo-format"
+version = "1.0.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "nodalia-pluma-format"
 version = "1.0.0"
 dependencies = [

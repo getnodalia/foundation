@@ -1,0 +1,16 @@
+[package]
+name = "nodalia-lienzo-format"
+description = "Bounded Lienzo manifest decoding, upgrades and bundle entry names"
+edition.workspace = true
+rust-version.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["unbounded_depth"] }
+thiserror = "2"
