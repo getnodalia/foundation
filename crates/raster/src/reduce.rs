@@ -61,6 +61,23 @@ pub fn triangle_rgba8(data: &[u8], from: (u32, u32), to: (u32, u32)) -> Result<V
     }
     let mut row = reserved(stride)?;
     row.resize(stride, 0.0f32);
+    let write = columns(w, nw)?;
+    for y in 0..nh {
+        row.fill(0.0);
+        for (src, weight) in taps(y, h, nh) {
+            let start = src * stride;
+            for (dst, &sample) in row.iter_mut().zip(&data[start..start + stride]) {
+                *dst += f32::from(sample) * weight;
+            }
+        }
+        write(&row, &mut out);
+    }
+    Ok(out)
+}
+
+// Compute the horizontal weights once. Keep exactly the same order of
+// accumulation and rounding for resident pixels and streamed PNG rows.
+fn columns(w: u32, nw: u32) -> Result<impl Fn(&[f32], &mut Vec<u8>), Error> {
     // Each input centre contributes to at most two neighbouring columns
     // (allow extra taps at rounded boundaries).
     let mut columns = reserved(nw as usize + 1)?;
@@ -73,14 +90,7 @@ pub fn triangle_rgba8(data: &[u8], from: (u32, u32), to: (u32, u32)) -> Result<V
         }
         columns.push(weights.len());
     }
-    for y in 0..nh {
-        row.fill(0.0);
-        for (src, weight) in taps(y, h, nh) {
-            let start = src * stride;
-            for (dst, &sample) in row.iter_mut().zip(&data[start..start + stride]) {
-                *dst += f32::from(sample) * weight;
-            }
-        }
+    Ok(move |row: &[f32], out: &mut Vec<u8>| {
         let pixels = row.as_chunks::<4>().0;
         for pair in columns.windows(2) {
             let mut value = [0.0f32; 4];
@@ -91,11 +101,75 @@ pub fn triangle_rgba8(data: &[u8], from: (u32, u32), to: (u32, u32)) -> Result<V
             }
             out.extend_from_slice(&value.map(|v| v.round() as u8));
         }
-    }
-    Ok(out)
+    })
 }
 
 use crate::png::decode::{Error as DecodeError, Rows};
+
+/// Apply [triangle_rgba8] while reading a fresh, non-interlaced PNG.
+/// Keep straight RGBA channels and consume every row, including the final
+/// stream check. Scratch space is proportional to the width, not the height.
+pub fn triangle_png_rgba8<B: AsRef<[u8]>>(mut rows: Rows<B>, to: (u32, u32)) -> Result<Vec<u8>, DecodeError> {
+    use DecodeError::{Invalid, Limit};
+    use std::collections::VecDeque;
+
+    let (w, h) = rows.dimensions();
+    let (nw, nh) = to;
+    check((w, h), to).map_err(|e| if e == Error::Geometry { Invalid } else { Limit })?;
+    let len = (nw as usize * 4).checked_mul(nh as usize).ok_or(Limit)?;
+    let mut out = reserved(len).map_err(|_| Limit)?;
+    if (w, h) == to {
+        out.resize(len, 0);
+        for dst in out.chunks_exact_mut(w as usize * 4) {
+            if !rows.read_rgba8(dst)? {
+                return Err(Invalid);
+            }
+        }
+        return Ok(out);
+    }
+
+    let stride = w as usize * 4;
+    let mut src = reserved(stride).map_err(|_| Limit)?;
+    src.resize(stride, 0);
+    let write = columns(w, nw).map_err(|_| Limit)?;
+    // A source row normally contributes to one or two output rows.
+    // Follow the exact nonzero taps, including rounded edges at large sizes.
+    let mut windows = (0..nh).map(|y| taps(y, h, nh).peekable()).peekable();
+    let mut active = VecDeque::new();
+    let mut pool = Vec::<Vec<f32>>::new();
+    for y in 0..h as usize {
+        if !rows.read_rgba8(&mut src)? {
+            return Err(Invalid);
+        }
+        while windows.peek_mut().is_some_and(|t| t.peek().is_some_and(|&(j, _)| j == y)) {
+            let mut row = match pool.pop() {
+                Some(row) => row,
+                None => reserved(stride).map_err(|_| Limit)?,
+            };
+            row.clear();
+            row.resize(stride, 0.0);
+            active.push_back((windows.next().ok_or(Invalid)?, row));
+        }
+        for (window, row) in &mut active {
+            let (j, weight) = window.next().ok_or(Invalid)?;
+            if j != y {
+                return Err(Invalid);
+            }
+            for (dst, &sample) in row.iter_mut().zip(&src) {
+                *dst += f32::from(sample) * weight;
+            }
+        }
+        while active.front_mut().is_some_and(|(t, _)| t.peek().is_none()) {
+            let (_, row) = active.pop_front().ok_or(Invalid)?;
+            write(&row, &mut out);
+            pool.push(row);
+        }
+    }
+    if out.len() != len {
+        return Err(Invalid);
+    }
+    Ok(out)
+}
 
 // Assign each source pixel to the output cell containing its top-left
 // corner. Round each boundary once, sharing it between adjacent cells.

@@ -65,3 +65,40 @@ fn an_exact_block_boundary_never_counts_a_pixel_twice() -> Result<(), DecodeErro
     assert_eq!(result.iter().filter(|&&c| c != 0).count(), 1);
     Ok(())
 }
+
+#[test]
+fn streamed_triangles_match_resident_rgba_at_uneven_edges() -> Result<(), DecodeError> {
+    use nodalia_raster::{png::decode::Decoder, reduce::triangle_png_rgba8};
+    for (w, h) in [(1, 13), (11, 1), (7, 9), (19, 31), (257, 3), (3, 257)] {
+        for (layout, channels) in [(Layout::Gray, 1), (Layout::GrayAlpha, 2), (Layout::Rgb, 3), (Layout::Rgba, 4)] {
+            let data = (0..w * h * channels).map(|i| ((i * 1171) ^ (i / 3)) as u16).collect::<Vec<_>>();
+            let bytes = data.iter().map(|&v| v as u8).collect::<Vec<_>>();
+            for file in [encode::samples8(w, h, layout, &bytes, Color::Untagged), encode::samples16(w, h, layout, &data, Color::Untagged)] {
+                let b = file.map_err(|_| DecodeError::Invalid)?;
+                let pixels = Decoder::new(&b, 1000, 8000)?.rgba8(4000)?;
+                for to in [(w, h), (1, 1), (w, 1), (1, h), (w.div_ceil(2), h.div_ceil(3)), ((w - 1).max(1), (h - 1).max(1))] {
+                    let expected = triangle_rgba8(&pixels, (w, h), to).map_err(|_| DecodeError::Invalid)?;
+                    assert_eq!(triangle_png_rgba8(Rows::progressive(&b, 1000, 8000)?, to)?, expected, "{w}x{h} to {to:?}");
+                }
+            }
+        }
+    }
+    Ok(())
+}
+
+#[test]
+fn streamed_triangles_check_geometry_and_do_not_return_partial_output() -> Result<(), DecodeError> {
+    use nodalia_raster::reduce::triangle_png_rgba8;
+    let mut file = encode::samples8(4, 8, Layout::Gray, &[42; 32], Color::Untagged).map_err(|_| DecodeError::Invalid)?;
+    let fresh = || Rows::progressive(file.as_slice(), 32, 32);
+    for to in [(0, 1), (3, 0), (5, 1), (2, 9)] {
+        assert_eq!(triangle_png_rgba8(fresh()?, to), Err(DecodeError::Invalid));
+    }
+    let mut partial = fresh()?;
+    partial.read_row(&mut [0; 4])?;
+    assert_eq!(triangle_png_rgba8(partial, (1, 1)), Err(DecodeError::Invalid));
+    let end = file.len() - 13;
+    file[end] ^= 1;
+    assert!(Rows::progressive(file, 32, 32).and_then(|r| triangle_png_rgba8(r, (1, 1))).is_err());
+    Ok(())
+}
