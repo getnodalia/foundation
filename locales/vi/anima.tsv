@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Đã thêm một điểm. {undo} để hoàn tác.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Đã thêm gợi ý hình dạng {letter}: kéo nó lên một cạnh ở đây, rồi lên cạnh tương ứng ở khung khóa cuối của tween.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Đã thêm ký hiệu đồ họa “{name}” vào Thư viện. Kéo lên sân khấu để đặt.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Đã thêm: menu sẽ khởi động AppImage này và mở các tệp .anima, .fla và .xfl của bạn
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Đã thêm: menu sẽ khởi động AppImage này và mở các tệp .ani, .fla và .xfl của bạn
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Thêm vào giữa khung nhìn, trên lớp đang hoạt động (Enter, hoặc kéo lên sân khấu)
 	Adds the brushes in a brush set file to yours	Thêm các cọ trong tệp bộ cọ vào của bạn
 	Adjust Color	Điều chỉnh màu
@@ -1729,7 +1729,7 @@
 	Start	Bắt đầu
 	Start Screen	Màn hình khởi động
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Bắt đầu một xương bên trong hình, hoặc trên một thể hiện ký hiệu và kéo đến thể hiện mà nó di chuyển.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Khởi động từ menu như mọi ứng dụng khác, và mở tệp .anima, .fla và .xfl bằng cách nhấp đúp. Chỉ thư mục dữ liệu của bạn thay đổi; Tùy chọn › Giới thiệu sẽ gỡ bỏ nó.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Khởi động từ menu như mọi ứng dụng khác, và mở tệp .ani, .fla và .xfl bằng cách nhấp đúp. Chỉ thư mục dữ liệu của bạn thay đổi; Tùy chọn › Giới thiệu sẽ gỡ bỏ nó.
 	Starting the graphics card…	Đang khởi động card đồ họa…
 	Starting…	Đang khởi động…
 	Startup	Khởi động
@@ -2245,8 +2245,8 @@
 	Ánima document	Tài liệu Ánima
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima là ứng dụng của Nodalia. Phần mềm tự do theo giấy phép MIT hoặc Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima là phần mềm tự do: MIT HOẶC Apache-2.0, tùy bạn chọn.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima nằm trong menu ứng dụng của bạn và mở các tệp .anima, .fla và .xfl. Tùy chọn › Giới thiệu sẽ gỡ nó.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima mở các tài liệu .anima, .fla và .xfl, đồng thời nhập bản vẽ SVG, ảnh PNG và JPEG, cùng âm thanh WAV, Ogg và MP3
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima nằm trong menu ứng dụng của bạn và mở các tệp .ani, .fla và .xfl. Tùy chọn › Giới thiệu sẽ gỡ nó.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima mở các tài liệu .ani, .fla và .xfl, đồng thời nhập bản vẽ SVG, ảnh PNG và JPEG, cùng âm thanh WAV, Ogg và MP3
 	Ánima opens one document at a time; drop the others on their own	Ánima mở một tài liệu tại một thời điểm; hãy thả các tài liệu khác vào cửa sổ riêng
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima thử cách tốt nhất cho máy tính này trước, và cách tiếp theo nếu cách đó không hoạt động.
 	Ánima {version}	Ánima {version}

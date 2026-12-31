@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	წერტილი დაემატა. {undo} გასაუქმებლად.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	დაემატა ფორმის მინიშნება {letter}: ჩავლეთ ამ კიდეზე, შემდეგ შუალედური კადრის ბოლო საკვანძო კადრზე შესაბამის კიდეზე.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	გრაფიკული სიმბოლო „{name}“ დაემატა ბიბლიოთეკაში. ჩავლეთ სცენაზე მის განსათავსებლად.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	დამატებულია: მენიუ ამ AppImage-ს ხსნის და თქვენს .anima, .fla და .xfl ფაილებს აღებს
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	დამატებულია: მენიუ ამ AppImage-ს ხსნის და თქვენს .ani, .fla და .xfl ფაილებს აღებს
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	დაამატებს ხედვის ცენტრში, აქტიურ ფენაზე (Enter, ან ჩაათრიეთ სცენაზე)
 	Adds the brushes in a brush set file to yours	ფუნჯების ნაკრების ფაილიდან ფუნჯებს თქვენს ფუნჯებში დაამატებს
 	Adjust Color	ფერის მორგება
@@ -1729,7 +1729,7 @@
 	Start	დასაწყისი
 	Start Screen	საწყისი ეკრანი
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	დაიწყეთ ძვალი ფიგურის შიგნით, ან სიმბოლოს ინსტანციაზე და გადაათრიეთ ინსტანციამდე, რომელსაც ის გადაადგილებს.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	დაიწყეთ მენიუდან, როგორც ნებისმიერი აპლიკაცია, და .anima, .fla და .xfl ფაილები გახსენით ორჯერ დაწკაპუნებით. იცვლება მხოლოდ თქვენი მონაცემთა საქაღალდე; პარამეტრები › შესახებ მას ისევ შლის.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	დაიწყეთ მენიუდან, როგორც ნებისმიერი აპლიკაცია, და .ani, .fla და .xfl ფაილები გახსენით ორჯერ დაწკაპუნებით. იცვლება მხოლოდ თქვენი მონაცემთა საქაღალდე; პარამეტრები › შესახებ მას ისევ შლის.
 	Starting the graphics card…	გრაფიკული ბარათის გაშვება…
 	Starting…	გაშვება…
 	Startup	გაშვება
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima დოკუმენტი
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima არის Nodalia-ს აპლიკაცია. თავისუფალი პროგრამული უზრუნველყოფა MIT ან Apache 2.0 ლიცენზიით.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima თავისუფალი პროგრამული უზრუნველყოფაა: MIT ან Apache-2.0, თქვენი არჩევით.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima თქვენს აპლიკაციების მენიუშია და ხსნის .anima, .fla და .xfl ფაილებს. პარამეტრები › შესახებ მას შლის.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima ხსნის .anima, .fla და .xfl დოკუმენტებს და შემოაქვს SVG ნახატებს, PNG და JPEG სურათებს, და WAV, Ogg და MP3 ხმებს
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima თქვენს აპლიკაციების მენიუშია და ხსნის .ani, .fla და .xfl ფაილებს. პარამეტრები › შესახებ მას შლის.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima ხსნის .ani, .fla და .xfl დოკუმენტებს და შემოაქვს SVG ნახატებს, PNG და JPEG სურათებს, და WAV, Ogg და MP3 ხმებს
 	Ánima opens one document at a time; drop the others on their own	Ánima ერთდროულად ერთ დოკუმენტს ხსნის; დანარჩენები ცალ-ცალკე ჩააგდეთ
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima პირველ რიგში ამ კომპიუტერისთვის საუკეთესო გზას ცდის, თუ გზა არ მუშაობს, შემდეგს.
 	Ánima {version}	Ánima {version}

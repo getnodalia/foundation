@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Přidán bod. {undo} zpět.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Přidána nápověda tvaru {letter}: přetáhněte ji sem na hranu a potom na odpovídající hranu v posledním klíčovém snímku tweenu.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Grafický symbol „{name}“ byl přidán do knihovny. Přetažením na jeviště ho umístíte.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Přidáno: nabídka spouští tento AppImage a otevírá soubory .anima, .fla a .xfl
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Přidáno: nabídka spouští tento AppImage a otevírá soubory .ani, .fla a .xfl
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Přidá ho doprostřed zobrazení na aktivní vrstvu (Enter, nebo ho přetáhněte na jeviště)
 	Adds the brushes in a brush set file to yours	Přidá štětce ze souboru sady štětců k vašim
 	Adjust Color	Upravit barvu
@@ -1729,7 +1729,7 @@
 	Start	Začátek
 	Start Screen	Úvodní obrazovka
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Začněte kost uvnitř tvaru, nebo na instanci symbolu, a přetáhněte ji na instanci, kterou má pohybovat.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Spusťte ji z nabídky jako každou aplikaci a soubory .anima, .fla a .xfl otevírejte dvojklikem. Mění se jen vaše datová složka; Předvolby › O aplikaci ji zase odstraní.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Spusťte ji z nabídky jako každou aplikaci a soubory .ani, .fla a .xfl otevírejte dvojklikem. Mění se jen vaše datová složka; Předvolby › O aplikaci ji zase odstraní.
 	Starting the graphics card…	Spouštění grafické karty…
 	Starting…	Spouštění…
 	Startup	Spuštění
@@ -2245,8 +2245,8 @@
 	Ánima document	Dokument Ánimy
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima je aplikace Nodalia. Svobodný software pod licencí MIT nebo Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima je svobodný software: MIT NEBO Apache-2.0, podle vaší volby.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima je v nabídce aplikací a otevírá soubory .anima, .fla a .xfl. Předvolby › O aplikaci ji odstraní.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima otevírá dokumenty .anima, .fla a .xfl a importuje kresby SVG, obrázky PNG a JPEG a zvuky WAV, Ogg a MP3
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima je v nabídce aplikací a otevírá soubory .ani, .fla a .xfl. Předvolby › O aplikaci ji odstraní.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima otevírá dokumenty .ani, .fla a .xfl a importuje kresby SVG, obrázky PNG a JPEG a zvuky WAV, Ogg a MP3
 	Ánima opens one document at a time; drop the others on their own	Ánima otevírá jeden dokument najednou; ostatní pusťte zvlášť
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima nejprve zkusí nejlepší způsob pro tento počítač a pokud nefunguje, zkusí další.
 	Ánima {version}	Ánima {version}

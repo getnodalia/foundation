@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Punt toegevoegd. {undo} om ongedaan te maken.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Vormhint {letter} toegevoegd: sleep hem hier op een rand en daarna op de overeenkomstige rand op het laatste sleutelframe van de tussenframes.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Grafisch symbool “{name}” aan de Bibliotheek toegevoegd. Sleep het naar het podium om het te plaatsen.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Toegevoegd: het menu start deze AppImage en opent je .anima-, .fla- en .xfl-bestanden
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Toegevoegd: het menu start deze AppImage en opent je .ani-, .fla- en .xfl-bestanden
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Voegt het toe in het midden van de weergave, op de actieve laag (Enter, of sleep het naar het podium)
 	Adds the brushes in a brush set file to yours	Voegt de kwasten uit een kwastenset-bestand toe aan de jouwe
 	Adjust Color	Kleur aanpassen
@@ -1729,7 +1729,7 @@
 	Start	Start
 	Start Screen	Startscherm
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Start een bot in een vorm, of op een symboolinstantie en sleep naar de instantie die het verplaatst.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Start het vanuit het menu zoals elke app, en open .anima-, .fla- en .xfl-bestanden door er dubbel op te klikken. Alleen je eigen gegevensmap verandert; Voorkeuren › Over verwijdert het weer.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Start het vanuit het menu zoals elke app, en open .ani-, .fla- en .xfl-bestanden door er dubbel op te klikken. Alleen je eigen gegevensmap verandert; Voorkeuren › Over verwijdert het weer.
 	Starting the graphics card…	Grafische kaart starten…
 	Starting…	Starten…
 	Startup	Opstarten
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima-document
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima is een Nodalia-app. Vrije software onder de MIT- of Apache 2.0-licentie.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima is vrije software: MIT OR Apache-2.0, naar keuze.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima staat in je programmamenu en opent .anima-, .fla- en .xfl-bestanden. Voorkeuren › Over verwijdert het weer.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima opent .anima-, .fla- en .xfl-documenten, en importeert SVG-tekeningen, PNG- en JPEG-afbeeldingen, en WAV-, Ogg- en MP3-geluiden
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima staat in je programmamenu en opent .ani-, .fla- en .xfl-bestanden. Voorkeuren › Over verwijdert het weer.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima opent .ani-, .fla- en .xfl-documenten, en importeert SVG-tekeningen, PNG- en JPEG-afbeeldingen, en WAV-, Ogg- en MP3-geluiden
 	Ánima opens one document at a time; drop the others on their own	Ánima opent één document tegelijk; zet de andere elk in hun eigen venster
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima probeert eerst de beste manier voor deze computer, en de volgende als een manier niet werkt.
 	Ánima {version}	Ánima {version}

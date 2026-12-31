@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	נוספה נקודה. {undo} לביטול.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	נוסף רמז הצורה {letter}: גרור אותו לקצה כאן, ואז לקצה התואם בפריים המפתח האחרון של המעבר.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	הסמל הגרפי “{name}” נוסף לספרייה. גרור אותו לבמה כדי למקם אותו.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	נוסף: התפריט מפעיל את קובץ ה-AppImage הזה, והוא פותח את קבצי .anima ,.fla ו-.xfl שלך
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	נוסף: התפריט מפעיל את קובץ ה-AppImage הזה, והוא פותח את קבצי .ani ,.fla ו-.xfl שלך
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	מוסיף אותו במרכז התצוגה, בשכבה הפעילה (Enter, או גרור אותו לבמה)
 	Adds the brushes in a brush set file to yours	מוסיף לשלך את המברשות שבקובץ סט המברשות
 	Adjust Color	התאמת צבע
@@ -1729,7 +1729,7 @@
 	Start	התחל
 	Start Screen	מסך התחלה
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	התחל עצם בתוך צורה, או על מופע סמל וגרור למופע שהיא מזיזה.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	הפעל אותו מהתפריט כמו כל יישום, ופתח קבצי .anima .fla ו.xfl בלחיצה כפולה עליהם. רק תיקיית הנתונים שלך משתנה; העדפות › אודות מסירה אותה שוב.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	הפעל אותו מהתפריט כמו כל יישום, ופתח קבצי .ani .fla ו.xfl בלחיצה כפולה עליהם. רק תיקיית הנתונים שלך משתנה; העדפות › אודות מסירה אותה שוב.
 	Starting the graphics card…	מפעיל את כרטיס הגרפיקה…
 	Starting…	מתחיל…
 	Startup	הפעלה
@@ -2245,8 +2245,8 @@
 	Ánima document	מסמך Ánima
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima הוא יישום של Nodalia. תוכנה חופשית ברישיון MIT או Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima היא תוכנה חופשית: MIT או Apache-2.0, לפי בחירתך.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima נמצא בתפריט היישומים שלך, ופותח קבצי .anima .fla ו.xfl. העדפות › אודות מסירה אותו.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima פותח מסמכי .anima .fla ו.xfl, ומייבא ציורי SVG, תמונות PNG ו־JPEG, וצלילי WAV, Ogg ו־MP3
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima נמצא בתפריט היישומים שלך, ופותח קבצי .ani .fla ו.xfl. העדפות › אודות מסירה אותו.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima פותח מסמכי .ani .fla ו.xfl, ומייבא ציורי SVG, תמונות PNG ו־JPEG, וצלילי WAV, Ogg ו־MP3
 	Ánima opens one document at a time; drop the others on their own	Ánima פותח מסמך אחד בכל פעם; שחרר את האחרים כל אחד בנפרד
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima מנסה קודם את הדרך הטובה ביותר למחשב הזה, ואת הבאה אם דרך לא עובדת.
 	Ánima {version}	Ánima {version}

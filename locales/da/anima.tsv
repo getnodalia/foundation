@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Tilføjede et punkt. {undo} for at fortryde.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Tilføjede formhint {letter}: træk det hen på en kant her og derefter hen på den tilsvarende kant på mellemtoningens sidste nøglebillede.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Føjede det grafiske symbol “{name}” til biblioteket. Træk det til lærredet for at placere det.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Tilføjet: menuen starter denne AppImage, og den åbner dine .anima-, .fla- og .xfl-filer
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Tilføjet: menuen starter denne AppImage, og den åbner dine .ani-, .fla- og .xfl-filer
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Tilføjer det i midten af visningen, på det aktive lag (Enter, eller træk det hen på lærredet)
 	Adds the brushes in a brush set file to yours	Føjer penselsætfilens pensler til dine
 	Adjust Color	Juster farve
@@ -1729,7 +1729,7 @@
 	Start	Start
 	Start Screen	Startskærm
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Start et ben inde i en form, eller på en symbolinstans, og træk til den instans, det flytter.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Start den fra menuen som enhver app, og åbn .anima-, .fla- og .xfl-filer ved at dobbeltklikke på dem. Kun din egen datamappe ændres; Præferencer › Om fjerner den igen.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Start den fra menuen som enhver app, og åbn .ani-, .fla- og .xfl-filer ved at dobbeltklikke på dem. Kun din egen datamappe ændres; Præferencer › Om fjerner den igen.
 	Starting the graphics card…	Starter grafikkortet…
 	Starting…	Starter…
 	Startup	Opstart
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima-dokument
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima er en Nodalia-app. Fri software under MIT- eller Apache 2.0-licensen.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima er fri software: MIT OR Apache-2.0, efter eget valg.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima er i din programmenu og åbner .anima-, .fla- og .xfl-filer. Indstillinger › Om fjerner den.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima åbner .anima-, .fla- og .xfl-dokumenter og importerer SVG-tegninger, PNG- og JPEG-billeder samt WAV-, Ogg- og MP3-lyde
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima er i din programmenu og åbner .ani-, .fla- og .xfl-filer. Indstillinger › Om fjerner den.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima åbner .ani-, .fla- og .xfl-dokumenter og importerer SVG-tegninger, PNG- og JPEG-billeder samt WAV-, Ogg- og MP3-lyde
 	Ánima opens one document at a time; drop the others on their own	Ánima åbner ét dokument ad gangen; slip de andre hver for sig
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima prøver først den bedste metode til denne computer og derefter den næste, hvis en metode ikke virker.
 	Ánima {version}	Ánima {version}

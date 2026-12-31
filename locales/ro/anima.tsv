@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	A fost adăugat un punct. {undo} pentru anulare.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	A fost adăugat indiciul de formă {letter}: trageți-l pe o margine aici, apoi pe marginea corespunzătoare din ultimul cadru-cheie al interpolării.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Simbolul grafic „{name}“ a fost adăugat în bibliotecă. Trageți-l pe scenă ca să-l plasați.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Adăugat: meniul pornește acest AppImage și deschide fișierele dvs. .anima, .fla și .xfl
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Adăugat: meniul pornește acest AppImage și deschide fișierele dvs. .ani, .fla și .xfl
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Îl adaugă în centrul vizualizării, pe stratul activ (Enter sau trageți-l pe scenă)
 	Adds the brushes in a brush set file to yours	Adaugă pensulele dintr-un fișier de set de pensule la ale dvs.
 	Adjust Color	Ajustare culoare
@@ -1729,7 +1729,7 @@
 	Start	Început
 	Start Screen	Ecran de start
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Începeți un os în interiorul unei forme sau pe o instanță de simbol și trageți până la instanța pe care o mișcă.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Porniți-l din meniu ca orice aplicație și deschideți fișierele .anima, .fla și .xfl cu dublu clic pe ele. Se modifică doar dosarul dvs. de date; Preferințe › Despre îl elimină din nou.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Porniți-l din meniu ca orice aplicație și deschideți fișierele .ani, .fla și .xfl cu dublu clic pe ele. Se modifică doar dosarul dvs. de date; Preferințe › Despre îl elimină din nou.
 	Starting the graphics card…	Se pornește placa grafică…
 	Starting…	Se pornește…
 	Startup	Pornire
@@ -2245,8 +2245,8 @@
 	Ánima document	Document Ánima
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima este o aplicație Nodalia. Software liber sub licența MIT sau Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima este software liber: MIT OR Apache-2.0, la alegerea dumneavoastră.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima se află în meniul aplicațiilor și deschide fișiere .anima, .fla și .xfl. Preferințe › Despre o elimină.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima deschide documente .anima, .fla și .xfl și importă desene SVG, imagini PNG și JPEG și sunete WAV, Ogg și MP3
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima se află în meniul aplicațiilor și deschide fișiere .ani, .fla și .xfl. Preferințe › Despre o elimină.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima deschide documente .ani, .fla și .xfl și importă desene SVG, imagini PNG și JPEG și sunete WAV, Ogg și MP3
 	Ánima opens one document at a time; drop the others on their own	Ánima deschide câte un document o dată; plasați celelalte fiecare în fereastra lor
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima încearcă mai întâi cel mai bun mod pentru acest computer, iar pe următorul dacă un mod nu funcționează.
 	Ánima {version}	Ánima {version}

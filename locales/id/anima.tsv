@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Menambahkan titik. {undo} untuk mengurungkan.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Menambahkan petunjuk bentuk {letter}: seret ke tepi di sini, lalu ke tepi yang sesuai pada keyframe terakhir tween.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Menambahkan simbol grafis “{name}” ke Pustaka. Seret ke panggung untuk menempatkannya.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Ditambahkan: menu akan memulai AppImage ini dan membuka berkas .anima, .fla dan .xfl Anda
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Ditambahkan: menu akan memulai AppImage ini dan membuka berkas .ani, .fla dan .xfl Anda
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Menambahkannya di tengah tampilan, pada lapisan aktif (Enter, atau seret ke panggung)
 	Adds the brushes in a brush set file to yours	Menambahkan kuas dari berkas set kuas ke milik Anda
 	Adjust Color	Sesuaikan Warna
@@ -1729,7 +1729,7 @@
 	Start	Mulai
 	Start Screen	Layar Awal
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Mulai tulang di dalam bentuk, atau pada instance simbol dan seret ke instance yang digerakkannya.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Jalankan dari menu seperti aplikasi lain, dan buka berkas .anima, .fla, dan .xfl dengan klik ganda. Hanya folder data Anda yang berubah; Preferensi › Tentang akan menghapusnya lagi.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Jalankan dari menu seperti aplikasi lain, dan buka berkas .ani, .fla, dan .xfl dengan klik ganda. Hanya folder data Anda yang berubah; Preferensi › Tentang akan menghapusnya lagi.
 	Starting the graphics card…	Memulai kartu grafis…
 	Starting…	Memulai…
 	Startup	Startup
@@ -2245,8 +2245,8 @@
 	Ánima document	Dokumen Ánima
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima adalah aplikasi Nodalia. Perangkat lunak bebas di bawah lisensi MIT atau Apache 2.0.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima adalah perangkat lunak bebas: MIT ATAU Apache-2.0, sesuai pilihan Anda.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima ada di menu aplikasi Anda, dan membuka berkas .anima, .fla, dan .xfl. Preferensi › Tentang akan menghapusnya.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima membuka dokumen .anima, .fla, dan .xfl, serta mengimpor gambar SVG, gambar PNG dan JPEG, serta suara WAV, Ogg, dan MP3
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima ada di menu aplikasi Anda, dan membuka berkas .ani, .fla, dan .xfl. Preferensi › Tentang akan menghapusnya.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima membuka dokumen .ani, .fla, dan .xfl, serta mengimpor gambar SVG, gambar PNG dan JPEG, serta suara WAV, Ogg, dan MP3
 	Ánima opens one document at a time; drop the others on their own	Ánima membuka satu dokumen dalam satu waktu; lepaskan yang lain di jendelanya sendiri
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima mencoba cara terbaik untuk komputer ini terlebih dahulu, dan cara berikutnya jika suatu cara tidak berfungsi.
 	Ánima {version}	Ánima {version}

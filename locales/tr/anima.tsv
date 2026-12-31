@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Bir nokta eklendi. Geri almak için {undo}.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	{letter} şekil ipucu eklendi: önce burada bir kenara, sonra ara kare dizisinin son anahtar karesindeki eşleşen kenara sürükleyin.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	“{name}” grafik sembolü Kitaplığa eklendi. Yerleştirmek için sahneye sürükleyin.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Eklendi: menü bu AppImage'ı başlatır ve .anima, .fla ve .xfl dosyalarınızı açar
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Eklendi: menü bu AppImage'ı başlatır ve .ani, .fla ve .xfl dosyalarınızı açar
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Görünümün ortasına, etkin katmana ekler (Enter ya da sahneye sürükleyin)
 	Adds the brushes in a brush set file to yours	Bir fırça kümesi dosyasındaki fırçaları sizinkilere ekler
 	Adjust Color	Rengi ayarla
@@ -1729,7 +1729,7 @@
 	Start	Başlangıç
 	Start Screen	Başlangıç Ekranı
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Bir şeklin içinde ya da bir sembol örneğinde kemik başlatın, sonra onu taşıyacağı örneğe sürükleyin.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Herhangi bir uygulama gibi menüden başlatın; .anima, .fla ve .xfl dosyalarını çift tıklayarak açın. Yalnızca kendi veri klasörünüz değişir; Tercihler › Hakkında bunu geri alır.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Herhangi bir uygulama gibi menüden başlatın; .ani, .fla ve .xfl dosyalarını çift tıklayarak açın. Yalnızca kendi veri klasörünüz değişir; Tercihler › Hakkında bunu geri alır.
 	Starting the graphics card…	Grafik kartı başlatılıyor…
 	Starting…	Başlatılıyor…
 	Startup	Başlangıç
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima belgesi
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima bir Nodalia uygulamasıdır. MIT veya Apache 2.0 lisansı altında özgür yazılım.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima özgür yazılımdır: MIT VEYA Apache-2.0, seçiminize bağlı olarak.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima uygulamalar menünüzde ve .anima, .fla ve .xfl dosyalarını açar. Tercihler › Hakkında bunu kaldırır.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima .anima, .fla ve .xfl belgelerini açar; SVG çizimleri, PNG ve JPEG resimleri ile WAV, Ogg ve MP3 sesleri içe aktarır
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima uygulamalar menünüzde ve .ani, .fla ve .xfl dosyalarını açar. Tercihler › Hakkında bunu kaldırır.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima .ani, .fla ve .xfl belgelerini açar; SVG çizimleri, PNG ve JPEG resimleri ile WAV, Ogg ve MP3 sesleri içe aktarır
 	Ánima opens one document at a time; drop the others on their own	Ánima aynı anda bir belge açar; diğerlerini ayrı ayrı bırakın
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima önce bu bilgisayar için en iyi yolu dener, bir yol çalışmazsa sonrakini.
 	Ánima {version}	Ánima {version}

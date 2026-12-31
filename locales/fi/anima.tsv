@@ -107,7 +107,7 @@
 	Added a point. {undo} to undo.	Piste lisättiin. Kumoa: {undo}.
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Muotovihje {letter} lisättiin: vedä se tässä reunalle ja sitten vastaavalle reunalle tweenin viimeisessä avainruudussa.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Grafiikkasymboli “{name}” lisättiin kirjastoon. Vedä se näyttämölle sijoittaaksesi sen.
-	Added: the menu starts this AppImage and it opens your .anima, .fla and .xfl files	Lisätty: valikko käynnistää tämän AppImagen, ja se avaa .anima-, .fla- ja .xfl-tiedostot
+	Added: the menu starts this AppImage and it opens your .ani, .fla and .xfl files	Lisätty: valikko käynnistää tämän AppImagen, ja se avaa .ani-, .fla- ja .xfl-tiedostot
 	Adds it at the centre of the view, on the active layer (Enter, or drag it onto the stage)	Lisää sen näkymän keskelle aktiiviselle tasolle (Enter tai vedä näyttämölle)
 	Adds the brushes in a brush set file to yours	Lisää sivellinsarjatiedoston siveltimet omiisi
 	Adjust Color	Säädä väriä
@@ -1729,7 +1729,7 @@
 	Start	Aloita
 	Start Screen	Aloitusnäkymä
 	Start a bone inside a shape, or on a symbol instance and drag to the instance it moves.	Aloita luu muodon sisältä tai symbolin esiintymästä ja vedä siihen esiintymään, jota se liikuttaa.
-	Start it from the menu like any app, and open .anima, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Käynnistä se valikosta kuten mikä tahansa sovellus, ja avaa .anima-, .fla- ja .xfl-tiedostot kaksoisnapsauttamalla niitä. Vain oma datakansiosi muuttuu; Asetukset › Tietoja poistaa sen taas.
+	Start it from the menu like any app, and open .ani, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Käynnistä se valikosta kuten mikä tahansa sovellus, ja avaa .ani-, .fla- ja .xfl-tiedostot kaksoisnapsauttamalla niitä. Vain oma datakansiosi muuttuu; Asetukset › Tietoja poistaa sen taas.
 	Starting the graphics card…	Käynnistetään näytönohjainta…
 	Starting…	Käynnistetään…
 	Startup	Käynnistys
@@ -2245,8 +2245,8 @@
 	Ánima document	Ánima-dokumentti
 	Ánima is a Nodalia app. Free software under the MIT or Apache 2.0 licence.	Ánima on Nodalia-sovellus. Vapaa ohjelmisto MIT- tai Apache 2.0 -lisenssillä.
 	Ánima is free software: MIT OR Apache-2.0, at your option.	Ánima on vapaa ohjelmisto: MIT OR Apache-2.0, valintasi mukaan.
-	Ánima is in your applications menu, and opens .anima, .fla and .xfl files. Preferences › About removes it.	Ánima on sovellusvalikossasi ja avaa .anima-, .fla- ja .xfl-tiedostot. Asetukset › Tietoja poistaa sen.
-	Ánima opens .anima, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima avaa .anima-, .fla- ja .xfl-dokumentteja sekä tuo SVG-piirroksia, PNG- ja JPEG-kuvia sekä WAV-, Ogg- ja MP3-ääniä
+	Ánima is in your applications menu, and opens .ani, .fla and .xfl files. Preferences › About removes it.	Ánima on sovellusvalikossasi ja avaa .ani-, .fla- ja .xfl-tiedostot. Asetukset › Tietoja poistaa sen.
+	Ánima opens .ani, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	Ánima avaa .ani-, .fla- ja .xfl-dokumentteja sekä tuo SVG-piirroksia, PNG- ja JPEG-kuvia sekä WAV-, Ogg- ja MP3-ääniä
 	Ánima opens one document at a time; drop the others on their own	Ánima avaa yhden dokumentin kerrallaan; pudota muut omiin ikkunoihinsa
 	Ánima tries the best way for this computer first, and the next one if a way doesn't work.	Ánima kokeilee ensin tälle tietokoneelle parhaan tavan ja seuraavan, jos tapa ei toimi.
 	Ánima {version}	Ánima {version}
