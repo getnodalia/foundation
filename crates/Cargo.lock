@@ -496,6 +496,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-anima-format"
+version = "1.0.0"
+dependencies = [
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "nodalia-atomic"
 version = "1.0.0"
 dependencies = [
@@ -578,6 +586,10 @@ dependencies = [
  "serde_json",
  "thiserror",
 ]
+
+[[package]]
+name = "nodalia-palette"
+version = "1.0.0"
 
 [[package]]
 name = "nodalia-pluma-format"

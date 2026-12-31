@@ -1,0 +1,15 @@
+[package]
+name = "nodalia-anima-format"
+description = "Ánima project envelopes and ordered path table decoding"
+edition.workspace = true
+rust-version.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
