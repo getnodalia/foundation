@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — 편집됨
 	{row} · {percent} % opacity	{row} · 불투명도 {percent}%
 	…	…
+	Add Saved Command from File	파일에서 저장된 명령 추가
+	Add a saved command (a .json file)	저장된 명령 추가(.json 파일)
+	Animate	애니메이션
+	Assistant	도우미
+	Convert Lines to Fills	선을 채우기로 변환
+	Delete Saved Command	저장된 명령 삭제
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	핸들을 끌어 크기를 조절하고(Shift는 비율 유지, Alt는 중심 기준), 핸들 사이의 선을 끌어 기울이고(Alt는 중심 기준), 모서리 바로 바깥에서 회전하고(Shift는 15° 단위), 안쪽에서 이동합니다.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	심볼 인스턴스에서 다른 인스턴스로 끌면 본으로 연결됩니다(아마추어 레이어로 이동). 모양 안에서 끌면 그 안에 본을 그립니다(모양이 본을 따라 휘어집니다). 본의 끝에서 시작하면 체인이 이어집니다. 인스턴스와 모양을 섞을 수 있습니다. 모양의 본 끝에서 인스턴스 위에 놓으면 그 인스턴스를 함께 움직입니다. 인스턴스에서 모양 위에 놓은 다음, 그 본의 끝에서 모양 안에 본을 그립니다. 본을 클릭하면 선택됩니다. 선택 도구로 본이나 인스턴스를 끌어 자세를 잡습니다.
+	Engrave	판화
+	Expand Fill…	채우기 확장…
+	Filter colour keyframe	필터 색상 키프레임
+	Greyscale	회색조
+	Hard Shadow	진한 그림자
+	Help for what you are pointing at	가리키는 항목에 대한 도움말
+	Hide Built-in Filter Preset	기본 제공 필터 프리셋 숨기기
+	Layer Opacity	레이어 불투명도
+	List History Steps	작업 내역 단계 나열
+	Manage Saved Commands…	저장된 명령 관리…
+	Move Layer To	레이어 이동 위치
+	Move Saved Command	저장된 명령 이동
+	Move Transformation Point	변형 기준점 이동
+	New Scene	새 씬
+	Next Transformation Origin	다음 변형 원점
+	Rename Saved Command	저장된 명령 이름 바꾸기
+	Reset Transformation Point	변형 기준점 재설정
+	Resize	크기 조절
+	Round controls in Ánima's top bar, which is also the title bar.	Ánima의 상단 막대(제목 표시줄 겸용)에 둥근 버튼을 표시합니다.
+	Run Command…	명령 실행…
+	Run a saved command (a .json file)	저장된 명령 실행(.json 파일)
+	Sample Colour	색상 추출
+	Saved command	저장된 명령
+	Saved commands	저장된 명령
+	Set Transformation Point	변형 기준점 설정
+	Soft Focus	소프트 포커스
+	Soft Shadow	부드러운 그림자
+	Soften Fill Edges…	채우기 가장자리 부드럽게…
+	Superscript and subscript	위 첨자와 아래 첨자
+	Text Character Style	텍스트 문자 스타일
+	Text Paragraph Style	텍스트 단락 스타일
+	Text Styles	텍스트 스타일
+	Text link	텍스트 링크
+	The desktop's	데스크톱 기본
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	데스크톱(GNOME, KDE 등)의 제목 표시줄과 버튼을 상단 막대 위에 표시합니다.
+	help for what you are pointing at	가리키는 항목에 대한 도움말
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	“{name}” 실행됨({n}단계) — {undo}로 실행 취소
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	나머지를 저장하려면 유지할 수 없는 {n}개 단계를 선택에서 빼세요(Ctrl+클릭).
+@plural	Text: {n} character selected|Text: {n} characters selected	텍스트: {n}자 선택됨
+@plural	{n} step picked|{n} steps picked	{n}단계 선택됨
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n}단계를 순서대로 실행하며, 한 번에 실행 취소됩니다:

@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — 編集済み
 	{row} · {percent} % opacity	{row} · 不透明度 {percent} %
 	…	…
+	Add Saved Command from File	ファイルから保存済みコマンドを追加
+	Add a saved command (a .json file)	保存済みコマンドを追加（.json ファイル）
+	Animate	アニメーション
+	Assistant	アシスタント
+	Convert Lines to Fills	線を塗りに変換
+	Delete Saved Command	保存済みコマンドを削除
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	ハンドルをドラッグして拡大・縮小（Shift で縦横比を固定、Alt で中心基準）、ハンドル間の線をドラッグして傾斜（Alt で中心基準）、角のすぐ外側で回転（Shift で 15° 刻み）、内側で移動します。
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	シンボルのインスタンスから別のインスタンスへドラッグするとボーンで連結されます（アーマチュアレイヤーに移動します）。シェイプ内をドラッグするとその中にボーンを描けます（シェイプはボーンに合わせて曲がります）。ボーンの端から始めるとチェーンが続きます。インスタンスとシェイプは混在できます。シェイプのボーンの端からインスタンス上で離すとそのインスタンスを動かせます。インスタンスからシェイプ上で離したあと、そのボーンの端からシェイプ内にボーンを描きます。ボーンはクリックで選択します。選択ツールでボーンやインスタンスをドラッグしてポーズを付けます。
+	Engrave	彫版
+	Expand Fill…	塗りを拡張…
+	Filter colour keyframe	フィルターカラーのキーフレーム
+	Greyscale	グレースケール
+	Hard Shadow	くっきりした影
+	Help for what you are pointing at	指しているもののヘルプ
+	Hide Built-in Filter Preset	組み込みのフィルタープリセットを隠す
+	Layer Opacity	レイヤーの不透明度
+	List History Steps	履歴のステップを一覧表示
+	Manage Saved Commands…	保存済みコマンドを管理…
+	Move Layer To	レイヤーの移動先
+	Move Saved Command	保存済みコマンドを移動
+	Move Transformation Point	変形の基準点を移動
+	New Scene	新規シーン
+	Next Transformation Origin	次の変形原点
+	Rename Saved Command	保存済みコマンドの名前を変更
+	Reset Transformation Point	変形の基準点をリセット
+	Resize	サイズ変更
+	Round controls in Ánima's top bar, which is also the title bar.	Ánima の上部バー（タイトルバーを兼ねる）に丸いボタンを表示します。
+	Run Command…	コマンドを実行…
+	Run a saved command (a .json file)	保存済みコマンド（.json ファイル）を実行
+	Sample Colour	色をサンプリング
+	Saved command	保存済みコマンド
+	Saved commands	保存済みコマンド
+	Set Transformation Point	変形の基準点を設定
+	Soft Focus	ソフトフォーカス
+	Soft Shadow	ぼかした影
+	Soften Fill Edges…	塗りの端をぼかす…
+	Superscript and subscript	上付き文字と下付き文字
+	Text Character Style	テキストの文字スタイル
+	Text Paragraph Style	テキストの段落スタイル
+	Text Styles	テキストスタイル
+	Text link	テキストリンク
+	The desktop's	デスクトップ標準
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	デスクトップ（GNOME、KDE など）のタイトルバーとボタンを、上部バーの上に表示します。
+	help for what you are pointing at	指しているもののヘルプ
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	「{name}」を実行しました（{n} ステップ）— {undo} で取り消し
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	残りを保存するには、保持できない {n} 個のステップを選択から外してください（Ctrl+クリック）。
+@plural	Text: {n} character selected|Text: {n} characters selected	テキスト：{n} 文字を選択中
+@plural	{n} step picked|{n} steps picked	{n} ステップを選択中
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} ステップ。順に実行され、1 回の取り消しで元に戻せます：

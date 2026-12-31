@@ -374,3 +374,9 @@ Papel (22 locales): sentences left in English (folder search, large files, recen
 
 The `anima.tsv` catalogs in every language but Spanish listed for Ánima (28 of them) were written from the plain meaning of the English with Claude
 (Anthropic), AI-assisted. No native speaker has reviewed them yet.
+
+## Ánima: saved commands, text and transform strings
+
+49 rows added on 2026-12-31 to `anima.tsv` in 29 locales ("Animate" and the other strings the
+current Ánima interface showed in English), written from the plain meaning of the English with
+Claude (Anthropic), AI-assisted. No native speaker has reviewed them yet.

@@ -2500,3 +2500,52 @@ right channel	R	მარჯვენა არხი
 	{name} — Edited	{name} — რედაქტირებულია
 	{row} · {percent} % opacity	{row} · %{percent} გაუმჭვირვალობა
 	…	…
+	Add Saved Command from File	შენახული ბრძანების დამატება ფაილიდან
+	Add a saved command (a .json file)	შენახული ბრძანების დამატება (.json ფაილი)
+	Animate	ანიმაცია
+	Assistant	ასისტენტი
+	Convert Lines to Fills	ხაზების შევსებებად გარდაქმნა
+	Delete Saved Command	შენახული ბრძანების წაშლა
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	მასშტაბისთვის გადაათრიეთ სახელური (Shift ინარჩუნებს პროპორციებს, Alt ცვლის ცენტრიდან), დახრისთვის — სახელურებს შორის ხაზი (Alt ხრის ცენტრის გარშემო), მობრუნებისთვის — კუთხის გარეთ (Shift ებმის 15°-ს), გადასაადგილებლად — შიგნით.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	ძვლით შესაერთებლად გადაათრიეთ სიმბოლოს ერთი ინსტანციიდან მეორეზე (ისინი კარკასის ფენაზე გადავა), ან გადაათრიეთ ფიგურის შიგნით, რომ მასში ძვალი დახატოთ (ფიგურა ძვლებთან ერთად იღუნება); ჯაჭვის გასაგრძელებლად დაიწყეთ ძვლის ბოლოდან. ინსტანციები და ფიგურები შეიძლება შეურიოთ: ფიგურის ძვლის ბოლოდან აუშვით ინსტანციაზე, რომ ძვალმა ის ატაროს; ინსტანციიდან აუშვით ფიგურაზე და შემდეგ ამ ძვლის ბოლოდან მის შიგნით ძვლები დახატეთ. ძვლის ასარჩევად დააწკაპუნეთ მასზე. კარკასს პოზა მიეცით ძვლების ან ინსტანციების მონიშვნის ხელსაწყოთი გადათრევით.
+	Engrave	გრავირება
+	Expand Fill…	შევსების გაფართოება…
+	Filter colour keyframe	ფილტრის ფერის საკვანძო კადრი
+	Greyscale	ნაცრისფერი ტონები
+	Hard Shadow	მკვეთრი ჩრდილი
+	Help for what you are pointing at	დახმარება იმაზე, რაზეც უთითებთ
+	Hide Built-in Filter Preset	ჩაშენებული ფილტრის პარამეტრის დამალვა
+	Layer Opacity	ფენის გაუმჭვირვალობა
+	List History Steps	ისტორიის ნაბიჯების ჩამონათვალი
+	Manage Saved Commands…	შენახული ბრძანებების მართვა…
+	Move Layer To	ფენის გადატანა
+	Move Saved Command	შენახული ბრძანების გადატანა
+	Move Transformation Point	ტრანსფორმაციის წერტილის გადატანა
+	New Scene	ახალი სცენა
+	Next Transformation Origin	ტრანსფორმაციის შემდეგი სათავე
+	Rename Saved Command	შენახული ბრძანების გადარქმევა
+	Reset Transformation Point	ტრანსფორმაციის წერტილის ჩამოყრა
+	Resize	ზომის შეცვლა
+	Round controls in Ánima's top bar, which is also the title bar.	მრგვალი ღილაკები Ánima-ს ზედა ზოლში, რომელიც ამავე დროს სათაურის ზოლია.
+	Run Command…	ბრძანების გაშვება…
+	Run a saved command (a .json file)	შენახული ბრძანების გაშვება (.json ფაილი)
+	Sample Colour	ფერის ნიმუშის აღება
+	Saved command	შენახული ბრძანება
+	Saved commands	შენახული ბრძანებები
+	Set Transformation Point	ტრანსფორმაციის წერტილის დაყენება
+	Soft Focus	რბილი ფოკუსი
+	Soft Shadow	რბილი ჩრდილი
+	Soften Fill Edges…	შევსების კიდეების დარბილება…
+	Superscript and subscript	ზედა და ქვედა ინდექსი
+	Text Character Style	ტექსტის სიმბოლოების სტილი
+	Text Paragraph Style	ტექსტის აბზაცის სტილი
+	Text Styles	ტექსტის სტილები
+	Text link	ტექსტური ბმული
+	The desktop's	სამუშაო მაგიდის
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	თქვენი სამუშაო მაგიდის (GNOME, KDE…) სათაურის ზოლი და ღილაკები ზედა ზოლის ზემოთ.
+	help for what you are pointing at	დახმარება იმაზე, რაზეც უთითებთ
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	გაეშვა „{name}“ ({n} ნაბიჯი) — გასაუქმებლად {undo}|გაეშვა „{name}“ ({n} ნაბიჯი) — გასაუქმებლად {undo}
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	დანარჩენის შესანახად მონიშნულიდან ამოიღეთ {n} ნაბიჯი, რომლის შენარჩუნებაც შეუძლებელია (Ctrl+დაწკაპუნება).|დანარჩენის შესანახად მონიშნულიდან ამოიღეთ {n} ნაბიჯი, რომელთა შენარჩუნებაც შეუძლებელია (Ctrl+დაწკაპუნება).
+@plural	Text: {n} character selected|Text: {n} characters selected	ტექსტი: მონიშნულია {n} სიმბოლო|ტექსტი: მონიშნულია {n} სიმბოლო
+@plural	{n} step picked|{n} steps picked	არჩეულია {n} ნაბიჯი|არჩეულია {n} ნაბიჯი
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} ნაბიჯი, სრულდება რიგით, ერთ გაუქმების ნაბიჯად:|{n} ნაბიჯი, სრულდება რიგით, ერთ გაუქმების ნაბიჯად:

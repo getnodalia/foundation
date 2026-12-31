@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — Disunting
 	{row} · {percent} % opacity	{row} · opasitas {percent} %
 	…	…
+	Add Saved Command from File	Tambahkan perintah tersimpan dari berkas
+	Add a saved command (a .json file)	Tambahkan perintah tersimpan (berkas .json)
+	Animate	Animasikan
+	Assistant	Asisten
+	Convert Lines to Fills	Ubah Garis menjadi Isian
+	Delete Saved Command	Hapus Perintah Tersimpan
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Seret gagang untuk mengubah skala (Shift menjaga proporsi, Alt menskala dari pusat), garis di antara gagang untuk memiringkan (Alt memiringkan terhadap pusat), tepat di luar sudut untuk memutar (Shift mengunci 15°), di dalam untuk memindahkan.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Seret dari satu instance simbol ke instance lain untuk menyambungnya dengan tulang (keduanya pindah ke lapisan kerangka), atau seret di dalam bentuk untuk menggambar tulang di dalamnya (bentuk menekuk mengikuti tulangnya); mulai di ujung tulang untuk melanjutkan rantai. Instance dan bentuk dapat digabung: dari ujung tulang pada bentuk, lepaskan di atas instance untuk membawanya; dari instance, lepaskan di atas bentuk, lalu gambar tulang di dalamnya dari ujung tulang tersebut. Klik tulang untuk memilihnya. Atur pose kerangka dengan menyeret tulang atau instance menggunakan alat seleksi.
+	Engrave	Ukiran
+	Expand Fill…	Perluas Isian…
+	Filter colour keyframe	Keyframe warna filter
+	Greyscale	Skala abu-abu
+	Hard Shadow	Bayangan keras
+	Help for what you are pointing at	Bantuan untuk yang Anda tunjuk
+	Hide Built-in Filter Preset	Sembunyikan Preset Filter Bawaan
+	Layer Opacity	Opasitas lapisan
+	List History Steps	Daftar Langkah Riwayat
+	Manage Saved Commands…	Kelola Perintah Tersimpan…
+	Move Layer To	Pindahkan Lapisan Ke
+	Move Saved Command	Pindahkan Perintah Tersimpan
+	Move Transformation Point	Pindahkan Titik Transformasi
+	New Scene	Adegan Baru
+	Next Transformation Origin	Titik Asal Transformasi Berikutnya
+	Rename Saved Command	Ubah Nama Perintah Tersimpan
+	Reset Transformation Point	Atur Ulang Titik Transformasi
+	Resize	Ubah ukuran
+	Round controls in Ánima's top bar, which is also the title bar.	Tombol bulat di bilah atas Ánima, yang juga menjadi bilah judul.
+	Run Command…	Jalankan Perintah…
+	Run a saved command (a .json file)	Jalankan perintah tersimpan (berkas .json)
+	Sample Colour	Ambil Sampel Warna
+	Saved command	Perintah tersimpan
+	Saved commands	Perintah tersimpan
+	Set Transformation Point	Tetapkan Titik Transformasi
+	Soft Focus	Fokus Lembut
+	Soft Shadow	Bayangan Lembut
+	Soften Fill Edges…	Lembutkan Tepi Isian…
+	Superscript and subscript	Superskrip dan subskrip
+	Text Character Style	Gaya Karakter Teks
+	Text Paragraph Style	Gaya Paragraf Teks
+	Text Styles	Gaya Teks
+	Text link	Tautan teks
+	The desktop's	Milik desktop
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Bilah judul dan tombol kontrol desktop Anda (GNOME, KDE…), di atas bilah atas.
+	help for what you are pointing at	bantuan untuk yang Anda tunjuk
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Menjalankan “{name}” ({n} langkah) — {undo} untuk mengurungkan
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Keluarkan {n} langkah yang tidak bisa disimpan dari pilihan (Ctrl+klik) agar sisanya dapat disimpan.
+@plural	Text: {n} character selected|Text: {n} characters selected	Teks: {n} karakter dipilih
+@plural	{n} step picked|{n} steps picked	{n} langkah dipilih
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} langkah, dijalankan berurutan sebagai satu langkah urungkan:

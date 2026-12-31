@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — Düzenlendi
 	{row} · {percent} % opacity	{row} · %{percent} opaklık
 	…	…
+	Add Saved Command from File	Dosyadan kayıtlı komut ekle
+	Add a saved command (a .json file)	Kayıtlı bir komut ekle (bir .json dosyası)
+	Animate	Canlandır
+	Assistant	Asistan
+	Convert Lines to Fills	Çizgileri dolguya dönüştür
+	Delete Saved Command	Kayıtlı komutu sil
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Ölçeklemek için bir tutamacı (Shift oranları korur, Alt merkezden ölçekler), eğmek için tutamaçlar arasındaki bir çizgiyi (Alt merkeze göre eğer) sürükleyin; döndürmek için köşenin hemen dışından (Shift 15°'ye yapışır), taşımak için içeriden sürükleyin.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	İki sembol örneğini kemikle birleştirmek için birinden diğerine sürükleyin (bir iskelet katmanına taşınırlar) ya da bir şeklin içine kemik çizmek için içinde sürükleyin (şekil kemikleriyle birlikte bükülür); zinciri sürdürmek için bir kemiğin ucundan başlayın. Örnekler ve şekiller birlikte kullanılabilir: bir şeklin kemik ucundan, taşıması için bir örneğin üzerinde bırakın; bir örnekten bir şeklin üzerinde bırakın, sonra o kemiğin ucundan şeklin içine kemikler çizin. Seçmek için bir kemiğe tıklayın. Kemikleri veya örnekleri Seçim aracıyla sürükleyerek iskelete poz verin.
+	Engrave	Gravür
+	Expand Fill…	Dolguyu genişlet…
+	Filter colour keyframe	Filtre rengi anahtar karesi
+	Greyscale	Gri tonlama
+	Hard Shadow	Sert gölge
+	Help for what you are pointing at	İşaret ettiğiniz öğeyle ilgili yardım
+	Hide Built-in Filter Preset	Yerleşik filtre ön ayarını gizle
+	Layer Opacity	Katman opaklığı
+	List History Steps	Geçmiş adımlarını listele
+	Manage Saved Commands…	Kayıtlı komutları yönet…
+	Move Layer To	Katmanı şuraya taşı
+	Move Saved Command	Kayıtlı komutu taşı
+	Move Transformation Point	Dönüşüm noktasını taşı
+	New Scene	Yeni sahne
+	Next Transformation Origin	Sonraki dönüşüm başlangıcı
+	Rename Saved Command	Kayıtlı komutu yeniden adlandır
+	Reset Transformation Point	Dönüşüm noktasını sıfırla
+	Resize	Yeniden boyutlandır
+	Round controls in Ánima's top bar, which is also the title bar.	Ánima'nın aynı zamanda başlık çubuğu olan üst çubuğunda yuvarlak düğmeler.
+	Run Command…	Komut çalıştır…
+	Run a saved command (a .json file)	Kayıtlı bir komutu çalıştır (bir .json dosyası)
+	Sample Colour	Renk örneği al
+	Saved command	Kayıtlı komut
+	Saved commands	Kayıtlı komutlar
+	Set Transformation Point	Dönüşüm noktasını ayarla
+	Soft Focus	Yumuşak odak
+	Soft Shadow	Yumuşak gölge
+	Soften Fill Edges…	Dolgu kenarlarını yumuşat…
+	Superscript and subscript	Üst simge ve alt simge
+	Text Character Style	Metin karakter stili
+	Text Paragraph Style	Metin paragraf stili
+	Text Styles	Metin stilleri
+	Text link	Metin bağlantısı
+	The desktop's	Masaüstününkiler
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Masaüstünüzün (GNOME, KDE…) başlık çubuğu ve düğmeleri, üst çubuğun üzerinde.
+	help for what you are pointing at	işaret ettiğiniz öğeyle ilgili yardım
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	“{name}” çalıştırıldı ({n} adım) — geri almak için {undo}|“{name}” çalıştırıldı ({n} adım) — geri almak için {undo}
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Diğerlerini kaydetmek için tutulamayan {n} adımı seçimden çıkarın (Ctrl+tıklayın).|Diğerlerini kaydetmek için tutulamayan {n} adımı seçimden çıkarın (Ctrl+tıklayın).
+@plural	Text: {n} character selected|Text: {n} characters selected	Metin: {n} karakter seçildi|Metin: {n} karakter seçildi
+@plural	{n} step picked|{n} steps picked	{n} adım seçildi|{n} adım seçildi
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} adım, sırayla tek bir geri alma adımı olarak çalışır:|{n} adım, sırayla tek bir geri alma adımı olarak çalışır:

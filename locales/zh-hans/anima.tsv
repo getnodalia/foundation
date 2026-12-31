@@ -2500,3 +2500,52 @@ right channel	R	右
 	{name} — Edited	{name} — 已编辑
 	{row} · {percent} % opacity	{row} · 不透明度 {percent}%
 	…	…
+	Add Saved Command from File	从文件添加已保存命令
+	Add a saved command (a .json file)	添加已保存命令（.json 文件）
+	Animate	动画
+	Assistant	助手
+	Convert Lines to Fills	将线条转换为填色
+	Delete Saved Command	删除已保存命令
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	拖动手柄可缩放（Shift 保持比例，Alt 从中心缩放），拖动手柄之间的线可倾斜（Alt 以中心倾斜），在角点外侧拖动可旋转（Shift 按 15° 吸附），在内部拖动可移动。
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	从一个元件实例拖到另一个实例可用骨骼连接它们（它们会移到骨架图层），或在形状内部拖动以在其中绘制骨骼（形状随骨骼弯曲）；从骨骼末端开始可延续骨骼链。实例和形状可以混用：从形状的骨骼末端拖到实例上释放，即可带动该实例；从实例拖到形状上释放，然后从该骨骼末端在形状内绘制骨骼。单击骨骼可将其选中。使用选择工具拖动骨骼或实例来摆姿势。
+	Engrave	版画
+	Expand Fill…	扩展填色…
+	Filter colour keyframe	滤镜颜色关键帧
+	Greyscale	灰度
+	Hard Shadow	硬阴影
+	Help for what you are pointing at	当前指向内容的帮助
+	Hide Built-in Filter Preset	隐藏内置滤镜预设
+	Layer Opacity	图层不透明度
+	List History Steps	列出历史记录步骤
+	Manage Saved Commands…	管理已保存命令…
+	Move Layer To	将图层移至
+	Move Saved Command	移动已保存命令
+	Move Transformation Point	移动变换原点
+	New Scene	新建场景
+	Next Transformation Origin	下一个变换原点
+	Rename Saved Command	重命名已保存命令
+	Reset Transformation Point	重置变换原点
+	Resize	调整大小
+	Round controls in Ánima's top bar, which is also the title bar.	在 Ánima 顶部栏（同时也是标题栏）中显示圆形按钮。
+	Run Command…	运行命令…
+	Run a saved command (a .json file)	运行已保存命令（.json 文件）
+	Sample Colour	吸取颜色
+	Saved command	已保存命令
+	Saved commands	已保存命令
+	Set Transformation Point	设置变换原点
+	Soft Focus	柔焦
+	Soft Shadow	柔和阴影
+	Soften Fill Edges…	柔化填色边缘…
+	Superscript and subscript	上标和下标
+	Text Character Style	文本字符样式
+	Text Paragraph Style	文本段落样式
+	Text Styles	文本样式
+	Text link	文本链接
+	The desktop's	桌面自带
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	在顶部栏上方显示桌面环境（GNOME、KDE…）的标题栏和按钮。
+	help for what you are pointing at	当前指向内容的帮助
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	已运行“{name}”（{n} 步）— 按 {undo} 撤销
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	要保存其余步骤，请将无法保留的 {n} 个步骤移出所选（按住 Ctrl 单击）。
+@plural	Text: {n} character selected|Text: {n} characters selected	文本：已选择 {n} 个字符
+@plural	{n} step picked|{n} steps picked	已选取 {n} 步
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} 个步骤，按顺序作为一个撤销步骤运行：

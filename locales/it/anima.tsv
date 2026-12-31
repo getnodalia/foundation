@@ -2500,3 +2500,52 @@ right channel	R	D
 	{name} — Edited	{name} — Modificato
 	{row} · {percent} % opacity	{row} · opacità {percent} %
 	…	…
+	Add Saved Command from File	Aggiungi comando salvato da file
+	Add a saved command (a .json file)	Aggiungi un comando salvato (un file .json)
+	Animate	Anima
+	Assistant	Assistente
+	Convert Lines to Fills	Converti linee in riempimenti
+	Delete Saved Command	Elimina comando salvato
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Trascina una maniglia per scalare (Maiusc mantiene le proporzioni, Alt scala dal centro), una linea tra le maniglie per inclinare (Alt inclina attorno al centro), appena fuori da un angolo per ruotare (Maiusc aggancia a 15°), all’interno per spostare.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Trascina da un’istanza di simbolo a un’altra per unirle con un osso (passano a un livello armatura), oppure trascina dentro una forma per disegnarvi un osso (la forma si piega con le sue ossa); parti dall’estremità di un osso per continuare la catena. Istanze e forme si possono combinare: dall’estremità di un osso di una forma, rilascia sopra un’istanza per trascinarla con sé; da un’istanza, rilascia sopra una forma e poi disegna le ossa al suo interno dall’estremità di quell’osso. Fai clic su un osso per selezionarlo. Metti in posa l’armatura trascinando ossa o istanze con lo strumento Selezione.
+	Engrave	Incisione
+	Expand Fill…	Espandi riempimento…
+	Filter colour keyframe	Fotogramma chiave colore del filtro
+	Greyscale	Scala di grigi
+	Hard Shadow	Ombra netta
+	Help for what you are pointing at	Aiuto su ciò che stai puntando
+	Hide Built-in Filter Preset	Nascondi preset filtro integrato
+	Layer Opacity	Opacità del livello
+	List History Steps	Elenca i passaggi della cronologia
+	Manage Saved Commands…	Gestisci comandi salvati…
+	Move Layer To	Sposta livello in
+	Move Saved Command	Sposta comando salvato
+	Move Transformation Point	Sposta punto di trasformazione
+	New Scene	Nuova scena
+	Next Transformation Origin	Origine di trasformazione successiva
+	Rename Saved Command	Rinomina comando salvato
+	Reset Transformation Point	Ripristina punto di trasformazione
+	Resize	Ridimensiona
+	Round controls in Ánima's top bar, which is also the title bar.	Controlli rotondi nella barra superiore di Ánima, che è anche la barra del titolo.
+	Run Command…	Esegui comando…
+	Run a saved command (a .json file)	Esegui un comando salvato (un file .json)
+	Sample Colour	Preleva colore
+	Saved command	Comando salvato
+	Saved commands	Comandi salvati
+	Set Transformation Point	Imposta punto di trasformazione
+	Soft Focus	Fuoco morbido
+	Soft Shadow	Ombra morbida
+	Soften Fill Edges…	Ammorbidisci i bordi del riempimento…
+	Superscript and subscript	Apice e pedice
+	Text Character Style	Stile carattere del testo
+	Text Paragraph Style	Stile paragrafo del testo
+	Text Styles	Stili di testo
+	Text link	Collegamento testuale
+	The desktop's	Quelli del desktop
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	La barra del titolo e i controlli del tuo desktop (GNOME, KDE…), sopra la barra superiore.
+	help for what you are pointing at	aiuto su ciò che stai puntando
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Eseguito “{name}” ({n} passaggio) — {undo} per annullare|Eseguito “{name}” ({n} passaggi) — {undo} per annullare
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Togli dalla selezione il {n} passaggio che non si può conservare (Ctrl+clic) per salvare gli altri.|Togli dalla selezione i {n} passaggi che non si possono conservare (Ctrl+clic) per salvare gli altri.
+@plural	Text: {n} character selected|Text: {n} characters selected	Testo: {n} carattere selezionato|Testo: {n} caratteri selezionati
+@plural	{n} step picked|{n} steps picked	{n} passaggio scelto|{n} passaggi scelti
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} passaggio, eseguito come un unico annullamento:|{n} passaggi, eseguiti in ordine come un unico annullamento:

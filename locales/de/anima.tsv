@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — bearbeitet
 	{row} · {percent} % opacity	{row} · {percent} % Deckkraft
 	…	…
+	Add Saved Command from File	Gespeicherten Befehl aus Datei hinzufügen
+	Add a saved command (a .json file)	Gespeicherten Befehl hinzufügen (eine .json-Datei)
+	Animate	Animieren
+	Assistant	Assistent
+	Convert Lines to Fills	Linien in Füllungen umwandeln
+	Delete Saved Command	Gespeicherten Befehl löschen
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Ziehen Sie an einem Griff zum Skalieren (Umschalt behält die Proportionen, Alt skaliert von der Mitte aus), an einer Linie zwischen Griffen zum Neigen (Alt neigt um die Mitte), knapp außerhalb einer Ecke zum Drehen (Umschalt rastet bei 15° ein), innen zum Verschieben.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Ziehen Sie von einer Symbolinstanz zu einer anderen, um sie mit einem Knochen zu verbinden (sie wandern auf eine Skelettebene), oder ziehen Sie in einer Form, um darin einen Knochen zu zeichnen (die Form biegt sich mit ihren Knochen); beginnen Sie am Ende eines Knochens, um die Kette fortzusetzen. Instanzen und Formen lassen sich mischen: Vom Knochenende einer Form aus über einer Instanz loslassen, um sie mitzuführen; von einer Instanz aus über einer Form loslassen und dann vom Ende dieses Knochens aus Knochen darin zeichnen. Klicken Sie auf einen Knochen, um ihn auszuwählen. Stellen Sie das Skelett ein, indem Sie Knochen oder Instanzen mit dem Auswahl-Werkzeug ziehen.
+	Engrave	Gravur
+	Expand Fill…	Füllung erweitern…
+	Filter colour keyframe	Farb-Schlüsselbild des Filters
+	Greyscale	Graustufen
+	Hard Shadow	Harter Schatten
+	Help for what you are pointing at	Hilfe zu dem, worauf Sie zeigen
+	Hide Built-in Filter Preset	Integrierte Filtervoreinstellung ausblenden
+	Layer Opacity	Ebenendeckkraft
+	List History Steps	Protokollschritte auflisten
+	Manage Saved Commands…	Gespeicherte Befehle verwalten…
+	Move Layer To	Ebene verschieben nach
+	Move Saved Command	Gespeicherten Befehl verschieben
+	Move Transformation Point	Transformationspunkt verschieben
+	New Scene	Neue Szene
+	Next Transformation Origin	Nächster Transformationsursprung
+	Rename Saved Command	Gespeicherten Befehl umbenennen
+	Reset Transformation Point	Transformationspunkt zurücksetzen
+	Resize	Größe ändern
+	Round controls in Ánima's top bar, which is also the title bar.	Runde Bedienelemente in der oberen Leiste von Ánima, die zugleich die Titelleiste ist.
+	Run Command…	Befehl ausführen…
+	Run a saved command (a .json file)	Gespeicherten Befehl ausführen (eine .json-Datei)
+	Sample Colour	Farbe aufnehmen
+	Saved command	Gespeicherter Befehl
+	Saved commands	Gespeicherte Befehle
+	Set Transformation Point	Transformationspunkt festlegen
+	Soft Focus	Weichzeichner
+	Soft Shadow	Weicher Schatten
+	Soften Fill Edges…	Füllungskanten weichzeichnen…
+	Superscript and subscript	Hoch- und tiefgestellt
+	Text Character Style	Zeichenstil des Textes
+	Text Paragraph Style	Absatzstil des Textes
+	Text Styles	Textstile
+	Text link	Textlink
+	The desktop's	Die des Desktops
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Die Titelleiste und Bedienelemente Ihres Desktops (GNOME, KDE…) über der oberen Leiste.
+	help for what you are pointing at	Hilfe zu dem, worauf Sie zeigen
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	„{name}“ ausgeführt ({n} Schritt) — {undo} zum Rückgängigmachen|„{name}“ ausgeführt ({n} Schritte) — {undo} zum Rückgängigmachen
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Nehmen Sie den {n} Schritt, der nicht behalten werden kann, aus der Auswahl (Strg+Klick darauf), um die übrigen zu speichern.|Nehmen Sie die {n} Schritte, die nicht behalten werden können, aus der Auswahl (Strg+Klick darauf), um die übrigen zu speichern.
+@plural	Text: {n} character selected|Text: {n} characters selected	Text: {n} Zeichen ausgewählt|Text: {n} Zeichen ausgewählt
+@plural	{n} step picked|{n} steps picked	{n} Schritt gewählt|{n} Schritte gewählt
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} Schritt, wird als ein Rückgängig-Schritt ausgeführt:|{n} Schritte, werden der Reihe nach als ein Rückgängig-Schritt ausgeführt:
