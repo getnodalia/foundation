@@ -2500,3 +2500,52 @@ right channel	R	Д
 	{name} — Edited	{name} — редактиран
 	{row} · {percent} % opacity	{row} · непрозрачност {percent} %
 	…	…
+	Add Saved Command from File	Добавяне на запазена команда от файл
+	Add a saved command (a .json file)	Добавяне на запазена команда (файл .json)
+	Animate	Анимиране
+	Assistant	Асистент
+	Convert Lines to Fills	Преобразуване на линиите в запълвания
+	Delete Saved Command	Изтриване на запазена команда
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Плъзнете манипулатор за мащабиране (Shift запазва пропорциите, Alt мащабира от центъра), линия между манипулаторите за скосяване (Alt скосява спрямо центъра), точно извън ъгъл за завъртане (Shift прихваща през 15°) или вътре за преместване.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Плъзнете от един екземпляр на символ към друг, за да ги свържете с кост (те се преместват в слой със скелет), или плъзнете вътре във фигура, за да начертаете кост в нея (фигурата се огъва с костите си); започнете от края на кост, за да продължите веригата. Екземплярите и фигурите могат да се смесват: от края на кост във фигура пуснете върху екземпляр, за да го носи; от екземпляр пуснете върху фигура и после чертайте кости в нея от края на тази кост. Щракнете върху кост, за да я изберете. Нагласете позата на скелета, като плъзгате кости или екземпляри с инструмента „Селекция“.
+	Engrave	Гравиране
+	Expand Fill…	Разширяване на пълнежа…
+	Filter colour keyframe	Ключов кадър за цвета на филтъра
+	Greyscale	Нюанси на сивото
+	Hard Shadow	Рязка сянка
+	Help for what you are pointing at	Помощ за това, което сочите
+	Hide Built-in Filter Preset	Скриване на вградена предустановка на филтър
+	Layer Opacity	Непрозрачност на слоя
+	List History Steps	Списък на стъпките в историята
+	Manage Saved Commands…	Управление на запазените команди…
+	Move Layer To	Преместване на слоя в
+	Move Saved Command	Преместване на запазена команда
+	Move Transformation Point	Преместване на точката на трансформация
+	New Scene	Нова сцена
+	Next Transformation Origin	Следваща начална точка на трансформация
+	Rename Saved Command	Преименуване на запазена команда
+	Reset Transformation Point	Нулиране на точката на трансформация
+	Resize	Преоразмеряване
+	Round controls in Ánima's top bar, which is also the title bar.	Кръгли бутони в горната лента на Ánima, която е и заглавна лента.
+	Run Command…	Изпълнение на команда…
+	Run a saved command (a .json file)	Изпълнение на запазена команда (файл .json)
+	Sample Colour	Вземане на цветова проба
+	Saved command	Запазена команда
+	Saved commands	Запазени команди
+	Set Transformation Point	Задаване на точка на трансформация
+	Soft Focus	Мек фокус
+	Soft Shadow	Мека сянка
+	Soften Fill Edges…	Смекчаване на ръбовете на пълнежа…
+	Superscript and subscript	Горен и долен индекс
+	Text Character Style	Стил на знаците в текста
+	Text Paragraph Style	Стил на абзаца в текста
+	Text Styles	Стилове на текста
+	Text link	Текстова връзка
+	The desktop's	Тези на работния плот
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Заглавната лента и бутоните на вашия работен плот (GNOME, KDE…) над горната лента.
+	help for what you are pointing at	помощ за това, което сочите
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Изпълнена „{name}“ ({n} стъпка) — {undo} за отмяна|Изпълнена „{name}“ ({n} стъпки) — {undo} за отмяна
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Махнете от избраните {n}-те стъпка, която не може да се запази (Ctrl+щракване върху нея), за да запазите останалите.|Махнете от избраните {n}-те стъпки, които не могат да се запазят (Ctrl+щракване върху тях), за да запазите останалите.
+@plural	Text: {n} character selected|Text: {n} characters selected	Текст: избран е {n} знак|Текст: избрани са {n} знака
+@plural	{n} step picked|{n} steps picked	Избрана е {n} стъпка|Избрани са {n} стъпки
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} стъпка, изпълнявана по ред като една стъпка за отмяна:|{n} стъпки, изпълнявани по ред като една стъпка за отмяна:

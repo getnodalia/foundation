@@ -2500,3 +2500,52 @@ right channel	R	П
 	{name} — Edited	{name} — изменено
 	{row} · {percent} % opacity	{row} · непрозрачность {percent} %
 	…	…
+	Add Saved Command from File	Добавить сохранённую команду из файла
+	Add a saved command (a .json file)	Добавить сохранённую команду (файл .json)
+	Animate	Анимация
+	Assistant	Ассистент
+	Convert Lines to Fills	Преобразовать линии в заливки
+	Delete Saved Command	Удалить сохранённую команду
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Перетащите маркер, чтобы изменить масштаб (Shift сохраняет пропорции, Alt масштабирует от центра), линию между маркерами — чтобы наклонить (Alt наклоняет относительно центра), чуть за углом — чтобы повернуть (Shift с шагом 15°), внутри — чтобы переместить.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Перетащите от одного экземпляра символа к другому, чтобы соединить их костью (они перейдут на слой арматуры), или перетащите внутри фигуры, чтобы нарисовать в ней кость (фигура изгибается вместе с костями); начните с конца кости, чтобы продолжить цепочку. Экземпляры и фигуры можно сочетать: от конца кости в фигуре отпустите над экземпляром, чтобы кость вела его; от экземпляра отпустите над фигурой, а затем рисуйте в ней кости от конца этой кости. Щёлкните кость, чтобы выделить её. Задайте позу арматуры, перетаскивая кости или экземпляры инструментом «Выделение».
+	Engrave	Гравюра
+	Expand Fill…	Расширить заливку…
+	Filter colour keyframe	Ключевой кадр цвета фильтра
+	Greyscale	Оттенки серого
+	Hard Shadow	Жёсткая тень
+	Help for what you are pointing at	Справка о том, на что вы указываете
+	Hide Built-in Filter Preset	Скрыть встроенный пресет фильтра
+	Layer Opacity	Непрозрачность слоя
+	List History Steps	Список шагов истории
+	Manage Saved Commands…	Управление сохранёнными командами…
+	Move Layer To	Переместить слой в
+	Move Saved Command	Переместить сохранённую команду
+	Move Transformation Point	Переместить точку трансформации
+	New Scene	Новая сцена
+	Next Transformation Origin	Следующее начало трансформации
+	Rename Saved Command	Переименовать сохранённую команду
+	Reset Transformation Point	Сбросить точку трансформации
+	Resize	Изменение размера
+	Round controls in Ánima's top bar, which is also the title bar.	Круглые кнопки в верхней панели Ánima, которая также служит заголовком окна.
+	Run Command…	Выполнить команду…
+	Run a saved command (a .json file)	Выполнить сохранённую команду (файл .json)
+	Sample Colour	Взять образец цвета
+	Saved command	Сохранённая команда
+	Saved commands	Сохранённые команды
+	Set Transformation Point	Задать точку трансформации
+	Soft Focus	Мягкий фокус
+	Soft Shadow	Мягкая тень
+	Soften Fill Edges…	Смягчить края заливки…
+	Superscript and subscript	Надстрочный и подстрочный
+	Text Character Style	Стиль символов текста
+	Text Paragraph Style	Стиль абзаца текста
+	Text Styles	Стили текста
+	Text link	Текстовая ссылка
+	The desktop's	Как в системе
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Заголовок окна и кнопки вашего рабочего стола (GNOME, KDE…) над верхней панелью.
+	help for what you are pointing at	справка о том, на что вы указываете
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Выполнено «{name}» ({n} шаг) — {undo} для отмены|Выполнено «{name}» ({n} шага) — {undo} для отмены|Выполнено «{name}» ({n} шагов) — {undo} для отмены
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Уберите из выбранных {n} шаг, который нельзя сохранить (Ctrl+щелчок по нему), чтобы сохранить остальные.|Уберите из выбранных {n} шага, которые нельзя сохранить (Ctrl+щелчок по ним), чтобы сохранить остальные.|Уберите из выбранных {n} шагов, которые нельзя сохранить (Ctrl+щелчок по ним), чтобы сохранить остальные.
+@plural	Text: {n} character selected|Text: {n} characters selected	Текст: выделен {n} символ|Текст: выделено {n} символа|Текст: выделено {n} символов
+@plural	{n} step picked|{n} steps picked	Выбран {n} шаг|Выбрано {n} шага|Выбрано {n} шагов
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} шаг, выполняется как один шаг отмены:|{n} шага, выполняются по порядку как один шаг отмены:|{n} шагов, выполняются по порядку как один шаг отмены:

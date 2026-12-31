@@ -2500,3 +2500,52 @@ right channel	R	م
 	{name} — Edited	{name} — مُحرّر
 	{row} · {percent} % opacity	{row} · عتامة {percent} %
 	…	…
+	Add Saved Command from File	إضافة أمر محفوظ من ملف
+	Add a saved command (a .json file)	إضافة أمر محفوظ (ملف ‎.json)
+	Animate	تحريك
+	Assistant	المساعد
+	Convert Lines to Fills	تحويل الخطوط إلى تعبئات
+	Delete Saved Command	حذف الأمر المحفوظ
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	اسحب مقبضًا لتغيير الحجم (Shift يحافظ على التناسب، وAlt يغيّر الحجم من المركز)، أو خطًا بين مقبضين للإمالة (Alt يُميل حول المركز)، أو خارج زاوية مباشرةً للتدوير (Shift يلتقط كل 15°)، أو من الداخل للنقل.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	اسحب من نسخة رمز إلى أخرى لربطهما بعظم (تنتقلان إلى طبقة هيكل عظمي)، أو اسحب داخل شكل لرسم عظم فيه (ينثني الشكل مع عظامه)؛ ابدأ من طرف عظم لمتابعة السلسلة. يمكن الجمع بين النسخ والأشكال: من طرف عظم في شكل، أفلت فوق نسخة ليحملها؛ ومن نسخة، أفلت فوق شكل ثم ارسم العظام داخله بدءًا من طرف ذلك العظم. انقر على عظم لتحديده. غيّر وضعية الهيكل بسحب العظام أو النسخ بأداة التحديد.
+	Engrave	نقش محفور
+	Expand Fill…	توسيع التعبئة…
+	Filter colour keyframe	إطار مفتاحي للون المرشّح
+	Greyscale	تدرج رمادي
+	Hard Shadow	ظل حاد
+	Help for what you are pointing at	تعليمات حول ما تشير إليه
+	Hide Built-in Filter Preset	إخفاء الإعداد المسبق المضمّن للمرشّح
+	Layer Opacity	عتامة الطبقة
+	List History Steps	سرد خطوات السجل
+	Manage Saved Commands…	إدارة الأوامر المحفوظة…
+	Move Layer To	نقل الطبقة إلى
+	Move Saved Command	نقل الأمر المحفوظ
+	Move Transformation Point	نقل نقطة التحويل
+	New Scene	مشهد جديد
+	Next Transformation Origin	أصل التحويل التالي
+	Rename Saved Command	إعادة تسمية الأمر المحفوظ
+	Reset Transformation Point	إعادة تعيين نقطة التحويل
+	Resize	تغيير الحجم
+	Round controls in Ánima's top bar, which is also the title bar.	أزرار تحكم دائرية في الشريط العلوي لـ Ánima، وهو أيضًا شريط العنوان.
+	Run Command…	تشغيل أمر…
+	Run a saved command (a .json file)	تشغيل أمر محفوظ (ملف ‎.json)
+	Sample Colour	أخذ عينة لون
+	Saved command	أمر محفوظ
+	Saved commands	الأوامر المحفوظة
+	Set Transformation Point	تعيين نقطة التحويل
+	Soft Focus	تركيز ناعم
+	Soft Shadow	ظل ناعم
+	Soften Fill Edges…	تنعيم حواف التعبئة…
+	Superscript and subscript	مرتفع ومنخفض
+	Text Character Style	نمط أحرف النص
+	Text Paragraph Style	نمط فقرة النص
+	Text Styles	أنماط النص
+	Text link	رابط نصي
+	The desktop's	أزرار سطح المكتب
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	شريط العنوان وأزرار التحكم الخاصة بسطح مكتبك (GNOME أو KDE…)، فوق الشريط العلوي.
+	help for what you are pointing at	تعليمات حول ما تشير إليه
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	تم تشغيل «{name}» ({n} خطوة) — {undo} للتراجع|تم تشغيل «{name}» ({n} خطوة) — {undo} للتراجع|تم تشغيل «{name}» ({n} خطوتان) — {undo} للتراجع|تم تشغيل «{name}» ({n} خطوات) — {undo} للتراجع|تم تشغيل «{name}» ({n} خطوة) — {undo} للتراجع|تم تشغيل «{name}» ({n} خطوة) — {undo} للتراجع
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	أزل من التحديد {n} خطوة لا يمكن الاحتفاظ بها (Ctrl+نقر) لحفظ البقية.|أزل من التحديد {n} خطوة لا يمكن الاحتفاظ بها (Ctrl+نقر عليها) لحفظ البقية.|أزل من التحديد {n} خطوتين لا يمكن الاحتفاظ بهما (Ctrl+نقر عليهما) لحفظ البقية.|أزل من التحديد {n} خطوات لا يمكن الاحتفاظ بها (Ctrl+نقر عليها) لحفظ البقية.|أزل من التحديد {n} خطوة لا يمكن الاحتفاظ بها (Ctrl+نقر عليها) لحفظ البقية.|أزل من التحديد {n} خطوة لا يمكن الاحتفاظ بها (Ctrl+نقر عليها) لحفظ البقية.
+@plural	Text: {n} character selected|Text: {n} characters selected	النص: {n} حرف محدد|النص: {n} حرف محدد|النص: {n} حرفان محددان|النص: {n} أحرف محددة|النص: {n} حرفًا محددًا|النص: {n} حرف محدد
+@plural	{n} step picked|{n} steps picked	{n} خطوة مختارة|{n} خطوة مختارة|{n} خطوتان مختارتان|{n} خطوات مختارة|{n} خطوة مختارة|{n} خطوة مختارة
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} خطوة، تُنفَّذ بالترتيب كخطوة تراجع واحدة:|{n} خطوة، تُنفَّذ بالترتيب كخطوة تراجع واحدة:|{n} خطوتان، تُنفَّذان بالترتيب كخطوة تراجع واحدة:|{n} خطوات، تُنفَّذ بالترتيب كخطوة تراجع واحدة:|{n} خطوة، تُنفَّذ بالترتيب كخطوة تراجع واحدة:|{n} خطوة، تُنفَّذ بالترتيب كخطوة تراجع واحدة:

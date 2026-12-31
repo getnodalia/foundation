@@ -2500,3 +2500,52 @@ right channel	R	H
 	{name} — Edited	{name} — redigert
 	{row} · {percent} % opacity	{row} · {percent} % ugjennomsiktighet
 	…	…
+	Add Saved Command from File	Legg til lagret kommando fra fil
+	Add a saved command (a .json file)	Legg til en lagret kommando (en .json-fil)
+	Animate	Animer
+	Assistant	Assistent
+	Convert Lines to Fills	Konverter linjer til fyll
+	Delete Saved Command	Slett lagret kommando
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Dra i et håndtak for å skalere (Shift beholder proporsjonene, Alt skalerer fra midten), i en linje mellom håndtakene for å skråstille (Alt skråstiller om midten), like utenfor et hjørne for å rotere (Shift fester til 15°), eller inni for å flytte.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Dra fra én symbolinstans til en annen for å koble dem med et bein (de flyttes til et armaturlag), eller dra inni en figur for å tegne et bein i den (figuren bøyer seg med beina); start på enden av et bein for å fortsette kjeden. Instanser og figurer kan blandes: fra enden av et bein i en figur slipper du over en instans for å bære den; fra en instans slipper du over en figur og tegner deretter bein inni den fra enden av det beinet. Klikk på et bein for å merke det. Sett armaturet i positur ved å dra i bein eller instanser med Merkeverktøyet.
+	Engrave	Gravering
+	Expand Fill…	Utvid fylling…
+	Filter colour keyframe	Nøkkelbilde for filterfarge
+	Greyscale	Gråtoner
+	Hard Shadow	Hard skygge
+	Help for what you are pointing at	Hjelp til det du peker på
+	Hide Built-in Filter Preset	Skjul innebygd filterforhåndsinnstilling
+	Layer Opacity	Lagets ugjennomsiktighet
+	List History Steps	List opp historikktrinn
+	Manage Saved Commands…	Administrer lagrede kommandoer…
+	Move Layer To	Flytt lag til
+	Move Saved Command	Flytt lagret kommando
+	Move Transformation Point	Flytt transformasjonspunkt
+	New Scene	Ny scene
+	Next Transformation Origin	Neste transformasjonsorigo
+	Rename Saved Command	Gi nytt navn til lagret kommando
+	Reset Transformation Point	Tilbakestill transformasjonspunkt
+	Resize	Endre størrelse
+	Round controls in Ánima's top bar, which is also the title bar.	Runde vindusknapper i topplinjen til Ánima, som også er tittellinjen.
+	Run Command…	Kjør kommando…
+	Run a saved command (a .json file)	Kjør en lagret kommando (en .json-fil)
+	Sample Colour	Hent fargeprøve
+	Saved command	Lagret kommando
+	Saved commands	Lagrede kommandoer
+	Set Transformation Point	Angi transformasjonspunkt
+	Soft Focus	Mykt fokus
+	Soft Shadow	Myk skygge
+	Soften Fill Edges…	Myknet fyllingskanter…
+	Superscript and subscript	Hevet og senket skrift
+	Text Character Style	Tegnstil for tekst
+	Text Paragraph Style	Avsnittsstil for tekst
+	Text Styles	Tekststiler
+	Text link	Tekstlenke
+	The desktop's	Skrivebordets
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Tittellinjen og knappene fra skrivebordet ditt (GNOME, KDE…) over topplinjen.
+	help for what you are pointing at	hjelp til det du peker på
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Kjørte «{name}» ({n} trinn) — {undo} for å angre|Kjørte «{name}» ({n} trinn) — {undo} for å angre
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Ta det {n} trinnet som ikke kan beholdes, ut av utvalget (Ctrl+klikk på det) for å lagre resten.|Ta de {n} trinnene som ikke kan beholdes, ut av utvalget (Ctrl+klikk på dem) for å lagre resten.
+@plural	Text: {n} character selected|Text: {n} characters selected	Tekst: {n} tegn merket|Tekst: {n} tegn merket
+@plural	{n} step picked|{n} steps picked	{n} trinn valgt|{n} trinn valgt
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} trinn, kjøres i rekkefølge som ett angretrinn:|{n} trinn, kjøres i rekkefølge som ett angretrinn:

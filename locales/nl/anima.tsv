@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — Bewerkt
 	{row} · {percent} % opacity	{row} · {percent} % dekking
 	…	…
+	Add Saved Command from File	Opgeslagen opdracht uit bestand toevoegen
+	Add a saved command (a .json file)	Een opgeslagen opdracht toevoegen (een .json-bestand)
+	Animate	Animeren
+	Assistant	Assistent
+	Convert Lines to Fills	Lijnen omzetten in vullingen
+	Delete Saved Command	Opgeslagen opdracht verwijderen
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Sleep een greep om te schalen (Shift behoudt de verhoudingen, Alt schaalt vanuit het midden), een lijn tussen grepen om schuin te trekken (Alt rond het midden), net buiten een hoek om te draaien (Shift klikt vast op 15°), binnenin om te verplaatsen.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Sleep van de ene symboolinstantie naar de andere om ze met een bot te verbinden (ze gaan naar een skeletlaag), of sleep binnen een vorm om er een bot in te tekenen (de vorm buigt mee met de botten); begin op het uiteinde van een bot om de keten voort te zetten. Instanties en vormen kun je combineren: laat vanaf het uiteinde van een bot in een vorm los boven een instantie om die mee te nemen; laat vanaf een instantie los boven een vorm en teken er dan botten in vanaf het uiteinde van dat bot. Klik op een bot om het te selecteren. Zet het skelet in een houding door botten of instanties te slepen met het Selectie-gereedschap.
+	Engrave	Gravure
+	Expand Fill…	Vulling uitbreiden…
+	Filter colour keyframe	Sleutelframe voor filterkleur
+	Greyscale	Grijstinten
+	Hard Shadow	Harde schaduw
+	Help for what you are pointing at	Hulp bij wat je aanwijst
+	Hide Built-in Filter Preset	Ingebouwde filtervoorinstelling verbergen
+	Layer Opacity	Laagdekking
+	List History Steps	Geschiedenisstappen weergeven
+	Manage Saved Commands…	Opgeslagen opdrachten beheren…
+	Move Layer To	Laag verplaatsen naar
+	Move Saved Command	Opgeslagen opdracht verplaatsen
+	Move Transformation Point	Transformatiepunt verplaatsen
+	New Scene	Nieuwe scène
+	Next Transformation Origin	Volgende transformatieoorsprong
+	Rename Saved Command	Naam van opgeslagen opdracht wijzigen
+	Reset Transformation Point	Transformatiepunt herstellen
+	Resize	Formaat wijzigen
+	Round controls in Ánima's top bar, which is also the title bar.	Ronde knoppen in de bovenbalk van Ánima, die ook de titelbalk is.
+	Run Command…	Opdracht uitvoeren…
+	Run a saved command (a .json file)	Een opgeslagen opdracht uitvoeren (een .json-bestand)
+	Sample Colour	Kleur bemonsteren
+	Saved command	Opgeslagen opdracht
+	Saved commands	Opgeslagen opdrachten
+	Set Transformation Point	Transformatiepunt instellen
+	Soft Focus	Zachte focus
+	Soft Shadow	Zachte schaduw
+	Soften Fill Edges…	Vullingsranden verzachten…
+	Superscript and subscript	Superscript en subscript
+	Text Character Style	Tekenstijl van tekst
+	Text Paragraph Style	Alineastijl van tekst
+	Text Styles	Tekststijlen
+	Text link	Tekstkoppeling
+	The desktop's	Die van het bureaublad
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	De titelbalk en knoppen van je bureaublad (GNOME, KDE…), boven de bovenbalk.
+	help for what you are pointing at	hulp bij wat je aanwijst
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	‘{name}’ uitgevoerd ({n} stap) — {undo} om ongedaan te maken|‘{name}’ uitgevoerd ({n} stappen) — {undo} om ongedaan te maken
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Haal de {n} stap die niet bewaard kan worden uit de keuze (Ctrl+klik erop) om de rest op te slaan.|Haal de {n} stappen die niet bewaard kunnen worden uit de keuze (Ctrl+klik erop) om de rest op te slaan.
+@plural	Text: {n} character selected|Text: {n} characters selected	Tekst: {n} teken geselecteerd|Tekst: {n} tekens geselecteerd
+@plural	{n} step picked|{n} steps picked	{n} stap gekozen|{n} stappen gekozen
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} stap, uitgevoerd als één stap ongedaan maken:|{n} stappen, op volgorde uitgevoerd als één stap ongedaan maken:

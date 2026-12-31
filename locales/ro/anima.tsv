@@ -2500,3 +2500,52 @@ right channel	R	D
 	{name} — Edited	{name} — editat
 	{row} · {percent} % opacity	{row} · opacitate {percent} %
 	…	…
+	Add Saved Command from File	Adaugă o comandă salvată din fișier
+	Add a saved command (a .json file)	Adaugă o comandă salvată (un fișier .json)
+	Animate	Animare
+	Assistant	Asistent
+	Convert Lines to Fills	Convertește liniile în umpleri
+	Delete Saved Command	Șterge comanda salvată
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Trageți un mâner pentru a scala (Shift păstrează proporțiile, Alt scalează din centru), o linie dintre mânere pentru a înclina (Alt înclină în jurul centrului), imediat în afara unui colț pentru a roti (Shift fixează la 15°), sau în interior pentru a muta.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Trageți de la o instanță de simbol la alta pentru a le uni cu un os (trec pe un strat de schelet) sau trageți în interiorul unei forme pentru a desena un os în ea (forma se îndoaie odată cu oasele); începeți de la capătul unui os pentru a continua lanțul. Instanțele și formele se pot combina: de la capătul unui os dintr-o formă, eliberați peste o instanță pentru a o purta; de la o instanță, eliberați peste o formă, apoi desenați oase în ea de la capătul acelui os. Faceți clic pe un os pentru a-l selecta. Poziționați scheletul trăgând oasele sau instanțele cu instrumentul de selecție.
+	Engrave	Gravură
+	Expand Fill…	Extinde umplerea…
+	Filter colour keyframe	Cadru cheie pentru culoarea filtrului
+	Greyscale	Tonuri de gri
+	Hard Shadow	Umbră dură
+	Help for what you are pointing at	Ajutor pentru ce indicați
+	Hide Built-in Filter Preset	Ascunde presetarea de filtru încorporată
+	Layer Opacity	Opacitatea stratului
+	List History Steps	Listează pașii din istoric
+	Manage Saved Commands…	Gestionează comenzile salvate…
+	Move Layer To	Mută stratul în
+	Move Saved Command	Mută comanda salvată
+	Move Transformation Point	Mută punctul de transformare
+	New Scene	Scenă nouă
+	Next Transformation Origin	Următoarea origine de transformare
+	Rename Saved Command	Redenumește comanda salvată
+	Reset Transformation Point	Resetează punctul de transformare
+	Resize	Redimensionare
+	Round controls in Ánima's top bar, which is also the title bar.	Butoane rotunde în bara de sus a aplicației Ánima, care este și bara de titlu.
+	Run Command…	Execută o comandă…
+	Run a saved command (a .json file)	Execută o comandă salvată (un fișier .json)
+	Sample Colour	Preia o mostră de culoare
+	Saved command	Comandă salvată
+	Saved commands	Comenzi salvate
+	Set Transformation Point	Stabilește punctul de transformare
+	Soft Focus	Focalizare moale
+	Soft Shadow	Umbră moale
+	Soften Fill Edges…	Înmoaie marginile umplerii…
+	Superscript and subscript	Exponent și indice
+	Text Character Style	Stil de caracter al textului
+	Text Paragraph Style	Stil de paragraf al textului
+	Text Styles	Stiluri de text
+	Text link	Legătură de text
+	The desktop's	Cele ale desktopului
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Bara de titlu și butoanele desktopului (GNOME, KDE…), deasupra barei de sus.
+	help for what you are pointing at	ajutor pentru ce indicați
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	S-a executat „{name}” ({n} pas) — {undo} pentru anulare|S-a executat „{name}” ({n} pași) — {undo} pentru anulare|S-a executat „{name}” ({n} de pași) — {undo} pentru anulare
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Scoateți din selecție {n} pas care nu poate fi păstrat (Ctrl+clic pe el) pentru a-i salva pe ceilalți.|Scoateți din selecție {n} pași care nu pot fi păstrați (Ctrl+clic pe ei) pentru a-i salva pe ceilalți.|Scoateți din selecție {n} de pași care nu pot fi păstrați (Ctrl+clic pe ei) pentru a-i salva pe ceilalți.
+@plural	Text: {n} character selected|Text: {n} characters selected	Text: {n} caracter selectat|Text: {n} caractere selectate|Text: {n} de caractere selectate
+@plural	{n} step picked|{n} steps picked	{n} pas ales|{n} pași aleși|{n} de pași aleși
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} pas, executat ca un singur pas de anulare:|{n} pași, executați în ordine ca un singur pas de anulare:|{n} de pași, executați în ordine ca un singur pas de anulare:

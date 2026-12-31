@@ -2505,3 +2505,52 @@ right channel	R	D
 	{name} — Edited	{name} — Editado
 	{row} · {percent} % opacity	{row} · {percent} % de opacidad
 	…	…
+	Add Saved Command from File	Añadir comando guardado desde archivo
+	Add a saved command (a .json file)	Añadir un comando guardado (un archivo .json)
+	Animate	Animar
+	Assistant	Asistente
+	Convert Lines to Fills	Convertir líneas en rellenos
+	Delete Saved Command	Eliminar comando guardado
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Arrastra un tirador para cambiar la escala (Mayús conserva las proporciones, Alt escala desde el centro), una línea entre tiradores para inclinar (Alt inclina respecto al centro), justo fuera de una esquina para girar (Mayús ajusta a 15°) o por dentro para mover.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Arrastra de una instancia de símbolo a otra para unirlas con un hueso (pasan a una capa de esqueleto), o arrastra dentro de una forma para dibujar un hueso en ella (la forma se dobla con sus huesos); empieza en el extremo de un hueso para continuar la cadena. Las instancias y las formas se pueden combinar: desde el extremo de un hueso de una forma, suelta sobre una instancia para que la arrastre consigo; desde una instancia, suelta sobre una forma y luego dibuja huesos dentro de ella desde el extremo de ese hueso. Haz clic en un hueso para seleccionarlo. Coloca el esqueleto en la pose que quieras arrastrando huesos o instancias con la herramienta Selección.
+	Engrave	Grabado
+	Expand Fill…	Expandir relleno…
+	Filter colour keyframe	Fotograma clave de color del filtro
+	Greyscale	Escala de grises
+	Hard Shadow	Sombra dura
+	Help for what you are pointing at	Ayuda sobre lo que estás señalando
+	Hide Built-in Filter Preset	Ocultar ajuste de filtro integrado
+	Layer Opacity	Opacidad de la capa
+	List History Steps	Listar los pasos del historial
+	Manage Saved Commands…	Gestionar comandos guardados…
+	Move Layer To	Mover capa a
+	Move Saved Command	Mover comando guardado
+	Move Transformation Point	Mover punto de transformación
+	New Scene	Nueva escena
+	Next Transformation Origin	Siguiente origen de transformación
+	Rename Saved Command	Cambiar nombre del comando guardado
+	Reset Transformation Point	Restablecer punto de transformación
+	Resize	Cambiar tamaño
+	Round controls in Ánima's top bar, which is also the title bar.	Controles redondos en la barra superior de Ánima, que también es la barra de título.
+	Run Command…	Ejecutar comando…
+	Run a saved command (a .json file)	Ejecutar un comando guardado (un archivo .json)
+	Sample Colour	Tomar muestra de color
+	Saved command	Comando guardado
+	Saved commands	Comandos guardados
+	Set Transformation Point	Fijar punto de transformación
+	Soft Focus	Enfoque suave
+	Soft Shadow	Sombra suave
+	Soften Fill Edges…	Suavizar bordes del relleno…
+	Superscript and subscript	Superíndice y subíndice
+	Text Character Style	Estilo de carácter del texto
+	Text Paragraph Style	Estilo de párrafo del texto
+	Text Styles	Estilos de texto
+	Text link	Vínculo de texto
+	The desktop's	Los del escritorio
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	La barra de título y los controles de tu escritorio (GNOME, KDE…), encima de la barra superior.
+	help for what you are pointing at	ayuda sobre lo que estás señalando
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Se ejecutó «{name}» ({n} paso): {undo} para deshacer|Se ejecutó «{name}» ({n} pasos): {undo} para deshacer
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Quita de la selección el {n} paso que no se puede conservar (Ctrl+clic en él) para guardar los demás.|Quita de la selección los {n} pasos que no se pueden conservar (Ctrl+clic en ellos) para guardar los demás.
+@plural	Text: {n} character selected|Text: {n} characters selected	Texto: {n} carácter seleccionado|Texto: {n} caracteres seleccionados
+@plural	{n} step picked|{n} steps picked	{n} paso elegido|{n} pasos elegidos
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} paso, que se ejecuta en orden como un solo paso de deshacer:|{n} pasos, que se ejecutan en orden como un solo paso de deshacer:

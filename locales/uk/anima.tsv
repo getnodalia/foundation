@@ -2500,3 +2500,52 @@ right channel	R	П
 	{name} — Edited	{name} — змінено
 	{row} · {percent} % opacity	{row} · непрозорість {percent} %
 	…	…
+	Add Saved Command from File	Додати збережену команду з файлу
+	Add a saved command (a .json file)	Додати збережену команду (файл .json)
+	Animate	Анімація
+	Assistant	Асистент
+	Convert Lines to Fills	Перетворити лінії на заливки
+	Delete Saved Command	Вилучити збережену команду
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Перетягніть маркер, щоб змінити масштаб (Shift зберігає пропорції, Alt масштабує від центру), лінію між маркерами — щоб нахилити (Alt нахиляє відносно центру), трохи за кутом — щоб повернути (Shift із кроком 15°), усередині — щоб перемістити.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Перетягніть від одного екземпляра символу до іншого, щоб з’єднати їх кісткою (вони перейдуть на шар арматури), або перетягніть усередині фігури, щоб намалювати в ній кістку (фігура згинається разом із кістками); почніть з кінця кістки, щоб продовжити ланцюжок. Екземпляри та фігури можна поєднувати: від кінця кістки у фігурі відпустіть над екземпляром, щоб кістка вела його; від екземпляра відпустіть над фігурою, а потім малюйте в ній кістки від кінця цієї кістки. Клацніть кістку, щоб вибрати її. Задайте позу арматури, перетягуючи кістки або екземпляри інструментом «Виділення».
+	Engrave	Гравюра
+	Expand Fill…	Розширити заливку…
+	Filter colour keyframe	Ключовий кадр кольору фільтра
+	Greyscale	Відтінки сірого
+	Hard Shadow	Жорстка тінь
+	Help for what you are pointing at	Довідка про те, на що ви вказуєте
+	Hide Built-in Filter Preset	Приховати вбудований пресет фільтра
+	Layer Opacity	Непрозорість шару
+	List History Steps	Список кроків історії
+	Manage Saved Commands…	Керувати збереженими командами…
+	Move Layer To	Перемістити шар у
+	Move Saved Command	Перемістити збережену команду
+	Move Transformation Point	Перемістити точку перетворення
+	New Scene	Нова сцена
+	Next Transformation Origin	Наступний початок перетворення
+	Rename Saved Command	Перейменувати збережену команду
+	Reset Transformation Point	Скинути точку перетворення
+	Resize	Зміна розміру
+	Round controls in Ánima's top bar, which is also the title bar.	Круглі кнопки у верхній панелі Ánima, яка також слугує заголовком вікна.
+	Run Command…	Виконати команду…
+	Run a saved command (a .json file)	Виконати збережену команду (файл .json)
+	Sample Colour	Взяти зразок кольору
+	Saved command	Збережена команда
+	Saved commands	Збережені команди
+	Set Transformation Point	Задати точку перетворення
+	Soft Focus	М’який фокус
+	Soft Shadow	М’яка тінь
+	Soften Fill Edges…	Пом'якшити краї заливки…
+	Superscript and subscript	Верхній і нижній індекси
+	Text Character Style	Стиль символів тексту
+	Text Paragraph Style	Стиль абзацу тексту
+	Text Styles	Стилі тексту
+	Text link	Текстове посилання
+	The desktop's	Як у системі
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Заголовок вікна та кнопки вашого робочого столу (GNOME, KDE…) над верхньою панеллю.
+	help for what you are pointing at	довідка про те, на що ви вказуєте
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Виконано «{name}» ({n} крок) — {undo}, щоб скасувати|Виконано «{name}» ({n} кроки) — {undo}, щоб скасувати|Виконано «{name}» ({n} кроків) — {undo}, щоб скасувати
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Приберіть із вибраних {n} крок, який не можна зберегти (Ctrl+клацання по ньому), щоб зберегти решту.|Приберіть із вибраних {n} кроки, які не можна зберегти (Ctrl+клацання по них), щоб зберегти решту.|Приберіть із вибраних {n} кроків, які не можна зберегти (Ctrl+клацання по них), щоб зберегти решту.
+@plural	Text: {n} character selected|Text: {n} characters selected	Текст: вибрано {n} символ|Текст: вибрано {n} символи|Текст: вибрано {n} символів
+@plural	{n} step picked|{n} steps picked	Вибрано {n} крок|Вибрано {n} кроки|Вибрано {n} кроків
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} крок, виконується як один крок скасування:|{n} кроки, виконуються по черзі як один крок скасування:|{n} кроків, виконуються по черзі як один крок скасування:

@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — Đã chỉnh sửa
 	{row} · {percent} % opacity	{row} · độ mờ {percent} %
 	…	…
+	Add Saved Command from File	Thêm lệnh đã lưu từ tệp
+	Add a saved command (a .json file)	Thêm một lệnh đã lưu (tệp .json)
+	Animate	Hoạt hình
+	Assistant	Trợ lý
+	Convert Lines to Fills	Chuyển đường thành vùng tô
+	Delete Saved Command	Xóa lệnh đã lưu
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Kéo một nút điều khiển để co giãn (Shift giữ tỷ lệ, Alt co giãn từ tâm), kéo đường giữa các nút để làm nghiêng (Alt nghiêng quanh tâm), kéo ngay ngoài góc để xoay (Shift bắt theo 15°), kéo bên trong để di chuyển.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Kéo từ một thể hiện ký hiệu sang thể hiện khác để nối chúng bằng một xương (chúng chuyển sang lớp khung xương), hoặc kéo bên trong một hình để vẽ xương trong đó (hình uốn theo xương); bắt đầu ở đầu một xương để nối tiếp chuỗi. Có thể kết hợp thể hiện và hình: từ đầu xương của một hình, thả trên một thể hiện để mang theo nó; từ một thể hiện, thả trên một hình rồi vẽ xương bên trong từ đầu xương đó. Nhấp vào xương để chọn. Tạo dáng khung xương bằng cách kéo xương hoặc thể hiện với công cụ Chọn.
+	Engrave	Khắc
+	Expand Fill…	Mở rộng vùng tô…
+	Filter colour keyframe	Khung hình khóa màu bộ lọc
+	Greyscale	Thang xám
+	Hard Shadow	Bóng sắc
+	Help for what you are pointing at	Trợ giúp về thứ bạn đang trỏ tới
+	Hide Built-in Filter Preset	Ẩn mẫu bộ lọc dựng sẵn
+	Layer Opacity	Độ mờ của lớp
+	List History Steps	Liệt kê các bước lịch sử
+	Manage Saved Commands…	Quản lý lệnh đã lưu…
+	Move Layer To	Di chuyển lớp đến
+	Move Saved Command	Di chuyển lệnh đã lưu
+	Move Transformation Point	Di chuyển điểm biến đổi
+	New Scene	Cảnh mới
+	Next Transformation Origin	Gốc biến đổi tiếp theo
+	Rename Saved Command	Đổi tên lệnh đã lưu
+	Reset Transformation Point	Đặt lại điểm biến đổi
+	Resize	Đổi kích thước
+	Round controls in Ánima's top bar, which is also the title bar.	Các nút tròn trên thanh trên cùng của Ánima, cũng là thanh tiêu đề.
+	Run Command…	Chạy lệnh…
+	Run a saved command (a .json file)	Chạy một lệnh đã lưu (tệp .json)
+	Sample Colour	Lấy mẫu màu
+	Saved command	Lệnh đã lưu
+	Saved commands	Các lệnh đã lưu
+	Set Transformation Point	Đặt điểm biến đổi
+	Soft Focus	Lấy nét mềm
+	Soft Shadow	Bóng mềm
+	Soften Fill Edges…	Làm mềm cạnh vùng tô…
+	Superscript and subscript	Chỉ số trên và chỉ số dưới
+	Text Character Style	Kiểu ký tự của văn bản
+	Text Paragraph Style	Kiểu đoạn của văn bản
+	Text Styles	Kiểu văn bản
+	Text link	Liên kết văn bản
+	The desktop's	Của màn hình nền
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Thanh tiêu đề và các nút của môi trường màn hình nền (GNOME, KDE…), phía trên thanh trên cùng.
+	help for what you are pointing at	trợ giúp về thứ bạn đang trỏ tới
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Đã chạy “{name}” ({n} bước) — {undo} để hoàn tác
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Bỏ {n} bước không thể giữ lại khỏi phần chọn (Ctrl+nhấp) để lưu các bước còn lại.
+@plural	Text: {n} character selected|Text: {n} characters selected	Văn bản: đã chọn {n} ký tự
+@plural	{n} step picked|{n} steps picked	Đã chọn {n} bước
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} bước, chạy lần lượt như một bước hoàn tác:

@@ -2500,3 +2500,52 @@ right channel	R	H
 	{name} — Edited	{name} — Redigerad
 	{row} · {percent} % opacity	{row} · {percent} % ogenomskinlighet
 	…	…
+	Add Saved Command from File	Lägg till sparat kommando från fil
+	Add a saved command (a .json file)	Lägg till ett sparat kommando (en .json-fil)
+	Animate	Animera
+	Assistant	Assistent
+	Convert Lines to Fills	Konvertera linjer till fyllningar
+	Delete Saved Command	Ta bort sparat kommando
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Dra i ett handtag för att skala (Skift behåller proportionerna, Alt skalar från mitten), i en linje mellan handtagen för att skeva (Alt skevar kring mitten), strax utanför ett hörn för att rotera (Skift fäster vid 15°), eller inuti för att flytta.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Dra från en symbolinstans till en annan för att koppla ihop dem med ett ben (de flyttas till ett skelettlager), eller dra inuti en form för att rita ett ben i den (formen böjs med sina ben); börja i änden av ett ben för att fortsätta kedjan. Instanser och former kan blandas: från änden av ett ben i en form släpper du över en instans för att bära den; från en instans släpper du över en form och ritar sedan ben inuti den från änden av det benet. Klicka på ett ben för att markera det. Posera skelettet genom att dra i ben eller instanser med Markeringsverktyget.
+	Engrave	Gravyr
+	Expand Fill…	Expandera fyllning…
+	Filter colour keyframe	Nyckelbildruta för filterfärg
+	Greyscale	Gråskala
+	Hard Shadow	Hård skugga
+	Help for what you are pointing at	Hjälp om det du pekar på
+	Hide Built-in Filter Preset	Dölj inbyggd filterförinställning
+	Layer Opacity	Lagrets ogenomskinlighet
+	List History Steps	Lista historiksteg
+	Manage Saved Commands…	Hantera sparade kommandon…
+	Move Layer To	Flytta lager till
+	Move Saved Command	Flytta sparat kommando
+	Move Transformation Point	Flytta transformationspunkt
+	New Scene	Ny scen
+	Next Transformation Origin	Nästa transformationsorigo
+	Rename Saved Command	Byt namn på sparat kommando
+	Reset Transformation Point	Återställ transformationspunkt
+	Resize	Ändra storlek
+	Round controls in Ánima's top bar, which is also the title bar.	Runda fönsterknappar i Ánimas övre fält, som också är namnlisten.
+	Run Command…	Kör kommando…
+	Run a saved command (a .json file)	Kör ett sparat kommando (en .json-fil)
+	Sample Colour	Ta färgprov
+	Saved command	Sparat kommando
+	Saved commands	Sparade kommandon
+	Set Transformation Point	Ange transformationspunkt
+	Soft Focus	Mjukt fokus
+	Soft Shadow	Mjuk skugga
+	Soften Fill Edges…	Mjukgör fyllningskanter…
+	Superscript and subscript	Upphöjd och nedsänkt text
+	Text Character Style	Textens teckenformat
+	Text Paragraph Style	Textens styckeformat
+	Text Styles	Textformat
+	Text link	Textlänk
+	The desktop's	Skrivbordets
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Namnlisten och knapparna från ditt skrivbord (GNOME, KDE…) ovanför det övre fältet.
+	help for what you are pointing at	hjälp om det du pekar på
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Körde ”{name}” ({n} steg) — {undo} för att ångra|Körde ”{name}” ({n} steg) — {undo} för att ångra
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Ta bort det {n} steg som inte kan behållas ur urvalet (Ctrl+klicka på det) för att spara resten.|Ta bort de {n} steg som inte kan behållas ur urvalet (Ctrl+klicka på dem) för att spara resten.
+@plural	Text: {n} character selected|Text: {n} characters selected	Text: {n} tecken markerat|Text: {n} tecken markerade
+@plural	{n} step picked|{n} steps picked	{n} steg valt|{n} steg valda
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} steg, körs i ordning som ett enda ångrasteg:|{n} steg, körs i ordning som ett enda ångrasteg:

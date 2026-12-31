@@ -2500,3 +2500,52 @@ right channel	R	J
 	{name} — Edited	{name} — Szerkesztve
 	{row} · {percent} % opacity	{row} · {percent} % átlátszatlanság
 	…	…
+	Add Saved Command from File	Mentett parancs hozzáadása fájlból
+	Add a saved command (a .json file)	Mentett parancs hozzáadása (.json fájl)
+	Animate	Animálás
+	Assistant	Segéd
+	Convert Lines to Fills	Vonalak átalakítása kitöltéssé
+	Delete Saved Command	Mentett parancs törlése
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Húzzon egy fogantyút az átméretezéshez (a Shift megtartja az arányokat, az Alt középről méretez), a fogantyúk közti vonalat a döntéshez (az Alt a középpont körül dönt), egy sarkon kívül a forgatáshoz (a Shift 15°-onként illeszt), belül a mozgatáshoz.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Húzzon az egyik szimbólumpéldánytól a másikig, hogy csonttal kösse össze őket (csontváz-rétegre kerülnek), vagy húzzon egy alakzaton belül, hogy csontot rajzoljon bele (az alakzat a csontjaival együtt hajlik); a lánc folytatásához kezdje egy csont végén. A példányok és alakzatok keverhetők: egy alakzat csontjának végétől engedje el egy példány fölött, hogy az vigye magával; egy példánytól engedje el egy alakzat fölött, majd rajzoljon bele csontokat annak a csontnak a végétől. Egy csont kijelöléséhez kattintson rá. A csontvázat a csontok vagy példányok Kijelölés eszközzel való húzásával állíthatja be.
+	Engrave	Metszet
+	Expand Fill…	Kitöltés kibővítése…
+	Filter colour keyframe	Szűrőszín kulcskockája
+	Greyscale	Szürkeárnyalatos
+	Hard Shadow	Kemény árnyék
+	Help for what you are pointing at	Súgó ahhoz, amire mutat
+	Hide Built-in Filter Preset	Beépített szűrő-előbeállítás elrejtése
+	Layer Opacity	Réteg átlátszatlansága
+	List History Steps	Előzménylépések listázása
+	Manage Saved Commands…	Mentett parancsok kezelése…
+	Move Layer To	Réteg áthelyezése ide:
+	Move Saved Command	Mentett parancs áthelyezése
+	Move Transformation Point	Átalakítási pont mozgatása
+	New Scene	Új jelenet
+	Next Transformation Origin	Következő átalakítási kezdőpont
+	Rename Saved Command	Mentett parancs átnevezése
+	Reset Transformation Point	Átalakítási pont alaphelyzetbe állítása
+	Resize	Átméretezés
+	Round controls in Ánima's top bar, which is also the title bar.	Kerek vezérlőgombok az Ánima felső sávjában, amely egyben a címsor is.
+	Run Command…	Parancs futtatása…
+	Run a saved command (a .json file)	Mentett parancs futtatása (.json fájl)
+	Sample Colour	Színminta vétele
+	Saved command	Mentett parancs
+	Saved commands	Mentett parancsok
+	Set Transformation Point	Átalakítási pont beállítása
+	Soft Focus	Lágy fókusz
+	Soft Shadow	Lágy árnyék
+	Soften Fill Edges…	Kitöltés széleinek lágyítása…
+	Superscript and subscript	Felső és alsó index
+	Text Character Style	Szöveg karakterstílusa
+	Text Paragraph Style	Szöveg bekezdésstílusa
+	Text Styles	Szövegstílusok
+	Text link	Szöveges hivatkozás
+	The desktop's	Az asztali környezeté
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Az asztali környezet (GNOME, KDE…) címsora és vezérlőgombjai a felső sáv fölött.
+	help for what you are pointing at	súgó ahhoz, amire mutat
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	„{name}” lefutott ({n} lépés) — visszavonás: {undo}|„{name}” lefutott ({n} lépés) — visszavonás: {undo}
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	A többi mentéséhez vegye ki a kijelölésből azt a {n} lépést, amely nem tartható meg (Ctrl+kattintás).|A többi mentéséhez vegye ki a kijelölésből azt a {n} lépést, amely nem tartható meg (Ctrl+kattintás).
+@plural	Text: {n} character selected|Text: {n} characters selected	Szöveg: {n} karakter kijelölve|Szöveg: {n} karakter kijelölve
+@plural	{n} step picked|{n} steps picked	{n} lépés kiválasztva|{n} lépés kiválasztva
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} lépés, egyetlen visszavonási lépésként, sorban fut:|{n} lépés, egyetlen visszavonási lépésként, sorban fut:

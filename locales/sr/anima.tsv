@@ -2500,3 +2500,52 @@ right channel	R	D
 	{name} — Edited	{name} — измењено
 	{row} · {percent} % opacity	{row} · непровидност {percent} %
 	…	…
+	Add Saved Command from File	Додај сачувану наредбу из датотеке
+	Add a saved command (a .json file)	Додај сачувану наредбу (.json датотеку)
+	Animate	Анимирај
+	Assistant	Помоћник
+	Convert Lines to Fills	Претвори линије у испуне
+	Delete Saved Command	Обриши сачувану наредбу
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Превуците ручицу за промену величине (Shift чува размере, Alt мења величину од средишта), линију између ручица за искошење (Alt искошава око средишта), тик ван угла за ротацију (Shift лепи на 15°), или унутра за померање.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Превуците од једне инстанце симбола до друге да их спојите кости (прелазе на слој скелета), или превуците унутар облика да у њему нацртате кост (облик се савија са својим костима); почните од краја кости да наставите ланац. Инстанце и облици могу се мешати: са краја кости у облику пустите изнад инстанце да је носи; од инстанце пустите изнад облика па цртајте кости унутар њега са краја те кости. Кликните кост да је изаберете. Наместите скелет превлачењем костију или инстанци алатком за избор.
+	Engrave	Гравура
+	Expand Fill…	Прошири испуну…
+	Filter colour keyframe	Кључни кадар боје филтера
+	Greyscale	Нијансе сиве
+	Hard Shadow	Оштра сенка
+	Help for what you are pointing at	Помоћ за оно на шта показујете
+	Hide Built-in Filter Preset	Сакриј уграђени филтер
+	Layer Opacity	Непровидност слоја
+	List History Steps	Прикажи кораке историје
+	Manage Saved Commands…	Управљај сачуваним наредбама…
+	Move Layer To	Премести слој на
+	Move Saved Command	Премести сачувану наредбу
+	Move Transformation Point	Помери тачку трансформације
+	New Scene	Нова сцена
+	Next Transformation Origin	Следеће исходиште трансформације
+	Rename Saved Command	Преименуј сачувану наредбу
+	Reset Transformation Point	Врати тачку трансформације
+	Resize	Промени величину
+	Round controls in Ánima's top bar, which is also the title bar.	Округле контроле у горњој траци апликације Ánima, која је и насловна трака.
+	Run Command…	Покрени наредбу…
+	Run a saved command (a .json file)	Покрени сачувану наредбу (.json датотеку)
+	Sample Colour	Узми узорак боје
+	Saved command	Сачувана наредба
+	Saved commands	Сачуване наредбе
+	Set Transformation Point	Постави тачку трансформације
+	Soft Focus	Меки фокус
+	Soft Shadow	Мека сенка
+	Soften Fill Edges…	Омекшај ивице испуне…
+	Superscript and subscript	Изложилац и индекс
+	Text Character Style	Стил знакова текста
+	Text Paragraph Style	Стил пасуса текста
+	Text Styles	Стилови текста
+	Text link	Текстуална веза
+	The desktop's	Контроле радне површине
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Насловна трака и контроле ваше радне површине (GNOME, KDE…), изнад горње траке.
+	help for what you are pointing at	помоћ за оно на шта показујете
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Покренуто „{name}“ ({n} корак) — {undo} за опозив|Покренуто „{name}“ ({n} корака) — {undo} за опозив|Покренуто „{name}“ ({n} корака) — {undo} за опозив
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Уклоните из избора {n} корак који се не може задржати (Ctrl+клик на њега) да сачувате остале.|Уклоните из избора {n} корака који се не могу задржати (Ctrl+клик на њих) да сачувате остале.|Уклоните из избора {n} корака који се не могу задржати (Ctrl+клик на њих) да сачувате остале.
+@plural	Text: {n} character selected|Text: {n} characters selected	Текст: изабран {n} знак|Текст: изабрана {n} знака|Текст: изабрано {n} знакова
+@plural	{n} step picked|{n} steps picked	Изабран {n} корак|Изабрана {n} корака|Изабрано {n} корака
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} корак, извршава се редом као један корак опозива:|{n} корака, извршавају се редом као један корак опозива:|{n} корака, извршава се редом као један корак опозива:

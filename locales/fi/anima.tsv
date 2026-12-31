@@ -2500,3 +2500,52 @@ right channel	R	O
 	{name} — Edited	{name} — Muokattu
 	{row} · {percent} % opacity	{row} · {percent} % läpinäkyvyys
 	…	…
+	Add Saved Command from File	Lisää tallennettu komento tiedostosta
+	Add a saved command (a .json file)	Lisää tallennettu komento (.json-tiedosto)
+	Animate	Animoi
+	Assistant	Avustaja
+	Convert Lines to Fills	Muunna viivat täytöiksi
+	Delete Saved Command	Poista tallennettu komento
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Skaalaa vetämällä kahvasta (Shift säilyttää mittasuhteet, Alt skaalaa keskeltä), vinouta vetämällä kahvojen välisestä viivasta (Alt vinouttaa keskipisteen ympäri), kierrä aivan kulman ulkopuolelta (Shift tarttuu 15° välein) tai siirrä sisäpuolelta.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Yhdistä kaksi symbolin esiintymää luulla vetämällä toisesta toiseen (ne siirtyvät luurankotasolle) tai piirrä luu muodon sisään vetämällä sen sisällä (muoto taipuu luidensa mukana); jatka ketjua aloittamalla luun päästä. Esiintymiä ja muotoja voi yhdistellä: vedä muodon luun päästä ja vapauta esiintymän päällä, niin luu kuljettaa sitä; vedä esiintymästä ja vapauta muodon päällä ja piirrä sitten luita sen sisään kyseisen luun päästä. Valitse luu napsauttamalla sitä. Aseta luurangon asento vetämällä luita tai esiintymiä valintatyökalulla.
+	Engrave	Kaiverrus
+	Expand Fill…	Laajenna täyttö…
+	Filter colour keyframe	Suodattimen värin avainruutu
+	Greyscale	Harmaasävy
+	Hard Shadow	Kova varjo
+	Help for what you are pointing at	Ohje osoittamaasi kohtaan
+	Hide Built-in Filter Preset	Piilota sisäänrakennettu suodatinesiasetus
+	Layer Opacity	Tason läpinäkyvyys
+	List History Steps	Luettele historian vaiheet
+	Manage Saved Commands…	Hallitse tallennettuja komentoja…
+	Move Layer To	Siirrä taso kohtaan
+	Move Saved Command	Siirrä tallennettu komento
+	Move Transformation Point	Siirrä muunnoksen pistettä
+	New Scene	Uusi kohtaus
+	Next Transformation Origin	Seuraava muunnoksen origo
+	Rename Saved Command	Nimeä tallennettu komento uudelleen
+	Reset Transformation Point	Palauta muunnoksen piste
+	Resize	Muuta kokoa
+	Round controls in Ánima's top bar, which is also the title bar.	Pyöreät ikkunapainikkeet Ániman yläpalkissa, joka on myös otsikkopalkki.
+	Run Command…	Suorita komento…
+	Run a saved command (a .json file)	Suorita tallennettu komento (.json-tiedosto)
+	Sample Colour	Poimi värinäyte
+	Saved command	Tallennettu komento
+	Saved commands	Tallennetut komennot
+	Set Transformation Point	Aseta muunnoksen piste
+	Soft Focus	Pehmeä tarkennus
+	Soft Shadow	Pehmeä varjo
+	Soften Fill Edges…	Pehmennä täytön reunoja…
+	Superscript and subscript	Ylä- ja alaindeksi
+	Text Character Style	Tekstin merkkityyli
+	Text Paragraph Style	Tekstin kappaletyyli
+	Text Styles	Tekstityylit
+	Text link	Tekstilinkki
+	The desktop's	Työpöydän omat
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Työpöytäsi (GNOME, KDE…) otsikkopalkki ja painikkeet yläpalkin yläpuolella.
+	help for what you are pointing at	ohje osoittamaasi kohtaan
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Suoritettiin ”{name}” ({n} vaihe) — kumoa painamalla {undo}|Suoritettiin ”{name}” ({n} vaihetta) — kumoa painamalla {undo}
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Poista valinnoista {n} vaihe, jota ei voi säilyttää (Ctrl+napsautus), niin voit tallentaa muut.|Poista valinnoista {n} vaihetta, joita ei voi säilyttää (Ctrl+napsautus), niin voit tallentaa muut.
+@plural	Text: {n} character selected|Text: {n} characters selected	Teksti: {n} merkki valittu|Teksti: {n} merkkiä valittu
+@plural	{n} step picked|{n} steps picked	{n} vaihe valittu|{n} vaihetta valittu
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} vaihe, suoritetaan yhtenä kumoamisvaiheena:|{n} vaihetta, suoritetaan järjestyksessä yhtenä kumoamisvaiheena:

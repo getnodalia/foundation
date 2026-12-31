@@ -2500,3 +2500,52 @@ right channel	R	R
 	{name} — Edited	{name} — upraveno
 	{row} · {percent} % opacity	{row} · krytí {percent} %
 	…	…
+	Add Saved Command from File	Přidat uložený příkaz ze souboru
+	Add a saved command (a .json file)	Přidat uložený příkaz (soubor .json)
+	Animate	Animace
+	Assistant	Asistent
+	Convert Lines to Fills	Převést čáry na výplně
+	Delete Saved Command	Smazat uložený příkaz
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Tažením za úchyt změníte měřítko (Shift zachová proporce, Alt mění od středu), tažením za hranu mezi úchyty zkosíte (Alt zkosí kolem středu), těsně za rohem otočíte (Shift přichytává po 15°), uvnitř přesunete.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	Tažením z jedné instance symbolu na druhou je spojíte kostí (přesunou se do vrstvy kostry), nebo tažením uvnitř tvaru v něm nakreslíte kost (tvar se ohýbá se svými kostmi); začněte na konci kosti a řetěz bude pokračovat. Instance a tvary lze kombinovat: z konce kosti ve tvaru pusťte nad instancí, aby ji nesla; z instance pusťte nad tvarem a pak v něm kreslete kosti od konce této kosti. Kliknutím kost vyberete. Pózu kostry nastavíte tažením kostí nebo instancí nástrojem Výběr.
+	Engrave	Rytina
+	Expand Fill…	Rozšířit výplň…
+	Filter colour keyframe	Klíčový snímek barvy filtru
+	Greyscale	Stupně šedi
+	Hard Shadow	Ostrý stín
+	Help for what you are pointing at	Nápověda k tomu, na co ukazujete
+	Hide Built-in Filter Preset	Skrýt vestavěnou předvolbu filtru
+	Layer Opacity	Krytí vrstvy
+	List History Steps	Vypsat kroky historie
+	Manage Saved Commands…	Spravovat uložené příkazy…
+	Move Layer To	Přesunout vrstvu do
+	Move Saved Command	Přesunout uložený příkaz
+	Move Transformation Point	Přesunout bod transformace
+	New Scene	Nová scéna
+	Next Transformation Origin	Další počátek transformace
+	Rename Saved Command	Přejmenovat uložený příkaz
+	Reset Transformation Point	Obnovit bod transformace
+	Resize	Změnit velikost
+	Round controls in Ánima's top bar, which is also the title bar.	Kulaté ovládací prvky v horní liště aplikace Ánima, která je zároveň záhlavím okna.
+	Run Command…	Spustit příkaz…
+	Run a saved command (a .json file)	Spustit uložený příkaz (soubor .json)
+	Sample Colour	Odebrat vzorek barvy
+	Saved command	Uložený příkaz
+	Saved commands	Uložené příkazy
+	Set Transformation Point	Nastavit bod transformace
+	Soft Focus	Měkké zaostření
+	Soft Shadow	Měkký stín
+	Soften Fill Edges…	Změkčit okraje výplně…
+	Superscript and subscript	Horní a dolní index
+	Text Character Style	Styl znaků textu
+	Text Paragraph Style	Styl odstavce textu
+	Text Styles	Styly textu
+	Text link	Textový odkaz
+	The desktop's	Podle systému
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	Záhlaví a ovládací prvky vašeho prostředí (GNOME, KDE…) nad horní lištou.
+	help for what you are pointing at	nápověda k tomu, na co ukazujete
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	Spuštěno „{name}“ ({n} krok) — {undo} vrátí zpět|Spuštěno „{name}“ ({n} kroky) — {undo} vrátí zpět|Spuštěno „{name}“ ({n} kroků) — {undo} vrátí zpět
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	Odeberte z výběru {n} krok, který nelze zachovat (Ctrl+kliknutím na něj), a ostatní uložte.|Odeberte z výběru {n} kroky, které nelze zachovat (Ctrl+kliknutím na ně), a ostatní uložte.|Odeberte z výběru {n} kroků, které nelze zachovat (Ctrl+kliknutím na ně), a ostatní uložte.
+@plural	Text: {n} character selected|Text: {n} characters selected	Text: vybrán {n} znak|Text: vybrány {n} znaky|Text: vybráno {n} znaků
+@plural	{n} step picked|{n} steps picked	Vybrán {n} krok|Vybrány {n} kroky|Vybráno {n} kroků
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} krok, provede se popořadě jako jeden krok zpět:|{n} kroky, provedou se popořadě jako jeden krok zpět:|{n} kroků, provede se popořadě jako jeden krok zpět:

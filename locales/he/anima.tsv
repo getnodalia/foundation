@@ -2500,3 +2500,52 @@ right channel	R	י
 	{name} — Edited	{name} — נערך
 	{row} · {percent} % opacity	{row} · אטימות {percent} %
 	…	…
+	Add Saved Command from File	הוספת פקודה שמורה מקובץ
+	Add a saved command (a .json file)	הוספת פקודה שמורה (קובץ ‎.json)
+	Animate	הנפשה
+	Assistant	עוזר
+	Convert Lines to Fills	המרת קווים למילויים
+	Delete Saved Command	מחיקת פקודה שמורה
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	גררו ידית כדי לשנות קנה מידה (Shift שומר על הפרופורציות, Alt משנה מהמרכז), קו בין ידיות כדי להטות (Alt מטה סביב המרכז), ממש מחוץ לפינה כדי לסובב (Shift נצמד ל־15°), או מבפנים כדי להזיז.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	גררו ממופע סמל אחד לאחר כדי לחבר אותם בעצם (הם עוברים לשכבת שלד), או גררו בתוך צורה כדי לצייר בה עצם (הצורה מתכופפת עם העצמות שלה); התחילו בקצה של עצם כדי להמשיך את השרשרת. אפשר לשלב מופעים וצורות: מקצה עצם בצורה, שחררו מעל מופע כדי שהעצם תישא אותו; ממופע, שחררו מעל צורה ואז ציירו בתוכה עצמות מקצה אותה עצם. לחצו על עצם כדי לבחור בה. קבעו את תנוחת השלד בגרירת עצמות או מופעים בכלי הבחירה.
+	Engrave	תחריט
+	Expand Fill…	הרחב מילוי…
+	Filter colour keyframe	פריים מפתח לצבע המסנן
+	Greyscale	גווני אפור
+	Hard Shadow	צל חד
+	Help for what you are pointing at	עזרה על מה שאתם מצביעים עליו
+	Hide Built-in Filter Preset	הסתרת הגדרה מוכנה מובנית של מסנן
+	Layer Opacity	אטימות שכבה
+	List History Steps	הצגת שלבי ההיסטוריה
+	Manage Saved Commands…	ניהול פקודות שמורות…
+	Move Layer To	העברת שכבה אל
+	Move Saved Command	הזזת פקודה שמורה
+	Move Transformation Point	הזזת נקודת הטרנספורמציה
+	New Scene	סצנה חדשה
+	Next Transformation Origin	מקור הטרנספורמציה הבא
+	Rename Saved Command	שינוי שם פקודה שמורה
+	Reset Transformation Point	איפוס נקודת הטרנספורמציה
+	Resize	שינוי גודל
+	Round controls in Ánima's top bar, which is also the title bar.	פקדים עגולים בסרגל העליון של Ánima, שהוא גם שורת הכותרת.
+	Run Command…	הפעלת פקודה…
+	Run a saved command (a .json file)	הפעלת פקודה שמורה (קובץ ‎.json)
+	Sample Colour	דגימת צבע
+	Saved command	פקודה שמורה
+	Saved commands	פקודות שמורות
+	Set Transformation Point	קביעת נקודת הטרנספורמציה
+	Soft Focus	מיקוד רך
+	Soft Shadow	צל רך
+	Soften Fill Edges…	ריכוך קצוות מילוי…
+	Superscript and subscript	כתב עילי וכתב תחתי
+	Text Character Style	סגנון תו של טקסט
+	Text Paragraph Style	סגנון פסקה של טקסט
+	Text Styles	סגנונות טקסט
+	Text link	קישור טקסט
+	The desktop's	של שולחן העבודה
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	שורת הכותרת והפקדים של שולחן העבודה שלכם (GNOME, KDE…), מעל הסרגל העליון.
+	help for what you are pointing at	עזרה על מה שאתם מצביעים עליו
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	הופעלה ״{name}״ (שלב {n}) — {undo} לביטול|הופעלה ״{name}״ ({n} שלבים) — {undo} לביטול|הופעלה ״{name}״ ({n} שלבים) — {undo} לביטול
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	הוציאו מהבחירה את {n} השלב שלא ניתן לשמור (Ctrl+לחיצה עליו) כדי לשמור את השאר.|הוציאו מהבחירה את {n} השלבים שלא ניתן לשמור (Ctrl+לחיצה עליהם) כדי לשמור את השאר.|הוציאו מהבחירה את {n} השלבים שלא ניתן לשמור (Ctrl+לחיצה עליהם) כדי לשמור את השאר.
+@plural	Text: {n} character selected|Text: {n} characters selected	טקסט: נבחר תו {n}|טקסט: נבחרו {n} תווים|טקסט: נבחרו {n} תווים
+@plural	{n} step picked|{n} steps picked	נבחר שלב {n}|נבחרו {n} שלבים|נבחרו {n} שלבים
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	שלב {n}, מופעל לפי הסדר כצעד ביטול אחד:|{n} שלבים, מופעלים לפי הסדר כצעד ביטול אחד:|{n} שלבים, מופעלים לפי הסדר כצעד ביטול אחד:

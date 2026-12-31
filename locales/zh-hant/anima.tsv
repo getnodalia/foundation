@@ -2500,3 +2500,52 @@ right channel	R	右
 	{name} — Edited	{name} — 已編輯
 	{row} · {percent} % opacity	{row} · 不透明度 {percent}%
 	…	…
+	Add Saved Command from File	從檔案加入已儲存命令
+	Add a saved command (a .json file)	加入已儲存命令（.json 檔案）
+	Animate	動畫
+	Assistant	助理
+	Convert Lines to Fills	將線條轉換為填色
+	Delete Saved Command	刪除已儲存命令
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	拖曳控點可縮放（Shift 保持比例，Alt 從中心縮放），拖曳控點之間的線可傾斜（Alt 以中心傾斜），在角落外側拖曳可旋轉（Shift 以 15° 貼齊），在內部拖曳可移動。
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	從一個元件實例拖到另一個實例，可用骨骼連接它們（它們會移到骨架圖層），或在形狀內部拖曳以在其中繪製骨骼（形狀隨骨骼彎曲）；從骨骼末端開始可延續骨骼鏈。實例和形狀可以混用：從形狀的骨骼末端拖到實例上放開，即可帶動該實例；從實例拖到形狀上放開，然後從該骨骼末端在形狀內繪製骨骼。按一下骨骼即可選取。使用選取工具拖曳骨骼或實例來擺姿勢。
+	Engrave	版畫
+	Expand Fill…	擴張填色…
+	Filter colour keyframe	濾鏡顏色關鍵影格
+	Greyscale	灰階
+	Hard Shadow	硬陰影
+	Help for what you are pointing at	目前指向內容的說明
+	Hide Built-in Filter Preset	隱藏內建濾鏡預設集
+	Layer Opacity	圖層不透明度
+	List History Steps	列出步驟記錄
+	Manage Saved Commands…	管理已儲存命令…
+	Move Layer To	將圖層移至
+	Move Saved Command	移動已儲存命令
+	Move Transformation Point	移動變形原點
+	New Scene	新增場景
+	Next Transformation Origin	下一個變形原點
+	Rename Saved Command	重新命名已儲存命令
+	Reset Transformation Point	重設變形原點
+	Resize	調整大小
+	Round controls in Ánima's top bar, which is also the title bar.	在 Ánima 頂端列（同時也是標題列）顯示圓形按鈕。
+	Run Command…	執行命令…
+	Run a saved command (a .json file)	執行已儲存命令（.json 檔案）
+	Sample Colour	吸取顏色
+	Saved command	已儲存命令
+	Saved commands	已儲存命令
+	Set Transformation Point	設定變形原點
+	Soft Focus	柔焦
+	Soft Shadow	柔和陰影
+	Soften Fill Edges…	柔化填色邊緣…
+	Superscript and subscript	上標和下標
+	Text Character Style	文字字元樣式
+	Text Paragraph Style	文字段落樣式
+	Text Styles	文字樣式
+	Text link	文字連結
+	The desktop's	桌面內建
+	The title bar and controls of your desktop (GNOME, KDE…), above the top bar.	在頂端列上方顯示桌面環境（GNOME、KDE…）的標題列和按鈕。
+	help for what you are pointing at	目前指向內容的說明
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	已執行「{name}」（{n} 步）— 按 {undo} 復原
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	若要儲存其餘步驟，請將無法保留的 {n} 個步驟移出選取項目（按住 Ctrl 點按）。
+@plural	Text: {n} character selected|Text: {n} characters selected	文字：已選取 {n} 個字元
+@plural	{n} step picked|{n} steps picked	已挑選 {n} 步
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} 個步驟，依序作為一個復原步驟執行：
