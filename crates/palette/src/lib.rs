@@ -60,11 +60,8 @@ pub fn parse_gpl(text: &str) -> Result<Palette, String> {
             continue;
         }
         // Unicode whitespace also includes vertical tab, unlike split_ascii_whitespace.
-        let entry = if line.is_ascii() && !line.as_bytes().contains(&0x0b) {
-            swatch(line.split_ascii_whitespace())
-        } else {
-            swatch(line.split_whitespace())
-        };
+        let entry =
+            if line.is_ascii() && !line.as_bytes().contains(&0x0b) { swatch(line.split_ascii_whitespace()) } else { swatch(line.split_whitespace()) };
         if let Some(entry) = entry {
             colors.push(entry);
             if colors.len() == MAX_COLORS {
