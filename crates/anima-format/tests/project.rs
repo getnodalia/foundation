@@ -118,7 +118,10 @@ fn indentation_matches_serde_for_nested_values_and_escaped_strings() -> serde_js
         let wire = write(generator, &paths, &document)?;
         assert_eq!(wire, serde_json::to_string_pretty(&expected)?);
         let mut trace = Capture::default();
-        assert_eq!(read(&wire, &mut trace)?.document, Some(document));
+        // Compare decoders on the same bytes, including values that round
+        // differently when serde_json is built without float_roundtrip.
+        let reference: Value = serde_json::from_str(&wire)?;
+        assert_eq!(read(&wire, &mut trace)?.document.as_ref(), reference.get("document"));
         assert_eq!(trace.0, [Some(paths.to_vec())]);
     }
     Ok(())
