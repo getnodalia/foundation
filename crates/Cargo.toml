@@ -1,7 +1,7 @@
 # Nodalia's shared libraries.
 [workspace]
 resolver = "3"
-members = ["atomic", "base64", "codepage", "csv", "deflate", "docpath", "fonts-build", "gzip", "i18n", "inflate", "lienzo-format", "pluma-format", "raster", "sheet", "web-api", "web-host", "xml", "zip", "zlib"]
+members = ["anima-format", "atomic", "base64", "codepage", "csv", "deflate", "docpath", "fonts-build", "gzip", "i18n", "inflate", "lienzo-format", "palette", "pluma-format", "raster", "sheet", "web-api", "web-host", "xml", "zip", "zlib"]
 
 [workspace.package]
 version = "1.0.0"
