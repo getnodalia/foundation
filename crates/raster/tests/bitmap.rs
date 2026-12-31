@@ -62,6 +62,8 @@ fn palette_in_file_order_packed_msb_first_and_narrow_tail() -> Result<(), Error>
     file[10] = 61;
     assert!(matches!(Decoder::bmp(&file), Err(Error::Invalid)));
     file[30] = 1;
+    assert!(matches!(Decoder::bmp(&file), Err(Error::Invalid))); // RLE8 with the same overlapping palette.
+    file[30] = 3;
     assert!(matches!(Decoder::bmp(&file), Err(Error::Unsupported)));
     Ok(())
 }

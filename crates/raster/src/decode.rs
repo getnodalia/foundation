@@ -30,7 +30,7 @@ pub struct Decoder<'a> {
 }
 
 impl<'a> Decoder<'a> {
-    /// Parse an uncompressed Windows BMP header and its colour table.
+    /// Parse a Windows BMP header and its colour table, including RLE4 and RLE8.
     pub fn bmp(bytes: &'a [u8]) -> Result<Self, Error> {
         bmp::parse(bytes)
     }
@@ -77,11 +77,11 @@ impl<'a> Decoder<'a> {
         }
     }
 
-    /// Check the BMP scanline extent, or the end marker and the minimum
+    /// Check BMP row bounds or RLE packet geometry, or the end marker and minimum
     /// possible compressed size for QOI. Pixel content still needs decoding.
     pub fn check_payload(&self) -> Result<(), Error> {
         match &self.source {
-            Source::Bmp(b) => b.extent(self.height).map(|_| ()),
+            Source::Bmp(b) => b.check_payload(self.width, self.height),
             Source::Qoi(data) => qoi::payload(data, u64::from(self.width) * u64::from(self.height)).map(|_| ()),
         }
     }
