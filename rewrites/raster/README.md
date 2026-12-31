@@ -2,8 +2,9 @@
 
 From this directory run `cargo test --locked` and `cargo bench --locked --bench bitmap`.
 The oracle is a development dependency of this separate workspace. It does not enter the
-Foundation library graph. The test compares every RGBA byte on 390 deterministic fixtures.
-It covers both row orders, reserved bytes, odd widths and all four alignment cases.
+Foundation library graph. The test compares every RGBA byte on 397 deterministic fixtures.
+It covers both row orders, reserved bytes, odd widths and all four alignment cases. Seven
+explicit-alpha fixtures also check every possible alpha value against the original RGBA bytes.
 
 The benchmark includes header parsing, allocation and conversion to straight RGBA. Each
 fixture has 3073 × 2048 pixels. The two decoders receive the same input and must produce the
@@ -17,12 +18,15 @@ Apple silicon, macOS arm64, rustc 1.98.1, release profile, milliseconds per imag
 
 | BMP bits per pixel | image 0.25.10 | Foundation 8a1ec113 | Updated Foundation |
 |---:|---:|---:|---:|
-| 1 | 3.33 | 6.30 | 1.15 |
-| 4 | 4.14 | 6.31 | 1.32 |
-| 8 | 4.46 | 6.28 | 1.78 |
-| 24 | 13.52 | 3.71 | 1.42 |
-| 32 | 13.62 | 1.45 | 1.63 |
+| 1 | 3.42 | 6.08 | 1.20 |
+| 4 | 4.26 | 5.84 | 1.26 |
+| 8 | 4.48 | 5.88 | 1.79 |
+| 24 | 13.34 | 3.69 | 1.40 |
+| 32 | 14.08 | 1.58 | 1.21 |
 
-The 32-bit control uses the previous channel conversion. It was slower than the previous
-Foundation build in this run. Recheck that case on the target machine. These figures measure
-decoding alone. Check document latency and peak memory separately in each application.
+The table uses the median of three benchmark runs per Foundation revision and all six runs
+of the same image reference, alternating which build runs first. The first implementation
+regressed in the 32-bit case (1.65 ms versus 1.48 ms over eight alternating pairs). The
+final version converts the four bytes together with an explicit byte order and rotation.
+Only reserved alpha bytes are forced opaque. These figures measure decoding alone. Recheck
+on target hardware and measure document latency and peak memory in the application.

@@ -13,3 +13,14 @@ fn same_straight_rgba_for_both_row_orders_and_every_padding_length() {
         }
     }
 }
+
+#[test]
+fn explicit_alpha_preserves_all_values_including_transparent_colour() {
+    use nodalia_raster::{bmp::samples8, encode::Layout};
+    let pixels: Vec<_> = (0..=u8::MAX).flat_map(|a| [!a, a.rotate_left(3), a ^ 53, a]).collect();
+    for width in [1, 2, 4, 8, 16, 32, 256] {
+        let input = samples8(width, 256 / width, Layout::Rgba, &pixels).unwrap();
+        assert_eq!(bitmap::reference(&input), pixels);
+        assert_eq!(bitmap::native(&input), pixels);
+    }
+}

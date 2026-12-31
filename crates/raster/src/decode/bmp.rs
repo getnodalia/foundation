@@ -126,8 +126,12 @@ impl<'a> Bitmap<'a> {
                     *p = [r, g, b];
                 }
             } else if self.bits == 32 && channels == 4 {
-                for (p, &[b, g, r, a]) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<4>().0) {
-                    *p = [r, g, b, if self.encoding == Encoding::Rgba { a } else { 255 }];
+                // Read BGRA as a big-endian word. Rotating to ABGR gives RGBA
+                // in little-endian order, independent of the host byte order.
+                // BGRX has a reserved byte instead of alpha, so force opacity.
+                let alpha = if self.encoding == Encoding::Rgba { 0 } else { 0xff00_0000 };
+                for (p, &pixel) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<4>().0) {
+                    *p = (u32::from_be_bytes(pixel).rotate_right(8) | alpha).to_le_bytes();
                 }
             } else if self.bits == 24 {
                 for (p, &[b, g, r]) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<3>().0) {
