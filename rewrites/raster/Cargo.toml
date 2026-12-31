@@ -1,0 +1,19 @@
+[package]
+name = "rewrite-raster"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+nodalia-raster = { path = "../../crates/raster" }
+
+[dev-dependencies]
+# The comparison decoder lives only in this isolated test workspace.
+image = { version = "=0.25.10", default-features = false, features = ["bmp"] }
+
+[[bench]]
+name = "bitmap"
+harness = false
+
+[workspace]
