@@ -1,7 +1,7 @@
 # Nodalia's shared libraries.
 [workspace]
 resolver = "3"
-members = ["anima-format", "atomic", "base64", "codepage", "csv", "deflate", "docpath", "fonts-build", "gzip", "i18n", "inflate", "lienzo-format", "palette", "pluma-format", "raster", "sheet", "web-api", "web-host", "xml", "zip", "zlib"]
+members = ["anima-format", "atomic", "base64", "codepage", "csv", "deflate", "docpath", "fonts-build", "gzip", "i18n", "inflate", "lamina-format", "lienzo-format", "palette", "pluma-format", "raster", "sheet", "web-api", "web-host", "xml", "zip", "zlib"]
 
 [workspace.package]
 version = "1.0.0"
@@ -24,3 +24,8 @@ unreachable = "deny"
 
 [profile.release]
 debug = false
+
+# Standalone consumers share the ZIP revision pinned by Lámina's document
+# adapters. Exercise the workspace sources when developing Foundation.
+[patch."https://github.com/getnodalia/foundation"]
+nodalia-zip = { path = "zip" }
