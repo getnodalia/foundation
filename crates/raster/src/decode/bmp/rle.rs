@@ -24,6 +24,19 @@ enum Run<'a> {
     Literal(&'a [u8]),
 }
 
+// Some RLE8 writers encode the scanline's DWORD padding as zero indices.
+// Only consume enough zeroes to reach that boundary, immediately before
+// an explicit EOL. A 255-byte run may end in the middle of the padding.
+fn finish_padding(mut data: &[u8], mut x: u32, width: u32) -> Result<&[u8], Error> {
+    let aligned = width.next_multiple_of(4);
+    while x < aligned {
+        let Some((&[n @ 1..=255, 0], rest)) = data.split_first_chunk() else { return Err(Invalid) };
+        x += u32::from(n);
+        data = rest;
+    }
+    if x == aligned && data.starts_with(&[0, 0]) { Ok(data) } else { Err(Invalid) }
+}
+
 impl Stream<'_> {
     pub(super) fn check(&self) -> Result<(), Error> {
         self.walk(|_, _, _, _| Ok(()))
@@ -42,7 +55,7 @@ impl Stream<'_> {
             if y >= self.height {
                 return Err(Invalid);
             }
-            let (n, run) = match (count, value) {
+            let (mut n, run) = match (count, value) {
                 (0, 0) => {
                     x = 0;
                     y += 1;
@@ -71,7 +84,14 @@ impl Stream<'_> {
                 (n, v) => (n, Run::Repeat(v)),
             };
             if x + u32::from(n) > self.width {
-                return Err(Invalid);
+                if self.packed || !matches!(run, Run::Repeat(0)) {
+                    return Err(Invalid);
+                }
+                data = finish_padding(data, x + u32::from(n), self.width)?;
+                if x == self.width {
+                    continue;
+                }
+                n = (self.width - x) as u8;
             }
             emit(self.height - 1 - y, x, n, run)?;
             x += u32::from(n);
