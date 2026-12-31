@@ -39,6 +39,9 @@ Límites, para no engañarse:
 
 ## Estado
 
+[Coordinación de las 21 ramas next y uso de motores por aplicación](provenance/next-2026-12-31.md).
+El recuento de dependencias y la medición del código heredado tienen unidades distintas.
+
 **Medición del 2026-12-30** sobre la rama `next` de las 21 apps: **95,5 %** (línea base del 24-12:
 97,1 %). De los 1,56 puntos de bajada, unos 0,9 son código heredado quitado y el resto, código nuevo
 añadido, que diluye la proporción. La cifra incluye el trabajo aún sin publicar en `next`.

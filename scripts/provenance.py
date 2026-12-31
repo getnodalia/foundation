@@ -331,17 +331,34 @@ def consumer_rows(config: Config, packages: list[dict]) -> list[dict]:
     for name, entries in sorted(groups.items()):
         targets = [p for p in entries if re.match(r"[1-9][0-9]*\.", p["version"]) and pinned_to(p, "foundation")]
         old = [p for p in entries if p["version"].startswith("0.")]
-        callers: set[str] = set()
-        for package in old:
-            # Cargo omits version and source when the shorter ID is unique.
+        # Cargo omits version and source when the shorter ID is unique.
+        # Match those IDs only when they identify a single package here.
+        qualified = {}
+        for package in entries:
             versioned = f"{name} {package['version']}"
-            for key in (name, versioned, f"{versioned} ({package.get('source', '').partition('#')[0]})"):
-                callers.update(users.get(key, ()))
+            full = f"{versioned} ({package.get('source', '').partition('#')[0]})"
+            for key in (name, versioned, full):
+                qualified.setdefault(key, []).append(package)
 
-        rows.append({
+        callers: set[str] = set()
+        pins = sorted({p["source"].partition("#")[2] for p in targets})
+        by_pin: dict[str, set[str]] = {pin: set() for pin in pins}
+        for key, candidates in qualified.items():
+            if len(candidates) != 1 or key not in users:
+                continue
+            package = candidates[0]
+            if package in old:
+                callers.update(users[key])
+            elif package in targets:
+                by_pin[package["source"].partition("#")[2]].update(users[key])
+
+        row = {
             "name": name, "state": consumer_state(entries, targets, old), "old_callers": sorted(callers),
-            "pins": sorted({p["source"].partition("#")[2] for p in targets}),
-        })
+            "pins": pins,
+        }
+        if len(pins) > 1:
+            row["pin_callers"] = {pin: sorted(names) for pin, names in by_pin.items()}
+        rows.append(row)
     return rows
 
 
@@ -366,6 +383,10 @@ def consumers(args: argparse.Namespace) -> int:
                 callers = ", ".join(row["old_callers"]) or "-"
                 pins = ", ".join(pin[:12] for pin in row["pins"]) or "-"
                 print(f"  {row['name']:<25} {row['state']:<12} {pins}   0.x callers: {callers}")
+                for pin, names in row.get("pin_callers", {}).items():
+                    print(f"    {pin[:12]} <- {', '.join(names) or '-'}")
+    if args.fail_on_split and any("pin_callers" in row for rows in results.values() for row in rows):
+        return 1
     return 0
 
 
@@ -721,6 +742,8 @@ def main(argv: list[str] | None = None) -> int:
     inventory = commands.add_parser("consumers", help="inspect shared crate versions and 0.x callers offline")
     inventory.add_argument("locks", nargs="+", type=Path, metavar="Cargo.lock")
     inventory.add_argument("--json", action="store_true", help="include full Foundation commit IDs")
+    inventory.add_argument("--fail-on-split", action="store_true",
+                           help="exit 1 for multiple Foundation revisions of the same crate inside one lockfile")
     inventory.set_defaults(run=consumers)
     every = commands.add_parser("report", help="measure every component and write status/")
     every.add_argument("--cache", required=True)

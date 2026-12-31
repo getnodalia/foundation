@@ -8,6 +8,7 @@ has no better home. Today:
 | Design tokens, widgets, icons, fonts | `getnodalia/nodalia-design` | packages per toolkit (see [ndl.md](ndl.md)) |
 | Update check and update dialog | `nodalia-design/packages/update` (`nodalia-update` crate) | one contract for every app's updater |
 | Window, UI helpers, PDF (Rust desktop apps) | `nodalia-*` crates on `nodalia/libs` in `getnodalia/foundation` | generated from the upstream mirror; see [vendor/README.md](../vendor/README.md) |
+| Bitmap samples, PNG rows, image metadata and reduction | [raster](../crates/raster) | Decode supported BMP and QOI samples directly to the target buffer. For static PNG use bounded rows. Keep unsupported layouts on their tested fallback. See the [BMP comparisons](../rewrites/raster). |
 | Embedded images, file data and font manifests | [base64](../crates/base64) | Use the standard padded codec for new formats. For wrapped clipboard input, use `decode_wrapped` with the import byte limit. Lámina commands use `decode_compat` and Forja files use `decode_legacy_file`. Ánima documents use `decode_padded_blocks`. Celdas uses `decode_workbook` for JSON blobs and command payloads. Keep MIME for mail and multipart messages. |
 | File publication | [atomic](../crates/atomic) | Stage documents beside their target, detect intervening edits and publish completed writes. Use private creation for settings and recovery. |
 | Downloaded gzip parts | [inflate](../crates/inflate) | Feed arbitrary chunks of a single member to `GzipFeed::push`. Set a total output budget and require `finish` before accepting the result. Optional header metadata must fit in the 128 KiB header limit. |
@@ -73,6 +74,24 @@ dependencies. It cannot tell which packages a given binary linked.
 
 The inventory reports the shape of the dependency graph. Inspect the compatibility package
 at its pinned revision to verify the re-export. Check the source and tests before switching.
+
+### Reconciling parallel migrations
+
+Use the [next inventory](../status/provenance/next-2026-12-31.md) to find the affected consumers.
+Check the current heads before editing. When two branches move the same crate, resolve the
+manifest and its adapters first, then regenerate the lockfile. Compare before and after with
+
+```sh
+python3 scripts/provenance.py consumers --fail-on-split ../trama/Cargo.lock ../lamina/Cargo.lock
+```
+
+A split means the same application locks more than one Foundation revision of a tracked
+1.x or newer crate. The extra lines show direct callers per revision. In JSON this is
+`pin_callers`, keyed by full commit. Unqualified edges appear only when unambiguous. A dash
+means there is no uniquely identified direct caller in the lockfile. Use Cargo to check
+features and individual targets. The opt-in flag returns 1 for a split and 2 for an input
+error. Different pins across separate applications are fine. Keep the existing default
+report for repositories still aligning adapters.
 
 ### Retiring a forwarding package
 
