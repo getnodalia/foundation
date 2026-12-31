@@ -115,8 +115,10 @@ impl<'a> Bitmap<'a> {
             return self.rle(width, height, size)?.read(channels, out);
         }
         let bytes = self.extent(height)?;
+        if self.bits <= 8 {
+            return if channels == 4 { self.indexed::<4>(width, bytes, out) } else { self.indexed::<3>(width, bytes, out) };
+        }
         let mut lines = bytes.chunks_exact(self.stride);
-        let table = self.table.as_chunks::<4>().0;
         for row in out.chunks_exact_mut(width as usize * channels) {
             let line = if self.top_down { lines.next() } else { lines.next_back() }.ok_or(Invalid)?;
             if self.bits == 24 && channels == 3 {
@@ -124,8 +126,16 @@ impl<'a> Bitmap<'a> {
                     *p = [r, g, b];
                 }
             } else if self.bits == 32 && channels == 4 {
-                for (p, &[b, g, r, a]) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<4>().0) {
-                    *p = [r, g, b, if self.encoding == Encoding::Rgba { a } else { 255 }];
+                // Read BGRA as a big-endian word. Rotating to ABGR gives RGBA
+                // in little-endian order, independent of the host byte order.
+                // BGRX has a reserved byte instead of alpha, so force opacity.
+                let alpha = if self.encoding == Encoding::Rgba { 0 } else { 0xff00_0000 };
+                for (p, &pixel) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<4>().0) {
+                    *p = (u32::from_be_bytes(pixel).rotate_right(8) | alpha).to_le_bytes();
+                }
+            } else if self.bits == 24 {
+                for (p, &[b, g, r]) in row.as_chunks_mut::<4>().0.iter_mut().zip(line.as_chunks::<3>().0) {
+                    *p = [r, g, b, 255];
                 }
             } else if self.bits == 16 {
                 let six = self.encoding == Encoding::Rgb565;
@@ -139,28 +149,58 @@ impl<'a> Bitmap<'a> {
                         p[3] = 255;
                     }
                 }
-            } else if self.bits >= 24 {
-                for (p, src) in row.chunks_exact_mut(channels).zip(line.chunks_exact(usize::from(self.bits / 8))) {
-                    p[..3].copy_from_slice(&[src[2], src[1], src[0]]);
-                    if channels == 4 {
-                        p[3] = 255;
-                    }
-                }
             } else {
-                let bits = usize::from(self.bits);
-                let per_byte = 8 / bits;
-                let mask = (1usize << bits) - 1;
-                for (x, p) in row.chunks_exact_mut(channels).enumerate() {
-                    let shift = 8 - bits - (x % per_byte) * bits;
-                    let index = usize::from(line[x / per_byte] >> shift) & mask;
-                    let &[b, g, r, _] = table.get(index).ok_or(Invalid)?;
-                    p[..3].copy_from_slice(&[r, g, b]);
-                    if channels == 4 {
-                        p[3] = 255;
-                    }
+                for (p, &[b, g, r, _]) in row.as_chunks_mut::<3>().0.iter_mut().zip(line.as_chunks::<4>().0) {
+                    *p = [r, g, b];
                 }
             }
         }
         Ok(())
     }
+
+    // Decode the palette once into destination order. Narrow rows can end
+    // mid-byte, and their unused bits and DWORD padding are not indices.
+    fn indexed<const C: usize>(&self, width: u32, bytes: &[u8], out: &mut [u8]) -> Result<(), Error> {
+        let entries = self.table.as_chunks::<4>().0;
+        let mut palette = [[255; C]; 256];
+        for (color, &[b, g, r, _]) in palette.iter_mut().zip(entries) {
+            color[..3].copy_from_slice(&[r, g, b]);
+        }
+        let colors = &palette[..entries.len()];
+        let mut lines = bytes.chunks_exact(self.stride);
+        for dst in out.as_chunks_mut::<C>().0.chunks_exact_mut(width as usize) {
+            let line = if self.top_down { lines.next() } else { lines.next_back() }.ok_or(Invalid)?;
+            match self.bits {
+                8 => expand::<1, C>(line, dst, colors)?,
+                4 => expand::<2, C>(line, dst, colors)?,
+                _ => expand::<8, C>(line, dst, colors)?,
+            }
+        }
+        Ok(())
+    }
+}
+
+// N is the number of pixels per source byte. A complete table covers
+// every masked value. A short table must reject missing colours even
+// in the last partial group of the scanline.
+fn expand<const N: usize, const C: usize>(line: &[u8], dst: &mut [[u8; C]], colors: &[[u8; C]]) -> Result<(), Error> {
+    let bits = 8 / N;
+    let mask = 255 >> (8 - bits);
+    let index = |byte: u8, i: usize| usize::from((byte >> ((N - 1 - i) * bits)) & mask);
+    let (whole, tail) = dst.as_chunks_mut::<N>();
+    if colors.len() == 1 << bits {
+        for (group, &byte) in whole.iter_mut().zip(line) {
+            *group = std::array::from_fn(|i| colors[index(byte, i)]);
+        }
+    } else {
+        for (group, &byte) in whole.iter_mut().zip(line) {
+            for (i, pixel) in group.iter_mut().enumerate() {
+                *pixel = *colors.get(index(byte, i)).ok_or(Invalid)?;
+            }
+        }
+    }
+    for (i, pixel) in tail.iter_mut().enumerate() {
+        *pixel = *colors.get(index(line[whole.len()], i)).ok_or(Invalid)?;
+    }
+    Ok(())
 }

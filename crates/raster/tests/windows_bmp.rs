@@ -137,3 +137,47 @@ fn rle8_accepts_dword_padding_only_at_the_end_of_a_row() -> Result<(), Error> {
     }
     Ok(())
 }
+
+#[test]
+fn indexed_scanlines_cover_every_byte_and_ignore_unused_bits() -> Result<(), Error> {
+    for bits in [1u16, 4, 8] {
+        let n = 8 / usize::from(bits);
+        let colors: Vec<u32> = (0..1 << bits).map(|i| 0x81000000 | (i * 0x010013) ^ 0x005500).collect();
+        // Non-zero reserved palette bytes must never become alpha.
+        let mut packed: Vec<u8> = (0..=255).collect();
+        packed.extend((0..=255).rev());
+        for width in (256 * n - n + 1)..=256 * n {
+            for height in [-2, 2] {
+                let b = file(width as u32, height, bits, 0, &colors, &packed);
+                let d = Decoder::bmp(&b)?;
+                let mut expected = Vec::new();
+                for y in 0..2 {
+                    let row = if height < 0 { y } else { 1 - y };
+                    for x in 0..width {
+                        let shift = 8 - (1 + x % n) * usize::from(bits);
+                        let index = usize::from(packed[row * 256 + x / n] >> shift) % colors.len();
+                        let [_, r, g, b] = colors[index].to_be_bytes();
+                        expected.push([r, g, b, 255]);
+                    }
+                }
+                let mut dst = vec![99; width * 8];
+                d.read_rgba8_into(&mut dst)?;
+                assert_eq!(dst, expected.as_flattened());
+                assert_eq!(d.samples8((width * 6) as u64)?, expected.iter().flat_map(|p| &p[..3]).copied().collect::<Vec<_>>());
+            }
+        }
+    }
+    Ok(())
+}
+
+#[test]
+fn missing_palette_entries_are_rejected_only_for_visible_pixels() -> Result<(), Error> {
+    for (bits, width, row) in [(1, 9, [0, 0x40, 0, 0]), (4, 3, [0, 1, 0, 0]), (8, 2, [0, 0, 1, 0])] {
+        let b = file(width, 1, bits, 0, &COLORS[..1], &row);
+        assert_eq!(Decoder::bmp(&b)?.rgba8(64)?, [17, 34, 51, 255].repeat(width as usize));
+        let b = file(width + 1, 1, bits, 0, &COLORS[..1], &row);
+        assert_eq!(Decoder::bmp(&b)?.rgba8(64), Err(Error::Invalid));
+        assert_eq!(Decoder::bmp(&b)?.samples8(64), Err(Error::Invalid));
+    }
+    Ok(())
+}

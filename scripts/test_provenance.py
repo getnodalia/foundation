@@ -196,6 +196,34 @@ class Consumers(unittest.TestCase):
         self.assertEqual(row["state"], "mixed")
         self.assertEqual(row["pins"], ["a" * 40, "b" * 40])
 
+    def test_split_sources_report_only_unambiguous_edges(self):
+        a, b = self.package(), self.package(digit="b")
+        def edge(p):
+            return "nodalia-xml 1.0.0 (" + p["source"].partition("#")[0] + ")"
+        archive = {"name": "archive", "dependencies": [edge(b)]}
+        render = {"name": "render", "dependencies": [edge(a)]}
+        invalid = {"name": "ambiguous", "dependencies": ["nodalia-xml", "nodalia-xml 1.0.0"]}
+        row = self.row(b, a, render, archive, invalid, render)
+        self.assertEqual(row["pin_callers"], {"a" * 40: ["render"], "b" * 40: ["archive"]})
+        b["version"] = "1.1.0"
+        row = self.row(a, b, invalid)
+        self.assertEqual(row["pin_callers"], {"a" * 40: ["ambiguous"], "b" * 40: []})
+
+    def test_split_check_is_opt_in_and_scoped_to_one_application(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            a, b = Path(tmp, "A.lock"), Path(tmp, "B.lock")
+            for path, digit in [(a, "a"), (b, "b")]:
+                source = self.package(digit=digit)["source"]
+                path.write_text(f'[[package]]\nname = "nodalia-xml"\nversion = "1.0.0"\nsource = "{source}"\n', encoding="utf-8")
+            args = ["consumers", "--fail-on-split", str(a), str(b)]
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(provenance.main(args), 0)
+                a.write_text(a.read_text(encoding="utf-8") + b.read_text(encoding="utf-8"), encoding="utf-8")
+                self.assertEqual(provenance.main(["consumers", str(a)]), 0)
+                self.assertEqual(provenance.main(args), 1)
+            self.assertIn("aaaaaaaaaaaa <- -", output.getvalue())
+
     def test_refuse_to_infer_provenance_from_the_name_or_major_version(self):
         for other in [self.package(repo="foundation-fork"), self.package(digit="z"),
                       dict(self.package(), source="registry+https://example.org"),
