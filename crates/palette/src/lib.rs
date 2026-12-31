@@ -28,11 +28,16 @@ fn swatch<'a>(mut words: impl Iterator<Item = &'a str>) -> Option<Color> {
     for component in &mut rgb {
         *component = words.next()?.parse().ok()?;
     }
-    // Allocate only for the final name. Single-word labels need no joining.
-    let mut name = words.next().unwrap_or_default().to_owned();
-    for word in words {
-        name.push(' ');
-        name.push_str(word);
+    // Reserve room for common multi-word names without allocating for
+    // unnamed swatches or retaining all the whitespace of a padded row.
+    let mut name = String::new();
+    if let Some(first) = words.next() {
+        name.reserve(first.len().max(16));
+        name.push_str(first);
+        for word in words {
+            name.push(' ');
+            name.push_str(word);
+        }
     }
     Some(Color { name, rgb })
 }
