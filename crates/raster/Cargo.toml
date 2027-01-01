@@ -11,5 +11,6 @@ repository.workspace = true
 workspace = true
 
 [dependencies]
-nodalia-inflate = { path = "../inflate" }
-nodalia-zlib = { path = "../zlib" }
+# Keep downstream document and image codecs on one compression revision.
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75", version = "=1.0.0" }
+nodalia-zlib = { git = "https://github.com/getnodalia/foundation", rev = "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75", version = "=1.0.0" }
