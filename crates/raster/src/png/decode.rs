@@ -699,6 +699,16 @@ enum Target<'a> {
     Rgba { dst: &'a mut [u8], layout: Layout, deep: bool },
 }
 
+fn expand<const N: usize>(dst: &mut [[u8; 4]], src: &[u8], pixel: impl Fn([u8; N]) -> [u8; 4]) {
+    for (out, &sample) in dst.iter_mut().zip(src.as_chunks::<N>().0) {
+        *out = pixel(sample);
+    }
+}
+
+fn narrow(hi: u8, lo: u8) -> u8 {
+    ((u32::from(u16::from_be_bytes([hi, lo])) + 128) / 257) as u8
+}
+
 impl Target<'_> {
     fn put(&mut self, start: usize, data: &[u8]) {
         match self {
@@ -706,22 +716,26 @@ impl Target<'_> {
             Self::Rgba { dst, layout, deep } => {
                 let stride = layout.channels() * if *deep { 2 } else { 1 };
                 let start = start / stride * 4;
-                for (pixel, src) in dst[start..].as_chunks_mut::<4>().0.iter_mut().zip(data.chunks_exact(stride)) {
-                    let value = |channel: usize| {
-                        if *deep {
-                            let i = 2 * channel;
-                            let word = u16::from_be_bytes([src[i], src[i + 1]]);
-                            ((u32::from(word) + 128) / 257) as u8
-                        } else {
-                            src[channel]
-                        }
-                    };
-                    *pixel = match layout {
-                        Layout::Gray => [value(0), value(0), value(0), 255],
-                        Layout::GrayAlpha => [value(0), value(0), value(0), value(1)],
-                        Layout::Rgb => [value(0), value(1), value(2), 255],
-                        Layout::Rgba => [value(0), value(1), value(2), value(3)],
-                    };
+                let out = dst[start..].as_chunks_mut::<4>().0;
+                // Select the source stride once per span. Fixed-size samples let the
+                // compiler expand an entire scanline without per-pixel layout checks.
+                match (*layout, *deep) {
+                    (Layout::Gray, false) => expand(out, data, |[g]| [g, g, g, 255]),
+                    (Layout::GrayAlpha, false) => expand(out, data, |[g, a]| [g, g, g, a]),
+                    (Layout::Rgb, false) => expand(out, data, |[r, g, b]| [r, g, b, 255]),
+                    (Layout::Rgba, false) => expand(out, data, |rgba: [u8; 4]| rgba),
+                    (Layout::Gray, true) => expand(out, data, |[hi, lo]| {
+                        let g = narrow(hi, lo);
+                        [g, g, g, 255]
+                    }),
+                    (Layout::GrayAlpha, true) => expand(out, data, |[hi, lo, a, b]| {
+                        let g = narrow(hi, lo);
+                        [g, g, g, narrow(a, b)]
+                    }),
+                    (Layout::Rgb, true) => expand(out, data, |[r, rr, g, gg, b, bb]| [narrow(r, rr), narrow(g, gg), narrow(b, bb), 255]),
+                    (Layout::Rgba, true) => {
+                        expand(out, data, |[r, rr, g, gg, b, bb, a, aa]| [narrow(r, rr), narrow(g, gg), narrow(b, bb), narrow(a, aa)])
+                    }
                 }
             }
             Self::Bytes(buf) => {
