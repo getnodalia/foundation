@@ -137,6 +137,43 @@ fn chunk_order_and_extensions_are_not_silently_discarded() {
 }
 
 #[test]
+fn rgba_spans_keep_channel_order_and_round_all_sample_depths() -> Result<(), Error> {
+    // Uneven row lengths exercise both full spans and short tails.
+    const W: u32 = 67;
+    const H: u32 = 3;
+    let count = (W * H) as usize;
+    for (layout, channels) in [(Layout::Gray, 1), (Layout::GrayAlpha, 2), (Layout::Rgb, 3), (Layout::Rgba, 4)] {
+        let words: Vec<u16> = (0..count * channels).map(|i| (i * 7919 + 128) as u16).collect();
+        let bytes: Vec<u8> = words.iter().map(|&v| v as u8).collect();
+        let shallow = encode::samples8(W, H, layout, &bytes, Color::Untagged).map_err(|_| Error::Invalid)?;
+        let deep = encode::samples16(W, H, layout, &words, Color::Untagged).map_err(|_| Error::Invalid)?;
+        let rounded: Vec<u8> = words.iter().map(|&v| (f64::from(v) / 257.0).round() as u8).collect();
+        for (png, samples) in [(shallow, bytes), (deep, rounded)] {
+            let expected: Vec<u8> = samples
+                .chunks_exact(channels)
+                .flat_map(|p| match layout {
+                    Layout::Gray => [p[0], p[0], p[0], 255],
+                    Layout::GrayAlpha => [p[0], p[0], p[0], p[1]],
+                    Layout::Rgb => [p[0], p[1], p[2], 255],
+                    Layout::Rgba => [p[0], p[1], p[2], p[3]],
+                })
+                .collect();
+            let cap = expected.len() as u64;
+            let reader = Decoder::new(&png, count as u64, cap * 2)?;
+            assert_eq!(reader.rgba8(cap)?, expected);
+            let mut rows = Rows::new(&png, count as u64, cap * 2)?;
+            let mut line = [0; W as usize * 4];
+            for want in expected.chunks_exact(line.len()) {
+                assert!(rows.read_rgba8(&mut line)?);
+                assert_eq!(line, want);
+            }
+            assert!(!rows.read_rgba8(&mut line)?);
+        }
+    }
+    Ok(())
+}
+
+#[test]
 fn direct_rgba_checks_the_expanded_budget_and_preserves_hidden_colour() -> Result<(), Error> {
     let mut head = header(2, 1, 16, 2, 0);
     chunk(&mut head, b"tRNS", &[0, 128, 0, 129, 255, 255]);
