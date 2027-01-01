@@ -6,21 +6,21 @@ use std::{hint::black_box, time::Instant};
 
 use nodalia_base64::{decode, decode_workbook, decode_wrapped, encode};
 
-fn measure(label: &str, bytes: &[u8], mut read: impl FnMut() -> Option<Vec<u8>>) {
+fn measure<T: PartialEq>(label: &str, size: usize, expected: &T, mut run: impl FnMut() -> T) {
     let mut samples = Vec::with_capacity(21);
     for pass in 0..24 {
         let start = Instant::now();
-        let result = black_box(read());
+        let result = black_box(run());
         let elapsed = start.elapsed();
-        assert_eq!(result.as_deref(), Some(bytes));
+        assert!(&result == expected);
         if pass >= 3 {
             samples.push(elapsed);
         }
     }
     samples.sort_unstable();
     let seconds = samples[samples.len() / 2].as_secs_f64();
-    let mib_s = bytes.len() as f64 / (1024.0 * 1024.0 * seconds);
-    println!("{label:>12} {:>5} KiB  {:>8.3} ms  {mib_s:>8.1} MiB/s", bytes.len() / 1024, seconds * 1000.0);
+    let mib_s = size as f64 / (1024.0 * 1024.0 * seconds);
+    println!("{label:>12} {:>5} KiB  {:>8.3} ms  {mib_s:>8.1} MiB/s", size / 1024, seconds * 1000.0);
 }
 
 fn main() {
@@ -34,8 +34,10 @@ fn main() {
             }
             lines.push(ch);
         }
-        measure("standard", &bytes, || decode(black_box(&text)));
-        measure("workbook", &bytes, || decode_workbook(black_box(&text)));
-        measure("wrapped", &bytes, || decode_wrapped(black_box(&lines), 256 * 1024 * 1024));
+        measure("encode", size, &text, || encode(black_box(&bytes)));
+        let expected = Some(bytes);
+        measure("standard", size, &expected, || decode(black_box(&text)));
+        measure("workbook", size, &expected, || decode_workbook(black_box(&text)));
+        measure("wrapped", size, &expected, || decode_wrapped(black_box(&lines), 256 * 1024 * 1024));
     }
 }
