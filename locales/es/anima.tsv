@@ -286,6 +286,7 @@
 	Changed the stroke's width. {undo} to undo.	Se ha cambiado el grosor del trazo. {undo} para deshacer.
 	Changes apply to the selection and to new drawing.	Los cambios se aplican a la selección y a lo que dibujes a partir de ahora.
 	Change…	Cambiar…
+	Character	Personaje
 	Character turnaround	Vista giratoria del personaje
 	Charcoal	Carboncillo
 	Check Frame Script	Comprobar script de fotograma
@@ -1991,6 +1992,7 @@
 	Vertical ruler	Regla vertical
 	Vertical spacing	Espaciado vertical
 	Vertical story	Historia vertical
+	Video	Vídeo
 	Video (WebM or MP4)	Vídeo (WebM o MP4)
 	Video export runs ffmpeg, which a web browser can't start: use the desktop app, or export an animated GIF or a PNG sequence	La exportación de vídeo ejecuta ffmpeg, que un navegador web no puede iniciar: usa la aplicación de escritorio o exporta un GIF animado o una secuencia PNG
 	Video title card	Rótulo de vídeo
