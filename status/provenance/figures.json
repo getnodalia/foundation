@@ -1,10 +1,9 @@
 {
  "apps": {
   "anima": {
-   "commit": "bacfbface366fadb37dd949fb30793cb03efa9c0",
+   "commit": "c224c785585454171c277efb0ad680585e01bb2e",
    "counted": true,
    "dependencies": [
-    "nodalia-anima-format",
     "nodalia-audio",
     "nodalia-gif",
     "nodalia-html",
@@ -13,17 +12,16 @@
     "nodalia-lottie",
     "nodalia-media",
     "nodalia-metadata",
-    "nodalia-palette",
     "nodalia-tiff",
     "nodalia-video",
     "nodalia-webp",
     "nodalia-xfl"
    ],
-   "inherited": 1995631,
+   "inherited": 1985513,
    "modules": {
     "(root)": {
-     "inherited": 1654,
-     "tokens": 1678
+     "inherited": 1607,
+     "tokens": 1631
     },
     "crates/actions": {
      "inherited": 43360,
@@ -34,16 +32,16 @@
      "tokens": 12157
     },
     "crates/cli": {
-     "inherited": 22350,
+     "inherited": 22348,
      "tokens": 22350
     },
     "crates/doc": {
-     "inherited": 248420,
-     "tokens": 251579
+     "inherited": 248243,
+     "tokens": 252419
     },
     "crates/engine": {
-     "inherited": 632895,
-     "tokens": 634010
+     "inherited": 632692,
+     "tokens": 634505
     },
     "crates/geom": {
      "inherited": 112535,
@@ -62,8 +60,8 @@
      "tokens": 17719
     },
     "crates/render": {
-     "inherited": 150800,
-     "tokens": 151072
+     "inherited": 150627,
+     "tokens": 151319
     },
     "crates/svg": {
      "inherited": 26983,
@@ -90,55 +88,57 @@
      "tokens": 711
     },
     "src": {
-     "inherited": 575051,
-     "tokens": 598336
+     "inherited": 565535,
+     "tokens": 602437
     }
    },
    "own": {
+    "nodalia-anima-format": "ef499ef47a16a1e64ef6131aa0b20021046b9166",
     "nodalia-atomic": "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51",
-    "nodalia-base64": "781e5761a21654dcc54772056ea9e7a0d16f4984",
-    "nodalia-codepage": "781e5761a21654dcc54772056ea9e7a0d16f4984",
-    "nodalia-deflate": "781e5761a21654dcc54772056ea9e7a0d16f4984",
-    "nodalia-inflate": "781e5761a21654dcc54772056ea9e7a0d16f4984",
+    "nodalia-base64": "bc35b75cd241775d17b2132714d3c434517b5b5e",
+    "nodalia-codepage": "bc35b75cd241775d17b2132714d3c434517b5b5e",
+    "nodalia-deflate": "bc35b75cd241775d17b2132714d3c434517b5b5e",
+    "nodalia-inflate": "bc35b75cd241775d17b2132714d3c434517b5b5e",
+    "nodalia-palette": "ef499ef47a16a1e64ef6131aa0b20021046b9166",
+    "nodalia-raster": "bc35b75cd241775d17b2132714d3c434517b5b5e",
     "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-zip": "781e5761a21654dcc54772056ea9e7a0d16f4984"
+    "nodalia-zip": "bc35b75cd241775d17b2132714d3c434517b5b5e",
+    "nodalia-zlib": "bc35b75cd241775d17b2132714d3c434517b5b5e"
    },
    "repo": "getnodalia/anima",
    "revisions": {
-    "nodalia-anima-format": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
     "nodalia-audio": "d273b8b6c97ffb4074e309ca30498376b15cd55e",
     "nodalia-gif": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
     "nodalia-html": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
     "nodalia-image-codecs": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
     "nodalia-jpeg": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
-    "nodalia-lottie": "4091ba3674f7c0820480a31eb617a382af1caa13",
+    "nodalia-lottie": "1f892d8467ccdd6ca42be6906aa5cfc7f477248c",
     "nodalia-media": "d273b8b6c97ffb4074e309ca30498376b15cd55e",
     "nodalia-metadata": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
-    "nodalia-palette": "d6ba152de9691955180f2938502ddbd010ef45ea",
     "nodalia-tiff": "7d584fd1c6d974f2728edf467a9582f923c1cf13",
-    "nodalia-video": "480ea5979ea14cdeb30287f783c15ad15224ec5b",
+    "nodalia-video": "92714f3ab1a4e765c7cdf681c6ec63956f26f653",
     "nodalia-webp": "5fecd8b44f86c7cf801944d5ea4142f16f1fe747",
-    "nodalia-xfl": "dbc47c1f59c89464f8b7da4c6f06010499b7926b"
+    "nodalia-xfl": "f7a870b8d6f1b9c36f287efc996ed1fc8f95588f"
    },
-   "tokens": 2026280
+   "tokens": 2031916
   },
   "brujula": {
-   "commit": "f4ded564e0d42f4176b7f4b22e67d201a3559b4e",
+   "commit": "59c96648682b45374203a915c5e43ad3a1505e92",
    "counted": true,
    "dependencies": [],
-   "inherited": 456009,
+   "inherited": 456010,
    "modules": {
     "crates/brujula": {
-     "inherited": 56,
-     "tokens": 179208
+     "inherited": 0,
+     "tokens": 181629
     },
     "crates/brujula-core": {
      "inherited": 55,
-     "tokens": 207288
+     "tokens": 208202
     },
     "crates/brujula-nui": {
-     "inherited": 52,
-     "tokens": 48630
+     "inherited": 109,
+     "tokens": 96345
     },
     "crates/brujula-passkeys": {
      "inherited": 0,
@@ -168,13 +168,13 @@
    "own": {},
    "repo": "getnodalia/brujula",
    "revisions": {},
-   "tokens": 898844
+   "tokens": 949894
   },
   "buzon": {
-   "commit": "c426405d48cd69b6520df4d7cbd61e4857c6042f",
+   "commit": "46566e75a54e0301c1afeec8bc5a9fc46906d792",
    "counted": true,
    "dependencies": [],
-   "inherited": 1408053,
+   "inherited": 1248887,
    "modules": {
     "(root)": {
      "inherited": 84,
@@ -186,11 +186,31 @@
     },
     "crates/buzon-config": {
      "inherited": 5463,
-     "tokens": 35119
+     "tokens": 35240
+    },
+    "crates/buzon-contacts": {
+     "inherited": 3048,
+     "tokens": 43577
     },
     "crates/buzon-formats": {
      "inherited": 7590,
      "tokens": 64629
+    },
+    "crates/buzon-graph": {
+     "inherited": 819,
+     "tokens": 17477
+    },
+    "crates/buzon-i18n": {
+     "inherited": 0,
+     "tokens": 2393
+    },
+    "crates/buzon-jmap": {
+     "inherited": 1473,
+     "tokens": 22858
+    },
+    "crates/buzon-mail-io": {
+     "inherited": 2105,
+     "tokens": 27082
     },
     "crates/buzon-models": {
      "inherited": 932,
@@ -205,8 +225,8 @@
      "tokens": 1003
     },
     "src": {
-     "inherited": 1380292,
-     "tokens": 1409687
+     "inherited": 1213681,
+     "tokens": 1279312
     },
     "tools": {
      "inherited": 8835,
@@ -220,10 +240,10 @@
    "own": {},
    "repo": "getnodalia/buzon",
    "revisions": {},
-   "tokens": 1569200
+   "tokens": 1552333
   },
   "celdas": {
-   "commit": "306edf8b25458639f0e38079be72f70e45447584",
+   "commit": "837e59e1b21598bd68525189fdcf439750d49d6d",
    "counted": true,
    "dependencies": [
     "nodalia-celdas-format",
@@ -237,19 +257,19 @@
     "nodalia-window",
     "nodalia-xls"
    ],
-   "inherited": 2454570,
+   "inherited": 2448371,
    "modules": {
     "apps/celdas": {
-     "inherited": 18348,
-     "tokens": 22033
+     "inherited": 18323,
+     "tokens": 22051
     },
     "apps/celdas-cli": {
-     "inherited": 30786,
-     "tokens": 32566
+     "inherited": 30787,
+     "tokens": 32573
     },
     "apps/celdas-web": {
-     "inherited": 7841,
-     "tokens": 7845
+     "inherited": 7843,
+     "tokens": 7855
     },
     "crates/calc": {
      "inherited": 83080,
@@ -264,8 +284,8 @@
      "tokens": 29113
     },
     "crates/engine": {
-     "inherited": 791365,
-     "tokens": 1023378
+     "inherited": 791432,
+     "tokens": 1025037
     },
     "crates/formula": {
      "inherited": 30114,
@@ -300,16 +320,16 @@
      "tokens": 12171
     },
     "crates/ui-egui": {
-     "inherited": 786894,
-     "tokens": 1001056
+     "inherited": 780711,
+     "tokens": 1044890
     },
     "crates/vba": {
      "inherited": 3299,
      "tokens": 167214
     },
     "crates/xlsx": {
-     "inherited": 271286,
-     "tokens": 312589
+     "inherited": 271225,
+     "tokens": 312960
     },
     "packaging": {
      "inherited": 647,
@@ -347,10 +367,10 @@
     "nodalia-window": "57933793e2a2ef8904338640547fdfd673cbc0f9",
     "nodalia-xls": "61ac81bccdc7f1fec2890a9fa3364e919f22ecea"
    },
-   "tokens": 3184392
+   "tokens": 3230291
   },
   "forja": {
-   "commit": "61a73ee69ae8f669c45e833df8cce58e2a0c7eaf",
+   "commit": "fb1268f05be021169897473f121cb795f7725720",
    "counted": true,
    "dependencies": [
     "acadrust",
@@ -370,18 +390,18 @@
     "nodalia-ui",
     "nodalia-window"
    ],
-   "inherited": 2727783,
+   "inherited": 2722585,
    "modules": {
     "apps/forja": {
-     "inherited": 29678,
-     "tokens": 33950
+     "inherited": 29624,
+     "tokens": 33990
     },
     "apps/forja-cli": {
      "inherited": 32047,
      "tokens": 32185
     },
     "apps/forja-web": {
-     "inherited": 6286,
+     "inherited": 6240,
      "tokens": 6356
     },
     "crates/agent": {
@@ -405,16 +425,16 @@
      "tokens": 56979
     },
     "crates/doc": {
-     "inherited": 109393,
-     "tokens": 153675
+     "inherited": 109394,
+     "tokens": 153740
     },
     "crates/dwg": {
-     "inherited": 1131,
-     "tokens": 17364
+     "inherited": 5653,
+     "tokens": 96519
     },
     "crates/engine": {
-     "inherited": 1381408,
-     "tokens": 1605391
+     "inherited": 1382113,
+     "tokens": 1643980
     },
     "crates/fonts": {
      "inherited": 67845,
@@ -425,8 +445,8 @@
      "tokens": 71735
     },
     "crates/io": {
-     "inherited": 400177,
-     "tokens": 443296
+     "inherited": 400814,
+     "tokens": 467484
     },
     "crates/mcp": {
      "inherited": 19323,
@@ -441,8 +461,8 @@
      "tokens": 138120
     },
     "crates/ui-egui": {
-     "inherited": 404239,
-     "tokens": 519334
+     "inherited": 393276,
+     "tokens": 541861
     },
     "packaging": {
      "inherited": 844,
@@ -485,10 +505,10 @@
     "nodalia-ui": "cef7bad73096e9a4d006849be47489907230a288",
     "nodalia-window": "65a463571dd29bc67bee88b9c096b96888c2c3c3"
    },
-   "tokens": 3331229
+   "tokens": 3495793
   },
   "lamina": {
-   "commit": "ddbdb40b8d7d2b7d0c918680f97030b13fc6eb0d",
+   "commit": "2d2c7d6fcb4b7ab0e3e01076fa156e674508694e",
    "counted": true,
    "dependencies": [
     "nodalia-audio",
@@ -497,7 +517,6 @@
     "nodalia-drawingml",
     "nodalia-image-codecs",
     "nodalia-jpeg",
-    "nodalia-lamina-format",
     "nodalia-math",
     "nodalia-media",
     "nodalia-metadata",
@@ -514,19 +533,19 @@
     "vectorcraft-geom",
     "vectorcraft-pathops"
    ],
-   "inherited": 1773726,
+   "inherited": 1770899,
    "modules": {
     "apps/lamina": {
-     "inherited": 16046,
-     "tokens": 17632
+     "inherited": 15943,
+     "tokens": 17708
     },
     "apps/lamina-cli": {
-     "inherited": 17057,
+     "inherited": 16968,
      "tokens": 17087
     },
     "apps/lamina-web": {
-     "inherited": 7070,
-     "tokens": 7117
+     "inherited": 7015,
+     "tokens": 7148
     },
     "crates/anim": {
      "inherited": 64779,
@@ -537,52 +556,52 @@
      "tokens": 910
     },
     "crates/engine": {
-     "inherited": 520537,
-     "tokens": 549225
+     "inherited": 520365,
+     "tokens": 553201
     },
     "crates/fonts": {
-     "inherited": 30712,
-     "tokens": 35222
+     "inherited": 30598,
+     "tokens": 35884
     },
     "crates/format": {
-     "inherited": 20974,
-     "tokens": 21382
+     "inherited": 20972,
+     "tokens": 21796
     },
     "crates/geom": {
      "inherited": 10496,
      "tokens": 10496
     },
     "crates/mcp": {
-     "inherited": 20812,
-     "tokens": 20852
+     "inherited": 20779,
+     "tokens": 20854
     },
     "crates/media": {
      "inherited": 27351,
      "tokens": 27554
     },
     "crates/model": {
-     "inherited": 86671,
-     "tokens": 98124
+     "inherited": 86776,
+     "tokens": 98994
     },
     "crates/pdf": {
-     "inherited": 17029,
-     "tokens": 17029
+     "inherited": 17122,
+     "tokens": 20677
     },
     "crates/pptx": {
-     "inherited": 234874,
-     "tokens": 240902
+     "inherited": 234908,
+     "tokens": 242267
     },
     "crates/render": {
-     "inherited": 169571,
-     "tokens": 173336
+     "inherited": 168818,
+     "tokens": 178451
     },
     "crates/text": {
      "inherited": 57910,
      "tokens": 87914
     },
     "crates/ui-egui": {
-     "inherited": 456772,
-     "tokens": 556055
+     "inherited": 455034,
+     "tokens": 560865
     },
     "packaging": {
      "inherited": 844,
@@ -596,50 +615,50 @@
    "own": {
     "nodalia-atomic": "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51",
     "nodalia-base64": "7b47de9b20ae5e3fbd68cf1120fbf906c6847a29",
-    "nodalia-codepage": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-csv": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-deflate": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
+    "nodalia-codepage": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-csv": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-deflate": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
     "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-gzip": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
+    "nodalia-gzip": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
     "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-inflate": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-raster": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
+    "nodalia-inflate": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-lamina-format": "7297f09994a1a01e6c9f5de84b864732f52a527a",
+    "nodalia-raster": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
     "nodalia-sheet": "3cbe9b82e56bfdf2605c394d001b6ed7066cd088",
     "nodalia-web-api": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-web-host": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-zip": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-zlib": "49daaebdfef235ae64d6da9dd937d2c9fe538c07"
+    "nodalia-zip": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-zlib": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75"
    },
    "repo": "getnodalia/lamina",
    "revisions": {
     "nodalia-audio": "46d6d9970a609c064cb7f632477d4cf68c7e4eb0",
-    "nodalia-cfb": "961ba4831cb0b71f442003a2411b839a7861fc0b",
-    "nodalia-dds": "ce2f4a05cc541241d341839b8686d05c73631424",
+    "nodalia-cfb": "cb1ddef6da96ded78753d1c4e228326d522599bb",
+    "nodalia-dds": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
     "nodalia-drawingml": "fa1cf7bbddf946870598b385fb9f891a2fad83dc",
-    "nodalia-image-codecs": "ce2f4a05cc541241d341839b8686d05c73631424",
-    "nodalia-jpeg": "ce2f4a05cc541241d341839b8686d05c73631424",
-    "nodalia-lamina-format": "df9a63aa8b612dd68b0f140b47656c6af51f7fc9",
+    "nodalia-image-codecs": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
+    "nodalia-jpeg": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
     "nodalia-math": "7d9470a11532460a87501224edb0df73a1789b8c",
     "nodalia-media": "46d6d9970a609c064cb7f632477d4cf68c7e4eb0",
-    "nodalia-metadata": "ce2f4a05cc541241d341839b8686d05c73631424",
+    "nodalia-metadata": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
     "nodalia-metafile": "46d6d9970a609c064cb7f632477d4cf68c7e4eb0",
-    "nodalia-opc": "ce2f4a05cc541241d341839b8686d05c73631424",
+    "nodalia-opc": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
     "nodalia-pdf": "46d6d9970a609c064cb7f632477d4cf68c7e4eb0",
     "nodalia-print": "91ab24c9fe626e44641f8ba42b2557728b114446",
-    "nodalia-rtf": "4e0f2d75df9bdccf3c4a61051811825c11b12ba9",
-    "nodalia-svg": "ce2f4a05cc541241d341839b8686d05c73631424",
-    "nodalia-tiff": "ce2f4a05cc541241d341839b8686d05c73631424",
+    "nodalia-rtf": "100c13dd50c8d6414906ed6eaff8d14c4d5a4252",
+    "nodalia-svg": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
+    "nodalia-tiff": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
     "nodalia-ui": "6114a9d1a383cb25f0a1b6d52d39a882b39ef615",
     "nodalia-video": "46d6d9970a609c064cb7f632477d4cf68c7e4eb0",
-    "nodalia-xlsx": "ce2f4a05cc541241d341839b8686d05c73631424",
+    "nodalia-xlsx": "f87f0b3997d5636023ef4ea7a66cb7e336f32489",
     "vectorcraft-geom": "6b3a6b8788ebcb420d69449199cbdf323888d27e",
     "vectorcraft-pathops": "6b3a6b8788ebcb420d69449199cbdf323888d27e"
    },
-   "tokens": 1960061
+   "tokens": 1981030
   },
   "letra": {
-   "commit": "89fbc158a008f084b87ac3c2d395ffb77c6143e0",
+   "commit": "bb6fc3a546ef38333d92083bf757b805658b72fd",
    "counted": true,
    "dependencies": [
     "nodalia-cfb",
@@ -676,19 +695,19 @@
     "nodalia-xls",
     "nodalia-xlsx"
    ],
-   "inherited": 3325550,
+   "inherited": 3324478,
    "modules": {
     "apps/letra": {
-     "inherited": 65468,
-     "tokens": 67016
+     "inherited": 65473,
+     "tokens": 67024
     },
     "apps/letra-cli": {
      "inherited": 26339,
      "tokens": 26387
     },
     "apps/letra-web": {
-     "inherited": 9224,
-     "tokens": 9313
+     "inherited": 9225,
+     "tokens": 9317
     },
     "crates/control-key": {
      "inherited": 744,
@@ -707,8 +726,8 @@
      "tokens": 167262
     },
     "crates/engine": {
-     "inherited": 1015037,
-     "tokens": 1074676
+     "inherited": 1014965,
+     "tokens": 1075026
     },
     "crates/fonts": {
      "inherited": 75634,
@@ -739,8 +758,8 @@
      "tokens": 67063
     },
     "crates/ui-egui": {
-     "inherited": 1000544,
-     "tokens": 1072718
+     "inherited": 999538,
+     "tokens": 1074323
     },
     "crates/zotero": {
      "inherited": 23823,
@@ -772,64 +791,63 @@
    },
    "repo": "getnodalia/letra",
    "revisions": {
-    "nodalia-cfb": "9a50f0f382f199131d1964481a6d58b7bd698070",
+    "nodalia-cfb": "ed198d48e439de04f0645a9e068a2840da9abab2",
     "nodalia-dds": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
-    "nodalia-doc-binary": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-docx": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-drawingml": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-flow": "9a50f0f382f199131d1964481a6d58b7bd698070",
+    "nodalia-doc-binary": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-docx": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-drawingml": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-flow": "ed198d48e439de04f0645a9e068a2840da9abab2",
     "nodalia-font-catalog": "02e3fff6cbae4293c8aa6ce94c57df29194f7a40",
     "nodalia-font-store": "02e3fff6cbae4293c8aa6ce94c57df29194f7a40",
-    "nodalia-html": "9a50f0f382f199131d1964481a6d58b7bd698070",
+    "nodalia-html": "ed198d48e439de04f0645a9e068a2840da9abab2",
     "nodalia-image-codecs": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-jpeg": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
-    "nodalia-latex": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-markdown": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-math": "9a50f0f382f199131d1964481a6d58b7bd698070",
+    "nodalia-latex": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-markdown": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-math": "ed198d48e439de04f0645a9e068a2840da9abab2",
     "nodalia-mcp-server": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-metadata": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
-    "nodalia-metafile": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-mime": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-odf": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-ods": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-offcrypto": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-opc": "9a50f0f382f199131d1964481a6d58b7bd698070",
+    "nodalia-metafile": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-mime": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-odf": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-ods": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-offcrypto": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-opc": "ed198d48e439de04f0645a9e068a2840da9abab2",
     "nodalia-pdf": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-print": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-proof": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
-    "nodalia-rtf": "9a50f0f382f199131d1964481a6d58b7bd698070",
+    "nodalia-rtf": "ed198d48e439de04f0645a9e068a2840da9abab2",
     "nodalia-ssip": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-tiff": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-ui": "412a4fa0e166ec5843ba6711e8dac83e9c3c5089",
     "nodalia-window": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
-    "nodalia-wordmodel": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-xls": "9a50f0f382f199131d1964481a6d58b7bd698070",
-    "nodalia-xlsx": "9a50f0f382f199131d1964481a6d58b7bd698070"
+    "nodalia-wordmodel": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-xls": "ed198d48e439de04f0645a9e068a2840da9abab2",
+    "nodalia-xlsx": "ed198d48e439de04f0645a9e068a2840da9abab2"
    },
-   "tokens": 3469685
+   "tokens": 3471652
   },
   "lienzo": {
-   "commit": "79c0bf5a128237d8671900fcee06a36916042b8b",
+   "commit": "f0644654b8db7925f46c019dd8958dd22050374a",
    "counted": true,
    "dependencies": [
     "nodalia-jpeg",
-    "nodalia-lienzo-format",
     "nodalia-pdf",
     "nodalia-print"
    ],
-   "inherited": 10605535,
+   "inherited": 10603481,
    "modules": {
     "apps/lienzo": {
      "inherited": 142891,
-     "tokens": 149484
+     "tokens": 149496
     },
     "apps/lienzo-cli": {
      "inherited": 49323,
-     "tokens": 49400
+     "tokens": 49402
     },
     "apps/lienzo-web": {
      "inherited": 13416,
-     "tokens": 13418
+     "tokens": 13420
     },
     "apps/lienzo-web-boot": {
      "inherited": 3641,
@@ -856,8 +874,8 @@
      "tokens": 67921
     },
     "crates/codecs": {
-     "inherited": 344938,
-     "tokens": 351353
+     "inherited": 343376,
+     "tokens": 354948
     },
     "crates/color": {
      "inherited": 13968,
@@ -872,12 +890,12 @@
      "tokens": 37832
     },
     "crates/engine": {
-     "inherited": 2541260,
-     "tokens": 2553085
+     "inherited": 2541250,
+     "tokens": 2553093
     },
     "crates/format": {
-     "inherited": 92848,
-     "tokens": 93330
+     "inherited": 92939,
+     "tokens": 93552
     },
     "crates/geom": {
      "inherited": 22316,
@@ -893,7 +911,7 @@
     },
     "crates/io": {
      "inherited": 754927,
-     "tokens": 757643
+     "tokens": 757645
     },
     "crates/ipp": {
      "inherited": 12817,
@@ -916,8 +934,8 @@
      "tokens": 211047
     },
     "crates/raster": {
-     "inherited": 71262,
-     "tokens": 71262
+     "inherited": 71074,
+     "tokens": 71671
     },
     "crates/raw": {
      "inherited": 201250,
@@ -932,8 +950,8 @@
      "tokens": 214105
     },
     "crates/ui-egui": {
-     "inherited": 3939686,
-     "tokens": 3973005
+     "inherited": 3939301,
+     "tokens": 3974681
     },
     "crates/vector": {
      "inherited": 57201,
@@ -957,36 +975,36 @@
     }
    },
    "own": {
-    "nodalia-deflate": "f72d390d9e8d118243772c95a860eeef790c66b1",
+    "nodalia-deflate": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
     "nodalia-docpath": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-inflate": "f72d390d9e8d118243772c95a860eeef790c66b1",
-    "nodalia-raster": "f72d390d9e8d118243772c95a860eeef790c66b1",
-    "nodalia-zlib": "f72d390d9e8d118243772c95a860eeef790c66b1"
+    "nodalia-inflate": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
+    "nodalia-lienzo-format": "b96c5ea20e14e1c2b497cab0206575b95e5eca36",
+    "nodalia-raster": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
+    "nodalia-zlib": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407"
    },
    "repo": "getnodalia/lienzo",
    "revisions": {
     "nodalia-jpeg": "6db9b8e114917c0f9c046e431efa0f9f7eb9beb1",
-    "nodalia-lienzo-format": "00d3395e4a43dc1545938e9da9ea4a032bc9a158",
     "nodalia-pdf": "6db9b8e114917c0f9c046e431efa0f9f7eb9beb1",
     "nodalia-print": "6db9b8e114917c0f9c046e431efa0f9f7eb9beb1"
    },
-   "tokens": 10682114
+   "tokens": 10688042
   },
   "luz": {
-   "commit": "786cd97454506cd7fada23a73f0aa3b7ff4a9f5b",
+   "commit": "bd3065f2c18488126da7b864ff3704881bdbc71e",
    "counted": true,
    "dependencies": [
     "nodalia-crw",
     "nodalia-ui",
     "nodalia-window"
    ],
-   "inherited": 4042277,
+   "inherited": 4037410,
    "modules": {
     "apps/luz": {
-     "inherited": 50361,
-     "tokens": 53352
+     "inherited": 50362,
+     "tokens": 53360
     },
     "apps/luz-cli": {
      "inherited": 31657,
@@ -1113,8 +1131,8 @@
      "tokens": 22400
     },
     "crates/ui-egui": {
-     "inherited": 1213197,
-     "tokens": 1228701
+     "inherited": 1208329,
+     "tokens": 1231383
     },
     "crates/wincolor": {
      "inherited": 2144,
@@ -1153,13 +1171,13 @@
     "nodalia-ui": "96739bb6bb10250d24f6ec0ed292a3c6d30c6e92",
     "nodalia-window": "6a35cec83c84a4bf75caf1c62bd61070e2123957"
    },
-   "tokens": 4070888
+   "tokens": 4073578
   },
   "nodalia-ui": {
-   "commit": "aa923882c7b46098fffedd0abc2c779efc62d962",
+   "commit": "2b8a33fc7d7da52e89b6dc2eb8f449b3931c6de6",
    "counted": true,
    "dependencies": [],
-   "inherited": 639669,
+   "inherited": 639722,
    "modules": {
     "crates/ecolor": {
      "inherited": 10350,
@@ -1170,8 +1188,8 @@
      "tokens": 81715
     },
     "crates/egui": {
-     "inherited": 255786,
-     "tokens": 326827
+     "inherited": 255791,
+     "tokens": 326986
     },
     "crates/egui-wgpu": {
      "inherited": 14296,
@@ -1214,20 +1232,20 @@
      "tokens": 24675
     },
     "crates/epaint": {
-     "inherited": 91636,
-     "tokens": 121542
+     "inherited": 91534,
+     "tokens": 122279
     },
     "crates/epaint_default_fonts": {
      "inherited": 278,
      "tokens": 326
     },
     "crates/nodui-kit-core": {
-     "inherited": 227,
-     "tokens": 61411
+     "inherited": 296,
+     "tokens": 145827
     },
     "crates/nodui-kit-egui": {
-     "inherited": 270,
-     "tokens": 26105
+     "inherited": 351,
+     "tokens": 49377
     },
     "examples": {
      "inherited": 870,
@@ -1249,57 +1267,49 @@
    "own": {},
    "repo": "getnodalia/nodui",
    "revisions": {},
-   "tokens": 990758
+   "tokens": 1099342
   },
   "orbe": {
-   "commit": "05e4d5eb4bdaa4a4e49b4cc809eebd866b66f507",
+   "commit": "914ee1287cf83722daeb450d2b2962f12baeb92b",
    "counted": true,
    "dependencies": [],
-   "inherited": 10435284,
+   "inherited": 1453,
    "modules": {
-    "(root)": {
-     "inherited": 15758,
-     "tokens": 15785
-    },
-    "core": {
-     "inherited": 1000135,
-     "tokens": 1000432
-    },
     "crates/anim": {
      "inherited": 0,
-     "tokens": 12466
+     "tokens": 15435
     },
     "crates/audio": {
      "inherited": 0,
-     "tokens": 18680
+     "tokens": 29216
     },
     "crates/classes": {
      "inherited": 0,
-     "tokens": 48567
+     "tokens": 53202
     },
     "crates/collision": {
      "inherited": 0,
-     "tokens": 13223
+     "tokens": 14204
     },
     "crates/core": {
      "inherited": 0,
-     "tokens": 7287
+     "tokens": 11077
     },
     "crates/editor": {
      "inherited": 0,
-     "tokens": 9392
+     "tokens": 10818
     },
     "crates/export": {
      "inherited": 0,
-     "tokens": 5746
+     "tokens": 21015
     },
     "crates/gltf": {
      "inherited": 0,
-     "tokens": 22449
+     "tokens": 41882
     },
     "crates/gpu": {
      "inherited": 0,
-     "tokens": 16356
+     "tokens": 47673
     },
     "crates/image": {
      "inherited": 0,
@@ -1307,15 +1317,15 @@
     },
     "crates/import": {
      "inherited": 0,
-     "tokens": 48399
+     "tokens": 53562
     },
     "crates/input": {
      "inherited": 0,
-     "tokens": 3985
+     "tokens": 5049
     },
     "crates/math": {
      "inherited": 0,
-     "tokens": 10073
+     "tokens": 12169
     },
     "crates/navigation": {
      "inherited": 0,
@@ -1323,432 +1333,96 @@
     },
     "crates/net": {
      "inherited": 0,
-     "tokens": 5651
+     "tokens": 6503
     },
     "crates/pad": {
      "inherited": 0,
-     "tokens": 3061
+     "tokens": 7875
+    },
+    "crates/paint": {
+     "inherited": 0,
+     "tokens": 22018
     },
     "crates/particles": {
-     "inherited": 51,
-     "tokens": 8395
+     "inherited": 0,
+     "tokens": 24609
     },
     "crates/physics": {
      "inherited": 0,
-     "tokens": 29602
+     "tokens": 38263
     },
     "crates/physics3d": {
      "inherited": 0,
-     "tokens": 48661
+     "tokens": 73348
     },
     "crates/player": {
      "inherited": 0,
-     "tokens": 7627
+     "tokens": 13815
     },
     "crates/project": {
      "inherited": 0,
-     "tokens": 4853
+     "tokens": 7328
     },
     "crates/render": {
      "inherited": 0,
-     "tokens": 74512
+     "tokens": 121435
     },
     "crates/render3d": {
      "inherited": 0,
-     "tokens": 47701
+     "tokens": 130982
     },
     "crates/runtime": {
      "inherited": 0,
-     "tokens": 152954
+     "tokens": 210854
     },
     "crates/scene": {
      "inherited": 0,
-     "tokens": 10180
+     "tokens": 13724
+    },
+    "crates/screen": {
+     "inherited": 0,
+     "tokens": 3954
     },
     "crates/script": {
      "inherited": 65,
-     "tokens": 23727
+     "tokens": 26855
     },
     "crates/speaker": {
      "inherited": 0,
-     "tokens": 4345
+     "tokens": 6618
     },
     "crates/studio": {
      "inherited": 75,
-     "tokens": 167295
+     "tokens": 342479
     },
     "crates/tiles": {
      "inherited": 0,
-     "tokens": 1943
+     "tokens": 10343
     },
     "crates/ui": {
      "inherited": 64,
-     "tokens": 31890
-    },
-    "doc": {
-     "inherited": 14667,
-     "tokens": 14667
-    },
-    "drivers": {
-     "inherited": 685036,
-     "tokens": 685417
-    },
-    "editor": {
-     "inherited": 2031209,
-     "tokens": 2036439
-    },
-    "main": {
-     "inherited": 35655,
-     "tokens": 35844
-    },
-    "misc": {
-     "inherited": 8923,
-     "tokens": 9471
-    },
-    "modules": {
-     "inherited": 238,
-     "tokens": 278
-    },
-    "modules/astcenc": {
-     "inherited": 1621,
-     "tokens": 1690
-    },
-    "modules/basis_universal": {
-     "inherited": 3032,
-     "tokens": 3084
-    },
-    "modules/bcdec": {
-     "inherited": 1714,
-     "tokens": 1785
-    },
-    "modules/betsy": {
-     "inherited": 19621,
-     "tokens": 19688
-    },
-    "modules/bmp": {
-     "inherited": 2490,
-     "tokens": 2527
-    },
-    "modules/camera": {
-     "inherited": 12868,
-     "tokens": 12921
-    },
-    "modules/csg": {
-     "inherited": 25980,
-     "tokens": 26000
-    },
-    "modules/cvtt": {
-     "inherited": 2425,
-     "tokens": 2572
-    },
-    "modules/dds": {
-     "inherited": 9041,
-     "tokens": 9116
-    },
-    "modules/enet": {
-     "inherited": 9340,
-     "tokens": 9397
-    },
-    "modules/etcpak": {
-     "inherited": 2651,
-     "tokens": 2714
-    },
-    "modules/fbx": {
-     "inherited": 20082,
-     "tokens": 20102
-    },
-    "modules/freetype": {
-     "inherited": 0,
-     "tokens": 39
-    },
-    "modules/gdscript": {
-     "inherited": 277116,
-     "tokens": 277168
-    },
-    "modules/glslang": {
-     "inherited": 639,
-     "tokens": 729
-    },
-    "modules/gltf": {
-     "inherited": 124197,
-     "tokens": 124217
-    },
-    "modules/godot_physics_2d": {
-     "inherited": 62797,
-     "tokens": 62838
-    },
-    "modules/godot_physics_3d": {
-     "inherited": 112021,
-     "tokens": 112062
-    },
-    "modules/gridmap": {
-     "inherited": 31896,
-     "tokens": 31955
-    },
-    "modules/hdr": {
-     "inherited": 1015,
-     "tokens": 1052
-    },
-    "modules/interactive_music": {
-     "inherited": 15574,
-     "tokens": 15637
-    },
-    "modules/jolt_physics": {
-     "inherited": 92084,
-     "tokens": 92138
-    },
-    "modules/jpg": {
-     "inherited": 3025,
-     "tokens": 3062
-    },
-    "modules/jsonrpc": {
-     "inherited": 2307,
-     "tokens": 2344
-    },
-    "modules/ktx": {
-     "inherited": 3113,
-     "tokens": 3160
-    },
-    "modules/lightmapper_rd": {
-     "inherited": 35105,
-     "tokens": 35144
-    },
-    "modules/mbedtls": {
-     "inherited": 12630,
-     "tokens": 12667
-    },
-    "modules/meshoptimizer": {
-     "inherited": 143,
-     "tokens": 184
-    },
-    "modules/mobile_vr": {
-     "inherited": 3750,
-     "tokens": 3807
-    },
-    "modules/mono": {
-     "inherited": 331036,
-     "tokens": 333535
-    },
-    "modules/mp3": {
-     "inherited": 3303,
-     "tokens": 3323
-    },
-    "modules/msdfgen": {
-     "inherited": 0,
-     "tokens": 49
-    },
-    "modules/multiplayer": {
-     "inherited": 41394,
-     "tokens": 41455
-    },
-    "modules/navigation_2d": {
-     "inherited": 41384,
-     "tokens": 41467
-    },
-    "modules/navigation_3d": {
-     "inherited": 55345,
-     "tokens": 55446
-    },
-    "modules/noise": {
-     "inherited": 20689,
-     "tokens": 20781
-    },
-    "modules/objectdb_profiler": {
-     "inherited": 20085,
-     "tokens": 20124
-    },
-    "modules/ogg": {
-     "inherited": 1605,
-     "tokens": 1660
-    },
-    "modules/openxr": {
-     "inherited": 168136,
-     "tokens": 168180
-    },
-    "modules/raycast": {
-     "inherited": 8165,
-     "tokens": 8185
-    },
-    "modules/regex": {
-     "inherited": 5729,
-     "tokens": 5788
-    },
-    "modules/svg": {
-     "inherited": 1467,
-     "tokens": 1518
-    },
-    "modules/text_server_adv": {
-     "inherited": 79163,
-     "tokens": 79183
-    },
-    "modules/text_server_fb": {
-     "inherited": 48113,
-     "tokens": 48133
-    },
-    "modules/tga": {
-     "inherited": 2368,
-     "tokens": 2405
-    },
-    "modules/theora": {
-     "inherited": 8290,
-     "tokens": 8310
-    },
-    "modules/tinyexr": {
-     "inherited": 3448,
-     "tokens": 3485
-    },
-    "modules/upnp": {
-     "inherited": 4555,
-     "tokens": 4610
-    },
-    "modules/vhacd": {
-     "inherited": 512,
-     "tokens": 553
-    },
-    "modules/visual_shader": {
-     "inherited": 196619,
-     "tokens": 196639
-    },
-    "modules/vorbis": {
-     "inherited": 5402,
-     "tokens": 5469
-    },
-    "modules/webp": {
-     "inherited": 2137,
-     "tokens": 2174
-    },
-    "modules/webrtc": {
-     "inherited": 10485,
-     "tokens": 10546
-    },
-    "modules/websocket": {
-     "inherited": 16021,
-     "tokens": 16080
-    },
-    "modules/webxr": {
-     "inherited": 12405,
-     "tokens": 12425
-    },
-    "modules/xatlas_unwrap": {
-     "inherited": 1338,
-     "tokens": 1377
-    },
-    "modules/zip": {
-     "inherited": 3119,
-     "tokens": 3177
+     "tokens": 39595
     },
     "packaging": {
      "inherited": 0,
      "tokens": 844
     },
-    "platform": {
-     "inherited": 181,
-     "tokens": 194
-    },
-    "platform/android": {
-     "inherited": 303876,
-     "tokens": 304634
-    },
-    "platform/ios": {
-     "inherited": 7174,
-     "tokens": 7453
-    },
-    "platform/linuxbsd": {
-     "inherited": 314390,
-     "tokens": 318211
-    },
-    "platform/macos": {
-     "inherited": 118124,
-     "tokens": 118361
-    },
-    "platform/visionos": {
-     "inherited": 2516,
-     "tokens": 2781
-    },
-    "platform/web": {
-     "inherited": 69334,
-     "tokens": 69519
-    },
-    "platform/windows": {
-     "inherited": 130625,
-     "tokens": 130717
-    },
-    "scene": {
-     "inherited": 1937339,
-     "tokens": 1937574
-    },
     "scripts": {
      "inherited": 1249,
-     "tokens": 2344
-    },
-    "servers": {
-     "inherited": 9070,
-     "tokens": 9088
-    },
-    "servers/audio": {
-     "inherited": 56584,
-     "tokens": 56584
-    },
-    "servers/camera": {
-     "inherited": 3304,
-     "tokens": 3304
-    },
-    "servers/debugger": {
-     "inherited": 3766,
-     "tokens": 3766
-    },
-    "servers/display": {
-     "inherited": 37613,
-     "tokens": 37613
-    },
-    "servers/movie_writer": {
-     "inherited": 3141,
-     "tokens": 3141
-    },
-    "servers/navigation_2d": {
-     "inherited": 12860,
-     "tokens": 12860
-    },
-    "servers/navigation_3d": {
-     "inherited": 16784,
-     "tokens": 16784
-    },
-    "servers/physics_2d": {
-     "inherited": 23222,
-     "tokens": 23222
-    },
-    "servers/physics_3d": {
-     "inherited": 28788,
-     "tokens": 28788
-    },
-    "servers/rendering": {
-     "inherited": 1034700,
-     "tokens": 1034965
-    },
-    "servers/text": {
-     "inherited": 46164,
-     "tokens": 46164
-    },
-    "servers/xr": {
-     "inherited": 14210,
-     "tokens": 14248
-    },
-    "tests": {
-     "inherited": 487804,
-     "tokens": 488497
+     "tokens": 2337
     },
     "xtask": {
      "inherited": 0,
-     "tokens": 1184
+     "tokens": 2270
     }
    },
    "own": {},
    "repo": "getnodalia/orbe",
    "revisions": {},
-   "tokens": 11368875
+   "tokens": 1494157
   },
   "papel": {
-   "commit": "ab5f7451a424239490879e5022fbf7f01419d53f",
+   "commit": "0359e7520e70bef40297e58822ccf706901d3fc0",
    "counted": true,
    "dependencies": [
     "nodalia-keymap",
@@ -1757,7 +1431,7 @@
     "nodalia-quit",
     "nodalia-ui"
    ],
-   "inherited": 5684611,
+   "inherited": 5684248,
    "modules": {
     "apps/papel": {
      "inherited": 33437,
@@ -1904,8 +1578,8 @@
      "tokens": 2731
     },
     "crates/ui-egui": {
-     "inherited": 1660071,
-     "tokens": 1688121
+     "inherited": 1659708,
+     "tokens": 1688179
     },
     "crates/xfa": {
      "inherited": 211544,
@@ -1943,10 +1617,10 @@
     "nodalia-quit": "48734b84f6900f357295d96b01b68369e3e0c147",
     "nodalia-ui": "48734b84f6900f357295d96b01b68369e3e0c147"
    },
-   "tokens": 5735770
+   "tokens": 5735828
   },
   "pliego": {
-   "commit": "c180a11b50e00b9f359e91c03abad25370cde7d4",
+   "commit": "51003c5d32a4dda59b2cf991ed5c8253134887fa",
    "counted": true,
    "dependencies": [
     "indd",
@@ -1959,19 +1633,19 @@
     "nodalia-ui",
     "nodalia-window"
    ],
-   "inherited": 3158075,
+   "inherited": 3157570,
    "modules": {
     "apps/pliego": {
      "inherited": 35421,
      "tokens": 38958
     },
     "apps/pliego-cli": {
-     "inherited": 23204,
-     "tokens": 23251
+     "inherited": 23191,
+     "tokens": 23253
     },
     "apps/pliego-web": {
-     "inherited": 6349,
-     "tokens": 6369
+     "inherited": 6345,
+     "tokens": 6373
     },
     "crates/color": {
      "inherited": 30417,
@@ -1982,12 +1656,12 @@
      "tokens": 266503
     },
     "crates/doc": {
-     "inherited": 147586,
+     "inherited": 147585,
      "tokens": 148136
     },
     "crates/engine": {
-     "inherited": 901090,
-     "tokens": 905660
+     "inherited": 900960,
+     "tokens": 905684
     },
     "crates/epub": {
      "inherited": 29805,
@@ -1998,8 +1672,8 @@
      "tokens": 54885
     },
     "crates/format": {
-     "inherited": 14939,
-     "tokens": 15196
+     "inherited": 14936,
+     "tokens": 15198
     },
     "crates/geom": {
      "inherited": 29667,
@@ -2014,7 +1688,7 @@
      "tokens": 36800
     },
     "crates/mcp": {
-     "inherited": 28048,
+     "inherited": 28014,
      "tokens": 28069
     },
     "crates/pdf": {
@@ -2038,16 +1712,16 @@
      "tokens": 107630
     },
     "crates/ui-egui": {
-     "inherited": 1026154,
-     "tokens": 1143283
+     "inherited": 1025833,
+     "tokens": 1143621
     },
     "packaging": {
      "inherited": 844,
      "tokens": 844
     },
     "xtask": {
-     "inherited": 11253,
-     "tokens": 11293
+     "inherited": 11254,
+     "tokens": 11295
     }
    },
    "own": {
@@ -2070,10 +1744,10 @@
     "nodalia-ui": "154d7f00538d53a5f4755e28f9589672212808cb",
     "nodalia-window": "cb68c6089884721ed70052a560e0bcf8b92a9fe6"
    },
-   "tokens": 3302209
+   "tokens": 3302581
   },
   "pluma": {
-   "commit": "d917a8f01c123a6a662e2b6c322b49c2f31c0443",
+   "commit": "7495de902721ebfb46ac4c67e7ff77507dd98e7d",
    "counted": true,
    "dependencies": [
     "nodalia-affinity",
@@ -2101,14 +1775,14 @@
     "vectorcraft-geom",
     "vectorcraft-pathops"
    ],
-   "inherited": 16001356,
+   "inherited": 15994204,
    "modules": {
     "apps/pluma": {
-     "inherited": 163783,
-     "tokens": 167030
+     "inherited": 163497,
+     "tokens": 167036
     },
     "apps/pluma-cli": {
-     "inherited": 30792,
+     "inherited": 30752,
      "tokens": 30792
     },
     "apps/pluma-web": {
@@ -2144,24 +1818,24 @@
      "tokens": 139982
     },
     "crates/doc": {
-     "inherited": 556285,
-     "tokens": 564710
+     "inherited": 556350,
+     "tokens": 566746
     },
     "crates/effects": {
      "inherited": 603699,
      "tokens": 603715
     },
     "crates/engine": {
-     "inherited": 5084091,
-     "tokens": 5092717
+     "inherited": 5081097,
+     "tokens": 5093280
     },
     "crates/eps": {
-     "inherited": 1122476,
-     "tokens": 1122865
+     "inherited": 1122314,
+     "tokens": 1123066
     },
     "crates/format": {
-     "inherited": 46031,
-     "tokens": 46865
+     "inherited": 46030,
+     "tokens": 46881
     },
     "crates/geom": {
      "inherited": 66422,
@@ -2172,19 +1846,19 @@
      "tokens": 290507
     },
     "crates/mcp": {
-     "inherited": 119619,
+     "inherited": 119363,
      "tokens": 119662
     },
     "crates/metafile": {
-     "inherited": 76281,
-     "tokens": 76433
+     "inherited": 76223,
+     "tokens": 76633
     },
     "crates/pathops": {
      "inherited": 242738,
      "tokens": 242783
     },
     "crates/pdf": {
-     "inherited": 440345,
+     "inherited": 440344,
      "tokens": 446369
     },
     "crates/plugins": {
@@ -2192,8 +1866,8 @@
      "tokens": 117870
     },
     "crates/render": {
-     "inherited": 485374,
-     "tokens": 487736
+     "inherited": 484445,
+     "tokens": 487815
     },
     "crates/scriptcheck": {
      "inherited": 48653,
@@ -2220,36 +1894,36 @@
      "tokens": 913176
     },
     "crates/trace": {
-     "inherited": 271366,
-     "tokens": 271366
+     "inherited": 270988,
+     "tokens": 273367
     },
     "crates/ui-egui": {
-     "inherited": 3886613,
-     "tokens": 3921183
+     "inherited": 3884502,
+     "tokens": 3921382
     },
     "packaging": {
      "inherited": 735,
      "tokens": 735
     },
     "xtask": {
-     "inherited": 26116,
-     "tokens": 26627
+     "inherited": 26115,
+     "tokens": 26629
     }
    },
    "own": {
-    "nodalia-base64": "e00fd5605cf70bde5dc90f188b0a6180998098ee",
+    "nodalia-base64": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
     "nodalia-codepage": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-deflate": "e00fd5605cf70bde5dc90f188b0a6180998098ee",
+    "nodalia-deflate": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
     "nodalia-docpath": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-gzip": "e00fd5605cf70bde5dc90f188b0a6180998098ee",
+    "nodalia-gzip": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
     "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-inflate": "e00fd5605cf70bde5dc90f188b0a6180998098ee",
-    "nodalia-pluma-format": "e00fd5605cf70bde5dc90f188b0a6180998098ee",
-    "nodalia-raster": "e00fd5605cf70bde5dc90f188b0a6180998098ee",
+    "nodalia-inflate": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
+    "nodalia-pluma-format": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
+    "nodalia-raster": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407",
     "nodalia-web-api": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-zlib": "e00fd5605cf70bde5dc90f188b0a6180998098ee"
+    "nodalia-zlib": "6fe47a20f52f52c328a2e44bb7bf63c383d7b407"
    },
    "repo": "getnodalia/pluma",
    "revisions": {
@@ -2278,10 +1952,10 @@
     "vectorcraft-geom": "6b3a6b8788ebcb420d69449199cbdf323888d27e",
     "vectorcraft-pathops": "6b3a6b8788ebcb420d69449199cbdf323888d27e"
    },
-   "tokens": 16086223
+   "tokens": 16091526
   },
   "pulso": {
-   "commit": "2019509d8124ee35cd0b16fbb3ef578cfb7a4a24",
+   "commit": "a75843eb907af14b37542aad8f905ab06f238cf0",
    "counted": true,
    "dependencies": [
     "nodalia-ecproj-format",
@@ -2321,11 +1995,11 @@
     "toma-vp8",
     "toma-vp9"
    ],
-   "inherited": 6173162,
+   "inherited": 6167862,
    "modules": {
     "apps/pulso": {
      "inherited": 34940,
-     "tokens": 37854
+     "tokens": 37866
     },
     "apps/pulso-cli": {
      "inherited": 43203,
@@ -2333,7 +2007,7 @@
     },
     "apps/pulso-web": {
      "inherited": 35506,
-     "tokens": 36028
+     "tokens": 36032
     },
     "crates/aep": {
      "inherited": 473723,
@@ -2357,7 +2031,7 @@
     },
     "crates/engine": {
      "inherited": 1093041,
-     "tokens": 1101047
+     "tokens": 1101053
     },
     "crates/export": {
      "inherited": 92043,
@@ -2425,7 +2099,7 @@
     },
     "crates/project": {
      "inherited": 90800,
-     "tokens": 91316
+     "tokens": 91329
     },
     "crates/psd": {
      "inherited": 53260,
@@ -2468,8 +2142,8 @@
      "tokens": 162515
     },
     "crates/ui-egui": {
-     "inherited": 1406292,
-     "tokens": 1494711
+     "inherited": 1400992,
+     "tokens": 1502147
     },
     "crates/vp9enc": {
      "inherited": 35106,
@@ -2489,7 +2163,7 @@
     },
     "xtask": {
      "inherited": 37115,
-     "tokens": 37268
+     "tokens": 37270
     }
    },
    "own": {
@@ -2539,10 +2213,10 @@
     "toma-vp8": "76d536d49eb5aa15ea637764e2294fddbae1f622",
     "toma-vp9": "76d536d49eb5aa15ea637764e2294fddbae1f622"
    },
-   "tokens": 6277964
+   "tokens": 6285437
   },
   "tienda": {
-   "commit": "e2c4b88dee4f7fbe8aa515fd0e23207b36405583",
+   "commit": "7c344a331129bb261b4dc1f6962f2031dd7569d3",
    "counted": true,
    "dependencies": [],
    "inherited": 314507,
@@ -2566,7 +2240,7 @@
    "tokens": 324096
   },
   "toma": {
-   "commit": "44580f64d86a2eef1a1a94a99ad4c8e62959b0e2",
+   "commit": "f62a620bd709b1a49127420934ab078f996665ba",
    "counted": true,
    "dependencies": [
     "nodalia-aaf",
@@ -2591,11 +2265,11 @@
     "nodalia-video",
     "nodalia-y4m"
    ],
-   "inherited": 3690281,
+   "inherited": 3654495,
    "modules": {
     "apps/toma": {
      "inherited": 54306,
-     "tokens": 59234
+     "tokens": 59294
     },
     "apps/toma-cli": {
      "inherited": 24832,
@@ -2603,7 +2277,7 @@
     },
     "apps/toma-web": {
      "inherited": 25737,
-     "tokens": 26076
+     "tokens": 26078
     },
     "crates/agent": {
      "inherited": 109,
@@ -2647,7 +2321,7 @@
     },
     "crates/engine": {
      "inherited": 805282,
-     "tokens": 813471
+     "tokens": 813475
     },
     "crates/export": {
      "inherited": 114830,
@@ -2655,7 +2329,7 @@
     },
     "crates/format": {
      "inherited": 14245,
-     "tokens": 15066
+     "tokens": 15116
     },
     "crates/frame": {
      "inherited": 20884,
@@ -2730,8 +2404,8 @@
      "tokens": 24793
     },
     "crates/ui-egui": {
-     "inherited": 1101161,
-     "tokens": 1135752
+     "inherited": 1065375,
+     "tokens": 1194727
     },
     "packaging": {
      "inherited": 1993,
@@ -2780,32 +2454,24 @@
     "nodalia-video": "e816c500f9d7e60681a88316e9bdf2044d38bfef",
     "nodalia-y4m": "c2b9aadf6bf501782ef16ef8a625df980279c848"
    },
-   "tokens": 3786378
+   "tokens": 3845469
   },
   "torno": {
-   "commit": "efbfcf54e73e49432ce61961e72ece8e0a425798",
+   "commit": "4fe29924275c68ce5de91512e4e4e1d47fea397b",
    "counted": true,
    "dependencies": [
-    "cadmpeg-codec-freecad",
-    "cadmpeg-codec-rhino",
-    "cadmpeg-codec-step",
-    "cadmpeg-container",
-    "cadmpeg-core",
-    "cadmpeg-ir",
-    "cadmpeg-registry",
     "solidcore",
-    "solidcore-cadir",
     "solidcore-convert",
     "solidcore-ops",
     "solidcore-record",
     "solidcore-step",
     "solidcore-tess"
    ],
-   "inherited": 15140602,
+   "inherited": 15112223,
    "modules": {
     "apps/torno": {
-     "inherited": 94041,
-     "tokens": 100012
+     "inherited": 93970,
+     "tokens": 101153
     },
     "apps/torno-cli": {
      "inherited": 157600,
@@ -2813,19 +2479,19 @@
     },
     "apps/torno-web": {
      "inherited": 44829,
-     "tokens": 45151
+     "tokens": 45153
     },
     "assets": {
      "inherited": 80220,
      "tokens": 81805
     },
     "crates/brep": {
-     "inherited": 8904,
-     "tokens": 266197
+     "inherited": 10545,
+     "tokens": 386244
     },
     "crates/cam": {
-     "inherited": 2502,
-     "tokens": 77111
+     "inherited": 2841,
+     "tokens": 91953
     },
     "crates/color": {
      "inherited": 848,
@@ -2856,8 +2522,12 @@
      "tokens": 30782
     },
     "crates/engine": {
-     "inherited": 4621681,
-     "tokens": 4669288
+     "inherited": 4621478,
+     "tokens": 4675912
+    },
+    "crates/fcstd": {
+     "inherited": 865,
+     "tokens": 39320
     },
     "crates/format": {
      "inherited": 11769,
@@ -2872,16 +2542,16 @@
      "tokens": 278043
     },
     "crates/io": {
-     "inherited": 541101,
-     "tokens": 541846
+     "inherited": 515473,
+     "tokens": 541746
     },
     "crates/kernel": {
      "inherited": 857059,
      "tokens": 857597
     },
     "crates/look": {
-     "inherited": 650,
-     "tokens": 37354
+     "inherited": 530,
+     "tokens": 37581
     },
     "crates/mcp": {
      "inherited": 99469,
@@ -2911,6 +2581,10 @@
      "inherited": 641634,
      "tokens": 641634
     },
+    "crates/rhino": {
+     "inherited": 343,
+     "tokens": 37576
+    },
     "crates/sketch": {
      "inherited": 481138,
      "tokens": 484208
@@ -2923,29 +2597,33 @@
      "inherited": 28012,
      "tokens": 28012
     },
+    "crates/step": {
+     "inherited": 1571,
+     "tokens": 71021
+    },
     "crates/testkit": {
      "inherited": 2652,
      "tokens": 2652
     },
     "crates/theme": {
      "inherited": 4949,
-     "tokens": 34831
+     "tokens": 34964
     },
     "crates/threedx-client": {
      "inherited": 2415,
      "tokens": 2415
     },
     "crates/ui-egui": {
-     "inherited": 4608556,
-     "tokens": 4761892
+     "inherited": 4601715,
+     "tokens": 4779894
     },
     "crates/ui-kit": {
      "inherited": 51,
      "tokens": 166
     },
     "crates/ui-kit-next": {
-     "inherited": 21481,
-     "tokens": 354070
+     "inherited": 21260,
+     "tokens": 366162
     },
     "crates/ui-registry": {
      "inherited": 1801,
@@ -2977,18 +2655,18 @@
     },
     "packaging": {
      "inherited": 8792,
-     "tokens": 8870
+     "tokens": 8872
     },
     "scripts": {
      "inherited": 34237,
-     "tokens": 35298
+     "tokens": 36603
     },
     "skills": {
      "inherited": 11000,
      "tokens": 11000
     },
     "tests": {
-     "inherited": 7410,
+     "inherited": 7357,
      "tokens": 7446
     },
     "tools/bench": {
@@ -3012,17 +2690,17 @@
      "tokens": 15078
     },
     "xtask": {
-     "inherited": 100789,
-     "tokens": 100915
+     "inherited": 100788,
+     "tokens": 100948
     }
    },
    "own": {},
    "repo": "getnodalia/torno",
    "revisions": {},
-   "tokens": 16098221
+   "tokens": 16420488
   },
   "trama": {
-   "commit": "6fd092064af0a31f458a6002eeaf6185f8364b5a",
+   "commit": "c77a6922f0f33f13683a5e88fdccde2ac6ea89bb",
    "counted": true,
    "dependencies": [
     "nodalia-fig",
@@ -3042,23 +2720,23 @@
     "nodalia-vectordrawable",
     "nodalia-window"
    ],
-   "inherited": 4105658,
+   "inherited": 4100414,
    "modules": {
     "apps/trama": {
-     "inherited": 36967,
+     "inherited": 36489,
      "tokens": 39020
     },
     "apps/trama-cli": {
-     "inherited": 31383,
-     "tokens": 31404
+     "inherited": 30798,
+     "tokens": 31406
     },
     "apps/trama-server": {
      "inherited": 99331,
      "tokens": 99768
     },
     "apps/trama-web": {
-     "inherited": 11173,
-     "tokens": 11295
+     "inherited": 10902,
+     "tokens": 11297
     },
     "crates/collab": {
      "inherited": 92899,
@@ -3077,12 +2755,12 @@
      "tokens": 139534
     },
     "crates/engine": {
-     "inherited": 1550847,
-     "tokens": 1566768
+     "inherited": 1550154,
+     "tokens": 1566776
     },
     "crates/format": {
-     "inherited": 472698,
-     "tokens": 485351
+     "inherited": 472340,
+     "tokens": 486922
     },
     "crates/geom": {
      "inherited": 16943,
@@ -3093,7 +2771,7 @@
      "tokens": 37300
     },
     "crates/mcp": {
-     "inherited": 50231,
+     "inherited": 49989,
      "tokens": 50358
     },
     "crates/pathops": {
@@ -3109,8 +2787,8 @@
      "tokens": 25792
     },
     "crates/render": {
-     "inherited": 154074,
-     "tokens": 155672
+     "inherited": 153818,
+     "tokens": 157836
     },
     "crates/svg": {
      "inherited": 68825,
@@ -3121,8 +2799,8 @@
      "tokens": 89929
     },
     "crates/ui-egui": {
-     "inherited": 1012430,
-     "tokens": 1046652
+     "inherited": 1010069,
+     "tokens": 1047523
     },
     "crates/vectordrawable": {
      "inherited": 26417,
@@ -3148,42 +2826,42 @@
    "own": {
     "nodalia-atomic": "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51",
     "nodalia-base64": "42999566347b6d04c76c573ab829954d4942172e",
-    "nodalia-codepage": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-deflate": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
+    "nodalia-codepage": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-deflate": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
     "nodalia-docpath": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-fonts-build": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-i18n": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-inflate": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-raster": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
+    "nodalia-inflate": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-raster": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
     "nodalia-web-api": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-web-host": "98a42a44e8260daa522c950fb3f2a79a62761b12",
     "nodalia-xml": "98a42a44e8260daa522c950fb3f2a79a62761b12",
-    "nodalia-zip": "49daaebdfef235ae64d6da9dd937d2c9fe538c07",
-    "nodalia-zlib": "49daaebdfef235ae64d6da9dd937d2c9fe538c07"
+    "nodalia-zip": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75",
+    "nodalia-zlib": "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75"
    },
    "repo": "getnodalia/trama",
    "revisions": {
-    "nodalia-fig": "6ccba2874e3ae92b8e739cf00869d29b3d9f51fb",
-    "nodalia-figma-rest": "c0dca10b95e68cd7319e87560a916bf38e8b67ec",
+    "nodalia-fig": "835d0db2ac3b900217f08189d38cccebd62c6385",
+    "nodalia-figma-rest": "a7f7a0b7f07895ceb951ccac9c9104791a1f46be",
     "nodalia-font-catalog": "4ad67ed7abfb883e0a260f954b16ed443f189792",
     "nodalia-font-store": "4ad67ed7abfb883e0a260f954b16ed443f189792",
     "nodalia-keymap": "e012978d3f53286f3dc3f540dbdccdd000d242f2",
-    "nodalia-kiwi": "6ccba2874e3ae92b8e739cf00869d29b3d9f51fb",
+    "nodalia-kiwi": "835d0db2ac3b900217f08189d38cccebd62c6385",
     "nodalia-menu": "e012978d3f53286f3dc3f540dbdccdd000d242f2",
-    "nodalia-penpot": "ac1b788ef6b9ff8c7941a9bc8b77c1cc9203c587",
+    "nodalia-penpot": "5c6d48aff0f8ce7046a23419d85c4e5253d29b6b",
     "nodalia-proof": "cc4a0d8d7e54ccbc4de8858d813129011336eaad",
     "nodalia-quit": "e012978d3f53286f3dc3f540dbdccdd000d242f2",
     "nodalia-settings": "4ad67ed7abfb883e0a260f954b16ed443f189792",
-    "nodalia-sketch": "c0dca10b95e68cd7319e87560a916bf38e8b67ec",
-    "nodalia-trama-format": "2c7f7720895bfe8f05d7623594be6336b005ca51",
+    "nodalia-sketch": "a7f7a0b7f07895ceb951ccac9c9104791a1f46be",
+    "nodalia-trama-format": "a179f0ce97d396bb6fa0f924e97cbaf07b527a3b",
     "nodalia-ui": "e012978d3f53286f3dc3f540dbdccdd000d242f2",
     "nodalia-vectordrawable": "c9416375c05c910cbc8e9285cb2755100f3e9742",
     "nodalia-window": "e012978d3f53286f3dc3f540dbdccdd000d242f2"
    },
-   "tokens": 4176227
+   "tokens": 4180845
   },
   "vinilo": {
-   "commit": "a8539bb1c64de27eaa6619f57995be200148edbe",
+   "commit": "1477e272772a3869d0d806a842950ef80a41a4c5",
    "counted": true,
    "dependencies": [],
    "inherited": 80568,
@@ -3219,7 +2897,7 @@
    "tokens": 308299
   },
   "vortia": {
-   "commit": "9b189d811a32cb13fcdb9b1f36b8ac853b2383ea",
+   "commit": "92476e65771e2b57e7972fa6d51aab0970fc7380",
    "counted": false,
    "dependencies": [
     "nodalia-dxf",
@@ -3230,7 +2908,7 @@
     "solidcore-step",
     "solidcore-tess"
    ],
-   "inherited": 32611,
+   "inherited": 35408,
    "modules": {
     "benchmarks": {
      "inherited": 63,
@@ -3245,8 +2923,8 @@
      "tokens": 342
     },
     "rust": {
-     "inherited": 32548,
-     "tokens": 1305037
+     "inherited": 35345,
+     "tokens": 1609687
     }
    },
    "own": {
@@ -3256,7 +2934,7 @@
    "revisions": {
     "nodalia-dxf": "07e4878b650e73d30a6ea616e6f773a4be373be3"
    },
-   "tokens": 1314764
+   "tokens": 1619414
   }
  },
  "engines": [
@@ -3270,12 +2948,10 @@
    ]
   },
   {
-   "inherited": 2823147,
+   "inherited": 0,
    "name": "cadmpeg",
-   "tokens": 2823147,
-   "used_by": [
-    "torno"
-   ]
+   "tokens": 0,
+   "used_by": []
   },
   {
    "inherited": 1579495,
@@ -3686,9 +3362,9 @@
    ]
   },
   {
-   "inherited": 420573,
+   "inherited": 421120,
    "name": "nodalia-docx",
-   "tokens": 420573,
+   "tokens": 421120,
    "used_by": [
     "letra"
    ]
@@ -3814,9 +3490,9 @@
    ]
   },
   {
-   "inherited": 74704,
+   "inherited": 75905,
    "name": "nodalia-fig",
-   "tokens": 74704,
+   "tokens": 75905,
    "used_by": [
     "trama"
    ]
@@ -4206,27 +3882,11 @@
    ]
   },
   {
-   "inherited": 7118,
-   "name": "nodalia-lienzo-format",
-   "tokens": 7118,
-   "used_by": [
-    "lienzo"
-   ]
-  },
-  {
    "inherited": 6558,
    "name": "nodalia-dialogs",
    "tokens": 6558,
    "used_by": [
     "pliego"
-   ]
-  },
-  {
-   "inherited": 6074,
-   "name": "nodalia-lamina-format",
-   "tokens": 6074,
-   "used_by": [
-    "lamina"
    ]
   },
   {
@@ -4294,14 +3954,6 @@
    ]
   },
   {
-   "inherited": 1861,
-   "name": "nodalia-anima-format",
-   "tokens": 1861,
-   "used_by": [
-    "anima"
-   ]
-  },
-  {
    "inherited": 1330,
    "name": "nodalia-ssip",
    "tokens": 1330,
@@ -4318,19 +3970,19 @@
    ]
   },
   {
-   "inherited": 762,
-   "name": "nodalia-palette",
-   "tokens": 762,
-   "used_by": [
-    "anima"
-   ]
-  },
-  {
    "inherited": 46,
    "name": "toma-bitstream",
    "tokens": 46,
    "used_by": [
     "pulso"
+   ]
+  },
+  {
+   "inherited": 299,
+   "name": "nodalia-anima-format",
+   "tokens": 2923,
+   "used_by": [
+    "anima"
    ]
   },
   {
@@ -4468,9 +4120,9 @@
    ]
   },
   {
-   "inherited": 113,
+   "inherited": 165,
    "name": "nodalia-inflate",
-   "tokens": 17880,
+   "tokens": 11912,
    "used_by": [
     "anima",
     "celdas",
@@ -4487,6 +4139,30 @@
    ]
   },
   {
+   "inherited": 1069,
+   "name": "nodalia-lamina-format",
+   "tokens": 6948,
+   "used_by": [
+    "lamina"
+   ]
+  },
+  {
+   "inherited": 511,
+   "name": "nodalia-lienzo-format",
+   "tokens": 5632,
+   "used_by": [
+    "lienzo"
+   ]
+  },
+  {
+   "inherited": 80,
+   "name": "nodalia-palette",
+   "tokens": 1107,
+   "used_by": [
+    "anima"
+   ]
+  },
+  {
    "inherited": 1280,
    "name": "nodalia-pluma-format",
    "tokens": 7569,
@@ -4495,10 +4171,11 @@
    ]
   },
   {
-   "inherited": 462,
+   "inherited": 514,
    "name": "nodalia-raster",
-   "tokens": 27836,
+   "tokens": 43284,
    "used_by": [
+    "anima",
     "lamina",
     "lienzo",
     "pluma",
@@ -4563,7 +4240,7 @@
   {
    "inherited": 223,
    "name": "nodalia-zip",
-   "tokens": 13601,
+   "tokens": 13844,
    "used_by": [
     "anima",
     "celdas",
@@ -4577,6 +4254,7 @@
    "name": "nodalia-zlib",
    "tokens": 1155,
    "used_by": [
+    "anima",
     "lamina",
     "letra",
     "lienzo",

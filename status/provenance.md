@@ -49,39 +49,39 @@ añadido, que diluye la proporción. La cifra incluye el trabajo aún sin public
 <!-- summary -->
 | Grupo | Tokens | Heredados | % heredado |
 |---|--:|--:|--:|
-| Apps (bases e interfaz) | 99.647.713 | 94.212.907 | 94,5 % |
-| Librerías compartidas | 9.892.955 | 9.716.845 | 98,2 % |
-| Motores externos | 16.252.349 | 16.252.349 | 100,0 % |
-| **Total** | 125.793.017 | 120.182.101 | 95,5 % |
+| Apps (bases e interfaz) | 90.562.597 | 83.504.900 | 92,2 % |
+| Librerías compartidas | 9.905.221 | 9.704.841 | 98,0 % |
+| Motores externos | 13.429.202 | 13.429.202 | 100,0 % |
+| **Total** | 113.897.020 | 106.638.943 | 93,6 % |
 
 | App | Tokens | Heredados | % heredado | Commit |
 |---|--:|--:|--:|---|
-| pluma | 16.086.223 | 16.001.356 | 99,5 % | `d917a8f0` |
-| torno | 16.098.221 | 15.140.602 | 94,1 % | `efbfcf54` |
-| lienzo | 10.682.114 | 10.605.535 | 99,3 % | `79c0bf5a` |
-| orbe | 11.368.875 | 10.435.284 | 91,8 % | `05e4d5eb` |
-| pulso | 6.277.964 | 6.173.162 | 98,3 % | `2019509d` |
-| papel | 5.735.770 | 5.684.611 | 99,1 % | `ab5f7451` |
-| trama | 4.176.227 | 4.105.658 | 98,3 % | `6fd09206` |
-| luz | 4.070.888 | 4.042.277 | 99,3 % | `786cd974` |
-| toma | 3.786.378 | 3.690.281 | 97,5 % | `44580f64` |
-| letra | 3.469.685 | 3.325.550 | 95,8 % | `89fbc158` |
-| pliego | 3.302.209 | 3.158.075 | 95,6 % | `c180a11b` |
-| forja | 3.331.229 | 2.727.783 | 81,9 % | `61a73ee6` |
-| celdas | 3.184.392 | 2.454.570 | 77,1 % | `306edf8b` |
-| anima | 2.026.280 | 1.995.631 | 98,5 % | `bacfbfac` |
-| lamina | 1.960.061 | 1.773.726 | 90,5 % | `ddbdb40b` |
-| buzon | 1.569.200 | 1.408.053 | 89,7 % | `c426405d` |
-| nodalia-ui | 990.758 | 639.669 | 64,6 % | `aa923882` |
-| brujula | 898.844 | 456.009 | 50,7 % | `f4ded564` |
-| tienda | 324.096 | 314.507 | 97,0 % | `e2c4b88d` |
-| vinilo | 308.299 | 80.568 | 26,1 % | `a8539bb1` |
-| vortia | 1.314.764 | 32.611 | 2,5 % | `9b189d81` |
+| pluma | 16.091.526 | 15.994.204 | 99,4 % | `7495de90` |
+| torno | 16.420.488 | 15.112.223 | 92,0 % | `4fe29924` |
+| lienzo | 10.688.042 | 10.603.481 | 99,2 % | `f0644654` |
+| pulso | 6.285.437 | 6.167.862 | 98,1 % | `a75843eb` |
+| papel | 5.735.828 | 5.684.248 | 99,1 % | `0359e752` |
+| trama | 4.180.845 | 4.100.414 | 98,1 % | `c77a6922` |
+| luz | 4.073.578 | 4.037.410 | 99,1 % | `bd3065f2` |
+| toma | 3.845.469 | 3.654.495 | 95,0 % | `f62a620b` |
+| letra | 3.471.652 | 3.324.478 | 95,8 % | `bb6fc3a5` |
+| pliego | 3.302.581 | 3.157.570 | 95,6 % | `51003c5d` |
+| forja | 3.495.793 | 2.722.585 | 77,9 % | `fb1268f0` |
+| celdas | 3.230.291 | 2.448.371 | 75,8 % | `837e59e1` |
+| anima | 2.031.916 | 1.985.513 | 97,7 % | `c224c785` |
+| lamina | 1.981.030 | 1.770.899 | 89,4 % | `2d2c7d6f` |
+| buzon | 1.552.333 | 1.248.887 | 80,5 % | `46566e75` |
+| nodalia-ui | 1.099.342 | 639.722 | 58,2 % | `2b8a33fc` |
+| brujula | 949.894 | 456.010 | 48,0 % | `59c96648` |
+| tienda | 324.096 | 314.507 | 97,0 % | `7c344a33` |
+| vinilo | 308.299 | 80.568 | 26,1 % | `1477e272` |
+| vortia | 1.619.414 | 35.408 | 2,2 % | `92476e65` |
+| orbe | 1.494.157 | 1.453 | 0,1 % | `914ee128` |
 
 | Motor | Tokens | Usado por |
 |---|--:|---|
 | solidcore | 11.554.789 | torno, vortia |
-| cadmpeg | 2.823.147 | torno |
+| cadmpeg | 0 | nadie |
 | acadrust | 1.579.495 | forja |
 | indd | 294.918 | pliego |
 <!-- /summary -->
@@ -153,11 +153,11 @@ la paridad industrial con sus alternativas.
 Cada motor externo se sustituye **una sola vez**. El motor propio vive en un único crate y las apps
 que lo necesitan lo consumen por pin, sin copiarlo, y cambian cuando pasa las pruebas de cada una.
 
-| Sustituye a | Motor propio | Lo usan hoy | Estado (2026-12-30) |
+| Sustituye a | Motor propio | Lo usan hoy | Estado (2027-01-01) |
 | --- | --- | --- | --- |
 | `solidcore`: núcleo geométrico, operaciones y teselado | `nodalia-brep` (Torno, `crates/brep`) | Torno, Vortia | Sin conectar; pasa 160 de 170 casos de la escalera de pruebas de Torno (2026-12-31) |
-| Lectura STEP de `solidcore` y `cadmpeg` | `nodalia-step` (Torno, `crates/step`) | Torno, Vortia | Sin conectar; lee los archivos de prueba de Torno y el sólido de 32 de los 33 del NIST (el otro solo tiene malla); no mide volúmenes con caras de forma libre (2026-12-30) |
-| `cadmpeg`: FCStd y 3dm | por crear | Torno | Pendiente |
+| Lectura STEP de `solidcore` | `nodalia-step` (Torno, `crates/step`) | Torno, Vortia | La lectura sigue sin conectar; lee los archivos de prueba de Torno y el sólido de 32 de los 33 del NIST (el otro solo tiene malla) y no mide volúmenes con caras de forma libre (2026-12-30). La escritura ya se usa en Torno `next` para importar FreeCAD y Rhino (2027-01-01) |
+| `cadmpeg`: FCStd y 3dm | `nodalia-fcstd` y `nodalia-3dm` (Torno, `crates/fcstd` y `crates/rhino`), con el escritor STEP de `nodalia-step` | Nadie | Sustituido en Torno `next` ([torno#152](https://github.com/getnodalia/torno/pull/152)), sin publicar. Con 49 archivos reales: 724 de 725 sólidos visibles de FreeCAD, y 1350 de 1354 cuerpos de Rhino llegan a la app; 4 sólidos de un modelo los rechaza todavía el lector STEP; dos modelos pequeños de Rhino abren más despacio. Sin probar en macOS ni Windows (2027-01-01) |
 | `acadrust` (DWG, a través de `nodalia-dwg`) | `forja-dwg` | Forja | Conectado en Forja (`next`) para leer: se usa cuando cubre el archivo entero (17 de 84 archivos públicos) y si no, sigue el antiguo. Lee de R2000 a R2018; faltan cotas asociativas, tablas, multidirectrices, objetos mecánicos, sólidos, versiones anteriores a R2000 y la escritura (2026-12-31) |
 | `indd` (InDesign) | por crear | Pliego | Pendiente |
 | `egui`, el motor de interfaz (oleada 4) | NodUI | Las apps con interfaz egui | En desarrollo |
@@ -220,7 +220,7 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 | nodalia-gif | 2: anima, pluma | 11.271 | 11.271 |
 | nodalia-jsonrpc | 2: forja, toma | 4.190 | 4.190 |
 | nodalia-raw | 1: toma | 425.991 | 425.991 |
-| nodalia-docx | 1: letra | 420.573 | 420.573 |
+| nodalia-docx | 1: letra | 421.120 | 421.120 |
 | toma-av1 | 1: pulso | 394.716 | 394.716 |
 | nodalia-odf | 1: letra | 294.727 | 294.727 |
 | nodalia-wordmodel | 1: letra | 184.174 | 184.174 |
@@ -236,7 +236,7 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 | toma-hevc | 1: pulso | 88.730 | 88.730 |
 | nodalia-affinity | 1: pluma | 81.017 | 81.017 |
 | toma-h264enc | 1: pulso | 78.955 | 78.955 |
-| nodalia-fig | 1: trama | 74.704 | 74.704 |
+| nodalia-fig | 1: trama | 75.905 | 75.905 |
 | toma-opus | 1: pulso | 68.655 | 68.655 |
 | nodalia-captions | 1: toma | 65.843 | 65.843 |
 | nodalia-cms | 1: pliego | 65.346 | 65.346 |
@@ -285,9 +285,7 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 | nodalia-figma-rest | 1: trama | 8.428 | 8.428 |
 | toma-time | 1: pulso | 8.415 | 8.415 |
 | nodalia-trama-format | 1: trama | 8.255 | 8.255 |
-| nodalia-lienzo-format | 1: lienzo | 7.118 | 7.118 |
 | nodalia-dialogs | 1: pliego | 6.558 | 6.558 |
-| nodalia-lamina-format | 1: lamina | 6.074 | 6.074 |
 | toma-matroska | 1: pulso | 6.002 | 6.002 |
 | toma-ogg | 1: pulso | 5.681 | 5.681 |
 | nodalia-y4m | 1: toma | 5.328 | 5.328 |
@@ -296,11 +294,10 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 | nodalia-fcproj-format | 1: toma | 2.174 | 2.174 |
 | nodalia-control-protocol | 1: toma | 2.153 | 2.153 |
 | toma-geom | 1: pulso | 1.981 | 1.981 |
-| nodalia-anima-format | 1: anima | 1.861 | 1.861 |
 | nodalia-ssip | 1: letra | 1.330 | 1.330 |
 | nodalia-celdas-format | 1: celdas | 1.195 | 1.195 |
-| nodalia-palette | 1: anima | 762 | 762 |
 | toma-bitstream | 1: pulso | 46 | 46 |
+| nodalia-anima-format | 1: anima | 2.923 | 299 |
 | nodalia-atomic | 5: anima, lamina, letra, pliego, trama | 6.205 | 314 |
 | nodalia-base64 | 10: anima, celdas, forja, lamina, letra, luz, papel, pluma, toma, trama | 4.338 | 0 |
 | nodalia-codepage | 8: anima, celdas, forja, lamina, letra, pluma, trama, vortia | 8.980 | 4.347 |
@@ -310,15 +307,18 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 | nodalia-fonts-build | 12: celdas, forja, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 13.218 | 1.247 |
 | nodalia-gzip | 2: lamina, pluma | 4.056 | 122 |
 | nodalia-i18n | 12: celdas, forja, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 24.885 | 1.706 |
-| nodalia-inflate | 12: anima, celdas, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 17.880 | 113 |
+| nodalia-inflate | 12: anima, celdas, lamina, letra, lienzo, luz, papel, pliego, pluma, pulso, toma, trama | 11.912 | 165 |
+| nodalia-lamina-format | 1: lamina | 6.948 | 1.069 |
+| nodalia-lienzo-format | 1: lienzo | 5.632 | 511 |
+| nodalia-palette | 1: anima | 1.107 | 80 |
 | nodalia-pluma-format | 1: pluma | 7.569 | 1.280 |
-| nodalia-raster | 4: lamina, lienzo, pluma, trama | 27.836 | 462 |
+| nodalia-raster | 5: anima, lamina, lienzo, pluma, trama | 43.284 | 514 |
 | nodalia-sheet | 3: celdas, lamina, letra | 11.565 | 389 |
 | nodalia-web-api | 8: celdas, forja, lamina, letra, papel, pluma, toma, trama | 2.983 | 276 |
 | nodalia-web-host | 7: celdas, forja, lamina, letra, papel, toma, trama | 3.586 | 530 |
 | nodalia-xml | 9: anima, celdas, forja, lamina, letra, luz, pluma, toma, trama | 23.614 | 3.493 |
-| nodalia-zip | 5: anima, celdas, lamina, letra, trama | 13.601 | 223 |
-| nodalia-zlib | 8: lamina, letra, lienzo, luz, papel, pluma, pulso, trama | 1.155 | 0 |
+| nodalia-zip | 5: anima, celdas, lamina, letra, trama | 13.844 | 223 |
+| nodalia-zlib | 9: anima, lamina, letra, lienzo, luz, papel, pluma, pulso, trama | 1.155 | 0 |
 <!-- /libraries -->
 
 ## Registro de ciclos
@@ -327,3 +327,4 @@ empieza por los módulos con menos dependencias y pruebas más claras (ver
 |---|---|--:|--:|
 | 2026-12-24 | Fase 0: medición y comprobación en CI. Primera cifra; todavía no se ha sustituido código. | 97,1 % | 97,1 % |
 | 2026-12-24 | Oleada 1, tema de Torno, en `next` (las tablas de arriba miden la rama principal y aún no lo cuentan). Torno entero; el tema solo baja del 90,8 % al 14,2 %. | 96,27 % | 96,09 % |
+| 2027-01-01 | Oleada 3: `cadmpeg` sustituido por lectores propios de FreeCAD y Rhino, en Torno `next` ([torno#152](https://github.com/getnodalia/torno/pull/152)). Total 93,88 % → 93,63 %, Torno 92,75 % → 92,03 % y motores externos de 16,25 a 13,43 millones de tokens heredados. Las cifras de arriba son las de todos los `next` de este día. | 93,88 % | 93,63 % |
