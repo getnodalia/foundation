@@ -1,7 +1,43 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Wire formats shared by image exports and binary commands.
 
-use nodalia_base64::{append, decode, decode_compat, decode_legacy_file, decode_padded_blocks, decode_workbook, encode};
+use nodalia_base64::{append, decode, decode_bounded, decode_compat, decode_legacy_file, decode_padded_blocks, decode_workbook, encode};
+
+#[test]
+fn all_symbol_pairs_match_streaming_output() {
+    let mut payload = Vec::new();
+    for pair in 0..4096_u32 {
+        let word = (pair << 12) | (4095 - pair);
+        payload.extend_from_slice(&word.to_be_bytes()[1..]);
+    }
+    let mut reference = String::new();
+    append(&mut reference, &payload);
+    assert_eq!(encode(&payload), reference);
+    assert_eq!(decode_bounded(&reference, payload.len()), Some(payload));
+}
+
+#[test]
+fn bounded_decode_checks_length_and_canonical_form() {
+    let bytes: Vec<_> = (0..513).map(|i| (i * 173) as u8).collect();
+    for n in 0..=bytes.len() {
+        let mut text = String::new();
+        append(&mut text, &bytes[..n]);
+        assert_eq!(encode(&bytes[..n]), text);
+        assert_eq!(decode_bounded(&text, n).as_deref(), Some(&bytes[..n]));
+        assert_eq!(decode_bounded(&text, usize::MAX).as_deref(), Some(&bytes[..n]));
+        if n > 0 {
+            assert_eq!(decode_bounded(&text, n - 1), None);
+        }
+    }
+    for bad in ["YQ", "YQ=", "Zh==", "Zm9=", "AA==AA==", "====", "AA  ", "AA\r\n", "-_8=", "éAA"] {
+        assert_eq!(decode_bounded(&format!("Zm9vZm9v{bad}"), 64), None);
+    }
+    for i in 0..16 {
+        let mut text = "Zm9v".repeat(4);
+        text.replace_range(i..=i, "!");
+        assert_eq!(decode_bounded(&text, 12), None);
+    }
+}
 
 #[test]
 fn standard_text_and_binary() {

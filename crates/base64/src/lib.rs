@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //! Base64 for embedded images, file data and font manifests.
 //!
-//! Use [`decode`] for new formats and [`decode_wrapped`] for size-limited clipboard data.
+//! Use [`decode`] or [`decode_bounded`] for new formats and [`decode_wrapped`] for clipboard data.
 //! Existing commands use [`decode_compat`] or, where
 //! padding can occur inside the payload, [`decode_legacy_file`]. Ánima documents store
 //! independently padded groups. Read these with [`decode_padded_blocks`]. For Celdas
@@ -18,8 +18,33 @@ pub mod inline;
 const SYMBOLS: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
 const URL_SYMBOLS: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
 
+// Two adjacent symbols for each possible 12-bit half of a complete triple.
+static PAIRS: [[u8; 2]; 4096] = {
+    let mut pairs = [[0; 2]; 4096];
+    let mut i = 0;
+    while i < pairs.len() {
+        pairs[i] = [SYMBOLS[i >> 6], SYMBOLS[i & 63]];
+        i += 1;
+    }
+    pairs
+};
+
 /// Standard RFC 4648 alphabet with padding, on one line.
 pub fn encode(data: &[u8]) -> String {
+    if data.len() >= 48 {
+        let (triples, tail) = data.as_chunks::<3>();
+        let mut blocks = Vec::with_capacity(data.len().div_ceil(3));
+        for &[a, b, c] in triples {
+            let [x, y] = PAIRS[usize::from(u16::from_be_bytes([a, b]) >> 4)];
+            let [z, w] = PAIRS[usize::from(u16::from_be_bytes([b, c]) & 4095)];
+            blocks.push([x, y, z, w]);
+        }
+        // Reuse the allocation, including space for the last padded group.
+        if let Ok(mut text) = String::from_utf8(blocks.into_flattened()) {
+            append(&mut text, tail);
+            return text;
+        }
+    }
     let mut text = String::new();
     append(&mut text, data);
     text
@@ -109,7 +134,19 @@ const INDEX: [u8; 256] = {
 /// Read a canonical padded payload. Reject whitespace, alternate symbols, misplaced
 /// or missing padding, incomplete octets and nonzero unused bits.
 pub fn decode(text: &str) -> Option<Vec<u8>> {
-    decode_groups::<false>(text, usize::MAX)
+    decode_bounded(text, usize::MAX)
+}
+
+/// Read canonical, padded Base64 with the same syntax as [`decode`]. Reject payloads
+/// over `limit` decoded bytes before allocating the output, accounting for padding.
+///
+/// ```
+/// assert_eq!(nodalia_base64::decode_bounded("YWI=", 2), Some(b"ab".to_vec()));
+/// assert_eq!(nodalia_base64::decode_bounded("YWJj", 2), None);
+/// assert_eq!(nodalia_base64::decode_bounded("YWI", 2), None);
+/// ```
+pub fn decode_bounded(text: &str, limit: usize) -> Option<Vec<u8>> {
+    decode_groups::<false>(text, limit)
 }
 
 /// Read standard Base64 with optional line breaks and padding, up to `limit` bytes.
@@ -126,8 +163,8 @@ pub fn decode_wrapped(text: &str, limit: usize) -> Option<Vec<u8>> {
 }
 
 fn decode_groups<const WRAPPED: bool>(text: &str, limit: usize) -> Option<Vec<u8>> {
+    let max = limit.div_ceil(3).saturating_mul(4);
     let (symbols, padding) = if WRAPPED {
-        let max = limit.div_ceil(3).saturating_mul(4);
         let visible = text.bytes().filter(|b| !b.is_ascii_whitespace());
         let count = if text.len() <= max { visible.clone().count() } else { visible.clone().take(max.saturating_add(1)).count() };
         if count > max {
@@ -136,7 +173,10 @@ fn decode_groups<const WRAPPED: bool>(text: &str, limit: usize) -> Option<Vec<u8
         let padding = visible.rev().take(3).take_while(|b| *b == b'=').count();
         (count, padding)
     } else {
-        (text.len(), text.len() - text.trim_end_matches('=').len())
+        if text.len() > max {
+            return None;
+        }
+        (text.len(), text.bytes().rev().take(3).take_while(|b| *b == b'=').count())
     };
     if padding > 2 || (!WRAPPED || padding != 0) && !symbols.is_multiple_of(4) {
         return None;
@@ -150,7 +190,24 @@ fn decode_groups<const WRAPPED: bool>(text: &str, limit: usize) -> Option<Vec<u8
     let mut out = Vec::new();
     out.try_reserve_exact(length).ok()?;
     let mut input = text.as_bytes();
-    for _ in 0..digits / 4 {
+    let mut groups = digits / 4;
+    if !WRAPPED {
+        // Decode adjacent groups together. Keep the final padded group for the
+        // unused-bit checks below, even when the input ends on an 8-byte boundary.
+        for _ in 0..groups / 2 {
+            let (pair, rest) = input.split_first_chunk::<8>()?;
+            let [a, b, c, d, e, f, g, h] = pair.map(|ch| INDEX[usize::from(ch)]);
+            if a | b | c | d | e | f | g | h == INVALID {
+                return None;
+            }
+            let [p, q, r] = triple(a, b, c, d);
+            let [s, t, u] = triple(e, f, g, h);
+            out.extend_from_slice(&[p, q, r, s, t, u]);
+            input = rest;
+        }
+        groups %= 2;
+    }
+    for _ in 0..groups {
         let (&[a, b, c, d], rest) = input.split_first_chunk::<4>()?;
         let [a, b, c, d] = [a, b, c, d].map(|ch| INDEX[usize::from(ch)]);
         if a | b | c | d == INVALID {
