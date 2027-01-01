@@ -773,9 +773,21 @@ fn horizontal<const N: usize, const PAETH: bool>(row: &mut [u8], prior: &[u8]) {
     let mut left = [0; N];
     let mut corner = [0; N];
     for (pixel, &up) in row.as_chunks_mut::<N>().0.iter_mut().zip(prior.as_chunks::<N>().0) {
-        for i in 0..N {
-            let value = if PAETH { predict(left[i], up[i], corner[i]) } else { (left[i] & up[i]) + ((left[i] ^ up[i]) >> 1) };
-            pixel[i] = pixel[i].wrapping_add(value);
+        // For RGB Paeth, an exact match cancels the diagonal in left + up - corner.
+        // Test the whole pixel: a single differing channel still needs prediction.
+        if PAETH && N == 3 && left == corner {
+            for i in 0..N {
+                pixel[i] = pixel[i].wrapping_add(up[i]);
+            }
+        } else if PAETH && N == 3 && up == corner {
+            for i in 0..N {
+                pixel[i] = pixel[i].wrapping_add(left[i]);
+            }
+        } else {
+            for i in 0..N {
+                let value = if PAETH { predict(left[i], up[i], corner[i]) } else { (left[i] & up[i]) + ((left[i] ^ up[i]) >> 1) };
+                pixel[i] = pixel[i].wrapping_add(value);
+            }
         }
         left = *pixel;
         corner = up;
@@ -887,6 +899,26 @@ fn unfilter(tag: u8, row: &mut [u8], prior: &[u8], distance: usize) -> Result<()
 #[cfg(test)]
 mod tests {
     use super::{horizontal, vertical_delta};
+
+    #[test]
+    fn rgb_paeth_shortcuts_match_scalar_prediction_across_edges() {
+        // A flat upper run, a matching left neighbour, a single-channel
+        // change and a transition back to general prediction. Include wraps.
+        let prior = [[80, 90, 255], [80, 90, 255], [80, 91, 255], [255, 0, 0], [1, 0, 0], [1, 0, 0]];
+        let expected = [[3u8, 10, 0], [200, 125, 3], [80, 91, 255], [255, 0, 1], [92, 0, 255], [1, 0, 0]];
+        let mut row = expected;
+        let mut left = [0; 3];
+        let mut corner = [0; 3];
+        for ((pixel, original), up) in row.iter_mut().zip(expected).zip(prior) {
+            for i in 0..3 {
+                pixel[i] = original[i].wrapping_sub(super::predict(left[i], up[i], corner[i]));
+            }
+            left = original;
+            corner = up;
+        }
+        horizontal::<3, true>(row.as_flattened_mut(), prior.as_flattened());
+        assert_eq!(row, expected);
+    }
 
     #[test]
     fn constant_vertical_offsets_match_paeth_or_leave_the_row_untouched() {
