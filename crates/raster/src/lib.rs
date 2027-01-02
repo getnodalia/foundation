@@ -5,6 +5,7 @@ pub mod bmp;
 pub mod decode;
 pub mod encode;
 pub mod filters;
+pub mod gif;
 pub mod jpeg;
 pub mod png;
 pub mod qoi;
