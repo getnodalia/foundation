@@ -25,7 +25,9 @@ unreachable = "deny"
 [profile.release]
 debug = false
 
-# Standalone consumers share the ZIP revision pinned by Lámina's document
+# Standalone consumers share the compression revision pinned by Lámina's document
 # adapters. Exercise the workspace sources when developing Foundation.
 [patch."https://github.com/getnodalia/foundation"]
 nodalia-zip = { path = "zip" }
+nodalia-inflate = { path = "inflate" }
+nodalia-zlib = { path = "zlib" }

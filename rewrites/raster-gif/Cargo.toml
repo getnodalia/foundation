@@ -18,3 +18,8 @@ harness = false
 
 
 [workspace]
+
+# Exercise the same local codecs as the main crates workspace.
+[patch."https://github.com/getnodalia/foundation"]
+nodalia-inflate = { path = "../../crates/inflate" }
+nodalia-zlib = { path = "../../crates/zlib" }
